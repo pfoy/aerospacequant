@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Data Methodology" description="How AerospaceQuant ingests Launch Library 2 orbital manifests, CelesTrak NORAD GP elements, and SEC Form 10-K filings.">
+  <div class="article-wrap">
+    <p class="eyebrow">Methodology</p>
+    <h1>Orbital Telemetry &amp; Financial Methodology</h1>
+    <div class="prose">
+      <h2>Primary Data Pipelines</h2>
+      <ul>
+        <li><strong>Global Launch Manifest:</strong> Pulled directly from The Space Devs Launch Library 2 API covering upcoming NET schedules and completed orbital flights worldwide.</li>
+        <li><strong>NORAD Space Station Ephemeris:</strong> Derived from live CelesTrak General Perturbations (GP) JSON elements, solving Kepler's third law from Mean Motion and Eccentricity to compute perigee/apogee altitude, circular velocity, and orbital period.</li>
+        <li><strong>SEC EDGAR 10-K Primes:</strong> Extracted from official <code>data.sec.gov/api/xbrl/companyfacts</code> annual Form 10-K filings for 12 public aerospace, defense, propulsion, and orbital launch issuers.</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>

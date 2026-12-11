@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Orbital Payload Launch Cost ($/kg) Calculator"
+  description="Benchmark rideshare and dedicated orbital launch pricing across SpaceX Falcon 9, Falcon Heavy, Rocket Lab Electron, ULA Vulcan, and Ariane 6."
+>
+  <div class="page-header">
+    <p class="eyebrow">Space Economics Calculator</p>
+    <h1>Orbital Payload Launch Cost ($/kg)</h1>
+    <p class="lead">
+      Compare dedicated vehicle list prices against rideshare pricing per kilogram to Low Earth Orbit (LEO) or Sun-Synchronous Orbit (SSO).
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Mission Payload Inputs</h3>
+      <div class="field">
+        <label for="vehicle">Launch Vehicle / Service</label>
+        <select id="vehicle">
+          <option value="f9_ride" selected>SpaceX Transporter Rideshare (~$6,500/kg SSO)</option>
+          <option value="f9_ded">SpaceX Falcon 9 Dedicated (~$69.75M / 17,500 kg LEO)</option>
+          <option value="fh_ded">SpaceX Falcon Heavy Dedicated (~$97M / 38,000 kg LEO)</option>
+          <option value="electron">Rocket Lab Electron Dedicated (~$8.4M / 300 kg LEO)</option>
+          <option value="vulcan">ULA Vulcan Centaur (~$110M / 27,200 kg LEO)</option>
+          <option value="ariane6">Arianespace Ariane 64 (~$125M / 21,650 kg LEO)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="massKg">Payload Mass (kg)</label>
+        <input id="massKg" type="number" value="250" min="10" max="38000" step="10" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Estimated Mission Launch Cost</div>
+      <div class="result-big" id="out-cost">$1.63M</div>
+      <div class="result-row">
+        <span>Effective Unit Price</span>
+        <span id="out-perkg">$6,500 / kg</span>
+      </div>
+      <div class="result-row">
+        <span>Vehicle Capacity Utilization</span>
+        <span id="out-util">Rideshare Slot</span>
+      </div>
+      <div class="result-row">
+        <span>Procurement Model</span>
+        <span id="out-model">Shared SSO Bus</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const vehEl = document.getElementById('vehicle');
+    const massEl = document.getElementById('massKg');
+
+    const SPECS = {
+      f9_ride: { mode: 'rideshare', rate: 6500, cap: 5000, label: 'Shared SSO Bus' },
+      f9_ded: { mode: 'dedicated', price: 69750000, cap: 17500, label: 'Dedicated Falcon 9' },
+      fh_ded: { mode: 'dedicated', price: 97000000, cap: 38000, label: 'Dedicated Falcon Heavy' },
+      electron: { mode: 'dedicated', price: 8400000, cap: 300, label: 'Dedicated Smallsat Launcher' },
+      vulcan: { mode: 'dedicated', price: 110000000, cap: 27200, label: 'Dedicated Heavy Lift' },
+      ariane6: { mode: 'dedicated', price: 125000000, cap: 21650, label: 'Dedicated European Heavy Lift' },
+    };
+
+    function calcLaunchCost() {
+      const s = SPECS[vehEl.value];
+      const mass = Math.max(1, parseFloat(massEl.value) || 250);
+      let cost = 0;
+      let util = '';
+      if (s.mode === 'rideshare') {
+        cost = Math.max(325000, mass * s.rate);
+        util = 'Rideshare Allocation';
+      } else {
+        cost = s.price;
+        util = Math.min(100, (mass / s.cap) * 100).toFixed(1) + `% of ${s.cap.toLocaleString()} kg max`;
+      }
+      const perKg = cost / mass;
+
+      document.getElementById('out-cost').textContent = '$' + (cost / 1e6).toFixed(2) + 'M';
+      document.getElementById('out-perkg').textContent = '$' + Math.round(perKg).toLocaleString() + ' / kg';
+      document.getElementById('out-util').textContent = util;
+      document.getElementById('out-model').textContent = s.label;
+    }
+
+    [vehEl, massEl].forEach((el) => el.addEventListener('input', calcLaunchCost));
+    calcLaunchCost();
+  </script>
+</BaseLayout>

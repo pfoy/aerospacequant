@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="Contact AerospaceQuant" description="Contact the AerospaceQuant editorial and data engineering desk.">
+  <div class="article-wrap">
+    <p class="eyebrow">Contact</p>
+    <h1>Contact AerospaceQuant</h1>
+    <div class="prose">
+      <p>
+        Reach our editorial and aerospace data desk at <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a> for press inquiries, data attribution, or correction requests.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

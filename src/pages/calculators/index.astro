@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CALCULATORS } from '../../config';
+---
+
+<BaseLayout
+  title="Aerospace, Astrodynamics & Space Economics Calculators"
+  description="Five browser-native aerospace engineering calculators: Tsiolkovsky Rocket Delta-V, Orbital Mechanics, Mach & ISA Airspeed, Payload Launch Cost $/kg, and Satellite RF Link Budget."
+>
+  <div class="page-header">
+    <p class="eyebrow">AerospaceQuant Engineering Suite</p>
+    <h1>Aerospace &amp; Spaceflight Calculators</h1>
+    <p class="lead">
+      Precision orbital mechanics, propulsion, supersonic aerodynamics, RF link-budget, and launch-economics calculators built for engineers, analysts, and spaceflight observers.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {CALCULATORS.map((c) => (
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+        <div>
+          <span class="badge badge-teal" style="margin-bottom:10px;">{c.category}</span>
+          <h3><a href={`/calculators/${c.slug}/`} style="color:var(--ink);">{c.title}</a></h3>
+          <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0 0;">{c.description}</p>
+        </div>
+        <a href={`/calculators/${c.slug}/`} class="section-link">Launch Calculator &rarr;</a>
+      </div>
+    ))}
+  </div>
+</BaseLayout>

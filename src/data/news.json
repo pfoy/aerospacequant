@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",
+    "title": "SpaceX NROL-53 Leads Triple Orbital Launch Day Alongside Russian Angara 1.2 and China's Long March 4B",
+    "category": "Orbital Launches",
+    "publishedAt": "2026-12-11T22:15:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/rocket-launch.jpg",
+    "imageAlt": "SpaceX Falcon 9 orbital launch vehicle rolling out to a launch pad",
+    "excerpt": "Three orbital rockets lifted off cleanly within 11 hours on December 11 as Launch Library 2 tracks 476 scheduled global missions led by SpaceX, CASC, and Rocket Lab.",
+    "keyTakeaways": [
+      "SpaceX successfully launched Falcon 9 Block 5 carrying the classified NROL-53 national security payload at 14:00 UTC on December 11, 2026.",
+      "Earlier the same day, Russia's Angara 1.2 orbited a Kosmos payload (13:30 UTC) and China's CASC Long March 4B deployed Gaofen 7-02 into Sun-Synchronous Orbit (03:11 UTC).",
+      "Next up on the December 13-14 manifest: Rocket Lab Electron (BlackSky Gen-3 6), SpaceX Falcon 9 (USSF-321), and CASC Long March 12 (SatNet LEO)."
+    ],
+    "body": [
+      "Global orbital launch cadence hit three successful missions in an eleven-hour span on December 11, 2026, underscoring the accelerating tempo of national security and Earth-observation deployments across the United States, China, and Russia. According to live Launch Library 2 telemetry, 476 upcoming orbital flights remain queued on the global manifest.",
+      "SpaceX anchored the day at 14:00 UTC with a clean Falcon 9 Block 5 launch for the National Reconnaissance Office (NROL-53), marking another rapid turnaround for the reusable workhorse. Just thirty minutes earlier at 13:30 UTC, Russian Space Forces flew an Angara 1.2 light-lift booster carrying a Kosmos defense satellite into Sun-Synchronous Orbit (SSO), following China Aerospace Science and Technology Corporation's (CASC) 03:11 UTC Long March 4B liftoff deploying the Gaofen 7-02 high-resolution mapping satellite.",
+      "Across the rolling 35-mission active launch window tracked by AerospaceQuant, SpaceX dominates flight volume with 16 missions, followed by CASC with 7, Rocket Lab with 4, and Russian Space Forces and CAS Space with 2 apiece.",
+      "The manifest stays busy into the weekend. Rocket Lab is cleared as Go for its Electron launch of BlackSky Gen-3 6 on December 13 at 12:15 UTC, followed twelve hours later by SpaceX's polar-orbit USSF-321 mission for the U.S. Space Force on December 14 at 00:11 UTC and CASC's Long March 12 SatNet broadband batch at 07:25 UTC.",
+      "Inspect every upcoming launch window, vehicle, and spaceport on AerospaceQuant's live Global Launch Manifest, or compare dedicated vs. rideshare payload economics in our Launch Cost $/kg Calculator."
+    ],
+    "sources": [
+      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" }
+    ]
+  },
+  {
+    "slug": "aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins",
+    "title": "12 Aerospace & Defense Primes Hit $444.2B in SEC 10-K Revenue as GE Aerospace and Palantir Lead Margins",
+    "category": "Defense Finance",
+    "publishedAt": "2026-12-11T20:40:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/stealth-fighter.jpg",
+    "imageAlt": "Fifth-generation F-35 stealth fighter jet flying in formation with a B-2 bomber",
+    "excerpt": "Audited SEC Form 10-K filings show Boeing ($89.46B), RTX ($88.60B), and Lockheed Martin ($75.05B) lead top-line scale while Palantir (36.4%) and TransDigm (20.0%) dominate margins.",
+    "keyTakeaways": [
+      "Twelve public aerospace, defense, and space companies logged $444.2 billion in combined SEC Form 10-K annual revenue.",
+      "GE Aerospace led total dollar net income at $8.70 billion on $45.85 billion in revenue (19.0% net margin), ahead of RTX ($6.73B NI) and Lockheed Martin ($5.02B NI).",
+      "Software and aftermarket component leaders out-earned traditional metal-bending primes on margin: Palantir hit 36.4% net margin ($1.63B NI) and TransDigm posted 20.0% ($2.11B NI)."
+    ],
+    "body": [
+      "Audited SEC EDGAR Form 10-K disclosures across twelve leading US aerospace, defense, and spaceflight issuers confirm a $444.2 billion industrial base where profit pools increasingly favor propulsion aftermarkets, proprietary aerospace components, and defense AI software over fixed-price airframe assembly.",
+      "At the top of the revenue table, Boeing ($89.46B revenue, $2.23B net income), RTX Corporation ($88.60B revenue, $6.73B net income), and Lockheed Martin ($75.05B revenue, $5.02B net income) remain the three largest global primes by annual billings. General Dynamics ($52.55B revenue, $4.21B NI) and Northrop Grumman ($41.95B revenue, $4.18B NI) round out the core Tier-1 defense hardware cohort.",
+      "Profitability rankings tell an even sharper story. Standalone jet propulsion giant GE Aerospace generated $8.70 billion in net income on $45.85 billion in revenue (19.0% net margin), making it the single largest earnings engine in the 12-company scoreboard thanks to recurring commercial and military engine service contracts.",
+      "Meanwhile, specialized high-margin models continue to rewrite defense valuation multiples. Defense AI software provider Palantir Technologies converted $4.48 billion in revenue into $1.63 billion of net income (a 36.4% net margin), while proprietary aircraft component supplier TransDigm Group delivered $2.11 billion in net income on $10.56 billion in revenue (20.0% margin). At the growth-stage orbital end, Rocket Lab reached $0.60 billion in annual revenue while investing through a -$0.20 billion net loss to scale Neutron.",
+      "Filter all 12 audited 10-K filings, net margins, and operating cash flows on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "norad-ephemeris-shows-iss-at-412x422-km-and-tiangong-at-382x392-km-in-leo",
+    "title": "Live NORAD Telemetry Tracks ISS at 412x422 km and Tiangong at 382x392 km Across 18 Station Objects",
+    "category": "Orbital Telemetry",
+    "publishedAt": "2026-12-11T19:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/space-station.jpg",
+    "imageAlt": "Small CubeSats deploying into Low Earth Orbit outside the International Space Station",
+    "excerpt": "CelesTrak General Perturbations data places the ISS at 7.66 km/s (92.9-minute period) and China's CSS Tianhe core 30 km lower at 7.68 km/s.",
+    "keyTakeaways": [
+      "Live CelesTrak NORAD GP telemetry tracks 18 active space station modules and visiting vehicles in Low Earth Orbit.",
+      "ISS (Zarya) currently orbits at 412.3 x 422.1 km altitude with a 51.63-degree inclination, completing 15.50 revolutions per day at 7.66 km/s.",
+      "China's Tiangong (CSS Tianhe) flies roughly 30 km lower at 382.1 x 391.6 km and 41.47-degree inclination, moving slightly faster at 7.68 km/s (92.29-minute period)."
+    ],
+    "body": [
+      "Fresh NORAD General Perturbations (GP) orbital elements published via CelesTrak provide a real-time physics snapshot of humanity's two permanently crewed outposts in Low Earth Orbit alongside 16 associated docked modules and visiting spacecraft.",
+      "The International Space Station (ISS Zarya, NORAD 25544) currently flies a near-circular orbit measuring 412.3 km at perigee by 422.1 km at apogee, inclined 51.63 degrees to Earth's equator to allow launches from both Cape Canaveral and Baikonur. At that altitude, Keplerian mechanics dictate a circular velocity of 7.66 km/s (roughly 17,135 mph) and an orbital period of 92.91 minutes, yielding 15.50 orbits per day.",
+      "Roughly 30 kilometers lower, China's Tiangong space station (CSS Tianhe core module) maintains a 382.1 x 391.6 km orbit at a 41.47-degree inclination. Because lower orbits sit deeper inside Earth's gravity well, Tiangong travels marginally faster at 7.68 km/s and completes each revolution in 92.29 minutes.",
+      "Both stations experience continuous thermospheric atmospheric drag that varies directly with solar F10.7 radio flux and geomagnetic heating, requiring periodic thruster reboosts to avoid orbital decay.",
+      "Inspect all 18 live NORAD station ephemeris rows on our Orbit Tracker, or solve custom altitude-to-velocity profiles with our Orbital Mechanics Calculator."
+    ],
+    "sources": [
+      { "label": "CelesTrak NORAD Active Space Stations GP Feed", "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json" }
+    ]
+  },
+  {
+    "slug": "rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m",
+    "title": "Rocket Lab Clears Electron for BlackSky Gen-3 Launch as Annual SEC Revenue Reaches $600M",
+    "category": "Space Economics",
+    "publishedAt": "2026-12-11T17:15:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/satellite-orbit.jpg",
+    "imageAlt": "Orbital communications satellite solar array wing deployed in space",
+    "excerpt": "With four active missions in the current Launch Library 2 window and $0.60B in audited Form 10-K revenue, Rocket Lab balances dedicated smallsat cadence with Neutron R&D.",
+    "keyTakeaways": [
+      "Rocket Lab Electron is scheduled as Go to launch BlackSky Gen-3 6 into Low Earth Orbit on December 13 at 12:15 UTC.",
+      "Rocket Lab holds 4 flights in the active global launch window, ranking third worldwide behind SpaceX (16) and CASC (7).",
+      "Audited SEC Form 10-K filings show Rocket Lab generated $0.60 billion in annual revenue with a -$0.20 billion net loss as it funds medium-lift Neutron development."
+    ],
+    "body": [
+      "Dedicated small-satellite launch leader Rocket Lab is set for its next operational flight on December 13 at 12:15 UTC, carrying the BlackSky Gen-3 6 high-frequency Earth-imaging spacecraft into Low Earth Orbit aboard an Electron rocket. Launch Library 2 lists Rocket Lab third globally in near-term launch cadence with 4 scheduled missions, trailing only SpaceX (16) and China's CASC (7).",
+      "The dedicated smallsat economics model faces constant competitive tension from SpaceX's Transporter rideshare missions, which price Sun-Synchronous Orbit (SSO) slots near $6,500 per kilogram versus roughly $28,000 per kilogram for a full $8.4 million dedicated 300 kg Electron flight. Constellation operators like BlackSky pay that premium to secure bespoke orbital planes, exact altitude insertion, and rapid replacement schedules.",
+      "Financially, audited SEC EDGAR Form 10-K filings illustrate Rocket Lab's expansion beyond launch into end-to-end spacecraft buses, reaction wheels, and solar panels. Annual revenue climbed to $0.60 billion, though heavy engineering expenditure on the reusable medium-lift Neutron rocket kept net income at -$0.20 billion.",
+      "Benchmark dedicated Electron missions against Falcon 9 rideshare slots for any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
+    ],
+    "sources": [
+      { "label": "Launch Library 2 Upcoming Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
+      { "label": "SEC EDGAR Rocket Lab Form 10-K", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "ge-aerospace-87b-profit-proves-jet-propulsion-aftermarkets-rule-aerospace-cash-flow",
+    "title": "GE Aerospace's $8.70B Net Income Shows Why Jet Propulsion Aftermarkets Dominate Aerospace Cash Flow",
+    "category": "Propulsion",
+    "publishedAt": "2026-12-11T15:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/jet-engine.jpg",
+    "imageAlt": "High-bypass commercial turbofan engines mounted beneath a widebody aircraft wing",
+    "excerpt": "With 19.0% net profit margins on $45.85B in SEC 10-K revenue, GE Aerospace out-earns both Boeing and Lockheed Martin through decades-long shop-visit service contracts.",
+    "keyTakeaways": [
+      "GE Aerospace reported $45.85 billion in SEC Form 10-K revenue and $8.70 billion in net income, leading all 12 tracked aerospace primes in total profit.",
+      "Its 19.0% net margin is nearly triple Lockheed Martin's 6.7% and more than double RTX's 7.6%.",
+      "Commercial and military turbine engines operate on a razor-and-blade cycle: decades of recurring hot-section overhauls generate predictable high-margin cash flow."
+    ],
+    "body": [
+      "Among the twelve publicly traded aerospace and defense titans tracked on AerospaceQuant, GE Aerospace stands out as the clearest demonstration of aftermarket propulsion economics. On $45.85 billion in audited Form 10-K revenue, GE Aerospace delivered $8.70 billion in net income (a 19.0% net margin), out-earning both Boeing ($2.23B) and Lockheed Martin ($5.02B) combined.",
+      "The structural edge comes from the life-cycle math of high-bypass turbofan and military fighter engines. While original engine deliveries are frequently priced aggressively to win 25-year platform exclusivity on narrowbody and widebody jets, high-pressure turbine blades, combustors, and compressor disks require scheduled overhaul shop visits every several thousand flight cycles.",
+      "Combined with delayed airframe deliveries keeping legacy aircraft flying longer, fleet utilization has driven record spare-parts pricing and long-term maintenance agreements across both GE Aerospace and aftermarket parts specialist TransDigm Group ($2.11B net income on $10.56B revenue, 20.0% margin).",
+      "Compare every prime's audited operating cash flow and net margin side by side on our Defense Primes Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR GE Aerospace Form 10-K", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x",
+    "title": "LEO vs. GEO SatCom Physics: Why 550 km Broadband Constellations Cut RF Path Loss by 36 dB",
+    "category": "SatCom & Defense",
+    "publishedAt": "2026-12-11T12:20:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/naval-carrier.jpg",
+    "imageAlt": "US Navy aircraft carrier operating in open ocean reliant on maritime satellite communications",
+    "excerpt": "Moving defense and maritime broadband from 35,786 km GEO orbits down to 550 km LEO shells slashes one-way speed-of-light delay from 119 ms to 1.8 ms.",
+    "keyTakeaways": [
+      "At Ku-band (12 GHz), Free-Space Path Loss drops from 205.1 dB at 35,786 km GEO altitude down to 168.8 dB at 550 km LEO, a 36.3 dB link-budget advantage.",
+      "One-way speed-of-light RF propagation shrinks from 119.4 ms (GEO) to just 1.83 ms (LEO), enabling real-time drone telemetry and voice links.",
+      "Low-altitude shells require thousands of cross-linked satellites and phased-array user terminals to maintain continuous horizon handoffs."
+    ],
+    "body": [
+      "Both commercial broadband constellations and proliferated defense satellite architectures (such as the US Space Development Agency's Proliferated Warfighter Space Architecture) have shifted decisively from Geostationary Orbit (GEO) to Low Earth Orbit (LEO) because of unforgiving radio-frequency physics.",
+      "Under the Friis transmission equation, Free-Space Path Loss scales with the square of slant distance. A 12 GHz Ku-band signal traveling 35,786 kilometers down from a GEO satellite suffers 205.1 dB of path loss, requiring large directional parabolic dishes and high-power amplifiers. Dropping the satellite down to a 550-kilometer LEO shell slashes path loss to 168.8 dB, a 36.3 dB gain equivalent to more than 4,200 times stronger received signal power.",
+      "Propagation latency improves by an equally dramatic factor. Because radio waves travel at the speed of light (299,792 km/s), a two-hop GEO round trip consumes at least 477 milliseconds before router processing. At 550 km LEO altitude, the physical RF floor drops to 7.3 milliseconds, unlocking real-time unmanned aerial vehicle control, maritime naval networking, and low-jitter encrypted voice.",
+      "Model custom S-band, X-band, Ku-band, and Ka-band path loss and propagation delays across any orbital shell in AerospaceQuant's Satellite Link Budget Calculator."
+    ],
+    "sources": [
+      { "label": "ITU Radiocommunication Sector Free-Space Attenuation Reference", "url": "https://www.itu.int/" }
+    ]
+  }
+]

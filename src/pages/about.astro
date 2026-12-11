@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="About AerospaceQuant" description="About AerospaceQuant's spaceflight, orbital telemetry, and defense-industrial intelligence platform.">
+  <div class="article-wrap">
+    <p class="eyebrow">About</p>
+    <h1>About AerospaceQuant</h1>
+    <div class="prose">
+      <p>
+        AerospaceQuant delivers quantitative coverage of global orbital rocket launches, live NORAD satellite ephemeris data, SEC EDGAR Form 10-K defense prime financials, and astrodynamics engineering calculators.
+      </p>
+      <p>
+        Every tracker and report is anchored in primary telemetry from Launch Library 2, CelesTrak NORAD GP catalogs, and audited SEC filings across Lockheed Martin, RTX, Boeing, General Dynamics, GE Aerospace, Northrop Grumman, Palantir, and Rocket Lab.
+      </p>
+      <p>
+        Contact our aerospace desk at <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllGuides } from '../../lib/content';
+
+const guides = getAllGuides();
+---
+
+<BaseLayout
+  title="Astrodynamics, Propulsion & Defense Engineering Guides"
+  description="Evergreen quantitative explainers on the Tsiolkovsky rocket equation, LEO vs GEO orbits, Mach aerodynamics, satellite RF link budgets, and defense prime financial ratios."
+>
+  <div class="page-header">
+    <p class="eyebrow">AerospaceQuant Technical Library</p>
+    <h1>Spaceflight &amp; Defense Engineering Guides</h1>
+    <p class="lead">
+      Quantitative breakdowns of orbital mechanics, propulsion trade-offs, supersonic aerodynamics, satellite communications, and defense procurement economics.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {guides.map((g) => (
+      <article class="news-card">
+        <a href={`/guides/${g.slug}/`}>
+          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-indigo">{g.category}</span>
+            <span>{g.readTime}</span>
+          </div>
+          <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+          <p class="news-excerpt">{g.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

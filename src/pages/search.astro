@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search AerospaceQuant" description="Search AerospaceQuant launch manifests, defense prime financials, orbital trackers, guides, and calculators.">
+  <div class="page-header">
+    <p class="eyebrow">Site Search</p>
+    <h1>Search AerospaceQuant</h1>
+    <p class="lead">Filter live launch schedules, SEC defense prime data, NORAD space stations, news, guides, and engineering calculators.</p>
+  </div>
+
+  <div class="filter-bar">
+    <input id="site-search-input" type="search" placeholder="Search Falcon 9, Rocket Lab, ISS, Lockheed, Delta-V, Mach, FSPL..." autofocus />
+  </div>
+  <div id="site-search-results" class="grid-2"></div>
+
+  <script is:inline>
+    const input = document.getElementById('site-search-input');
+    const resultsEl = document.getElementById('site-search-results');
+    let docs = [];
+
+    fetch('/search-index.json')
+      .then((r) => r.json())
+      .then((data) => {
+        docs = data;
+        render('');
+      });
+
+    function render(q) {
+      const term = (q || '').trim().toLowerCase();
+      const matches = !term
+        ? docs.slice(0, 12)
+        : docs.filter((d) => (d.title + ' ' + d.excerpt + ' ' + d.type).toLowerCase().includes(term));
+
+      if (!matches.length) {
+        resultsEl.innerHTML = '<div class="card"><p style="margin:0;">No matching pages found. Try another aerospace keyword.</p></div>';
+        return;
+      }
+      resultsEl.innerHTML = matches
+        .map(
+          (m) =>
+            `<div class="card"><span class="badge badge-teal" style="margin-bottom:8px;">${m.type}</span><h3><a href="${m.url}" style="color:var(--ink);">${m.title}</a></h3><p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">${m.excerpt}</p></div>`
+        )
+        .join('');
+    }
+
+    input.addEventListener('input', (e) => render(e.target.value));
+  </script>
+</BaseLayout>

@@ -1,0 +1,171 @@
+---
+import '../styles/global.css';
+import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
+import launchesData from '../data/launches.json';
+import satData from '../data/satellites.json';
+import primesData from '../data/defense_primes.json';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  title,
+  description = SITE_DESCRIPTION,
+  canonicalPath = Astro.url.pathname,
+  ogImage = '/images/rocket-launch.jpg',
+  ogType = 'website',
+  jsonLd,
+} = Astro.props;
+
+const fullTitle = title === SITE_NAME ? `${SITE_NAME} | Orbital Launches, Satellite Telemetry & Defense Primes` : `${title} | ${SITE_NAME}`;
+const canonicalUrl = `${SITE_URL}${canonicalPath.endsWith('/') ? canonicalPath : canonicalPath + '/'}`;
+const fullOgImage = ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`;
+const currentPath = Astro.url.pathname;
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsMediaOrganization',
+  name: SITE_NAME,
+  url: SITE_URL,
+  description: SITE_DESCRIPTION,
+  logo: `${SITE_URL}/favicon.svg`,
+};
+
+const schemas = [orgSchema, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
+const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objects[0];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS Feed`} href="/rss.xml" />
+
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={fullOgImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={fullOgImage} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    {schemas.map((s) => (
+      <script type="application/ld+json" set:html={JSON.stringify(s)} />
+    ))}
+  </head>
+  <body>
+    <div class="mission-bar" aria-label="Live orbital and defense prime telemetry">
+      <div class="container mission-inner">
+        <a href="/launches/" class="mission-item">
+          <span class="mission-tag">MANIFEST</span>
+          <span class="mission-val">{launchesData.totalScheduledGlobal} Scheduled Global Launches</span>
+        </a>
+        <a href="/satellites/" class="mission-item">
+          <span class="mission-tag">ISS NORAD</span>
+          <span class="mission-val">{iss?.perigeeKm}x{iss?.apogeeKm} km &middot; {iss?.velocityKms} km/s</span>
+        </a>
+        <a href="/defense/" class="mission-item">
+          <span class="mission-tag">PRIMES 10-K</span>
+          <span class="mission-val">${primesData.combinedRevenueB}B Combined Rev ({primesData.companyCount} Issuers)</span>
+        </a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">
+          <span class="brand-mark">AQ</span>
+          <span>Aerospace<span class="brand-quant">Quant</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          {NAV_LINKS.map((item) => (
+            <a
+              href={item.href}
+              class:list={['nav-link', { active: currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href)) }]}
+            >
+              {item.label}
+            </a>
+          ))}
+          <a href="/search/" class="nav-search">Search</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">AerospaceQuant</div>
+            <p style="margin:0;font-size:14px;line-height:1.65;">
+              Quantitative spaceflight, orbital telemetry, and defense-industrial intelligence built on Launch Library 2 orbital manifests, CelesTrak NORAD GP ephemeris data, and audited SEC EDGAR Form 10-K filings.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Live Trackers</h4>
+            <ul>
+              <li><a href="/launches/">Global Launch Manifest</a></li>
+              <li><a href="/defense/">SEC 10-K Defense Primes</a></li>
+              <li><a href="/satellites/">NORAD Space Stations</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Aerospace Calculators</h4>
+            <ul>
+              <li><a href="/calculators/rocket-delta-v/">Tsiolkovsky Delta-V</a></li>
+              <li><a href="/calculators/orbital-mechanics/">Orbital Velocity &amp; Period</a></li>
+              <li><a href="/calculators/mach-speed/">Mach &amp; ISA Airspeed</a></li>
+              <li><a href="/calculators/launch-cost-per-kg/">Launch Cost $/kg</a></li>
+              <li><a href="/calculators/satellite-link-budget/">SatCom Link &amp; Latency</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Feeds</h4>
+            <ul>
+              <li><a href="/news/">Aerospace News</a></li>
+              <li><a href="/guides/">Engineering Guides</a></li>
+              <li><a href="/methodology/">Data Methodology</a></li>
+              <li><a href="/editorial-policy/">Editorial Policy</a></li>
+              <li><a href="/about/">About</a> &middot; <a href="/contact/">Contact</a></li>
+              <li><a href="/rss.xml">RSS Feed</a> &middot; <a href="/sitemap-index.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>&copy; 2026 AerospaceQuant. Informational aerospace and financial telemetry only; not investment or flight-safety advice.</div>
+          <div>
+            <a href="/privacy/" style="color:inherit;">Privacy</a> &middot;
+            <a href="/terms/" style="color:inherit;">Terms</a> &middot;
+            <a href="/news-sitemap.xml" style="color:inherit;">News Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

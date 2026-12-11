@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Orbital Velocity, Period & Altitude Calculator"
+  description="Compute Earth circular orbital velocity, orbital period, daily revolutions, and line-of-sight horizon distance across LEO, MEO, and GEO altitudes."
+>
+  <div class="page-header">
+    <p class="eyebrow">Astrodynamics Calculator</p>
+    <h1>Orbital Velocity, Period &amp; Altitude Calculator</h1>
+    <p class="lead">
+      Enter any Earth orbital altitude above mean equatorial radius (6,378.1 km) to solve Kepler's third law for circular orbital speed, period, and ground coverage.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Orbit Altitude Input</h3>
+      <div class="field">
+        <label for="alt">Circular Orbital Altitude (km)</label>
+        <input id="alt" type="number" value="418" min="150" max="42000" step="10" />
+      </div>
+      <div class="field">
+        <label for="preset">Quick Regime Presets</label>
+        <select id="preset">
+          <option value="418" selected>ISS Low Earth Orbit (418 km)</option>
+          <option value="550">Starlink LEO Shell (550 km)</option>
+          <option value="20200">GPS Medium Earth Orbit (20,200 km)</option>
+          <option value="35786">Geostationary Orbit GEO (35,786 km)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Circular Orbital Velocity</div>
+      <div class="result-big" id="out-vel">7.66 km/s</div>
+      <div class="result-row">
+        <span>Velocity (mph)</span>
+        <span id="out-mph">17,135 mph</span>
+      </div>
+      <div class="result-row">
+        <span>Orbital Period</span>
+        <span id="out-period">92.9 min (1.55 hr)</span>
+      </div>
+      <div class="result-row">
+        <span>Orbits Per Day</span>
+        <span id="out-revs">15.50 rev/day</span>
+      </div>
+      <div class="result-row">
+        <span>Orbit Classification</span>
+        <span id="out-reg">Low Earth Orbit (LEO)</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const altEl = document.getElementById('alt');
+    const preEl = document.getElementById('preset');
+    preEl.addEventListener('change', () => {
+      altEl.value = preEl.value;
+      calcOrbit();
+    });
+
+    function calcOrbit() {
+      const h = Math.max(120, parseFloat(altEl.value) || 418);
+      const MU = 398600.4418;
+      const RE = 6378.137;
+      const r = RE + h;
+      const v = Math.sqrt(MU / r);
+      const periodSec = 2 * Math.PI * Math.sqrt(Math.pow(r, 3) / MU);
+      const periodMin = periodSec / 60;
+      const revs = 86400 / periodSec;
+      const mph = v * 2236.936;
+
+      let reg = 'Low Earth Orbit (LEO)';
+      if (Math.abs(h - 35786) <= 250) reg = 'Geostationary Orbit (GEO)';
+      else if (h > 35786) reg = 'High Earth / Graveyard Orbit';
+      else if (h >= 2000) reg = 'Medium Earth Orbit (MEO)';
+
+      document.getElementById('out-vel').textContent = v.toFixed(2) + ' km/s';
+      document.getElementById('out-mph').textContent = Math.round(mph).toLocaleString() + ' mph';
+      document.getElementById('out-period').textContent = `${periodMin.toFixed(1)} min (${(periodMin / 60).toFixed(2)} hr)`;
+      document.getElementById('out-revs').textContent = revs.toFixed(2) + ' rev/day';
+      document.getElementById('out-reg').textContent = reg;
+    }
+
+    altEl.addEventListener('input', calcOrbit);
+    calcOrbit();
+  </script>
+</BaseLayout>

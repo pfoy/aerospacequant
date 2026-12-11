@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Mach Number, ISA Altitude & True Airspeed Calculator"
+  description="Convert Mach number and flight altitude into local speed of sound, true airspeed (knots, mph, km/h), and supersonic or hypersonic flight regime."
+>
+  <div class="page-header">
+    <p class="eyebrow">Aerodynamics Calculator</p>
+    <h1>Mach Number &amp; ISA True Airspeed Calculator</h1>
+    <p class="lead">
+      Because the speed of sound drops with atmospheric temperature up to the tropopause (36,089 ft), Mach 1.6 at 40,000 ft travels significantly slower in knots than Mach 1.6 at sea level.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Flight Envelope Inputs</h3>
+      <div class="field">
+        <label for="mach">Mach Number</label>
+        <input id="mach" type="number" value="1.6" min="0.1" max="25" step="0.1" />
+      </div>
+      <div class="field">
+        <label for="altFt">Flight Altitude (Feet MSL)</label>
+        <input id="altFt" type="number" value="40000" min="0" max="85000" step="1000" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">True Airspeed (TAS)</div>
+      <div class="result-big" id="out-kt">918 kt</div>
+      <div class="result-row">
+        <span>Speed (mph / km/h)</span>
+        <span id="out-units">1,056 mph / 1,700 km/h</span>
+      </div>
+      <div class="result-row">
+        <span>Local Speed of Sound (a)</span>
+        <span id="out-sos">573.6 kt (295.1 m/s)</span>
+      </div>
+      <div class="result-row">
+        <span>ISA Ambient Temp</span>
+        <span id="out-temp">-56.5 &deg;C (216.7 K)</span>
+      </div>
+      <div class="result-row">
+        <span>Aerodynamic Regime</span>
+        <span id="out-regime">Supersonic</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const machEl = document.getElementById('mach');
+    const altEl = document.getElementById('altFt');
+
+    function calcMach() {
+      const m = Math.max(0.05, parseFloat(machEl.value) || 1.6);
+      const altFt = Math.max(0, parseFloat(altEl.value) || 40000);
+      const altM = altFt * 0.3048;
+
+      // Standard ISA troposphere/lower stratosphere temp (K)
+      let T = 288.15;
+      if (altM <= 11000) T = 288.15 - 0.0065 * altM;
+      else if (altM <= 20000) T = 216.65;
+      else T = 216.65 + 0.001 * (altM - 20000);
+
+      const aMs = Math.sqrt(1.4 * 287.05 * T);
+      const aKt = aMs * 1.94384;
+      const tasMs = m * aMs;
+      const tasKt = m * aKt;
+      const tasMph = tasMs * 2.23694;
+      const tasKmh = tasMs * 3.6;
+
+      let reg = 'Subsonic';
+      if (m >= 5.0) reg = 'Hypersonic (M >= 5.0)';
+      else if (m >= 1.2) reg = 'Supersonic (1.2 - 5.0)';
+      else if (m >= 0.8) reg = 'Transonic (0.8 - 1.2)';
+
+      document.getElementById('out-kt').textContent = Math.round(tasKt).toLocaleString() + ' kt';
+      document.getElementById('out-units').textContent = `${Math.round(tasMph).toLocaleString()} mph / ${Math.round(tasKmh).toLocaleString()} km/h`;
+      document.getElementById('out-sos').textContent = `${aKt.toFixed(1)} kt (${aMs.toFixed(1)} m/s)`;
+      document.getElementById('out-temp').textContent = `${(T - 273.15).toFixed(1)} °C (${T.toFixed(1)} K)`;
+      document.getElementById('out-regime').textContent = reg;
+    }
+
+    [machEl, altEl].forEach((el) => el.addEventListener('input', calcMach));
+    calcMach();
+  </script>
+</BaseLayout>

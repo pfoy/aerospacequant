@@ -1,0 +1,153 @@
+{
+  "fetchedAt": "2026-12-11T22:42:40Z",
+  "source": "SEC EDGAR XBRL CompanyFacts 10-K Filings (data.sec.gov)",
+  "companyCount": 12,
+  "combinedRevenueB": 444.2,
+  "combinedNetIncomeB": 36.8,
+  "companies": [
+    {
+      "ticker": "BA",
+      "cik": "0000012927",
+      "name": "The Boeing Company",
+      "segment": "Aircraft & Space",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 89.46,
+      "netIncomeB": 2.23,
+      "rdB": 3.62,
+      "operatingCashFlowB": 1.06,
+      "netMarginPct": 2.5
+    },
+    {
+      "ticker": "RTX",
+      "cik": "0000101829",
+      "name": "RTX Corporation",
+      "segment": "Aerospace & Missiles",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 88.6,
+      "netIncomeB": 6.73,
+      "rdB": 2.81,
+      "operatingCashFlowB": 10.57,
+      "netMarginPct": 7.6
+    },
+    {
+      "ticker": "LMT",
+      "cik": "0000936468",
+      "name": "Lockheed Martin",
+      "segment": "Defense Prime",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 75.05,
+      "netIncomeB": 5.02,
+      "rdB": 2.0,
+      "operatingCashFlowB": 8.56,
+      "netMarginPct": 6.7
+    },
+    {
+      "ticker": "GD",
+      "cik": "0000040533",
+      "name": "General Dynamics",
+      "segment": "Defense & Gulfstream",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 52.55,
+      "netIncomeB": 4.21,
+      "rdB": 1.61,
+      "operatingCashFlowB": 5.12,
+      "netMarginPct": 8.0
+    },
+    {
+      "ticker": "GE",
+      "cik": "0000040545",
+      "name": "GE Aerospace",
+      "segment": "Jet Propulsion",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 45.85,
+      "netIncomeB": 8.7,
+      "rdB": 1.58,
+      "operatingCashFlowB": 8.54,
+      "netMarginPct": 19.0
+    },
+    {
+      "ticker": "NOC",
+      "cik": "0001133421",
+      "name": "Northrop Grumman",
+      "segment": "Stealth & Space",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 41.95,
+      "netIncomeB": 4.18,
+      "rdB": 1.1,
+      "operatingCashFlowB": 4.76,
+      "netMarginPct": 10.0
+    },
+    {
+      "ticker": "LHX",
+      "cik": "0000202058",
+      "name": "L3Harris Technologies",
+      "segment": "Defense Electronics",
+      "fiscalYearEnd": "2025-01-03",
+      "revenueB": 21.32,
+      "netIncomeB": 1.61,
+      "rdB": null,
+      "operatingCashFlowB": 3.11,
+      "netMarginPct": 7.5
+    },
+    {
+      "ticker": "HII",
+      "cik": "0001501585",
+      "name": "Huntington Ingalls",
+      "segment": "Naval Defense",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 12.48,
+      "netIncomeB": 0.6,
+      "rdB": 0.03,
+      "operatingCashFlowB": 1.2,
+      "netMarginPct": 4.8
+    },
+    {
+      "ticker": "TDG",
+      "cik": "0001260221",
+      "name": "TransDigm Group",
+      "segment": "Aero Components",
+      "fiscalYearEnd": "2026-09-30",
+      "revenueB": 10.56,
+      "netIncomeB": 2.11,
+      "rdB": 0.15,
+      "operatingCashFlowB": 2.19,
+      "netMarginPct": 20.0
+    },
+    {
+      "ticker": "PLTR",
+      "cik": "0001321655",
+      "name": "Palantir Technologies",
+      "segment": "Defense AI Software",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 4.48,
+      "netIncomeB": 1.63,
+      "rdB": 0.56,
+      "operatingCashFlowB": 2.13,
+      "netMarginPct": 36.3
+    },
+    {
+      "ticker": "KTOS",
+      "cik": "0001069258",
+      "name": "Kratos Defense",
+      "segment": "Unmanned Drones",
+      "fiscalYearEnd": "2025-12-28",
+      "revenueB": 1.35,
+      "netIncomeB": 0.02,
+      "rdB": 0.04,
+      "operatingCashFlowB": -0.04,
+      "netMarginPct": 1.6
+    },
+    {
+      "ticker": "RKLB",
+      "cik": "0001819994",
+      "name": "Rocket Lab USA",
+      "segment": "Orbital Launch & Space",
+      "fiscalYearEnd": "2025-12-31",
+      "revenueB": 0.6,
+      "netIncomeB": -0.2,
+      "rdB": 0.27,
+      "operatingCashFlowB": -0.17,
+      "netMarginPct": -32.9
+    }
+  ]
+}

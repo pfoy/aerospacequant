@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import satData from '../../data/satellites.json';
+
+const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objects[0];
+const css = satData.objects.find((o) => o.name.includes('CSS')) ?? satData.objects[1];
+---
+
+<BaseLayout
+  title="Live NORAD Space Stations & Orbital Ephemeris Tracker"
+  description="Live CelesTrak NORAD General Perturbations orbital telemetry for the International Space Station (ISS), Tiangong (CSS), and active Low Earth Orbit station modules."
+>
+  <div class="page-header">
+    <p class="eyebrow">Live CelesTrak NORAD GP Ephemeris Feed</p>
+    <h1>Active Space Stations &amp; Orbital Telemetry</h1>
+    <p class="lead">
+      Real-time Keplerian orbital parameters for {satData.objectCount} tracked space stations and visiting vehicles in Low Earth Orbit, computed directly from live CelesTrak NORAD GP elements.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">ISS Orbital Altitude</div>
+      <div class="kpi-value">{iss?.perigeeKm}x{iss?.apogeeKm} km</div>
+      <div class="kpi-sub">Inclination {iss?.inclinationDeg}&deg; &middot; Period {iss?.periodMin} min</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">ISS Orbital Speed</div>
+      <div class="kpi-value" style="color:var(--teal);">{iss?.velocityKms} km/s</div>
+      <div class="kpi-sub">{iss?.meanMotion} orbits per day</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Second Station ({css?.name.slice(0, 12)})</div>
+      <div class="kpi-value">{css?.perigeeKm}x{css?.apogeeKm} km</div>
+      <div class="kpi-sub">Inclination {css?.inclinationDeg}&deg;</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Tracked Station Objects</div>
+      <div class="kpi-value">{satData.objectCount}</div>
+      <div class="kpi-sub">CelesTrak NORAD GP catalog</div>
+    </div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>NORAD ID</th>
+          <th>Spacecraft / Station</th>
+          <th class="num">Perigee x Apogee</th>
+          <th class="num">Inclination</th>
+          <th class="num">Velocity</th>
+          <th class="num">Period</th>
+          <th class="num">Rev / Day</th>
+        </tr>
+      </thead>
+      <tbody>
+        {satData.objects.map((o) => (
+          <tr>
+            <td><span class="ticker-pill">{o.noradId}</span></td>
+            <td>
+              <div style="font-weight:700;">{o.name}</div>
+              <div class="mono" style="font-size:11px;color:var(--ink-muted);">COSPAR {o.objectId} &middot; Epoch {o.epoch}</div>
+            </td>
+            <td class="num" style="font-weight:700;">{o.perigeeKm} x {o.apogeeKm} km</td>
+            <td class="num">{o.inclinationDeg.toFixed(2)}&deg;</td>
+            <td class="num">{o.velocityKms.toFixed(2)} km/s</td>
+            <td class="num">{o.periodMin.toFixed(1)} min</td>
+            <td class="num">{o.meanMotion.toFixed(2)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</BaseLayout>

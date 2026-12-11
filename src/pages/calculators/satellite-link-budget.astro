@@ -1,0 +1,76 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Satellite Free-Space Path Loss (FSPL) & RF Latency Calculator"
+  description="Calculate satellite RF Free-Space Path Loss in dB and speed-of-light one-way and round-trip latency across LEO, MEO, and GEO bands."
+>
+  <div class="page-header">
+    <p class="eyebrow">SatCom RF Engineering Calculator</p>
+    <h1>Satellite Link Path Loss &amp; Latency Calculator</h1>
+    <p class="lead">
+      Computes exact RF Free-Space Path Loss (<code>FSPL = 20 log<sub>10</sub>(d) + 20 log<sub>10</sub>(f) + 92.45</code>) alongside speed-of-light propagation delay.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">RF Link Geometry</h3>
+      <div class="field">
+        <label for="distKm">Slant Range Distance (km, e.g., 550 LEO or 35,786 GEO)</label>
+        <input id="distKm" type="number" value="550" min="100" max="400000" step="50" />
+      </div>
+      <div class="field">
+        <label for="freqGhz">Carrier Frequency (GHz, e.g., 2.2 S-band, 12 Ku, 28 Ka)</label>
+        <input id="freqGhz" type="number" value="12.0" min="0.1" max="100" step="0.5" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Free-Space Path Loss (FSPL)</div>
+      <div class="result-big" id="out-fspl">168.8 dB</div>
+      <div class="result-row">
+        <span>One-Way Propagation Delay</span>
+        <span id="out-oneway">1.83 ms</span>
+      </div>
+      <div class="result-row">
+        <span>Round-Trip RF Latency (2-Hop)</span>
+        <span id="out-rtt">7.34 ms</span>
+      </div>
+      <div class="result-row">
+        <span>RF Spectrum Band</span>
+        <span id="out-band">Ku-Band (12 to 18 GHz)</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const dEl = document.getElementById('distKm');
+    const fEl = document.getElementById('freqGhz');
+
+    function calcLink() {
+      const d = Math.max(1, parseFloat(dEl.value) || 550);
+      const f = Math.max(0.1, parseFloat(fEl.value) || 12);
+      const fspl = 20 * Math.log10(d) + 20 * Math.log10(f) + 92.45;
+      const oneWayMs = (d / 299792.458) * 1000;
+      const rttMs = oneWayMs * 4; // User -> Sat -> Gateway -> Sat -> User
+
+      let band = 'L / UHF Band';
+      if (f >= 26.5) band = 'Ka-Band (26.5 to 40 GHz)';
+      else if (f >= 18) band = 'K-Band (18 to 26.5 GHz)';
+      else if (f >= 12) band = 'Ku-Band (12 to 18 GHz)';
+      else if (f >= 8) band = 'X-Band (8 to 12 GHz)';
+      else if (f >= 4) band = 'C-Band (4 to 8 GHz)';
+      else if (f >= 2) band = 'S-Band (2 to 4 GHz)';
+
+      document.getElementById('out-fspl').textContent = fspl.toFixed(1) + ' dB';
+      document.getElementById('out-oneway').textContent = oneWayMs.toFixed(2) + ' ms';
+      document.getElementById('out-rtt').textContent = rttMs.toFixed(1) + ' ms';
+      document.getElementById('out-band').textContent = band;
+    }
+
+    [dEl, fEl].forEach((el) => el.addEventListener('input', calcLink));
+    calcLink();
+  </script>
+</BaseLayout>

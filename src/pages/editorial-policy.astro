@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="Editorial Policy" description="AerospaceQuant editorial verification standards and corrections policy.">
+  <div class="article-wrap">
+    <p class="eyebrow">Editorial Standards</p>
+    <h1>Editorial Policy &amp; Corrections</h1>
+    <div class="prose">
+      <p>
+        AerospaceQuant relies on verified public launch logs, NORAD orbital parameters, and audited SEC filings. All calculators apply standard open-literature physics equations (Tsiolkovsky, Kepler, ISA, and Friis FSPL).
+      </p>
+      <p>
+        Nothing published on AerospaceQuant constitutes investment advice, defense procurement guidance, or mission-critical flight-safety telemetry. Submit corrections to <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

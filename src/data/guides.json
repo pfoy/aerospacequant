@@ -1,0 +1,177 @@
+[
+  {
+    "slug": "tsiolkovsky-rocket-equation-and-delta-v-budgets-explained",
+    "title": "The Tsiolkovsky Rocket Equation & Delta-V Budgets Explained",
+    "category": "Propulsion",
+    "updatedAt": "2026-12-11",
+    "readTime": "6 min read",
+    "image": "/images/rocket-launch.jpg",
+    "imageAlt": "Orbital rocket standing ready for launch on pad",
+    "excerpt": "Why reaching Low Earth Orbit demands roughly 9.4 km/s of Delta-V and how specific impulse (Isp) and staging overcome exponential propellant penalties.",
+    "keyFacts": [
+      { "label": "Surface to LEO", "value": "~9,400 m/s Delta-V" },
+      { "label": "Kerolox Vacuum Isp", "value": "~348 seconds" },
+      { "label": "Hydrolox Vacuum Isp", "value": "~450 seconds" }
+    ],
+    "sections": [
+      {
+        "heading": "The Tyranny of the Rocket Equation",
+        "paragraphs": [
+          "Konstantin Tsiolkovsky's 1903 equation governs every orbital launch vehicle ever built: Delta-V equals specific impulse (Isp) multiplied by standard gravity (9.80665 m/s^2) multiplied by the natural logarithm of wet mass divided by dry mass. Because the relationship is logarithmic, adding payload mass forces an exponential increase in propellant.",
+          "Reaching a 400 km circular Low Earth Orbit requires 7.67 km/s of horizontal orbital velocity, plus another 1.5 to 1.8 km/s to overcome gravity losses and aerodynamic drag during ascent, totaling roughly 9.3 to 9.5 km/s of launch Delta-V."
+        ]
+      },
+      {
+        "heading": "Why Rockets Use Staging",
+        "paragraphs": [
+          "A single-stage-to-orbit chemical rocket must haul its massive empty first-stage tanks and sea-level engines all the way to orbit, leaving almost zero mass budget for payload. Dropping an empty booster mid-ascent resets the mass ratio for the upper stage, multiplying payload fraction dramatically."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "leo-meo-geo-and-sso-orbital-regimes-guide",
+    "title": "LEO, SSO, MEO, and GEO Orbits: Speed, Altitude, and Mission Trade-Offs",
+    "category": "Astrodynamics",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/space-station.jpg",
+    "imageAlt": "Orbital spacecraft operating above Earth's curved horizon",
+    "excerpt": "How orbital altitude dictates spacecraft velocity, revisit rates, radiation exposure, and why spy satellites favor Sun-Synchronous Orbits.",
+    "keyFacts": [
+      { "label": "LEO Altitude", "value": "160 to 2,000 km" },
+      { "label": "MEO (GPS)", "value": "~20,200 km" },
+      { "label": "GEO Altitude", "value": "35,786 km" }
+    ],
+    "sections": [
+      {
+        "heading": "Low Earth Orbit & Sun-Synchronous Orbits",
+        "paragraphs": [
+          "Low Earth Orbit (160 to 2,000 km) hosts the ISS, Tiangong, Starlink, and Earth-imaging fleets. Objects here circle Earth every 90 to 110 minutes at roughly 7.5 to 7.8 km/s. A special high-inclination LEO (~97 to 98 degrees) called a Sun-Synchronous Orbit (SSO) precesses at exactly 1 degree per day so satellites cross every target at the exact same local solar lighting angle."
+        ]
+      },
+      {
+        "heading": "MEO and Geostationary Orbits",
+        "paragraphs": [
+          "Medium Earth Orbit (MEO, ~20,200 km) houses navigation constellations like GPS and Galileo, balancing wide global footprint against manageable signal power. At exactly 35,786 km above the equator, Geostationary Orbit (GEO) matches Earth's 23h 56m sidereal rotation so a satellite hovers fixed over one longitude."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mach-number-and-international-standard-atmosphere-guide",
+    "title": "Mach Number & ISA Altitude: Subsonic, Supersonic, and Hypersonic Flight Regimes",
+    "category": "Aerodynamics",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/stealth-fighter.jpg",
+    "imageAlt": "Supersonic tactical military aircraft flying at cruise altitude",
+    "excerpt": "Why the speed of sound depends strictly on air temperature rather than pressure, and what changes physically above Mach 5.",
+    "keyFacts": [
+      { "label": "Sea-Level Mach 1", "value": "661.5 kt (761 mph)" },
+      { "label": "FL400 Mach 1", "value": "573.6 kt (660 mph)" },
+      { "label": "Hypersonic Line", "value": "Mach 5.0+" }
+    ],
+    "sections": [
+      {
+        "heading": "Temperature Controls the Speed of Sound",
+        "paragraphs": [
+          "In an ideal gas like dry air, the local speed of sound scales purely with the square root of absolute Kelvin temperature. At standard sea level (15 C / 288.15 K), Mach 1 equals 661.5 knots (761 mph). Climbing to 36,089 feet cools the atmosphere to -56.5 C (216.65 K), lowering Mach 1 to 573.6 knots (660 mph)."
+        ]
+      },
+      {
+        "heading": "Why Hypersonic Flight Breaks Conventional Materials",
+        "paragraphs": [
+          "Above Mach 5 (hypersonic regime), aerodynamic shock waves compress air so violently against leading edges that oxygen and nitrogen molecules dissociate into reactive plasma, pushing stagnation temperatures beyond 1,500 C and demanding ceramic thermal protection and specialized scramjet propulsion."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "orbital-launch-economics-rideshare-vs-dedicated-cost-per-kg",
+    "title": "Orbital Launch Economics: Dedicated Boosters vs. Rideshare Cost per Kilogram",
+    "category": "Space Economics",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/satellite-orbit.jpg",
+    "imageAlt": "Communications spacecraft undergoing orbital deployment",
+    "excerpt": "How reusable first stages collapsed LEO launch costs from $20,000/kg to under $3,500/kg dedicated and $6,500/kg on Transporter rideshares.",
+    "keyFacts": [
+      { "label": "Falcon 9 Rideshare", "value": "~$6,500 / kg SSO" },
+      { "label": "Falcon 9 Dedicated", "value": "~$3,985 / kg (full)" },
+      { "label": "Electron Dedicated", "value": "~$28,000 / kg" }
+    ],
+    "sections": [
+      {
+        "heading": "The Reusability Cost Curve",
+        "paragraphs": [
+          "For five decades, expendable launch vehicles discarded precision turbopumps, avionics, and aluminum-lithium tanks into the ocean on every flight, holding access to orbit between $15,000 and $50,000 per kilogram. Propulsive booster landing and rapid fairing recovery drove Falcon 9 marginal flight costs dramatically lower, unlocking megaconstellations."
+        ]
+      },
+      {
+        "heading": "Why Satellite Operators Still Buy Dedicated Small Launch",
+        "paragraphs": [
+          "Rideshare slots minimize launch capex but lock customers onto the primary passenger's orbit and schedule. Defense agencies and imaging constellations requiring bespoke inclinations or responsive 48-hour launch timelines still pay a premium for dedicated small rockets like Electron."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "satellite-rf-link-budgets-and-free-space-path-loss-guide",
+    "title": "Satellite RF Link Budgets: Free-Space Path Loss & Spectrum Bands (S, X, Ku, Ka)",
+    "category": "SatCom RF",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/naval-carrier.jpg",
+    "imageAlt": "Naval carrier fleet operating satellite communication arrays at sea",
+    "excerpt": "Understanding decibel scaling in satellite communications, rain fade at Ka-band, and why orbital altitude dominates antenna design.",
+    "keyFacts": [
+      { "label": "S-Band", "value": "2 to 4 GHz (Telemetry)" },
+      { "label": "Ku-Band", "value": "12 to 18 GHz (Broadband)" },
+      { "label": "Ka-Band", "value": "26.5 to 40 GHz (High-Cap)" }
+    ],
+    "sections": [
+      {
+        "heading": "Frequency vs. Bandwidth and Rain Fade",
+        "paragraphs": [
+          "Lower RF frequencies (UHF, L-band, S-band) penetrate heavy tropical rain clouds with minimal attenuation and require tiny omnidirectional antennas, but carry limited bandwidth. Higher frequencies (Ku-band and Ka-band) unlock multi-gigabit broadband throughput at the expense of higher Free-Space Path Loss and greater sensitivity to storm rain fade."
+        ]
+      },
+      {
+        "heading": "The 6 dB Doubling Rule",
+        "paragraphs": [
+          "In Free-Space Path Loss, every doubling of slant range or carrier frequency adds exactly 6.02 dB of signal loss (a 4x reduction in received power density). Moving from 35,786 km GEO down to 550 km LEO cuts slant distance by 65x, recovering over 36 dB of link margin."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-to-analyze-defense-prime-sec-10k-filings",
+    "title": "How to Read Defense Prime SEC 10-K Filings: Backlog, Book-to-Bill & Aftermarket Margins",
+    "category": "Defense Finance",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/jet-engine.jpg",
+    "imageAlt": "Commercial and defense aerospace turbine engines on an airframe",
+    "excerpt": "Why cost-plus vs. fixed-price contracts, funded backlog, and spare-parts aftermarkets separate 20% margin winners from 2% margin assemblers.",
+    "keyFacts": [
+      { "label": "Tracked Sector Rev", "value": "$444.2B (12 Primes)" },
+      { "label": "Aftermarket Leader", "value": "GE 19.0% / TDG 20.0%" },
+      { "label": "Software Leader", "value": "PLTR 36.4% Margin" }
+    ],
+    "sections": [
+      {
+        "heading": "Fixed-Price vs. Cost-Plus Contract Risk",
+        "paragraphs": [
+          "In defense prime SEC Form 10-K filings, contract mix is the biggest predictor of earnings surprises. Under cost-plus contracts, the Pentagon reimburses allowable development expenses plus a negotiated fee, capping downside risk on bleeding-edge prototypes. Under firm-fixed-price (FFP) development contracts, inflation or engineering overruns hit the contractor's income statement dollar-for-dollar as forward-loss charges."
+        ]
+      },
+      {
+        "heading": "Why Propulsion & Defense Software Out-Earn Airframes",
+        "paragraphs": [
+          "Once a jet engine or proprietary valve is certified onto a military or commercial fleet, the original manufacturer collects high-margin aftermarket spares and overhaul revenue for 30+ years. Similarly, defense AI software platforms scale across military commands with minimal incremental hardware cost, driving net margins above 35%."
+        ]
+      }
+    ]
+  }
+]
