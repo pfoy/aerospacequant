@@ -1,22 +1,45 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+
+const G0 = PHYSICAL_FACTS.STANDARD_GRAVITY_MS2.value;
+
+const propellantTable = [
+  { family: 'Solid Composite (HTPB / PBAN)', examples: 'GEM 63XL, P120C, SLS SRB', ispSl: '240 - 265 s', ispVac: '269 - 296 s', density: 'Very High', tradeoff: 'High liftoff thrust, simple storage, cannot throttle or shut down' },
+  { family: 'Hypergolic Storable (UDMH / N2O4)', examples: 'SuperDraco, AVUM+, orbital thrusters', ispSl: '260 - 285 s', ispVac: '300 - 335 s', density: 'High', tradeoff: 'Instant ignition and multi-year storability; toxic propellants' },
+  { family: 'Kerolox (RP-1 / LOX)', examples: 'Merlin 1D, Rutherford, RD-180, YF-100', ispSl: '282 - 311 s', ispVac: '311 - 359 s', density: 'High', tradeoff: 'Compact tanks, high TWR, room-temp fuel; coking on reuse' },
+  { family: 'Methalox (CH4 / LOX)', examples: 'Raptor, BE-4, Archimedes', ispSl: '310 - 330 s', ispVac: '340 - 380 s', density: 'Medium', tradeoff: 'Clean combustion for reuse, common cryogenic temperatures, Mars ISRU' },
+  { family: 'Hydrolox (LH2 / LOX)', examples: 'RS-25, RL10, Vinci, BE-3U, LE-9', ispSl: '360 - 390 s', ispVac: '425 - 465 s', density: 'Very Low', tradeoff: 'Peak chemical Isp for upper stages/GTO; huge insulated tanks' },
+  { family: 'Electric Hall-Effect (Xe / Kr / Ar)', examples: 'Starlink thrusters, Dawn, Psyche', ispSl: 'N/A (Vac)', ispVac: '1,500 - 3,200 s', density: 'High (Gas)', tradeoff: 'Extreme propellant efficiency; millinewton thrust requires months' },
+];
 ---
 
 <BaseLayout
   title="Tsiolkovsky Rocket Equation & Delta-V Calculator"
-  description="Compute rocket stage Delta-V (m/s and km/s), effective exhaust velocity, propellant mass fraction, and orbital mission capability using the Tsiolkovsky equation."
+  description="Compute exact rocket stage Delta-V (m/s and km/s), effective exhaust velocity, mass ratio, and propellant mass fraction using the NIST standard gravity Tsiolkovsky rocket equation."
 >
   <div class="page-header">
-    <p class="eyebrow">Propulsion Calculator</p>
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Propulsion</p>
     <h1>Tsiolkovsky Rocket Equation &amp; Delta-V</h1>
     <p class="lead">
-      Evaluates <code>&Delta;v = I<sub>sp</sub> &times; g<sub>0</sub> &times; ln(m<sub>0</sub> / m<sub>f</sub>)</code> where <code>g<sub>0</sub> = 9.80665 m/s<sup>2</sup></code>. Benchmark kerolox, methalox, hydrolox, or ion thrusters instantly.
+      Evaluates <code>&Delta;v = I<sub>sp</sub> &times; g<sub>0</sub> &times; ln(m<sub>0</sub> / m<sub>f</sub>)</code> using the exact NIST CODATA standard gravity constant <code>g<sub>0</sub> = {G0} m/s<sup>2</sup></code>. Benchmark kerolox, methalox, hydrolox, solid, and electric propulsion stages instantly.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:28px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Stage &amp; Engine Parameters</h3>
+      <div class="field">
+        <label for="preset">Flight Stage Preset</label>
+        <select id="preset">
+          <option value="custom">Custom Propulsion Stage</option>
+          <option value="348,120,18" selected>Falcon 9 Upper Stage + 14t Payload (Merlin 1D Vac, 348s)</option>
+          <option value="454,60,12">Centaur V Hydrolox Upper Stage (2x RL10, 454s)</option>
+          <option value="380,1300,200">Starship Orbital Upper Stage + 100t Payload (Raptor Vac, 380s)</option>
+          <option value="311,430,145">Kerolox First Stage Booster (Merlin 1D Avg, 311s)</option>
+          <option value="2200,1.2,0.9">Electric Hall-Effect Orbit-Raising Tug (2,200s)</option>
+        </select>
+      </div>
       <div class="field">
         <label for="isp">Engine Specific Impulse I<sub>sp</sub> (seconds)</label>
         <input id="isp" type="number" value="348" min="50" max="5000" step="1" />
@@ -47,13 +70,99 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span id="out-mr">6.67x (85.0% prop)</span>
       </div>
       <div class="result-row">
+        <span>Propellant Consumed (m<sub>p</sub>)</span>
+        <span id="out-mp">102.0 metric tons</span>
+      </div>
+      <div class="result-row">
         <span>Mission Reach Tier</span>
-        <span id="out-reach">Upper Stage / GTO Transfer Capable</span>
+        <span id="out-reach">Upper Stage / GTO / TLI Capable</span>
       </div>
     </div>
   </div>
 
-  <script is:inline>
+  <div class="section-head">
+    <h2>Propulsion Families &amp; Specific Impulse (I<sub>sp</sub>) Comparison</h2>
+    <a href="/vehicles/" class="section-link">Compare 14 Orbital Rockets &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Propellant Class</th>
+          <th>Representative Engines</th>
+          <th class="num">Sea-Level I<sub>sp</sub></th>
+          <th class="num">Vacuum I<sub>sp</sub></th>
+          <th>Density</th>
+          <th>Core Engineering Trade-Off</th>
+        </tr>
+      </thead>
+      <tbody>
+        {propellantTable.map((p) => (
+          <tr>
+            <td style="font-weight:700;">{p.family}</td>
+            <td style="font-size:13.5px;">{p.examples}</td>
+            <td class="num">{p.ispSl}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">{p.ispVac}</td>
+            <td><span class="badge badge-indigo">{p.density}</span></td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{p.tradeoff}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Worked Delta-V Math &amp; The Surface-to-LEO Budget</h2>
+      <p>
+        Derived from conservation of momentum in vacuum without external forces, Konstantin Tsiolkovsky's rocket equation links propulsion efficiency (<code>v<sub>e</sub> = I<sub>sp</sub> &times; g<sub>0</sub></code>) to structural mass efficiency (<code>m<sub>0</sub> / m<sub>f</sub></code>):
+      </p>
+      <p>
+        <code>&Delta;v = I<sub>sp</sub> &times; 9.80665 &times; ln(m<sub>0</sub> / m<sub>f</sub>)</code>
+      </p>
+      <p>
+        <strong>Worked Example (Kerolox Upper Stage vs. Hydrolox Upper Stage):</strong> Consider an upper stage carrying a 14-ton payload with 4 tons of dry tankage and engine mass (<code>m<sub>f</sub> = 18 t</code>) and 102 tons of propellant (<code>m<sub>0</sub> = 120 t</code>), giving a mass ratio of <code>120 / 18 = 6.667</code> and <code>ln(6.667) = 1.8971</code>.
+      </p>
+      <ul>
+        <li>With a <strong>348 s Kerolox engine</strong> (Merlin 1D Vacuum), exhaust velocity is <code>348 &times; 9.80665 = 3,412.7 m/s</code>, generating <code>3,412.7 &times; 1.8971 = 6,474 m/s</code> of Delta-V.</li>
+        <li>Replacing that engine with a <strong>454 s Hydrolox engine</strong> (RL10C class) at the same mass ratio raises exhaust velocity to <code>4,452.2 m/s</code> and boosts Delta-V to <strong>8,446 m/s</strong>, though liquid hydrogen's low density (71 kg/m<sup>3</sup> vs. 810 kg/m<sup>3</sup> for RP-1) requires larger, heavier insulated tanks.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <strong>Why Surface-to-LEO Needs ~9,400 m/s:</strong> Circular orbital speed at 400 km is 7,670 m/s. Adding ~1,200 to 1,500 m/s of gravity drag during vertical climb, ~100 to 200 m/s of aerodynamic drag through Max-Q, and ~100 m/s of steering/back-pressure losses brings total required launch Delta-V to roughly <strong>9,300 to 9,500 m/s</strong> (reduced by up to 465 m/s when launching eastward from the equator).
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Why Multi-Stage Rockets Beat Single-Stage-to-Orbit</h2>
+      <p>
+        Because the natural logarithm grows slowly, solving the rocket equation in reverse for required mass ratio yields an exponential penalty: <code>m<sub>0</sub> / m<sub>f</sub> = exp(&Delta;v / v<sub>e</sub>)</code>.
+      </p>
+      <p>
+        Attempting a Single-Stage-to-Orbit (SSTO) launch to 9,400 m/s using a 350 s methalox engine (<code>v<sub>e</sub> = 3,432 m/s</code>) demands a mass ratio of <code>exp(9400 / 3432) = 15.47</code>, meaning <strong>93.5% of the entire vehicle must be propellant</strong>. Only 6.5% remains for engines, propellant tanks, thermal protection, avionics, and payload combined, leaving near-zero payload margin.
+      </p>
+      <p>
+        Splitting the mission into two stages (for example, 3,200 m/s on Stage 1 and 6,200 m/s on Stage 2) discards empty first-stage tanks and sea-level engines roughly 2.5 minutes after liftoff. Each stage operates at an achievable 6x to 8x mass ratio, allowing real-world orbital rockets such as <a href="/vehicles/falcon-9/">Falcon 9</a> and <a href="/vehicles/new-glenn/">New Glenn</a> to deliver 3% to 4% of liftoff wet mass into LEO while even reserving propellant for booster recovery.
+      </p>
+      <p style="margin-bottom:0;">
+        <strong>Booster Reuse Penalty:</strong> Reserving propellant for a Return-to-Launch-Site (RTLS) or droneship landing burn lowers Stage 1's effective burnout mass ratio, reducing reusable LEO payload capacity by roughly 20% to 35% compared to an expendable flight of the same rocket.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Standard Gravity Constant:</strong> <a href={PHYSICAL_FACTS.STANDARD_GRAVITY_MS2.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.STANDARD_GRAVITY_MS2.sourceName}</a> (exact <code>g<sub>0</sub> = {G0} m/s<sup>2</sup></code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Propulsion &amp; Mission Calculators:</strong> Check liftoff acceleration with the <a href="/calculators/thrust-to-weight/">Rocket TWR Calculator</a>, plan orbit-raising burns with the <a href="/calculators/hohmann-transfer/">Hohmann Transfer Calculator</a>, or read our <a href="/guides/tsiolkovsky-rocket-equation-and-delta-v-budgets-explained/">Delta-V Budgets Guide</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ G0 }}>
+    const presetEl = document.getElementById('preset');
     const ispEl = document.getElementById('isp');
     const m0El = document.getElementById('m0');
     const mfEl = document.getElementById('mf');
@@ -62,11 +171,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const isp = Math.max(1, parseFloat(ispEl.value) || 348);
       const m0 = Math.max(0.1, parseFloat(m0El.value) || 120);
       const mf = Math.max(0.01, Math.min(m0, parseFloat(mfEl.value) || 18));
-      const g0 = 9.80665;
-      const ve = isp * g0;
+      const ve = isp * G0;
       const mr = m0 / mf;
       const dv = ve * Math.log(mr);
-      const propFrac = ((m0 - mf) / m0) * 100;
+      const propMass = m0 - mf;
+      const propFrac = (propMass / m0) * 100;
 
       let reach = 'Suborbital / Attitude Maneuver';
       if (dv >= 9400) reach = 'Direct Surface-to-LEO Capable';
@@ -77,10 +186,26 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-dvkm').textContent = (dv / 1000).toFixed(2) + ' km/s';
       document.getElementById('out-ve').textContent = Math.round(ve).toLocaleString() + ' m/s';
       document.getElementById('out-mr').textContent = `${mr.toFixed(2)}x (${propFrac.toFixed(1)}% prop)`;
+      document.getElementById('out-mp').textContent = `${propMass.toFixed(1)} metric tons`;
       document.getElementById('out-reach').textContent = reach;
     }
 
-    [ispEl, m0El, mfEl].forEach((el) => el.addEventListener('input', calcDv));
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value !== 'custom') {
+        const [isp, m0, mf] = presetEl.value.split(',');
+        ispEl.value = isp;
+        m0El.value = m0;
+        mfEl.value = mf;
+        calcDv();
+      }
+    });
+
+    [ispEl, m0El, mfEl].forEach((el) =>
+      el.addEventListener('input', () => {
+        presetEl.value = 'custom';
+        calcDv();
+      })
+    );
     calcDv();
   </script>
 </BaseLayout>

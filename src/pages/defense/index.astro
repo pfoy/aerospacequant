@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import primesData from '../../data/defense_primes.json';
+import { SEC_PRIMES_SUMMARY } from '../../data/facts';
 
 const datasetSchema = {
   '@context': 'https://schema.org',
@@ -38,13 +39,13 @@ const datasetSchema = {
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Top Profit Generator</div>
-      <div class="kpi-value">GE $8.70B</div>
-      <div class="kpi-sub">GE Aerospace (19.0% margin)</div>
+      <div class="kpi-value">{SEC_PRIMES_SUMMARY.topProfitCompany.ticker} ${SEC_PRIMES_SUMMARY.topProfitCompany.netIncomeB.toFixed(2)}B</div>
+      <div class="kpi-sub">{SEC_PRIMES_SUMMARY.topProfitCompany.name} ({SEC_PRIMES_SUMMARY.topProfitCompany.netMarginPct.toFixed(1)}% margin)</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Highest Net Margin</div>
-      <div class="kpi-value" style="color:var(--indigo);">PLTR 36.4%</div>
-      <div class="kpi-sub">Palantir ($1.63B NI / $4.48B)</div>
+      <div class="kpi-value" style="color:var(--indigo);">{SEC_PRIMES_SUMMARY.topMarginCompany.ticker} {SEC_PRIMES_SUMMARY.topMarginCompany.netMarginPct.toFixed(1)}%</div>
+      <div class="kpi-sub">{SEC_PRIMES_SUMMARY.topMarginCompany.name} (${SEC_PRIMES_SUMMARY.topMarginCompany.netIncomeB.toFixed(2)}B / ${SEC_PRIMES_SUMMARY.topMarginCompany.revenueB.toFixed(2)}B)</div>
     </div>
   </div>
 

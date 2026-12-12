@@ -1,29 +1,54 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+
+const C_KMS = PHYSICAL_FACTS.SPEED_OF_LIGHT_KMS.value;
+const FSPL_K = PHYSICAL_FACTS.FSPL_CONSTANT_KM_GHZ.value;
+
+const bandReference = [
+  { band: 'L-Band', range: '1.0 - 2.0 GHz', rainFade: 'Negligible', fsplLeo: '151.1 dB', fsplGeo: '187.4 dB', uses: 'GPS/GNSS navigation, Iridium mobile voice, aircraft satcom' },
+  { band: 'S-Band', range: '2.0 - 4.0 GHz', rainFade: 'Very Low', fsplLeo: '154.1 dB', fsplGeo: '190.4 dB', uses: 'NASA Space Network TT&C, weather radar, direct-to-device' },
+  { band: 'C-Band', range: '4.0 - 8.0 GHz', rainFade: 'Low', fsplLeo: '162.8 dB', fsplGeo: '199.1 dB', uses: 'Tropical GEO broadcast video, maritime trunks, resilient links' },
+  { band: 'X-Band', range: '8.0 - 12.0 GHz', rainFade: 'Low-Moderate', fsplLeo: '167.3 dB', fsplGeo: '203.5 dB', uses: 'Military WGS satcom, SAR Earth imaging, deep-space downlinks' },
+  { band: 'Ku-Band', range: '12.0 - 18.0 GHz', rainFade: 'Moderate', fsplLeo: '168.8 dB', fsplGeo: '205.1 dB', uses: 'Starlink user links, commercial aviation Wi-Fi, DTH television' },
+  { band: 'Ka-Band', range: '26.5 - 40.0 GHz', rainFade: 'High', fsplLeo: '176.2 dB', fsplGeo: '212.5 dB', uses: 'High-throughput LEO/GEO gateways, Project Kuiper, Viasat' },
+];
 ---
 
 <BaseLayout
   title="Satellite Free-Space Path Loss (FSPL) & RF Latency Calculator"
-  description="Calculate satellite RF Free-Space Path Loss in dB and speed-of-light one-way and round-trip latency across LEO, MEO, and GEO bands."
+  description="Calculate ITU-R P.525-4 satellite RF Free-Space Path Loss in dB, wavelength, and speed-of-light one-way and round-trip latency across L, S, C, X, Ku, and Ka bands."
 >
   <div class="page-header">
-    <p class="eyebrow">SatCom RF Engineering Calculator</p>
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / SatCom RF Engineering</p>
     <h1>Satellite Link Path Loss &amp; Latency Calculator</h1>
     <p class="lead">
-      Computes exact RF Free-Space Path Loss (<code>FSPL = 20 log<sub>10</sub>(d) + 20 log<sub>10</sub>(f) + 92.45</code>) alongside speed-of-light propagation delay.
+      Compute exact RF Free-Space Path Loss per ITU-R Recommendation P.525-4 (<code>FSPL = 20 log<sub>10</sub>(d) + 20 log<sub>10</sub>(f) + 92.45</code>) alongside vacuum speed-of-light propagation delay across LEO, MEO, and GEO satellite links.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:28px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">RF Link Geometry</h3>
       <div class="field">
-        <label for="distKm">Slant Range Distance (km, e.g., 550 LEO or 35,786 GEO)</label>
+        <label for="preset">Satellite Architecture Preset</label>
+        <select id="preset">
+          <option value="custom">Custom Slant Range &amp; Frequency</option>
+          <option value="550,12.0" selected>Starlink LEO User Downlink (550 km, 12 GHz Ku-Band)</option>
+          <option value="550,28.0">LEO Gateway Feeder Link (550 km, 28 GHz Ka-Band)</option>
+          <option value="20200,1.575">GPS L1 Navigation Signal (20,200 km MEO, 1.575 GHz L-Band)</option>
+          <option value="35786,12.0">GEO Direct-to-Home Broadcast (35,786 km, 12 GHz Ku-Band)</option>
+          <option value="35786,28.0">GEO High-Throughput SatCom (35,786 km, 28 GHz Ka-Band)</option>
+          <option value="384400,8.4">Lunar Deep-Space X-Band Downlink (384,400 km, 8.4 GHz)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="distKm">Slant Range Distance d (km)</label>
         <input id="distKm" type="number" value="550" min="100" max="400000" step="50" />
       </div>
       <div class="field">
-        <label for="freqGhz">Carrier Frequency (GHz, e.g., 2.2 S-band, 12 Ku, 28 Ka)</label>
-        <input id="freqGhz" type="number" value="12.0" min="0.1" max="100" step="0.5" />
+        <label for="freqGhz">Carrier Frequency f (GHz)</label>
+        <input id="freqGhz" type="number" value="12.0" min="0.1" max="100" step="0.1" />
       </div>
     </div>
 
@@ -31,46 +56,150 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="kpi-label">Free-Space Path Loss (FSPL)</div>
       <div class="result-big" id="out-fspl">168.8 dB</div>
       <div class="result-row">
-        <span>One-Way Propagation Delay</span>
+        <span>One-Way RF Propagation Delay</span>
         <span id="out-oneway">1.83 ms</span>
       </div>
       <div class="result-row">
-        <span>Round-Trip RF Latency (2-Hop)</span>
+        <span>Round-Trip Bent-Pipe Delay (4 Legs)</span>
         <span id="out-rtt">7.34 ms</span>
       </div>
       <div class="result-row">
-        <span>RF Spectrum Band</span>
+        <span>Carrier Wavelength (&lambda;)</span>
+        <span id="out-wave">25.0 mm</span>
+      </div>
+      <div class="result-row">
+        <span>IEEE Std 521 RF Band</span>
         <span id="out-band">Ku-Band (12 to 18 GHz)</span>
       </div>
     </div>
   </div>
 
-  <script is:inline>
+  <div class="section-head">
+    <h2>IEEE Std 521 Satellite Frequency Bands: LEO (550 km) vs. GEO (35,786 km)</h2>
+    <a href="/guides/satellite-rf-link-budgets-and-free-space-path-loss-guide/" class="section-link">Full SatCom Link Guide &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Band</th>
+          <th>Frequency Range</th>
+          <th>Rain Fade</th>
+          <th class="num">550 km LEO FSPL</th>
+          <th class="num">35,786 km GEO FSPL</th>
+          <th>Primary Aerospace &amp; Defense Uses</th>
+        </tr>
+      </thead>
+      <tbody>
+        {bandReference.map((b) => (
+          <tr>
+            <td style="font-weight:700;">{b.band}</td>
+            <td class="mono" style="font-size:13px;">{b.range}</td>
+            <td><span class="badge badge-indigo">{b.rainFade}</span></td>
+            <td class="num" style="color:var(--teal);font-weight:700;">{b.fsplLeo}</td>
+            <td class="num">{b.fsplGeo}</td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{b.uses}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Friis Equation Derivation &amp; Worked Comparison</h2>
+      <p>
+        Free-Space Path Loss measures the geometric spreading attenuation of an electromagnetic wave between two isotropic antennas in vacuum. Starting from the Friis transmission formula, <code>FSPL = (4&pi;d / &lambda;)<sup>2</sup> = (4&pi;df / c)<sup>2</sup></code>. Converting to decibels with distance <code>d</code> in kilometers, frequency <code>f</code> in gigahertz, and exact SI speed of light <code>c = {C_KMS} km/s</code> produces the ITU-R P.525-4 equation:
+      </p>
+      <p>
+        <code>FSPL (dB) = 20 log<sub>10</sub>(d<sub>km</sub>) + 20 log<sub>10</sub>(f<sub>GHz</sub>) + 92.4478</code>
+      </p>
+      <p>
+        <strong>Worked Example (550 km LEO vs. 35,786 km GEO at 12.0 GHz Ku-Band):</strong>
+      </p>
+      <ul>
+        <li><strong>LEO Nadir Link (550 km):</strong> <code>20 log<sub>10</sub>(550) = 54.81 dB</code>, plus <code>20 log<sub>10</sub>(12) = 21.58 dB</code>, plus <code>92.45 dB</code> equals <strong>168.84 dB</strong>. One-way propagation delay is <code>550 / 299,792.458 = 1.83 ms</code>, yielding a 4-leg bent-pipe round-trip propagation floor of <strong>7.34 ms</strong> (before modem framing and routing).</li>
+        <li><strong>GEO Nadir Link (35,786 km):</strong> <code>20 log<sub>10</sub>(35786) = 91.07 dB</code>, plus <code>21.58 dB</code>, plus <code>92.45 dB</code> equals <strong>205.10 dB</strong>. One-way delay is <code>119.37 ms</code>, pushing 4-leg round-trip propagation alone to <strong>477.5 ms</strong>.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        Moving from GEO to a 550 km LEO shell cuts slant range by a factor of 65.1x, recovering <strong>36.26 dB</strong> of link budget margin (over 4,200x higher received power density for identical transmitter EIRP). That physical gain allows compact, electronically steered phased-array user terminals instead of meter-scale parabolic dishes.
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Slant Range, Rain Fade &amp; Complete Link Budgets</h2>
+      <p>
+        Free-Space Path Loss is the dominant loss term in any satellite link budget, but operational RF engineers account for four additional real-world factors when closing a link:
+      </p>
+      <ul>
+        <li><strong>Elevation Angle Slant Range:</strong> A satellite at 550 km altitude directly overhead (90 deg elevation) has a 550 km slant range, but at a 25 deg minimum user elevation angle, the slant range stretches to roughly 1,120 km, adding <strong>+6.2 dB</strong> of additional path loss.</li>
+        <li><strong>Atmospheric Gases &amp; Rain Attenuation:</strong> Below 6 GHz (L, S, C bands), tropical rainfall introduces negligible attenuation. At 28 GHz Ka-band, heavy convective rain cells can impose 10 to 20 dB of sudden fade, requiring Adaptive Coding and Modulation (ACM) or site-diversity gateways.</li>
+        <li><strong>Antenna Gain Scaling:</strong> Higher frequency increases FSPL by <code>20 log<sub>10</sub>(f)</code>, but a fixed-diameter parabolic dish or phased array also gains <code>20 log<sub>10</sub>(f)</code> in directional gain at each end, creating a net link advantage for directional high-frequency beams in clear-sky conditions.</li>
+        <li><strong>Total Link Budget Equation:</strong> Received carrier power is <code>P<sub>rx</sub> = EIRP + G<sub>rx</sub> - FSPL - L<sub>atm</sub> - L<sub>misc</sub></code>, which is divided by thermal noise density <code>kTB</code> to determine carrier-to-noise ratio (<code>C/N<sub>0</sub></code>) and achievable spectral efficiency (bits/s/Hz).</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Free-Space Attenuation Standard:</strong> <a href={PHYSICAL_FACTS.FSPL_CONSTANT_KM_GHZ.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.FSPL_CONSTANT_KM_GHZ.sourceName}</a> (<code>92.4478 dB</code> constant for km and GHz).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Speed of Light Constant:</strong> <a href={PHYSICAL_FACTS.SPEED_OF_LIGHT_KMS.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.SPEED_OF_LIGHT_KMS.sourceName}</a> (exact <code>{C_KMS} km/s</code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Calculators &amp; Trackers:</strong> Check real-time ISS and Tiangong altitudes on our <a href="/satellites/">NORAD Space Stations Tracker</a>, or compute terrestrial sensor range with the <a href="/calculators/radar-horizon/">Radar Horizon Distance Calculator</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ C_KMS, FSPL_K }}>
+    const presetEl = document.getElementById('preset');
     const dEl = document.getElementById('distKm');
     const fEl = document.getElementById('freqGhz');
 
     function calcLink() {
       const d = Math.max(1, parseFloat(dEl.value) || 550);
       const f = Math.max(0.1, parseFloat(fEl.value) || 12);
-      const fspl = 20 * Math.log10(d) + 20 * Math.log10(f) + 92.45;
-      const oneWayMs = (d / 299792.458) * 1000;
-      const rttMs = oneWayMs * 4; // User -> Sat -> Gateway -> Sat -> User
+      const fspl = 20 * Math.log10(d) + 20 * Math.log10(f) + FSPL_K;
+      const oneWayMs = (d / C_KMS) * 1000;
+      const rttMs = oneWayMs * 4;
+      const waveMm = (C_KMS / (f * 1e6)) * 1000;
 
-      let band = 'L / UHF Band';
-      if (f >= 26.5) band = 'Ka-Band (26.5 to 40 GHz)';
+      let band = 'UHF / VHF Band (< 1 GHz)';
+      if (f >= 40) band = 'V / W Millimeter-Wave (>= 40 GHz)';
+      else if (f >= 26.5) band = 'Ka-Band (26.5 to 40 GHz)';
       else if (f >= 18) band = 'K-Band (18 to 26.5 GHz)';
       else if (f >= 12) band = 'Ku-Band (12 to 18 GHz)';
       else if (f >= 8) band = 'X-Band (8 to 12 GHz)';
       else if (f >= 4) band = 'C-Band (4 to 8 GHz)';
       else if (f >= 2) band = 'S-Band (2 to 4 GHz)';
+      else if (f >= 1) band = 'L-Band (1 to 2 GHz)';
 
       document.getElementById('out-fspl').textContent = fspl.toFixed(1) + ' dB';
       document.getElementById('out-oneway').textContent = oneWayMs.toFixed(2) + ' ms';
       document.getElementById('out-rtt').textContent = rttMs.toFixed(1) + ' ms';
+      document.getElementById('out-wave').textContent = waveMm >= 100 ? `${(waveMm / 10).toFixed(1)} cm` : `${waveMm.toFixed(1)} mm`;
       document.getElementById('out-band').textContent = band;
     }
 
-    [dEl, fEl].forEach((el) => el.addEventListener('input', calcLink));
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value !== 'custom') {
+        const [d, f] = presetEl.value.split(',');
+        dEl.value = d;
+        fEl.value = f;
+        calcLink();
+      }
+    });
+
+    [dEl, fEl].forEach((el) =>
+      el.addEventListener('input', () => {
+        presetEl.value = 'custom';
+        calcLink();
+      })
+    );
     calcLink();
   </script>
 </BaseLayout>

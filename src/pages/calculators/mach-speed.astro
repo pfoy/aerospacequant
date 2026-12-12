@@ -1,28 +1,58 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+
+const T0 = PHYSICAL_FACTS.ISA_SEA_LEVEL_TEMP_K.value;
+const LAPSE = PHYSICAL_FACTS.ISA_TROPOSPHERE_LAPSE_KM.value;
+const TTROP = PHYSICAL_FACTS.ISA_TROPOPAUSE_TEMP_K.value;
+const R_AIR = PHYSICAL_FACTS.DRY_AIR_GAS_CONSTANT.value;
+const GAMMA = PHYSICAL_FACTS.DRY_AIR_GAMMA.value;
+
+const isaReferenceRows = [
+  { label: 'Sea Level (0 ft)', altM: 0, tempC: 15.0, tempK: 288.15, aMs: 340.3, aKt: 661.5, m082Kt: 542, m20Kt: 1323 },
+  { label: 'FL100 (10,000 ft)', altM: 3048, tempC: -4.8, tempK: 268.34, aMs: 328.4, aKt: 638.3, m082Kt: 523, m20Kt: 1277 },
+  { label: 'FL200 (20,000 ft)', altM: 6096, tempC: -24.6, tempK: 248.53, aMs: 316.0, aKt: 614.3, m082Kt: 504, m20Kt: 1229 },
+  { label: 'FL300 (30,000 ft)', altM: 9144, tempC: -44.4, tempK: 228.71, aMs: 303.2, aKt: 589.3, m082Kt: 483, m20Kt: 1179 },
+  { label: 'Tropopause (36,089 ft)', altM: 11000, tempC: -56.5, tempK: 216.65, aMs: 295.1, aKt: 573.6, m082Kt: 470, m20Kt: 1147 },
+  { label: 'FL400 (40,000 ft)', altM: 12192, tempC: -56.5, tempK: 216.65, aMs: 295.1, aKt: 573.6, m082Kt: 470, m20Kt: 1147 },
+  { label: 'FL600 (60,000 ft)', altM: 18288, tempC: -56.5, tempK: 216.65, aMs: 295.1, aKt: 573.6, m082Kt: 470, m20Kt: 1147 },
+  { label: 'FL800 (80,000 ft)', altM: 24384, tempC: -52.1, tempK: 221.03, aMs: 298.0, aKt: 579.3, m082Kt: 475, m20Kt: 1159 },
+];
 ---
 
 <BaseLayout
   title="Mach Number, ISA Altitude & True Airspeed Calculator"
-  description="Convert Mach number and flight altitude into local speed of sound, true airspeed (knots, mph, km/h), and supersonic or hypersonic flight regime."
+  description="Convert Mach number and ICAO International Standard Atmosphere (ISA) flight altitude into local speed of sound, true airspeed (knots, mph, km/h), stagnation temperature, and aerodynamic flight regime."
 >
   <div class="page-header">
-    <p class="eyebrow">Aerodynamics Calculator</p>
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Aerodynamics</p>
     <h1>Mach Number &amp; ISA True Airspeed Calculator</h1>
     <p class="lead">
-      Because the speed of sound drops with atmospheric temperature up to the tropopause (36,089 ft), Mach 1.6 at 40,000 ft travels significantly slower in knots than Mach 1.6 at sea level.
+      Solve local acoustic speed and True Airspeed (TAS) across the troposphere and lower stratosphere using the ICAO Doc 7488/3 International Standard Atmosphere (ISA). Because speed of sound scales strictly with the square root of absolute temperature, Mach 1.6 at 40,000 ft is 141 knots slower than Mach 1.6 at sea level.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:28px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Flight Envelope Inputs</h3>
       <div class="field">
-        <label for="mach">Mach Number</label>
-        <input id="mach" type="number" value="1.6" min="0.1" max="25" step="0.1" />
+        <label for="preset">Aircraft Envelope Preset</label>
+        <select id="preset">
+          <option value="custom">Custom Mach &amp; Altitude</option>
+          <option value="1.6,40000" selected>F-35A / Tactical Supercruise (Mach 1.6 at FL400)</option>
+          <option value="0.82,35000">Commercial Widebody Cruise (Mach 0.82 at FL350)</option>
+          <option value="0.90,45000">Gulfstream G700 High-Speed Cruise (Mach 0.90 at FL450)</option>
+          <option value="2.02,60000">Concorde Supersonic Transport (Mach 2.02 at FL600)</option>
+          <option value="3.2,80000">SR-71 High-Mach Reconnaissance (Mach 3.20 at FL800)</option>
+          <option value="6.0,75000">Hypersonic Scramjet Testbed (Mach 6.0 at FL750)</option>
+        </select>
       </div>
       <div class="field">
-        <label for="altFt">Flight Altitude (Feet MSL)</label>
+        <label for="mach">Mach Number (M)</label>
+        <input id="mach" type="number" value="1.6" min="0.1" max="25" step="0.05" />
+      </div>
+      <div class="field">
+        <label for="altFt">Flight Altitude (Feet MSL, 0 to 85,000 ft)</label>
         <input id="altFt" type="number" value="40000" min="0" max="85000" step="1000" />
       </div>
     </div>
@@ -39,39 +69,128 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span id="out-sos">573.6 kt (295.1 m/s)</span>
       </div>
       <div class="result-row">
-        <span>ISA Ambient Temp</span>
+        <span>ISA Ambient Temperature (T)</span>
         <span id="out-temp">-56.5 &deg;C (216.7 K)</span>
       </div>
       <div class="result-row">
+        <span>Adiabatic Stagnation Temp (T<sub>0</sub>)</span>
+        <span id="out-stag">54.4 &deg;C (327.6 K)</span>
+      </div>
+      <div class="result-row">
         <span>Aerodynamic Regime</span>
-        <span id="out-regime">Supersonic</span>
+        <span id="out-regime">Supersonic (1.2 - 5.0)</span>
       </div>
     </div>
   </div>
 
-  <script is:inline>
+  <div class="section-head">
+    <h2>ICAO Standard Atmosphere (ISA) Speed of Sound Reference Table</h2>
+    <a href="/guides/mach-number-and-international-standard-atmosphere-guide/" class="section-link">Full Aerodynamics Guide &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Flight Level / Altitude</th>
+          <th class="num">Geopotential (m)</th>
+          <th class="num">ISA Temp (&deg;C)</th>
+          <th class="num">ISA Temp (K)</th>
+          <th class="num">Mach 1 (m/s)</th>
+          <th class="num">Mach 1 (kt)</th>
+          <th class="num">M 0.82 (kt)</th>
+          <th class="num">M 2.0 (kt)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {isaReferenceRows.map((row) => (
+          <tr>
+            <td style="font-weight:700;">{row.label}</td>
+            <td class="num">{row.altM.toLocaleString()}</td>
+            <td class="num">{row.tempC.toFixed(1)}</td>
+            <td class="num">{row.tempK.toFixed(2)}</td>
+            <td class="num">{row.aMs.toFixed(1)}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">{row.aKt.toFixed(1)}</td>
+            <td class="num">{row.m082Kt}</td>
+            <td class="num">{row.m20Kt.toLocaleString()}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Governing Physics &amp; Worked Examples</h2>
+      <p>
+        In an ideal calorically perfect gas such as dry air below roughly 1,000 K, the local speed of sound depends exclusively on absolute temperature rather than ambient barometric pressure or air density:
+      </p>
+      <p>
+        <code>a = &radic;(&gamma; &times; R &times; T)</code>, where <code>&gamma; = {GAMMA}</code> (ratio of specific heats for dry air), <code>R = {R_AIR} J/(kg&middot;K)</code> (specific gas constant for dry air), and <code>T</code> is static air temperature in Kelvin. True Airspeed is then <code>TAS = M &times; a</code>.
+      </p>
+      <p>
+        <strong>Worked Example 1 (Supersonic Fighter at FL400):</strong> At 40,000 ft (12,192 m), the aircraft flies inside the isothermal lower stratosphere defined by ICAO Doc 7488/3 between 11,000 m and 20,000 m, where standard temperature is constant at <code>T = {TTROP} K</code> (-56.5 &deg;C). Substituting into the acoustic equation yields <code>a = &radic;(1.4 &times; 287.05287 &times; 216.65) = 295.07 m/s</code>, or <strong>573.57 knots</strong>. At Mach 1.6, True Airspeed is <code>1.6 &times; 573.57 = 917.7 knots</code> (1,056 mph).
+      </p>
+      <p style="margin-bottom:0;">
+        <strong>Worked Example 2 (Commercial Jet at Sea Level vs. FL350):</strong> At standard sea level (<code>T = {T0} K</code> / 15.0 &deg;C), Mach 1 equals <code>340.29 m/s</code> (661.47 knots). Climbing through the troposphere at the standard lapse rate of <code>{LAPSE} K/m</code> (-1.98 &deg;C per 1,000 ft) lowers temperature to 218.81 K at FL350 (10,668 m), cutting Mach 1 to 576.4 knots. Consequently, a widebody cruising at Mach 0.82 achieves 473 knots TAS at FL350 compared to 542 knots TAS at sea level.
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Aerodynamic Regimes &amp; Thermal Limits</h2>
+      <p>
+        Flight engineers partition Mach envelopes into four distinct physical regimes because compressibility, shock formation, and aerodynamic heating scale nonlinearly with Mach number:
+      </p>
+      <ul>
+        <li><strong>Subsonic (M &lt; 0.80):</strong> Airflow remains below Mach 1 everywhere around the airframe; incompressible and Prandtl-Glauert compressibility corrections apply cleanly.</li>
+        <li><strong>Transonic (M 0.80 to 1.20):</strong> Local flow accelerating over upper wing surfaces exceeds Mach 1 even when freestream flight is subsonic, generating normal shock waves, wave drag rise, and buffet near the critical Mach number.</li>
+        <li><strong>Supersonic (M 1.20 to 5.0):</strong> Oblique shock cones attach to sharp leading edges. Adiabatic stagnation temperature rises sharply via <code>T<sub>0</sub> = T &times; (1 + 0.2 &times; M<sup>2</sup>)</code>. At Mach 2.0 in the stratosphere, leading-edge stagnation temperature reaches 117 &deg;C; at Mach 3.2 (SR-71), it exceeds 387 &deg;C, requiring titanium alloys instead of aluminum.</li>
+        <li><strong>Hypersonic (M &ge; 5.0):</strong> Shock layers press close to the vehicle skin and high-temperature gas effects break the calorically perfect gas assumption. Above roughly Mach 6, oxygen molecules begin dissociating, pushing leading-edge thermal loads past 1,500 &deg;C and requiring carbon-carbon or ceramic-matrix composite (CMC) thermal protection.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <strong>Limitation Note:</strong> Real atmospheric temperatures frequently deviate from ISA (e.g., ISA +15 &deg;C on a hot summer day). A warmer-than-ISA day increases the local speed of sound and raises True Airspeed for a fixed Mach number, while reducing engine thrust margin and climb performance.
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Primary Atmospheric Standard:</strong> <a href={PHYSICAL_FACTS.ISA_SEA_LEVEL_TEMP_K.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.ISA_SEA_LEVEL_TEMP_K.sourceName}</a> (Sea-level <code>T<sub>0</sub> = {T0} K</code>, lapse rate <code>{LAPSE} K/m</code> to 11,000 m, isothermal <code>{TTROP} K</code> to 20,000 m).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Thermodynamic Constants:</strong> <a href={PHYSICAL_FACTS.DRY_AIR_GAMMA.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.DRY_AIR_GAMMA.sourceName}</a> (<code>&gamma; = {GAMMA}</code>, <code>R = {R_AIR} J/(kg&middot;K)</code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Propulsion &amp; Defense Profiles:</strong> Explore <a href="/defense/ge/">GE Aerospace (GE)</a> and <a href="/defense/lmt/">Lockheed Martin (LMT)</a> SEC 10-K financials, or compute tactical detection ranges with our <a href="/calculators/radar-horizon/">Radar Horizon Distance Calculator</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ T0, LAPSE, TTROP, R_AIR, GAMMA }}>
+    const presetEl = document.getElementById('preset');
     const machEl = document.getElementById('mach');
     const altEl = document.getElementById('altFt');
 
     function calcMach() {
       const m = Math.max(0.05, parseFloat(machEl.value) || 1.6);
-      const altFt = Math.max(0, parseFloat(altEl.value) || 40000);
+      const altFt = Math.max(0, Math.min(85000, parseFloat(altEl.value) || 40000));
       const altM = altFt * 0.3048;
 
-      // Standard ISA troposphere/lower stratosphere temp (K)
-      let T = 288.15;
-      if (altM <= 11000) T = 288.15 - 0.0065 * altM;
-      else if (altM <= 20000) T = 216.65;
-      else T = 216.65 + 0.001 * (altM - 20000);
+      let T = T0;
+      if (altM <= 11000) T = T0 - LAPSE * altM;
+      else if (altM <= 20000) T = TTROP;
+      else T = TTROP + 0.001 * (altM - 20000);
 
-      const aMs = Math.sqrt(1.4 * 287.05 * T);
-      const aKt = aMs * 1.94384;
+      const aMs = Math.sqrt(GAMMA * R_AIR * T);
+      const aKt = aMs * 1.94384449;
       const tasMs = m * aMs;
       const tasKt = m * aKt;
-      const tasMph = tasMs * 2.23694;
+      const tasMph = tasMs * 2.23693629;
       const tasKmh = tasMs * 3.6;
+      const tStagK = T * (1 + ((GAMMA - 1) / 2) * m * m);
 
-      let reg = 'Subsonic';
+      let reg = 'Subsonic (M < 0.8)';
       if (m >= 5.0) reg = 'Hypersonic (M >= 5.0)';
       else if (m >= 1.2) reg = 'Supersonic (1.2 - 5.0)';
       else if (m >= 0.8) reg = 'Transonic (0.8 - 1.2)';
@@ -80,10 +199,25 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-units').textContent = `${Math.round(tasMph).toLocaleString()} mph / ${Math.round(tasKmh).toLocaleString()} km/h`;
       document.getElementById('out-sos').textContent = `${aKt.toFixed(1)} kt (${aMs.toFixed(1)} m/s)`;
       document.getElementById('out-temp').textContent = `${(T - 273.15).toFixed(1)} °C (${T.toFixed(1)} K)`;
+      document.getElementById('out-stag').textContent = `${(tStagK - 273.15).toFixed(1)} °C (${tStagK.toFixed(1)} K)`;
       document.getElementById('out-regime').textContent = reg;
     }
 
-    [machEl, altEl].forEach((el) => el.addEventListener('input', calcMach));
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value !== 'custom') {
+        const [m, alt] = presetEl.value.split(',');
+        machEl.value = m;
+        altEl.value = alt;
+        calcMach();
+      }
+    });
+
+    [machEl, altEl].forEach((el) =>
+      el.addEventListener('input', () => {
+        presetEl.value = 'custom';
+        calcMach();
+      })
+    );
     calcMach();
   </script>
 </BaseLayout>

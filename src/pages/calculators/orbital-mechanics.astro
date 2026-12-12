@@ -1,24 +1,38 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+
+const MU = PHYSICAL_FACTS.EARTH_MU_KM3S2.value;
+const RE = PHYSICAL_FACTS.EARTH_EQUATORIAL_RADIUS_KM.value;
+
+const orbitBenchmarks = [
+  { name: 'ISS / Tiangong Crew LEO', altKm: 418, vKms: 7.66, periodMin: 92.9, revsDay: 15.50, horizonKm: 2347, regime: 'LEO' },
+  { name: 'Starlink Broadband Shell', altKm: 550, vKms: 7.58, periodMin: 95.6, revsDay: 15.06, horizonKm: 2705, regime: 'LEO' },
+  { name: 'Sun-Synchronous Imaging (SSO)', altKm: 700, vKms: 7.50, periodMin: 98.8, revsDay: 14.58, horizonKm: 3069, regime: 'LEO / SSO' },
+  { name: 'OneWeb Polar Broadband', altKm: 1200, vKms: 7.25, periodMin: 109.4, revsDay: 13.16, horizonKm: 4092, regime: 'LEO' },
+  { name: 'GPS / Navstar Navigation', altKm: 20200, vKms: 3.87, periodMin: 718.0, revsDay: 2.01, horizonKm: 25801, regime: 'MEO' },
+  { name: 'Galileo Navigation', altKm: 23222, vKms: 3.67, periodMin: 844.9, revsDay: 1.70, horizonKm: 28906, regime: 'MEO' },
+  { name: 'Geostationary Orbit (GEO)', altKm: 35786, vKms: 3.07, periodMin: 1436.1, revsDay: 1.00, horizonKm: 41679, regime: 'GEO' },
+];
 ---
 
 <BaseLayout
   title="Orbital Velocity, Period & Altitude Calculator"
-  description="Compute Earth circular orbital velocity, orbital period, daily revolutions, and line-of-sight horizon distance across LEO, MEO, and GEO altitudes."
+  description="Compute WGS 84 Earth circular orbital velocity, Keplerian orbital period, daily revolutions, and geometric horizon footprint across LEO, SSO, MEO, and GEO altitudes."
 >
   <div class="page-header">
-    <p class="eyebrow">Astrodynamics Calculator</p>
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Astrodynamics</p>
     <h1>Orbital Velocity, Period &amp; Altitude Calculator</h1>
     <p class="lead">
-      Enter any Earth orbital altitude above mean equatorial radius (6,378.1 km) to solve Kepler's third law for circular orbital speed, period, and ground coverage.
+      Enter any Earth circular orbital altitude above the WGS 84 equatorial radius (<code>R<sub>E</sub> = {RE} km</code>) to solve the vis-viva equation and Kepler's third law for velocity, orbital period, daily revolutions, and line-of-sight horizon range.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:28px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Orbit Altitude Input</h3>
       <div class="field">
-        <label for="alt">Circular Orbital Altitude (km)</label>
+        <label for="alt">Circular Orbital Altitude h (km)</label>
         <input id="alt" type="number" value="418" min="150" max="42000" step="10" />
       </div>
       <div class="field">
@@ -26,6 +40,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <select id="preset">
           <option value="418" selected>ISS Low Earth Orbit (418 km)</option>
           <option value="550">Starlink LEO Shell (550 km)</option>
+          <option value="700">Sun-Synchronous Imaging SSO (700 km)</option>
           <option value="20200">GPS Medium Earth Orbit (20,200 km)</option>
           <option value="35786">Geostationary Orbit GEO (35,786 km)</option>
         </select>
@@ -36,16 +51,20 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="kpi-label">Circular Orbital Velocity</div>
       <div class="result-big" id="out-vel">7.66 km/s</div>
       <div class="result-row">
-        <span>Velocity (mph)</span>
-        <span id="out-mph">17,135 mph</span>
+        <span>Velocity (mph / km/h)</span>
+        <span id="out-mph">17,135 mph / 27,576 km/h</span>
       </div>
       <div class="result-row">
-        <span>Orbital Period</span>
+        <span>Orbital Period (T)</span>
         <span id="out-period">92.9 min (1.55 hr)</span>
       </div>
       <div class="result-row">
-        <span>Orbits Per Day</span>
+        <span>Orbits Per Solar Day</span>
         <span id="out-revs">15.50 rev/day</span>
+      </div>
+      <div class="result-row">
+        <span>Slant Range to Geometric Horizon</span>
+        <span id="out-horizon">2,347 km</span>
       </div>
       <div class="result-row">
         <span>Orbit Classification</span>
@@ -54,7 +73,100 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </div>
   </div>
 
-  <script is:inline>
+  <div class="section-head">
+    <h2>Earth Orbital Regimes Benchmark Table (WGS 84)</h2>
+    <a href="/satellites/" class="section-link">Live NORAD Station Telemetry &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Reference Mission / Shell</th>
+          <th class="num">Altitude (km)</th>
+          <th class="num">Velocity (km/s)</th>
+          <th class="num">Period (min)</th>
+          <th class="num">Rev / Day</th>
+          <th class="num">Horizon Slant (km)</th>
+          <th>Regime</th>
+        </tr>
+      </thead>
+      <tbody>
+        {orbitBenchmarks.map((o) => (
+          <tr>
+            <td style="font-weight:700;">{o.name}</td>
+            <td class="num">{o.altKm.toLocaleString()}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">{o.vKms.toFixed(2)}</td>
+            <td class="num">{o.periodMin.toFixed(1)}</td>
+            <td class="num">{o.revsDay.toFixed(2)}</td>
+            <td class="num">{o.horizonKm.toLocaleString()}</td>
+            <td><span class="badge badge-indigo">{o.regime}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Keplerian Equations &amp; Worked Examples</h2>
+      <p>
+        For a circular orbit of radius <code>r = R<sub>E</sub> + h</code> around Earth, gravitational centripetal acceleration balances orbital inertia, giving the circular vis-viva velocity and Kepler's third-law orbital period:
+      </p>
+      <ul>
+        <li><strong>Circular Velocity:</strong> <code>v = &radic;(&mu; / r)</code>, where <code>&mu; = {MU} km<sup>3</sup>/s<sup>2</sup></code> (WGS 84 Earth gravitational parameter).</li>
+        <li><strong>Orbital Period:</strong> <code>T = 2&pi; &times; &radic;(r<sup>3</sup> / &mu;)</code> seconds.</li>
+        <li><strong>Horizon Slant Range:</strong> <code>d<sub>h</sub> = &radic;(r<sup>2</sup> - R<sub>E</sub><sup>2</sup>)</code> km, representing the maximum geometric line-of-sight distance to Earth's limb at 0 deg elevation.</li>
+      </ul>
+      <p>
+        <strong>Worked Example 1 (ISS at 418 km):</strong> Adding altitude to equatorial radius yields <code>r = 6,378.137 + 418 = 6,796.137 km</code>. Velocity is <code>&radic;(398,600.4418 / 6,796.137) = 7.658 km/s</code> (17,131 mph). Period is <code>2&pi; &radic;(6,796.137<sup>3</sup> / 398,600.4418) = 5,575.4 seconds</code>, or <strong>92.92 minutes</strong> (15.50 orbits per 24-hour solar day).
+      </p>
+      <p style="margin-bottom:0;">
+        <strong>Worked Example 2 (GEO at 35,786 km):</strong> At <code>r = 42,164.1 km</code>, circular speed slows to <code>3.075 km/s</code> and period expands to <code>86,164.1 seconds</code> (23 hours, 56 minutes, 4 seconds), matching Earth's sidereal rotation period so an equatorial satellite stays fixed above one longitude.
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Mission Trade-Offs: Drag, Radiation &amp; SSO Precession</h2>
+      <p>
+        Choosing an orbital altitude involves balancing propulsion energy, atmospheric decay, radiation hardness, and coverage footprint:
+      </p>
+      <ul>
+        <li><strong>Thermospheric Drag (Below 600 km):</strong> Residual atomic oxygen slows satellites and decays orbits within months to a few years. The ISS requires periodic reboosts from visiting Progress or Cygnus spacecraft, while Starlink uses krypton/argon Hall-effect thrusters to maintain 550 km shells and ensure rapid natural deorbit upon retirement.</li>
+        <li><strong>Sun-Synchronous Orbit (SSO, 500 to 800 km):</strong> Earth's equatorial bulge (the <code>J<sub>2</sub></code> oblateness harmonic) twists inclined orbital planes. Setting inclination near 97.4 to 98.6 degrees forces the orbital plane to precess eastward at exactly 0.9856 degrees per day (360 degrees per year), keeping local solar illumination constant for optical Earth imaging.</li>
+        <li><strong>Van Allen Radiation Belts (1,500 to 25,000 km):</strong> Medium Earth Orbit crosses regions of trapped high-energy protons and electrons, requiring radiation-hardened avionics for GPS (20,200 km) and Galileo (23,222 km) navigation fleets.</li>
+        <li><strong>Transfer Energy Cost:</strong> Raising a satellite from a 200 km LEO parking orbit to 35,786 km GEO requires nearly 3.94 km/s of coplanar Hohmann transfer Delta-V, plus plane-change Delta-V when launched from non-equatorial pads.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card prose" style="max-width:none;margin-bottom:28px;">
+    <h2>Ground-Track Repeat, Eclipse Fraction &amp; Orbital Decay Physics</h2>
+    <p>
+      In operational mission design, circular orbital velocity and period dictate three critical spacecraft bus constraints beyond simple altitude selection:
+    </p>
+    <ul>
+      <li><strong>Earth Rotation &amp; Ground-Track Shift:</strong> While a satellite at 418 km completes one 92.92-minute revolution, Earth rotates eastward beneath its inertial orbital plane by roughly 23.2 degrees of longitude (about 2,580 km at the equator). Reconnaissance and SAR constellations synchronize orbital altitude so ground tracks repeat over priority targets every 1 to 14 days.</li>
+      <li><strong>Solar Eclipse Duration &amp; Battery Sizing:</strong> In a 418 km LEO orbit, Earth's cylindrical shadow blocks sunlight for up to 35.8 minutes per 92.9-minute orbit (nearly 39% eclipse duty cycle), forcing heavy lithium-ion battery banks and rapid thermal cycling every 90 minutes. By contrast, a GEO satellite at 35,786 km spends less than 1% of the year in Earth's shadow (peaking at 72 minutes per night only near the vernal and autumnal equinoxes), enabling far lighter power storage relative to solar-array output.</li>
+      <li><strong>Eccentricity &amp; Perigee/Apogee Velocity Swing:</strong> Real orbits are rarely perfectly circular. Under the general vis-viva equation <code>v = &radic;(&mu;(2/r - 1/a))</code>, a spacecraft on a Geostationary Transfer Orbit (200 km perigee by 35,786 km apogee) whips past perigee at 10.24 km/s and slows to just 1.60 km/s at apogee, which is why inclination plane changes are almost always executed at apogee where velocity is lowest.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Geodetic &amp; Gravitational Constants:</strong> <a href={PHYSICAL_FACTS.EARTH_MU_KM3S2.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.EARTH_MU_KM3S2.sourceName}</a> (<code>&mu; = {MU} km<sup>3</sup>/s<sup>2</sup></code>, <code>R<sub>E</sub> = {RE} km</code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Sidereal Day &amp; Planetary Reference:</strong> <a href={PHYSICAL_FACTS.EARTH_SIDEREAL_DAY_SEC.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.EARTH_SIDEREAL_DAY_SEC.sourceName}</a> (<code>86,164.0905 s</code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Next Step Tools:</strong> Compute orbit-raising burns with our <a href="/calculators/hohmann-transfer/">Hohmann Transfer Delta-V Calculator</a>, or read our <a href="/guides/leo-meo-geo-and-sso-orbital-regimes-guide/">LEO, SSO, MEO &amp; GEO Guide</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ MU, RE }}>
     const altEl = document.getElementById('alt');
     const preEl = document.getElementById('preset');
     preEl.addEventListener('change', () => {
@@ -64,14 +176,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
     function calcOrbit() {
       const h = Math.max(120, parseFloat(altEl.value) || 418);
-      const MU = 398600.4418;
-      const RE = 6378.137;
       const r = RE + h;
       const v = Math.sqrt(MU / r);
       const periodSec = 2 * Math.PI * Math.sqrt(Math.pow(r, 3) / MU);
       const periodMin = periodSec / 60;
       const revs = 86400 / periodSec;
-      const mph = v * 2236.936;
+      const mph = v * 2236.93629;
+      const kmh = v * 3600;
+      const horizonKm = Math.sqrt(r * r - RE * RE);
 
       let reg = 'Low Earth Orbit (LEO)';
       if (Math.abs(h - 35786) <= 250) reg = 'Geostationary Orbit (GEO)';
@@ -79,9 +191,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       else if (h >= 2000) reg = 'Medium Earth Orbit (MEO)';
 
       document.getElementById('out-vel').textContent = v.toFixed(2) + ' km/s';
-      document.getElementById('out-mph').textContent = Math.round(mph).toLocaleString() + ' mph';
+      document.getElementById('out-mph').textContent = `${Math.round(mph).toLocaleString()} mph / ${Math.round(kmh).toLocaleString()} km/h`;
       document.getElementById('out-period').textContent = `${periodMin.toFixed(1)} min (${(periodMin / 60).toFixed(2)} hr)`;
       document.getElementById('out-revs').textContent = revs.toFixed(2) + ' rev/day';
+      document.getElementById('out-horizon').textContent = Math.round(horizonKm).toLocaleString() + ' km';
       document.getElementById('out-reg').textContent = reg;
     }
 

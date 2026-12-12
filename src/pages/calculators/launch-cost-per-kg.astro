@@ -1,55 +1,159 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LAUNCH_VEHICLES } from '../../data/launch_vehicles';
+
+const benchmarkSlugs = ['starship', 'falcon-heavy', 'new-glenn', 'falcon-9', 'vulcan-centaur', 'ariane-6', 'firefly-alpha', 'electron'];
+const benchmarkVehicles = benchmarkSlugs
+  .map((s) => LAUNCH_VEHICLES.find((v) => v.slug === s))
+  .filter((v): v is NonNullable<typeof v> => Boolean(v));
 ---
 
 <BaseLayout
   title="Orbital Payload Launch Cost ($/kg) Calculator"
-  description="Benchmark rideshare and dedicated orbital launch pricing across SpaceX Falcon 9, Falcon Heavy, Rocket Lab Electron, ULA Vulcan, and Ariane 6."
+  description="Benchmark rideshare and dedicated orbital launch pricing across SpaceX Falcon 9, Falcon Heavy, Starship, Rocket Lab Electron, Blue Origin New Glenn, ULA Vulcan, and Ariane 6."
 >
   <div class="page-header">
-    <p class="eyebrow">Space Economics Calculator</p>
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Space Economics</p>
     <h1>Orbital Payload Launch Cost ($/kg)</h1>
     <p class="lead">
-      Compare dedicated vehicle list prices against rideshare pricing per kilogram to Low Earth Orbit (LEO) or Sun-Synchronous Orbit (SSO).
+      Compare dedicated vehicle list prices against SpaceX Transporter rideshare pricing per kilogram to Low Earth Orbit (LEO) or Sun-Synchronous Orbit (SSO), including capacity utilization and breakeven payload mass.
     </p>
   </div>
 
-  <div class="calc-grid">
+  <div class="calc-grid" style="margin-bottom:28px;">
     <div class="card">
       <h3 style="margin-bottom:14px;">Mission Payload Inputs</h3>
       <div class="field">
         <label for="vehicle">Launch Vehicle / Service</label>
         <select id="vehicle">
-          <option value="f9_ride" selected>SpaceX Transporter Rideshare (~$6,500/kg SSO)</option>
-          <option value="f9_ded">SpaceX Falcon 9 Dedicated (~$69.75M / 17,500 kg LEO)</option>
-          <option value="fh_ded">SpaceX Falcon Heavy Dedicated (~$97M / 38,000 kg LEO)</option>
+          <option value="f9_ride" selected>SpaceX Transporter Rideshare (~$6,500/kg SSO, $325k min)</option>
+          <option value="f9_ded">SpaceX Falcon 9 Dedicated Reusable (~$69.75M / 17,500 kg LEO)</option>
+          <option value="fh_ded">SpaceX Falcon Heavy Expendable (~$150M / 63,800 kg LEO)</option>
+          <option value="fh_reuse">SpaceX Falcon Heavy Side-Reusable (~$97M / 38,000 kg LEO)</option>
           <option value="electron">Rocket Lab Electron Dedicated (~$8.4M / 300 kg LEO)</option>
-          <option value="vulcan">ULA Vulcan Centaur (~$110M / 27,200 kg LEO)</option>
+          <option value="alpha">Firefly Alpha Dedicated (~$15.0M / 1,030 kg LEO)</option>
+          <option value="new_glenn">Blue Origin New Glenn (~$110M / 45,000 kg LEO)</option>
+          <option value="vulcan">ULA Vulcan Centaur VC6 (~$110M / 27,200 kg LEO)</option>
           <option value="ariane6">Arianespace Ariane 64 (~$125M / 21,650 kg LEO)</option>
         </select>
       </div>
       <div class="field">
-        <label for="massKg">Payload Mass (kg)</label>
-        <input id="massKg" type="number" value="250" min="10" max="38000" step="10" />
+        <label for="massKg">Spacecraft / Batch Payload Mass (kg)</label>
+        <input id="massKg" type="number" value="250" min="10" max="63800" step="10" />
       </div>
+      <p style="font-size:13px;color:var(--ink-muted);margin:10px 0 0;">
+        Dedicated vehicle pricing reflects full-rocket procurement regardless of whether the fairing is 10% or 100% filled, illustrating why under-filled dedicated rockets carry steep effective $/kg costs.
+      </p>
     </div>
 
     <div class="result-panel">
       <div class="kpi-label">Estimated Mission Launch Cost</div>
       <div class="result-big" id="out-cost">$1.63M</div>
       <div class="result-row">
-        <span>Effective Unit Price</span>
+        <span>Effective Unit Price ($/kg)</span>
         <span id="out-perkg">$6,500 / kg</span>
       </div>
       <div class="result-row">
         <span>Vehicle Capacity Utilization</span>
-        <span id="out-util">Rideshare Slot</span>
+        <span id="out-util">Rideshare Allocation</span>
       </div>
       <div class="result-row">
         <span>Procurement Model</span>
         <span id="out-model">Shared SSO Bus</span>
       </div>
+      <div class="result-row">
+        <span>Capacity Check</span>
+        <span id="out-fit">Within Envelope</span>
+      </div>
     </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Global Orbital Launch $/kg Benchmark Table</h2>
+    <a href="/vehicles/" class="section-link">Full 14-Vehicle Database &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Launch Vehicle</th>
+          <th>Operator</th>
+          <th>Reusability</th>
+          <th class="num">LEO Capacity</th>
+          <th class="num">Est. Dedicated Price</th>
+          <th class="num">Full-Load $/kg LEO</th>
+        </tr>
+      </thead>
+      <tbody>
+        {benchmarkVehicles.map((v) => (
+          <tr>
+            <td style="font-weight:700;">
+              <a href={`/vehicles/${v.slug}/`} style="color:var(--ink);">{v.name}</a>
+            </td>
+            <td>{v.operator}</td>
+            <td>
+              <span class:list={['badge', v.reusability === 'Expendable' ? 'badge-amber' : 'badge-teal']}>
+                {v.reusability}
+              </span>
+            </td>
+            <td class="num">{v.payloadLeoKg.toLocaleString()} kg</td>
+            <td class="num">${v.estPriceM.toFixed(1)}M</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">${v.costPerKgLeo.toLocaleString()}/kg</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Worked Breakeven Math: Rideshare vs. Dedicated Launch</h2>
+      <p>
+        Headline launch $/kg figures assume a spacecraft fills 100% of a rocket's payload capacity. In commercial procurement, satellite operators compare <strong>effective mission $/kg</strong> across three real-world payload tiers:
+      </p>
+      <ul>
+        <li><strong>250 kg Earth-Observation Smallsat:</strong> On SpaceX Transporter rideshare at $6,500/kg, launch cost is <strong>$1.63M</strong> ($6,500/kg). Buying a dedicated <a href="/vehicles/electron/">Rocket Lab Electron</a> (~$8.4M) pushes effective cost to <strong>$33,600/kg</strong>, a 5.2x premium that operators pay only when they need a custom orbital inclination, rapid call-up schedule, or exact phasing plane.</li>
+        <li><strong>2,500 kg Constellation Batch:</strong> Ten 250 kg satellites on rideshare cost <code>2,500 &times; $6,500 = $16.25M</code>. Buying a dedicated <a href="/vehicles/falcon-9/">Falcon 9</a> ($69.75M) fills just 14.3% of its 17,500 kg reusable LEO envelope, resulting in <strong>$27,900/kg</strong> effective cost unless the operator sells excess capacity.</li>
+        <li><strong>11,000+ kg Constellation Breakeven:</strong> Dividing Falcon 9's $69.75M list price by the $6,500/kg rideshare rate gives a direct breakeven mass of <strong>10,731 kg</strong>. Above ~10.7 metric tons of combined satellite mass, purchasing a dedicated Falcon 9 becomes strictly cheaper per kilogram than booking rideshare slots while granting complete orbital plane control.</li>
+      </ul>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Hidden Cost Drivers Beyond Base Launch Price</h2>
+      <p>
+        A rocket's base contract price typically represents 70% to 85% of total mission deployment expenditure. Satellite CFOs and mission managers budget for four additional line items:
+      </p>
+      <ul>
+        <li><strong>Orbital Transfer Vehicles (Space Tugs):</strong> Rideshare missions drop passengers into a standard 500 to 550 km Sun-Synchronous Orbit. Moving a 200 kg satellite to a different altitude or local time of ascending node (LTAN) via a hosted orbital transfer vehicle adds $300k to $1.5M in propulsion service fees.</li>
+        <li><strong>Separation Systems &amp; Integration:</strong> ESPA rings, motorized lightbands, dispenser canisters, and mission-unique launch-site testing typically add $150k to $600k per smallsat integration.</li>
+        <li><strong>Launch + First-Year In-Orbit Insurance:</strong> Commercial underwriters price launch insurance premiums between roughly 4% and 12% of insured spacecraft + launch value depending on the rocket's flight heritage (mature Falcon 9 flights command far lower rates than maiden-flight vehicles).</li>
+        <li><strong>Schedule Slip Carrying Cost:</strong> Delaying a revenue-generating broadband or SAR imaging satellite by six months to wait for a rideshare manifest can cost more in foregone recurring revenue than paying extra for a dedicated small launcher.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card prose" style="max-width:none;margin-bottom:28px;">
+    <h2>How Target Orbit Energy Multiplies Effective $/kg</h2>
+    <p>
+      Launch vehicle $/kg tables almost always quote Low Earth Orbit (LEO) at 200 km altitude and 28.5 degrees inclination from Cape Canaveral, which represents the easiest orbital destination. Delivering the exact same spacecraft to higher-energy orbits slashes usable payload capacity and multiplies effective $/kg:
+    </p>
+    <ul>
+      <li><strong>Sun-Synchronous Orbit (SSO, ~550 km, 97.6 deg):</strong> Launching slightly westward (retrograde) forfeits Earth's ~408 m/s eastward rotational assist at Cape Canaveral and incurs higher gravity losses, trimming usable LEO payload capacity by roughly 20% to 30% and raising effective $/kg by 1.25x to 1.4x.</li>
+      <li><strong>Geostationary Transfer Orbit (GTO, 200 x 35,786 km):</strong> Injecting a communications satellite onto a GTO ellipse demands roughly 2.45 km/s of additional upper-stage Delta-V beyond LEO. On a reusable <a href="/vehicles/falcon-9/">Falcon 9</a>, payload drops from 17,500 kg (LEO) to 5,500 kg (GTO), pushing full-load effective cost from ~$3,986/kg to ~$12,682/kg.</li>
+      <li><strong>Direct Geostationary Orbit (Direct-GEO) &amp; Translunar Injection (TLI):</strong> Circularizing at 35,786 km with the upper stage or escaping Earth gravity toward the Moon requires high-Isp hydrolox upper stages (such as <a href="/vehicles/vulcan-centaur/">Vulcan Centaur V</a> at 454 s Isp) or super heavy-lift boosters (<a href="/vehicles/falcon-heavy/">Falcon Heavy</a>, <a href="/vehicles/sls/">SLS</a>, or orbital-refueled <a href="/vehicles/starship/">Starship</a>), typically pricing between $15,000/kg and $80,000/kg depending on vehicle reuse.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Pricing Sources &amp; Related AerospaceQuant Analysis</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Published Commercial Pricing References:</strong> SpaceX Rideshare &amp; Capabilities Guides (<a href="https://www.spacex.com/rideshare/" target="_blank" rel="noopener noreferrer">spacex.com/rideshare</a>), Rocket Lab USA SEC Form 10-K average launch selling price disclosures (<a href="/defense/rklb/">RKLB 10-K Profile</a>), and public ESA/NASA/ULA contract awards.
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Guides &amp; Tools:</strong> Read our <a href="/guides/orbital-launch-economics-rideshare-vs-dedicated-cost-per-kg/">Orbital Launch Economics Guide</a>, check upcoming flights on the <a href="/launches/">Global Launch Manifest</a>, or inspect <a href="/defense/rklb/">Rocket Lab (RKLB)</a> and <a href="/defense/ba/">Boeing (BA)</a> financials.
+      </li>
+    </ul>
   </div>
 
   <script is:inline>
@@ -57,12 +161,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     const massEl = document.getElementById('massKg');
 
     const SPECS = {
-      f9_ride: { mode: 'rideshare', rate: 6500, cap: 5000, label: 'Shared SSO Bus' },
-      f9_ded: { mode: 'dedicated', price: 69750000, cap: 17500, label: 'Dedicated Falcon 9' },
-      fh_ded: { mode: 'dedicated', price: 97000000, cap: 38000, label: 'Dedicated Falcon Heavy' },
+      f9_ride: { mode: 'rideshare', rate: 6500, minPrice: 325000, cap: 5000, label: 'Shared SSO Bus' },
+      f9_ded: { mode: 'dedicated', price: 69750000, cap: 17500, label: 'Dedicated Falcon 9 (Reusable)' },
+      fh_ded: { mode: 'dedicated', price: 150000000, cap: 63800, label: 'Dedicated Falcon Heavy (Expendable)' },
+      fh_reuse: { mode: 'dedicated', price: 97000000, cap: 38000, label: 'Dedicated Falcon Heavy (Side-Reusable)' },
       electron: { mode: 'dedicated', price: 8400000, cap: 300, label: 'Dedicated Smallsat Launcher' },
-      vulcan: { mode: 'dedicated', price: 110000000, cap: 27200, label: 'Dedicated Heavy Lift' },
-      ariane6: { mode: 'dedicated', price: 125000000, cap: 21650, label: 'Dedicated European Heavy Lift' },
+      alpha: { mode: 'dedicated', price: 15000000, cap: 1030, label: 'Dedicated 1-Ton Smallsat Launcher' },
+      new_glenn: { mode: 'dedicated', price: 110000000, cap: 45000, label: 'Dedicated Reusable Heavy Lift' },
+      vulcan: { mode: 'dedicated', price: 110000000, cap: 27200, label: 'Dedicated Heavy Lift (VC6)' },
+      ariane6: { mode: 'dedicated', price: 125000000, cap: 21650, label: 'Dedicated European Heavy Lift (A64)' },
     };
 
     function calcLaunchCost() {
@@ -70,12 +177,17 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const mass = Math.max(1, parseFloat(massEl.value) || 250);
       let cost = 0;
       let util = '';
+      let fit = 'Within Vehicle Envelope';
+
       if (s.mode === 'rideshare') {
-        cost = Math.max(325000, mass * s.rate);
+        cost = Math.max(s.minPrice, mass * s.rate);
         util = 'Rideshare Allocation';
+        if (mass > s.cap) fit = 'Exceeds Typical Rideshare Batch (Consider Dedicated)';
       } else {
         cost = s.price;
-        util = Math.min(100, (mass / s.cap) * 100).toFixed(1) + `% of ${s.cap.toLocaleString()} kg max`;
+        const pct = (mass / s.cap) * 100;
+        util = Math.min(999, pct).toFixed(1) + `% of ${s.cap.toLocaleString()} kg max`;
+        if (mass > s.cap) fit = `Exceeds Max LEO Mass by ${(mass - s.cap).toLocaleString()} kg`;
       }
       const perKg = cost / mass;
 
@@ -83,9 +195,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       document.getElementById('out-perkg').textContent = '$' + Math.round(perKg).toLocaleString() + ' / kg';
       document.getElementById('out-util').textContent = util;
       document.getElementById('out-model').textContent = s.label;
+      document.getElementById('out-fit').textContent = fit;
     }
 
     [vehEl, massEl].forEach((el) => el.addEventListener('input', calcLaunchCost));
+    vehEl.addEventListener('change', calcLaunchCost);
     calcLaunchCost();
   </script>
 </BaseLayout>
