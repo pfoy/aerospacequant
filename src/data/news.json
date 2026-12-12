@@ -1,5 +1,113 @@
 [
   {
+    "slug": "us-air-force-16-1b-advanced-propulsion-idiq-and-bomber-awards",
+    "title": "USAF Finalizes $16.1B Propulsion IDIQ as B-2 and B-52 Awards Top $171M",
+    "category": "Defense Contracts",
+    "publishedAt": "2026-12-12T11:30:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/air-force-propulsion-bombers.jpg",
+    "imageAlt": "US Air Force B-2 Spirit stealth bomber and B-52 Stratofortress parked on a dusk flightline near a turbine engine test facility",
+    "excerpt": "Air Force Materiel Command locks in a $16.1B propulsion IDIQ through 2041 alongside $141.1M in B-2 sustainment for Northrop Grumman and $29.9M for Boeing's B-52 CERP.",
+    "keyTakeaways": [
+      "The U.S. Air Force finalized the $16.1 billion Advanced Propulsion Acquisition Contract (APAC) IDIQ running through December 5, 2041 across more than 55 pre-qualified contractors.",
+      "Primes including GE Aerospace, RTX, Lockheed Martin, Boeing, Northrop Grumman, and Rolls-Royce will compete for future propulsion R&D, testing, production, and sustainment task orders.",
+      "In parallel December 11 DoD awards, Northrop Grumman received $141.09 million for B-2 tailpipe assembly repairs through 2031, while Boeing received a $29.92 million B-52 CERP modification pushing that task order above $2.07 billion."
+    ],
+    "body": [
+      "The U.S. Air Force has locked in one of the largest multi-decade propulsion contracting vehicles in its portfolio, finalizing the $16.1 billion Advanced Propulsion Acquisition Contract (APAC) indefinite-delivery, indefinite-quantity framework managed by Air Force Materiel Command at Wright-Patterson Air Force Base, Ohio. The enterprise ceiling runs through December 5, 2041 and establishes a pre-qualified vendor pool of more than 55 aerospace primes and turbine specialists.",
+      "Major defense and engine primes named to the APAC roster include GE Aerospace, RTX, Boeing, Lockheed Martin, Northrop Grumman, Honeywell, and Rolls-Royce. Rather than obligating funds upfront, the Air Force issued a nominal $1,000 research and development obligation per awardee so program offices can rapidly compete task orders spanning adaptive turbine research, flight testing, production, and lifecycle sustainment.",
+      "Strategic bomber propulsion and exhaust sustainment also anchored the Pentagon's December 11, 2026 daily contract ledger. Northrop Grumman won a $141,086,604 firm-fixed-price, sole-source contract in Oklahoma City to repair B-2 Spirit stealth bomber tailpipe assemblies, with work scheduled through December 11, 2031.",
+      "On the same day, Boeing Defense Systems received a $29,915,190 modification (P00008) under the B-52 Stratofortress Commercial Engine Replacement Program (CERP) for engineering and manufacturing development support, technical orders, and revised flight manuals. The modification lifts the cumulative face value of that specific B-52 re-engining task order past $2.07 billion as the Air Force extends B-52 service life past 2050.",
+      "Compare audited SEC Form 10-K revenue, operating cash flow, and net margins for GE Aerospace, RTX, Boeing, Lockheed Martin, and Northrop Grumman on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      { "label": "U.S. Department of Defense Contracts Archive", "url": "https://www.defense.gov/News/Contracts/" },
+      { "label": "SAM.gov Federal Contract Opportunities", "url": "https://sam.gov/" }
+    ]
+  },
+  {
+    "slug": "spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award",
+    "title": "SpaceX Readies USSF-321 Polar Launch After $93M Space Force SDA-5 Award",
+    "category": "National Security Space",
+    "publishedAt": "2026-12-12T11:05:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/spacex-starshield-vandenberg.jpg",
+    "imageAlt": "Two-stage orbital launch vehicle standing vertical on a coastal California spaceport pad under twilight floodlights",
+    "excerpt": "Following its December 11 NROL-53 mission, SpaceX lines up USSF-321 (Dec. 14) and USSF-491 (Dec. 17) from Vandenberg alongside a new $93M NSSL Phase 3 Lane 1 contract.",
+    "keyTakeaways": [
+      "SpaceX Falcon 9 Block 5 is cleared as Go for the classified USSF-321 polar-orbit launch from Vandenberg SLC-4E at 00:11 UTC on December 14, 2026.",
+      "A second Space Force Vandenberg launch, USSF-491 carrying Starshield Space Data Network Backbone satellites, follows 74 hours later on December 17 at 02:21 UTC.",
+      "Space Systems Command also awarded SpaceX a $93 million NSSL Phase 3 Lane 1 task order for SDA-5 to launch Rocket Lab-built Tranche 2 Transport Layer satellites from Cape Canaveral in Q1 FY 2028."
+    ],
+    "body": [
+      "SpaceX is executing a rapid-fire national security launch sprint from Vandenberg Space Force Base in California. Fresh off its December 11 retrograde Falcon 9 liftoff for the National Reconnaissance Office (NROL-53), SpaceX is cleared as Go on Launch Library 2 for the classified USSF-321 mission targeting 00:11 UTC on December 14 from Space Launch Complex 4 East.",
+      "Launch Library 2 manifest notes link USSF-321 to a polar-orbit deployment of Starshield payloads supporting the Space Force's Space Based Airborne Target Indicator (SB-AMTI) effort, with the first-stage booster slated for an autonomous droneship landing aboard Of Course I Still Love You in the Pacific. Just three days later at 02:21 UTC on December 17, SpaceX is scheduled to turn SLC-4E around again for USSF-491, carrying Starshield satellites for the proliferated Low Earth Orbit Space Data Network (SDN) Backbone.",
+      "The operational cadence coincides with fresh procurement backing from Space Systems Command. Under the National Security Space Launch (NSSL) Phase 3 Lane 1 rapid acquisition model, Space Systems Command awarded SpaceX a $93 million task order for the SDA-5 mission. That Falcon 9 flight will lift off from Cape Canaveral Space Force Station in the first quarter of fiscal year 2028 carrying multiple Tranche 2 Transport Layer data-relay satellites built by Rocket Lab for missile warning and tracking connectivity.",
+      "Across AerospaceQuant's rolling 35-mission global launch tracker, SpaceX now accounts for 17 active missions, more than double China Aerospace Science and Technology Corporation (6) and over four times Rocket Lab (4).",
+      "Track live countdown windows for USSF-321, USSF-491, and 475 global upcoming flights on AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
+      { "label": "U.S. Space Force Space Systems Command", "url": "https://www.ssc.spaceforce.mil/" }
+    ]
+  },
+  {
+    "slug": "nasa-targets-dec-28-artemis-iii-sls-short-stack-rollout-to-pad-39b",
+    "title": "NASA Targets Dec. 28 Artemis III SLS Short Stack Rollout to Pad 39B",
+    "category": "Lunar Exploration",
+    "publishedAt": "2026-12-12T10:40:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/artemis-iii-sls-pad39b.jpg",
+    "imageAlt": "Heavy-lift orange core stage rocket with twin white solid rocket boosters positioned on a coastal Florida launch pad",
+    "excerpt": "NASA plans to roll the Artemis III SLS core stage and twin solid rocket boosters to Launch Pad 39B no earlier than December 28 to validate upgraded liquid-hydrogen quick-disconnects.",
+    "keyTakeaways": [
+      "NASA is targeting no earlier than December 28, 2026 to roll the Artemis III Space Launch System short stack from the Vehicle Assembly Building to Launch Pad 39B.",
+      "The short stack pairs the SLS core stage and twin solid rocket boosters without the upper stage or Orion spacecraft to run a dedicated cryogenic tanking test.",
+      "Engineers will load liquid hydrogen and liquid oxygen and count down to roughly T-30 seconds to verify newly installed quick-disconnect seals designed to eliminate propellant leaks."
+    ],
+    "body": [
+      "NASA has set a target date of no earlier than December 28, 2026 to roll the Artemis III Space Launch System (SLS) short stack out of the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center in Florida. The milestone marks a pivotal hardware integration test aimed at retiring cryogenic propellant loading risks well ahead of final stack integration.",
+      "In its short-stack configuration, the 65-meter SLS core stage and its twin five-segment solid rocket boosters travel to the pad atop the mobile launcher without the Interim Cryogenic Propulsion Stage or the Orion crew spacecraft mounted on top. Isolating the core stage allows launch controllers to focus exclusively on umbilical mating, thermal conditioning, and high-flow cryogenic propellant loading.",
+      "During the Pad 39B tanking test, teams will load super-chilled liquid hydrogen and liquid oxygen into the core stage tanks and execute a simulated terminal countdown down to approximately 30 seconds before ignition. The primary technical objective is validating upgraded quick-disconnect propellant interfaces engineered to prevent the hydrogen seal leaks that slowed earlier Artemis wet dress rehearsals.",
+      "The rollout schedule arrives days after NASA and the Italian Space Agency (ASI) formalized a December 8 lunar surface agreement under which Italy will supply a Multi-Purpose Habitation module supporting 30-day astronaut stays at the lunar south pole in exchange for two future lunar surface flight opportunities.",
+      "Explore orbital transfer delta-v requirements from Low Earth Orbit to Trans-Lunar Injection using AerospaceQuant's Orbital Mechanics Calculator."
+    ],
+    "sources": [
+      { "label": "NASA Artemis Program Updates", "url": "https://www.nasa.gov/humans-in-space/artemis/" },
+      { "label": "NASA Kennedy Space Center", "url": "https://www.nasa.gov/kennedy/" }
+    ]
+  },
+  {
+    "slug": "rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch",
+    "title": "Rocket Lab Wins Lockheed HASTE Missile Defense Flight Before Blizzard",
+    "category": "Hypersonics & Launch",
+    "publishedAt": "2026-12-12T10:15:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/rocket-lab-haste-wallops.jpg",
+    "imageAlt": "Black carbon-composite suborbital launch vehicle standing on a coastal Virginia launch pad at dawn",
+    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket as Launch Complex 2 prepares for the December 14 Blizzard mission.",
+    "keyTakeaways": [
+      "On December 10, 2026, Rocket Lab announced a contract with Lockheed Martin to fly an exo-atmospheric midcourse missile defense payload aboard HASTE in February 2027.",
+      "The self-funded kill-vehicle demonstrator comes from Lockheed Martin's Ignite rapid prototyping unit and will launch from Wallops Island, Virginia.",
+      "Ahead of that contract, Launch Library 2 lists Rocket Lab as Go for two flights in 30 hours: Electron BlackSky Gen-3 6 on December 13 (12:15 UTC) and HASTE Blizzard from Wallops on December 14 (17:30 UTC)."
+    ],
+    "body": [
+      "Rocket Lab is expanding its suborbital defense test cadence with a new contract announced December 10, 2026 for Lockheed Martin. Under the agreement, Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defense demonstration aboard its Hypersonic Accelerator Suborbital Test Electron (HASTE) vehicle in February 2027 from Launch Complex 2 at the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia.",
+      "The payload is a self-funded midcourse kill vehicle developed by Lockheed Martin's Ignite rapid prototyping organization to test guidance and intercept technologies for future integrated air and missile defense architectures. By modifying the orbital Electron booster for suborbital trajectories, HASTE gives defense primes repeatable, high-altitude flight environments and real-world telemetry at a fraction of traditional ballistic test range costs.",
+      "Rocket Lab's immediate flight schedule underscores that dual commercial-and-defense tempo. According to live Launch Library 2 telemetry, Rocket Lab is cleared as Go for its orbital Electron launch carrying BlackSky Gen-3 6 from Mahia Peninsula, New Zealand at 12:15 UTC on December 13, followed less than 30 hours later by the classified suborbital HASTE Blizzard mission from Wallops Launch Area 0C at 17:30 UTC on December 14.",
+      "The new Lockheed Martin booking builds on Rocket Lab's $3.57 billion reported backlog and four active missions in the current global launch window, ranking third worldwide behind SpaceX and China's CASC even as Neutron's inaugural flight shifts into 2027.",
+      "Compare dedicated Electron and rideshare launch economics across any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
+    ],
+    "sources": [
+      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
+      { "label": "Rocket Lab Mission & Press Updates", "url": "https://www.rocketlabusa.com/updates/" }
+    ]
+  },
+  {
     "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",
     "title": "SpaceX NROL-53 Leads Triple Orbital Launch Day Alongside Russian Angara 1.2 and China's Long March 4B",
     "category": "Orbital Launches",

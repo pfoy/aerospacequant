@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-11T22:42:27Z",
+  "fetchedAt": "2026-12-12T11:44:09Z",
   "source": "The Space Devs Launch Library 2 (ll.thespacedevs.com)",
-  "totalScheduledGlobal": 476,
+  "totalScheduledGlobal": 475,
   "totalHistoricalGlobal": 7688,
   "topProviders": [
     {
       "provider": "SpaceX",
-      "count": 16
+      "count": 17
     },
     {
       "provider": "China Aerospace Science and Technology Corporation",
-      "count": 7
+      "count": 6
     },
     {
       "provider": "Rocket Lab",
@@ -44,11 +44,11 @@
     },
     {
       "orbit": "SSO",
-      "count": 8
+      "count": 7
     },
     {
       "orbit": "PO",
-      "count": 5
+      "count": 6
     },
     {
       "orbit": "N/A",
@@ -60,20 +60,6 @@
     }
   ],
   "upcoming": [
-    {
-      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
-      "name": "Long March 4B | Gaofen 7-02",
-      "net": "2026-12-11T03:11:00Z",
-      "status": "Success",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "vehicle": "Long March 4B",
-      "missionType": "Earth Science",
-      "orbit": "SSO",
-      "pad": "Launch Complex 9",
-      "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-      "country": "CHN",
-      "description": "Gaofen 7-02 is an optical satellite for mapping purposes for the National Administration of Surveying, Mapping, and Geoinformation of China (NASMG). It is similar to the earlier Gaofen 7."
-    },
     {
       "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
       "name": "Angara 1.2 | Kosmos (Unknown Payload)",
@@ -174,9 +160,9 @@
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-8\")",
+      "name": "Falcon 9 Block 5 | USSF-491",
       "net": "2026-12-17T02:21:00Z",
-      "status": "TBC",
+      "status": "Go",
       "provider": "SpaceX",
       "vehicle": "Falcon 9",
       "missionType": "Government/Top Secret",
@@ -184,7 +170,7 @@
       "pad": "Space Launch Complex 4E",
       "location": "Vandenberg SFB, CA, USA",
       "country": "USA",
-      "description": "Note: USSF official designation is TBD.  A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.  The Space Data Network Backbone (SDN Backbone) is a proliferated LEO s"
+      "description": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.  The Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as a"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -339,6 +325,20 @@
       "location": "Vandenberg SFB, CA, USA",
       "country": "USA",
       "description": "Tranche 1 Tracking Layer C is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global i"
+    },
+    {
+      "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
+      "name": "Falcon 9 Block 5 | SDA Tranche 1 Tracking Layer D",
+      "net": "2026-12-31T00:00:00Z",
+      "status": "TBD",
+      "provider": "SpaceX",
+      "vehicle": "Falcon 9",
+      "missionType": "Government/Top Secret",
+      "orbit": "PO",
+      "pad": "Space Launch Complex 4E",
+      "location": "Vandenberg SFB, CA, USA",
+      "country": "USA",
+      "description": "Tranche 1 Tracking Layer D is one of five missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Tracking Layer constellation, which will provide global i"
     }
   ],
   "recent": [
