@@ -1,5 +1,113 @@
 [
   {
+    "slug": "texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres",
+    "title": "Texas Parks Advances Review of SpaceX Bid for 1,300 Boca Chica Acres",
+    "category": "Space Infrastructure",
+    "publishedAt": "2026-12-12T12:06:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/spacex-boca-chica-parkland.jpg",
+    "imageAlt": "Coastal South Texas sand dunes, tidal wetlands, and a highway leading toward a distant stainless-steel spaceport launch tower",
+    "excerpt": "Texas Parks and Wildlife opened formal public notice on SpaceX's request to buy roughly 1,300 acres of Boca Chica State Park around Starbase, excluding Boca Chica Beach.",
+    "keyTakeaways": [
+      "At a December 11 special meeting, Texas Parks and Wildlife Commission Chairman Paul Foster directed staff to begin formal public notice and comment on SpaceX's bid to acquire roughly 1,300 acres of Boca Chica State Park.",
+      "SpaceX cited blast perimeters, exclusion zones, and recurring highway closures around Starbase that complicate public recreation and wildlife management on the adjacent dunes and tidal flats.",
+      "The agency emphasized no sale has been finalized and Boca Chica Beach itself is excluded from the proposal, while Governor-elect Gina Hinojosa urged the commission to pause until January 2027."
+    ],
+    "body": [
+      "The Texas Parks and Wildlife Department (TPWD) has initiated the formal public notice and commentary process for SpaceX's proposal to purchase approximately 1,300 acres of Boca Chica State Park in Cameron County, South Texas. At a December 11, 2026 special meeting, Commission Chairman Paul Foster instructed agency staff to launch the land-disposition review covering dunes, wetlands, and tidal flats bordering SpaceX's Starbase orbital launch site.",
+      "SpaceX requested the acquisition to consolidate the safety and security buffer surrounding its dual-pad Starship launch complex. In its rationale, the company pointed to expanding operational exclusion zones, acoustic and blast perimeters, and frequent closures along State Highway 4 that have made it increasingly difficult for state officials to manage the parcels for public recreation.",
+      "State wildlife officials stressed that opening the public input window does not finalize a transfer of ownership, and confirmed that Boca Chica Beach itself is not part of the proposed purchase and would remain open for public access. Even so, the timeline drew immediate political and environmental pushback.",
+      "Texas Governor-elect Gina Hinojosa had requested that the commission delay action on the land disposition until she takes office in January 2027. Conservation organizations, including the American Bird Conservancy and local coastal advocates, also opposed transferring the parcels, emphasizing their role as habitat for migratory shorebirds and threatened coastal species.",
+      "Track Starship Flight 16 and upcoming Starbase orbital windows on AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      { "label": "Texas Parks and Wildlife Department Official Notices", "url": "https://tpwd.texas.gov/" },
+      { "label": "The Texas Tribune State Government Reporting", "url": "https://www.texastribune.org/" }
+    ]
+  },
+  {
+    "slug": "fy27-ndaa-moves-to-dissolve-space-development-agency-and-space-rco",
+    "title": "FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO",
+    "category": "Space Policy",
+    "publishedAt": "2026-12-12T12:04:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/space-force-sda-pae-ops.jpg",
+    "imageAlt": "Military space operations center floor with large curved orbital tracking displays showing satellite trajectories over Earth",
+    "excerpt": "Matching House and Senate FY27 NDAA provisions repeal standalone charters for the SDA and Space RCO, folding their rapid procurement teams into Space Force Portfolio Acquisition Executives.",
+    "keyTakeaways": [
+      "December 2026 House and Senate Fiscal Year 2027 NDAA legislative text includes matching provisions to repeal the standalone statutory authorizations for the Space Development Agency (SDA) and Space Rapid Capabilities Office (Space RCO).",
+      "Personnel, budgets, and active constellation programs will transition into the Department of the Air Force's Portfolio Acquisition Executive (PAE) architecture through late 2027.",
+      "Space Force leaders say the restructuring consolidates fragmented space acquisition into mission-area portfolios such as Missile Warning and Tracking while preserving SDA's rapid spiral-buying model."
+    ],
+    "body": [
+      "Congress is moving to overhaul the Pentagon's space acquisition bureaucracy. Legislative text for the Fiscal Year 2027 National Defense Authorization Act (NDAA) released by both the House and Senate in December 2026 contains matching provisions that dissolve the Space Development Agency (SDA) and the Space Rapid Capabilities Office (Space RCO) as semi-autonomous organizations.",
+      "Under the bills, the statutory charters creating both offices are repealed, and their personnel, contract vehicles, and active satellite programs transition under the Department of the Air Force's new Portfolio Acquisition Executive (PAE) structure. Rather than running parallel acquisition offices with overlapping commercial satellite buys, the Pentagon is grouping space procurement into mission-focused portfolios such as Missile Warning and Tracking and Space-Based Sensing and Targeting.",
+      "Space Force officials noted that the PAE framework has already reached initial operational capability ahead of final legislative enactment, with full organizational alignment scheduled to run through late 2027. Military acquisition leaders emphasized that folding SDA into the PAE hierarchy is meant to scale its rapid, proliferated commercial-satellite buying cadence across the wider Space Force rather than end it.",
+      "The restructuring lands as proliferated Low Earth Orbit constellations move from demonstration into high-rate operational deployment, including Tranche 2 Transport Layer data-relay spacecraft and multi-orbit missile tracking networks built by prime and commercial space contractors.",
+      "Compare audited defense prime financials across Space Force suppliers on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "sources": [
+      { "label": "U.S. Congress NDAA Legislative Text", "url": "https://www.congress.gov/" },
+      { "label": "U.S. Space Force Official News", "url": "https://www.spaceforce.mil/News/" }
+    ]
+  },
+  {
+    "slug": "rtx-completes-53m-andover-expansion-to-scale-ltamds-radar-output",
+    "title": "RTX Completes $53M Andover Expansion to Scale LTAMDS Radar Output",
+    "category": "Defense Manufacturing",
+    "publishedAt": "2026-12-12T12:02:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/rtx-ltamds-andover-radar.jpg",
+    "imageAlt": "360-degree phased-array military air and missile defense radar unit undergoing final assembly inside a bright defense aerospace factory",
+    "excerpt": "Raytheon added 23,000 square feet of automated final-integration floor space in Andover, Massachusetts to accelerate 360-degree air and missile defense radar deliveries for the U.S. Army and Poland.",
+    "keyTakeaways": [
+      "On December 10, 2026, RTX business unit Raytheon announced completion of a $53 million capital expansion adding 23,000 square feet at its Andover, Massachusetts manufacturing campus.",
+      "The expanded site serves as the primary final integration hub for the Lower Tier Air and Missile Defense Sensor (LTAMDS), a 360-degree radar built to track drones, cruise missiles, and hypersonic threats.",
+      "The Andover buildout follows a separate $100 million investment earlier in 2026 in Portsmouth, Rhode Island to expand LTAMDS testing and Patriot interceptor subcomponent capacity."
+    ],
+    "body": [
+      "RTX business unit Raytheon announced on December 10, 2026 that it has completed a $53 million capital expansion at its Andover, Massachusetts manufacturing campus to accelerate production of the Lower Tier Air and Missile Defense Sensor (LTAMDS). The project adds 23,000 square feet of automated production and integration floor space to a defense electronics hub that has operated since 1980.",
+      "Andover serves as the primary final integration facility for LTAMDS radars destined for both the U.S. Army and international defense customers, including Poland. Designed as the next-generation replacement for legacy Patriot radars, LTAMDS uses three gallium-nitride-powered active electronically scanned array panels to eliminate blind spots with continuous 360-degree coverage against drones, ballistic missiles, and maneuvering hypersonic weapons.",
+      "The $53 million Andover completion follows a separate $100 million capital expansion initiated earlier in 2026 at Raytheon's Portsmouth, Rhode Island site, which expanded LTAMDS test ranges and Patriot interceptor subcomponent lines. Together, the New England investments reflect sustained backlog pressure across integrated air and missile defense programs.",
+      "According to audited SEC Form 10-K filings tracked on AerospaceQuant, RTX generated $88.60 billion in annual revenue and $6.73 billion in net income, ranking second in total top-line scale among the twelve tracked US aerospace and defense primes.",
+      "Calculate line-of-sight radar detection ranges against low-altitude cruise missiles and high-altitude threats in AerospaceQuant's Radar Horizon Calculator."
+    ],
+    "sources": [
+      { "label": "RTX Official Newsroom", "url": "https://www.rtx.com/news" },
+      { "label": "SEC EDGAR RTX Corporation Form 10-K", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "astroscale-adras-j-debris-inspector-completes-accelerated-leo-reentry",
+    "title": "Astroscale ADRAS-J Debris Inspector Completes Accelerated LEO Reentry",
+    "category": "Orbital Sustainability",
+    "publishedAt": "2026-12-12T12:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/astroscale-adras-j-debris.jpg",
+    "imageAlt": "Compact orbital servicing spacecraft flying in close proximity beside a discarded upper-stage rocket body above Earth's horizon",
+    "excerpt": "After capturing the first 15-meter close-range inspection imagery of an abandoned H-IIA rocket body, Astroscale's ADRAS-J burned up on December 8 following controlled orbital lowering.",
+    "keyTakeaways": [
+      "Astroscale's ADRAS-J (Active Debris Removal by Astroscale-Japan) spacecraft completed an accelerated atmospheric reentry on December 8, 2026.",
+      "The mission achieved the world's first safe rendezvous and close-range characterization within 15 meters (50 feet) of an unprepared, tumbling H-IIA upper-stage rocket body in Low Earth Orbit.",
+      "Controlled orbital lowering began March 5, 2026 and end-of-life passivation finished October 13, 2026, validating rendezvous and proximity operations ahead of the follow-on ADRAS-J2 removal mission."
+    ],
+    "body": [
+      "Astroscale's pioneering orbital debris inspection spacecraft, ADRAS-J (Active Debris Removal by Astroscale-Japan), reentered Earth's atmosphere on December 8, 2026, closing out a milestone campaign in rendezvous and proximity operations (RPO). Rather than letting the retired spacecraft linger under legacy 25-year post-mission disposal norms, Astroscale actively lowered its orbit to meet stricter modern Low Earth Orbit sustainability standards.",
+      "During its primary mission, ADRAS-J achieved the first-ever safe close-range approach and multi-angle characterization of a large, unprepared piece of orbital debris: a discarded Japanese H-IIA upper-stage rocket body tumbling without navigation beacons or docking rings. Flying within 15 meters (50 feet) of the spent stage, the spacecraft gathered structural and attitude imagery critical for planning mechanical capture.",
+      "Following mission completion, flight controllers initiated controlled orbital lowering on March 5, 2026 to steepen atmospheric drag and shorten residual orbital lifetime. Final passivation and disposal steps concluded on October 13, 2026 to vent residual energy and eliminate fragmentation or radio-interference risks prior to the December 8 burn-up.",
+      "Operational telemetry and relative-navigation algorithms proven on ADRAS-J feed directly into its successor, ADRAS-J2, which is designed to physically grapple and deorbit a large rocket body as orbital congestion intensifies across commercial broadband shells.",
+      "Inspect live Low Earth Orbit station altitudes and orbital decay dynamics on AerospaceQuant's Orbit Tracker, or compute orbital lowering delta-v in our Hohmann Transfer Calculator."
+    ],
+    "sources": [
+      { "label": "Astroscale Official Mission Updates", "url": "https://astroscale.com/news/" },
+      { "label": "CelesTrak NORAD Orbital Telemetry", "url": "https://celestrak.org/" }
+    ]
+  },
+  {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
     "title": "Blue Origin Raises $10B+ at $140B Valuation After 120 New Glenn Orders",
     "category": "Space Economics",
