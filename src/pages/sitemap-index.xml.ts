@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import primesData from '../data/defense_primes.json';
+import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -9,6 +10,7 @@ export const GET: APIRoute = () => {
   const staticUrls = [
     '/',
     '/launches/',
+    '/vehicles/',
     '/defense/',
     '/satellites/',
     '/calculators/',
@@ -25,6 +27,10 @@ export const GET: APIRoute = () => {
 
   const entries = [
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
+    ...LAUNCH_VEHICLES.map((v) => ({
+      path: `/vehicles/${v.slug}/`,
+      lastmod: today,
+    })),
     ...primesData.companies.map((c) => ({
       path: `/defense/${c.ticker.toLowerCase()}/`,
       lastmod: primesMod,

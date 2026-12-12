@@ -8,6 +8,7 @@ export const EDITORIAL_EMAIL = 'editorial@aerospacequant.com';
 
 export const NAV_LINKS = [
   { label: 'Launches', href: '/launches/' },
+  { label: 'Vehicles', href: '/vehicles/' },
   { label: 'Defense Primes', href: '/defense/' },
   { label: 'Orbit Tracker', href: '/satellites/' },
   { label: 'Calculators', href: '/calculators/' },

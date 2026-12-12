@@ -1,0 +1,230 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import { LAUNCH_VEHICLES, type LaunchVehicle } from '../../data/launch_vehicles';
+
+export function getStaticPaths() {
+  return LAUNCH_VEHICLES.map((vehicle) => ({
+    params: { slug: vehicle.slug },
+    props: { vehicle },
+  }));
+}
+
+interface Props {
+  vehicle: LaunchVehicle;
+}
+
+const { vehicle } = Astro.props;
+
+const sortedByLeo = [...LAUNCH_VEHICLES].sort((a, b) => b.payloadLeoKg - a.payloadLeoKg);
+const sortedByCost = [...LAUNCH_VEHICLES].sort((a, b) => a.costPerKgLeo - b.costPerKgLeo);
+const leoRank = sortedByLeo.findIndex((v) => v.slug === vehicle.slug) + 1;
+const costRank = sortedByCost.findIndex((v) => v.slug === vehicle.slug) + 1;
+
+const liftoffTwr = vehicle.liftoffThrustKN / (vehicle.liftoffMassTons * 9.80665);
+const upperStage = vehicle.stages[vehicle.stages.length - 1];
+const payloadFractionPct = (vehicle.payloadLeoKg / (vehicle.liftoffMassTons * 1000)) * 100;
+
+const peers = LAUNCH_VEHICLES.filter((v) => v.slug !== vehicle.slug)
+  .sort((a, b) => Math.abs(a.payloadLeoKg - vehicle.payloadLeoKg) - Math.abs(b.payloadLeoKg - vehicle.payloadLeoKg))
+  .slice(0, 4);
+
+const priceDisplay =
+  vehicle.estPriceM >= 1000
+    ? `$${(vehicle.estPriceM / 1000).toFixed(2)}B`
+    : `$${vehicle.estPriceM.toFixed(1)}M`;
+
+const pageTitle = `${vehicle.name} Specs, Payload to LEO/GTO, Isp & $/kg Economics`;
+const pageDesc = `${vehicle.operator} ${vehicle.name} technical specifications: ${vehicle.payloadLeoKg.toLocaleString()} kg to LEO, ${vehicle.payloadGtoKg ? `${vehicle.payloadGtoKg.toLocaleString()} kg to GTO, ` : ''}${upperStage.ispVacSec}s upper-stage Isp, ${priceDisplay} estimated price ($${vehicle.costPerKgLeo.toLocaleString()}/kg), and reliability benchmarks.`;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: pageTitle,
+  description: pageDesc,
+  author: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  mainEntityOfPage: `${SITE_URL}/vehicles/${vehicle.slug}/`,
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={jsonLd}>
+  <div class="page-header">
+    <p class="eyebrow">
+      <a href="/vehicles/">Launch Vehicles</a> / {vehicle.operator} &middot; {vehicle.country}
+    </p>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;">
+      <span class="badge badge-indigo">{vehicle.classTier}</span>
+      <span class:list={['badge', vehicle.reusability === 'Expendable' ? 'badge-amber' : 'badge-teal']}>
+        {vehicle.reusability}
+      </span>
+      <span class:list={['badge', vehicle.status === 'Active' ? 'badge-teal' : 'badge-amber']}>
+        {vehicle.status}
+      </span>
+    </div>
+    <h1>{vehicle.name} Specs &amp; Launch Economics</h1>
+    <p class="lead">{vehicle.summary}</p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Payload to LEO</div>
+      <div class="kpi-value">{vehicle.payloadLeoKg.toLocaleString()} kg</div>
+      <div class="kpi-sub">Rank #{leoRank} of {LAUNCH_VEHICLES.length} ({payloadFractionPct.toFixed(2)}% wet mass)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Payload to GTO</div>
+      <div class="kpi-value">
+        {vehicle.payloadGtoKg ? `${vehicle.payloadGtoKg.toLocaleString()} kg` : 'LEO / SSO'}
+      </div>
+      <div class="kpi-sub">
+        {vehicle.payloadSsoKg ? `SSO capacity: ${vehicle.payloadSsoKg.toLocaleString()} kg` : 'Dedicated high-energy / lunar class'}
+      </div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Est. Cost / kg (LEO)</div>
+      <div class="kpi-value" style="color:var(--teal);">${vehicle.costPerKgLeo.toLocaleString()}</div>
+      <div class="kpi-sub">Est. {priceDisplay} / flight (Rank #{costRank} lowest)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Upper-Stage Vacuum I<sub>sp</sub></div>
+      <div class="kpi-value" style="color:var(--indigo);">{upperStage.ispVacSec} s</div>
+      <div class="kpi-sub">Liftoff TWR: {liftoffTwr.toFixed(2)} ({vehicle.liftoffThrustKN.toLocaleString()} kN)</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Stage-by-Stage Propulsion &amp; Specific Impulse</h2>
+    <span class="badge badge-teal">{vehicle.stages.length} Propulsion Elements</span>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Stage / Element</th>
+          <th>Engines</th>
+          <th>Propellant</th>
+          <th class="num">Thrust</th>
+          <th class="num">Vacuum I<sub>sp</sub></th>
+        </tr>
+      </thead>
+      <tbody>
+        {vehicle.stages.map((s) => (
+          <tr>
+            <td style="font-weight:700;">{s.stage}</td>
+            <td>{s.engines}</td>
+            <td><span class="badge badge-indigo">{s.propellant}</span></td>
+            <td class="num">{s.thrustKN}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">{s.ispVacSec} s</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.25rem;margin-bottom:10px;">Vehicle Architecture &amp; Pad Specs</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Operator / Prime</td>
+              <td class="num">{vehicle.operator}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Maiden Flight Year</td>
+              <td class="num">{vehicle.firstFlightYear}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Height &times; Core Diameter</td>
+              <td class="num">{vehicle.heightM} m &times; {vehicle.diameterM} m</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Payload Fairing Diameter</td>
+              <td class="num">{vehicle.fairingDiameterM} m</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Liftoff Wet Mass</td>
+              <td class="num">{vehicle.liftoffMassTons.toLocaleString()} t</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Liftoff Thrust / TWR</td>
+              <td class="num">{vehicle.liftoffThrustKN.toLocaleString()} kN ({liftoffTwr.toFixed(2)})</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Primary Launch Sites</td>
+              <td class="num">{vehicle.launchSites.join('; ')}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.25rem;margin-bottom:10px;">Unit Economics &amp; Reliability</h2>
+      <p style="margin:0 0 14px;font-size:14.5px;color:var(--ink-secondary);">{vehicle.economicsAnalysis}</p>
+      <div class="takeaway-box" style="margin:14px 0 0;">
+        <div class="kpi-label" style="margin-bottom:4px;">Flight Heritage &amp; Reliability</div>
+        <div style="font-weight:700;color:var(--ink);margin-bottom:4px;">{vehicle.reliabilityRating}</div>
+        <p style="margin:0;font-size:14px;color:var(--ink-secondary);">{vehicle.reliabilityDetail}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Key Engineering Highlights</h2>
+      <ul style="margin:0;padding-left:20px;color:var(--ink-secondary);font-size:14.5px;">
+        {vehicle.technicalHighlights.map((hl) => (
+          <li style="margin-bottom:8px;">{hl}</li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Run {vehicle.name} Physics &amp; Cost Models</h2>
+      <ul style="margin:0;padding-left:20px;font-size:14.5px;">
+        <li style="margin-bottom:8px;">
+          <a href="/calculators/launch-cost-per-kg/" style="font-weight:600;">Orbital Launch Cost ($/kg) Calculator</a>: Benchmark {vehicle.name} against rideshare and dedicated competitors.
+        </li>
+        <li style="margin-bottom:8px;">
+          <a href="/calculators/rocket-delta-v/" style="font-weight:600;">Tsiolkovsky Rocket Delta-V Calculator</a>: Test {upperStage.ispVacSec}s upper-stage I<sub>sp</sub> mass ratios.
+        </li>
+        <li style="margin-bottom:8px;">
+          <a href="/calculators/thrust-to-weight/" style="font-weight:600;">Rocket Thrust-to-Weight Calculator</a>: Model liftoff acceleration at {vehicle.liftoffThrustKN.toLocaleString()} kN thrust.
+        </li>
+        {vehicle.relatedPrime && (
+          <li style="margin-bottom:0;">
+            <a href={`/defense/${vehicle.relatedPrime.ticker.toLowerCase()}/`} style="font-weight:600;">
+              {vehicle.relatedPrime.name} ({vehicle.relatedPrime.ticker}) SEC 10-K Profile
+            </a>: {vehicle.relatedPrime.role}
+          </li>
+        )}
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Closest Payload-Class Competitors</h2>
+    <a href="/vehicles/" class="section-link">Full 14-Vehicle Database &rarr;</a>
+  </div>
+  <div class="grid-4">
+    {peers.map((p) => (
+      <a
+        href={`/vehicles/${p.slug}/`}
+        class="card"
+        style="display:block;color:inherit;text-decoration:none;padding:14px 16px;"
+      >
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <span class="badge badge-indigo">{p.classTier}</span>
+          <span class="mono" style="font-size:12px;font-weight:700;color:var(--teal);">${p.costPerKgLeo.toLocaleString()}/kg</span>
+        </div>
+        <div style="font-weight:700;font-size:14.5px;color:var(--ink);margin-bottom:3px;">{p.name}</div>
+        <div style="font-size:12.5px;color:var(--ink-muted);">
+          {p.payloadLeoKg.toLocaleString()} kg LEO &middot; {p.operator}
+        </div>
+      </a>
+    ))}
+  </div>
+</BaseLayout>
