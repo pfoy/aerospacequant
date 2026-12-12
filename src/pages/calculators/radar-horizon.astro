@@ -1,0 +1,132 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Radar Horizon Distance & RF Line-of-Sight Calculator"
+  description="Calculate 4/3-Earth atmospheric RF radar horizon, geometric optical horizon, and combined radar-to-target detection distance in km, nautical miles, and statute miles."
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Defense RF &amp; Sensors</p>
+    <h1>Radar Horizon Distance &amp; Line-of-Sight Calculator</h1>
+    <p class="lead">
+      Evaluates standard atmospheric RF refraction using the 4/3 effective Earth radius model: <code>d<sub>radar</sub> = 4.124 &times; (&radic;h<sub>r</sub> + &radic;h<sub>t</sub>)</code> km, where heights are in meters.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Radar &amp; Target Geometry</h3>
+      <div class="field">
+        <label for="preset">Tactical Scenario Preset</label>
+        <select id="preset">
+          <option value="custom">Custom Heights</option>
+          <option value="25,15" selected>Aegis Destroyer Mast (25 m) vs. Sea-Skimming Missile (15 m)</option>
+          <option value="25,10000">Aegis Destroyer Mast (25 m) vs. High-Altitude Aircraft (10,000 m)</option>
+          <option value="9000,15">E-2D / AWACS Airborne Radar (9,000 m) vs. Low Target (15 m)</option>
+          <option value="12,3000">Ground Patriot / LTAMDS Radar (12 m) vs. Cruise Target (3,000 m)</option>
+          <option value="500,400000">Mountain Tracking Radar (500 m) vs. LEO Satellite (400 km)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="hr">Radar Antenna Height h<sub>r</sub> (meters above MSL)</label>
+        <input id="hr" type="number" value="25" min="0" max="500000" step="1" />
+      </div>
+      <div class="field">
+        <label for="ht">Target Altitude h<sub>t</sub> (meters above MSL)</label>
+        <input id="ht" type="number" value="15" min="0" max="1000000" step="5" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Total RF Radar Horizon (4/3 Earth Model)</div>
+      <div class="result-big" id="out-rf-km">36.6 km</div>
+      <div class="result-row">
+        <span>Total RF Range (Nautical Miles)</span>
+        <span id="out-rf-nm">19.8 NM</span>
+      </div>
+      <div class="result-row">
+        <span>Total RF Range (Statute Miles)</span>
+        <span id="out-rf-mi">22.7 mi</span>
+      </div>
+      <div class="result-row">
+        <span>Geometric Optical Line-of-Sight</span>
+        <span id="out-opt-km">31.7 km (17.1 NM)</span>
+      </div>
+      <div class="result-row">
+        <span>Radar-Only Horizon to Surface</span>
+        <span id="out-hr-only">20.6 km</span>
+      </div>
+      <div class="result-row">
+        <span>Target-Only Horizon to Surface</span>
+        <span id="out-ht-only">16.0 km</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Standard Atmospheric RF Refraction vs. Optical Horizon</h2>
+    <a href="/calculators/satellite-link-budget/" class="section-link">SatCom RF Link Budget &rarr;</a>
+  </div>
+  <div class="card prose" style="max-width:none;">
+    <p>
+      Under standard tropospheric pressure and humidity gradients, microwave radar beams bend slightly downward toward Earth's curvature. Radar engineers account for this atmospheric refraction by replacing Earth's true radius (6,371 km) with an effective radius of <strong>4/3 &times; R<sub>E</sub> (8,495 km)</strong>, extending line-of-sight RF detection roughly 15% beyond the geometric optical horizon.
+    </p>
+    <p style="margin-bottom:0;">
+      This curvature limit explains why surface warships rely on airborne early warning (AEW) aircraft such as the E-2D Hawkeye or elevated sensor towers to detect low-altitude, sea-skimming anti-ship missiles well before they breach the shipboard mast horizon.
+    </p>
+  </div>
+
+  <script is:inline>
+    const presetEl = document.getElementById('preset');
+    const hrEl = document.getElementById('hr');
+    const htEl = document.getElementById('ht');
+
+    function calcHorizon() {
+      const hr = Math.max(0, parseFloat(hrEl.value) || 0);
+      const ht = Math.max(0, parseFloat(htEl.value) || 0);
+
+      // Exact spherical horizon with 4/3 Earth radius (8494.8 km) and true Earth radius (6371.0 km)
+      const reEff = 8494.8;
+      const reTrue = 6371.0;
+      const hrKm = hr / 1000;
+      const htKm = ht / 1000;
+
+      const dRfRadar = Math.sqrt(2 * reEff * hrKm + hrKm * hrKm);
+      const dRfTarget = Math.sqrt(2 * reEff * htKm + htKm * htKm);
+      const dRfTotal = dRfRadar + dRfTarget;
+
+      const dOptTotal =
+        Math.sqrt(2 * reTrue * hrKm + hrKm * hrKm) +
+        Math.sqrt(2 * reTrue * htKm + htKm * htKm);
+
+      const rfNm = dRfTotal / 1.852;
+      const rfMi = dRfTotal / 1.609344;
+      const optNm = dOptTotal / 1.852;
+
+      document.getElementById('out-rf-km').textContent = `${dRfTotal.toFixed(1)} km`;
+      document.getElementById('out-rf-nm').textContent = `${rfNm.toFixed(1)} NM`;
+      document.getElementById('out-rf-mi').textContent = `${rfMi.toFixed(1)} mi`;
+      document.getElementById('out-opt-km').textContent = `${dOptTotal.toFixed(1)} km (${optNm.toFixed(1)} NM)`;
+      document.getElementById('out-hr-only').textContent = `${dRfRadar.toFixed(1)} km`;
+      document.getElementById('out-ht-only').textContent = `${dRfTarget.toFixed(1)} km`;
+    }
+
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value !== 'custom') {
+        const [a, b] = presetEl.value.split(',');
+        hrEl.value = a;
+        htEl.value = b;
+        calcHorizon();
+      }
+    });
+
+    [hrEl, htEl].forEach((el) =>
+      el.addEventListener('input', () => {
+        presetEl.value = 'custom';
+        calcHorizon();
+      })
+    );
+    calcHorizon();
+  </script>
+</BaseLayout>

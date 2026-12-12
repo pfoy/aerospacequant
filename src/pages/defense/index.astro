@@ -69,8 +69,14 @@ const datasetSchema = {
       <tbody>
         {primesData.companies.map((c) => (
           <tr data-text={`${c.ticker} ${c.name} ${c.segment}`.toLowerCase()}>
-            <td><span class="ticker-pill">{c.ticker}</span></td>
-            <td style="font-weight:700;">{c.name}</td>
+            <td>
+              <a href={`/defense/${c.ticker.toLowerCase()}/`} style="text-decoration:none;">
+                <span class="ticker-pill">{c.ticker}</span>
+              </a>
+            </td>
+            <td style="font-weight:700;">
+              <a href={`/defense/${c.ticker.toLowerCase()}/`} style="color:var(--ink);">{c.name}</a>
+            </td>
             <td><span class="badge badge-indigo">{c.segment}</span></td>
             <td class="num" style="font-weight:700;">${c.revenueB.toFixed(2)}B</td>
             <td class="num" style={c.netIncomeB < 0 ? 'color:var(--crimson);font-weight:700;' : 'color:var(--teal);font-weight:700;'}>

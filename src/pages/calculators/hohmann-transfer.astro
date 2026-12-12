@@ -1,0 +1,186 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Hohmann Transfer Orbit Delta-V & Flight Time Calculator"
+  description="Calculate exact first-burn Delta-V, circularization Delta-V, total Hohmann transfer Delta-V, semi-major axis, and transfer time between any two circular Earth orbits."
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Astrodynamics</p>
+    <h1>Hohmann Transfer Orbit Delta-V Calculator</h1>
+    <p class="lead">
+      Compute the two-impulse minimum-energy elliptical transfer between coplanar circular Earth orbits using <code>&mu; = 398,600.4418 km<sup>3</sup>/s<sup>2</sup></code> and mean equatorial radius <code>R<sub>E</sub> = 6,378.137 km</code>.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Transfer Orbit Parameters</h3>
+      <div class="field">
+        <label for="preset">Mission Preset</label>
+        <select id="preset">
+          <option value="custom">Custom Coplanar Earth Transfer</option>
+          <option value="200,35786" selected>LEO Parking (200 km) to GEO (35,786 km)</option>
+          <option value="200,420">LEO Insertion (200 km) to ISS (420 km)</option>
+          <option value="300,20200">LEO (300 km) to GPS MEO (20,200 km)</option>
+          <option value="400,550">LEO (400 km) to Starlink Shell (550 km)</option>
+          <option value="200,384400">LEO (200 km) to Lunar Distance (384,400 km)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="h1">Initial Circular Orbit Altitude h<sub>1</sub> (km)</label>
+        <input id="h1" type="number" value="200" min="100" max="500000" step="10" />
+      </div>
+      <div class="field">
+        <label for="h2">Target Circular Orbit Altitude h<sub>2</sub> (km)</label>
+        <input id="h2" type="number" value="35786" min="100" max="500000" step="10" />
+      </div>
+      <p style="font-size:13px;color:var(--ink-muted);margin:10px 0 0;">
+        Note: Assumes coplanar circular orbits without plane-change inclination burns. Real GTO-to-GEO missions launched from Cape Canaveral (28.5 deg) require additional plane-change Delta-V.
+      </p>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Total Hohmann Transfer Delta-V</div>
+      <div class="result-big" id="out-dv-total">3,935 m/s</div>
+      <div class="result-row">
+        <span>First Burn (&Delta;v<sub>1</sub> Injection)</span>
+        <span id="out-dv1">2,457 m/s</span>
+      </div>
+      <div class="result-row">
+        <span>Second Burn (&Delta;v<sub>2</sub> Circularization)</span>
+        <span id="out-dv2">1,478 m/s</span>
+      </div>
+      <div class="result-row">
+        <span>Transfer Flight Time (Half-Period)</span>
+        <span id="out-tof">5.26 hours (315.4 min)</span>
+      </div>
+      <div class="result-row">
+        <span>Transfer Semi-Major Axis (a<sub>t</sub>)</span>
+        <span id="out-sma">24,371 km</span>
+      </div>
+      <div class="result-row">
+        <span>Initial / Target Circular Speed</span>
+        <span id="out-speeds">7.78 / 3.07 km/s</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Reference Earth Orbital Transfer Budgets</h2>
+    <a href="/calculators/rocket-delta-v/" class="section-link">Rocket Delta-V Tool &rarr;</a>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Mission Profile</th>
+          <th class="num">h<sub>1</sub> (km)</th>
+          <th class="num">h<sub>2</sub> (km)</th>
+          <th class="num">&Delta;v<sub>1</sub> (m/s)</th>
+          <th class="num">&Delta;v<sub>2</sub> (m/s)</th>
+          <th class="num">Total &Delta;v</th>
+          <th class="num">Transfer Time</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:700;">LEO to ISS Rendezvous</td>
+          <td class="num">200</td>
+          <td class="num">420</td>
+          <td class="num">64</td>
+          <td class="num">63</td>
+          <td class="num" style="font-weight:700;color:var(--teal);">127 m/s</td>
+          <td class="num">45.4 min</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">LEO to GPS MEO</td>
+          <td class="num">300</td>
+          <td class="num">20,200</td>
+          <td class="num">2,126</td>
+          <td class="num">1,572</td>
+          <td class="num" style="font-weight:700;color:var(--teal);">3,698 m/s</td>
+          <td class="num">3.15 hrs</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">LEO to GEO (Coplanar)</td>
+          <td class="num">200</td>
+          <td class="num">35,786</td>
+          <td class="num">2,457</td>
+          <td class="num">1,478</td>
+          <td class="num" style="font-weight:700;color:var(--teal);">3,935 m/s</td>
+          <td class="num">5.26 hrs</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">LEO to Lunar Distance (TLI)</td>
+          <td class="num">200</td>
+          <td class="num">384,400</td>
+          <td class="num">3,132</td>
+          <td class="num">831</td>
+          <td class="num" style="font-weight:700;color:var(--teal);">3,963 m/s</td>
+          <td class="num">4.95 days</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const MU = 398600.4418;
+    const RE = 6378.137;
+    const presetEl = document.getElementById('preset');
+    const h1El = document.getElementById('h1');
+    const h2El = document.getElementById('h2');
+
+    function calcHohmann() {
+      const h1 = Math.max(100, parseFloat(h1El.value) || 200);
+      const h2 = Math.max(100, parseFloat(h2El.value) || 35786);
+      const r1 = RE + h1;
+      const r2 = RE + h2;
+      const a = 0.5 * (r1 + r2);
+
+      const v1 = Math.sqrt(MU / r1);
+      const v2 = Math.sqrt(MU / r2);
+      const vt1 = Math.sqrt(MU * (2 / r1 - 1 / a));
+      const vt2 = Math.sqrt(MU * (2 / r2 - 1 / a));
+
+      const dv1 = Math.abs(vt1 - v1) * 1000;
+      const dv2 = Math.abs(v2 - vt2) * 1000;
+      const dvTotal = dv1 + dv2;
+      const tofSec = Math.PI * Math.sqrt((a * a * a) / MU);
+      const tofMin = tofSec / 60;
+      const tofHrs = tofMin / 60;
+
+      let tofStr = `${tofMin.toFixed(1)} min`;
+      if (tofHrs >= 48) {
+        tofStr = `${(tofHrs / 24).toFixed(2)} days (${tofHrs.toFixed(1)} hrs)`;
+      } else if (tofHrs >= 1.5) {
+        tofStr = `${tofHrs.toFixed(2)} hours (${tofMin.toFixed(1)} min)`;
+      }
+
+      document.getElementById('out-dv-total').textContent = Math.round(dvTotal).toLocaleString() + ' m/s';
+      document.getElementById('out-dv1').textContent = Math.round(dv1).toLocaleString() + ' m/s';
+      document.getElementById('out-dv2').textContent = Math.round(dv2).toLocaleString() + ' m/s';
+      document.getElementById('out-tof').textContent = tofStr;
+      document.getElementById('out-sma').textContent = Math.round(a).toLocaleString() + ' km';
+      document.getElementById('out-speeds').textContent = `${v1.toFixed(2)} / ${v2.toFixed(2)} km/s`;
+    }
+
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value !== 'custom') {
+        const [a, b] = presetEl.value.split(',');
+        h1El.value = a;
+        h2El.value = b;
+        calcHohmann();
+      }
+    });
+
+    [h1El, h2El].forEach((el) =>
+      el.addEventListener('input', () => {
+        presetEl.value = 'custom';
+        calcHohmann();
+      })
+    );
+    calcHohmann();
+  </script>
+</BaseLayout>

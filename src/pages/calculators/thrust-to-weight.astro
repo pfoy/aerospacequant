@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Rocket Thrust-to-Weight Ratio (TWR) & Liftoff Acceleration Calculator"
+  description="Calculate rocket liftoff Thrust-to-Weight Ratio (TWR), net upward acceleration in m/s2 and g, thrust margin, and propellant mass flow rate on Earth, Moon, or Mars."
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Propulsion</p>
+    <h1>Rocket Thrust-to-Weight Ratio (TWR) Calculator</h1>
+    <p class="lead">
+      Compute liftoff <code>TWR = F / (m &times; g)</code>, initial upward acceleration, and propellant burn rate across orbital launch vehicles and lunar/Martian landers.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Vehicle &amp; Gravity Parameters</h3>
+      <div class="field">
+        <label for="preset">Vehicle Preset</label>
+        <select id="preset">
+          <option value="custom">Custom Vehicle</option>
+          <option value="7607,549,282,9.80665" selected>SpaceX Falcon 9 Block 5 (9x Merlin 1D)</option>
+          <option value="74400,5000,327,9.80665">SpaceX Starship / Super Heavy (33x Raptor)</option>
+          <option value="224,13,311,9.80665">Rocket Lab Electron (9x Rutherford)</option>
+          <option value="17100,1300,310,9.80665">Blue Origin New Glenn (7x BE-4)</option>
+          <option value="13100,720,310,9.80665">ULA Vulcan Centaur VC2 (2x BE-4 + 2x GEM 63XL)</option>
+          <option value="45,15.2,311,1.62">Apollo Lunar Module Descent Stage (Moon)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="thrust">Total Sea-Level / Liftoff Thrust F (kN)</label>
+        <input id="thrust" type="number" value="7607" min="0.1" step="10" />
+      </div>
+      <div class="field">
+        <label for="mass">Vehicle Wet Mass at Ignition m<sub>0</sub> (metric tons)</label>
+        <input id="mass" type="number" value="549" min="0.05" step="1" />
+      </div>
+      <div class="field">
+        <label for="isp">Engine Specific Impulse I<sub>sp</sub> (seconds, for mass flow)</label>
+        <input id="isp" type="number" value="282" min="50" max="5000" step="1" />
+      </div>
+      <div class="field">
+        <label for="grav">Local Surface Gravity g (m/s<sup>2</sup>)</label>
+        <select id="grav">
+          <option value="9.80665" selected>Earth (9.80665 m/s2)</option>
+          <option value="1.62">Moon (1.62 m/s2)</option>
+          <option value="3.72076">Mars (3.72 m/s2)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Liftoff Thrust-to-Weight Ratio</div>
+      <div class="result-big" id="out-twr">1.41</div>
+      <div class="result-row">
+        <span>Flight Feasibility</span>
+        <span id="out-status">Nominal Orbital Liftoff</span>
+      </div>
+      <div class="result-row">
+        <span>Net Upward Acceleration</span>
+        <span id="out-accel">4.05 m/s2 (0.41 g)</span>
+      </div>
+      <div class="result-row">
+        <span>Vehicle Weight at Pad</span>
+        <span id="out-weight">5,384 kN</span>
+      </div>
+      <div class="result-row">
+        <span>Excess Thrust Margin</span>
+        <span id="out-margin">+2,223 kN</span>
+      </div>
+      <div class="result-row">
+        <span>Propellant Mass Flow Rate</span>
+        <span id="out-mdot">2,751 kg/s</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Why Liftoff TWR Matters in Launch Vehicle Design</h2>
+    <a href="/calculators/rocket-delta-v/" class="section-link">Delta-V Calculator &rarr;</a>
+  </div>
+  <div class="card prose" style="max-width:none;">
+    <p>
+      An orbital rocket must achieve a sea-level Thrust-to-Weight Ratio greater than 1.0 simply to clear the launch pad. In practice, liquid-fueled orbital boosters target a liftoff TWR between <strong>1.15 and 1.50</strong>: too low a TWR wastes propellant fighting gravity drag during vertical ascent, while an excessively high TWR drives higher aerodynamic loads at Max-Q and requires heavier engine hardware.
+    </p>
+    <p style="margin-bottom:0;">
+      Upper stages operating in vacuum can fly efficiently with TWR well below 1.0 (often 0.5 to 0.9) because horizontal orbital velocity provides centrifugal support against gravity while the stage accelerates to insertion speed.
+    </p>
+  </div>
+
+  <script is:inline>
+    const G0 = 9.80665;
+    const presetEl = document.getElementById('preset');
+    const thrustEl = document.getElementById('thrust');
+    const massEl = document.getElementById('mass');
+    const ispEl = document.getElementById('isp');
+    const gravEl = document.getElementById('grav');
+
+    function calcTwr() {
+      const thrustKN = Math.max(0.01, parseFloat(thrustEl.value) || 7607);
+      const massTons = Math.max(0.01, parseFloat(massEl.value) || 549);
+      const isp = Math.max(10, parseFloat(ispEl.value) || 282);
+      const g = parseFloat(gravEl.value) || G0;
+
+      const massKg = massTons * 1000;
+      const weightKN = (massKg * g) / 1000;
+      const twr = thrustKN / weightKN;
+      const netAccel = (twr - 1) * g;
+      const netG = netAccel / G0;
+      const marginKN = thrustKN - weightKN;
+      const mdot = (thrustKN * 1000) / (isp * G0);
+
+      let status = 'Cannot Lift Off (TWR <= 1.0)';
+      if (twr >= 1.8) status = 'High-TWR Solid / Rapid Ascent';
+      else if (twr >= 1.15) status = 'Nominal Orbital Liftoff';
+      else if (twr > 1.0) status = 'Marginal Liftoff (High Gravity Loss)';
+
+      document.getElementById('out-twr').textContent = twr.toFixed(2);
+      document.getElementById('out-status').textContent = status;
+      document.getElementById('out-accel').textContent = `${netAccel.toFixed(2)} m/s2 (${netG.toFixed(2)} g)`;
+      document.getElementById('out-weight').textContent = `${Math.round(weightKN).toLocaleString()} kN`;
+      document.getElementById('out-margin').textContent = `${marginKN >= 0 ? '+' : ''}${Math.round(marginKN).toLocaleString()} kN`;
+      document.getElementById('out-mdot').textContent = `${Math.round(mdot).toLocaleString()} kg/s`;
+    }
+
+    presetEl.addEventListener('change', () => {
+      if (presetEl.value !== 'custom') {
+        const [f, m, isp, g] = presetEl.value.split(',');
+        thrustEl.value = f;
+        massEl.value = m;
+        ispEl.value = isp;
+        gravEl.value = g;
+        calcTwr();
+      }
+    });
+
+    [thrustEl, massEl, ispEl, gravEl].forEach((el) =>
+      el.addEventListener('input', () => {
+        if (el !== gravEl) presetEl.value = 'custom';
+        calcTwr();
+      })
+    );
+    calcTwr();
+  </script>
+</BaseLayout>

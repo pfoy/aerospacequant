@@ -56,4 +56,28 @@ export const CALCULATORS = [
     description:
       'Compute RF Free-Space Path Loss (FSPL in dB) and speed-of-light one-way and round-trip latency across S, X, Ku, and Ka satellite bands.',
   },
+  {
+    slug: 'hohmann-transfer',
+    title: 'Hohmann Transfer Orbit Delta-V & Flight Time Calculator',
+    shortTitle: 'Hohmann Transfer',
+    category: 'Astrodynamics',
+    description:
+      'Compute two-impulse Hohmann transfer Delta-V burns, semi-major axis, and transfer flight time between circular Earth orbits (LEO, ISS, MEO, GEO, TLI).',
+  },
+  {
+    slug: 'thrust-to-weight',
+    title: 'Rocket Thrust-to-Weight Ratio (TWR) & Acceleration Calculator',
+    shortTitle: 'Rocket TWR',
+    category: 'Propulsion',
+    description:
+      'Calculate sea-level or planetary liftoff Thrust-to-Weight Ratio, net upward acceleration, excess thrust margin, and propellant burn rate.',
+  },
+  {
+    slug: 'radar-horizon',
+    title: 'Radar Horizon Distance & RF Line-of-Sight Calculator',
+    shortTitle: 'Radar Horizon',
+    category: 'Defense RF',
+    description:
+      'Evaluate 4/3-Earth atmospheric RF radar horizon and geometric optical line-of-sight range for naval, ground, and airborne sensor platforms.',
+  },
 ];
