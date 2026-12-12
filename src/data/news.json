@@ -1,5 +1,113 @@
 [
   {
+    "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
+    "title": "Blue Origin Raises $10B+ at $140B Valuation After 120 New Glenn Orders",
+    "category": "Space Economics",
+    "publishedAt": "2026-12-12T11:55:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/blue-origin-new-glenn-factory.jpg",
+    "imageAlt": "Heavy-lift orbital rocket first stage inside a brightly lit aerospace assembly hangar with overhead cranes",
+    "excerpt": "Coatue and Jeff Bezos co-led Blue Origin's first external round alongside Nvidia, OpenAI, and Amazon, days after Amazon Leo booked 120 New Glenn 9x4 launches starting in 2029.",
+    "keyTakeaways": [
+      "Blue Origin closed an oversubscribed Series A raising more than $10 billion at a valuation exceeding $140 billion, ending more than two decades of sole funding by founder Jeff Bezos.",
+      "Coatue Management and Jeff Bezos co-led the round alongside Amazon, Nvidia, OpenAI, Fidelity, Goldman Sachs, Franklin Templeton, and Khosla Ventures.",
+      "Proceeds will scale New Glenn production and cadence alongside Blue Origin's TeraWave and Project Sunrise satellite constellations following Amazon Leo's December 3 booking of 120 additional New Glenn launches."
+    ],
+    "body": [
+      "Blue Origin has opened its cap table to outside investors for the first time in its history, closing an oversubscribed Series A round exceeding $10 billion at a valuation above $140 billion. Co-led by Coatue Management and founder Jeff Bezos, who previously self-funded the company with roughly $28 billion over two decades, the raise brings in Amazon, Nvidia, OpenAI, Fidelity, Goldman Sachs, Franklin Templeton, and Khosla Ventures.",
+      "The capital infusion lands days after Blue Origin secured a landmark commercial anchor contract on December 3, when Amazon Leo (formerly Project Kuiper) booked an incremental 120 New Glenn launches beginning in 2029. Those missions will fly on New Glenn's higher-capacity 9x4 super heavy-lift configuration to deploy next-generation broadband and direct-to-device satellites into Low Earth Orbit.",
+      "Blue Origin said the new funds will accelerate New Glenn booster manufacturing and flight cadence while financing deployment of its own TeraWave and Project Sunrise satellite networks. The scale-up comes at a pivotal moment for heavy-lift launch supply: New Glenn has been working through return-to-flight milestones, including a recent second-stage hotfire test at NASA's Stennis Space Center, while rival United Launch Alliance's Vulcan remains grounded following a November 15 mission failure carrying 40 Amazon Leo satellites.",
+      "For the broader orbital market, a $140 billion private valuation places Blue Origin squarely behind SpaceX as the second major vertically integrated heavy-lift and constellation platform backed by AI and hyperscale compute capital. Watching how rapidly Blue Origin translates $10 billion in fresh balance-sheet firepower into repeatable BE-4 engine production and orbital launch cadence will define heavy-lift pricing through 2030.",
+      "Compare heavy-lift dedicated launch economics against medium-lift and rideshare options in AerospaceQuant's Launch Cost $/kg Calculator."
+    ],
+    "sources": [
+      { "label": "Blue Origin Newsroom & Official Announcements", "url": "https://www.blueorigin.com/news" },
+      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" }
+    ]
+  },
+  {
+    "slug": "epirus-leonidas-microwave-weapon-downs-29-drones-including-fiber-optic",
+    "title": "Epirus Leonidas Microwave Weapon Downs 29 Drones Including Fiber-Optic",
+    "category": "Defense Tech",
+    "publishedAt": "2026-12-12T11:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/epirus-leonidas-counter-drone.jpg",
+    "imageAlt": "Mobile truck-mounted flat-panel phased-array high-power microwave counter-drone defense emitter deployed on an open proving ground",
+    "excerpt": "Watched by DoD officials and 19 partner nations at Camp Atterbury, Epirus's solid-state gallium nitride emitter cleared an 18-drone swarm and defeated a jam-proof fiber-optic UAV.",
+    "keyTakeaways": [
+      "Epirus reported that its Leonidas high-power microwave (HPM) weapon neutralized 29 drones across eight live-fire scenarios during an invitation-only Camp Atterbury demonstration.",
+      "The test suite included an 18-drone mixed swarm arriving in waves, close-range pop-up threats, friendly-versus-hostile target discrimination, and a fiber-optic-controlled FPV drone.",
+      "Because Leonidas fries onboard electronics directly with solid-state gallium nitride microwave pulses, it defeats fiber-optic drones that are immune to conventional RF jamming."
+    ],
+    "body": [
+      "Defense technology firm Epirus announced that its Leonidas high-power microwave (HPM) counter-drone system neutralized 29 unmanned aerial vehicles across eight live-fire scenarios during a demonstration at Camp Atterbury, Indiana. Officials from the U.S. Department of Defense and delegations from 19 partner nations observed the trials.",
+      "Across the eight vignettes, Leonidas engaged fixed-wing aircraft, close-range pop-up threats, and an 18-drone mixed swarm attacking in waves while demonstrating selective target discrimination by leaving a simulated friendly drone unharmed beside hostile targets. Unlike kinetic interceptor missiles that cost tens or hundreds of thousands of dollars per shot, high-power microwave arrays offer a deep electrical magazine capable of disabling multiple small drones simultaneously at pennies per pulse.",
+      "The standout tactical milestone was the defeat of a fiber-optic-tethered drone. Fiber-optic first-person-view (FPV) drones have proliferated rapidly on modern battlefields because they unspool a thin glass filament during flight, eliminating radio-frequency command links and rendering conventional electronic-warfare jammers ineffective.",
+      "Leonidas bypasses that immunity through directed-energy physics. Powered by solid-state gallium nitride (GaN) amplifier modules, the phased-array emitter projects intense microwave pulses that couple into a drone's internal flight controller and power electronics, disrupting or permanently frying the circuitry regardless of whether the aircraft is guided by radio, fiber-optic cable, or autonomous onboard navigation.",
+      "Analyze radio-frequency propagation, power flux density, and path-loss physics across tactical bands in AerospaceQuant's Satellite Link Budget Calculator."
+    ],
+    "sources": [
+      { "label": "Epirus Official Technology & News Releases", "url": "https://www.epirusinc.com/news" },
+      { "label": "U.S. Department of Defense Counter-UAS Updates", "url": "https://www.defense.gov/" }
+    ]
+  },
+  {
+    "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
+    "title": "Rocket Lab Presses FCC on $8B Iridium Deal With 1,000-Beam Satellites",
+    "category": "SatCom & Defense",
+    "publishedAt": "2026-12-12T11:45:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/rocket-lab-iridium-1000-beam.jpg",
+    "imageAlt": "Next-generation Low Earth Orbit communications satellite with large dark solar arrays and a multi-beam L-band phased-array antenna over Earth's horizon",
+    "excerpt": "In a 10-page December FCC ex parte filing, Rocket Lab outlined plans to boost next-generation Iridium L-band capacity 1,000x by scaling from 48 beams to over 1,000 beams per satellite.",
+    "keyTakeaways": [
+      "Rocket Lab submitted a 10-page ex parte filing to the Federal Communications Commission urging prompt, unopposed approval of its $8 billion acquisition of Iridium Communications.",
+      "Under its RL Space division, Rocket Lab plans to increase per-satellite L-band capacity by roughly 1,000 times by expanding from 48 spot beams to more than 1,000 focused beams per spacecraft.",
+      "Shifting frequency reuse from 12:1 to 3:1 is designed to push constellation throughput from megabits to gigabits per second for direct-to-device, IoT, GPS-backup PNT, and third-party LEO relay."
+    ],
+    "body": [
+      "Rocket Lab has stepped up its regulatory push to close its $8 billion acquisition of Iridium Communications, submitting a 10-page ex parte letter to the Federal Communications Commission (FCC) requesting prompt, unopposed clearance. The filing lays out the technical architecture Rocket Lab plans to deploy under its RL Space division once it combines its spacecraft manufacturing and launch infrastructure with Iridium's global L-band spectrum.",
+      "At the core of the engineering roadmap is a three-order-of-magnitude leap in spectral productivity without requiring new spectrum allocations. Rocket Lab told regulators it intends to scale next-generation Iridium spacecraft from 48 spot beams today to more than 1,000 tightly focused beams per satellite, a more than 20-fold jump in spatial beam density.",
+      "Paired with a four-fold improvement in frequency reuse, moving from a 12:1 reuse factor down to 3:1, the upgraded phased-array payload is designed to boost per-satellite L-band capacity by roughly 1,000 times. That architectural shift would lift aggregate constellation throughput from megabits per second into the gigabit-per-second tier.",
+      "Higher L-band capacity positions the combined company to compete aggressively in direct-to-device (D2D) smartphone messaging, global industrial IoT, resilient GPS-backup Positioning, Navigation, and Timing (PNT), and inter-satellite data relay services for third-party Low Earth Orbit spacecraft. Combining Rocket Lab's $3.57 billion backlog and Neutron medium-lift roadmap with Iridium's recurring L-band cash flows represents one of the boldest vertical-integration plays in commercial space.",
+      "Model L-band, S-band, and Ku-band Low Earth Orbit link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
+    ],
+    "sources": [
+      { "label": "FCC Electronic Comment Filing System (ECFS)", "url": "https://www.fcc.gov/ecfs/" },
+      { "label": "Rocket Lab Investor & Mission Updates", "url": "https://www.rocketlabusa.com/updates/" }
+    ]
+  },
+  {
+    "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
+    "title": "Starship Flight 16 Clears Booster 23 and Ship 43 Static Fires at Pad 2",
+    "category": "Orbital Launches",
+    "publishedAt": "2026-12-12T11:40:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/starship-flight-16-static-fire.jpg",
+    "imageAlt": "Stainless-steel super-heavy rocket firing its engines on a coastal Texas launch mount amid bright orange exhaust and steam clouds",
+    "excerpt": "Following Flight 15's first-ever upper-stage tower catch, SpaceX completed full-duration static fires for both Booster 23 and Ship 43 ahead of a mid-to-late December Starlink Group 31-3 flight.",
+    "keyTakeaways": [
+      "SpaceX completed a full-duration 33-engine static fire of Super Heavy Booster 23 on Starbase Pad 2 alongside a six-engine static fire of Ship 43 at Massey's test site.",
+      "Flight 16 will mark the fifth flight of the Starship V3 architecture and the third Starship mission to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
+      "Pre-flight air-traffic and hazard planning windows point to a target launch no earlier than mid-to-late December 2026 following Flight 15's historic first catch of a Starship upper stage."
+    ],
+    "body": [
+      "SpaceX has cleared the final major propulsion milestones ahead of Starship Flight 16 at Starbase, Texas, completing full-duration static fire tests on both stages of the stack. Super Heavy Booster 23 fired all 33 Raptor engines on Orbital Launch Pad 2, complementing upper-stage Ship 43's earlier single-engine deorbit-burn simulation and full-duration six-engine static fire at Massey's test site.",
+      "Flight 16 builds directly on the momentum of Starship Flight 15, which achieved the program's first-ever mechanical catch of a returning Starship upper stage by the launch tower arms at Starbase. Turning around the next V3 vehicle pair within weeks signals SpaceX's shift from experimental flight testing toward repeatable super-heavy orbital deployment.",
+      "According to live Launch Library 2 manifest records, Flight 16 will be the fifth flight of the Starship V3 configuration and the third Starship mission tasked with deploying operational Starlink satellites, carrying the Starlink Group 31-3 batch into Low Earth Orbit from Orbital Launch Pad 2. Pre-flight aviation hazard notices and internal planning windows have clustered around a launch opportunity opening no earlier than December 16 through late December, pending final FAA clearance.",
+      "Operational Starlink V3 deployment on Starship is central to SpaceX's long-term unit economics: moving large next-generation broadband satellites from Falcon 9 onto a fully reusable 100+ metric ton super-heavy vehicle dramatically lowers orbital insertion cost per kilogram and relieves manifest pressure on SpaceX's coastal pads.",
+      "Track Starship Flight 16 alongside 475 upcoming global missions on AerospaceQuant's Global Launch Manifest, or compute multi-stage Raptor delta-v budgets in our Rocket Delta-V Calculator."
+    ],
+    "sources": [
+      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
+      { "label": "SpaceX Starship Updates", "url": "https://www.spacex.com/vehicles/starship/" }
+    ]
+  },
+  {
     "slug": "us-air-force-16-1b-advanced-propulsion-idiq-and-bomber-awards",
     "title": "USAF Finalizes $16.1B Propulsion IDIQ as B-2 and B-52 Awards Top $171M",
     "category": "Defense Contracts",
