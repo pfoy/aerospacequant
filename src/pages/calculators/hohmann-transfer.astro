@@ -1,16 +1,20 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+
+const MU = PHYSICAL_FACTS.EARTH_MU_KM3S2.value;
+const RE = PHYSICAL_FACTS.EARTH_EQUATORIAL_RADIUS_KM.value;
 ---
 
 <BaseLayout
   title="Hohmann Transfer Orbit Delta-V & Flight Time Calculator"
-  description="Calculate exact first-burn Delta-V, circularization Delta-V, total Hohmann transfer Delta-V, semi-major axis, and transfer time between any two circular Earth orbits."
+  description="Calculate exact first-burn Delta-V, circularization Delta-V, total Hohmann transfer Delta-V, semi-major axis, and transfer time between any two circular Earth orbits using WGS 84 constants."
 >
   <div class="page-header">
     <p class="eyebrow"><a href="/calculators/">Calculators</a> / Astrodynamics</p>
     <h1>Hohmann Transfer Orbit Delta-V Calculator</h1>
     <p class="lead">
-      Compute the two-impulse minimum-energy elliptical transfer between coplanar circular Earth orbits using <code>&mu; = 398,600.4418 km<sup>3</sup>/s<sup>2</sup></code> and mean equatorial radius <code>R<sub>E</sub> = 6,378.137 km</code>.
+      Compute the two-impulse minimum-energy elliptical transfer between coplanar circular Earth orbits using NGA WGS 84 constants (<code>&mu; = {MU} km<sup>3</sup>/s<sup>2</sup></code> and equatorial radius <code>R<sub>E</sub> = {RE} km</code>).
     </p>
   </div>
 
@@ -37,7 +41,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <input id="h2" type="number" value="35786" min="100" max="500000" step="10" />
       </div>
       <p style="font-size:13px;color:var(--ink-muted);margin:10px 0 0;">
-        Note: Assumes coplanar circular orbits without plane-change inclination burns. Real GTO-to-GEO missions launched from Cape Canaveral (28.5 deg) require additional plane-change Delta-V.
+        Note: Assumes coplanar circular orbits without plane-change inclination burns. Real GTO-to-GEO missions launched from Cape Canaveral (28.5 deg latitude) require additional inclination-removal Delta-V at apogee.
       </p>
     </div>
 
@@ -68,10 +72,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </div>
 
   <div class="section-head">
-    <h2>Reference Earth Orbital Transfer Budgets</h2>
+    <h2>Reference Earth Orbital Transfer Budgets (WGS 84)</h2>
     <a href="/calculators/rocket-delta-v/" class="section-link">Rocket Delta-V Tool &rarr;</a>
   </div>
-  <div class="table-wrap">
+  <div class="table-wrap" style="margin-bottom:28px;">
     <table>
       <thead>
         <tr>
@@ -93,6 +97,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <td class="num">63</td>
           <td class="num" style="font-weight:700;color:var(--teal);">127 m/s</td>
           <td class="num">45.4 min</td>
+        </tr>
+        <tr>
+          <td style="font-weight:700;">LEO to Starlink Shell</td>
+          <td class="num">400</td>
+          <td class="num">550</td>
+          <td class="num">42</td>
+          <td class="num">42</td>
+          <td class="num" style="font-weight:700;color:var(--teal);">84 m/s</td>
+          <td class="num">47.1 min</td>
         </tr>
         <tr>
           <td style="font-weight:700;">LEO to GPS MEO</td>
@@ -125,9 +138,48 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </table>
   </div>
 
-  <script is:inline>
-    const MU = 398600.4418;
-    const RE = 6378.137;
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Vis-Viva Derivation &amp; Worked LEO-to-GEO Example</h2>
+      <p>
+        Proposed by Walter Hohmann in 1925, a Hohmann transfer connects two coplanar circular orbits of radii <code>r<sub>1</sub> = R<sub>E</sub> + h<sub>1</sub></code> and <code>r<sub>2</sub> = R<sub>E</sub> + h<sub>2</sub></code> using an elliptical transfer orbit tangent to both circles, with semi-major axis <code>a<sub>t</sub> = (r<sub>1</sub> + r<sub>2</sub>) / 2</code>.
+      </p>
+      <ul>
+        <li><strong>First Burn (&Delta;v<sub>1</sub>):</strong> Fires prograde at perigee <code>r<sub>1</sub></code> to raise apogee to <code>r<sub>2</sub></code>: <code>&Delta;v<sub>1</sub> = &radic;(&mu;(2/r<sub>1</sub> - 1/a<sub>t</sub>)) - &radic;(&mu;/r<sub>1</sub>)</code>.</li>
+        <li><strong>Second Burn (&Delta;v<sub>2</sub>):</strong> Fires prograde at apogee <code>r<sub>2</sub></code> half an orbit later to circularize: <code>&Delta;v<sub>2</sub> = &radic;(&mu;/r<sub>2</sub>) - &radic;(&mu;(2/r<sub>2</sub> - 1/a<sub>t</sub>))</code>.</li>
+        <li><strong>Flight Time:</strong> Exactly half the transfer ellipse's Keplerian period: <code>t<sub>H</sub> = &pi; &times; &radic;(a<sub>t</sub><sup>3</sup> / &mu;)</code>.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <strong>Worked Example (200 km LEO to 35,786 km GEO):</strong> Initial radius is <code>r<sub>1</sub> = 6,578.1 km</code> (<code>v<sub>1</sub> = 7.784 km/s</code>) and target radius is <code>r<sub>2</sub> = 42,164.1 km</code> (<code>v<sub>2</sub> = 3.075 km/s</code>), giving <code>a<sub>t</sub> = 24,371.1 km</code>. Perigee transfer velocity is <code>10.241 km/s</code>, so <strong>&Delta;v<sub>1</sub> = 2,457 m/s</strong>. At apogee 5.26 hours later, velocity has dropped to <code>1.597 km/s</code>, so circularizing to <code>3.075 km/s</code> demands <strong>&Delta;v<sub>2</sub> = 1,478 m/s</strong>, for a coplanar total of <strong>3,935 m/s</strong>.
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Plane Changes, Bi-Elliptic Transfers &amp; Electric Spiral</h2>
+      <p>
+        While the Hohmann transfer is the global two-burn minimum for most Earth-orbit transfers, operational mission planners encounter three key variations:
+      </p>
+      <ul>
+        <li><strong>Combined Inclination + Circularization Burn:</strong> Launching eastward from Cape Canaveral (28.5 deg N) places a rocket into a 28.5 deg inclined parking orbit. Removing 28.5 deg of inclination separately at GEO would cost <code>2 &times; 3,075 &times; sin(14.25 deg) = 1,514 m/s</code>. Combining the plane change vectorially with the 1,478 m/s apogee burn cuts total apogee Delta-V to <strong>1,833 m/s</strong>, saving over 1,150 m/s of propellant.</li>
+        <li><strong>Supersynchronous &amp; Bi-Elliptic Transfers:</strong> Whenever the final-to-initial radius ratio exceeds <code>r<sub>2</sub> / r<sub>1</sub> &gt; 11.94</code> (or when large inclination changes are required), a three-burn bi-elliptic transfer that overshoots apogee beyond GEO can actually save Delta-V at the expense of multi-day transfer time.</li>
+        <li><strong>Low-Thrust Electric Spiral:</strong> All-electric GEO communications satellites (using Hall-effect ion thrusters at 1,800 to 3,000 s I<sub>sp</sub>) cannot execute impulsive burns. Instead, they spiral outward over 4 to 6 months, paying a higher total Delta-V (~4,700 m/s vs. 3,935 m/s) while consuming a fraction of the propellant mass.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Earth Gravitational &amp; Radius Standard:</strong> <a href={PHYSICAL_FACTS.EARTH_MU_KM3S2.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.EARTH_MU_KM3S2.sourceName}</a> (<code>&mu; = {MU} km<sup>3</sup>/s<sup>2</sup></code>, <code>R<sub>E</sub> = {RE} km</code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Calculators &amp; Vehicles:</strong> Convert transfer Delta-V into propellant mass with our <a href="/calculators/rocket-delta-v/">Rocket Delta-V Calculator</a>, or compare high-energy GTO upper stages on <a href="/vehicles/vulcan-centaur/">Vulcan Centaur</a>, <a href="/vehicles/falcon-heavy/">Falcon Heavy</a>, and <a href="/vehicles/ariane-6/">Ariane 6</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ MU, RE }}>
     const presetEl = document.getElementById('preset');
     const h1El = document.getElementById('h1');
     const h2El = document.getElementById('h2');

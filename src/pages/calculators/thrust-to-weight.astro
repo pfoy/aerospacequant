@@ -1,16 +1,23 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+import { LAUNCH_VEHICLES } from '../../data/launch_vehicles';
+
+const G0 = PHYSICAL_FACTS.STANDARD_GRAVITY_MS2.value;
+const twrBenchmarks = ['falcon-9', 'starship', 'electron', 'new-glenn', 'vulcan-centaur', 'ariane-6', 'sls', 'long-march-5']
+  .map((s) => LAUNCH_VEHICLES.find((v) => v.slug === s))
+  .filter((v): v is NonNullable<typeof v> => Boolean(v));
 ---
 
 <BaseLayout
   title="Rocket Thrust-to-Weight Ratio (TWR) & Liftoff Acceleration Calculator"
-  description="Calculate rocket liftoff Thrust-to-Weight Ratio (TWR), net upward acceleration in m/s2 and g, thrust margin, and propellant mass flow rate on Earth, Moon, or Mars."
+  description="Calculate rocket liftoff Thrust-to-Weight Ratio (TWR), net upward acceleration in m/s2 and g, thrust margin, and propellant mass flow rate on Earth, Moon, or Mars using NIST g0."
 >
   <div class="page-header">
     <p class="eyebrow"><a href="/calculators/">Calculators</a> / Propulsion</p>
     <h1>Rocket Thrust-to-Weight Ratio (TWR) Calculator</h1>
     <p class="lead">
-      Compute liftoff <code>TWR = F / (m &times; g)</code>, initial upward acceleration, and propellant burn rate across orbital launch vehicles and lunar/Martian landers.
+      Compute liftoff <code>TWR = F / (m &times; g)</code>, initial upward acceleration, excess thrust margin, and propellant mass flow rate (<code>&#7745; = F / (I<sub>sp</sub> &times; g<sub>0</sub>)</code>) across orbital launch vehicles and planetary landers.
     </p>
   </div>
 
@@ -25,7 +32,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
           <option value="74400,5000,327,9.80665">SpaceX Starship / Super Heavy (33x Raptor)</option>
           <option value="224,13,311,9.80665">Rocket Lab Electron (9x Rutherford)</option>
           <option value="17100,1300,310,9.80665">Blue Origin New Glenn (7x BE-4)</option>
-          <option value="13100,720,310,9.80665">ULA Vulcan Centaur VC2 (2x BE-4 + 2x GEM 63XL)</option>
+          <option value="13100,547,300,9.80665">ULA Vulcan Centaur VC6 (2x BE-4 + 6x GEM 63XL)</option>
           <option value="45,15.2,311,1.62">Apollo Lunar Module Descent Stage (Moon)</option>
         </select>
       </div>
@@ -78,20 +85,80 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </div>
 
   <div class="section-head">
-    <h2>Why Liftoff TWR Matters in Launch Vehicle Design</h2>
-    <a href="/calculators/rocket-delta-v/" class="section-link">Delta-V Calculator &rarr;</a>
+    <h2>Active Orbital Rocket Liftoff TWR Benchmarks</h2>
+    <a href="/vehicles/" class="section-link">Full 14-Vehicle Database &rarr;</a>
   </div>
-  <div class="card prose" style="max-width:none;">
-    <p>
-      An orbital rocket must achieve a sea-level Thrust-to-Weight Ratio greater than 1.0 simply to clear the launch pad. In practice, liquid-fueled orbital boosters target a liftoff TWR between <strong>1.15 and 1.50</strong>: too low a TWR wastes propellant fighting gravity drag during vertical ascent, while an excessively high TWR drives higher aerodynamic loads at Max-Q and requires heavier engine hardware.
-    </p>
-    <p style="margin-bottom:0;">
-      Upper stages operating in vacuum can fly efficiently with TWR well below 1.0 (often 0.5 to 0.9) because horizontal orbital velocity provides centrifugal support against gravity while the stage accelerates to insertion speed.
-    </p>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Launch Vehicle</th>
+          <th>Operator</th>
+          <th class="num">Wet Mass (t)</th>
+          <th class="num">Liftoff Thrust (kN)</th>
+          <th class="num">Liftoff TWR</th>
+          <th class="num">Initial Accel (g)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {twrBenchmarks.map((v) => {
+          const twr = v.liftoffThrustKN / (v.liftoffMassTons * G0);
+          return (
+            <tr>
+              <td style="font-weight:700;"><a href={`/vehicles/${v.slug}/`} style="color:var(--ink);">{v.name}</a></td>
+              <td>{v.operator}</td>
+              <td class="num">{v.liftoffMassTons.toLocaleString()}</td>
+              <td class="num">{v.liftoffThrustKN.toLocaleString()}</td>
+              <td class="num" style="font-weight:700;color:var(--teal);">{twr.toFixed(2)}</td>
+              <td class="num">{(twr - 1).toFixed(2)} g</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
   </div>
 
-  <script is:inline>
-    const G0 = 9.80665;
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>Worked Liftoff TWR &amp; Gravity-Drag Math</h2>
+      <p>
+        Thrust-to-Weight Ratio is a dimensionless force ratio comparing total engine thrust <code>F</code> against gravitational weight <code>W = m &times; g</code>. Net vertical acceleration immediately upon pad release is <code>a<sub>net</sub> = (TWR - 1) &times; g</code>.
+      </p>
+      <p>
+        <strong>Worked Example 1 (SpaceX Falcon 9 Block 5):</strong> At T-0, Falcon 9 weighs <code>549,000 kg &times; 9.80665 m/s<sup>2</sup> = 5,383.9 kN</code>. Its nine Merlin 1D sea-level engines generate <code>7,607 kN</code>, yielding <strong>TWR = 1.41</strong> and initial upward acceleration of <code>(1.41 - 1) &times; 9.80665 = 4.05 m/s<sup>2</sup></code> (0.41 g). At 282 s sea-level I<sub>sp</sub>, those nine engines consume <code>7,607,000 / (282 &times; 9.80665) = 2,751 kg/s</code> of RP-1 and liquid oxygen.
+      </p>
+      <p style="margin-bottom:0;">
+        <strong>Worked Example 2 (Apollo Lunar Module on the Moon):</strong> Under Earth gravity, the 15.2-ton Lunar Module descent stage (45 kN thrust) would have a TWR of just 0.30 and could never lift off. Under lunar surface gravity (<code>g = 1.62 m/s<sup>2</sup></code>), its weight drops to <code>24.6 kN</code>, giving a comfortable <strong>TWR = 1.83</strong> for hover and soft touchdown.
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Ascent Trade-Offs: Gravity Loss vs. Max-Q &amp; G-Loads</h2>
+      <p>
+        Selecting liftoff TWR is one of the primary optimization levers in launch vehicle design:
+      </p>
+      <ul>
+        <li><strong>Low TWR Penalty (1.05 to 1.15):</strong> A rocket hovering just above TWR 1.0 spends nearly all its thrust canceling gravity rather than accelerating upward. Every extra second spent climbing vertically incurs roughly <code>9.8 m/s</code> of gravity drag loss, eroding payload mass to LEO.</li>
+        <li><strong>Optimal Liquid Booster Window (1.20 to 1.50):</strong> Most liquid-fueled orbital boosters (Falcon 9 at 1.41, New Glenn at 1.34, Starship at 1.52) sit cleanly in this band to balance low gravity losses against engine dry-mass weight.</li>
+        <li><strong>High-TWR Solid Boosters (1.60 to 2.40+):</strong> Vehicles with large strap-on solid motors (such as <a href="/vehicles/vulcan-centaur/">Vulcan Centaur VC6</a> or <a href="/vehicles/vega-c/">Vega-C</a>) clear the pad rapidly, reducing gravity losses at the cost of higher aerodynamic pressure at Max-Q and steeper structural g-loads.</li>
+        <li><strong>Rising TWR &amp; Throttling Near MECO:</strong> Because a booster burns 80%+ of its mass within 150 seconds, TWR climbs rapidly from ~1.4 at liftoff to over 4.5 to 5.5 g near Main Engine Cutoff (MECO). Human-rated rockets throttle back or shut down center engines to cap crew acceleration below 3.5 to 4.0 g.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Standard Gravity Constant:</strong> <a href={PHYSICAL_FACTS.STANDARD_GRAVITY_MS2.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.STANDARD_GRAVITY_MS2.sourceName}</a> (<code>g<sub>0</sub> = {G0} m/s<sup>2</sup></code>); Lunar and Martian surface gravities from NASA Planetary Fact Sheets.
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Propulsion Calculators:</strong> Combine liftoff TWR with stage mass ratios in our <a href="/calculators/rocket-delta-v/">Tsiolkovsky Delta-V Calculator</a> or evaluate orbital insertion in the <a href="/calculators/orbital-mechanics/">Orbital Mechanics Calculator</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ G0 }}>
     const presetEl = document.getElementById('preset');
     const thrustEl = document.getElementById('thrust');
     const massEl = document.getElementById('mass');

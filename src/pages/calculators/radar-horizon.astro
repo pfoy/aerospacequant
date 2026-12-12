@@ -1,16 +1,28 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { PHYSICAL_FACTS } from '../../data/facts';
+
+const RE_EFF = PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.value;
+const RE_TRUE = PHYSICAL_FACTS.EARTH_MEAN_RADIUS_KM.value;
+
+const tacticalScenarios = [
+  { scenario: 'Destroyer Mast (25 m) vs. Sea-Skimmer (15 m)', hr: 25, ht: 15, rfKm: 36.6, rfNm: 19.8, optKm: 31.7, reactionM2: '54 sec' },
+  { scenario: 'Destroyer Mast (25 m) vs. Subsonic Cruise (100 m)', hr: 25, ht: 100, rfKm: 61.8, rfNm: 33.4, optKm: 53.5, reactionM2: '91 sec' },
+  { scenario: 'Patriot / LTAMDS Ground Radar (12 m) vs. Jet (3,000 m)', hr: 12, ht: 3000, rfKm: 240.1, rfNm: 129.6, optKm: 207.9, reactionM2: '353 sec' },
+  { scenario: 'E-2D / AWACS Airborne Radar (9,000 m) vs. Sea-Skimmer (15 m)', hr: 9000, ht: 15, rfKm: 407.1, rfNm: 219.8, optKm: 352.6, reactionM2: '599 sec' },
+  { scenario: 'Destroyer Mast (25 m) vs. High-Altitude Bomber (12,000 m)', hr: 25, ht: 12000, rfKm: 472.2, rfNm: 255.0, optKm: 409.0, reactionM2: '694 sec' },
+];
 ---
 
 <BaseLayout
   title="Radar Horizon Distance & RF Line-of-Sight Calculator"
-  description="Calculate 4/3-Earth atmospheric RF radar horizon, geometric optical horizon, and combined radar-to-target detection distance in km, nautical miles, and statute miles."
+  description="Calculate ITU-R P.834 4/3-Earth atmospheric RF radar horizon, geometric optical horizon, and combined radar-to-target detection distance in km, nautical miles, and statute miles."
 >
   <div class="page-header">
     <p class="eyebrow"><a href="/calculators/">Calculators</a> / Defense RF &amp; Sensors</p>
     <h1>Radar Horizon Distance &amp; Line-of-Sight Calculator</h1>
     <p class="lead">
-      Evaluates standard atmospheric RF refraction using the 4/3 effective Earth radius model: <code>d<sub>radar</sub> = 4.124 &times; (&radic;h<sub>r</sub> + &radic;h<sub>t</sub>)</code> km, where heights are in meters.
+      Evaluates standard tropospheric RF refraction per ITU-R P.834 using the 4/3 effective Earth radius (<code>R<sub>eff</sub> = {RE_EFF} km</code>) to compute exact radar-to-target line-of-sight range: <code>d<sub>radar</sub> &approx; 4.124 &times; (&radic;h<sub>r</sub> + &radic;h<sub>t</sub>)</code> km.
     </p>
   </div>
 
@@ -65,19 +77,79 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </div>
 
   <div class="section-head">
-    <h2>Standard Atmospheric RF Refraction vs. Optical Horizon</h2>
-    <a href="/calculators/satellite-link-budget/" class="section-link">SatCom RF Link Budget &rarr;</a>
+    <h2>Tactical Naval, Ground &amp; Airborne Radar Horizon Benchmarks</h2>
+    <a href="/defense/rtx/" class="section-link">RTX Radar &amp; Air Defense Profile &rarr;</a>
   </div>
-  <div class="card prose" style="max-width:none;">
-    <p>
-      Under standard tropospheric pressure and humidity gradients, microwave radar beams bend slightly downward toward Earth's curvature. Radar engineers account for this atmospheric refraction by replacing Earth's true radius (6,371 km) with an effective radius of <strong>4/3 &times; R<sub>E</sub> (8,495 km)</strong>, extending line-of-sight RF detection roughly 15% beyond the geometric optical horizon.
-    </p>
-    <p style="margin-bottom:0;">
-      This curvature limit explains why surface warships rely on airborne early warning (AEW) aircraft such as the E-2D Hawkeye or elevated sensor towers to detect low-altitude, sea-skimming anti-ship missiles well before they breach the shipboard mast horizon.
-    </p>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Engagement Geometry</th>
+          <th class="num">h<sub>r</sub> (m)</th>
+          <th class="num">h<sub>t</sub> (m)</th>
+          <th class="num">RF Horizon (km)</th>
+          <th class="num">RF (NM)</th>
+          <th class="num">Optical (km)</th>
+          <th class="num">Time @ Mach 2</th>
+        </tr>
+      </thead>
+      <tbody>
+        {tacticalScenarios.map((s) => (
+          <tr>
+            <td style="font-weight:700;">{s.scenario}</td>
+            <td class="num">{s.hr.toLocaleString()}</td>
+            <td class="num">{s.ht.toLocaleString()}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">{s.rfKm.toFixed(1)}</td>
+            <td class="num">{s.rfNm.toFixed(1)}</td>
+            <td class="num">{s.optKm.toFixed(1)}</td>
+            <td class="num">{s.reactionM2}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
   </div>
 
-  <script is:inline>
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card prose" style="max-width:none;">
+      <h2>4/3-Earth Refraction Physics &amp; Worked Naval Example</h2>
+      <p>
+        In a vacuum, electromagnetic waves travel in straight lines and are blocked by Earth's spherical curvature at the geometric optical horizon <code>d<sub>opt</sub> = &radic;(2 R<sub>E</sub> h<sub>r</sub> + h<sub>r</sub><sup>2</sup>) + &radic;(2 R<sub>E</sub> h<sub>t</sub> + h<sub>t</sub><sup>2</sup>)</code>, where <code>R<sub>E</sub> = {RE_TRUE} km</code>.
+      </p>
+      <p>
+        Inside Earth's standard troposphere, air density and water-vapor refractivity decrease with altitude, causing microwave radar rays to curve gently downward toward the surface. Under ITU-R Recommendation P.834, engineers model this downward bending by replacing Earth's physical radius with an effective radius <code>k &times; R<sub>E</sub></code> where <code>k = 4/3</code> (<code>R<sub>eff</sub> = {RE_EFF} km</code>), extending RF detection range by <code>&radic;(4/3) &approx; 1.155</code> (+15.5%) beyond optical line-of-sight.
+      </p>
+      <p style="margin-bottom:0;">
+        <strong>Worked Naval Example (Destroyer vs. Sea-Skimmer):</strong> An Arleigh Burke-class Aegis SPY-6 array mounted at <code>h<sub>r</sub> = 25 m</code> has a surface RF horizon of <code>4.124 &times; &radic;25 = 20.6 km</code>. A sea-skimming anti-ship missile flying at <code>h<sub>t</sub> = 15 m</code> adds <code>4.124 &times; &radic;15 = 16.0 km</code>, yielding a total detection horizon of <strong>36.6 km (19.8 NM)</strong>. Against a Mach 2.0 sea-skimmer (~680 m/s at sea level), the ship's own mast radar gets only <strong>54 seconds</strong> of warning from horizon break to impact.
+      </p>
+    </div>
+
+    <div class="card prose" style="max-width:none;">
+      <h2>Over-the-Horizon Solutions &amp; Propagation Anomalies</h2>
+      <p>
+        Because Earth's curvature caps surface radar range regardless of transmitter power, modern integrated air and missile defense (IAMD) architectures overcome the radar horizon through four operational methods:
+      </p>
+      <ul>
+        <li><strong>Airborne Early Warning (AEW) &amp; Cooperative Engagement (CEC):</strong> Elevating an AESA radar to 9,000 m on an E-2D Hawkeye pushes the RF horizon against a 15 m sea-skimmer from 36.6 km out to <strong>407.1 km (219.8 NM)</strong>, multiplying defense reaction time by more than 11x.</li>
+        <li><strong>LEO Missile-Tracking Satellites:</strong> Space-based infrared and radar constellations (such as the Space Development Agency Tracking Layer built by <a href="/defense/lhx/">L3Harris</a> and <a href="/defense/lmt/">Lockheed Martin</a>) look downward from 1,000 km altitude, eliminating terrestrial horizon masking against hypersonic glide vehicles.</li>
+        <li><strong>Marine Evaporation Ducting:</strong> Over warm oceans, sharp humidity inversions near the sea surface can trap X-band microwave energy in an atmospheric waveguide, temporarily extending low-altitude radar range well beyond the standard 4/3-Earth model.</li>
+        <li><strong>Radar Equation Power Limit:</strong> Horizon distance is strictly a geometric ceiling. Detecting a low-observable (stealth) target with a 0.001 m<sup>2</sup> Radar Cross Section (RCS) may still be limited by signal-to-noise ratio well inside the geometric radar horizon.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
+    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+      <li style="margin-bottom:6px;">
+        <strong>Tropospheric Refraction Standard:</strong> <a href={PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.sourceName}</a> (4/3 effective Earth radius <code>{RE_EFF} km</code>).
+      </li>
+      <li style="margin-bottom:6px;">
+        <strong>Related Defense RF &amp; Prime Tools:</strong> Compute microwave path loss with our <a href="/calculators/satellite-link-budget/">Satellite RF Link Budget Calculator</a>, or inspect defense radar primes <a href="/defense/rtx/">RTX</a>, <a href="/defense/lmt/">Lockheed Martin</a>, <a href="/defense/noc/">Northrop Grumman</a>, and <a href="/defense/hii/">Huntington Ingalls</a>.
+      </li>
+    </ul>
+  </div>
+
+  <script is:inline define:vars={{ RE_EFF, RE_TRUE }}>
     const presetEl = document.getElementById('preset');
     const hrEl = document.getElementById('hr');
     const htEl = document.getElementById('ht');
@@ -86,19 +158,16 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const hr = Math.max(0, parseFloat(hrEl.value) || 0);
       const ht = Math.max(0, parseFloat(htEl.value) || 0);
 
-      // Exact spherical horizon with 4/3 Earth radius (8494.8 km) and true Earth radius (6371.0 km)
-      const reEff = 8494.8;
-      const reTrue = 6371.0;
       const hrKm = hr / 1000;
       const htKm = ht / 1000;
 
-      const dRfRadar = Math.sqrt(2 * reEff * hrKm + hrKm * hrKm);
-      const dRfTarget = Math.sqrt(2 * reEff * htKm + htKm * htKm);
+      const dRfRadar = Math.sqrt(2 * RE_EFF * hrKm + hrKm * hrKm);
+      const dRfTarget = Math.sqrt(2 * RE_EFF * htKm + htKm * htKm);
       const dRfTotal = dRfRadar + dRfTarget;
 
       const dOptTotal =
-        Math.sqrt(2 * reTrue * hrKm + hrKm * hrKm) +
-        Math.sqrt(2 * reTrue * htKm + htKm * htKm);
+        Math.sqrt(2 * RE_TRUE * hrKm + hrKm * hrKm) +
+        Math.sqrt(2 * RE_TRUE * htKm + htKm * htKm);
 
       const rfNm = dRfTotal / 1.852;
       const rfMi = dRfTotal / 1.609344;
