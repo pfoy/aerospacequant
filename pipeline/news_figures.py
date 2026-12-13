@@ -79,12 +79,24 @@ def to_jpeg(raw: bytes, ctype: str, url: str, page: int | None, out: Path) -> No
         subprocess.run(args + [str(src), '--out', str(out)], check=True, capture_output=True)
 
 
+import fcntl  # noqa: E402
+
+LOCK = ROOT / 'pipeline' / '.news.lock'  # shared with pipeline/news_upsert.py so parallel agents never clobber
+_lockf = None
+
+
 def load(path: Path) -> list:
+    global _lockf
+    if _lockf is None:  # held until the process exits, so load..save is one atomic edit
+        _lockf = open(LOCK, 'w')
+        fcntl.flock(_lockf, fcntl.LOCK_EX)
     return json.loads(path.read_text())
 
 
 def save(path: Path, data: list) -> None:
-    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+    tmp = path.with_suffix('.json.tmp')
+    tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + '\n')
+    tmp.replace(path)
 
 
 def process_all() -> int:

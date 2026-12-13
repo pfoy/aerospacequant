@@ -3,3 +3,7 @@ dist/
 .astro/
 .DS_Store
 *.log
+.news.lock
+*.json.tmp
+.runs/
+pipeline/__pycache__/

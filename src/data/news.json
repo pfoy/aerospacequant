@@ -1,36 +1,220 @@
 [
   {
+    "slug": "22b-for-subs-2b-for-ai-in-stopgap-signed-through-march-19-2027",
+    "title": "$22B for Navy Ships, $2B for AI in Stopgap Signed Through March 19, 2027",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-12T17:51:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/22b-for-subs-2b-for-ai-in-stopgap-signed-through-march-19-2027.jpg",
+    "imageAlt": "File photo: the U.S. Capitol's west front and dome at dawn under a pink sky, February 2013",
+    "imageCredit": "Architect of the Capitol (public domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Capitol_West_Front_at_Dawn_(8498066918).jpg",
+    "excerpt": "H.R. 1520 extends most federal funding to March 19, 2027, with $22.0B in extra Navy submarine and carrier money, $2B for DoD cyber and AI, and a Gateway-to-lunar fund shift for NASA.",
+    "keyTakeaways": [
+      "The President signed H.R. 1520 on December 12, 2026, extending continuing appropriations to most agencies through March 19, 2027, after the Senate passed it 82-14 on December 11 and the House 344-74 on December 9.",
+      "Division A adds $22.0 billion in Navy shipbuilding rates for Columbia- and Virginia-class submarines and carrier advance procurement, $2 billion in Defense-Wide O&M for cybersecurity and artificial intelligence, and $300 million for classified Air Force procurement.",
+      "NASA gets no new Artemis money but may redirect reconciliation funds set aside for Gateway to wider lunar surface and cislunar work; the Space Force gets no specific provision, and the requested $5 billion for Golden Dome was left out."
+    ],
+    "body": [
+      "President Trump signed H.R. 1520, the Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027, on Saturday, December 12, 2026, according to the White House. The law continues fiscal 2027 funding for most federal agencies, including the Department of Defense, NASA and the Space Force, through March 19, 2027, and gives full-year appropriations to the Legislative Branch and to Military Construction and Veterans Affairs.",
+      "The House passed the measure 344 to 74 on December 9, according to the House Appropriations Committee. The Senate cleared it 82 to 14 on the evening of December 11, as the previous stopgap expired at midnight, SpacePolicyOnline.com reported, adding that government operations continued without interruption in the hours before the signing.",
+      "A continuing resolution normally holds programs at prior-year rates and bars new starts, but Division A carves out several defense exceptions. Section 163 funds Navy shipbuilding at additional rates of $8,114,992,000 for the Columbia-class submarine, $8,382,316,000 plus one more boat for the Virginia class, $4,821,000,000 in Virginia-class advance procurement and $700,000,000 in carrier advance procurement, which totals $22.0 billion by AerospaceQuant's calculation. Section 165 appropriates $2 billion in Defense-Wide operation and maintenance for cybersecurity and artificial intelligence, transferable into procurement and research accounts, and Section 166 adds $300 million in Air Force procurement for classified activities.",
+      "Section 164 lets the Pentagon spend faster than a flat CR would allow on named munitions and software: up to $1.171 billion for the Long Range Anti-Ship Missile and $967 million for the Joint Air-to-Surface Missile Extended Range in Air Force missile procurement, and up to $568 million for the Maven Smart System. It also frees Army missile procurement funds to buy THAAD interceptors, launchers and sensors.",
+      "For NASA, Section 162 lets the agency use money that the One Big Beautiful Bill Act reconciliation law set aside for the Gateway lunar station on sustained lunar exploration instead, including lunar surface systems and the adaptation or repurposing of Gateway hardware, and requires an Artemis status briefing to the appropriations committees within 45 days. SpacePolicyOnline.com reported that the bill does not include the extra $2 billion the White House requested for Artemis, that the Gateway money totals $2.6 billion, and that the $5 billion requested for the Golden Dome missile defense project was also left out. The text has no Space Force-specific provision, so Space Force accounts run at fiscal 2026 rates until March 19.",
+      "That date now sets the next funding deadline for the defense and space budgets, with the FY2027 NDAA still unfinished, SpacePolicyOnline.com reported. Audited 10-K revenue, margins and cash flow for the listed defense primes, including the shipbuilders and missile makers behind these programs, are in AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "White House: Congressional Bill H.R. 1520 Signed into Law (Dec. 12, 2026)",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/"
+      },
+      {
+        "label": "GPO: H.R. 1520 House amendment to Senate amendment, bill text (Dec. 9, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/html/BILLS-119hr1520eah.htm"
+      },
+      {
+        "label": "House Appropriations Committee: section-by-section summary",
+        "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf"
+      },
+      {
+        "label": "House Appropriations Committee: House passes bill to keep government open (Dec. 9, 2026)",
+        "url": "https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch"
+      },
+      {
+        "label": "SpacePolicyOnline.com: Shutdown averted as Senate approves CR through March 19, 2027",
+        "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Defense and NASA provisions in Division A of H.R. 1520 (bill text, GPO)",
+          "headers": [
+            "Section",
+            "Account",
+            "Purpose",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "163(1)",
+              "Shipbuilding and Conversion, Navy",
+              "Columbia-class submarine",
+              "$8,114,992,000 rate"
+            ],
+            [
+              "163(2)",
+              "Shipbuilding and Conversion, Navy",
+              "Virginia-class submarine (+1 boat)",
+              "$8,382,316,000 rate"
+            ],
+            [
+              "163(3)",
+              "Shipbuilding and Conversion, Navy",
+              "Virginia-class advance procurement",
+              "$4,821,000,000 rate"
+            ],
+            [
+              "163(4)",
+              "Shipbuilding and Conversion, Navy",
+              "Carrier Replacement Program advance procurement",
+              "$700,000,000 rate"
+            ],
+            [
+              "164(a)(1)",
+              "Missile Procurement, Air Force",
+              "LRASM / JASM-ER faster apportionment",
+              "Up to $1.171B / $967M"
+            ],
+            [
+              "164(a)(2)",
+              "RDT&E, Defense-Wide",
+              "Maven Smart System faster apportionment",
+              "Up to $568M"
+            ],
+            [
+              "165",
+              "O&M, Defense-Wide",
+              "Cybersecurity and artificial intelligence",
+              "$2,000,000,000"
+            ],
+            [
+              "166",
+              "Other Procurement, Air Force",
+              "Classified activities",
+              "$300,000,000"
+            ],
+            [
+              "162",
+              "NASA Exploration",
+              "Gateway reconciliation funds may go to wider lunar work",
+              "No new money"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
+    "title": "Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-12T17:10:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2.jpg",
+    "imageAlt": "File photo: SpaceX's Starship lifts off from Starbase, Texas, on its 11th flight test on October 13, 2025",
+    "excerpt": "SpaceX says Super Heavy Booster 23 and Ship 43 have finished static fires for Flight 16, the next test after Flight 15's first tower catch of a returning Starship upper stage.",
+    "keyTakeaways": [
+      "SpaceX posted on December 12, 2026 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16.",
+      "Ship 43 completed a single-engine static fire demonstrating a deorbit burn (posted December 5) and a full-duration six-engine static fire (posted December 6).",
+      "Launch Library 2 lists Flight 16 as the fifth Starship V3 flight, carrying Starlink Group 31-3 from Orbital Launch Pad 2, with no fixed launch date as of December 13."
+    ],
+    "body": [
+      "SpaceX has finished static fire testing on both stages for Starship Flight 16 at Starbase, Texas. In a December 12 post on X, the company said Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16. The upper stage, Ship 43, had already completed a single-engine static fire demonstrating a deorbit burn, posted December 5, and a full-duration six-engine static fire, posted December 6.",
+      "Flight 16 follows Flight 15, which lifted off from Pad 2 on November 13. According to SpaceX's mission summary, Starship reached orbit, deployed 26 Starlink V3 satellites, performed a deorbit burn after more than 20 hours in space and returned to Starbase 22.5 hours after launch, where the tower's arms closed to catch the ship for the first time. The Flight 15 booster did not come back to the tower: its boostback burn ended early due to low fuel mass, with the root cause under investigation, and it diverted itself to an offshore landing burn over the Gulf.",
+      "Launch Library 2's record for the mission describes Flight 16 as the 16th Starship test flight, the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites (Starlink Group 31-3) into low Earth orbit, launching from Orbital Launch Pad 2. As of December 13, the record lists the launch only as December 2026 with no fixed date, and SpaceX's static fire posts did not give one.",
+      "Track Starship Flight 16 alongside 473 scheduled global launches (Launch Library 2, as of December 13) on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
+    ],
+    "sources": [
+      {
+        "label": "SpaceX on X: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 (Dec. 12, 2026)",
+        "url": "https://x.com/SpaceX/status/2131794819584491979"
+      },
+      {
+        "label": "SpaceX on X: Full duration six-engine static fire with Starship 43 (Dec. 6, 2026)",
+        "url": "https://x.com/SpaceX/status/2129625872361525345"
+      },
+      {
+        "label": "SpaceX on X: Starship 43 single-engine static fire demonstrating a deorbit burn (Dec. 5, 2026)",
+        "url": "https://x.com/SpaceX/status/2129052493070123304"
+      },
+      {
+        "label": "SpaceX: Starship Flight 15 mission summary",
+        "url": "https://www.spacex.com/launches/starship-flight-15"
+      },
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+      }
+    ],
+    "imageCredit": "Shujianyang via Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Starship_lifted_off_from_Starbase_during_flight_test_11.jpg",
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpaceX/status/2131794819584491979",
+          "caption": "SpaceX's December 12 post on the Booster 23 static fire for Flight 16."
+        }
+      }
+    ]
+  },
+  {
     "slug": "texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres",
     "title": "Texas Parks Advances Review of SpaceX Bid for 1,300 Boca Chica Acres",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-12T12:06:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "image": "/images/spacex-boca-chica-parkland.jpg",
-    "imageAlt": "Coastal South Texas sand dunes, tidal wetlands, and a highway leading toward a distant stainless-steel spaceport launch tower",
-    "excerpt": "Texas Parks and Wildlife opened formal public notice on SpaceX's request to buy roughly 1,300 acres of Boca Chica State Park around Starbase, excluding Boca Chica Beach.",
+    "image": "/images/texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres.jpg",
+    "imageAlt": "File photo: SpaceX's Starbase build site seen across the tidal flats at Boca Chica, Texas, in June 2021",
+    "excerpt": "Texas Parks and Wildlife commissioners told staff on December 11 to start public notice and input on SpaceX's request to buy about 1,300 acres of Boca Chica State Park. Boca Chica Beach is excluded.",
     "keyTakeaways": [
-      "At a December 11 special meeting, Texas Parks and Wildlife Commission Chairman Paul Foster directed staff to begin formal public notice and comment on SpaceX's bid to acquire roughly 1,300 acres of Boca Chica State Park.",
-      "SpaceX cited blast perimeters, exclusion zones, and recurring highway closures around Starbase that complicate public recreation and wildlife management on the adjacent dunes and tidal flats.",
-      "The agency emphasized no sale has been finalized and Boca Chica Beach itself is excluded from the proposal, while Governor-elect Gina Hinojosa urged the commission to pause until January 2027."
+      "At a December 11 special work session, the Texas Parks and Wildlife Commission under Chairman Paul Foster directed staff to begin the public notice and input process on SpaceX's request to buy about 1,300 acres of Boca Chica State Park.",
+      "TPWD staff wrote that blast zones, exclusion zones and highway closures around Starbase, which the agency does not control, increasingly restrict public access to the park.",
+      "The action does not approve a sale, and Boca Chica Beach is not part of the proposal; Governor-elect Gina Hinojosa had asked the agency not to act during her transition."
     ],
     "body": [
-      "The Texas Parks and Wildlife Department (TPWD) has initiated the formal public notice and commentary process for SpaceX's proposal to purchase approximately 1,300 acres of Boca Chica State Park in Cameron County, South Texas. At a December 11, 2026 special meeting, Commission Chairman Paul Foster instructed agency staff to launch the land-disposition review covering dunes, wetlands, and tidal flats bordering SpaceX's Starbase orbital launch site.",
-      "SpaceX requested the acquisition to consolidate the safety and security buffer surrounding its dual-pad Starship launch complex. In its rationale, the company pointed to expanding operational exclusion zones, acoustic and blast perimeters, and frequent closures along State Highway 4 that have made it increasingly difficult for state officials to manage the parcels for public recreation.",
-      "State wildlife officials stressed that opening the public input window does not finalize a transfer of ownership, and confirmed that Boca Chica Beach itself is not part of the proposed purchase and would remain open for public access. Even so, the timeline drew immediate political and environmental pushback.",
-      "Texas Governor-elect Gina Hinojosa had requested that the commission delay action on the land disposition until she takes office in January 2027. Conservation organizations, including the American Bird Conservancy and local coastal advocates, also opposed transferring the parcels, emphasizing their role as habitat for migratory shorebirds and threatened coastal species.",
-      "Track Starship Flight 16 and upcoming Starbase orbital windows on AerospaceQuant's Global Launch Manifest."
+      "The Texas Parks and Wildlife Commission on December 11, 2026 directed agency staff to begin the formal public notice and input process on SpaceX's request to buy approximately 1,300 acres of Boca Chica State Park in Cameron County. The item was taken up in executive session at a special work session in Austin, after a staff briefing on the operational challenges of running the park next to SpaceX's Starbase launch site. Commission Chairman Paul Foster gave the direction to staff.",
+      "The agenda item sets out the background. TPWD bought 1,026 acres in southeast Cameron County in 1994 and opened the park to the public. In 2012 SpaceX acquired an inholding of about 42 acres at the east end of the park and began buying tracts in Boca Chica Village at the west end, then built rocket assembly and launch facilities, offices and employee housing.",
+      "Staff wrote that industrial activity, including rocket launches at increasing frequency, has made it harder to manage the site for public recreation and wildlife conservation, and that TPWD has no control over the designation of critical infrastructure, blast zones, exclusion zones or highway closures that restrict public access. The agenda states plainly that SpaceX has requested that TPWD sell it Boca Chica State Park.",
+      "Friday's action does not approve a sale. Any final decision requires a commission vote at a future public meeting after the input process, and Boca Chica Beach itself is not part of the land under consideration and would remain open to the public. Governor-elect Gina Hinojosa had asked the agency not to act on the sale during her transition, and environmental advocates and local residents have opposed it, citing the loss of public land and habitat.",
+      "Track upcoming Starbase launches on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
       {
-        "label": "Texas Parks and Wildlife Department Official Notices",
-        "url": "https://tpwd.texas.gov/"
+        "label": "TPWD: Commission Special Work Session agenda, December 11, 2026",
+        "url": "https://tpwd.texas.gov/about/commission/special-meetings/texas-parks-and-wildlife-commission-special-work-session-december-11-2026"
       },
       {
-        "label": "The Texas Tribune State Government Reporting",
-        "url": "https://www.texastribune.org/"
+        "label": "TPWD: Work Session Agenda Item No. 2, Disposition of Land, approximately 1,300 acres in Cameron County",
+        "url": "https://tpwd.texas.gov/about/commission/special-meetings/work-session-agenda-item-no-2"
+      },
+      {
+        "label": "Texas Public Radio: Texas takes step toward sale of state park land to SpaceX (Dec 11, 2026)",
+        "url": "https://www.tpr.org/environment/2026-12-11/texas-takes-step-toward-sale-of-state-park-land-to-spacex"
+      },
+      {
+        "label": "Texas Tribune via San Antonio Current: Boca Chica park sale process proceeds despite Hinojosa's request",
+        "url": "https://www.sacurrent.com/news/texas-potential-boca-chica-park-sale-to-spacex-proceeds-despite-gina-hinojosas-request/"
       }
-    ]
+    ],
+    "imageCredit": "Photo: Alexander Hatley, CC BY 2.0, via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:USA_-_Texas_-_Boca_Chica_-_Starbase_(51288496140).jpg"
   },
   {
     "slug": "fy27-ndaa-moves-to-dissolve-space-development-agency-and-space-rco",
@@ -39,31 +223,49 @@
     "publishedAt": "2026-12-12T12:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "image": "/images/space-force-sda-pae-ops.jpg",
-    "imageAlt": "Military space operations center floor with large curved orbital tracking displays showing satellite trajectories over Earth",
-    "excerpt": "Matching House and Senate FY27 NDAA provisions repeal standalone charters for the SDA and Space RCO, folding their rapid procurement teams into Space Force Portfolio Acquisition Executives.",
+    "image": "/images/fy27-ndaa-moves-to-dissolve-space-development-agency-and-space-rco.jpg",
+    "imageAlt": "File photo: Secretary of the Air Force Troy Meink, Sen. Kevin Cramer and Vandenberg leaders in clean-room suits in front of Space Development Agency Tranche 1 satellites at Vandenberg Space Force Base, California, in August 2025",
+    "excerpt": "The House FY27 NDAA text released Dec. 8 (H.R. 11244) repeals the statutes behind the Space Development Agency and Space RCO, and Senate text carries matching language.",
     "keyTakeaways": [
-      "December 2026 House and Senate Fiscal Year 2027 NDAA legislative text includes matching provisions to repeal the standalone statutory authorizations for the Space Development Agency (SDA) and Space Rapid Capabilities Office (Space RCO).",
-      "Personnel, budgets, and active constellation programs will transition into the Department of the Air Force's Portfolio Acquisition Executive (PAE) architecture through late 2027.",
-      "Space Force leaders say the restructuring consolidates fragmented space acquisition into mission-area portfolios such as Missile Warning and Tracking while preserving SDA's rapid spiral-buying model."
+      "Section 1601 of H.R. 11244, the House FY2027 NDAA text introduced December 8, 2026, repeals 10 U.S.C. 9087 (Space Development Agency) and 10 U.S.C. 2273a (Space Rapid Capabilities Office).",
+      "The Senate Armed Services Committee's bill, S. 4784, carries matching repeals in Section 1509, and trade press reports the December Senate text matches the House language nearly word for word.",
+      "Neither bill sets a transition timeline; the Space Force has already named acting SDA director GP Sandhoo as its portfolio acquisition executive for missile warning and tracking."
     ],
     "body": [
-      "Congress is moving to overhaul the Pentagon's space acquisition bureaucracy. Legislative text for the Fiscal Year 2027 National Defense Authorization Act (NDAA) released by both the House and Senate in December 2026 contains matching provisions that dissolve the Space Development Agency (SDA) and the Space Rapid Capabilities Office (Space RCO) as semi-autonomous organizations.",
-      "Under the bills, the statutory charters creating both offices are repealed, and their personnel, contract vehicles, and active satellite programs transition under the Department of the Air Force's new Portfolio Acquisition Executive (PAE) structure. Rather than running parallel acquisition offices with overlapping commercial satellite buys, the Pentagon is grouping space procurement into mission-focused portfolios such as Missile Warning and Tracking and Space-Based Sensing and Targeting.",
-      "Space Force officials noted that the PAE framework has already reached initial operational capability ahead of final legislative enactment, with full organizational alignment scheduled to run through late 2027. Military acquisition leaders emphasized that folding SDA into the PAE hierarchy is meant to scale its rapid, proliferated commercial-satellite buying cadence across the wider Space Force rather than end it.",
-      "The restructuring lands as proliferated Low Earth Orbit constellations move from demonstration into high-rate operational deployment, including Tranche 2 Transport Layer data-relay spacecraft and multi-orbit missile tracking networks built by prime and commercial space contractors.",
+      "Congress is moving to fold two of the Pentagon's space acquisition offices into the Space Force. The House text of the Fiscal Year 2027 National Defense Authorization Act released on December 8, 2026 (H.R. 11244, introduced by House Armed Services Chairman Mike Rogers) repeals the statutes that created the Space Development Agency (SDA) and the Space Rapid Capabilities Office (Space RCO). The Senate Armed Services Committee released its own version the same day, and trade press reports that the SDA and Space RCO language matches nearly word for word across both chambers.",
+      "Section 1601 of H.R. 11244 repeals 10 U.S.C. 9087, the SDA's charter, and 10 U.S.C. 2273a, the Space RCO's charter. It moves SDA's special hiring authority for science and engineering experts to the Space Force under the Secretary of the Air Force, and directs the Assistant Secretary of the Air Force for Space Acquisition and Integration to oversee, direct, and synchronize acquisition for all Department of the Air Force space systems. It also repeals a fiscal 2024 requirement to use the middle tier acquisition pathway for the Proliferated Warfighter Space Architecture.",
+      "The idea is not new this month. The Senate committee's bill, S. 4784, reported on June 15, 2026, carried the same two repeals in Section 1509, titled as flexibility for the Department of the Air Force to implement an acquisition structure for the Space Force's new portfolio acquisition executive (PAE) system. The House-passed H.R. 8800, approved July 22, 2026, did the same in its Section 1601.",
+      "The Space Force has already begun regrouping acquisition under PAEs: in May the department named acting SDA director Gurpartap \"GP\" Sandhoo as PAE for missile warning and tracking as well. The bill texts set no timeline for moving SDA and Space RCO staff or programs, and the repeals take effect only if a final NDAA is enacted.",
       "Compare audited defense prime financials across Space Force suppliers on AerospaceQuant's SEC Defense Primes Scoreboard."
     ],
     "sources": [
       {
-        "label": "U.S. Congress NDAA Legislative Text",
-        "url": "https://www.congress.gov/"
+        "label": "H.R. 11244, FY2027 NDAA as introduced Dec. 8, 2026, Sec. 1601 (GPO govinfo bill text)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
       },
       {
-        "label": "U.S. Space Force Official News",
-        "url": "https://www.spaceforce.mil/News/"
+        "label": "S. 4784, FY2027 NDAA as reported by Senate Armed Services, Sec. 1509 (GPO govinfo bill text)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/html/BILLS-119s4784rs.htm"
+      },
+      {
+        "label": "H.R. 8800, FY2027 NDAA as passed by the House July 22, 2026, Sec. 1601 (GPO govinfo bill text)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/html/BILLS-119hr8800eh.htm"
+      },
+      {
+        "label": "SatNews: House and Senate FY27 NDAA dissolves SDA and Space RCO (Dec. 10, 2026)",
+        "url": "https://satnews.com/2026/12/10/house-and-senate-fy27-ndaa-sets-56-7-billion-space-force-topline-dissolves-sda-and-space-rco/"
+      },
+      {
+        "label": "Breaking Defense: House and Senate Armed Services release FY27 NDAA texts (Dec. 8, 2026)",
+        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+      },
+      {
+        "label": "DefenseScoop: Draft NDAA would dissolve SDA and Space RCO; Sandhoo named PAE (May 28, 2026)",
+        "url": "https://defensescoop.com/2026/05/28/draft-ndaa-would-dissolve-space-development-agency-rapid-capabilities-office/"
       }
-    ]
+    ],
+    "imageCredit": "U.S. Air Force photo by Senior Airman Daekwon Stith (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:SECAF_visits_VSFB;_views_SDA_Tranche_1_satellite_ahead_of_launch_(9296679).jpg"
   },
   {
     "slug": "rtx-completes-53m-andover-expansion-to-scale-ltamds-radar-output",
@@ -72,31 +274,45 @@
     "publishedAt": "2026-12-12T12:02:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "image": "/images/rtx-ltamds-andover-radar.jpg",
-    "imageAlt": "360-degree phased-array military air and missile defense radar unit undergoing final assembly inside a bright defense aerospace factory",
-    "excerpt": "Raytheon added 23,000 square feet of automated final-integration floor space in Andover, Massachusetts to accelerate 360-degree air and missile defense radar deliveries for the U.S. Army and Poland.",
+    "image": "/images/rtx-completes-53m-andover-expansion-to-scale-ltamds-radar-output.jpg",
+    "imageAlt": "File photo: a Lower Tier Air and Missile Defense Sensor (LTAMDS) radar with its main array raised at White Sands Missile Range, New Mexico, during a February 2025 Army flight test",
+    "excerpt": "Raytheon finished a 23,000 sq ft, $53M expansion in Andover, Massachusetts that will serve as the final integration point for LTAMDS radars for the U.S. Army, Poland and other customers.",
     "keyTakeaways": [
-      "On December 10, 2026, RTX business unit Raytheon announced completion of a $53 million capital expansion adding 23,000 square feet at its Andover, Massachusetts manufacturing campus.",
-      "The expanded site serves as the primary final integration hub for the Lower Tier Air and Missile Defense Sensor (LTAMDS), a 360-degree radar built to track drones, cruise missiles, and hypersonic threats.",
-      "The Andover buildout follows a separate $100 million investment earlier in 2026 in Portsmouth, Rhode Island to expand LTAMDS testing and Patriot interceptor subcomponent capacity."
+      "On December 10, 2026, RTX business unit Raytheon said it had completed a 23,000 square-foot expansion of its Andover, Massachusetts facility, supported by a $53 million capital investment.",
+      "The expansion will serve as the final integration point for the Lower Tier Air and Missile Defense Sensor (LTAMDS), a 360-degree radar Raytheon is under contract to supply to the U.S. Army and Poland.",
+      "It follows a separate $100 million Portsmouth, Rhode Island expansion announced June 8, 2026 to add LTAMDS testing capacity and Patriot GEM-T subcomponent production."
     ],
     "body": [
-      "RTX business unit Raytheon announced on December 10, 2026 that it has completed a $53 million capital expansion at its Andover, Massachusetts manufacturing campus to accelerate production of the Lower Tier Air and Missile Defense Sensor (LTAMDS). The project adds 23,000 square feet of automated production and integration floor space to a defense electronics hub that has operated since 1980.",
-      "Andover serves as the primary final integration facility for LTAMDS radars destined for both the U.S. Army and international defense customers, including Poland. Designed as the next-generation replacement for legacy Patriot radars, LTAMDS uses three gallium-nitride-powered active electronically scanned array panels to eliminate blind spots with continuous 360-degree coverage against drones, ballistic missiles, and maneuvering hypersonic weapons.",
-      "The $53 million Andover completion follows a separate $100 million capital expansion initiated earlier in 2026 at Raytheon's Portsmouth, Rhode Island site, which expanded LTAMDS test ranges and Patriot interceptor subcomponent lines. Together, the New England investments reflect sustained backlog pressure across integrated air and missile defense programs.",
-      "According to audited SEC Form 10-K filings tracked on AerospaceQuant, RTX generated $88.60 billion in annual revenue and $6.73 billion in net income, ranking second in total top-line scale among the twelve tracked US aerospace and defense primes.",
+      "RTX business unit Raytheon announced on December 10, 2026 that it has completed a 23,000 square-foot expansion of its Andover, Massachusetts facility, supported by a $53 million capital investment, to speed production of the Lower Tier Air and Missile Defense Sensor (LTAMDS). Raytheon broke ground on the project in October 2025. The Andover campus first opened in 1980.",
+      "The expansion will serve as the final integration point for LTAMDS radars for U.S. and international customers, and Raytheon is under contract to supply LTAMDS to the U.S. Army and Poland. LTAMDS is a 360-degree radar with a primary array on the front and two secondary arrays on the back, designed to detect and engage multiple threats from any direction at the same time, including hypersonic weapons.",
+      "The Andover completion follows a $100 million expansion of Raytheon's Portsmouth, Rhode Island facility, announced on June 8, 2026, which is meant to increase LTAMDS testing capacity and boost production of Patriot GEM-T interceptor subcomponents. \"This latest investment in LTAMDS reinforces our commitment to modernizing and scaling production,\" said Tom Laliberty, president of Land & Air Defense Systems at Raytheon.",
+      "RTX's Form 10-K for fiscal 2025 reports $88.60 billion in revenue and $6.73 billion in net income, second in revenue among the twelve US aerospace and defense primes tracked on AerospaceQuant.",
       "Calculate line-of-sight radar detection ranges against low-altitude cruise missiles and high-altitude threats in AerospaceQuant's Radar Horizon Calculator."
     ],
     "sources": [
       {
-        "label": "RTX Official Newsroom",
-        "url": "https://www.rtx.com/news"
+        "label": "RTX: Raytheon completes $53 million expansion of Massachusetts radar manufacturing facility (Dec. 10, 2026)",
+        "url": "https://www.rtx.com/news/news-center/2026/12/10/rtxs-raytheon-completes-53-million-expansion-of-massachusetts-radar-manufacturi"
       },
       {
-        "label": "SEC EDGAR RTX Corporation Form 10-K",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+        "label": "RTX: Raytheon breaks ground on $53 million LTAMDS facility expansion (Oct. 15, 2025)",
+        "url": "https://www.rtx.com/news/news-center/2025/10/15/rtx-breaks-ground-on-53-million-expansion-of-lower-tier-air-and-missile-defense"
+      },
+      {
+        "label": "RTX: $100 million Portsmouth, R.I. investment for LTAMDS testing and GEM-T production (June 8, 2026)",
+        "url": "https://rtx.com/news/news-center/2026/06/08/rtx-invests-100-million-to-accelerate-radar-testing-and-interceptor-production-i"
+      },
+      {
+        "label": "Raytheon: LTAMDS product page (360-degree coverage, primary and two secondary arrays)",
+        "url": "https://www.rtx.com/raytheon/what-we-do/integrated-air-and-missile-defense/ltamds"
+      },
+      {
+        "label": "RTX Corporation Form 10-K for fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"
       }
-    ]
+    ],
+    "imageCredit": "U.S. Army photo by Darrell Ames (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:LTAMDS.jpg"
   },
   {
     "slug": "astroscale-adras-j-debris-inspector-completes-accelerated-leo-reentry",
@@ -105,31 +321,41 @@
     "publishedAt": "2026-12-12T12:00:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Orbit Desk",
-    "image": "/images/astroscale-adras-j-debris.jpg",
-    "imageAlt": "Compact orbital servicing spacecraft flying in close proximity beside a discarded upper-stage rocket body above Earth's horizon",
-    "excerpt": "After capturing the first 15-meter close-range inspection imagery of an abandoned H-IIA rocket body, Astroscale's ADRAS-J burned up on December 8 following controlled orbital lowering.",
+    "image": "/images/astroscale-adras-j-debris-inspector-completes-accelerated-leo-reentry.jpg",
+    "imageAlt": "File photo: Japan's H-IIA Flight 15 lifts off from Tanegashima with the GOSAT (Ibuki) satellite on January 23, 2009; its upper stage is the rocket body ADRAS-J inspected",
+    "excerpt": "Astroscale's ADRAS-J, which flew within 15 meters of a derelict H-IIA upper stage in 2024, reentered on December 8 after orbit-lowering burns and a period of natural decay.",
     "keyTakeaways": [
-      "Astroscale's ADRAS-J (Active Debris Removal by Astroscale-Japan) spacecraft completed an accelerated atmospheric reentry on December 8, 2026.",
-      "The mission achieved the world's first safe rendezvous and close-range characterization within 15 meters (50 feet) of an unprepared, tumbling H-IIA upper-stage rocket body in Low Earth Orbit.",
-      "Controlled orbital lowering began March 5, 2026 and end-of-life passivation finished October 13, 2026, validating rendezvous and proximity operations ahead of the follow-on ADRAS-J2 removal mission."
+      "Astroscale Japan said its ADRAS-J (Active Debris Removal by Astroscale-Japan) spacecraft reentered Earth's atmosphere on December 8, 2026, ending the mission.",
+      "Launched in February 2024 under Phase I of JAXA's CRD2 program, ADRAS-J approached within 15 meters (about 50 feet) of a noncooperative H-IIA upper stage left in orbit in 2009.",
+      "Orbit-lowering operations began March 5, 2026 and ran through April 15; end-of-life disposal finished October 13. The follow-on ADRAS-J2 capture mission is scheduled for fiscal year 2027."
     ],
     "body": [
-      "Astroscale's pioneering orbital debris inspection spacecraft, ADRAS-J (Active Debris Removal by Astroscale-Japan), reentered Earth's atmosphere on December 8, 2026, closing out a milestone campaign in rendezvous and proximity operations (RPO). Rather than letting the retired spacecraft linger under legacy 25-year post-mission disposal norms, Astroscale actively lowered its orbit to meet stricter modern Low Earth Orbit sustainability standards.",
-      "During its primary mission, ADRAS-J achieved the first-ever safe close-range approach and multi-angle characterization of a large, unprepared piece of orbital debris: a discarded Japanese H-IIA upper-stage rocket body tumbling without navigation beacons or docking rings. Flying within 15 meters (50 feet) of the spent stage, the spacecraft gathered structural and attitude imagery critical for planning mechanical capture.",
-      "Following mission completion, flight controllers initiated controlled orbital lowering on March 5, 2026 to steepen atmospheric drag and shorten residual orbital lifetime. Final passivation and disposal steps concluded on October 13, 2026 to vent residual energy and eliminate fragmentation or radio-interference risks prior to the December 8 burn-up.",
-      "Operational telemetry and relative-navigation algorithms proven on ADRAS-J feed directly into its successor, ADRAS-J2, which is designed to physically grapple and deorbit a large rocket body as orbital congestion intensifies across commercial broadband shells.",
-      "Inspect live Low Earth Orbit station altitudes and orbital decay dynamics on AerospaceQuant's Orbit Tracker, or compute orbital lowering delta-v in our Hohmann Transfer Calculator."
+      "Astroscale's debris inspection spacecraft ADRAS-J (Active Debris Removal by Astroscale-Japan) reentered Earth's atmosphere on December 8, 2026, the company announced on December 11. Rather than leaving the spacecraft in orbit for up to the 25 years that longstanding international guidelines allow after a low Earth orbit mission ends, Astroscale said it accelerated the reentry to align with emerging regulatory standards aimed at reducing orbital congestion.",
+      "ADRAS-J launched in February 2024 as Phase I of the Japan Aerospace Exploration Agency's Commercial Removal of Debris Demonstration (CRD2). Its target was a noncooperative H-IIA upper stage, about 11 meters long, 4 meters wide and roughly 3 metric tons, that JAXA identifies as the stage that launched the GOSAT (Ibuki) satellite in 2009. The spacecraft completed a long-range approach, imaged the stage, flew around it, approached within 15 meters (about 50 feet) and validated its autonomous collision-avoidance capability. Astroscale describes it as the first mission to approach and capture close-range images of an existing piece of large space debris.",
+      "Astroscale began descent operations on March 5, 2026, lowering the spacecraft to an altitude with an orbital lifetime of about five years. After further descent operations through April 15 and a period of natural orbital decay, ADRAS-J completed its end-of-life disposal operations on October 13 to minimize the risks of collision, fragmentation and radio-frequency interference, before reentering on December 8.",
+      "To mark the end of the mission, Astroscale released new telephoto images from the 15-meter approach in November 2024, including views of the stage's payload adapter fitting. That fitting is the structure ADRAS-J2, Phase II of CRD2, is designed to grab in order to capture and remove the same rocket body. ADRAS-J2 is in development and testing, with launch scheduled for fiscal year 2027 on Isar Aerospace's Spectrum rocket from Andoya Space Center in Norway.",
+      "Inspect live low Earth orbit station altitudes on AerospaceQuant's Orbit Tracker, or compute orbit-lowering delta-v in our Hohmann Transfer Calculator."
     ],
     "sources": [
       {
-        "label": "Astroscale Official Mission Updates",
-        "url": "https://astroscale.com/news/"
+        "label": "Astroscale: ADRAS-J Reenters Earth's Atmosphere, Completing Historic Debris Inspection Mission (Dec 11, 2026)",
+        "url": "https://www.astroscale.com/en/news/astroscales-adras-j-reenters-earths-atmosphere-completing-historic-debris-inspection-mission"
       },
       {
-        "label": "CelesTrak NORAD Orbital Telemetry",
-        "url": "https://celestrak.org/"
+        "label": "Astroscale: ADRAS-J Mission Completes Operations, Begins Deorbit (Mar 25, 2026)",
+        "url": "https://www.astroscale.com/en/news/astroscales-adras-j-mission-completes-operations-begins-deorbit"
+      },
+      {
+        "label": "JAXA press release: ADRAS-J fly-around observation of the H-IIA upper stage (2009-002J, NORAD 33500)",
+        "url": "https://global.jaxa.jp/press/2024/07/20240730-1_e.html"
+      },
+      {
+        "label": "Space.com: Japanese space-junk probe gets within 50 feet of discarded rocket body (video)",
+        "url": "https://www.space.com/space-exploration/satellites/wow-japanese-space-junk-probe-gets-within-50-feet-of-discarded-rocket-body-video"
       }
-    ]
+    ],
+    "imageCredit": "Photo: NARITA Masahiro (Naritama), CC BY 2.1 JP, via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:H-IIA_F15_launching_IBUKI.jpg"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
@@ -138,31 +364,45 @@
     "publishedAt": "2026-12-12T11:55:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
-    "image": "/images/blue-origin-new-glenn-factory.jpg",
-    "imageAlt": "Heavy-lift orbital rocket first stage inside a brightly lit aerospace assembly hangar with overhead cranes",
-    "excerpt": "Coatue and Jeff Bezos co-led Blue Origin's first external round alongside Nvidia, OpenAI, and Amazon, days after Amazon Leo booked 120 New Glenn 9x4 launches starting in 2029.",
+    "image": "/images/blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders.jpg",
+    "imageAlt": "File photo: A New Glenn rocket lifts off from Space Launch Complex 36 at Cape Canaveral Space Force Station on the BlueBird 7 mission, April 19, 2026",
+    "excerpt": "Coatue and Jeff Bezos co-led Blue Origin's first outside round, with Amazon, Nvidia and OpenAI, days after Amazon Leo booked 120 more New Glenn launches starting in 2029.",
     "keyTakeaways": [
-      "Blue Origin closed an oversubscribed Series A raising more than $10 billion at a valuation exceeding $140 billion, ending more than two decades of sole funding by founder Jeff Bezos.",
-      "Coatue Management and Jeff Bezos co-led the round alongside Amazon, Nvidia, OpenAI, Fidelity, Goldman Sachs, Franklin Templeton, and Khosla Ventures.",
-      "Proceeds will scale New Glenn production and cadence alongside Blue Origin's TeraWave and Project Sunrise satellite constellations following Amazon Leo's December 3 booking of 120 additional New Glenn launches."
+      "Blue Origin said on December 7 that it raised more than $10 billion in an oversubscribed Series A at a valuation above $140 billion, its first outside funding since Jeff Bezos founded it in 2000.",
+      "Coatue and Bezos co-led the round; Amazon, Nvidia, OpenAI, Accel, Fidelity Management & Research, Goldman Sachs Asset and Wealth Management and JPMorganChase Strategic Investment Group also took part, per Reuters.",
+      "Proceeds go to New Glenn cadence and manufacturing and to the TeraWave and Project Sunrise constellations, after Amazon Leo booked 120 more New Glenn launches (70 on the 9x4, 50 on the 7x2) on December 3."
     ],
     "body": [
-      "Blue Origin has opened its cap table to outside investors for the first time in its history, closing an oversubscribed Series A round exceeding $10 billion at a valuation above $140 billion. Co-led by Coatue Management and founder Jeff Bezos, who previously self-funded the company with roughly $28 billion over two decades, the raise brings in Amazon, Nvidia, OpenAI, Fidelity, Goldman Sachs, Franklin Templeton, and Khosla Ventures.",
-      "The capital infusion lands days after Blue Origin secured a landmark commercial anchor contract on December 3, when Amazon Leo (formerly Project Kuiper) booked an incremental 120 New Glenn launches beginning in 2029. Those missions will fly on New Glenn's higher-capacity 9x4 super heavy-lift configuration to deploy next-generation broadband and direct-to-device satellites into Low Earth Orbit.",
-      "Blue Origin said the new funds will accelerate New Glenn booster manufacturing and flight cadence while financing deployment of its own TeraWave and Project Sunrise satellite networks. The scale-up comes at a pivotal moment for heavy-lift launch supply: New Glenn has been working through return-to-flight milestones, including a recent second-stage hotfire test at NASA's Stennis Space Center, while rival United Launch Alliance's Vulcan remains grounded following a November 15 mission failure carrying 40 Amazon Leo satellites.",
-      "For the broader orbital market, a $140 billion private valuation places Blue Origin squarely behind SpaceX as the second major vertically integrated heavy-lift and constellation platform backed by AI and hyperscale compute capital. Watching how rapidly Blue Origin translates $10 billion in fresh balance-sheet firepower into repeatable BE-4 engine production and orbital launch cadence will define heavy-lift pricing through 2030.",
-      "Compare heavy-lift dedicated launch economics against medium-lift and rideshare options in AerospaceQuant's Launch Cost $/kg Calculator."
+      "Blue Origin has taken outside investment for the first time since Jeff Bezos founded the company in 2000. On December 7 it announced an oversubscribed Series A of more than $10 billion at a valuation above $140 billion. The round was co-led by Coatue and Bezos, with Amazon, Nvidia and OpenAI participating; Reuters also listed Accel, Fidelity Management & Research Company, Goldman Sachs Asset and Wealth Management and JPMorganChase Strategic Investment Group among the investors.",
+      "The raise follows an Amazon order announced on December 3, when Amazon Leo contracted 120 additional New Glenn launches for its next-generation system, on top of 24 launches already contracted for the first-generation constellation. Amazon said 70 of the new launches will fly on the larger New Glenn 9x4 and 50 on the 7x2, starting in 2029, to deploy more than 5,000 Leo Gen 2 and Leo direct-to-device satellites. The agreement includes a new launch pad at Cape Canaveral for 9x4 missions.",
+      "Blue Origin said the money will speed New Glenn launch cadence and manufacturing and fund the manufacturing and deployment of its TeraWave and Project Sunrise satellite constellations. Reuters reported that New Glenn remains grounded while its Florida launch pad is repaired after a vehicle exploded there in May; the company has fixed the BE-4 engine issue behind that explosion and expects pad repairs to finish in January.",
+      "The round makes Blue Origin one of the most valuable private space companies, and the investor list ties its launch and constellation plans to large AI and cloud companies. How fast New Glenn returns to flight and moves to a higher launch rate will decide when Amazon's 120-launch order and Blue Origin's own constellations start to deploy.",
+      "Compare heavy-lift launch economics against medium-lift and rideshare options in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
       {
-        "label": "Blue Origin Newsroom & Official Announcements",
-        "url": "https://www.blueorigin.com/news"
+        "label": "Blue Origin: Blue Origin Raises More Than $10 Billion in Oversubscribed Series A (Dec 7, 2026)",
+        "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
       },
       {
-        "label": "The Space Devs Launch Library 2 Manifest",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+        "label": "Reuters via News Tribune: Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation",
+        "url": "https://www.newstribune.com/news/2026/dec/07/blue-origin-says-first-outside-fundraising-tops-10-billion-at-140-billion-valuation/"
+      },
+      {
+        "label": "Manufacturing Dive: Blue Origin raises $10B for New Glenn, TeraWave and Project Sunrise",
+        "url": "https://www.manufacturingdive.com/news/blue-origin-10b-funding-jeff-bezos-manufacturing-terawave-project-sunrise/876626/"
+      },
+      {
+        "label": "Amazon: Amazon Leo secures 120 additional New Glenn launches from Blue Origin",
+        "url": "https://www.aboutamazon.com/md/news/amazon-leo/amazon-leo-blue-origin-launch-deal"
+      },
+      {
+        "label": "Blue Origin: Amazon Leo Secures 120 Incremental New Glenn Launches Beginning in 2029",
+        "url": "https://www.blueorigin.com/news/amazon-leo-secures-120-incremental-new-glenn-launches"
       }
-    ]
+    ],
+    "imageCredit": "U.S. Space Force photo by Gwendolyn Kurzen (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:New_Glenn_-_BlueBird_7_Launch_(9628272).jpg"
   },
   {
     "slug": "epirus-leonidas-microwave-weapon-downs-29-drones-including-fiber-optic",
@@ -171,31 +411,47 @@
     "publishedAt": "2026-12-12T11:50:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "image": "/images/epirus-leonidas-counter-drone.jpg",
-    "imageAlt": "Mobile truck-mounted flat-panel phased-array high-power microwave counter-drone defense emitter deployed on an open proving ground",
-    "excerpt": "Watched by DoD officials and 19 partner nations at Camp Atterbury, Epirus's solid-state gallium nitride emitter cleared an 18-drone swarm and defeated a jam-proof fiber-optic UAV.",
+    "image": "/images/epirus-leonidas-microwave-weapon-downs-29-drones-including-fiber-optic.jpg",
+    "imageAlt": "File photo: two U.S. Army high-powered microwave counter-drone emitters on trailers, staged at Naval Station Leovigildo Gantioqui, Philippines, during Exercise Balikatan 25 in April 2025",
+    "excerpt": "Before Department of War officials and 19 partner nations at Camp Atterbury, Epirus's Leonidas cleared an 18-drone swarm and defeated a fiber-optic drone, 29 drones across eight scenarios.",
     "keyTakeaways": [
-      "Epirus reported that its Leonidas high-power microwave (HPM) weapon neutralized 29 drones across eight live-fire scenarios during an invitation-only Camp Atterbury demonstration.",
-      "The test suite included an 18-drone mixed swarm arriving in waves, close-range pop-up threats, friendly-versus-hostile target discrimination, and a fiber-optic-controlled FPV drone.",
-      "Because Leonidas fries onboard electronics directly with solid-state gallium nitride microwave pulses, it defeats fiber-optic drones that are immune to conventional RF jamming."
+      "Epirus said on December 9, 2026 that its Leonidas high-power microwave (HPM) system neutralized 29 drones across eight live-fire scenarios at an invitation-only October 2026 demonstration at Camp Atterbury, Indiana.",
+      "The scenarios included an 18-drone mixed group, a fixed-wing drone, a short-range pop-up launch, a friend-or-foe test, and a fiber-optic-linked drone.",
+      "Fiber-optic drones have no radio command link to jam, which is why Epirus highlights an HPM system that defeats the drone's onboard electronics instead."
     ],
     "body": [
-      "Defense technology firm Epirus announced that its Leonidas high-power microwave (HPM) counter-drone system neutralized 29 unmanned aerial vehicles across eight live-fire scenarios during a demonstration at Camp Atterbury, Indiana. Officials from the U.S. Department of Defense and delegations from 19 partner nations observed the trials.",
-      "Across the eight vignettes, Leonidas engaged fixed-wing aircraft, close-range pop-up threats, and an 18-drone mixed swarm attacking in waves while demonstrating selective target discrimination by leaving a simulated friendly drone unharmed beside hostile targets. Unlike kinetic interceptor missiles that cost tens or hundreds of thousands of dollars per shot, high-power microwave arrays offer a deep electrical magazine capable of disabling multiple small drones simultaneously at pennies per pulse.",
-      "The standout tactical milestone was the defeat of a fiber-optic-tethered drone. Fiber-optic first-person-view (FPV) drones have proliferated rapidly on modern battlefields because they unspool a thin glass filament during flight, eliminating radio-frequency command links and rendering conventional electronic-warfare jammers ineffective.",
-      "Leonidas bypasses that immunity through directed-energy physics. Powered by solid-state gallium nitride (GaN) amplifier modules, the phased-array emitter projects intense microwave pulses that couple into a drone's internal flight controller and power electronics, disrupting or permanently frying the circuitry regardless of whether the aircraft is guided by radio, fiber-optic cable, or autonomous onboard navigation.",
+      "Epirus announced on December 9, 2026 that its Leonidas high-power microwave (HPM) counter-drone system neutralized 29 drones across eight live-fire scenarios during an invitation-only demonstration at Camp Atterbury, Indiana, in October 2026. Officials from the U.S. Department of War and other government agencies, along with representatives of 19 partner nations, attended.",
+      "The opening scenario sent a mixed group of 18 drones at the system from different angles, speeds and paths, and Leonidas neutralized all of them in sequence. Other vignettes included a fixed-wing drone acquired during launch, a surprise pop-up launch at short range, and a friend-or-foe test in which an audience member picked which of two drones was friendly. Leonidas tracked the pair as blue and red and defeated only the hostile one.",
+      "One scenario used a fiber-optic-linked drone, which Leonidas tracked, visually identified and defeated. Fiber-optic drones receive commands through a physical cable rather than a radio link, which Epirus says leaves them immune to jamming, spoofing and other legacy electronic-warfare countermeasures. Epirus first showed Leonidas defeating a fiber-optic drone in a December 2025 test that it disclosed in January 2026.",
+      "Epirus describes Leonidas as a solid-state, software-defined high-power microwave platform that attacks a drone's onboard electronics directly, so it does not depend on jamming a radio link. \"Seeing Leonidas perform live at this demo underscored its mission-ready maturity,\" Epirus CEO Andy Lowery said.",
       "Analyze radio-frequency propagation, power flux density, and path-loss physics across tactical bands in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
       {
-        "label": "Epirus Official Technology & News Releases",
-        "url": "https://www.epirusinc.com/news"
+        "label": "Epirus: Leonidas validates operational maturity in successful counter-UAS demonstration (Dec. 9, 2026)",
+        "url": "https://www.epirusinc.com/press-releases/leonidas-validates-operational-maturity-in-successful-counter-uas-demonstration"
       },
       {
-        "label": "U.S. Department of Defense Counter-UAS Updates",
-        "url": "https://www.defense.gov/"
+        "label": "Epirus: Leonidas defeats fiber-optic controlled UAS (Jan. 13, 2026)",
+        "url": "https://www.epirusinc.com/press-releases/epirus-leonidas-demonstrates-successful-use-of-high-power-microwave-to-defeat-fiber-optic-controlled-uas"
+      },
+      {
+        "label": "Interesting Engineering: Leonidas microwave weapon zaps 29 drones",
+        "url": "https://interestingengineering.com/military/leonidas-microwave-weapon-zaps-29-drones"
       }
-    ]
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Seeing Leonidas perform live at this demo underscored its mission-ready maturity.",
+          "attribution": "Andy Lowery",
+          "role": "CEO, Epirus"
+        }
+      }
+    ],
+    "imageCredit": "U.S. Army photo by Staff Sgt. Brandon Rickert (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:High-powered_microwave_in_the_Philippines_250430-A-IP596-9076.jpg"
   },
   {
     "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
@@ -204,102 +460,99 @@
     "publishedAt": "2026-12-12T11:45:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Orbit Desk",
-    "image": "/images/rocket-lab-iridium-1000-beam.jpg",
-    "imageAlt": "Next-generation Low Earth Orbit communications satellite with large dark solar arrays and a multi-beam L-band phased-array antenna over Earth's horizon",
-    "excerpt": "In a 10-page December FCC ex parte filing, Rocket Lab outlined plans to boost next-generation Iridium L-band capacity 1,000x by scaling from 48 beams to over 1,000 beams per satellite.",
+    "image": "/images/rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites.jpg",
+    "imageAlt": "File photo: A first-generation Iridium satellite, built from flight spares, on display at the Smithsonian National Air and Space Museum, with its three phased-array antenna panels and solar arrays",
+    "excerpt": "In a December 9 letter in FCC GN Docket 26-257, Rocket Lab asked for prompt approval of its $8 billion Iridium deal and, per reports, described next-generation satellites with 1,000+ beams.",
     "keyTakeaways": [
-      "Rocket Lab submitted a 10-page ex parte filing to the Federal Communications Commission urging prompt, unopposed approval of its $8 billion acquisition of Iridium Communications.",
-      "Under its RL Space division, Rocket Lab plans to increase per-satellite L-band capacity by roughly 1,000 times by expanding from 48 spot beams to more than 1,000 focused beams per spacecraft.",
-      "Shifting frequency reuse from 12:1 to 3:1 is designed to push constellation throughput from megabits to gigabits per second for direct-to-device, IoT, GPS-backup PNT, and third-party LEO relay."
+      "Rocket Lab filed an ex parte letter dated December 9, 2026 in FCC GN Docket 26-257 asking for prompt approval of the transfer of control of Iridium's licenses; it describes the deal as unopposed.",
+      "Rocket Lab's 10-Q puts the Iridium deal at $54 per share in cash and stock, an enterprise value of about $8.0 billion, agreed on June 28, 2026.",
+      "According to reports on the 10-page letter, next-generation Iridium satellites would go from 48 beams to more than 1,000 and reuse frequencies about four times as often, for roughly 1,000 times the capacity per satellite."
     ],
     "body": [
-      "Rocket Lab has stepped up its regulatory push to close its $8 billion acquisition of Iridium Communications, submitting a 10-page ex parte letter to the Federal Communications Commission (FCC) requesting prompt, unopposed clearance. The filing lays out the technical architecture Rocket Lab plans to deploy under its RL Space division once it combines its spacecraft manufacturing and launch infrastructure with Iridium's global L-band spectrum.",
-      "At the core of the engineering roadmap is a three-order-of-magnitude leap in spectral productivity without requiring new spectrum allocations. Rocket Lab told regulators it intends to scale next-generation Iridium spacecraft from 48 spot beams today to more than 1,000 tightly focused beams per satellite, a more than 20-fold jump in spatial beam density.",
-      "Paired with a four-fold improvement in frequency reuse, moving from a 12:1 reuse factor down to 3:1, the upgraded phased-array payload is designed to boost per-satellite L-band capacity by roughly 1,000 times. That architectural shift would lift aggregate constellation throughput from megabits per second into the gigabit-per-second tier.",
-      "Higher L-band capacity positions the combined company to compete aggressively in direct-to-device (D2D) smartphone messaging, global industrial IoT, resilient GPS-backup Positioning, Navigation, and Timing (PNT), and inter-satellite data relay services for third-party Low Earth Orbit spacecraft. Combining Rocket Lab's $3.57 billion backlog and Neutron medium-lift roadmap with Iridium's recurring L-band cash flows represents one of the boldest vertical-integration plays in commercial space.",
-      "Model L-band, S-band, and Ku-band Low Earth Orbit link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
+      "Rocket Lab has asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contains no opposition and no transaction-specific harm. SpaceX and Globalstar have both filed in the docket.",
+      "The two companies signed the merger agreement on June 28, 2026. Rocket Lab's quarterly report for the period ended September 30 says it agreed to buy all outstanding Iridium shares for $54 per share in a cash and stock transaction, an enterprise value of about $8.0 billion, requiring more than $3.0 billion in cash. Iridium runs a 66-satellite low Earth orbit constellation providing mobile-satellite service in the 1617.775-1626.5 MHz band to more than 2.55 million subscribers, according to the FCC's public notice.",
+      "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
+      "The deal would pair Iridium's L-band spectrum and subscriber base with Rocket Lab's spacecraft manufacturing and launch business. Rocket Lab reported remaining backlog of about $3.57 billion as of September 30, 2026, and said in November that it had fully funded the acquisition and won Iridium shareholder approval.",
+      "Model L-band, S-band and Ku-band link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
       {
-        "label": "FCC Electronic Comment Filing System (ECFS)",
-        "url": "https://www.fcc.gov/ecfs/"
+        "label": "FCC ECFS, GN Docket 26-257: Rocket Lab ex parte letter on the Iridium transaction (dated Dec 9, 2026)",
+        "url": "https://www.fcc.gov/ecfs/document/26110086945/1"
       },
       {
-        "label": "Rocket Lab Investor & Mission Updates",
-        "url": "https://www.rocketlabusa.com/updates/"
-      }
-    ]
-  },
-  {
-    "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
-    "title": "Starship Flight 16 Clears Booster 23 and Ship 43 Static Fires at Pad 2",
-    "category": "Launch & Exploration",
-    "publishedAt": "2026-12-12T11:40:00Z",
-    "readTime": "4 min read",
-    "author": "AerospaceQuant Launch Desk",
-    "image": "/images/starship-flight-16-static-fire.jpg",
-    "imageAlt": "Stainless-steel super-heavy rocket firing its engines on a coastal Texas launch mount amid bright orange exhaust and steam clouds",
-    "excerpt": "Following Flight 15's first-ever upper-stage tower catch, SpaceX completed full-duration static fires for both Booster 23 and Ship 43 ahead of a mid-to-late December Starlink Group 31-3 flight.",
-    "keyTakeaways": [
-      "SpaceX completed a full-duration 33-engine static fire of Super Heavy Booster 23 on Starbase Pad 2 alongside a six-engine static fire of Ship 43 at Massey's test site.",
-      "Flight 16 will mark the fifth flight of the Starship V3 architecture and the third Starship mission to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit.",
-      "Pre-flight air-traffic and hazard planning windows point to a target launch no earlier than mid-to-late December 2026 following Flight 15's historic first catch of a Starship upper stage."
-    ],
-    "body": [
-      "SpaceX has cleared the final major propulsion milestones ahead of Starship Flight 16 at Starbase, Texas, completing full-duration static fire tests on both stages of the stack. Super Heavy Booster 23 fired all 33 Raptor engines on Orbital Launch Pad 2, complementing upper-stage Ship 43's earlier single-engine deorbit-burn simulation and full-duration six-engine static fire at Massey's test site.",
-      "Flight 16 builds directly on the momentum of Starship Flight 15, which achieved the program's first-ever mechanical catch of a returning Starship upper stage by the launch tower arms at Starbase. Turning around the next V3 vehicle pair within weeks signals SpaceX's shift from experimental flight testing toward repeatable super-heavy orbital deployment.",
-      "According to live Launch Library 2 manifest records, Flight 16 will be the fifth flight of the Starship V3 configuration and the third Starship mission tasked with deploying operational Starlink satellites, carrying the Starlink Group 31-3 batch into Low Earth Orbit from Orbital Launch Pad 2. Pre-flight aviation hazard notices and internal planning windows have clustered around a launch opportunity opening no earlier than December 16 through late December, pending final FAA clearance.",
-      "Operational Starlink V3 deployment on Starship is central to SpaceX's long-term unit economics: moving large next-generation broadband satellites from Falcon 9 onto a fully reusable 100+ metric ton super-heavy vehicle dramatically lowers orbital insertion cost per kilogram and relieves manifest pressure on SpaceX's coastal pads.",
-      "Track Starship Flight 16 alongside 475 upcoming global missions on AerospaceQuant's Global Launch Manifest, or compute multi-stage Raptor delta-v budgets in our Rocket Delta-V Calculator."
-    ],
-    "sources": [
-      {
-        "label": "The Space Devs Launch Library 2 Manifest",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+        "label": "FCC Public Notice DA 26-985: Applications filed for transfer of control of Iridium to Rocket Lab (Sep 15, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-985A1.pdf"
       },
       {
-        "label": "SpaceX Starship Updates",
-        "url": "https://www.spacex.com/vehicles/starship/"
+        "label": "Rocket Lab Form 10-Q for the quarter ended Sep 30, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+      },
+      {
+        "label": "Rocket Lab Q3 2026 results release, Exhibit 99.1 to Form 8-K (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm"
+      },
+      {
+        "label": "Wisevoter: Rocket Lab asks FCC for quick approval of Iridium acquisition, calling it unopposed",
+        "url": "https://wisevoter.com/world/us/2026/12/11/rocket-lab-fcc-iridium-acquisition"
       }
-    ]
+    ],
+    "imageCredit": "Photo: Cliff, CC BY 2.0, via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Iridium_Satellite.jpg"
   },
   {
     "slug": "us-air-force-16-1b-advanced-propulsion-idiq-and-bomber-awards",
-    "title": "USAF Finalizes $16.1B Propulsion IDIQ as B-2 and B-52 Awards Top $171M",
+    "title": "USAF Awards $16.1B Propulsion IDIQ as B-2 and B-52 Awards Top $171M",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-12T11:30:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "image": "/images/air-force-propulsion-bombers.jpg",
-    "imageAlt": "US Air Force B-2 Spirit stealth bomber and B-52 Stratofortress parked on a dusk flightline near a turbine engine test facility",
-    "excerpt": "Air Force Materiel Command locks in a $16.1B propulsion IDIQ through 2041 alongside $141.1M in B-2 sustainment for Northrop Grumman and $29.9M for Boeing's B-52 CERP.",
+    "image": "/images/us-air-force-16-1b-advanced-propulsion-idiq-and-bomber-awards.jpg",
+    "imageAlt": "File photo: U.S. Air Force maintainers replace an engine on a B-52H Stratofortress at Nellis Air Force Base, Nevada, during Red Flag-Nellis 22-1 in January 2022",
+    "excerpt": "The Air Force formally awarded its $16.1B APAC propulsion IDIQ to 58 firms through 2041, as Northrop won $141.1M for B-2 tailpipe repair and Boeing a $29.9M B-52 CERP change.",
     "keyTakeaways": [
-      "The U.S. Air Force finalized the $16.1 billion Advanced Propulsion Acquisition Contract (APAC) IDIQ running through December 5, 2041 across more than 55 pre-qualified contractors.",
-      "Primes including GE Aerospace, RTX, Lockheed Martin, Boeing, Northrop Grumman, and Rolls-Royce will compete for future propulsion R&D, testing, production, and sustainment task orders.",
-      "In parallel December 11 DoD awards, Northrop Grumman received $141.09 million for B-2 tailpipe assembly repairs through 2031, while Boeing received a $29.92 million B-52 CERP modification pushing that task order above $2.07 billion."
+      "The Air Force formally awarded the $16.1 billion Advanced Propulsion Acquisition Contract (APAC) IDIQ on December 9, 2026, with 58 companies on the vehicle and an ordering period through December 5, 2041.",
+      "The $16.1 billion is a shared ceiling: each awardee, including GE Aerospace, RTX, Boeing, Lockheed Martin, Northrop Grumman and Rolls-Royce North America, received $1,000 at award and will compete for task orders.",
+      "In December 11 DoD awards, Northrop Grumman received $141.09 million for B-2 tailpipe assembly repair through 2031, and Boeing a $29.92 million B-52 CERP modification that lifts its task order to $2.07 billion."
     ],
     "body": [
-      "The U.S. Air Force has locked in one of the largest multi-decade propulsion contracting vehicles in its portfolio, finalizing the $16.1 billion Advanced Propulsion Acquisition Contract (APAC) indefinite-delivery, indefinite-quantity framework managed by Air Force Materiel Command at Wright-Patterson Air Force Base, Ohio. The enterprise ceiling runs through December 5, 2041 and establishes a pre-qualified vendor pool of more than 55 aerospace primes and turbine specialists.",
-      "Major defense and engine primes named to the APAC roster include GE Aerospace, RTX, Boeing, Lockheed Martin, Northrop Grumman, Honeywell, and Rolls-Royce. Rather than obligating funds upfront, the Air Force issued a nominal $1,000 research and development obligation per awardee so program offices can rapidly compete task orders spanning adaptive turbine research, flight testing, production, and lifecycle sustainment.",
-      "Strategic bomber propulsion and exhaust sustainment also anchored the Pentagon's December 11, 2026 daily contract ledger. Northrop Grumman won a $141,086,604 firm-fixed-price, sole-source contract in Oklahoma City to repair B-2 Spirit stealth bomber tailpipe assemblies, with work scheduled through December 11, 2031.",
-      "On the same day, Boeing Defense Systems received a $29,915,190 modification (P00008) under the B-52 Stratofortress Commercial Engine Replacement Program (CERP) for engineering and manufacturing development support, technical orders, and revised flight manuals. The modification lifts the cumulative face value of that specific B-52 re-engining task order past $2.07 billion as the Air Force extends B-52 service life past 2050.",
+      "The U.S. Air Force has formally awarded the $16.1 billion Advanced Propulsion Acquisition Contract (APAC), a multiple-award indefinite-delivery, indefinite-quantity vehicle managed by Air Force Materiel Command at Wright-Patterson Air Force Base, Ohio. The awards were made on December 9, 2026, after a November 20 listing of the same roster was corrected on November 23 to say no award had yet been made. The ordering period runs through December 5, 2041, and 58 companies hold positions on the contract.",
+      "Awardees include GE Aerospace, RTX, Boeing, Lockheed Martin, Northrop Grumman, Honeywell Aerospace and Rolls-Royce North America, alongside smaller propulsion firms such as Hermeus, Beehive Industries and Williams International. The $16.1 billion figure is a ceiling shared across the pool, not money awarded: each company received $1,000 in fiscal 2026 research and development funds at award, and program offices will compete task orders spanning propulsion technology maturation, testing, production and sustainment. The Air Force solicited the vehicle on SAM.gov under solicitation FA862626RB002.",
+      "Bomber sustainment anchored the Pentagon's December 11, 2026 contract announcements. Northrop Grumman Systems Corp., Oklahoma City, Oklahoma, received a $141,086,604 firm-fixed-price, sole-source contract (FA8119-27-D-B001) to repair B-2 Spirit tailpipe assemblies. Work will be performed in El Segundo, California, through December 11, 2031, and $89,120,839 in fiscal 2027 working capital funds was obligated at award. The Air Force Sustainment Center at Tinker Air Force Base, Oklahoma, is the contracting activity.",
+      "On the same day, Boeing received a $29,915,190 modification (P00008) to its B-52 Commercial Engine Replacement Program engineering and manufacturing development task order (FA8107-26-F-B001), covering on-site government support and revised manuals and technical orders. The modification raises the task order's cumulative value from $2,044,005,063 to $2,073,920,253, with work in Oklahoma City and San Antonio, Texas, through May 31, 2033.",
       "Compare audited SEC Form 10-K revenue, operating cash flow, and net margins for GE Aerospace, RTX, Boeing, Lockheed Martin, and Northrop Grumman on AerospaceQuant's Defense Primes Scoreboard."
     ],
     "sources": [
       {
-        "label": "U.S. Department of Defense Contracts Archive",
-        "url": "https://www.defense.gov/News/Contracts/"
+        "label": "Aviation A2Z: Air Force names 58 companies to $16.1B APAC (Dec. 9 award, through Dec. 5, 2041)",
+        "url": "https://aviationa2z.com/index.php/2026/12/11/air-force-names-58-companies-to-16-1-billion-propulsion-contract/"
       },
       {
-        "label": "SAM.gov Federal Contract Opportunities",
-        "url": "https://sam.gov/"
+        "label": "Nextgov/FCW: Air Force chooses nearly five dozen for $16B propulsion contract (awardee list)",
+        "url": "https://www.nextgov.com/acquisition/2026/11/air-force-chooses-nearly-5-dozen-16b-propulsion-contract/417431/"
+      },
+      {
+        "label": "HigherGov: Nov. 20 APAC announcement withdrawn and corrected Nov. 23",
+        "url": "https://www.highergov.com/news/air-force-withdraws-advanced-propulsion-acquisitio-6504441/"
+      },
+      {
+        "label": "SAM.gov: APAC IDIQ solicitation FA862626RB002 (Air Force)",
+        "url": "https://sam.gov/opp/a2e00322dad84b74b59ede49708e0d82/view"
+      },
+      {
+        "label": "ClearanceJobs: Dec. 11, 2026 DoD contract announcements (B-2 tailpipe FA8119-27-D-B001, B-52 CERP P00008)",
+        "url": "https://news.clearancejobs.com/2026/12/11/bae-systems-lands-up-to-421m-for-f-16-identification-upgrades/"
+      },
+      {
+        "label": "The Defense Post: Air Force awards Northrop $141M to fix B-2 exhaust parts",
+        "url": "https://thedefensepost.com/2026/12/12/us-air-force-awards-northrop-141m-to-fix-b-2-stealth-bomber-exhaust-parts/"
       }
     ],
     "exhibits": [
       {
         "after": 3,
         "table": {
-          "caption": "Air Force awards in this story (DoD contract announcements)",
+          "caption": "Air Force awards in this story (Dec. 9 and Dec. 11, 2026 DoD contract announcements, as reported)",
           "headers": [
             "Award",
             "Contractor",
@@ -309,26 +562,28 @@
           "rows": [
             [
               "Advanced Propulsion Acquisition Contract (IDIQ ceiling)",
-              "55+ pre-qualified firms",
+              "58 companies",
               "$16.1 billion",
               "Dec 5, 2041"
             ],
             [
-              "B-2 tailpipe assembly repair",
+              "B-2 tailpipe assembly repair (FA8119-27-D-B001)",
               "Northrop Grumman",
               "$141,086,604",
               "Dec 11, 2031"
             ],
             [
-              "B-52 CERP modification P00008",
+              "B-52 CERP modification P00008 (FA8107-26-F-B001)",
               "Boeing",
               "$29,915,190",
-              "Order now above $2.07 billion"
+              "May 31, 2033 (order now $2,073,920,253)"
             ]
           ]
         }
       }
-    ]
+    ],
+    "imageCredit": "U.S. Air Force photo by Senior Airman Michael Richmond (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Airmen_with_the_5th_Maintenance_Squadron_and_99th_Civil_Engineering_Squadron_work_together_to_replace_a_B-52H_Stratofortress_engine_during_Red_Flag-Nellis_22-1_on_Jan._25,_2022_at_Nellis_Air_Force_Base,_Nevada.jpg"
   },
   {
     "slug": "spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award",
@@ -337,29 +592,82 @@
     "publishedAt": "2026-12-12T11:05:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "image": "/images/spacex-starshield-vandenberg.jpg",
-    "imageAlt": "Two-stage orbital launch vehicle standing vertical on a coastal California spaceport pad under twilight floodlights",
-    "excerpt": "Following its December 11 NROL-53 mission, SpaceX lines up USSF-321 (Dec. 14) and USSF-491 (Dec. 17) from Vandenberg alongside a new $93M NSSL Phase 3 Lane 1 contract.",
+    "image": "/images/spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award.jpg",
+    "imageAlt": "File photo: A SpaceX Falcon 9 carrying Starlink 17-32 lifts off from Space Launch Complex 4 East at Vandenberg Space Force Base in February 2026",
+    "excerpt": "SpaceX targets USSF-321 from Vandenberg no earlier than 02:10 UTC on Dec. 14, with USSF-491 to follow, after a $93M SDA-5 launch task order from Space Systems Command.",
     "keyTakeaways": [
-      "SpaceX Falcon 9 Block 5 is cleared as Go for the classified USSF-321 polar-orbit launch from Vandenberg SLC-4E at 00:11 UTC on December 14, 2026.",
-      "A second Space Force Vandenberg launch, USSF-491 carrying Starshield Space Data Network Backbone satellites, follows 74 hours later on December 17 at 02:21 UTC.",
-      "Space Systems Command also awarded SpaceX a $93 million NSSL Phase 3 Lane 1 task order for SDA-5 to launch Rocket Lab-built Tranche 2 Transport Layer satellites from Cape Canaveral in Q1 FY 2028."
+      "Falcon 9 is set to launch the classified USSF-321 mission from Vandenberg SLC-4E no earlier than 02:10 UTC on December 14, 2026, inside a four-hour window that SpaceX says opens at 00:11 UTC.",
+      "Launch Library 2 lists USSF-491, described as Starshield satellites for the Space Data Network Backbone, from the same pad no earlier than 02:21 UTC on December 17.",
+      "Space Systems Command awarded SpaceX the $93 million SDA-5 task order on November 30 for one Falcon 9 launch of Rocket Lab-built Tranche 2 Transport Layer satellites from Cape Canaveral in the first quarter of fiscal 2028."
     ],
     "body": [
-      "SpaceX is executing a rapid-fire national security launch sprint from Vandenberg Space Force Base in California. Fresh off its December 11 retrograde Falcon 9 liftoff for the National Reconnaissance Office (NROL-53), SpaceX is cleared as Go on Launch Library 2 for the classified USSF-321 mission targeting 00:11 UTC on December 14 from Space Launch Complex 4 East.",
-      "Launch Library 2 manifest notes link USSF-321 to a polar-orbit deployment of Starshield payloads supporting the Space Force's Space Based Airborne Target Indicator (SB-AMTI) effort, with the first-stage booster slated for an autonomous droneship landing aboard Of Course I Still Love You in the Pacific. Just three days later at 02:21 UTC on December 17, SpaceX is scheduled to turn SLC-4E around again for USSF-491, carrying Starshield satellites for the proliferated Low Earth Orbit Space Data Network (SDN) Backbone.",
-      "The operational cadence coincides with fresh procurement backing from Space Systems Command. Under the National Security Space Launch (NSSL) Phase 3 Lane 1 rapid acquisition model, Space Systems Command awarded SpaceX a $93 million task order for the SDA-5 mission. That Falcon 9 flight will lift off from Cape Canaveral Space Force Station in the first quarter of fiscal year 2028 carrying multiple Tranche 2 Transport Layer data-relay satellites built by Rocket Lab for missile warning and tracking connectivity.",
-      "Across AerospaceQuant's rolling 35-mission global launch tracker, SpaceX now accounts for 17 active missions, more than double China Aerospace Science and Technology Corporation (6) and over four times Rocket Lab (4).",
-      "Track live countdown windows for USSF-321, USSF-491, and 475 global upcoming flights on AerospaceQuant's Global Launch Manifest."
+      "SpaceX is preparing its second national security launch in three days from Vandenberg Space Force Base in California. After the December 11 Falcon 9 launch of NROL-53 for the National Reconnaissance Office, the company is targeting the classified USSF-321 mission for the U.S. Space Force from Space Launch Complex 4 East (SLC-4E). SpaceX's mission page puts the opening of a four-hour window at 4:11 p.m. PT on December 13 (00:11 UTC on December 14). As of 12:32 UTC on December 13, Launch Library 2 lists liftoff no earlier than 02:10 UTC on December 14, with status Go for Launch.",
+      "SpaceX says this is the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that the booster will land on the Of Course I Still Love You droneship in the Pacific Ocean. Launch Library 2 lists a polar orbit and says the payload is possibly a batch of Starshield satellites for the Space Force's SB-AMTI airborne target tracking program; SpaceX's mission page does not describe the payload.",
+      "Three days later, Launch Library 2 lists USSF-491 from the same pad no earlier than 02:21 UTC on December 17 (as of December 13), describing it as a classified Space Force mission carrying Starshield satellites for the Space Data Network (SDN) Backbone, a proliferated low Earth orbit constellation.",
+      "The launches follow new launch work for SpaceX from Space Systems Command. On November 30, the command's Space Access Portfolio Acquisition Executive awarded SpaceX the SDA-5 mission under National Security Space Launch (NSSL) Phase 3 Lane 1, a task order with a total value of $93 million. It covers one Falcon 9 launch for the Missile Warning and Tracking Portfolio Acquisition Executive in the first quarter of fiscal year 2028 from Cape Canaveral Space Force Station, Florida, placing multiple Tranche 2 Transport Layer satellites built by Rocket Lab into orbit. The command announced the award on December 7.",
+      "As of December 13, SpaceX accounts for 18 of the 35 upcoming and recent launches in AerospaceQuant's Launch Library 2 window, ahead of China Aerospace Science and Technology Corporation (6) and Rocket Lab (4).",
+      "Track USSF-321, USSF-491 and 473 scheduled global launches on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
       {
-        "label": "The Space Devs Launch Library 2 Manifest",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+        "label": "Launch Library 2: Falcon 9 Block 5 | USSF-321 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/"
       },
       {
-        "label": "U.S. Space Force Space Systems Command",
-        "url": "https://www.ssc.spaceforce.mil/"
+        "label": "SpaceX: USSF-321 mission page",
+        "url": "https://www.spacex.com/launches/ussf321"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | USSF-491 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/"
+      },
+      {
+        "label": "Space Systems Command: Space Force awards task orders to launch space vehicles for high-volume data connectivity (Dec. 7, 2026)",
+        "url": "https://www.ssc.spaceforce.mil/Newsroom/Article-Display/Article/4670326/space-force-awards-task-orders-to-launch-space-vehicles-for-high-volume-data-co"
+      },
+      {
+        "label": "Satellite Evolution: full text of the Space Systems Command SDA-5 release",
+        "url": "https://www.satelliteevolution.com/post/space-force-awards-task-orders-to-launch-space-vehicles-for-high-volume-data-connectivity"
+      },
+      {
+        "label": "Tesla North: SpaceX wins $93 million to launch satellites built by Rocket Lab",
+        "url": "https://teslanorth.com/2026/12/08/spacex-wins-93-million-to-launch-satellites-built-by-rocket-lab"
+      }
+    ],
+    "imageCredit": "U.S. Space Force photo by 2nd Lt. Andrew Taller (public domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vandenberg_Space_Force_Base%E2%80%99s_Seventh_Launch_of_2026_(9511465).jpg",
+    "exhibits": [
+      {
+        "after": 1,
+        "figure": {
+          "src": "/images/news/fig/spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award-1.jpg",
+          "alt": "SpaceX Falcon 9 rocket rolling out to Space Launch Complex 4E at Vandenberg Space Force Base",
+          "caption": "File photo: A SpaceX Falcon 9 rolls out to Space Launch Complex 4E at Vandenberg Space Force Base, the pad for USSF-321, before NASA's SWOT launch on Dec. 13, 2022.",
+          "source": "NASA/Keegan Barber",
+          "sourceUrl": "https://images.nasa.gov/details/NHQ202212130019"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "SDA-5 launch task order (Space Systems Command, awarded Nov. 30, announced Dec. 7, 2026)",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Contract vehicle",
+            "Work",
+            "Contracting office"
+          ],
+          "rows": [
+            [
+              "SpaceX",
+              "$93 million",
+              "NSSL Phase 3 Lane 1 task order",
+              "One Falcon 9 launch, Q1 FY2028, Cape Canaveral SFS",
+              "SSC Space Access Portfolio Acquisition Executive"
+            ]
+          ]
+        }
       }
     ]
   },
@@ -372,31 +680,57 @@
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/nasa-targets-dec-28-artemis-iii-sls-short-stack-rollout-to-pad-39b.jpg",
     "imageAlt": "File photo: NASA's Artemis II SLS rocket and Orion spacecraft on the crawlerway at Launch Pad 39B after rollout on January 17, 2026",
-    "excerpt": "NASA plans to roll the Artemis III SLS core stage and twin solid rocket boosters to Launch Pad 39B no earlier than December 28 to validate upgraded liquid-hydrogen quick-disconnects.",
+    "excerpt": "NASA plans to roll the Artemis III SLS core stage and twin solid rocket boosters to Launch Pad 39B no earlier than December 28 for a tanking test of new propellant quick-disconnects.",
     "keyTakeaways": [
       "NASA is targeting no earlier than December 28, 2026 to roll the Artemis III Space Launch System short stack from the Vehicle Assembly Building to Launch Pad 39B.",
-      "The short stack pairs the SLS core stage and twin solid rocket boosters without the upper stage or Orion spacecraft to run a dedicated cryogenic tanking test.",
-      "Engineers will load liquid hydrogen and liquid oxygen and count down to roughly T-30 seconds to verify newly installed quick-disconnect seals designed to eliminate propellant leaks."
+      "The short stack is the SLS core stage and twin solid rocket boosters, without an upper stage or Orion spacecraft.",
+      "Teams will load liquid hydrogen and liquid oxygen, count down to a hold about 30 seconds before launch, and evaluate new quick-disconnect interfaces designed to reduce the risk of hydrogen leaks."
     ],
     "body": [
-      "NASA has set a target date of no earlier than December 28, 2026 to roll the Artemis III Space Launch System (SLS) short stack out of the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center in Florida. The milestone marks a pivotal hardware integration test aimed at retiring cryogenic propellant loading risks well ahead of final stack integration.",
-      "In its short-stack configuration, the 65-meter SLS core stage and its twin five-segment solid rocket boosters travel to the pad atop the mobile launcher without the Interim Cryogenic Propulsion Stage or the Orion crew spacecraft mounted on top. Isolating the core stage allows launch controllers to focus exclusively on umbilical mating, thermal conditioning, and high-flow cryogenic propellant loading.",
-      "During the Pad 39B tanking test, teams will load super-chilled liquid hydrogen and liquid oxygen into the core stage tanks and execute a simulated terminal countdown down to approximately 30 seconds before ignition. The primary technical objective is validating upgraded quick-disconnect propellant interfaces engineered to prevent the hydrogen seal leaks that slowed earlier Artemis wet dress rehearsals.",
-      "The rollout schedule arrives days after NASA and the Italian Space Agency (ASI) formalized a December 8 lunar surface agreement under which Italy will supply a Multi-Purpose Habitation module supporting 30-day astronaut stays at the lunar south pole in exchange for two future lunar surface flight opportunities.",
+      "NASA is targeting rollout of the Artemis III Space Launch System (SLS) short stack no earlier than Monday, December 28, 2026, moving it from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center in Florida for a tanking test. In a December 9 media advisory, NASA said this will be the second SLS rocket the agency sends to the launch pad this year, following the Artemis II mission in April.",
+      "The short stack consists of the core stage and twin solid rocket boosters, without an upper stage or Orion spacecraft. Teams integrated the core stage with the boosters in High Bay 3 of the Vehicle Assembly Building on October 26 to complete the short stack configuration, according to NASA.",
+      "During the test, launch teams will load the core stage with liquid hydrogen and liquid oxygen, count down to a planned hold point approximately 30 seconds before launch, drain the propellants and then perform additional countdown demonstrations. NASA will also evaluate newly manufactured and installed liquid hydrogen and liquid oxygen quick-disconnect interfaces, upgraded after lessons learned from previous Artemis missions to reduce the risk of hydrogen leaks.",
+      "On Artemis III, the SLS rocket will launch NASA astronauts Randy Bresnik, Frank Rubio and Andre Douglas and ESA astronaut Luca Parmitano on Orion to low Earth orbit, where the spacecraft will demonstrate rendezvous and docking with test versions of the commercial human landing systems in development by Blue Origin and SpaceX.",
+      "The rollout target came a day after NASA and the Italian Space Agency (ASI) signed a December 8 agreement for a Multi-Purpose Habitation module. ASI will design and develop the pressurized habitat and NASA will integrate, launch and deliver it to the lunar surface, where astronauts can live in it for up to 30 days. NASA said it intends to provide ASI with two astronaut flight opportunities on future lunar surface missions.",
       "Explore orbital transfer delta-v requirements from Low Earth Orbit to Trans-Lunar Injection using AerospaceQuant's Orbital Mechanics Calculator."
     ],
     "sources": [
       {
-        "label": "NASA Artemis Program Updates",
-        "url": "https://www.nasa.gov/humans-in-space/artemis/"
+        "label": "NASA media advisory: NASA Invites Media to Artemis III Short Stack Tanking Test (Dec. 9, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
       },
       {
-        "label": "NASA Kennedy Space Center",
-        "url": "https://www.nasa.gov/kennedy/"
+        "label": "NASA release: NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat (Dec. 8, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
       }
     ],
     "imageCredit": "NASA/Brandon Hancock",
-    "imageCreditUrl": "https://images.nasa.gov/details/KSC-01172026-Artemis%20II_Rollout-24"
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-01172026-Artemis%20II_Rollout-24",
+    "exhibits": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Artemis III short stack milestones (NASA, as of Dec. 9, 2026)",
+          "items": [
+            {
+              "date": "Oct 26",
+              "title": "Short stack complete",
+              "detail": "Core stage integrated with twin solid rocket boosters in VAB High Bay 3"
+            },
+            {
+              "date": "Dec 15",
+              "title": "Media accreditation deadline",
+              "detail": "11:59 p.m. EST for U.S. media"
+            },
+            {
+              "date": "Dec 28",
+              "title": "Rollout to Pad 39B (no earlier than)",
+              "detail": "Followed by the core stage tanking test"
+            }
+          ]
+        }
+      }
+    ]
   },
   {
     "slug": "rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch",
@@ -405,63 +739,114 @@
     "publishedAt": "2026-12-12T10:15:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "image": "/images/rocket-lab-haste-wallops.jpg",
-    "imageAlt": "Black carbon-composite suborbital launch vehicle standing on a coastal Virginia launch pad at dawn",
-    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket as Launch Complex 2 prepares for the December 14 Blizzard mission.",
+    "image": "/images/rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch.jpg",
+    "imageAlt": "File photo: A Rocket Lab HASTE rocket lifts off at night from Launch Complex 2 at NASA's Wallops Flight Facility in Virginia on February 27, 2026",
+    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket, as Wallops prepares for the HASTE Blizzard mission, NET December 14.",
     "keyTakeaways": [
-      "On December 10, 2026, Rocket Lab announced a contract with Lockheed Martin to fly an exo-atmospheric midcourse missile defense payload aboard HASTE in February 2027.",
-      "The self-funded kill-vehicle demonstrator comes from Lockheed Martin's Ignite rapid prototyping unit and will launch from Wallops Island, Virginia.",
-      "Ahead of that contract, Launch Library 2 lists Rocket Lab as Go for two flights in 30 hours: Electron BlackSky Gen-3 6 on December 13 (12:15 UTC) and HASTE Blizzard from Wallops on December 14 (17:30 UTC)."
+      "On December 10, 2026, Rocket Lab and Lockheed Martin announced that HASTE will fly a Lockheed Martin exo-atmospheric missile defense demonstration from Wallops Island, Virginia, in February 2027.",
+      "Lockheed Martin says the internally funded midcourse kill vehicle was developed in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization.",
+      "Launch Library 2 lists two Rocket Lab flights on December 14: Electron with BlackSky Gen-3 6 no earlier than 12:00 UTC and HASTE Blizzard no earlier than 17:30 UTC."
     ],
     "body": [
-      "Update (Dec 13): Launch Library 2 has moved the Electron launch of BlackSky Gen-3 6 to no earlier than December 15 at 12:00 UTC, so HASTE Blizzard (December 14, 17:30 UTC) is now Rocket Lab's next scheduled flight.",
-      "Rocket Lab is expanding its suborbital defense test cadence with a new contract announced December 10, 2026 for Lockheed Martin. Under the agreement, Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defense demonstration aboard its Hypersonic Accelerator Suborbital Test Electron (HASTE) vehicle in February 2027 from Launch Complex 2 at the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia.",
-      "The payload is a self-funded midcourse kill vehicle developed by Lockheed Martin's Ignite rapid prototyping organization to test guidance and intercept technologies for future integrated air and missile defense architectures. By modifying the orbital Electron booster for suborbital trajectories, HASTE gives defense primes repeatable, high-altitude flight environments and real-world telemetry at a fraction of traditional ballistic test range costs.",
-      "Rocket Lab's immediate flight schedule underscores that dual commercial-and-defense tempo. According to live Launch Library 2 telemetry, Rocket Lab is cleared as Go for its orbital Electron launch carrying BlackSky Gen-3 6 from Mahia Peninsula, New Zealand at 12:15 UTC on December 13, followed less than 30 hours later by the classified suborbital HASTE Blizzard mission from Wallops Launch Area 0C at 17:30 UTC on December 14.",
-      "The new Lockheed Martin booking builds on Rocket Lab's $3.57 billion reported backlog and four active missions in the current global launch window, ranking third worldwide behind SpaceX and China's CASC even as Neutron's inaugural flight shifts into 2027.",
+      "Rocket Lab said on December 10, 2026 that it will launch a Lockheed Martin missile defense demonstration on its Hypersonic Accelerator Suborbital Test Electron (HASTE) rocket in February 2027 from Rocket Lab Launch Complex 2 within the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia. Lockheed Martin said the same day that the kill vehicle had recently shipped to the Wallops Island launch site for a February launch.",
+      "According to Lockheed Martin, the payload is an internally funded exo-atmospheric kill vehicle, developed, integrated and tested in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization. It is designed to intercept long-range threats during the midcourse phase of flight, outside the atmosphere. On the test flight it will separate from the rocket, fire on-board propulsion and demonstrate attitude control and sensing, kill chain sequencing, communications and a virtual intercept.",
+      "Rocket Lab's near-term schedule mixes commercial and defense work. As of 12:34 UTC on December 13, Launch Library 2 lists Electron with BlackSky Gen-3 6 from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than 12:00 UTC on December 14, followed by the suborbital HASTE Blizzard mission from Wallops Launch Area 0C no earlier than 17:30 UTC the same day. Launch Library 2 gives no customer or payload details for Blizzard.",
+      "Rocket Lab reported backlog of $3.57 billion as of September 30, 2026, up from $1.85 billion at the end of 2025, according to its third-quarter Form 10-Q, which also says the company now expects Neutron's inaugural launch to occur in 2027. As of December 13, Rocket Lab has four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
       "Compare dedicated Electron and rideshare launch economics across any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
       {
-        "label": "The Space Devs Launch Library 2 Manifest",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+        "label": "Lockheed Martin release: Lockheed Martin Announces Upcoming Flight Test of New Kill Vehicle (Dec. 10, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Announces-Upcoming-Flight-Test-of-New-Kill-Vehicle"
       },
       {
-        "label": "Rocket Lab Mission & Press Updates",
-        "url": "https://www.rocketlabusa.com/updates/"
+        "label": "Rocket Lab release via GlobeNewswire: Rocket Lab to Launch HASTE Mission for Lockheed Martin Demonstration (Dec. 10, 2026)",
+        "url": "https://investingnews.com/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration/"
+      },
+      {
+        "label": "Launch Library 2: HASTE | Blizzard launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/"
+      },
+      {
+        "label": "Launch Library 2: Electron | BlackSky Gen-3 6 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/548df42c-ae26-4cc9-921a-f0042941911a/"
+      },
+      {
+        "label": "Rocket Lab Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+      }
+    ],
+    "imageCredit": "NASA/Danielle Johnson (public domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NASA_Wallops_Supports_First_Rocket_Lab_HASTE_Launch_of_2026_(pad-image-feb-2026).jpg",
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Flight testing is where theories meet reality, and taking on the upfront risk ourselves proves our absolute confidence in this architecture.",
+          "attribution": "Johnathon Caldwell",
+          "role": "Vice President and General Manager, Strategic and Missile Defense Systems, Lockheed Martin"
+        }
       }
     ]
   },
   {
     "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",
-    "title": "SpaceX NROL-53 Leads Triple Orbital Launch Day Alongside Russian Angara 1.2 and China's Long March 4B",
+    "title": "SpaceX NROL-53 Leads Three Orbital Launches on Dec. 11 With Angara, Long March",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-11T22:15:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "image": "/images/rocket-launch.jpg",
-    "imageAlt": "SpaceX Falcon 9 orbital launch vehicle rolling out to a launch pad",
-    "excerpt": "Three orbital rockets lifted off cleanly within 11 hours on December 11 as Launch Library 2 tracks 476 scheduled global missions led by SpaceX, CASC, and Rocket Lab.",
+    "image": "/images/spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march.jpg",
+    "imageAlt": "A SpaceX Falcon 9 ignites its engines for the NROL-53 launch from Space Launch Complex 4 East at Vandenberg Space Force Base on December 11, 2026",
+    "excerpt": "Three orbital rockets lifted off within about 11 hours on December 11, led by SpaceX's Falcon 9 launch of NROL-53 from Vandenberg for the National Reconnaissance Office.",
     "keyTakeaways": [
-      "SpaceX successfully launched Falcon 9 Block 5 carrying the classified NROL-53 national security payload at 14:00 UTC on December 11, 2026.",
-      "Earlier the same day, Russia's Angara 1.2 orbited a Kosmos payload (13:30 UTC) and China's CASC Long March 4B deployed Gaofen 7-02 into Sun-Synchronous Orbit (03:11 UTC).",
-      "Next up on the December 13-14 manifest: Rocket Lab Electron (BlackSky Gen-3 6), SpaceX Falcon 9 (USSF-321), and CASC Long March 12 (SatNet LEO)."
+      "SpaceX launched NROL-53 for the National Reconnaissance Office on Falcon 9 from Vandenberg at 14:00 UTC on December 11, 2026; the booster, on its 15th flight, landed at Landing Zone 4.",
+      "Earlier the same day, Russia's Angara 1.2 launched a classified Kosmos payload from Plesetsk (10:50 UTC) and CASC's Long March 4B orbited Gaofen 7-02 from Taiyuan (03:11 UTC).",
+      "Next up as of December 13: USSF-321 (NET 02:10 UTC Dec. 14), Long March 12 SatNet (NET 07:25 UTC Dec. 14) and Electron BlackSky Gen-3 6 (NET 12:00 UTC Dec. 14)."
     ],
     "body": [
-      "Update (Dec 13): Launch Library 2 has since moved Rocket Lab's BlackSky Gen-3 6 launch to no earlier than December 15 at 12:00 UTC and revised the Angara 1.2 liftoff time to 10:50 UTC on December 11. The live manifest on our launches page reflects the current schedule.",
-      "Global orbital launch cadence hit three successful missions in an eleven-hour span on December 11, 2026, underscoring the accelerating tempo of national security and Earth-observation deployments across the United States, China, and Russia. According to live Launch Library 2 telemetry, 476 upcoming orbital flights remain queued on the global manifest.",
-      "SpaceX anchored the day at 14:00 UTC with a clean Falcon 9 Block 5 launch for the National Reconnaissance Office (NROL-53), marking another rapid turnaround for the reusable workhorse. Just thirty minutes earlier at 13:30 UTC, Russian Space Forces flew an Angara 1.2 light-lift booster carrying a Kosmos defense satellite into Sun-Synchronous Orbit (SSO), following China Aerospace Science and Technology Corporation's (CASC) 03:11 UTC Long March 4B liftoff deploying the Gaofen 7-02 high-resolution mapping satellite.",
-      "Across the rolling 35-mission active launch window tracked by AerospaceQuant, SpaceX dominates flight volume with 16 missions, followed by CASC with 7, Rocket Lab with 4, and Russian Space Forces and CAS Space with 2 apiece.",
-      "The manifest stays busy into the weekend. Rocket Lab is cleared as Go for its Electron launch of BlackSky Gen-3 6 on December 13 at 12:15 UTC, followed twelve hours later by SpaceX's polar-orbit USSF-321 mission for the U.S. Space Force on December 14 at 00:11 UTC and CASC's Long March 12 SatNet broadband batch at 07:25 UTC.",
-      "Inspect every upcoming launch window, vehicle, and spaceport on AerospaceQuant's live Global Launch Manifest, or compare dedicated vs. rideshare payload economics in our Launch Cost $/kg Calculator."
+      "Three orbital launches from China, Russia and the United States lifted off successfully within about 11 hours on December 11, 2026, according to Launch Library 2. As of December 13, the database lists 473 scheduled launches worldwide.",
+      "SpaceX launched NROL-53 for the National Reconnaissance Office on a Falcon 9 from Space Launch Complex 4 East at Vandenberg Space Force Base at 6:00 a.m. PT (14:00 UTC). SpaceX said it was the 15th flight for the first-stage booster, which landed at Landing Zone 4 at Vandenberg. The payload is classified; Launch Library 2 notes that the launch azimuth pointed to a retrograde orbit.",
+      "Earlier that day, Russian Space Forces launched an Angara 1.2 from Plesetsk at 10:50 UTC carrying a classified Kosmos payload for the Russian military to sun-synchronous orbit, and China Aerospace Science and Technology Corporation (CASC) launched a Long March 4B from Taiyuan at 03:11 UTC carrying Gaofen 7-02, an optical mapping satellite, to sun-synchronous orbit.",
+      "As of December 13, SpaceX accounts for 18 of the 35 upcoming and recent launches in AerospaceQuant's Launch Library 2 window, followed by CASC with 6, Rocket Lab with 4 and CAS Space with 2.",
+      "The manifest stays busy. As of December 13, Launch Library 2 lists SpaceX's USSF-321 for the U.S. Space Force from Vandenberg no earlier than 02:10 UTC on December 14, CASC's Long March 12 with a SatNet low Earth orbit batch from Wenchang no earlier than 07:25 UTC, and Rocket Lab's Electron with BlackSky Gen-3 6 from New Zealand no earlier than 12:00 UTC the same day.",
+      "Inspect every upcoming launch window, vehicle and spaceport on AerospaceQuant's Global Launch Manifest, or compare dedicated and rideshare payload economics in our Launch Cost $/kg Calculator."
     ],
     "sources": [
       {
-        "label": "The Space Devs Launch Library 2 Manifest",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+        "label": "SpaceX: NROL-53 mission page",
+        "url": "https://www.spacex.com/launches/nrol53"
+      },
+      {
+        "label": "SpaceX on X: Falcon 9 launches NROL-53 to orbit from California (Dec. 11, 2026)",
+        "url": "https://x.com/SpaceX/status/2131486113667973211"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | NROL-53 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/"
+      },
+      {
+        "label": "Launch Library 2: Angara 1.2 | Kosmos launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/a2987e9d-6996-4d39-a386-4de61b3f122d/"
+      },
+      {
+        "label": "Launch Library 2: Long March 4B | Gaofen 7-02 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | USSF-321 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/"
       }
     ],
     "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpaceX/status/2131486113667973211",
+          "caption": "SpaceX's post on the NROL-53 launch from Vandenberg, December 11, 2026."
+        }
+      },
       {
         "after": 2,
         "table": {
@@ -494,34 +879,80 @@
           ]
         }
       }
-    ]
+    ],
+    "imageCredit": "U.S. Space Force photo by Airman Chrissy Shannon (public domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vandenberg_Supports_82nd_Launch_of_2026_(10151882).jpg"
   },
   {
     "slug": "aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins",
-    "title": "12 Aerospace & Defense Primes Hit $444.2B in SEC 10-K Revenue as GE Aerospace and Palantir Lead Margins",
+    "title": "12 Defense Primes Post $444.2B in 10-K Revenue; GE and Palantir Lead Margins",
     "category": "Defense Primes & Earnings",
     "publishedAt": "2026-12-11T20:40:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Defense Desk",
-    "image": "/images/stealth-fighter.jpg",
-    "imageAlt": "Fifth-generation F-35 stealth fighter jet flying in formation with a B-2 bomber",
-    "excerpt": "Audited SEC Form 10-K filings show Boeing ($89.46B), RTX ($88.60B), and Lockheed Martin ($75.05B) lead top-line scale while Palantir (36.4%) and TransDigm (20.0%) dominate margins.",
+    "image": "/images/aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins.jpg",
+    "imageAlt": "File photo: a U.S. Air Force F-35A Lightning II from the F-35A Demonstration Team banks over the mountains during a practice performance at Hill Air Force Base, Utah, in July 2023",
+    "excerpt": "Audited SEC Form 10-K filings show Boeing ($89.46B), RTX ($88.60B), and Lockheed Martin ($75.05B) lead top-line scale while Palantir (36.3%) and TransDigm (20.0%) lead on net margin.",
     "keyTakeaways": [
-      "Twelve public aerospace, defense, and space companies logged $444.2 billion in combined SEC Form 10-K annual revenue.",
+      "Twelve public aerospace, defense, and space companies logged $444.2 billion in combined revenue in their latest SEC Form 10-K filings.",
       "GE Aerospace led total dollar net income at $8.70 billion on $45.85 billion in revenue (19.0% net margin), ahead of RTX ($6.73B NI) and Lockheed Martin ($5.02B NI).",
-      "Software and aftermarket component leaders out-earned traditional metal-bending primes on margin: Palantir hit 36.4% net margin ($1.63B NI) and TransDigm posted 20.0% ($2.11B NI)."
+      "Software and aftermarket component leaders out-earned traditional primes on margin: Palantir posted a 36.3% net margin ($1.63B NI) and TransDigm 20.0% ($2.11B NI)."
     ],
     "body": [
-      "Audited SEC EDGAR Form 10-K disclosures across twelve leading US aerospace, defense, and spaceflight issuers confirm a $444.2 billion industrial base where profit pools increasingly favor propulsion aftermarkets, proprietary aerospace components, and defense AI software over fixed-price airframe assembly.",
-      "At the top of the revenue table, Boeing ($89.46B revenue, $2.23B net income), RTX Corporation ($88.60B revenue, $6.73B net income), and Lockheed Martin ($75.05B revenue, $5.02B net income) remain the three largest global primes by annual billings. General Dynamics ($52.55B revenue, $4.21B NI) and Northrop Grumman ($41.95B revenue, $4.18B NI) round out the core Tier-1 defense hardware cohort.",
-      "Profitability rankings tell an even sharper story. Standalone jet propulsion giant GE Aerospace generated $8.70 billion in net income on $45.85 billion in revenue (19.0% net margin), making it the single largest earnings engine in the 12-company scoreboard thanks to recurring commercial and military engine service contracts.",
-      "Meanwhile, specialized high-margin models continue to rewrite defense valuation multiples. Defense AI software provider Palantir Technologies converted $4.48 billion in revenue into $1.63 billion of net income (a 36.4% net margin), while proprietary aircraft component supplier TransDigm Group delivered $2.11 billion in net income on $10.56 billion in revenue (20.0% margin). At the growth-stage orbital end, Rocket Lab reached $0.60 billion in annual revenue while investing through a -$0.20 billion net loss to scale Neutron.",
+      "Audited SEC Form 10-K disclosures across twelve US aerospace, defense, and spaceflight issuers add up to $444.2 billion in annual revenue and $36.7 billion in net income, and the most profitable companies by margin are a propulsion maker, an aftermarket parts supplier and a defense software company rather than the largest airframe and weapons primes.",
+      "At the top of the revenue table, Boeing ($89.46B revenue, $2.23B net income), RTX Corporation ($88.60B revenue, $6.73B net income), and Lockheed Martin ($75.05B revenue, $5.02B net income) are the three largest primes by annual revenue. General Dynamics ($52.55B revenue, $4.21B NI) and Northrop Grumman ($41.95B revenue, $4.18B NI) round out the core Tier-1 defense hardware cohort.",
+      "Profitability rankings tell a different story. GE Aerospace generated $8.70 billion in net income on $45.85 billion in revenue (19.0% net margin), the largest net income in the 12-company scoreboard. Its 10-K says aftermarket services represent approximately 70% of revenue.",
+      "Defense software provider Palantir Technologies converted $4.48 billion in revenue into $1.63 billion of net income (a 36.3% net margin), while aircraft component supplier TransDigm Group delivered $2.11 billion in net income on $10.56 billion in revenue (20.0% margin). At the small end of the table, Rocket Lab reported $0.60 billion in annual revenue and a $0.20 billion net loss.",
       "Filter all 12 audited 10-K filings, net margins, and operating cash flows on AerospaceQuant's SEC Defense Primes Scoreboard."
     ],
     "sources": [
       {
-        "label": "SEC EDGAR XBRL CompanyFacts Filings",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+        "label": "Boeing Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"
+      },
+      {
+        "label": "RTX Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm"
+      },
+      {
+        "label": "Lockheed Martin Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+      },
+      {
+        "label": "General Dynamics Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm"
+      },
+      {
+        "label": "GE Aerospace Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm"
+      },
+      {
+        "label": "Northrop Grumman Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm"
+      },
+      {
+        "label": "L3Harris Form 10-K, fiscal 2024 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000023/hrs-20250103.htm"
+      },
+      {
+        "label": "Huntington Ingalls Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm"
+      },
+      {
+        "label": "TransDigm Form 10-K, fiscal 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm"
+      },
+      {
+        "label": "Palantir Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+      },
+      {
+        "label": "Kratos Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1069258/000106925826000013/ktos-20251228.htm"
+      },
+      {
+        "label": "Rocket Lab Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
       }
     ],
     "exhibits": [
@@ -567,11 +998,13 @@
           "footnote": "Source: SEC EDGAR XBRL company facts, latest 10-K per company as fetched December 12, 2026 (fiscal years ending January 2025 to September 2026; L3Harris is fiscal 2024). Combined: $444.2B. AerospaceQuant data, /defense/."
         }
       }
-    ]
+    ],
+    "imageCredit": "U.S. Air Force photo by Staff Sgt. Kaitlyn Ergish (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:F-35A_Lightning_II_at_Hill_Air_Force_Base,_Utah.jpg"
   },
   {
     "slug": "norad-ephemeris-shows-iss-at-412x422-km-and-tiangong-at-382x392-km-in-leo",
-    "title": "Live NORAD Telemetry Tracks ISS at 412x422 km and Tiangong at 382x392 km Across 18 Station Objects",
+    "title": "NORAD Data Puts ISS at 412x422 km and Tiangong at 382x392 km in LEO",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-11T19:00:00Z",
     "readTime": "4 min read",
@@ -594,8 +1027,16 @@
     ],
     "sources": [
       {
-        "label": "CelesTrak NORAD Active Space Stations GP Feed",
+        "label": "CelesTrak GP query: active space stations group (JSON)",
         "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json"
+      },
+      {
+        "label": "CelesTrak GP query: ISS (ZARYA), NORAD 25544",
+        "url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=json"
+      },
+      {
+        "label": "CelesTrak GP query: CSS (TIANHE), NORAD 48274",
+        "url": "https://celestrak.org/NORAD/elements/gp.php?CATNR=48274&FORMAT=json"
       }
     ],
     "imageCredit": "NASA/Thomas Pesquet",
@@ -633,60 +1074,204 @@
     ]
   },
   {
+    "slug": "nasa-roman-telescope-reaches-l2-after-6-second-insertion-burn",
+    "title": "NASA Roman Telescope Reaches L2 After 6-Second Burn, Science Due by Jan. 1",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-11T18:19:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasa-roman-telescope-reaches-l2-after-6-second-insertion-burn.jpg",
+    "imageAlt": "File photo: technicians encapsulate NASA's Nancy Grace Roman Space Telescope in its payload fairing at Kennedy Space Center on August 21, 2026",
+    "excerpt": "A 6-second burn at 9 a.m. EST on Dec. 8 put NASA's Nancy Grace Roman Space Telescope into its quasi-halo orbit around Sun-Earth L2. Full science is due by Jan. 1, 2027.",
+    "keyTakeaways": [
+      "Roman fired its thrusters for 6 seconds at 9 a.m. EST (14:00 UTC) on December 8, 2026, changing its speed by about 13 cm/s and entering orbit around the second Sun-Earth Lagrange point.",
+      "The burn used about 1 kg of propellant; NASA says what is left could support more than two decades of science, well past the five-year primary mission.",
+      "Roman launched August 30 and released its first images on December 7; NASA plans full science operations by January 1, 2027."
+    ],
+    "body": [
+      "NASA's Nancy Grace Roman Space Telescope has arrived at its operating orbit around the second Sun-Earth Lagrange point (L2). In a December 11 mission blog post, NASA said Roman completed a 6-second orbital insertion maneuver at 9 a.m. EST (14:00 UTC) on December 8, 2026.",
+      "The burn was small. It changed the observatory's speed by about 0.28 mph (13 cm/s) and used about 1 kg of propellant, less than a quarter gallon. Roman is now in a quasi-halo orbit that traces a large path around the L2 point, about a million miles from Earth, in the same general location and a similar type of orbit as the James Webb Space Telescope. There, the combined gravity of the Sun and Earth keeps the observatory aligned with Earth as it orbits the Sun, so it needs only small station-keeping adjustments.",
+      "Fuel is not expected to limit the mission. NASA said the propellant left after the burn could support more than two decades of science operations, well beyond the five-year primary mission, subject to spacecraft health and future extensions. Roman carries a refuelable interface, but NASA noted it cannot currently service observatories at L2.",
+      "The arrival closes a cruise of about 100 days. Roman launched on August 30, 2026, and performed its first mid-course correction the next day, a roughly three-minute burn that started at 12:02 p.m. EDT on August 31. On December 7, NASA unveiled Roman's first images at the American Geophysical Union meeting in San Francisco, including Wide Field Instrument views and a Coronagraph Instrument movie, all taken during commissioning while the team calibrated the observatory.",
+      "Commissioning continues, and NASA plans to begin full science operations by January 1, 2027. Roman is built to survey the universe quickly at high resolution to study dark energy and dark matter, and its coronagraph is a technology demonstration for directly imaging planets around other stars.",
+      "Follow upcoming launches and mission milestones on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Roman's path to science (NASA)",
+          "items": [
+            {
+              "date": "Aug 30, 2026",
+              "title": "Launch",
+              "detail": "Roman begins its cruise to Sun-Earth L2."
+            },
+            {
+              "date": "Aug 31, 2026",
+              "title": "First mid-course correction",
+              "detail": "About 3-minute burn starting 12:02 p.m. EDT."
+            },
+            {
+              "date": "Dec 7, 2026",
+              "title": "First images released",
+              "detail": "Unveiled at the AGU Annual Meeting in San Francisco."
+            },
+            {
+              "date": "Dec 8, 2026",
+              "title": "L2 orbit insertion",
+              "detail": "6-second burn at 9 a.m. EST; about 13 cm/s; about 1 kg of propellant."
+            },
+            {
+              "date": "By Jan 1, 2027",
+              "title": "Full science operations",
+              "detail": "Planned start after commissioning."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Roman blog: NASA's Roman Completes Orbital Insertion Burn, Arrives at L2 (Dec 11, 2026)",
+        "url": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+      },
+      {
+        "label": "NASA Roman blog: NASA's Roman Completes First Mid-Course Correction Burn (Aug 31, 2026)",
+        "url": "https://science.nasa.gov/blogs/roman/2026/08/31/nasas-roman-completes-first-mid-course-correction-burn/"
+      },
+      {
+        "label": "JPL: NASA Releases First Images From Nancy Grace Roman Space Telescope (Dec 7, 2026)",
+        "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      }
+    ],
+    "imageCredit": "NASA/Sydney Rohde (Rocz)",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20260821-PH-SER01_0002"
+  },
+  {
     "slug": "rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m",
-    "title": "Rocket Lab Clears Electron for BlackSky Gen-3 Launch as Annual SEC Revenue Reaches $600M",
+    "title": "Rocket Lab Readies Electron for BlackSky Gen-3 6 as 2025 Revenue Hits $602M",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-11T17:15:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "image": "/images/satellite-orbit.jpg",
-    "imageAlt": "Orbital communications satellite solar array wing deployed in space",
-    "excerpt": "With four active missions in the current Launch Library 2 window and $0.60B in audited Form 10-K revenue, Rocket Lab balances dedicated smallsat cadence with Neutron R&D.",
+    "image": "/images/rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m.jpg",
+    "imageAlt": "File photo: Long exposure of a Rocket Lab Electron launching NASA's CAPSTONE mission from New Zealand's Mahia Peninsula, seen from Nuhaka on June 28, 2022",
+    "excerpt": "Launch Library 2 lists Electron with BlackSky Gen-3 6 no earlier than Dec. 14 at 12:00 UTC, as Rocket Lab's 2025 Form 10-K shows revenue of $601.8 million and a $198.2 million net loss.",
     "keyTakeaways": [
-      "Rocket Lab Electron is scheduled as Go to launch BlackSky Gen-3 6 into Low Earth Orbit on December 13 at 12:15 UTC.",
-      "Rocket Lab holds 4 flights in the active global launch window, ranking third worldwide behind SpaceX (16) and CASC (7).",
-      "Audited SEC Form 10-K filings show Rocket Lab generated $0.60 billion in annual revenue with a -$0.20 billion net loss as it funds medium-lift Neutron development."
+      "Launch Library 2 lists Electron with BlackSky Gen-3 6 from Mahia, New Zealand, no earlier than 12:00 UTC on December 14, 2026, while noting that payload and customer identities are uncertain.",
+      "Rocket Lab's February 2026 deal for four more dedicated Electron launches brought its total for BlackSky since 2019 to 17.",
+      "Rocket Lab's 2025 Form 10-K reports revenue of $601.8 million, up from $436.2 million in 2024, and a net loss of $198.2 million."
     ],
     "body": [
-      "Update (Dec 13): Launch Library 2 now lists the Electron launch of BlackSky Gen-3 6 for no earlier than December 15 at 12:00 UTC, two days later than the December 13 window reported below.",
-      "Dedicated small-satellite launch leader Rocket Lab is set for its next operational flight on December 13 at 12:15 UTC, carrying the BlackSky Gen-3 6 high-frequency Earth-imaging spacecraft into Low Earth Orbit aboard an Electron rocket. Launch Library 2 lists Rocket Lab third globally in near-term launch cadence with 4 scheduled missions, trailing only SpaceX (16) and China's CASC (7).",
-      "The dedicated smallsat economics model faces constant competitive tension from SpaceX's Transporter rideshare missions, which price Sun-Synchronous Orbit (SSO) slots near $6,500 per kilogram versus roughly $28,000 per kilogram for a full $8.4 million dedicated 300 kg Electron flight. Constellation operators like BlackSky pay that premium to secure bespoke orbital planes, exact altitude insertion, and rapid replacement schedules.",
-      "Financially, audited SEC EDGAR Form 10-K filings illustrate Rocket Lab's expansion beyond launch into end-to-end spacecraft buses, reaction wheels, and solar panels. Annual revenue climbed to $0.60 billion, though heavy engineering expenditure on the reusable medium-lift Neutron rocket kept net income at -$0.20 billion.",
+      "Rocket Lab's next orbital Electron flight on the Launch Library 2 manifest is BlackSky Gen-3 6, listed as of 12:34 UTC on December 13 for no earlier than 12:00 UTC on December 14 from Launch Complex 1 on New Zealand's Mahia Peninsula, with status Go for Launch. The entry describes the payload as the sixth BlackSky Gen-3 high-resolution Earth-imaging satellite but notes that payload and customer identities are uncertain.",
+      "Rocket Lab calls itself the primary launch provider for BlackSky's AI-enabled Gen-3 Earth observation constellation. In February 2026 it announced four more dedicated Electron launches for BlackSky, bringing the total number of Electron launches for the company since 2019 to 17, with Rocket Lab's Advanced Lightband separation systems integrated into each mission.",
+      "Rocket Lab's annual report on Form 10-K shows revenue of $601.8 million for 2025, up from $436.2 million in 2024 and $244.6 million in 2023, while its net loss widened to $198.2 million from $190.2 million. Its third-quarter 2026 Form 10-Q says the company now expects Neutron, its medium-lift rocket, to make its inaugural launch in 2027.",
+      "As of December 13, Rocket Lab has four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
       "Benchmark dedicated Electron missions against Falcon 9 rideshare slots for any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
       {
-        "label": "Launch Library 2 Upcoming Manifest",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+        "label": "Launch Library 2: Electron | BlackSky Gen-3 6 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/548df42c-ae26-4cc9-921a-f0042941911a/"
       },
       {
-        "label": "SEC EDGAR Rocket Lab Form 10-K",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+        "label": "Rocket Lab release via GlobeNewswire: Rocket Lab Secures Latest Multi-Launch Contract with BlackSky for 4x Dedicated Electron Missions (Feb. 26, 2026)",
+        "url": "https://markets.financialcontent.com/concordmonitor/article/gnwcq-2026-2-26-rocket-lab-secures-latest-multi-launch-contract-with-blacksky-for-4x-dedicated-electron-missions"
+      },
+      {
+        "label": "Rocket Lab Form 10-K for fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
+      },
+      {
+        "label": "Rocket Lab Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
       }
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "chart": {
-          "type": "hbar",
-          "title": "Launches by provider in the tracked window (Dec 11, 2026)",
+          "type": "bar",
+          "title": "Rocket Lab annual revenue, 2023-2025",
           "categories": [
-            "SpaceX",
-            "CASC",
-            "Rocket Lab"
+            "2023",
+            "2024",
+            "2025"
           ],
           "series": [
             {
-              "name": "Launches",
+              "name": "Revenue ($ millions)",
               "data": [
-                16,
-                7,
-                4
+                244.6,
+                436.2,
+                601.8
               ]
             }
           ],
-          "y_axis_format": "",
-          "footnote": "Count of the 35 upcoming and recent launches in AerospaceQuant's Launch Library 2 window on December 11, 2026."
+          "y_axis_format": "$M",
+          "footnote": "Revenue from contracts with customers for fiscal years ended December 31, from Rocket Lab's 2025 Form 10-K filed February 26, 2026 (SEC EDGAR)."
+        }
+      }
+    ],
+    "imageCredit": "Yourong F. Wang via Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CAPSTONE-LAUNCH.jpg"
+  },
+  {
+    "slug": "lockheed-flies-30-drone-swarm-and-guided-quadstar-stinger-replacement-test",
+    "title": "30-Plus Drone Swarm and Guided QuadStar Shot Headline Lockheed Tests",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-11T15:37:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/lockheed-swarm-quadstar-stinger.jpg",
+    "imageAlt": "File photo: a US Army soldier fires a FIM-92 Stinger missile, the weapon QuadStar aims to replace, at an MQM-170 Outlaw target drone in 2012",
+    "imageCredit": "Casey Slusser, U.S. Army (public domain), Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_a_FIM-92_Stinger_missile,_2012.jpg",
+    "excerpt": "Lockheed Martin's Lion software ran more than 30 small drones across five missions under one operator, and its QuadStar Stinger replacement hit a target in a guided flight test at Dugway.",
+    "keyTakeaways": [
+      "At Grand Sky, North Dakota, Lockheed Martin's Lion Swarm Autonomy software coordinated more than 30 small uncrewed aircraft across five missions with one operator directing the force, the company said on Dec. 10.",
+      "Swarmer said targeting data passed from a Lockheed drone to its interface within one second, in the first US use of its Fire Raid mission; Lockheed plans more electronic warfare and strike demonstrations next year.",
+      "Separately, Lockheed's QuadStar, its entry in the Army's Next-Generation Short-Range Interceptor competition to replace the Stinger, launched, locked on and hit a hot-plate target in a single guided flight at Dugway Proving Ground in November."
+    ],
+    "body": [
+      "Lockheed Martin announced two tests on Thursday, Dec. 10, that sit on both sides of the drone fight. At Grand Sky, North Dakota, its Lion Swarm Autonomy software coordinated more than 30 small uncrewed aircraft, including quadcopters and fixed-wing drones, across five missions, with one operator directing the force. At Dugway Proving Ground in Utah, its QuadStar missile, the company's candidate to replace the Army's FIM-92 Stinger, completed a guided flight test.",
+      "In the swarm demonstration, Lockheed said the aircraft carried out autonomous search, target recognition, geolocation and tracking, and strikes, plus defensive swarms cued by its Sanctum counter-drone system. Defense News noted the company did not say whether the strikes used live munitions. Operators set mission intent and parameters while onboard software distributed tasks, and operators kept oversight and approved strikes. Skunk Works supplied the Indago 4 quadcopter, several Group II uncrewed aircraft and the VCSi ground control station.",
+      "Outside firms filled in the rest. Breaker Industries supplied voice-driven orchestration so operators could give instructions in everyday language, Swarmer added first-person-view strike capability, Domo Tactical Communications handled communications, and KEF Robotics' Tailwind and Lockheed's Northstar supported navigation without GPS. Lockheed also listed integrations with Croatian Orqa and Canadian XQ drones and Skunk Works' MDCX autonomy platform. Swarmer president and US CEO Alex Fink said it was the first use of the company's Fire Raid mission in the United States and that targeting information passed from a Lockheed drone to Swarmer's interface within one second.",
+      "Dan Valenti, Skunk Works director of UAVs and Attritables, tied the work to Project Agincourt, which Defense News reports Defense Secretary Pete Hegseth launched in September to prepare for a new four-star command for autonomous warfare, with Oct. 1, 2027 as the target date. Lockheed said more electronic warfare and strike demonstrations are planned for next year.",
+      "The QuadStar test ran over three days in November and combined launch, seeker lock-on verification and target engagement in one end-to-end mission. Fired from a static Command Launch Assembly portable launcher, the missile hit a hot-plate target, Lockheed said. The test followed QuadStar's first Controlled Flight Test and a Seeker Characterization Flight Test. Lockheed claims QuadStar delivers a higher percentage of engagement accuracy at a lower cost than the Stinger, but Defense News noted it gave no figures.",
+      "QuadStar is Lockheed's entry in the Army's Next-Generation Short-Range Interceptor (NGSRI) competition. According to Defense News, the Army awarded Lockheed and RTX's Raytheon contracts in 2023 to develop competing designs faster than the Stinger and harder to jam; Raytheon fired guided missiles from its own soldier-portable launcher at Dugway in July; the Army issued a request for information in June for 11,000 NGSRI missiles starting in fiscal 2028; and in August it opened the competition to other companies offering an alternate interceptor.",
+      "Lockheed Martin reported $75.05 billion in revenue and a 6.7% net margin in its latest SEC 10-K (fiscal year ended Dec. 31, 2025); compare it with 11 other primes on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "Lockheed Martin: Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields (Dec. 10, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields"
+      },
+      {
+        "label": "Lockheed Martin: Lockheed Martin Completes First Guided Flight Test for QuadStar Missile (Dec. 10, 2026)",
+        "url": "https://news.lockheedmartin.com/Lockheed-Martin-Completes-First-Guided-Flight-Test-for-QuadStar-Missile"
+      },
+      {
+        "label": "Defense News: Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement (Dec. 11, 2026)",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "We demonstrated that targeting information can be passed from a Lockheed Martin UAV directly to Swarmer's user interface within one second, leading to accurate strikes by attack drones in a fully autonomous swarm.",
+          "attribution": "Alex Fink",
+          "role": "President and U.S. CEO, Swarmer"
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Executing launch, seeker characterization and target engagement in a single-flight test is an important milestone towards delivery of this needed capability.",
+          "attribution": "Randy Crites",
+          "role": "Vice President and General Manager, Lockheed Martin Advanced Programs"
         }
       }
     ]
@@ -698,24 +1283,36 @@
     "publishedAt": "2026-12-11T15:00:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "image": "/images/jet-engine.jpg",
-    "imageAlt": "High-bypass commercial turbofan engines mounted beneath a widebody aircraft wing",
-    "excerpt": "With 19.0% net profit margins on $45.85B in SEC 10-K revenue, GE Aerospace out-earns both Boeing and Lockheed Martin through decades-long shop-visit service contracts.",
+    "image": "/images/ge-aerospace-87b-profit-proves-jet-propulsion-aftermarkets-rule-aerospace-cash-flow.jpg",
+    "imageAlt": "File photo: U.S. Air Force propulsion airmen inspect a GE F118-GE-100 engine from a B-2 Spirit bomber at Whiteman Air Force Base, Missouri, in July 2017",
+    "excerpt": "With a 19.0% net margin on $45.85B in 10-K revenue, GE Aerospace out-earned Boeing and Lockheed Martin combined, and services made up $30.16B of its revenue.",
     "keyTakeaways": [
-      "GE Aerospace reported $45.85 billion in SEC Form 10-K revenue and $8.70 billion in net income, leading all 12 tracked aerospace primes in total profit.",
+      "GE Aerospace reported $45.85 billion in fiscal 2025 Form 10-K revenue and $8.70 billion in net income, the most net income among the 12 aerospace and defense companies AerospaceQuant tracks.",
       "Its 19.0% net margin is nearly triple Lockheed Martin's 6.7% and more than double RTX's 7.6%.",
-      "Commercial and military turbine engines operate on a razor-and-blade cycle: decades of recurring hot-section overhauls generate predictable high-margin cash flow."
+      "Services revenue was $30.16 billion of the $45.85 billion total, and GE says aftermarket services, backed by an installed base of about 50,000 commercial and 30,000 military engines, are about 70% of revenue."
     ],
     "body": [
-      "Among the twelve publicly traded aerospace and defense companies tracked on AerospaceQuant, GE Aerospace stands out as the clearest demonstration of aftermarket propulsion economics. On $45.85 billion in audited Form 10-K revenue, GE Aerospace delivered $8.70 billion in net income (a 19.0% net margin), out-earning both Boeing ($2.23B) and Lockheed Martin ($5.02B) combined.",
-      "The structural edge comes from the life-cycle math of high-bypass turbofan and military fighter engines. While original engine deliveries are frequently priced aggressively to win 25-year platform exclusivity on narrowbody and widebody jets, high-pressure turbine blades, combustors, and compressor disks require scheduled overhaul shop visits every several thousand flight cycles.",
-      "Combined with delayed airframe deliveries keeping legacy aircraft flying longer, fleet utilization has driven record spare-parts pricing and long-term maintenance agreements across both GE Aerospace and aftermarket parts specialist TransDigm Group ($2.11B net income on $10.56B revenue, 20.0% margin).",
+      "Among the twelve publicly traded aerospace and defense companies tracked on AerospaceQuant, GE Aerospace stands out as the clearest demonstration of aftermarket propulsion economics. On $45.85 billion in audited Form 10-K revenue for fiscal 2025, GE Aerospace delivered $8.70 billion in net income (a 19.0% net margin), more than Boeing ($2.23B) and Lockheed Martin ($5.02B) combined.",
+      "The 10-K shows where the money comes from. Services revenue was $30.16 billion in 2025, against $12.16 billion of equipment revenue, and the company says its aftermarket services business, supported by an installed base of approximately 50,000 commercial and 30,000 military engines, represents approximately 70% of revenue. Services revenue grew mainly on higher internal shop visit volume and workscopes and higher spare parts volume.",
+      "GE also tells investors that commercial engines can operate for decades with aftermarket services after the initial sale, and that competitors offer discounts and other incentives to secure an installed base that establishes those aftermarket sales. Aftermarket parts specialist TransDigm Group shows a similar margin profile: $2.11 billion of net income on $10.56 billion of revenue (20.0%) in its fiscal 2026 10-K.",
       "Compare every prime's audited operating cash flow and net margin side by side on our Defense Primes Scoreboard."
     ],
     "sources": [
       {
-        "label": "SEC EDGAR GE Aerospace Form 10-K",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+        "label": "GE Aerospace Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm"
+      },
+      {
+        "label": "TransDigm Form 10-K, fiscal 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm"
+      },
+      {
+        "label": "Lockheed Martin Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm"
+      },
+      {
+        "label": "Boeing Form 10-K, fiscal 2025 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm"
       }
     ],
     "exhibits": [
@@ -751,7 +1348,9 @@
           "footnote": "Net income divided by revenue from each company's latest annual 10-K (SEC EDGAR XBRL), as fetched December 12, 2026. AerospaceQuant calculation."
         }
       }
-    ]
+    ],
+    "imageCredit": "U.S. Air Force photo by Staff Sgt. Danielle Quilla (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:F118-GE-100_170727-F-OL040-033.jpg"
   },
   {
     "slug": "leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x",
@@ -762,22 +1361,34 @@
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x.jpg",
     "imageAlt": "NASA's TDRS-E data relay satellite, bound for geostationary orbit, tilts out of Space Shuttle Atlantis's payload bay above Earth during STS-43 in 1991",
-    "excerpt": "Moving defense and maritime broadband from 35,786 km GEO orbits down to 550 km LEO shells slashes one-way speed-of-light delay from 119 ms to 1.8 ms.",
+    "excerpt": "Moving broadband from 35,786 km GEO to a 550 km LEO shell cuts one-way speed-of-light delay from 119 ms to 1.8 ms and Ku-band path loss by 36 dB (AerospaceQuant calculation, satellite overhead).",
     "keyTakeaways": [
-      "At Ku-band (12 GHz), Free-Space Path Loss drops from 205.1 dB at 35,786 km GEO altitude down to 168.8 dB at 550 km LEO, a 36.3 dB link-budget advantage.",
-      "One-way speed-of-light RF propagation shrinks from 119.4 ms (GEO) to just 1.83 ms (LEO), enabling real-time drone telemetry and voice links.",
-      "Low-altitude shells require thousands of cross-linked satellites and phased-array user terminals to maintain continuous horizon handoffs."
+      "At Ku-band (12 GHz), free-space path loss drops from 205.1 dB at 35,786 km GEO altitude to 168.8 dB at 550 km LEO, a 36.3 dB link-budget advantage (AerospaceQuant calculation with the ITU-R P.525 formula, satellite directly overhead).",
+      "One-way speed-of-light propagation shrinks from 119.4 ms (GEO) to 1.83 ms (LEO), which makes real-time drone telemetry and voice links practical.",
+      "Low-altitude shells need many cross-linked satellites and tracking user terminals to keep continuous coverage as each satellite passes from horizon to horizon."
     ],
     "body": [
-      "Both commercial broadband constellations and proliferated defense satellite architectures (such as the US Space Development Agency's Proliferated Warfighter Space Architecture) have shifted decisively from Geostationary Orbit (GEO) to Low Earth Orbit (LEO) because of unforgiving radio-frequency physics.",
-      "Under the Friis transmission equation, Free-Space Path Loss scales with the square of slant distance. A 12 GHz Ku-band signal traveling 35,786 kilometers down from a GEO satellite suffers 205.1 dB of path loss, requiring large directional parabolic dishes and high-power amplifiers. Dropping the satellite down to a 550-kilometer LEO shell slashes path loss to 168.8 dB, a 36.3 dB gain equivalent to more than 4,200 times stronger received signal power.",
-      "Propagation latency improves by an equally dramatic factor. Because radio waves travel at the speed of light (299,792 km/s), a two-hop GEO round trip consumes at least 477 milliseconds before router processing. At 550 km LEO altitude, the physical RF floor drops to 7.3 milliseconds, unlocking real-time unmanned aerial vehicle control, maritime naval networking, and low-jitter encrypted voice.",
-      "Model custom S-band, X-band, Ku-band, and Ka-band path loss and propagation delays across any orbital shell in AerospaceQuant's Satellite Link Budget Calculator."
+      "Commercial broadband constellations and proliferated defense satellite architectures, such as the US Space Development Agency's Proliferated Warfighter Space Architecture, increasingly rely on low Earth orbit (LEO) rather than geostationary orbit (GEO). The radio-frequency physics shows why.",
+      "Under the ITU-R P.525 free-space formula, path loss grows with the square of distance. In AerospaceQuant's calculation for a satellite directly overhead, a 12 GHz Ku-band signal traveling 35,786 kilometers down from GEO suffers 205.1 dB of path loss, which calls for large directional dishes and high-power amplifiers. Dropping the satellite to a 550-kilometer LEO shell cuts path loss to 168.8 dB, a 36.3 dB gain, equivalent to more than 4,200 times stronger received signal power for the same transmitter and antennas.",
+      "Propagation latency improves by a similar factor. Radio waves travel at the speed of light (299,792.458 km/s), so a two-hop GEO round trip (user to satellite to ground station and back) takes at least 477 milliseconds before any router processing. At 550 km the physical floor drops to 7.3 milliseconds, which supports real-time unmanned aerial vehicle control, maritime networking and low-jitter encrypted voice. Real slant ranges at low elevation angles are longer, so both figures are best cases.",
+      "Model S-band, X-band, Ku-band and Ka-band path loss and propagation delays for any orbital shell in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
       {
-        "label": "ITU Radiocommunication Sector Free-Space Attenuation Reference",
-        "url": "https://www.itu.int/"
+        "label": "ITU-R Recommendation P.525: Calculation of free-space attenuation",
+        "url": "https://www.itu.int/rec/R-REC-P.525/en"
+      },
+      {
+        "label": "NIST CODATA: speed of light in vacuum, 299,792,458 m/s",
+        "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c"
+      },
+      {
+        "label": "NASA Earth Observatory: Catalog of Earth Satellite Orbits (geostationary radius 42,164 km)",
+        "url": "https://earthobservatory.nasa.gov/features/OrbitsCatalog"
+      },
+      {
+        "label": "Space Development Agency: About SDA and the Proliferated Warfighter Space Architecture",
+        "url": "https://www.sda.mil/home/about-us/"
       }
     ],
     "imageCredit": "NASA",
@@ -811,6 +1422,271 @@
             ]
           ]
         }
+      }
+    ]
+  },
+  {
+    "slug": "voyager-1-resumes-telemetry-after-24-day-outage",
+    "title": "Voyager 1 Resumes Telemetry After 24-Day Outage as NASA Resets Data Computer",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-11T00:44:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/voyager-1-resumes-telemetry-after-24-day-outage.jpg",
+    "imageAlt": "File photo: DSS43, the 70-meter dish antenna at NASA's Deep Space Network complex in Canberra, Australia",
+    "excerpt": "Voyager 1 began sending engineering data again on Dec. 8 after engineers reset its flight data subsystem. It stopped on Nov. 14; science data stays off while NASA checks its health.",
+    "keyTakeaways": [
+      "Voyager 1 resumed sending engineering data on December 8, 2026, after stopping on November 14; its carrier signal never went away, so the craft was not fully silent.",
+      "JPL engineers reset the flight data subsystem (FDS) and set its state vectors, settings that had become misconfigured; the cause of that misconfiguration is still under investigation.",
+      "Science data stays off for now while the team requests a full FDS memory readout; at one light-day away, each command and reply takes a day each way."
+    ],
+    "body": [
+      "NASA's Voyager 1 is sending engineering data to Earth again. According to NASA's Voyager mission blog, telemetry resumed on December 8, 2026, after the spacecraft unexpectedly stopped transmitting data on November 14. That was a gap of 24 days. Voyager 1 was never fully silent: throughout the outage it kept broadcasting its carrier signal, the radio tone that normally carries its science and engineering data.",
+      "A Deep Space Network antenna in Canberra, Australia, locked on to that carrier after the data stopped, NASA said in a November 18 update. The carrier showed that the attitude control computer was still keeping the spacecraft pointed at Earth and that its antenna and transmitter worked, which pointed engineers toward the computer that collects data from the spacecraft's subsystems and formats it for transmission.",
+      "The fix was a reset of that computer, the flight data subsystem (FDS). The team also properly set the FDS state vectors, a list of settings that had become misconfigured and caused the stoppage. NASA said the team is still investigating what caused the state vectors to become misconfigured. Engineers drew on mission records from 1981, IFLScience reported; Voyager 1 also stopped sending data while keeping its carrier in 1981 and in 2023, each time for a different reason.",
+      "Science data is not flowing yet. The team plans to command Voyager 1 to transmit a full readout of FDS memory to help find the root cause, and in the meantime will keep the spacecraft in an operational mode in which it does not return science data while the team confirms it is healthy.",
+      "Distance makes every step slow. Voyager 1 is now one light-day from Earth, about 16.1 billion miles (25.9 billion km), a distance it reached at 2:16 a.m. PST on November 18, according to JPL. Commands take a full day to reach the spacecraft and a reply takes another day to come back, so NASA warns that diagnosing the cause may take weeks or longer. The outage followed a separate communications pause of about 48 hours in October, from which the spacecraft recovered on its own.",
+      "Voyager 1 launched in 1977. See AerospaceQuant's Global Launch Manifest for upcoming missions and spacecraft events."
+    ],
+    "sources": [
+      {
+        "label": "NASA Voyager blog: NASA's Voyager 1 Sending Data to Earth Again (Dec 10, 2026)",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
+      },
+      {
+        "label": "NASA Voyager blog: Voyager 1 Engineers Analyze Data Issue, Ready to Confirm Light-day (Nov 18, 2026)",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
+      },
+      {
+        "label": "JPL: NASA's Voyager 1 Makes History Reaching One Light-Day From Earth",
+        "url": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+      },
+      {
+        "label": "IFLScience: Voyager 1 is back sending engineering data after 3 weeks thanks to mission records from 1981",
+        "url": "https://www.iflscience.com/voyager-1-is-back-sending-engineering-data-after-3-weeks-thanks-to-mission-records-from-1981-85435"
+      }
+    ],
+    "imageCredit": "NASA/Canberra Deep Space Communication Complex",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA23682"
+  },
+  {
+    "slug": "2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake",
+    "title": "€2.05B ICEYE Bid for Avio Tests Italy as Leonardo Eyes 29.9% Stake",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-10T19:01:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake.jpg",
+    "imageAlt": "File photo: an Avio-built Vega rocket carrying Sentinel-2A stands floodlit on its launch pad at Europe's Spaceport in Kourou, French Guiana, in June 2015",
+    "imageCredit": "ESA (esa_events on Flickr), CC BY-SA 2.0, via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vega_and_Sentinel-2_ready_for_launch.jpg",
+    "excerpt": "Leonardo's board approved lifting its Avio stake from 18.04% to as much as 29.9% while Italy runs a golden power review of ICEYE's €41-a-share cash offer for the Vega maker.",
+    "keyTakeaways": [
+      "Leonardo's board approved raising its stake in Avio from 18.04% to a maximum of 29.9% through market purchases or derivatives, said it will not launch a tender offer, and called ICEYE's interest in Avio a positive signal.",
+      "ICEYE, through its Italian vehicle Iris 2 S.p.A., offered €41.00 a share in cash for all of Avio, up to €2,052,657,251 in total and a 21.3% premium, conditional on a 66.67% acceptance threshold and Italian golden power, French, UK, EU and CFIUS approvals.",
+      "Prime Minister Giorgia Meloni said she does not agree with selling off strategic Italian companies, and the government's golden power committee is reviewing the bid, Defense News reported."
+    ],
+    "body": [
+      "Leonardo's board of directors has approved increasing the Italian defense group's stake in rocket maker Avio from 18.04% of share capital to a maximum of 29.9%, through market purchases and/or derivative instruments, the company said in a statement issued in Rome on the evening of December 10, 2026. Leonardo said it does not intend to launch a public tender offer for Avio shares, that it views ICEYE's interest in Avio as a positive signal, and that it will assess the terms of ICEYE's offer over the coming weeks. It described Avio as an essential industrial asset, particularly in missile propulsion and access to space.",
+      "The move follows a takeover bid that ICEYE, the Finnish synthetic aperture radar satellite operator, launched on November 17. Through Iris 2 S.p.A., an indirectly wholly owned Italian subsidiary, ICEYE offered €41.00 per share in cash for all Avio ordinary shares, with the aim of delisting the company from Euronext Milan. The offer notice puts the maximum outlay at €2,052,657,251 and the premium at 21.3% over Avio's official price of €33.79 on the last trading day before the notice.",
+      "The offer only completes if ICEYE ends up with at least 66.67% of Avio's share capital and wins clearance from Italy's foreign direct investment authority under the so-called golden power law, from foreign investment regulators in France and the United Kingdom, from the European Commission under the EU foreign subsidies regulation, and from the Committee on Foreign Investment in the United States. If Leonardo reaches 29.9% and does not tender, ICEYE would need about 95% of the remaining 70.1% of shares to clear the 66.67% threshold, by AerospaceQuant's calculation. Defense News reported, citing a company source, that staying below 30% keeps Leonardo under the level that would trigger a mandatory takeover offer.",
+      "The bid has drawn scrutiny in Rome. Prime Minister Giorgia Meloni said she does not agree with selling off strategic Italian companies, and the government's golden power committee is reviewing the deal, according to Defense News. ICEYE chief executive Rafal Modrzewski told the outlet that Avio's production is strategic for his company and central to guaranteeing European security and autonomy.",
+      "Avio is the prime contractor for Europe's Vega launchers, a subcontractor on Ariane, and a supplier of solid rocket motors for European tactical missile programs, with about 1,500 employees in Italy, France, the United States and French Guiana, according to the company. Its board took note of the offer on November 17 and began assessing it with Chiomenti as legal adviser and Jefferies as financial adviser. ICEYE says it has launched 84 satellites and raised capital at a valuation above €10 billion in June 2026. If the offer succeeds, ICEYE plans to invest an additional €1 billion in Italy over five years, creating up to 400 jobs, and to keep Avio's brand, workforce and management.",
+      "Scheduled Vega, Vega-C and other European launches appear in AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Leonardo: Board of Directors approves increase in stake in Avio to up to 29.9% (Dec. 10, 2026)",
+        "url": "https://www.leonardo.com/en/press-release-detail/-/detail/10-12-2026-leonardo-board-of-directors-approves-increase-in-stake-in-avio-to-up-to-29.9"
+      },
+      {
+        "label": "ICEYE / Iris 2 S.p.A.: Article 102 offer notice, English courtesy translation (Nov. 17, 2026)",
+        "url": "https://www.iceye.com/hubfs/102%20Notice%20(17.11.2026)%20%5BENG%5D.pdf"
+      },
+      {
+        "label": "Avio: Board takes note of the Article 102 notice and starts assessing the offer (Nov. 17, 2026)",
+        "url": "https://www.avio.com/press-release/avio-s-p-a-voluntary-tender-offer-on-all-the-avio-s-ordinary-shares-the-board-of-directors-takes-note-of-the-notice-pursuant-to-article-102-of-the-cfa-and-starts-the-activities-for-the-assessment-of-the-offer"
+      },
+      {
+        "label": "Defense News: Italy weighs sovereignty fallout of Iceye's bid for Avio; Leonardo to up its stake (Dec. 11, 2026)",
+        "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "ICEYE's offer for Avio and Leonardo's position (ICEYE Article 102 notice; Leonardo release)",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Offeror",
+              "Iris 2 S.p.A., indirectly wholly owned by ICEYE Oy"
+            ],
+            [
+              "Price",
+              "€41.00 per share, cash (21.3% over €33.79)"
+            ],
+            [
+              "Maximum outlay",
+              "€2,052,657,251"
+            ],
+            [
+              "Acceptance threshold",
+              "At least 66.67% of share capital"
+            ],
+            [
+              "Approvals required",
+              "Italy golden power; France and UK FDI; EU foreign subsidies; CFIUS"
+            ],
+            [
+              "Leonardo stake",
+              "18.04% now; board cleared up to 29.9%; no counter-offer"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "I do not agree with selling off strategic Italian companies.",
+          "attribution": "Giorgia Meloni",
+          "role": "Prime Minister of Italy (as reported by Defense News)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "28-firm-terran-r-launches-for-amazon-leo-as-relativity-plans-second-cape-pad",
+    "title": "28 Firm Terran R Launches for Amazon Leo as Relativity Plans Second Cape Pad",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-10T15:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/28-firm-terran-r-launches-for-amazon-leo-as-relativity-plans-second-cape-pad.jpg",
+    "imageAlt": "File photo: a Titan I missile lifts off from Launch Complex 16 at Cape Canaveral on March 8, 1960; Relativity Space is now building Terran R pads at the same complex",
+    "imageCredit": "U.S. Air Force (public domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Launch_Complex_16.jpg",
+    "excerpt": "Amazon Leo ordered 28 Terran R launches with access to 70+, starting in 2028, as Relativity Space secured Space Force entry to widen Launch Complex 16 for a second pad.",
+    "keyTakeaways": [
+      "Relativity Space will make more than 70 Terran R launches available to Amazon Leo, 28 of them already ordered, with Leo missions on Terran R expected to begin in 2028; financial terms were not disclosed.",
+      "Relativity secured a right of entry from the U.S. Space Force to expand Launch Complex 16 at Cape Canaveral Space Force Station for a second Terran R pad, and plans a second-stage test stand and production facility at Kennedy Space Center.",
+      "Terran R, a reusable heavy-lift rocket rated at more than 20 metric tons to low Earth orbit in its first configuration, is planned to fly for the first time in 2027; Relativity puts its customer backlog above $7 billion."
+    ],
+    "body": [
+      "Amazon has expanded its launch agreement with Relativity Space, the two companies announced on December 10, 2026. Relativity will make more than 70 launches of its reusable Terran R rocket available to Amazon Leo, Amazon's low Earth orbit broadband constellation, and 28 of those launches have already been ordered. Amazon said the first Leo missions on Terran R are expected in 2028. Neither company disclosed the value of the deal.",
+      "The order expands an initial 2024 agreement that, according to Amazon, covered a limited number of firm and optional launches. Amazon said Terran R will help deploy its first-generation satellites as well as Leo Gen 2, which is planned to grow the constellation to more than 7,000 larger satellites, and a direct-to-device system for phones. The new launches add to more than 200 that Amazon already has under contract across several providers, and Amazon said it has built more than 1,000 satellites and has over 400 in orbit.",
+      "Relativity paired the contract with a Florida expansion. The company said it has received a right of entry from the U.S. Space Force to expand the boundaries of its existing Launch Complex 16 at Cape Canaveral Space Force Station to fit a second launch pad, which it said will provide the capacity to scale Terran R for all customers. Buildout of the first pad at LC-16 is advancing, with milestones across the pad, the horizontal integration facility, lightning protection and propellant tanks, according to the company.",
+      "At nearby Kennedy Space Center, Relativity said it has a right of entry and National Environmental Policy Act approval to build a second-stage test stand, adding to its test sites in Mississippi and Long Beach, California. It also plans an additional Terran R production facility at Kennedy, for which it received a right of entry from Space Florida earlier this year, with the environmental review in its final stages.",
+      "Terran R is a two-stage rocket designed for first-stage reuse, with a capacity of more than 20 metric tons to low Earth orbit in its initial configuration, according to Amazon. Relativity said it has qualified all primary structures, acceptance tested all flight-one engines, and completed a second-stage mission duty cycle hotfire of more than 400 seconds, with first-stage integration nearly complete ahead of shipment to NASA's Stennis Space Center. The company put its customer backlog at more than $7 billion and said Terran R's first launch is planned for 2027 from Cape Canaveral; no launch date has been set.",
+      "Scheduled orbital launches from Cape Canaveral and other spaceports are listed in AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Relativity Space: Relativity to provide 70+ launches for Amazon Leo on Terran R (Dec. 10, 2026)",
+        "url": "https://www.relativityspace.com/press-release/amazon-leo"
+      },
+      {
+        "label": "Amazon: Amazon Leo signs agreement with Relativity Space for Terran R launches (Dec. 10, 2026)",
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches"
+      },
+      {
+        "label": "Payload: Amazon Leo signs launch deal with Relativity Space (Dec. 11, 2026)",
+        "url": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We expect Terran R to play an important role in our long-term deployment plans alongside our other providers.",
+          "attribution": "Rajeev Badyal",
+          "role": "Vice President, Amazon Leo"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "bepicolombo-mpo-and-mio-separate-in-mercury-orbit",
+    "title": "BepiColombo Splits Into 2 Mercury Orbiters as MPO and Mio Separate in Orbit",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-10T09:10:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/bepicolombo-mpo-and-mio-separate-in-mercury-orbit.jpg",
+    "imageAlt": "File photo: the stacked BepiColombo spacecraft, more than 6 m tall, being examined by engineers in ESA's test centre in 2017, with the transfer module at the bottom, the Mercury Planetary Orbiter in the middle and Mio's conical sunshield on top",
+    "imageCredit": "ESA, CC BY-SA 3.0 IGO, via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:BepiColombo_stack_ESA380594.jpg",
+    "excerpt": "ESA's Mercury Planetary Orbiter and JAXA's Mio separated around Mercury late on December 9 UTC. Both reported healthy; joint science is due to start in April 2027.",
+    "keyTakeaways": [
+      "BepiColombo's two science orbiters separated at Mercury late on December 9, 2026 (scheduled for 22:47 GMT), about 11,640 km above the surface, after eight years flying as one stack.",
+      "JAXA's Usuda station heard Mio at 23:37 GMT and ESA's New Norcia station heard MPO at 00:36 GMT on December 10; ESA and JAXA confirmed success at 09:10 GMT.",
+      "Next: MPO drops Mio's MOSIF sunshield on December 16, lowers to its 480 to 1,500 km science orbit by March 2027, and both craft start science in April 2027."
+    ],
+    "body": [
+      "The European Space Agency's Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency's Mercury Magnetospheric Orbiter, Mio, are now flying as two independent spacecraft around Mercury. ESA's mission log says the pre-programmed separation was scheduled to run autonomously at 22:47 GMT on December 9, 2026: power and data links were disconnected, a restraining wire was cut and a spring pushed Mio away. Germany's space agency DLR put the event at 23:47 CET (22:47 UTC), about 11,640 km above Mercury's surface.",
+      "Confirmation came in stages. Preliminary Doppler data at 23:18 GMT showed a velocity bump most likely caused by Mio's ejection. JAXA received Mio's first signal at the Usuda Deep Space Center at 23:37 GMT, showing it had woken up outside MPO's sunshield, and ESA's mission control in Darmstadt picked up MPO through the New Norcia 1 antenna at 00:36 GMT on December 10, with telemetry showing it had recognised the separation. After health checks, ESA Director General Josef Aschbacher and JAXA President Hiroshi Yamakawa announced the success at a briefing at ESOC at 09:10 GMT.",
+      "The split ends eight years of joint travel. The two orbiters launched together in October 2018 and made nine planetary swing-bys of Earth, Venus and Mercury, according to Jiji Press. For the first time Mio is drawing power from its own solar cells, DLR said, and JAXA told Jiji that Mio is checking its four 15-meter wire antennas and other equipment.",
+      "The arrival had a hiccup. BepiColombo began entering Mercury orbit at 18:24 UTC on November 21 using weak stability capture, but a software glitch ended a thruster burn early and the spacecraft came back in safe mode, in a 75-hour orbit instead of the planned 58-hour one. ESA adapted the remaining sequence, said no extra burns were needed, and stated the deviation did not affect the MPO and Mio separation or MPO's path to its science orbit.",
+      "The two craft now have different jobs. Mio, which DLR says is already in its science orbit farther out, will study Mercury's magnetic field, its interaction with the solar wind, escaping gases and dust. MPO will map the surface, composition and interior and search for water ice in polar craters, using instruments including DLR's BELA laser altimeter and MERTIS infrared spectrometer. \"BepiColombo impressively demonstrates what international cooperation in space can achieve,\" said Anke Pagels-Kerp, DLR's divisional board member for space.",
+      "MPO still has work to do before science starts. ESA has scheduled separation of the MOSIF, the sunshield and interface structure that protected Mio, for December 16. MPO will then lower its orbit gradually to reach its final science orbit of 480 to 1,500 km in March 2027, and the science phase, with both spacecraft observing Mercury at the same time, is set to begin in April 2027.",
+      "Follow upcoming launches and mission events on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "BepiColombo at Mercury: milestones (ESA, DLR)",
+          "items": [
+            {
+              "date": "Nov 21, 2026",
+              "title": "Mercury orbit insertion",
+              "detail": "Began 18:24 UTC; burn ended early, leaving a 75-hour orbit instead of 58 hours."
+            },
+            {
+              "date": "Dec 9, 2026",
+              "title": "MPO and Mio separate",
+              "detail": "Scheduled 22:47 GMT; Mio heard at Usuda 23:37 GMT."
+            },
+            {
+              "date": "Dec 10, 2026",
+              "title": "Separation confirmed",
+              "detail": "MPO heard via New Norcia 1 at 00:36 GMT; success announced at ESOC at 09:10 GMT."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "MOSIF sunshield separation",
+              "detail": "MPO releases the structure that shielded Mio (scheduled)."
+            },
+            {
+              "date": "Mar 2027",
+              "title": "MPO reaches science orbit",
+              "detail": "480 to 1,500 km above the surface."
+            },
+            {
+              "date": "Apr 2027",
+              "title": "Science phase begins",
+              "detail": "MPO and Mio observe Mercury together."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
+      },
+      {
+        "label": "DLR: BepiColombo, two spacecraft successfully separate at Mercury (Dec 10, 2026)",
+        "url": "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury"
+      },
+      {
+        "label": "Jiji Press via Nippon.com: Japan's Mercury probe separates from European probe (Dec 10, 2026)",
+        "url": "https://nippon.com/en/articles/-/58706"
       }
     ]
   }
