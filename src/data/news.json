@@ -2,7 +2,7 @@
   {
     "slug": "texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres",
     "title": "Texas Parks Advances Review of SpaceX Bid for 1,300 Boca Chica Acres",
-    "category": "Space Infrastructure",
+    "category": "Space Business & Policy",
     "publishedAt": "2026-12-12T12:06:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -22,14 +22,20 @@
       "Track Starship Flight 16 and upcoming Starbase orbital windows on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
-      { "label": "Texas Parks and Wildlife Department Official Notices", "url": "https://tpwd.texas.gov/" },
-      { "label": "The Texas Tribune State Government Reporting", "url": "https://www.texastribune.org/" }
+      {
+        "label": "Texas Parks and Wildlife Department Official Notices",
+        "url": "https://tpwd.texas.gov/"
+      },
+      {
+        "label": "The Texas Tribune State Government Reporting",
+        "url": "https://www.texastribune.org/"
+      }
     ]
   },
   {
     "slug": "fy27-ndaa-moves-to-dissolve-space-development-agency-and-space-rco",
     "title": "FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO",
-    "category": "Space Policy",
+    "category": "Space Business & Policy",
     "publishedAt": "2026-12-12T12:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
@@ -49,14 +55,20 @@
       "Compare audited defense prime financials across Space Force suppliers on AerospaceQuant's SEC Defense Primes Scoreboard."
     ],
     "sources": [
-      { "label": "U.S. Congress NDAA Legislative Text", "url": "https://www.congress.gov/" },
-      { "label": "U.S. Space Force Official News", "url": "https://www.spaceforce.mil/News/" }
+      {
+        "label": "U.S. Congress NDAA Legislative Text",
+        "url": "https://www.congress.gov/"
+      },
+      {
+        "label": "U.S. Space Force Official News",
+        "url": "https://www.spaceforce.mil/News/"
+      }
     ]
   },
   {
     "slug": "rtx-completes-53m-andover-expansion-to-scale-ltamds-radar-output",
     "title": "RTX Completes $53M Andover Expansion to Scale LTAMDS Radar Output",
-    "category": "Defense Manufacturing",
+    "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-12T12:02:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
@@ -76,14 +88,20 @@
       "Calculate line-of-sight radar detection ranges against low-altitude cruise missiles and high-altitude threats in AerospaceQuant's Radar Horizon Calculator."
     ],
     "sources": [
-      { "label": "RTX Official Newsroom", "url": "https://www.rtx.com/news" },
-      { "label": "SEC EDGAR RTX Corporation Form 10-K", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "RTX Official Newsroom",
+        "url": "https://www.rtx.com/news"
+      },
+      {
+        "label": "SEC EDGAR RTX Corporation Form 10-K",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
     ]
   },
   {
     "slug": "astroscale-adras-j-debris-inspector-completes-accelerated-leo-reentry",
     "title": "Astroscale ADRAS-J Debris Inspector Completes Accelerated LEO Reentry",
-    "category": "Orbital Sustainability",
+    "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-12T12:00:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Orbit Desk",
@@ -103,14 +121,20 @@
       "Inspect live Low Earth Orbit station altitudes and orbital decay dynamics on AerospaceQuant's Orbit Tracker, or compute orbital lowering delta-v in our Hohmann Transfer Calculator."
     ],
     "sources": [
-      { "label": "Astroscale Official Mission Updates", "url": "https://astroscale.com/news/" },
-      { "label": "CelesTrak NORAD Orbital Telemetry", "url": "https://celestrak.org/" }
+      {
+        "label": "Astroscale Official Mission Updates",
+        "url": "https://astroscale.com/news/"
+      },
+      {
+        "label": "CelesTrak NORAD Orbital Telemetry",
+        "url": "https://celestrak.org/"
+      }
     ]
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
     "title": "Blue Origin Raises $10B+ at $140B Valuation After 120 New Glenn Orders",
-    "category": "Space Economics",
+    "category": "Space Business & Policy",
     "publishedAt": "2026-12-12T11:55:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -130,14 +154,20 @@
       "Compare heavy-lift dedicated launch economics against medium-lift and rideshare options in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
-      { "label": "Blue Origin Newsroom & Official Announcements", "url": "https://www.blueorigin.com/news" },
-      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" }
+      {
+        "label": "Blue Origin Newsroom & Official Announcements",
+        "url": "https://www.blueorigin.com/news"
+      },
+      {
+        "label": "The Space Devs Launch Library 2 Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      }
     ]
   },
   {
     "slug": "epirus-leonidas-microwave-weapon-downs-29-drones-including-fiber-optic",
     "title": "Epirus Leonidas Microwave Weapon Downs 29 Drones Including Fiber-Optic",
-    "category": "Defense Tech",
+    "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-12T11:50:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
@@ -157,14 +187,20 @@
       "Analyze radio-frequency propagation, power flux density, and path-loss physics across tactical bands in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
-      { "label": "Epirus Official Technology & News Releases", "url": "https://www.epirusinc.com/news" },
-      { "label": "U.S. Department of Defense Counter-UAS Updates", "url": "https://www.defense.gov/" }
+      {
+        "label": "Epirus Official Technology & News Releases",
+        "url": "https://www.epirusinc.com/news"
+      },
+      {
+        "label": "U.S. Department of Defense Counter-UAS Updates",
+        "url": "https://www.defense.gov/"
+      }
     ]
   },
   {
     "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
     "title": "Rocket Lab Presses FCC on $8B Iridium Deal With 1,000-Beam Satellites",
-    "category": "SatCom & Defense",
+    "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-12T11:45:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Orbit Desk",
@@ -184,14 +220,20 @@
       "Model L-band, S-band, and Ku-band Low Earth Orbit link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
-      { "label": "FCC Electronic Comment Filing System (ECFS)", "url": "https://www.fcc.gov/ecfs/" },
-      { "label": "Rocket Lab Investor & Mission Updates", "url": "https://www.rocketlabusa.com/updates/" }
+      {
+        "label": "FCC Electronic Comment Filing System (ECFS)",
+        "url": "https://www.fcc.gov/ecfs/"
+      },
+      {
+        "label": "Rocket Lab Investor & Mission Updates",
+        "url": "https://www.rocketlabusa.com/updates/"
+      }
     ]
   },
   {
     "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
     "title": "Starship Flight 16 Clears Booster 23 and Ship 43 Static Fires at Pad 2",
-    "category": "Orbital Launches",
+    "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:40:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -211,14 +253,20 @@
       "Track Starship Flight 16 alongside 475 upcoming global missions on AerospaceQuant's Global Launch Manifest, or compute multi-stage Raptor delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
-      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
-      { "label": "SpaceX Starship Updates", "url": "https://www.spacex.com/vehicles/starship/" }
+      {
+        "label": "The Space Devs Launch Library 2 Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      },
+      {
+        "label": "SpaceX Starship Updates",
+        "url": "https://www.spacex.com/vehicles/starship/"
+      }
     ]
   },
   {
     "slug": "us-air-force-16-1b-advanced-propulsion-idiq-and-bomber-awards",
     "title": "USAF Finalizes $16.1B Propulsion IDIQ as B-2 and B-52 Awards Top $171M",
-    "category": "Defense Contracts",
+    "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-12T11:30:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
@@ -238,14 +286,54 @@
       "Compare audited SEC Form 10-K revenue, operating cash flow, and net margins for GE Aerospace, RTX, Boeing, Lockheed Martin, and Northrop Grumman on AerospaceQuant's Defense Primes Scoreboard."
     ],
     "sources": [
-      { "label": "U.S. Department of Defense Contracts Archive", "url": "https://www.defense.gov/News/Contracts/" },
-      { "label": "SAM.gov Federal Contract Opportunities", "url": "https://sam.gov/" }
+      {
+        "label": "U.S. Department of Defense Contracts Archive",
+        "url": "https://www.defense.gov/News/Contracts/"
+      },
+      {
+        "label": "SAM.gov Federal Contract Opportunities",
+        "url": "https://sam.gov/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Air Force awards in this story (DoD contract announcements)",
+          "headers": [
+            "Award",
+            "Contractor",
+            "Value",
+            "Runs through"
+          ],
+          "rows": [
+            [
+              "Advanced Propulsion Acquisition Contract (IDIQ ceiling)",
+              "55+ pre-qualified firms",
+              "$16.1 billion",
+              "Dec 5, 2041"
+            ],
+            [
+              "B-2 tailpipe assembly repair",
+              "Northrop Grumman",
+              "$141,086,604",
+              "Dec 11, 2031"
+            ],
+            [
+              "B-52 CERP modification P00008",
+              "Boeing",
+              "$29,915,190",
+              "Order now above $2.07 billion"
+            ]
+          ]
+        }
+      }
     ]
   },
   {
     "slug": "spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award",
     "title": "SpaceX Readies USSF-321 Polar Launch After $93M Space Force SDA-5 Award",
-    "category": "National Security Space",
+    "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:05:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -265,19 +353,25 @@
       "Track live countdown windows for USSF-321, USSF-491, and 475 global upcoming flights on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
-      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
-      { "label": "U.S. Space Force Space Systems Command", "url": "https://www.ssc.spaceforce.mil/" }
+      {
+        "label": "The Space Devs Launch Library 2 Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      },
+      {
+        "label": "U.S. Space Force Space Systems Command",
+        "url": "https://www.ssc.spaceforce.mil/"
+      }
     ]
   },
   {
     "slug": "nasa-targets-dec-28-artemis-iii-sls-short-stack-rollout-to-pad-39b",
     "title": "NASA Targets Dec. 28 Artemis III SLS Short Stack Rollout to Pad 39B",
-    "category": "Lunar Exploration",
+    "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T10:40:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Orbit Desk",
-    "image": "/images/artemis-iii-sls-pad39b.jpg",
-    "imageAlt": "Heavy-lift orange core stage rocket with twin white solid rocket boosters positioned on a coastal Florida launch pad",
+    "image": "/images/nasa-targets-dec-28-artemis-iii-sls-short-stack-rollout-to-pad-39b.jpg",
+    "imageAlt": "File photo: NASA's Artemis II SLS rocket and Orion spacecraft on the crawlerway at Launch Pad 39B after rollout on January 17, 2026",
     "excerpt": "NASA plans to roll the Artemis III SLS core stage and twin solid rocket boosters to Launch Pad 39B no earlier than December 28 to validate upgraded liquid-hydrogen quick-disconnects.",
     "keyTakeaways": [
       "NASA is targeting no earlier than December 28, 2026 to roll the Artemis III Space Launch System short stack from the Vehicle Assembly Building to Launch Pad 39B.",
@@ -292,14 +386,22 @@
       "Explore orbital transfer delta-v requirements from Low Earth Orbit to Trans-Lunar Injection using AerospaceQuant's Orbital Mechanics Calculator."
     ],
     "sources": [
-      { "label": "NASA Artemis Program Updates", "url": "https://www.nasa.gov/humans-in-space/artemis/" },
-      { "label": "NASA Kennedy Space Center", "url": "https://www.nasa.gov/kennedy/" }
-    ]
+      {
+        "label": "NASA Artemis Program Updates",
+        "url": "https://www.nasa.gov/humans-in-space/artemis/"
+      },
+      {
+        "label": "NASA Kennedy Space Center",
+        "url": "https://www.nasa.gov/kennedy/"
+      }
+    ],
+    "imageCredit": "NASA/Brandon Hancock",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-01172026-Artemis%20II_Rollout-24"
   },
   {
     "slug": "rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch",
     "title": "Rocket Lab Wins Lockheed HASTE Missile Defense Flight Before Blizzard",
-    "category": "Hypersonics & Launch",
+    "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-12T10:15:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -312,6 +414,7 @@
       "Ahead of that contract, Launch Library 2 lists Rocket Lab as Go for two flights in 30 hours: Electron BlackSky Gen-3 6 on December 13 (12:15 UTC) and HASTE Blizzard from Wallops on December 14 (17:30 UTC)."
     ],
     "body": [
+      "Update (Dec 13): Launch Library 2 has moved the Electron launch of BlackSky Gen-3 6 to no earlier than December 15 at 12:00 UTC, so HASTE Blizzard (December 14, 17:30 UTC) is now Rocket Lab's next scheduled flight.",
       "Rocket Lab is expanding its suborbital defense test cadence with a new contract announced December 10, 2026 for Lockheed Martin. Under the agreement, Rocket Lab will launch a Lockheed Martin exo-atmospheric missile defense demonstration aboard its Hypersonic Accelerator Suborbital Test Electron (HASTE) vehicle in February 2027 from Launch Complex 2 at the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia.",
       "The payload is a self-funded midcourse kill vehicle developed by Lockheed Martin's Ignite rapid prototyping organization to test guidance and intercept technologies for future integrated air and missile defense architectures. By modifying the orbital Electron booster for suborbital trajectories, HASTE gives defense primes repeatable, high-altitude flight environments and real-world telemetry at a fraction of traditional ballistic test range costs.",
       "Rocket Lab's immediate flight schedule underscores that dual commercial-and-defense tempo. According to live Launch Library 2 telemetry, Rocket Lab is cleared as Go for its orbital Electron launch carrying BlackSky Gen-3 6 from Mahia Peninsula, New Zealand at 12:15 UTC on December 13, followed less than 30 hours later by the classified suborbital HASTE Blizzard mission from Wallops Launch Area 0C at 17:30 UTC on December 14.",
@@ -319,14 +422,20 @@
       "Compare dedicated Electron and rideshare launch economics across any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
-      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
-      { "label": "Rocket Lab Mission & Press Updates", "url": "https://www.rocketlabusa.com/updates/" }
+      {
+        "label": "The Space Devs Launch Library 2 Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      },
+      {
+        "label": "Rocket Lab Mission & Press Updates",
+        "url": "https://www.rocketlabusa.com/updates/"
+      }
     ]
   },
   {
     "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",
     "title": "SpaceX NROL-53 Leads Triple Orbital Launch Day Alongside Russian Angara 1.2 and China's Long March 4B",
-    "category": "Orbital Launches",
+    "category": "Launch & Exploration",
     "publishedAt": "2026-12-11T22:15:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -339,6 +448,7 @@
       "Next up on the December 13-14 manifest: Rocket Lab Electron (BlackSky Gen-3 6), SpaceX Falcon 9 (USSF-321), and CASC Long March 12 (SatNet LEO)."
     ],
     "body": [
+      "Update (Dec 13): Launch Library 2 has since moved Rocket Lab's BlackSky Gen-3 6 launch to no earlier than December 15 at 12:00 UTC and revised the Angara 1.2 liftoff time to 10:50 UTC on December 11. The live manifest on our launches page reflects the current schedule.",
       "Global orbital launch cadence hit three successful missions in an eleven-hour span on December 11, 2026, underscoring the accelerating tempo of national security and Earth-observation deployments across the United States, China, and Russia. According to live Launch Library 2 telemetry, 476 upcoming orbital flights remain queued on the global manifest.",
       "SpaceX anchored the day at 14:00 UTC with a clean Falcon 9 Block 5 launch for the National Reconnaissance Office (NROL-53), marking another rapid turnaround for the reusable workhorse. Just thirty minutes earlier at 13:30 UTC, Russian Space Forces flew an Angara 1.2 light-lift booster carrying a Kosmos defense satellite into Sun-Synchronous Orbit (SSO), following China Aerospace Science and Technology Corporation's (CASC) 03:11 UTC Long March 4B liftoff deploying the Gaofen 7-02 high-resolution mapping satellite.",
       "Across the rolling 35-mission active launch window tracked by AerospaceQuant, SpaceX dominates flight volume with 16 missions, followed by CASC with 7, Rocket Lab with 4, and Russian Space Forces and CAS Space with 2 apiece.",
@@ -346,13 +456,50 @@
       "Inspect every upcoming launch window, vehicle, and spaceport on AerospaceQuant's live Global Launch Manifest, or compare dedicated vs. rideshare payload economics in our Launch Cost $/kg Calculator."
     ],
     "sources": [
-      { "label": "The Space Devs Launch Library 2 Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" }
+      {
+        "label": "The Space Devs Launch Library 2 Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "December 11, 2026 orbital launches (Launch Library 2, as revised)",
+          "headers": [
+            "Liftoff (UTC)",
+            "Vehicle",
+            "Payload",
+            "Site"
+          ],
+          "rows": [
+            [
+              "03:11",
+              "Long March 4B (CASC)",
+              "Gaofen 7-02",
+              "Taiyuan, China"
+            ],
+            [
+              "10:50",
+              "Angara 1.2 (Russian Space Forces)",
+              "Kosmos (classified)",
+              "Plesetsk, Russia"
+            ],
+            [
+              "14:00",
+              "Falcon 9 Block 5 (SpaceX)",
+              "NROL-53 (classified)",
+              "Vandenberg SLC-4E, USA"
+            ]
+          ]
+        }
+      }
     ]
   },
   {
     "slug": "aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins",
     "title": "12 Aerospace & Defense Primes Hit $444.2B in SEC 10-K Revenue as GE Aerospace and Palantir Lead Margins",
-    "category": "Defense Finance",
+    "category": "Defense Primes & Earnings",
     "publishedAt": "2026-12-11T20:40:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Defense Desk",
@@ -372,18 +519,65 @@
       "Filter all 12 audited 10-K filings, net margins, and operating cash flows on AerospaceQuant's SEC Defense Primes Scoreboard."
     ],
     "sources": [
-      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "SEC EDGAR XBRL CompanyFacts Filings",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Latest full-year 10-K revenue, 12 tracked primes ($B)",
+          "categories": [
+            "Boeing",
+            "RTX",
+            "Lockheed Martin",
+            "General Dynamics",
+            "GE Aerospace",
+            "Northrop Grumman",
+            "L3Harris",
+            "Huntington Ingalls",
+            "TransDigm",
+            "Palantir",
+            "Kratos",
+            "Rocket Lab"
+          ],
+          "series": [
+            {
+              "name": "Revenue",
+              "data": [
+                89.46,
+                88.6,
+                75.05,
+                52.55,
+                45.85,
+                41.95,
+                21.32,
+                12.48,
+                10.56,
+                4.48,
+                1.35,
+                0.6
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Source: SEC EDGAR XBRL company facts, latest 10-K per company as fetched December 12, 2026 (fiscal years ending January 2025 to September 2026; L3Harris is fiscal 2024). Combined: $444.2B. AerospaceQuant data, /defense/."
+        }
+      }
     ]
   },
   {
     "slug": "norad-ephemeris-shows-iss-at-412x422-km-and-tiangong-at-382x392-km-in-leo",
     "title": "Live NORAD Telemetry Tracks ISS at 412x422 km and Tiangong at 382x392 km Across 18 Station Objects",
-    "category": "Orbital Telemetry",
+    "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-11T19:00:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Orbit Desk",
-    "image": "/images/space-station.jpg",
-    "imageAlt": "Small CubeSats deploying into Low Earth Orbit outside the International Space Station",
+    "image": "/images/norad-ephemeris-shows-iss-at-412x422-km-and-tiangong-at-382x392-km-in-leo.jpg",
+    "imageAlt": "The International Space Station photographed from a SpaceX Crew Dragon during its November 2021 flyaround, solar arrays and radiators extended",
     "excerpt": "CelesTrak General Perturbations data places the ISS at 7.66 km/s (92.9-minute period) and China's CSS Tianhe core 30 km lower at 7.68 km/s.",
     "keyTakeaways": [
       "Live CelesTrak NORAD GP telemetry tracks 18 active space station modules and visiting vehicles in Low Earth Orbit.",
@@ -391,6 +585,7 @@
       "China's Tiangong (CSS Tianhe) flies roughly 30 km lower at 382.1 x 391.6 km and 41.47-degree inclination, moving slightly faster at 7.68 km/s (92.29-minute period)."
     ],
     "body": [
+      "Update (Dec 13): The figures below are from the December 11 CelesTrak element sets. Orbits change with drag and reboosts, and the station group on our tracker now lists 17 objects; the tracker shows the latest elements.",
       "Fresh NORAD General Perturbations (GP) orbital elements published via CelesTrak provide a real-time physics snapshot of humanity's two permanently crewed outposts in Low Earth Orbit alongside 16 associated docked modules and visiting spacecraft.",
       "The International Space Station (ISS Zarya, NORAD 25544) currently flies a near-circular orbit measuring 412.3 km at perigee by 422.1 km at apogee, inclined 51.63 degrees to Earth's equator to allow launches from both Cape Canaveral and Baikonur. At that altitude, Keplerian mechanics dictate a circular velocity of 7.66 km/s (roughly 17,135 mph) and an orbital period of 92.91 minutes, yielding 15.50 orbits per day.",
       "Roughly 30 kilometers lower, China's Tiangong space station (CSS Tianhe core module) maintains a 382.1 x 391.6 km orbit at a 41.47-degree inclination. Because lower orbits sit deeper inside Earth's gravity well, Tiangong travels marginally faster at 7.68 km/s and completes each revolution in 92.29 minutes.",
@@ -398,13 +593,49 @@
       "Inspect all 18 live NORAD station ephemeris rows on our Orbit Tracker, or solve custom altitude-to-velocity profiles with our Orbital Mechanics Calculator."
     ],
     "sources": [
-      { "label": "CelesTrak NORAD Active Space Stations GP Feed", "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json" }
+      {
+        "label": "CelesTrak NORAD Active Space Stations GP Feed",
+        "url": "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json"
+      }
+    ],
+    "imageCredit": "NASA/Thomas Pesquet",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss066e080382",
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "ISS vs. Tiangong, CelesTrak elements of December 11, 2026",
+          "headers": [
+            "Station",
+            "Perigee x apogee",
+            "Inclination",
+            "Period",
+            "Speed"
+          ],
+          "rows": [
+            [
+              "ISS (NORAD 25544)",
+              "412.3 x 422.1 km",
+              "51.63 deg",
+              "92.91 min",
+              "7.66 km/s"
+            ],
+            [
+              "Tiangong (Tianhe, NORAD 48274)",
+              "382.1 x 391.6 km",
+              "41.47 deg",
+              "92.29 min",
+              "7.68 km/s"
+            ]
+          ]
+        }
+      }
     ]
   },
   {
     "slug": "rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m",
     "title": "Rocket Lab Clears Electron for BlackSky Gen-3 Launch as Annual SEC Revenue Reaches $600M",
-    "category": "Space Economics",
+    "category": "Launch & Exploration",
     "publishedAt": "2026-12-11T17:15:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
@@ -417,20 +648,53 @@
       "Audited SEC Form 10-K filings show Rocket Lab generated $0.60 billion in annual revenue with a -$0.20 billion net loss as it funds medium-lift Neutron development."
     ],
     "body": [
+      "Update (Dec 13): Launch Library 2 now lists the Electron launch of BlackSky Gen-3 6 for no earlier than December 15 at 12:00 UTC, two days later than the December 13 window reported below.",
       "Dedicated small-satellite launch leader Rocket Lab is set for its next operational flight on December 13 at 12:15 UTC, carrying the BlackSky Gen-3 6 high-frequency Earth-imaging spacecraft into Low Earth Orbit aboard an Electron rocket. Launch Library 2 lists Rocket Lab third globally in near-term launch cadence with 4 scheduled missions, trailing only SpaceX (16) and China's CASC (7).",
       "The dedicated smallsat economics model faces constant competitive tension from SpaceX's Transporter rideshare missions, which price Sun-Synchronous Orbit (SSO) slots near $6,500 per kilogram versus roughly $28,000 per kilogram for a full $8.4 million dedicated 300 kg Electron flight. Constellation operators like BlackSky pay that premium to secure bespoke orbital planes, exact altitude insertion, and rapid replacement schedules.",
       "Financially, audited SEC EDGAR Form 10-K filings illustrate Rocket Lab's expansion beyond launch into end-to-end spacecraft buses, reaction wheels, and solar panels. Annual revenue climbed to $0.60 billion, though heavy engineering expenditure on the reusable medium-lift Neutron rocket kept net income at -$0.20 billion.",
       "Benchmark dedicated Electron missions against Falcon 9 rideshare slots for any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
-      { "label": "Launch Library 2 Upcoming Manifest", "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/" },
-      { "label": "SEC EDGAR Rocket Lab Form 10-K", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "Launch Library 2 Upcoming Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      },
+      {
+        "label": "SEC EDGAR Rocket Lab Form 10-K",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Launches by provider in the tracked window (Dec 11, 2026)",
+          "categories": [
+            "SpaceX",
+            "CASC",
+            "Rocket Lab"
+          ],
+          "series": [
+            {
+              "name": "Launches",
+              "data": [
+                16,
+                7,
+                4
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Count of the 35 upcoming and recent launches in AerospaceQuant's Launch Library 2 window on December 11, 2026."
+        }
+      }
     ]
   },
   {
     "slug": "ge-aerospace-87b-profit-proves-jet-propulsion-aftermarkets-rule-aerospace-cash-flow",
     "title": "GE Aerospace's $8.70B Net Income Shows Why Jet Propulsion Aftermarkets Dominate Aerospace Cash Flow",
-    "category": "Propulsion",
+    "category": "Defense Primes & Earnings",
     "publishedAt": "2026-12-11T15:00:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
@@ -443,24 +707,61 @@
       "Commercial and military turbine engines operate on a razor-and-blade cycle: decades of recurring hot-section overhauls generate predictable high-margin cash flow."
     ],
     "body": [
-      "Among the twelve publicly traded aerospace and defense titans tracked on AerospaceQuant, GE Aerospace stands out as the clearest demonstration of aftermarket propulsion economics. On $45.85 billion in audited Form 10-K revenue, GE Aerospace delivered $8.70 billion in net income (a 19.0% net margin), out-earning both Boeing ($2.23B) and Lockheed Martin ($5.02B) combined.",
+      "Among the twelve publicly traded aerospace and defense companies tracked on AerospaceQuant, GE Aerospace stands out as the clearest demonstration of aftermarket propulsion economics. On $45.85 billion in audited Form 10-K revenue, GE Aerospace delivered $8.70 billion in net income (a 19.0% net margin), out-earning both Boeing ($2.23B) and Lockheed Martin ($5.02B) combined.",
       "The structural edge comes from the life-cycle math of high-bypass turbofan and military fighter engines. While original engine deliveries are frequently priced aggressively to win 25-year platform exclusivity on narrowbody and widebody jets, high-pressure turbine blades, combustors, and compressor disks require scheduled overhaul shop visits every several thousand flight cycles.",
       "Combined with delayed airframe deliveries keeping legacy aircraft flying longer, fleet utilization has driven record spare-parts pricing and long-term maintenance agreements across both GE Aerospace and aftermarket parts specialist TransDigm Group ($2.11B net income on $10.56B revenue, 20.0% margin).",
       "Compare every prime's audited operating cash flow and net margin side by side on our Defense Primes Scoreboard."
     ],
     "sources": [
-      { "label": "SEC EDGAR GE Aerospace Form 10-K", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      {
+        "label": "SEC EDGAR GE Aerospace Form 10-K",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Net margin, latest 10-K (%)",
+          "categories": [
+            "TransDigm",
+            "GE Aerospace",
+            "Northrop Grumman",
+            "General Dynamics",
+            "RTX",
+            "Lockheed Martin",
+            "Boeing"
+          ],
+          "series": [
+            {
+              "name": "Net margin",
+              "data": [
+                20.0,
+                19.0,
+                10.0,
+                8.0,
+                7.6,
+                6.7,
+                2.5
+              ]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Net income divided by revenue from each company's latest annual 10-K (SEC EDGAR XBRL), as fetched December 12, 2026. AerospaceQuant calculation."
+        }
+      }
     ]
   },
   {
     "slug": "leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x",
     "title": "LEO vs. GEO SatCom Physics: Why 550 km Broadband Constellations Cut RF Path Loss by 36 dB",
-    "category": "SatCom & Defense",
+    "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-11T12:20:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Orbit Desk",
-    "image": "/images/naval-carrier.jpg",
-    "imageAlt": "US Navy aircraft carrier operating in open ocean reliant on maritime satellite communications",
+    "image": "/images/leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x.jpg",
+    "imageAlt": "NASA's TDRS-E data relay satellite, bound for geostationary orbit, tilts out of Space Shuttle Atlantis's payload bay above Earth during STS-43 in 1991",
     "excerpt": "Moving defense and maritime broadband from 35,786 km GEO orbits down to 550 km LEO shells slashes one-way speed-of-light delay from 119 ms to 1.8 ms.",
     "keyTakeaways": [
       "At Ku-band (12 GHz), Free-Space Path Loss drops from 205.1 dB at 35,786 km GEO altitude down to 168.8 dB at 550 km LEO, a 36.3 dB link-budget advantage.",
@@ -474,7 +775,43 @@
       "Model custom S-band, X-band, Ku-band, and Ka-band path loss and propagation delays across any orbital shell in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
-      { "label": "ITU Radiocommunication Sector Free-Space Attenuation Reference", "url": "https://www.itu.int/" }
+      {
+        "label": "ITU Radiocommunication Sector Free-Space Attenuation Reference",
+        "url": "https://www.itu.int/"
+      }
+    ],
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/s43-72-020",
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Ku-band (12 GHz) link, satellite directly overhead",
+          "headers": [
+            "Orbit",
+            "Altitude",
+            "Path loss",
+            "One-way delay",
+            "Two-hop round trip"
+          ],
+          "rows": [
+            [
+              "GEO",
+              "35,786 km",
+              "205.1 dB",
+              "119.4 ms",
+              "477 ms"
+            ],
+            [
+              "LEO shell",
+              "550 km",
+              "168.8 dB",
+              "1.83 ms",
+              "7.3 ms"
+            ]
+          ]
+        }
+      }
     ]
   }
 ]

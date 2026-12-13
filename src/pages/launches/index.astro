@@ -8,6 +8,10 @@ const statusBadge = (s: string) => {
   return 'badge-amber';
 };
 
+// Belt and braces: fetch_data.py already moves flown launches to "recent"; never show one as upcoming.
+const FLOWN = new Set(['Success', 'Failure', 'Partial Failure', 'In Flight']);
+const upcoming = launchesData.upcoming.filter((l) => !FLOWN.has(l.status));
+
 const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
@@ -73,7 +77,7 @@ const datasetSchema = {
         </tr>
       </thead>
       <tbody>
-        {launchesData.upcoming.map((l) => (
+        {upcoming.map((l) => (
           <tr data-text={`${l.name} ${l.provider} ${l.vehicle} ${l.orbit} ${l.location}`.toLowerCase()}>
             <td class="mono" style="white-space:nowrap;font-size:12.5px;">{l.net.replace('T', ' ').replace('Z', '')}</td>
             <td>

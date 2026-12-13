@@ -1,9 +1,10 @@
 ---
-// Homepage desks below the lead block. AerospaceQuant's 15 raw categories are thin (mostly one
-// story each), so desks group related categories. Each desk only renders with >= 2 stories, and its
-// layout is picked from what its story count supports while never repeating the previous desk's
-// layout: feature + list and cards + rail need >= 4 stories, otherwise rows or a 2/3-up grid.
+// Homepage desks below the lead block: one section per fixed desk (src/data/desks.ts). A story's category
+// IS its desk. Each desk only renders with >= 2 stories, and its layout is picked from what its story count
+// supports while never repeating the previous desk's layout: feature + list and cards + rail need >= 4
+// stories, otherwise rows or a 2/3-up grid.
 import { formatShortDate, type NewsArticle } from '../lib/content';
+import { NEWS_DESKS } from '../data/desks';
 
 interface Props {
   stories: NewsArticle[]; // newest first, already excluding the lead + side stories
@@ -13,39 +14,7 @@ interface Props {
 const { stories, latest, total } = Astro.props;
 
 type Layout = 'feature' | 'mirror' | 'split' | 'rows' | 'grid' | 'band';
-interface Desk {
-  key: string;
-  title: string;
-  link: string;
-  linkLabel: string;
-  cats: string[];
-  max: number;
-  prefer: Layout;
-  note?: string;
-}
-
-const DESKS: Desk[] = [
-  {
-    key: 'launch', title: 'Launch & Exploration', link: '/launches/', linkLabel: 'Global launch manifest',
-    cats: ['Orbital Launches', 'Hypersonics & Launch', 'Lunar Exploration', 'Space Infrastructure', 'Propulsion'],
-    max: 6, prefer: 'feature',
-  },
-  {
-    key: 'defense', title: 'Defense Programs & Contracts', link: '/defense/', linkLabel: 'Defense prime 10-Ks',
-    cats: ['Defense Contracts', 'Defense Tech', 'Defense Manufacturing', 'Defense Finance'],
-    max: 6, prefer: 'split',
-  },
-  {
-    key: 'orbit', title: 'Satellites & Orbital Ops', link: '/satellites/', linkLabel: 'Live NORAD tracker',
-    cats: ['SatCom & Defense', 'Orbital Telemetry', 'Orbital Sustainability'],
-    max: 3, prefer: 'band', note: 'CelesTrak NORAD telemetry',
-  },
-  {
-    key: 'policy', title: 'Space Business & Policy', link: '/guides/', linkLabel: 'Space economy guides',
-    cats: ['Space Economics', 'Space Policy', 'National Security Space'],
-    max: 6, prefer: 'mirror',
-  },
-];
+const DESKS = NEWS_DESKS;
 
 const used = new Set<string>();
 const eligible = (l: Layout, n: number) =>
@@ -55,7 +24,7 @@ const FALLBACK: Layout[] = ['rows', 'grid'];
 let prev: Layout | null = null;
 const seen = new Set<Layout>();
 const desks = DESKS.map((d) => {
-  const items = stories.filter((a) => !used.has(a.slug) && d.cats.includes(a.category)).slice(0, d.max);
+  const items = stories.filter((a) => !used.has(a.slug) && a.category === d.title).slice(0, d.max);
   if (items.length < 2) return null;
   items.forEach((a) => used.add(a.slug));
   let layout: Layout =
@@ -91,7 +60,7 @@ const time = (iso: string) => iso.slice(11, 16) + ' UTC';
         {d.items.map((a) => (
           <article class="ds-card">
             <a href={`/news/${a.slug}/`} class="ds-pic"><img src={a.image} alt={a.imageAlt || a.title} width="440" height="248" loading="lazy" /></a>
-            <div class="ds-kicker">{a.category} &middot; {formatShortDate(a.publishedAt)}</div>
+            <div class="ds-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
             <h3 class="ds-h-md"><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
             <p class="ds-clamp">{a.excerpt}</p>
           </article>
@@ -105,7 +74,7 @@ const time = (iso: string) => iso.slice(11, 16) + ' UTC';
           <article class="ds-hrow">
             <a href={`/news/${a.slug}/`} class="ds-pic"><img src={a.image} alt={a.imageAlt || a.title} width="360" height="203" loading="lazy" /></a>
             <div>
-              <div class="ds-kicker">{a.category} &middot; {formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
+              <div class="ds-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
               <h3 class="ds-h-md"><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
               <p>{a.excerpt}</p>
             </div>
@@ -118,7 +87,7 @@ const time = (iso: string) => iso.slice(11, 16) + ' UTC';
       <div class={d.layout === 'mirror' ? 'ds-feature ds-feature-rev' : 'ds-feature'}>
         <article class="ds-card ds-lead">
           <a href={`/news/${d.items[0].slug}/`} class="ds-pic"><img src={d.items[0].image} alt={d.items[0].imageAlt || d.items[0].title} width="800" height="450" loading="lazy" /></a>
-          <div class="ds-kicker">{d.items[0].category} &middot; {formatShortDate(d.items[0].publishedAt)} &middot; {d.items[0].readTime}</div>
+          <div class="ds-kicker">{formatShortDate(d.items[0].publishedAt)} &middot; {d.items[0].readTime}</div>
           <h3 class="ds-h-lg"><a href={`/news/${d.items[0].slug}/`}>{d.items[0].title}</a></h3>
           <p>{d.items[0].excerpt}</p>
         </article>
@@ -127,7 +96,7 @@ const time = (iso: string) => iso.slice(11, 16) + ' UTC';
             <article class={i < 3 ? 'ds-row' : 'ds-row ds-row-t'}>
               {i < 3 && <a href={`/news/${a.slug}/`} class="ds-pic"><img src={a.image} alt={a.imageAlt || a.title} width="224" height="168" loading="lazy" /></a>}
               <div>
-                <div class="ds-kicker">{a.category} &middot; {formatShortDate(a.publishedAt)}</div>
+                <div class="ds-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
                 <h3 class="ds-h-xs"><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
               </div>
             </article>
@@ -142,7 +111,7 @@ const time = (iso: string) => iso.slice(11, 16) + ' UTC';
           {d.items.slice(0, 2).map((a) => (
             <article class="ds-card">
               <a href={`/news/${a.slug}/`} class="ds-pic"><img src={a.image} alt={a.imageAlt || a.title} width="440" height="248" loading="lazy" /></a>
-              <div class="ds-kicker">{a.category} &middot; {formatShortDate(a.publishedAt)}</div>
+              <div class="ds-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
               <h3 class="ds-h-md"><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
               <p class="ds-clamp">{a.excerpt}</p>
             </article>
@@ -151,7 +120,7 @@ const time = (iso: string) => iso.slice(11, 16) + ' UTC';
         <ol class="ds-rail">
           {d.items.slice(2).map((a) => (
             <li>
-              <div class="ds-kicker">{a.category} &middot; {formatShortDate(a.publishedAt)}</div>
+              <div class="ds-kicker">{formatShortDate(a.publishedAt)} &middot; {a.readTime}</div>
               <a href={`/news/${a.slug}/`}>{a.title}</a>
             </li>
           ))}

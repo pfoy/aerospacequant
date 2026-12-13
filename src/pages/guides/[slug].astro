@@ -44,6 +44,9 @@ const guideSchema = {
     </div>
 
     <img class="article-hero" src={guide.image} alt={guide.imageAlt} width="1200" height="675" />
+    {guide.imageCredit && (
+      <p class="hero-credit">Image: {guide.imageCreditUrl ? <a href={guide.imageCreditUrl} target="_blank" rel="noopener noreferrer">{guide.imageCredit}</a> : guide.imageCredit}</p>
+    )}
 
     <div class="grid-3" style="margin-bottom:24px;">
       {guide.keyFacts.map((f) => (

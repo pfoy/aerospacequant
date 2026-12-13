@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-12T12:06:50Z",
+  "fetchedAt": "2026-12-13T12:26:43Z",
   "source": "SEC EDGAR XBRL CompanyFacts 10-K Filings (data.sec.gov)",
   "companyCount": 12,
   "combinedRevenueB": 444.2,
-  "combinedNetIncomeB": 36.8,
+  "combinedNetIncomeB": 36.7,
   "companies": [
     {
       "ticker": "BA",
@@ -49,7 +49,7 @@
       "fiscalYearEnd": "2025-12-31",
       "revenueB": 52.55,
       "netIncomeB": 4.21,
-      "rdB": 1.61,
+      "rdB": null,
       "operatingCashFlowB": 5.12,
       "netMarginPct": 8.0
     },
@@ -84,10 +84,10 @@
       "segment": "Defense Electronics",
       "fiscalYearEnd": "2025-01-03",
       "revenueB": 21.32,
-      "netIncomeB": 1.61,
+      "netIncomeB": 1.5,
       "rdB": null,
-      "operatingCashFlowB": 3.11,
-      "netMarginPct": 7.5
+      "operatingCashFlowB": 2.56,
+      "netMarginPct": 7.0
     },
     {
       "ticker": "HII",

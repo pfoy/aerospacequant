@@ -5,13 +5,22 @@
     "category": "Propulsion",
     "updatedAt": "2026-12-12",
     "readTime": "8 min read",
-    "image": "/images/rocket-launch.jpg",
-    "imageAlt": "Orbital rocket standing ready for launch on pad",
+    "image": "/images/tsiolkovsky-rocket-equation-and-delta-v-budgets-explained.jpg",
+    "imageAlt": "Exhaust plume of NASA's Space Launch System lifting off on the Artemis I mission from Kennedy Space Center, November 16, 2022",
     "excerpt": "Why reaching Low Earth Orbit demands roughly 9.4 km/s of Delta-V, how specific impulse (Isp) and staging defeat exponential propellant penalties, and worked two-stage launch math.",
     "keyFacts": [
-      { "label": "Surface to LEO", "value": "~9,400 m/s Delta-V" },
-      { "label": "Kerolox Vacuum Isp", "value": "311 to 359 seconds" },
-      { "label": "Hydrolox Vacuum Isp", "value": "425 to 465 seconds" }
+      {
+        "label": "Surface to LEO",
+        "value": "~9,400 m/s Delta-V"
+      },
+      {
+        "label": "Kerolox Vacuum Isp",
+        "value": "311 to 359 seconds"
+      },
+      {
+        "label": "Hydrolox Vacuum Isp",
+        "value": "425 to 465 seconds"
+      }
     ],
     "sections": [
       {
@@ -45,7 +54,9 @@
           "Translunar Injection (TLI) from 200 km LEO requires approximately 3,130 m/s, followed by roughly 850 to 900 m/s for Lunar Orbit Insertion (LOI) and another 1,700 to 1,900 m/s to descend and land on the lunar surface. Reserving booster propellant for propulsive first-stage recovery on reusable vehicles such as Falcon 9 reduces LEO payload by 20% to 35% compared to expendable mode because landing propellant acts as additional dry mass during ascent."
         ]
       }
-    ]
+    ],
+    "imageCredit": "NASA/Joel Kowsky",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ202211160009"
   },
   {
     "slug": "leo-meo-geo-and-sso-orbital-regimes-guide",
@@ -53,13 +64,22 @@
     "category": "Astrodynamics",
     "updatedAt": "2026-12-12",
     "readTime": "8 min read",
-    "image": "/images/space-station.jpg",
-    "imageAlt": "Orbital spacecraft operating above Earth's curved horizon",
+    "image": "/images/leo-meo-geo-and-sso-orbital-regimes-guide.jpg",
+    "imageAlt": "The International Space Station seen against black space from the window of a departing SpaceX Crew Dragon in November 2021",
     "excerpt": "How WGS 84 orbital altitude dictates spacecraft velocity, revisit rates, solar eclipse fractions, Van Allen radiation exposure, and why Earth-imaging fleets fly Sun-Synchronous Orbits.",
     "keyFacts": [
-      { "label": "LEO Altitude", "value": "160 to 2,000 km" },
-      { "label": "MEO (GPS)", "value": "20,200 km (11h 58m)" },
-      { "label": "GEO Altitude", "value": "35,786 km (23h 56m)" }
+      {
+        "label": "LEO Altitude",
+        "value": "160 to 2,000 km"
+      },
+      {
+        "label": "MEO (GPS)",
+        "value": "20,200 km (11h 58m)"
+      },
+      {
+        "label": "GEO Altitude",
+        "value": "35,786 km (23h 56m)"
+      }
     ],
     "sections": [
       {
@@ -91,7 +111,9 @@
           "GEO faces two hard physical limits: a 477.5 ms minimum 4-leg speed-of-light propagation floor (exceeding 600 ms with modem and network overhead) and poor elevation angles above 70 degrees north or south latitude. To cover Arctic shipping lanes and high-latitude military corridors, operators use Highly Elliptical Orbits (HEO) such as 12-hour Molniya orbits (63.4 deg inclination, 500 x 39,800 km) or 24-hour Tundra orbits, where Kepler's second law causes satellites to linger slowly near high-latitude apogee for 8 to 12 hours per pass."
         ]
       }
-    ]
+    ],
+    "imageCredit": "NASA/Thomas Pesquet",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss066e080907"
   },
   {
     "slug": "mach-number-and-international-standard-atmosphere-guide",
@@ -99,13 +121,22 @@
     "category": "Aerodynamics",
     "updatedAt": "2026-12-12",
     "readTime": "8 min read",
-    "image": "/images/stealth-fighter.jpg",
-    "imageAlt": "Supersonic tactical military aircraft flying at cruise altitude",
+    "image": "/images/mach-number-and-international-standard-atmosphere-guide.jpg",
+    "imageAlt": "Schlieren image from NASA's AirBOS flight series showing the shock waves around two U.S. Air Force T-38 jets flying in formation at supersonic speed",
     "excerpt": "Why ICAO Doc 7488/3 air temperature controls the speed of sound, worked FL350 vs. FL400 true airspeed math, stagnation heating, and what changes physically above Mach 5.",
     "keyFacts": [
-      { "label": "Sea-Level Mach 1", "value": "661.5 kt (340.3 m/s)" },
-      { "label": "FL400 Mach 1", "value": "573.6 kt (295.1 m/s)" },
-      { "label": "Hypersonic Line", "value": "Mach 5.0+" }
+      {
+        "label": "Sea-Level Mach 1",
+        "value": "661.5 kt (340.3 m/s)"
+      },
+      {
+        "label": "FL400 Mach 1",
+        "value": "573.6 kt (295.1 m/s)"
+      },
+      {
+        "label": "Hypersonic Line",
+        "value": "Mach 5.0+"
+      }
     ],
     "sections": [
       {
@@ -137,7 +168,9 @@
           "Propulsion also shifts fundamentally. Conventional turbojets and afterburning turbofans cannot accept supersonic airflow into compressor blades without destroying them, capping turbine engines near Mach 3.2 to 3.5. Ramjets decelerate incoming air subsonically between Mach 2.5 and 5.0, while Supersonic Combustion Ramjets (scramjets) maintain supersonic flow straight through the combustor above Mach 5, requiring millisecond fuel-air mixing and endothermic hydrocarbon or liquid-hydrogen active cooling of leading edges."
         ]
       }
-    ]
+    ],
+    "imageCredit": "NASA/JT Heineck",
+    "imageCreditUrl": "https://images.nasa.gov/details/ACD21-0016-002_F4_P3_RGB_planedrop_cleaned"
   },
   {
     "slug": "orbital-launch-economics-rideshare-vs-dedicated-cost-per-kg",
@@ -145,13 +178,22 @@
     "category": "Space Economics",
     "updatedAt": "2026-12-12",
     "readTime": "8 min read",
-    "image": "/images/satellite-orbit.jpg",
-    "imageAlt": "Communications spacecraft undergoing orbital deployment",
+    "image": "/images/orbital-launch-economics-rideshare-vs-dedicated-cost-per-kg.jpg",
+    "imageAlt": "NASA astronaut Frank Rubio installs a NanoRacks CubeSat deployer loaded with small satellites inside the station's Kibo module",
     "excerpt": "How first-stage reusability collapsed LEO launch costs, worked rideshare vs. dedicated breakeven math across Falcon 9 and Electron, and the hidden costs satellite CFOs budget beyond base launch price.",
     "keyFacts": [
-      { "label": "Falcon 9 Rideshare", "value": "~$6,500 / kg SSO" },
-      { "label": "Falcon 9 Dedicated", "value": "~$3,986 / kg (reusable)" },
-      { "label": "Rideshare Breakeven", "value": "~10.7 metric tons" }
+      {
+        "label": "Falcon 9 Rideshare",
+        "value": "~$6,500 / kg SSO"
+      },
+      {
+        "label": "Falcon 9 Dedicated",
+        "value": "~$3,986 / kg (reusable)"
+      },
+      {
+        "label": "Rideshare Breakeven",
+        "value": "~10.7 metric tons"
+      }
     ],
     "sections": [
       {
@@ -183,7 +225,9 @@
           "Third, commercial launch plus first-year in-orbit insurance typically runs 4% to 12% of total insured value, heavily favoring flight-proven vehicles with 98%+ reliability over maiden-flight rockets. Fourth, orbital destination multiplies unit cost: delivering payload to Geostationary Transfer Orbit (GTO) reduces a rocket's usable mass by 60% to 70% compared to LEO, roughly tripling effective $/kg from ~$4,000/kg to ~$12,700/kg on a reusable Falcon 9."
         ]
       }
-    ]
+    ],
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss069e004389"
   },
   {
     "slug": "satellite-rf-link-budgets-and-free-space-path-loss-guide",
@@ -191,13 +235,22 @@
     "category": "SatCom RF",
     "updatedAt": "2026-12-12",
     "readTime": "8 min read",
-    "image": "/images/naval-carrier.jpg",
-    "imageAlt": "Naval carrier fleet operating satellite communication arrays at sea",
+    "image": "/images/satellite-rf-link-budgets-and-free-space-path-loss-guide.jpg",
+    "imageAlt": "A large dish antenna at NASA's Deep Space Network Goldstone complex in California's Mojave Desert, with smaller dishes behind it",
     "excerpt": "How ITU-R P.525-4 Free-Space Path Loss scales with altitude and frequency, IEEE Std 521 spectrum trade-offs, rain fade at Ka-band, and worked 550 km LEO vs. 35,786 km GEO link math.",
     "keyFacts": [
-      { "label": "S-Band (TT&C)", "value": "2 to 4 GHz (Low Fade)" },
-      { "label": "Ku-Band (LEO/GEO)", "value": "12 to 18 GHz (Broadband)" },
-      { "label": "Ka-Band (HTS)", "value": "26.5 to 40 GHz (High Cap)" }
+      {
+        "label": "S-Band (TT&C)",
+        "value": "2 to 4 GHz (Low Fade)"
+      },
+      {
+        "label": "Ku-Band (LEO/GEO)",
+        "value": "12 to 18 GHz (Broadband)"
+      },
+      {
+        "label": "Ka-Band (HTS)",
+        "value": "26.5 to 40 GHz (High Cap)"
+      }
     ],
     "sections": [
       {
@@ -229,7 +282,9 @@
           "To route data across oceans without intermediate ground gateways, modern constellations (Starlink, Space Development Agency Transport Layer) deploy free-space optical laser crosslinks operating at 1,550 nm infrared wavelengths. Because laser beamwidth is orders of magnitude narrower than RF, optical terminals deliver 10 to 100 Gbps per link with minimal size, weight, and power (SWaP) and near-immunity to terrestrial RF jamming, while RF Ku/Ka or X-band downlinks handle the final space-to-ground hop through clouds."
         ]
       }
-    ]
+    ],
+    "imageCredit": "NASA/JPL-Caltech",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA23214"
   },
   {
     "slug": "how-to-analyze-defense-prime-sec-10k-filings",
@@ -237,19 +292,28 @@
     "category": "Defense Finance",
     "updatedAt": "2026-12-12",
     "readTime": "8 min read",
-    "image": "/images/jet-engine.jpg",
-    "imageAlt": "Commercial and defense aerospace turbine engines on an airframe",
+    "image": "/images/how-to-analyze-defense-prime-sec-10k-filings.jpg",
+    "imageAlt": "Navy Secretary Ray Mabus tours the F-35 production line at Lockheed Martin's Fort Worth plant in December 2009, beside an F-35 landing gear assembly",
     "excerpt": "How audited SEC EDGAR Form 10-K disclosures on contract mix, funded backlog, book-to-bill ratios, and aftermarket propulsion separate 20%-36% margin compounders from 2% margin assemblers.",
     "keyFacts": [
-      { "label": "12-Prime Combined Rev", "value": "$444.2B (SEC 10-K)" },
-      { "label": "Propulsion / Spares", "value": "GE 19.0% / TDG 20.0%" },
-      { "label": "Defense AI Software", "value": "PLTR 36.3% Net Margin" }
+      {
+        "label": "12-Prime Combined Rev",
+        "value": "$444.2B (SEC 10-K)"
+      },
+      {
+        "label": "Propulsion / Spares",
+        "value": "GE 19.0% / TDG 20.0%"
+      },
+      {
+        "label": "Defense AI Software",
+        "value": "PLTR 36.3% Net Margin"
+      }
     ],
     "sections": [
       {
         "heading": "Why Aerospace & Defense Margins Span 2% to 36%",
         "paragraphs": [
-          "Across the 12 publicly traded aerospace, defense, and space primes tracked in AerospaceQuant's live SEC EDGAR XBRL Form 10-K database ($444.2B combined annual revenue and $36.8B combined net income), audited net profit margins diverge by more than 30 percentage points. Traditional defense hardware primes such as Lockheed Martin (6.7% net margin on $75.05B revenue), RTX (7.6% on $88.60B), General Dynamics (8.0% on $52.55B), L3Harris (7.5% on $21.32B), and Northrop Grumman (10.0% on $41.95B) cluster in the high single digits because U.S. government Federal Acquisition Regulation (FAR) cost-accounting standards cap allowable profit rates on sovereign defense contracts.",
+          "Across the 12 publicly traded aerospace, defense, and space primes tracked in AerospaceQuant's live SEC EDGAR XBRL Form 10-K database ($444.2B combined annual revenue and $36.7B combined net income), audited net profit margins diverge by more than 30 percentage points. Traditional defense hardware primes such as Lockheed Martin (6.7% net margin on $75.05B revenue), RTX (7.6% on $88.60B), General Dynamics (8.0% on $52.55B), L3Harris (7.0% on $21.32B in fiscal 2024, its latest year with a full-year revenue tag), and Northrop Grumman (10.0% on $41.95B) cluster in the high single digits because U.S. government Federal Acquisition Regulation (FAR) cost-accounting standards cap allowable profit rates on sovereign defense contracts.",
           "At the upper extreme, proprietary aftermarket propulsion and component franchises plus defense AI software command software-like economics: GE Aerospace posts a 19.0% net margin ($8.70B net income on $45.85B revenue), TransDigm Group delivers 20.0% ($2.11B on $10.56B), and Palantir Technologies achieves 36.3% ($1.63B on $4.48B). At the lower end, heavy R&D development cycles or commercial quality disruptions compress GAAP profits, as seen at Boeing (2.5% net margin on $89.46B) and Rocket Lab (-32.9% net margin while investing $0.27B, or 45% of revenue, into Neutron R&D)."
         ]
       },
@@ -270,10 +334,12 @@
       {
         "heading": "Cash Conversion, R&D Intensity & Aftermarket Economics",
         "paragraphs": [
-          "Earnings quality in defense and aerospace is verified on the Statement of Cash Flows via Cash Conversion (Operating Cash Flow divided by Net Income). Because primes collect milestone progress payments from government customers and upfront spares billings from airlines, healthy defense primes typically convert 100% to 150%+ of GAAP net income into operating cash flow: RTX generated $10.57B in OCF on $6.73B net income (1.57x), Lockheed Martin generated $8.56B on $5.02B (1.71x), and L3Harris generated $3.11B on $1.61B (1.93x).",
+          "Earnings quality in defense and aerospace is verified on the Statement of Cash Flows via Cash Conversion (Operating Cash Flow divided by Net Income). Because primes collect milestone progress payments from government customers and upfront spares billings from airlines, healthy defense primes typically convert 100% to 150%+ of GAAP net income into operating cash flow: RTX generated $10.57B in OCF on $6.73B net income (1.57x), Lockheed Martin generated $8.56B on $5.02B (1.71x), and L3Harris generated $2.56B on $1.50B in fiscal 2024 (1.71x).",
           "Finally, distinguish Company-Funded R&D (reported on the income statement) from Customer-Funded R&D (embedded in cost of sales). Traditional defense primes report low 2% to 4% internal R&D ratios because the Pentagon funds most prototype engineering directly, whereas commercial-model disruptors like Palantir (12.5% R&D intensity) and Rocket Lab (45.0% R&D intensity) fund proprietary software and reusable launch vehicles directly off their own income statements in exchange for uncapped intellectual property and aftermarket pricing power."
         ]
       }
-    ]
+    ],
+    "imageCredit": "U.S. Navy/MC2 Kevin S. O'Brien (public domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_091218-N-5549O-103_Secretary_of_the_Navy_(SECNAV),_the_Honorable_Ray_Mabus,_receives_a_tour_of_the_production_line_of_the_U.S._Navy%27s_first-ever_stealth_fighter.jpg"
   }
 ]

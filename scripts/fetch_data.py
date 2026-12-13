@@ -56,13 +56,31 @@ def parse_launch(item):
     }
 
 
+FLOWN_STATUSES = {"Success", "Failure", "Partial Failure", "Launch Successful", "Launch Failure",
+                  "Launch was a Partial Failure"}
+
+
+def has_flown(launch):
+    """True once LL2 reports an outcome. In-flight launches also count as flown."""
+    return launch["status"] in FLOWN_STATUSES or launch["status"] in {"In Flight", "Launch in Flight"}
+
+
 def pull_launches():
     print("Fetching Launch Library 2 upcoming & recent orbital launches...")
-    up_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=20", timeout=20)
+    # LL2's /upcoming/ endpoint keeps a launch for a while after liftoff (status Success/Failure), so we ask
+    # for extra rows and move anything that has already flown into "recent". /launches/ and the homepage
+    # must never list a flown launch as upcoming.
+    up_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30", timeout=20)
     prev_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=15", timeout=20)
 
-    upcoming = [parse_launch(x) for x in (up_raw.get("results") or [])]
+    upcoming_all = [parse_launch(x) for x in (up_raw.get("results") or [])]
     previous = [parse_launch(x) for x in (prev_raw.get("results") or [])]
+    flown = [x for x in upcoming_all if has_flown(x)]
+    upcoming = [x for x in upcoming_all if not has_flown(x)][:20]
+    seen = {x["id"] for x in previous}
+    previous = sorted(previous + [x for x in flown if x["id"] not in seen], key=lambda x: x["net"], reverse=True)[:15]
+    if flown:
+        print(f"  moved {len(flown)} already-flown launch(es) from upcoming to recent")
 
     prov_counts = Counter(x["provider"] for x in upcoming + previous)
     orbit_counts = Counter(x["orbit"] for x in upcoming + previous)
@@ -70,7 +88,7 @@ def pull_launches():
     out = {
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "The Space Devs Launch Library 2 (ll.thespacedevs.com)",
-        "totalScheduledGlobal": int(up_raw.get("count") or len(upcoming)),
+        "totalScheduledGlobal": max(int(up_raw.get("count") or len(upcoming)) - len(flown), len(upcoming)),
         "totalHistoricalGlobal": int(prev_raw.get("count") or len(previous)),
         "topProviders": [{"provider": k, "count": v} for k, v in prov_counts.most_common(8)],
         "topOrbits": [{"orbit": k, "count": v} for k, v in orbit_counts.most_common(6)],
@@ -152,7 +170,8 @@ def pull_sec_defense():
     rd_tags = ["ResearchAndDevelopmentExpense", "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost"]
     ocf_tags = ["NetCashProvidedByUsedInOperatingActivities"]
 
-    def latest_10k(us_gaap, tags):
+    def latest_10k(us_gaap, tags, end=None):
+        """Latest full-year 10-K value across tags; with end=YYYY-MM-DD, only that fiscal year."""
         best = None
         for tag in tags:
             node = us_gaap.get(tag)
@@ -170,6 +189,8 @@ def pull_sec_defense():
                     except Exception:
                         continue
                 end_dt = item.get("end") or ""
+                if end and end_dt != end:
+                    continue
                 filed = item.get("filed") or ""
                 val = item.get("val")
                 if val is None:
@@ -186,9 +207,11 @@ def pull_sec_defense():
             data = fetch_json(url, timeout=20)
             us_gaap = (data.get("facts") or {}).get("us-gaap") or {}
             rev, rev_end = latest_10k(us_gaap, rev_tags)
-            ni, _ = latest_10k(us_gaap, ni_tags)
-            rd, _ = latest_10k(us_gaap, rd_tags)
-            ocf, _ = latest_10k(us_gaap, ocf_tags)
+            # Every metric must come from the same fiscal year as revenue. (L3Harris tags its FY2025 net income
+            # but not FY2025 annual revenue, which used to pair FY2024 revenue with FY2025 net income.)
+            ni, _ = latest_10k(us_gaap, ni_tags, rev_end)
+            rd, _ = latest_10k(us_gaap, rd_tags, rev_end)
+            ocf, _ = latest_10k(us_gaap, ocf_tags, rev_end)
             margin = round((ni / rev) * 100, 1) if rev and ni is not None and rev != 0 else None
             results.append({
                 "ticker": ticker,
