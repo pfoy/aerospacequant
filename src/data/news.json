@@ -1278,7 +1278,7 @@
   },
   {
     "slug": "ge-aerospace-87b-profit-proves-jet-propulsion-aftermarkets-rule-aerospace-cash-flow",
-    "title": "GE Aerospace's $8.70B Net Income Shows Why Jet Propulsion Aftermarkets Dominate Aerospace Cash Flow",
+    "title": "GE Aerospace's $8.70B Net Income Shows Why Engine Aftermarkets Drive Cash",
     "category": "Defense Primes & Earnings",
     "publishedAt": "2026-12-11T15:00:00Z",
     "readTime": "4 min read",
@@ -1354,7 +1354,7 @@
   },
   {
     "slug": "leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x",
-    "title": "LEO vs. GEO SatCom Physics: Why 550 km Broadband Constellations Cut RF Path Loss by 36 dB",
+    "title": "LEO vs. GEO: Why 550 km Constellations Cut RF Path Loss by 36 dB",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-11T12:20:00Z",
     "readTime": "4 min read",
@@ -1468,6 +1468,118 @@
     ],
     "imageCredit": "NASA/Canberra Deep Space Communication Complex",
     "imageCreditUrl": "https://images.nasa.gov/details/PIA23682"
+  },
+  {
+    "slug": "planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal",
+    "title": "Planet Labs Q3 Revenue Rises 32% to $107M, Adds €450M European Defense Deal",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-10T21:05:17Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal.jpg",
+    "imageAlt": "File photo: a pair of Planet Labs Dove CubeSats drifts away from the International Space Station above Earth after release from a NanoRacks deployer, August 19, 2014",
+    "excerpt": "Planet's fiscal Q3 revenue rose 32% to $107.1M, led by $68.7M from defense and intelligence, and a €450.8M European contract signed after the quarter sits outside its $778.1M backlog.",
+    "keyTakeaways": [
+      "Planet Labs' revenue for the quarter ended October 31, 2026 rose 32% to $107.1 million, and its net loss narrowed to $16.8 million from $59.2 million, when a $43.5 million warrant fair-value charge weighed on the year-ago quarter.",
+      "Defense and intelligence customers supplied $68.7 million of the quarter's revenue, up from $49.4 million, and in November Planet signed a €450.8 million multi-year deal for dedicated Pelican satellite capacity with a European defense and intelligence customer.",
+      "Planet lifted its fiscal 2027 adjusted EBITDA outlook to $23 million-$28 million from $3 million-$10 million but trimmed the top of its revenue range to $430 million-$435 million from $430 million-$441 million."
+    ],
+    "body": [
+      "Planet Labs PBC (NYSE: PL) reported results for its fiscal 2027 third quarter, which ended October 31, 2026, in a Form 8-K that the SEC accepted at 4:05 p.m. Eastern on December 10. Revenue rose 32% to $107.1 million from $81.3 million a year earlier, above the $101 million to $105 million range the company had guided in September. Gross margin was 58%, up from 57%, and adjusted EBITDA was $9.3 million against $5.6 million.",
+      "The net loss narrowed to $16.8 million, or $0.05 a share, from $59.2 million. The comparison is flattered by the year-ago quarter, which included a $43.5 million loss from the change in fair value of warrant liabilities; there was no such charge this quarter. Over nine months the net loss was $165.1 million, including $106.5 million of warrant fair-value losses.",
+      "Defense and intelligence is now most of the business. The 10-Q filed the same afternoon shows that customer group contributed $68.7 million of third-quarter revenue, up from $49.4 million, or about 64% of the total by AerospaceQuant's calculation. Civil government revenue rose to $20.2 million from $18.8 million and commercial to $18.2 million from $13.1 million. During the quarter Planet won a seven-figure prime contract from the U.S. Navy to download satellite data over open-ocean areas in the Pacific for maritime domain awareness, and its Planet Labs Federal subsidiary received a NASA Commercial Satellite Data Acquisition task order to evaluate Tanager hyperspectral data.",
+      "The larger award came after the quarter closed. A second exhibit to the 8-K announces a €450 million multi-year contract expansion with an unnamed European defense and intelligence customer, under which Planet dedicates the full capacity of select satellites in its high-resolution Pelican fleet over specific areas of interest, plus data and AI-enabled analytics. The 10-Q puts the total at €450.8 million, payable on fixed dates, with revenue for the dedicated capacity recognized ratably over several years as capacity becomes available. Planet said it does not expect significant revenue from the deal this fiscal year and called it the first major renewal and expansion of a Satellite Services contract.",
+      "Because the deal closed in November, it is not in the quarter's order book. Backlog was about $778.1 million on October 31, down from $814.9 million at the end of the second quarter, and remaining performance obligations were $715.4 million, down from $753.1 million. About 49% of backlog is expected to convert to revenue within 12 months.",
+      "For the fourth quarter ending January 31, 2027, Planet guided revenue of $113 million to $118 million and adjusted EBITDA of $1 million to $6 million. For the full fiscal year it narrowed revenue guidance to $430 million to $435 million from the $430 million to $441 million it gave on September 3, raised non-GAAP gross margin guidance to 59%-60% from 55%-57%, raised adjusted EBITDA guidance to $23 million-$28 million from $3 million-$10 million, and kept capital spending at $100 million to $115 million. Cash, cash equivalents and short-term investments were $784.6 million.",
+      "On the hardware side, Planet launched Pelican-12, its first commercial-ready 30 cm-capable Pelican, in October, after a September launch that carried Tanager-2, 18 SuperDoves and a demonstration satellite for Google's Project Suncatcher. It opened a Berlin satellite factory in September that can scale to 60 satellites a year and signed launch agreements with Stoke Space and Exolaunch. Track the rockets that fly these payloads on AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Planet Labs Form 8-K, Exhibit 99.1: Financial Results for Third Quarter of Fiscal Year 2027 (Dec. 10, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm"
+      },
+      {
+        "label": "Planet Labs Form 8-K, Exhibit 99.2: Planet Signs €450 Million Agreement in Europe (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_2.htm"
+      },
+      {
+        "label": "Planet Labs Form 10-Q for the quarter ended Oct. 31, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493236/pl-20261031.htm"
+      },
+      {
+        "label": "Planet Labs Form 8-K, Exhibit 99.1: Second Quarter Fiscal Year 2027 results and prior outlook (Sept. 3, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Planet Labs quarterly revenue by customer type, Q3 FY2026 vs Q3 FY2027",
+          "categories": [
+            "Defense & Intelligence",
+            "Civil Government",
+            "Commercial"
+          ],
+          "series": [
+            {
+              "name": "Q3 FY2026 ($M)",
+              "data": [
+                49.4,
+                18.8,
+                13.1
+              ]
+            },
+            {
+              "name": "Q3 FY2027 ($M)",
+              "data": [
+                68.7,
+                20.2,
+                18.2
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Revenue for the three months ended October 31, 2025 and 2026, disaggregated by customer type, from Planet Labs' Form 10-Q filed December 10, 2026 (SEC EDGAR). Figures rounded to $0.1 million."
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Planet Labs fiscal 2027 full-year outlook, September 3 vs December 10, 2026 (Form 8-K Exhibits 99.1)",
+          "headers": [
+            "Metric",
+            "Prior (Sept. 3)",
+            "New (Dec. 10)"
+          ],
+          "rows": [
+            [
+              "Revenue",
+              "$430M-$441M",
+              "$430M-$435M"
+            ],
+            [
+              "Non-GAAP gross margin",
+              "55%-57%",
+              "59%-60%"
+            ],
+            [
+              "Adjusted EBITDA",
+              "$3M-$10M",
+              "$23M-$28M"
+            ],
+            [
+              "Capital expenditures",
+              "$100M-$115M",
+              "$100M-$115M"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": "NASA/Reid Wiseman",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss040e103545"
   },
   {
     "slug": "2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake",
@@ -1687,6 +1799,1485 @@
       {
         "label": "Jiji Press via Nippon.com: Japan's Mercury probe separates from European probe (Dec 10, 2026)",
         "url": "https://nippon.com/en/articles/-/58706"
+      }
+    ]
+  },
+  {
+    "slug": "aerovironment-raises-fy2027-outlook-to-2-275b-as-funded-backlog-hits-2b",
+    "title": "AeroVironment Raises FY2027 Outlook to $2.275B as Funded Backlog Hits $2B",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-08T21:03:59Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/aerovironment-raises-fy2027-outlook-to-2-275b-as-funded-backlog-hits-2b.jpg",
+    "imageAlt": "File photo: U.S. Army soldiers set up a Switchblade 600 launch tube during loitering munitions training at Grafenwoehr Training Area, Germany, November 4, 2024",
+    "imageCredit": "U.S. Army photo by Sgt. Cody Nelson (public domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Switchblade_600_Loitering_Munitions_Training_(8767597).jpg",
+    "excerpt": "AeroVironment's fiscal Q2 revenue rose 16% to $549.5M with net income of $12.8M, funded backlog reached $2.0B, and it lifted its FY2027 revenue range to $2.175B-$2.275B.",
+    "keyTakeaways": [
+      "AeroVironment's revenue for the quarter ended October 31, 2026 rose 16% to $549.5 million, and it swung to net income of $12.8 million, or $0.25 per diluted share, from a $17.1 million loss a year earlier.",
+      "Bookings of $1.2 billion gave a book-to-bill ratio of 2.2, and funded backlog reached $2.0 billion, up from $1.5 billion at the end of the first quarter and $1.2 billion on April 30, 2026.",
+      "The company raised every fiscal 2027 guidance line: revenue to $2.175 billion-$2.275 billion from $2.125 billion-$2.225 billion and net income to $38 million-$54 million from $10 million-$27 million."
+    ],
+    "body": [
+      "AeroVironment (NASDAQ: AVAV) reported results for its fiscal 2027 second quarter, which ended October 31, 2026, in a Form 8-K that the SEC accepted at 4:03 p.m. Eastern on December 8. Revenue rose 16% to $549.5 million from $472.5 million a year earlier, with product sales up $64.2 million and service revenue up $12.8 million. The Arlington, Virginia, company earned $12.8 million, or $0.25 per diluted share, against a net loss of $17.1 million, or $0.34 per share, in the same quarter of fiscal 2026, and income from operations was $7.1 million against a $30.2 million operating loss.",
+      "Gross margin widened to 27% of revenue from 22%, which the company attributed to a larger share of product sales and lower intangible amortization and other non-cash purchase accounting charges, which fell to $18.6 million in cost of sales from $24.2 million. Across the whole income statement those acquisition-related charges totaled $43.4 million, or $0.67 per diluted share. Non-GAAP adjusted EBITDA was $80.4 million, up from $45.0 million.",
+      "Orders ran well ahead of shipments. Bookings were $1.2 billion, a book-to-bill ratio of 2.2, and funded backlog reached a record $2.0 billion on October 31, up from $1.5 billion at the end of the first quarter and $1.2 billion on April 30, 2026. \"AV delivered record second-quarter revenue and funded backlog, secured significant domestic and international awards and returned Space, Cyber and Directed Energy to positive adjusted EBITDA,\" chief executive Wahid Nawabi said in the release.",
+      "By segment, Autonomous Systems (AxS) revenue rose to $395.2 million from $301.6 million, and its segment adjusted EBITDA climbed to $68.8 million from $51.4 million. Space, Cyber and Directed Energy (SCDE) revenue fell to $154.2 million from $170.9 million, but the segment's adjusted EBITDA swung to $11.5 million from a loss of $6.5 million. The 10-Q submitted the same evening says SCDE's decline came from $10.1 million less Cyber and Mission Solutions service revenue on reduced contract scope and $7.6 million less Space and Directed Energy product sales, mainly because the SCAR program was terminated in the prior year.",
+      "Switchblade was a drag. According to the 10-Q, uncrewed aircraft systems product sales rose $53.0 million on global demand and the ESAero acquisition added $31.5 million of Precision Strike and Defense Systems revenue, partly offset by lower Switchblade revenue due to order delays; over six months Switchblade product revenue was down $74.6 million. The quarter also carried $17.4 million of inventory reserve charges and cancellation fees on firm purchase orders tied to moving a Switchblade product to updated configurations and future product launches.",
+      "Management raised its outlook for the fiscal year ending April 30, 2027. It now expects revenue of $2.175 billion to $2.275 billion, up from the $2.125 billion to $2.225 billion it reaffirmed on September 9, net income of $38 million to $54 million instead of $10 million to $27 million, and adjusted EBITDA of $315 million to $335 million instead of $305 million to $325 million. The expansion is consuming cash: six-month capital spending rose to $121.8 million from $33.5 million, inventories grew to $466.6 million from $312.9 million at April 30, and cash and cash equivalents fell to $220.3 million from $377.3 million.",
+      "AeroVironment is not yet among the 12 companies with audited 10-K figures on AerospaceQuant's Defense Primes Scoreboard, where margins and operating cash flow for the larger primes can be compared side by side."
+    ],
+    "sources": [
+      {
+        "label": "AeroVironment Form 8-K, Exhibit 99.1: Fiscal 2027 Second Quarter Results (Dec. 8, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm"
+      },
+      {
+        "label": "AeroVironment Form 8-K filing index, accepted Dec. 8, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm"
+      },
+      {
+        "label": "AeroVironment Form 10-Q for the quarter ended Oct. 31, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135657/avav-20261031x10q.htm"
+      },
+      {
+        "label": "AeroVironment Form 8-K, Exhibit 99.1: Fiscal 2027 First Quarter Results with prior guidance (Sept. 9, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926106304/avav-20260909xex99d1.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "AeroVironment revenue by operating group, fiscal Q2 2026 vs Q2 2027",
+          "categories": [
+            "Uncrewed Aircraft Systems",
+            "Precision Strike & Defense",
+            "Other",
+            "Space & Directed Energy",
+            "Cyber & Mission Solutions"
+          ],
+          "series": [
+            {
+              "name": "Q2 FY2026 ($M)",
+              "data": [
+                83.0,
+                174.4,
+                44.1,
+                75.7,
+                95.2
+              ]
+            },
+            {
+              "name": "Q2 FY2027 ($M)",
+              "data": [
+                133.9,
+                212.0,
+                49.4,
+                67.4,
+                86.9
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Revenue for the three months ended November 1, 2025 and October 31, 2026, disaggregated by operating group, from AeroVironment's Form 10-Q filed December 9, 2026 (SEC EDGAR). Figures rounded to $0.1 million."
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "AeroVironment fiscal 2027 guidance, September 9 vs December 8, 2026 (Form 8-K Exhibits 99.1)",
+          "headers": [
+            "Metric",
+            "Prior (Sept. 9)",
+            "New (Dec. 8)"
+          ],
+          "rows": [
+            [
+              "Revenue",
+              "$2.125B-$2.225B",
+              "$2.175B-$2.275B"
+            ],
+            [
+              "Net income",
+              "$10M-$27M",
+              "$38M-$54M"
+            ],
+            [
+              "Adjusted EBITDA (non-GAAP)",
+              "$305M-$325M",
+              "$315M-$335M"
+            ],
+            [
+              "Diluted EPS",
+              "$0.21-$0.53",
+              "$0.75-$1.07"
+            ],
+            [
+              "Non-GAAP diluted EPS",
+              "$3.02-$3.34",
+              "$3.50-$3.82"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "nasa-picks-rocket-lab-and-impulse-space-for-gdc-space-weather-mission",
+    "title": "NASA Picks Rocket Lab ($31M-$36M) and Impulse ($14M) for GDC Space Weather",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasa-picks-rocket-lab-and-impulse-space-for-gdc-space-weather-mission.jpg",
+    "imageAlt": "File photo: the aurora borealis over Manitoba, Canada, photographed from the International Space Station on October 30, 2024",
+    "excerpt": "NASA named Rocket Lab and Impulse Space the first vendors for its reformulated Geospace Dynamics Constellation, with a first spacecraft launching no earlier than late 2027.",
+    "keyTakeaways": [
+      "NASA on December 8, 2026 named Rocket Lab and Impulse Space the first vendors for the reformulated Geospace Dynamics Constellation (GDC), split into two projects called Sword and Shield.",
+      "Rocket Lab's Photon mission on Electron carries an estimated cost of $31 million to $36 million under the FPIS 4 IDIQ; Impulse Space's Mira spacecraft comes through an SBIR Phase III contract worth about $14 million.",
+      "GDC Sword, a single spacecraft, is planned to launch no earlier than late 2027, and NASA will decide in early 2027 which company's spacecraft fills which role."
+    ],
+    "body": [
+      "NASA on December 8, 2026 named Rocket Lab and Impulse Space as the first vendors for its reformulated Geospace Dynamics Constellation (GDC), a heliophysics mission that will measure space weather in very low Earth orbit. The agency has split the mission into two complementary projects, GDC Sword and GDC Shield, according to its release.",
+      "Rocket Lab will host four NASA-provided science instruments and a spacecraft-monitoring payload on its Photon spacecraft, launch it on its Electron rocket and conduct mission operations. NASA made the award under the Flight and Payload Integration Services 4 indefinite-delivery/indefinite-quantity contract, managed by its Flight Opportunities program, with an estimated mission cost of $31 million to $36 million depending on deliverables and optional mission extensions. Rocket Lab founder and CEO Peter Beck called it the company's first all-electric Photon, Via Satellite reported.",
+      "Impulse Space will deliver and operate another GDC spacecraft built on its Mira vehicle. That award came through a Small Business Innovation Research Phase III contract worth about $14 million.",
+      "GDC Sword is one spacecraft on an accelerated timeline, meant to gather initial data and test instrument performance and spacecraft operations, with launch planned no earlier than late 2027. GDC Shield is a later constellation intended to turn single-point measurements into a map of near-Earth space weather. NASA said it will decide in early 2027 which company's spacecraft will serve as Sword and which will contribute to Shield.",
+      "\"With commercial spacecraft and launch services, we can deliver more science faster and with considerable savings,\" said Nicki Rayl, deputy director of NASA's Heliophysics Division. NASA's Living With a Star program at Goddard Space Flight Center in Greenbelt, Maryland, manages GDC, and the Heliophysics Division in the Science Mission Directorate funds it.",
+      "Congress is watching the schedule. Section 624 of the NASA Authorization Act of 2026 text released the same day would require NASA to report, within 30 days of enactment, on the schedule and budget needed to launch GDC no later than December 31, 2030. The bill had not been enacted as of December 13, 2026.",
+      "Electron flights, including future NASA science missions, appear on AerospaceQuant's launch tracker, and the Electron vehicle page covers the rocket's specifications."
+    ],
+    "sources": [
+      {
+        "label": "NASA release 26-102: NASA Selects First Vendors for Space Weather Constellation (Dec. 8, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+      },
+      {
+        "label": "Via Satellite: NASA Selects Rocket Lab and Impulse Space for 'Sword and Shield' Space Weather Mission (Dec. 9, 2026)",
+        "url": "https://www.satellitetoday.com/government-military/2026/12/09/nasa-selects-rocket-lab-and-impulse-space-for-sword-and-shield-space-weather-mission/"
+      },
+      {
+        "label": "House Science Committee: NASA Authorization Act of 2026 agreed text (H.R. 7273, Sec. 624 GDC report)",
+        "url": "https://republicans-science.house.gov/_cache/files/f/e/fe8e6441-3be2-41c1-8efb-6655196491c0/13FD7A960DA73F88D96D4DB36C109316B29E322B3C0BE006B50AAF9186834FB0.h7273-sus2-xml.pdf"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This mission will give us a window into Earth's interface to space that we've never had before.",
+          "attribution": "Joe Westlake",
+          "role": "Director, Heliophysics Division, NASA Headquarters"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "First GDC vendor awards (NASA release, December 8, 2026)",
+          "headers": [
+            "Company",
+            "Spacecraft and launch",
+            "Contract vehicle",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Rocket Lab",
+              "Photon, launched on Electron; Rocket Lab runs operations",
+              "Flight and Payload Integration Services 4 IDIQ (Flight Opportunities)",
+              "$31M to $36M estimated mission cost"
+            ],
+            [
+              "Impulse Space",
+              "Mira; Impulse Space delivers and operates",
+              "SBIR Phase III contract",
+              "About $14M"
+            ]
+          ]
+        }
+      }
+    ],
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss072e159172"
+  },
+  {
+    "slug": "nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal",
+    "title": "NASA Authorization Deal Sets $26.07B FY2027 Topline and 2030 Moon Base Goal",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-08T12:00:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal.jpg",
+    "imageAlt": "File photo: NASA's Space Launch System rocket lifts off with the Artemis II crew in Orion from Launch Complex 39B at Kennedy Space Center on April 1, 2026",
+    "excerpt": "House Science and Senate Commerce leaders released an agreed NASA Authorization Act of 2026 with $26.07B for FY2027, a Moon base by 2030 and LEO presence through 2032.",
+    "keyTakeaways": [
+      "House Science and Senate Commerce committee leaders released agreed text of H.R. 7273, the NASA Authorization Act of 2026, on December 8, 2026, authorizing $26,072,336,000 for NASA in fiscal 2027.",
+      "The bill directs NASA to prioritize initial elements of a lunar surface outpost by December 31, 2030, keeps SLS and Orion for a 2028 crewed landing per the committees, and requires a U.S. human presence in low Earth orbit through September 30, 2032.",
+      "Mars Sample Return gets a statutory program, but no implementation funds can be obligated until Congress approves an independent life-cycle cost estimate."
+    ],
+    "body": [
+      "The leaders of the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee released a bipartisan, bicameral agreement on the NASA Authorization Act of 2026 on December 8, 2026. The text, H.R. 7273, comes from House Science Chairman Brian Babin (R-TX) and Ranking Member Zoe Lofgren (D-CA) and Senate Commerce Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA). It is drafted as an amendment for the House to pass under suspension of the rules, replacing the version the House committee approved in February.",
+      "Section 101 authorizes $26,072,336,000 for NASA in fiscal 2027, led by $8.93 billion for Exploration, $7.43 billion for Science and $4.40 billion for Space Operations. An authorization sets policy and spending ceilings; appropriators decide actual funding. SpacePolicyOnline reported that the administration requested $18.8 billion, while House and Senate appropriators approved $24.4 billion and $24.9 billion.",
+      "On the Moon, the committees say the bill keeps the Space Launch System and Orion available to return astronauts to the lunar surface in 2028 and authorizes use of Commercial Lunar Payload Services and Lunar Terrain Vehicle capabilities. Section 208, titled Moon Base, directs NASA to establish a lunar outpost and to prioritize its initial elements on the surface no later than December 31, 2030, with an architecture report followed by an implementation plan and cost estimate. Section 209 requires lunar terrain vehicles from at least two U.S. commercial providers, Section 204 tells NASA to buy human-rated landing and ascent capabilities from U.S. companies, and Section 206 asks only for a briefing on Gateway plans and hardware.",
+      "For Mars, Section 201 reaffirms that each Artemis mission must demonstrate or advance a technology or operational concept for human missions to Mars and orders a coordination process across NASA's mission directorates. Section 607 directs NASA to establish a Mars Sample Return program and submit a plan and timeline, but bars obligating implementation funds until Congress approves an independent life-cycle cost estimate.",
+      "In low Earth orbit, Section 304 requires NASA to sustain a continuous U.S. human presence through September 30, 2032, with a waiver if the International Space Station cannot be operated safely, and Section 306 moves the ISS date in 42 U.S.C. 18351(a) from 2030 to 2032. Section 311 bars NASA from deprioritizing ISS activities to pay for deorbit capabilities and requires an independent cost estimate of the deorbit vehicle.",
+      "Science provisions include a steady cadence of large, medium and small missions (Section 601), a goal of at least 10 percent of Planetary Science funding for research and analysis (602), a plan to launch the VIPER rover by the end of 2027 (606), a statutory Planetary Defense Coordination Office (609), and a report on launching the Geospace Dynamics Constellation by the end of 2030 (624). Section 404 directs a fission surface power system ready for launch by the end of the decade.",
+      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3, that the House would need a two-thirds vote under suspension, and that the bill had not been listed for House floor consideration. As of December 13, 2026, AerospaceQuant found no recorded floor vote on the agreed text.",
+      "Artemis launch dates and SLS rollouts are tracked on AerospaceQuant's launch tracker."
+    ],
+    "sources": [
+      {
+        "label": "House Science Committee release: Congressional Leaders Announce Bipartisan, Bicameral Agreement on NASA Authorization (Dec. 8, 2026)",
+        "url": "https://science.house.gov/press-releases?id=E7BB5214-60C1-4258-8AD4-3B9A5AA12412"
+      },
+      {
+        "label": "House Science Committee Democrats release (Dec. 8, 2026)",
+        "url": "https://democrats-science.house.gov/news/press-releases/congressional-leaders-announce-bipartisan-bicameral-agreement-on-nasa-authorization"
+      },
+      {
+        "label": "Agreed bill text: H.R. 7273 suspension amendment (H7273_SUS2, Dec. 5, 2026 draft)",
+        "url": "https://republicans-science.house.gov/_cache/files/f/e/fe8e6441-3be2-41c1-8efb-6655196491c0/13FD7A960DA73F88D96D4DB36C109316B29E322B3C0BE006B50AAF9186834FB0.h7273-sus2-xml.pdf"
+      },
+      {
+        "label": "Section-by-section summary of the conference bill text (Dec. 8, 2026)",
+        "url": "https://republicans-science.house.gov/_cache/files/7/e/7e3bdd65-66c5-4f8e-bd1e-a4ce75075587/292A736A1B0D696D13AFCEBF3A79B177F29308DD1D8D769C78DBAA2B7545105A.updated-sxs-of-conference-bill-text-20261208-002-.pdf"
+      },
+      {
+        "label": "GovInfo: H.R. 7273 as introduced, January 30, 2026",
+        "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273ih"
+      },
+      {
+        "label": "SpacePolicyOnline: House and Senate Committees Release New NASA Authorization Bill (Dec. 8, 2026)",
+        "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/"
+      },
+      {
+        "label": "The Planetary Society: A late push for a NASA Authorization (Dec. 10, 2026)",
+        "url": "https://www.planetary.org/articles/a-late-push-for-a-nasa-authorization-and-why-it-matters-for-science"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "America cannot afford to lose ground to China in the race for space superiority.",
+          "attribution": "Brian Babin",
+          "role": "Chairman, House Science, Space, and Technology Committee"
+        }
+      },
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "FY2027 NASA authorization by account ($B)",
+          "categories": [
+            "Exploration",
+            "Science",
+            "Space Operations",
+            "Safety, Security and Mission Services",
+            "Space Technology",
+            "Aeronautics",
+            "Construction and Environmental",
+            "Education",
+            "Inspector General"
+          ],
+          "series": [
+            {
+              "name": "Authorized",
+              "data": [
+                8.926,
+                7.43,
+                4.403,
+                3.1,
+                0.913,
+                0.91,
+                0.2,
+                0.144,
+                0.047
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Source: Section 101 of the agreed H.R. 7273 text (NASA Authorization Act of 2026), released December 8, 2026. Total $26,072,336,000. Authorization levels, not appropriations."
+        }
+      }
+    ],
+    "imageCredit": "NASA/Brandon Hancock",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-04012026-Artemis%20II_Launch-1"
+  },
+  {
+    "slug": "air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design",
+    "title": "Air Force and DIU Pick 7 Firms to Design MQ-9 Reaper Successor Under MMA",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-05T12:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design.jpg",
+    "imageAlt": "File photo: a U.S. Air Force MQ-9 Reaper taxis across the runway at Kunsan Air Base, Republic of Korea, after arriving for exercise Freedom Flag 25-1 on April 17, 2025",
+    "excerpt": "Anduril, Chaos Industries, General Atomics, Grid Aero, Otto Aerospace, Shield AI and Swarm Aero won agreements to mature designs for the Massed Modular Aircraft, a cheaper Reaper successor.",
+    "keyTakeaways": [
+      "The U.S. Air Force and the Defense Innovation Unit (DIU) announced on December 5, 2026 that seven vendors were awarded agreements to advance initial designs for the Massed Modular Aircraft (MMA), the planned successor to the MQ-9 Reaper.",
+      "The seven, as listed in the Air Force release reported by Breaking Defense, are Anduril, Chaos Industries, General Atomics, Grid Aero, Otto Aerospace, Shield AI and Swarm Aero; Grid Aero, Otto and Swarm confirmed their selections in their own releases.",
+      "No contract values were disclosed. Breaking Defense reports a conceptual design review in early 2027 and prototype flight tests in late 2028, with DIU providing $150 million for rapid prototyping."
+    ],
+    "body": [
+      "The U.S. Air Force and the Defense Innovation Unit (DIU) announced on December 5, 2026 that seven vendors have been awarded agreements to advance initial designs for the Massed Modular Aircraft (MMA), a lower-cost, modular uncrewed aircraft for strike and reconnaissance that is meant to succeed the MQ-9 Reaper. According to the Air Force release as reported by Breaking Defense, the seven are Anduril, Chaos Industries, General Atomics, Grid Aero, Otto Aerospace, Shield AI and Swarm Aero, and they will advance their candidate designs toward prototyping.",
+      "Three of the companies confirmed their selection in their own announcements. Swarm Aero said on December 5 that it received an award agreement for Gamera, which it describes as a Group 5 strike and sensing aircraft with a wingspan of about 72 feet and an unrefueled range of 9,000 nautical miles. Grid Aero said it is one of seven vendors selected. Otto Aerospace said on December 7 that it is under contract with the Air Force and DIU to mature its Otto Invictus design through MMA's concept refinement stage on a pathway to prototype aircraft, and that select vendors received agreements after an initial competitive evaluation.",
+      "Neither the companies nor, according to Breaking Defense, the Air Force disclosed contract values. Officials want an aircraft that can carry a 2,800-pound payload over thousands of miles, and Lt. Gen. Chris Niemi, the Air Force's deputy chief of staff for force modernization, has said the air vehicle without mission equipment should cost roughly $10 million, with the service likely to field at least 180, Breaking Defense reported.",
+      "\"We must prototype, experiment against operational problems, learn quickly and scale what works,\" Niemi said in the release. DIU provided $150 million in fiscal 2026 and One Big Beautiful Bill Act funds for rapid prototyping, and the Air Force will assess prototyping results before deciding on further funding, according to a DIU statement given to Breaking Defense. The reported milestones are a conceptual design review in early 2027 and prototype flight tests in late 2028; the original goal of 20 mission-ready aircraft by fiscal 2031 is being pushed earlier, but no new date has been set.",
+      "Breaking Defense described the group as largely made up of nontraditional vendors, alongside General Atomics, the maker of the Reaper, and noted that some of the seven may not receive prototyping funds in the next phase.",
+      "As of December 13, 2026, no contract values or next-phase awards for MMA had been announced in the sources reviewed."
+    ],
+    "sources": [
+      {
+        "label": "U.S. Air Force: USAF, DIU award vendors for Massed Modular Aircraft initial design (Dec. 5, 2026; af.mil blocked automated access, details via Breaking Defense)",
+        "url": "https://www.af.mil/News/Article-Display/Article/4669523/usaf-diu-award-vendors-for-massed-modular-aircraft-initial-design/"
+      },
+      {
+        "label": "Otto Aerospace (PR Newswire): Otto Aerospace under contract with U.S. Air Force on Massed Modular Aircraft (Dec. 7, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/otto-aerospace-under-contract-with-us-air-force-on-massed-modular-aircraft-302959351.html"
+      },
+      {
+        "label": "Swarm Aero release via Airframer: Swarm Aero selected to advance in Massed Modular Aircraft programme (Dec. 5, 2026)",
+        "url": "https://www.airframer.com/news/release/swarm-aero-selected-to-advance-in-massed-modular-aircraft-programme"
+      },
+      {
+        "label": "Grid Aero release via Airframer: Grid Aero wins spot in USAF/DIU Massed Modular Aircraft programme (Dec. 7, 2026)",
+        "url": "https://www.airframer.com/news/release/grid-aero-wins-spot-in-u-s-air-force-diu-massed-modular-aircraft-mma-programme"
+      },
+      {
+        "label": "Breaking Defense: Air Force, DIU pick seven contenders to replace Reaper in MMA program (Dec. 5, updated Dec. 7, 2026)",
+        "url": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "The seven MMA initial-design vendors (Air Force release of Dec. 5, 2026, as reported by Breaking Defense; company releases where issued)",
+          "headers": [
+            "Company",
+            "MMA design named",
+            "Own announcement"
+          ],
+          "rows": [
+            [
+              "Anduril",
+              "Not disclosed",
+              "None found"
+            ],
+            [
+              "Chaos Industries",
+              "Not disclosed",
+              "None found"
+            ],
+            [
+              "General Atomics",
+              "Not disclosed",
+              "None found"
+            ],
+            [
+              "Grid Aero",
+              "Not disclosed",
+              "Release, Dec. 7"
+            ],
+            [
+              "Otto Aerospace",
+              "Otto Invictus",
+              "Release, Dec. 7"
+            ],
+            [
+              "Shield AI",
+              "Not disclosed",
+              "None found"
+            ],
+            [
+              "Swarm Aero",
+              "Gamera",
+              "Release, Dec. 5"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We must prototype, experiment against operational problems, learn quickly and scale what works.",
+          "attribution": "Lt. Gen. Chris Niemi",
+          "role": "Deputy Chief of Staff for Force Modernization, U.S. Air Force"
+        }
+      }
+    ],
+    "imageCredit": "U.S. Air Force photo by Senior Airman Karissa Dick (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_supports_Kunsan_Air_Base_for_exercise_Freedom_Flag_25-1_(9003611).jpg"
+  },
+  {
+    "slug": "europa-clipper-passes-3228-km-above-earth-in-gravity-assist-toward-jupiter",
+    "title": "Europa Clipper Passes 3,228 km Above Earth in Gravity Assist Toward Jupiter",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-04T00:28:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "NASA's Europa Clipper flew 2,006 miles (3,228 km) above Earth at 20:14 UTC on Dec 3, a gravity assist toward an April 2030 Jupiter arrival, and imaged Earth on the way.",
+    "keyTakeaways": [
+      "Europa Clipper made its closest approach to Earth at 3:14 p.m. EST (20:14 UTC) on December 3, 2026, at 2,006 miles (3,228 km), and NASA said the spacecraft is healthy and operating normally.",
+      "The flyby bends and speeds up the trajectory to save propellant; the team also ran all nine science instruments and used Earth's magnetic field for the magnetometer's only post-launch absolute calibration.",
+      "On December 9 NASA released an E-THEMIS infrared image of Earth at about 25 km per pixel and a star-tracker view of crescent Earth; Jupiter orbit insertion remains planned for April 2030."
+    ],
+    "body": [
+      "NASA's Europa Clipper flew past Earth on Thursday, December 3, 2026, making its closest approach at 3:14 p.m. EST (20:14 UTC) at an altitude of 2,006 miles (3,228 kilometers), NASA said in a mission blog post that evening. The spacecraft is healthy, operating normally and on track for the Jupiter system, the agency said.",
+      "The pass was a gravity assist. NASA's preview had predicted a closest approach west of Africa at 3,140 to 3,450 km, inside which the actual 3,228 km falls. Using Earth's gravity changes the spacecraft's trajectory and speed without spending propellant. \"We're coming down into the gravity well of Earth, following its curve, and shooting out again,\" said Robert Pappalardo, the mission's project scientist at NASA's Jet Propulsion Laboratory. NASA did not publish the size of the speed change.",
+      "It was the second planetary flyby of the trip. Europa Clipper launched on a SpaceX Falcon Heavy from Kennedy Space Center on October 14, 2024, and passed about 884 km above Mars on March 1, 2025. Its 2.9 billion km route ends with Jupiter orbit insertion in April 2030, when the moon Ganymede's gravity will help slow it into orbit.",
+      "The team used the flyby as a rehearsal. All nine science instruments were switched on, and the magnetometer used Earth's magnetic field for its only absolute calibration after launch. \"The flyby will enable us to calibrate the instrument absolutely,\" Pappalardo said before the pass. The ultraviolet spectrograph, Europa-UVS, was to observe Earth's geocorona for comparison with the Lunar Reconnaissance Orbiter's LAMP instrument, and the E-THEMIS thermal imager scanned Earth every eight hours on approach.",
+      "On December 9 NASA released the first results. The E-THEMIS image, assembled from dozens of frames at about 25 km per pixel, shows Earth's heat radiation: South America and cloud-free Patagonia at center left, parts of Africa's west coast near the right edge, and cold high clouds silhouetted against warmer ground and ocean. After the flyby, navigators rotated the spacecraft so a star tracker, an engineering sensor normally used for navigation, could look back and capture crescent Earth in a 2-second exposure at about 620 km per pixel. The Hale Telescope at Caltech's Palomar Observatory also spotted the spacecraft about 36 hours after closest approach.",
+      "At Europa, E-THEMIS will search for warmer ice that could mark where water sits near the surface or has erupted onto it. \"The things we practice now will set us up for success at Europa,\" said Erin Leonard, project staff scientist at JPL.",
+      "As of December 13, NASA's December 9 release was the latest mission update and reported no change to the April 2030 arrival. Upcoming planetary missions and launches are on our Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Two views of Earth from Europa Clipper's E-THEMIS infrared imager: left, a grayscale-blue thermal image with South America under swirling clouds; right, the same view color-coded from red (warm) to blue (cold)",
+          "caption": "Earth in thermal infrared from Europa Clipper's E-THEMIS during the December 3, 2026, flyby, about 25 km per pixel. Right panel: longer-wavelength image color-coded by temperature, red warmest.",
+          "source": "NASA/JPL-Caltech/ASU (PIA26821)",
+          "sourceUrl": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/",
+          "src": "/images/news/fig/europa-clipper-passes-3228-km-above-earth-in-gravity-assist-toward-jupiter-1.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Europa Clipper blog: Europa Clipper successfully completes Earth gravity assist (Dec 3, 2026)",
+        "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+      },
+      {
+        "label": "NASA: Europa Clipper snaps Earth images on way to Jupiter's icy moon (Dec 9, 2026)",
+        "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+      },
+      {
+        "label": "NASA Europa Clipper blog: Zooming by Earth on way to Jupiter's icy moon (Nov 25, 2026)",
+        "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/"
+      },
+      {
+        "label": "NASA Photojournal PIA26822: Europa Clipper captures crescent Earth",
+        "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/"
+      },
+      {
+        "label": "JPL: NASA's Europa Clipper uses Mars to go the distance (Feb 25, 2025)",
+        "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-uses-mars-to-go-the-distance/"
+      }
+    ],
+    "image": "/images/europa-clipper-passes-3228-km-above-earth-in-gravity-assist-toward-jupiter.jpg",
+    "imageAlt": "File photo: NASA's Europa Clipper in a clean room at Kennedy Space Center on August 21, 2024, with one of its solar arrays folded and stowed for launch",
+    "imageCredit": "NASA/Frank Michaux",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA26067"
+  },
+  {
+    "slug": "sikorsky-wins-1-8b-navy-award-for-25-coast-guard-mh-60r-cg-helicopters",
+    "title": "Sikorsky Wins $1.8B Navy Award for 25 Coast Guard MH-60R/CG Helicopters",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/sikorsky-wins-1-8b-navy-award-for-25-coast-guard-mh-60r-cg-helicopters.jpg",
+    "imageAlt": "File photo: a U.S. Navy MH-60R Seahawk of Helicopter Maritime Strike Squadron 71 lowers a dipping sonar in the Philippine Sea in March 2016",
+    "imageCredit": "U.S. Navy photo by Mass Communication Specialist 3rd Class Kenneth Rodriguez Santiago (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MH-60R_Seahawk_of_HSM-71_lowers_sonar_in_March_2016.JPG",
+    "excerpt": "The Navy awarded Lockheed Martin's Sikorsky $1.8 billion for 25 MH-60R/CG helicopters for the Coast Guard, a sole-source deal built on the Navy's MH-60R with deliveries through September 2032.",
+    "keyTakeaways": [
+      "Lockheed Martin said on November 30, 2026 that the U.S. Navy awarded Sikorsky $1.8 billion for 25 MH-60R/CG helicopters for the Coast Guard, after a Department of Homeland Security-led acquisition.",
+      "DefenseScoop reports the deal is a firm-fixed-price, sole-source contract run by the Naval Air Systems Command H-60 program office, with a first flight test in 2028 and work through September 2032.",
+      "The design pairs the Navy MH-60R airframe, rotors, drivetrain and gearbox with MH-60T and HH-60W avionics; Lockheed expects about 93 percent commonality across Army, Navy and Coast Guard H-60 fleets."
+    ],
+    "body": [
+      "The U.S. Navy has awarded Sikorsky, a Lockheed Martin company, $1.8 billion to build 25 MH-60R/CG helicopters for the U.S. Coast Guard. Lockheed Martin announced the award on November 30, 2026, from Stratford, Connecticut, saying the Navy placed the contract on the Coast Guard's behalf after an acquisition effort led by the Department of Homeland Security.",
+      "DefenseScoop reports that the contract is firm-fixed-price and sole-source, managed by the H-60 program office at Naval Air Systems Command, and runs through September 2032, with the first flight test slated for 2028. Lynn Fletcher, the program office's procuring contracting officer, said the sole-source route gives the government \"a mature, highly capable platform.\" The outlet reports the purchase is funded from the Coast Guard's $24.6 billion share of fiscal 2025 reconciliation money.",
+      "The aircraft is a hybrid of existing H-60 models. Lockheed's release says it uses the Navy MH-60R's airframe, rotor blades, drivetrain and gearbox, avionics from the Coast Guard's MH-60T and the Air Force's HH-60W, and cockpit technology developed for the Army's MV-75 Cheyenne II. Lockheed expects about 93 percent parts and systems commonality across Army, Navy and Coast Guard H-60 fleets, and cites a range of about 600 miles, dual electric hoists and a pilot workload cut of more than 25 percent.",
+      "The helicopters will be built in Alabama, Connecticut and New York. DefenseScoop reports that about half the work is at Sikorsky's Stratford headquarters, with the rest split between Troy, Alabama, and Owego, New York. Coast Guard Commandant Adm. Kevin Lunday told the outlet that using an active Navy and Sikorsky production line delivers the capability \"ahead of traditional acquisition schedules.\"",
+      "By AerospaceQuant's calculation, the award works out to about $72 million per helicopter, a figure that also covers design, integration and testing rather than airframes alone. Lockheed Martin's audited revenue and margins are on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "Lockheed Martin: Department of Homeland Security Secures MH-60R/CG Helicopters for Integrated Maritime Security (Nov. 30, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-11-30-Department-of-Homeland-Security-Secures-MH-60R-CG-Helicopters-for-Integrated-Maritime-Security"
+      },
+      {
+        "label": "DefenseScoop: Sikorsky scores $1.8B Navy contract for advanced MH-60 helicopters tailored for Coast Guard (Dec. 1, 2026)",
+        "url": "https://defensescoop.com/2026/12/01/sikorsky-contract-advanced-mh-60-helicopters-coast-guard/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "MH-60R/CG award, Nov. 30, 2026 (Lockheed Martin release; contract type, office and schedule per DefenseScoop)",
+          "headers": [
+            "Contractor",
+            "Award",
+            "Value",
+            "Work through",
+            "Contracting office"
+          ],
+          "rows": [
+            [
+              "Sikorsky, a Lockheed Martin company (Stratford, Conn.)",
+              "25 MH-60R/CG helicopters for the Coast Guard; firm-fixed-price, sole-source",
+              "$1.8 billion",
+              "September 2032",
+              "Naval Air Systems Command, H-60 program office"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The MH-60R/CG will help Coast Guard crews reach people in distress farther from shore",
+          "attribution": "Stephanie C. Hill",
+          "role": "President, Rotary and Mission Systems, Lockheed Martin"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ga-yfq-42a-vengeance-fires-first-live-missile-from-internal-bay",
+    "title": "YFQ-42A Vengeance Fires Live Missile From Internal Bay in First CCA Shot",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-11-30T12:00:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/ga-yfq-42a-vengeance-fires-first-live-missile-from-internal-bay.jpg",
+    "imageAlt": "File photo: a U.S. Air Force YFQ-42A Collaborative Combat Aircraft of the CCA Experimental Operations Unit descends to land at Creech Air Force Base, Nevada, on July 22, 2026",
+    "excerpt": "General Atomics said a YFQ-42A Vengeance released a live air-to-air munition from its internal bay over the China Lake range; the Air Force release, as reported, named it an AIM-120.",
+    "keyTakeaways": [
+      "General Atomics Aeronautical Systems (GA-ASI) said on November 30, 2026 that it and the U.S. Air Force completed a live weapons shot from a YFQ-42 Vengeance Collaborative Combat Aircraft in November, flown from Naval Air Weapons Station China Lake's range in California.",
+      "The Air Force said the drone fired an AIM-120 AMRAAM at a digital target over the Mojave Desert; GA-ASI says Vengeance is the first CCA to release a munition from an internal weapons bay.",
+      "It is the second live shot in the CCA program after Anduril's YFQ-44A Fury fired an AIM-120 in July, and follows the Air Force's June 2026 decision to put both designs into production."
+    ],
+    "body": [
+      "General Atomics Aeronautical Systems (GA-ASI) said on November 30, 2026 that it and the U.S. Air Force completed a weapons shot using the YFQ-42 Vengeance Collaborative Combat Aircraft (CCA) in November. The live-fire test was based out of the range at Naval Air Weapons Station China Lake in California, and the munition was released from the aircraft's internal weapons bay. GA-ASI says that makes Vengeance the first CCA to fire a munition from an internal bay.",
+      "The Air Force's own release, as reported by Breaking Defense, identifies the weapon as an AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM) and says it was fired at a digital target over the Mojave Desert. GA-ASI's release describes it only as an air-to-air munition.",
+      "\"This complex weapons shot was a key development milestone for Vengeance and the broader CCA program,\" GA-ASI President David R. Alexander said in the company release. He said carrying munitions internally gives the customer \"major advantages in stealth, aerodynamics, and structural protection of the aircraft.\"",
+      "It is the second live shot in the CCA program. Anduril's YFQ-44A Fury fired an AIM-120 in July, according to Breaking Defense. Air Force Chief of Staff Gen. Ken Wilsbach said in the service's release that \"each successful live fire builds momentum across the Collaborative Combat Aircraft program.\"",
+      "The test comes after a difficult spring for the program: a Vengeance crashed in the California desert earlier in 2026, prompting a month-long grounding, Breaking Defense reported. In June the Air Force cleared both Fury and Vengeance for production, and GA-ASI says it is building aircraft on company funds while government funding plans mature. Anduril, Shield AI and Collins Aerospace are separately competing to supply the drones' autonomy software."
+    ],
+    "sources": [
+      {
+        "label": "GA-ASI: GA-ASI and USAF complete weapons shot using YFQ-42 CCA (Nov. 30, 2026)",
+        "url": "https://www.ga.com/ga-asi-and-usaf-complete-weapons-shot-using-yfq-42-cca"
+      },
+      {
+        "label": "U.S. Air Force: Air Force's YFQ-42 Vengeance executes live-fire test (release; af.mil blocked automated access, details via Breaking Defense)",
+        "url": "https://www.af.mil/News/Article-Display/Article/4661434/air-forces-yfq-42-vengeance-executes-live-fire-test/"
+      },
+      {
+        "label": "Breaking Defense: General Atomics drone wingman conducts first live shot (Dec. 1, 2026)",
+        "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "This complex weapons shot was a key development milestone for Vengeance and the broader CCA program.",
+          "attribution": "David R. Alexander",
+          "role": "President, General Atomics Aeronautical Systems"
+        }
+      }
+    ],
+    "imageCredit": "U.S. Air Force photo by Staff Sgt. Jake Jacobsen (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:A_USAF_YFQ-42A_Dark_Merlin_descends_before_landing_at_Creech_AFB_260722-F-HX125-1082.jpg"
+  },
+  {
+    "slug": "430m-kepler-series-d-includes-141m-from-canadian-public-investors",
+    "title": "$430M Kepler Series D Includes $141M From Canadian Public Investors",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-11-30T11:09:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/430m-kepler-series-d-includes-141m-from-canadian-public-investors.jpg",
+    "imageAlt": "File photo: KIPP, Kepler Communications' first demonstration satellite, with its solar panels unfolded on a lab bench in 2018",
+    "imageCredit": "Victoriaenlanet (CC BY-SA 4.0, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:KIPP_-_Kepler%27s_1st_demo_satellite.jpg",
+    "excerpt": "Georgian led Kepler's US$430M Series D; CIB, EDC and BDC put in US$141M. Kepler has launched 33 satellites, runs an optical relay tranche from January and plans its next tranche in 2028.",
+    "keyTakeaways": [
+      "Kepler Communications announced a US$430 million (C$615 million) Series D on November 30, 2026, led by Georgian, bringing its total raised to over US$650 million; it did not disclose a valuation.",
+      "Three Canadian public institutions closed US$141 million of the round: the Canada Infrastructure Bank (US$91 million), Export Development Canada (US$30 million) and the Business Development Bank of Canada (US$20 million).",
+      "Kepler has launched 33 satellites, its first optical data relay tranche deployed in January 2026 is operational, and its next tranche is planned for 2028 on several Falcon 9 launches and a dedicated Rocket Lab launch."
+    ],
+    "body": [
+      "Kepler Communications, the Toronto-based operator of an optical data relay constellation, announced on November 30, 2026 a US$430 million (C$615 million) Series D financing led by growth equity firm Georgian. The company named Canada Infrastructure Bank (CIB), Maverix Private Equity, Costanoa Ventures, Export Development Canada (EDC), Business Development Bank of Canada (BDC), Vestcor, IA Ventures, RRE Ventures, the Colleges of Applied Arts and Technology Pension Plan (CAAT) and Deep Nishar among new and existing investors. Kepler says it has now raised over US$650 million in total. Its release does not state a valuation.",
+      "The three public institutions issued their own release the same morning saying US$141 million of their investments had reached financial close as part of the round. The CIB put in US$91 million, EDC US$30 million and BDC US$20 million, with BDC's support dating back to Kepler's 2016 seed round. The institutions said the money is meant to enable the fabrication and deployment of low Earth orbit satellites, including Kepler's next generation of spacecraft and expanded manufacturing capacity in Toronto.",
+      "Kepler says it has launched 33 satellites to date, and the first tranche of its optical constellation, deployed in January 2026, is now operational. The current constellation uses Space Development Agency-standard optical terminals and routes data between satellites over laser links in an IP-based mesh, while the next-generation terminals are being developed to also support emerging European Space Agency standards at data rates of up to 100 Gbps. Kepler designs, builds, tests and operates its satellites in-house. Its next tranche of spacecraft is planned for 2028 across multiple launches, including several on Falcon 9 and a dedicated launch with Rocket Lab.",
+      "According to the release, the money will go to sensors, on-orbit compute and software, commercial and government sales, and general working capital as Kepler converts its contracted backlog and pipeline, along with hiring across engineering, manufacturing, software, mission operations and commercial teams. The company reported 10 times year-over-year revenue growth in the release's subheading, and CEO and co-founder Mina Mitry cited 10 times year-over-year customer growth. Over the past year Kepler has announced contracts with the European Space Agency and the Canadian Space Agency and commercial customers including NorthStar, OroraTech and Vyoma.",
+      "Mitry told Payload the company has more than 20 customers, about 30% of them defense ministries and about 30% civil space agencies including ESA, NASA and the Canadian Space Agency, with the rest commercial, and that Kepler plans to launch \"a few hundred more satellites by 2030.\" Margaret Wu, the lead investor at Georgian, said in the release that Kepler's laser-linked optical network is \"removing one of the biggest bottlenecks in space.\"",
+      "As of December 13, 2026, Kepler had made no further announcement changing the size or terms of the round. For the orbit geometry behind relay constellations like Kepler's, see AerospaceQuant's guide to LEO, MEO, GEO and SSO orbital regimes."
+    ],
+    "sources": [
+      {
+        "label": "Kepler: Kepler Raises $430M USD Series D Led by Georgian to Scale Real-Time Space Infrastructure (Nov. 30, 2026)",
+        "url": "https://kepler.space/kepler-raises-430m-usd-series-d-led-by-georgian-to-scale-real-time-space-infrastructure/"
+      },
+      {
+        "label": "Canada Infrastructure Bank via Cision: Kepler secures USD $141 million investments from CIB, EDC and BDC (Nov. 30, 2026)",
+        "url": "https://www.newswire.ca/news-releases/kepler-secures-usd-141-million-investments-from-cib-edc-and-bdc-to-advance-canadian-built-space-infrastructure-866903150.html"
+      },
+      {
+        "label": "Payload: Kepler raises $430M Series D as sovereign demand grows",
+        "url": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Canadian public investment in Kepler's Series D (CIB, EDC and BDC release, Nov. 30, 2026)",
+          "headers": [
+            "Investor",
+            "Amount (US$)"
+          ],
+          "rows": [
+            [
+              "Canada Infrastructure Bank",
+              "$91 million"
+            ],
+            [
+              "Export Development Canada",
+              "$30 million"
+            ],
+            [
+              "Business Development Bank of Canada",
+              "$20 million"
+            ],
+            [
+              "Total public share",
+              "$141 million of the $430 million round"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This raise supports our planned infrastructure expansion, including the next generation of Kepler spacecraft across multiple confirmed dedicated launches. We are building a neutral, open-standards company from Canada while supporting customers and partners worldwide.",
+          "attribution": "Mina Mitry",
+          "role": "CEO and Co-Founder, Kepler"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "cygnus-xl-named-for-jim-lovell-berths-at-iss-with-11000-lb-on-ng-25",
+    "title": "Cygnus XL Named for Jim Lovell Berths at ISS With 11,000 lb on NG-25",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-11-29T15:47:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/cygnus-xl-named-for-jim-lovell-berths-at-iss-with-11000-lb-on-ng-25.jpg",
+    "imageAlt": "Northrop Grumman's Cygnus XL cargo spacecraft, solar arrays deployed, held by the Canadarm2 robotic arm above Earth on December 1, 2026",
+    "excerpt": "Falcon 9 launched the Cygnus XL S.S. James \"Jim\" A. Lovell on November 29; Canadarm2 captured it December 1 and it was installed on Unity with about 11,000 pounds of cargo.",
+    "keyTakeaways": [
+      "A SpaceX Falcon 9 launched NASA's Northrop Grumman CRS-25 mission, the Cygnus XL S.S. James \"Jim\" A. Lovell, from SLC-40 at 15:47 UTC (10:47 a.m. EST) on November 29, 2026.",
+      "Astronaut Jessica Watkins captured Cygnus with Canadarm2 at 2:54 a.m. EST (07:54 UTC) on December 1, and controllers installed it on Unity's Earth-facing port at 5:37 a.m. EST (10:37 UTC).",
+      "The third Cygnus XL carries about 11,000 pounds of science and supplies and is scheduled to stay at the station until May 2027."
+    ],
+    "body": [
+      "A SpaceX Falcon 9 launched Northrop Grumman's Cygnus XL cargo spacecraft, named the S.S. James \"Jim\" A. Lovell, from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, at 10:47 a.m. EST (15:47 UTC) on November 29, 2026. The flight is NASA's Northrop Grumman Commercial Resupply Services-25 mission, and NASA said the spacecraft reached a preliminary orbit about 10 minutes after launch carrying about 11,000 pounds of science investigations, lab hardware and crew supplies.",
+      "On December 1, NASA astronaut Jessica Watkins captured Cygnus with the station's Canadarm2 robotic arm at 2:54 a.m. EST (07:54 UTC), assisted by NASA astronaut Luke Delaney. Flight controllers at Johnson Space Center then installed the spacecraft on the Earth-facing port of the Unity module at 5:37 a.m. EST (10:37 UTC), and the crew began leak checks before opening the hatches.",
+      "This is the third flight of Cygnus XL, the larger, more cargo-capable version of Northrop Grumman's solar-powered spacecraft, according to NASA. The name honors the late astronaut Jim Lovell, who flew Gemini VII, Gemini XII, Apollo 8 and Apollo 13. Northrop Grumman says Cygnus has delivered more than 169,000 pounds to the station since 2013.",
+      "NASA lists six headline investigations on board: Cardinal Muscle 2.0, which tests whether existing FDA-approved drugs can limit muscle loss using engineered muscle tissue; DNA Nano B, which makes DNA-inspired particles to carry medicine into cartilage and solid tumors; ARES, a compact radiation sensor for future Artemis crew areas; ENCAPSULATE-1, which grows copies of patients' tumor samples to study how cancer spreads; OHALO III, a plant growth facility for long-duration missions; and JOINS, a Bishop Airlock demonstration of robotic laser beam and friction stir welding on aluminum and stainless steel.",
+      "Station hardware on the manifest includes crew quarter blankets and covers, hatch seal covers, a modified pretreat hose for the Universal Waste Management System toilet, Alpha Magnetic Spectrometer spacewalk tools and Anomaly Gas Analyzer batteries.",
+      "As of December 13, 2026, Cygnus remains berthed at Unity. NASA says it is scheduled to stay until May 2027, then depart with several thousand pounds of disposal items and burn up during re-entry.",
+      "The NG-25 launch is logged on AerospaceQuant's launch tracker, which lists a liftoff time of 15:47:23 UTC from Launch Library 2 data, alongside the Falcon 9 vehicle page."
+    ],
+    "sources": [
+      {
+        "label": "NASA Space Station blog: Cygnus XL Cargo Craft Launches Atop Falcon 9 Rocket to Resupply Crew (Nov. 29, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-launches-atop-falcon-9-rocket-to-resupply-crew/"
+      },
+      {
+        "label": "NASA Space Station blog: Cygnus XL Cargo Craft Captured With Robotic Arm (Dec. 1, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/"
+      },
+      {
+        "label": "NASA Space Station blog: Cygnus XL Installed on Station for Cargo Operations (Dec. 1, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/"
+      },
+      {
+        "label": "NASA: Northrop Grumman CRS-25 mission overview (science and hardware manifest)",
+        "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/"
+      },
+      {
+        "label": "Northrop Grumman: NASA Commercial Resupply Mission NG-25",
+        "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "figure": {
+          "src": "/images/news/fig/cygnus-xl-named-for-jim-lovell-berths-at-iss-with-11000-lb-on-ng-25-1.jpg",
+          "alt": "The Cygnus XL cargo spacecraft approaches the International Space Station",
+          "caption": "Northrop Grumman's Cygnus XL approaches the International Space Station on December 1, 2026, before its capture with Canadarm2.",
+          "source": "NASA",
+          "sourceUrl": "https://images.nasa.gov/details/iss075e0281124"
+        }
+      }
+    ],
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss075e0281277"
+  },
+  {
+    "slug": "1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline",
+    "title": "1 Million SpaceX Starmind Satellites Approved by FCC, With 2040 Deadline",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-11-25T16:09:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline.jpg",
+    "imageAlt": "A SpaceX Starlink v1.5 satellite bus, shown without its solar array, on display at the California Science Center",
+    "imageCredit": "Blervis (CC0, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Starlink_v1.5_satellite_California_Science_Center.jpg",
+    "excerpt": "FCC order DA 26-1273 lets SpaceX fly up to 1,000,000 Starmind data center satellites at 500 to 1,002 km, with 10% due by 2035 and all by 2040, but defers its plan for disposal above 600 km.",
+    "keyTakeaways": [
+      "The FCC Space Bureau granted SpaceX's Starmind orbital data center application in part on November 25, 2026 (DA 26-1273), for up to 1,000,000 satellites in six nominal shells between 550 and 1,002 km, and denied petitions to deny from Amazon's Kuiper Systems, Viasat and the American Astronomical Society.",
+      "The license covers only backup and emergency Ka-band TT&C (18.8-19.3 GHz down, 28.6-29.1 GHz up) on an unprotected, non-interference basis; SpaceX must deploy one satellite by November 25, 2033, 10% by 2035, 50% by 2038 and the rest by November 25, 2040, or the grant becomes null and void.",
+      "The Bureau found SpaceX's debris plan compliant only for satellites below 600 km and deferred its request to dispose of higher satellites into disposal or heliocentric orbits instead of re-entry; SpaceX must file a modification with a final debris plan before deploying any Starmind satellite above 600 km."
+    ],
+    "body": [
+      "The Federal Communications Commission's Space Bureau on November 25, 2026 authorized SpaceX to deploy and operate Starmind, a constellation of up to 1,000,000 non-geostationary satellites designed to work as orbital data centers. The Memorandum Opinion and Order and Authorization, DA 26-1273, was adopted and released the same day and signed by Space Bureau Chief Courtney Reinhard under delegated authority. It grants the application of Space Exploration Holdings, LLC in part and defers it in part, with conditions, and denies the petitions to deny filed by Kuiper Systems LLC (Amazon Leo), Viasat and the American Astronomical Society. FCC Chairman Brendan Carr announced the approval on X, calling the satellites orbital compute modules that would create \"data centers in space,\" SpacePolicyOnline.com reported.",
+      "The grant places the satellites in orbital shells each spanning 50 km at altitudes from 500 to 1,002 km, in 30-degree and sun-synchronous inclinations, with six nominal operating shells that SpaceX listed in a May 29, 2026 letter. That ceiling is lower than SpaceX's January 30 application, which the Bureau's February 4 public notice (DA 26-113) described as covering altitudes from 500 to 2,000 km. The radio license itself is narrow: Starmind will rely on optical links to SpaceX's Starlink satellites, and the order authorizes Ka-band frequencies, 18.8-19.3 GHz space-to-Earth and 28.6-29.1 GHz Earth-to-space, only for backup and emergency telemetry, tracking and command on an unprotected, non-interference basis. The Bureau waived the U.S. Table of Frequency Allocations on its own motion for that use, requires SpaceX to coordinate with federal systems in both bands, and says SpaceX must immediately cease any operation that draws a documented report of harmful interference.",
+      "SpaceX first asked to be exempted from deployment milestones altogether, then withdrew that request on October 19 in favor of the new milestone schedule the Commission adopted in its July 2026 Space Modernization order. The authorization becomes null and void unless SpaceX deploys and operates one satellite by November 25, 2033, 10% of the authorized maximum by November 25, 2035, 50% by November 25, 2038 and the remainder by November 25, 2040. At the full 1,000,000 count, those steps are 100,000 and 500,000 satellites, by AerospaceQuant's calculation. The Bureau also waived the surety bond requirement and the NGSO processing-round rules, so SpaceX gets no priority in the Ka-band and must protect and coordinate with existing and future users. The 15-year license term starts when SpaceX certifies that its first Starmind satellite is in orbit.",
+      "On orbital debris, the Bureau found SpaceX's mitigation plan complies with FCC rules only for satellites operating below 600 km. It deferred SpaceX's request for flexibility to dispose of satellites above 600 km into \"Earth disposal orbits or heliocentric orbits\" rather than re-entering within five years of mission end, saying SpaceX had not provided enough information, and it requires a modification application with a final debris plan before any Starmind satellite is deployed above 600 km. SpaceX must file semiannual reports, due January 1 and July 1, on conjunction events and resulting maneuvers, satellites removed from service or re-entered, the number and orbits of satellites deployed, and how many used the Ka-band. SpaceX committed that each satellite fully demises on re-entry and that it will steer re-entries over the ocean. On congestion, the order says FCC rules set no limit on the number of satellites with similar orbits and the Bureau \"declines to invent a de facto rule\" in a licensing case.",
+      "The order sets aside most of the wider objections. Citing its October 2026 NEPA order, the Bureau required no environmental review and called concerns about the atmospheric effects of satellites burning up on re-entry \"speculative and not supported in the record.\" It found optical astronomy concerns addressed by SpaceX's commitment to coordinate with the National Science Foundation, and said the AAS argument that Starmind's waste heat could raise the infrared sky background falls outside its review of radio operations. Of comments doubting the technical or economic case for orbital data centers, it wrote that they \"seek to substitute the government's judgment regarding the viability of business endeavors for that of the applicant and private enterprise. We decline to do so.\" The AAS said it was \"disheartened and dismayed\" by the decision, SpacePolicyOnline.com reported.",
+      "Via Satellite reported that SpaceX President Gwynne Shotwell told investors in October the company plans to begin launching Starmind satellites in 2027, and that other orbital data center filings, including Starcloud's 88,000-satellite system and Blue Origin's 51,600-satellite Project Sunrise, remain pending. As of December 13, 2026, DA 26-1273 is the grant of record; under its terms SpaceX had 30 days from release, to December 25, to decline the conditioned grant, after which silence counts as acceptance. Orbit data for the stations and constellations already in low Earth orbit are on AerospaceQuant's Satellites tracker."
+    ],
+    "sources": [
+      {
+        "label": "FCC Space Bureau: SpaceX Orbital Data Center System (Starmind), Memorandum Opinion and Order and Authorization, DA 26-1273 (Nov. 25, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf"
+      },
+      {
+        "label": "FCC Space Bureau: Public Notice accepting SpaceX's orbital data center application for filing, DA 26-113 (Feb. 4, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-113A1.pdf"
+      },
+      {
+        "label": "SpacePolicyOnline.com: FCC approves Elon Musk's one million orbital data centers",
+        "url": "https://spacepolicyonline.com/news/fcc-approves-elon-musks-one-million-orbital-data-centers/"
+      },
+      {
+        "label": "Via Satellite: FCC approves SpaceX's 1-million satellite orbital data center constellation",
+        "url": "https://satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/BrendanCarrFCC/status/2125623026918002860",
+          "caption": "FCC Chairman Brendan Carr's post announcing the Starmind approval, November 25, 2026."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Starmind nominal operational shells authorized in DA 26-1273 (FCC Space Bureau, Nov. 25, 2026)",
+          "headers": [
+            "Altitude band",
+            "Inclination"
+          ],
+          "rows": [
+            [
+              "550-568 km",
+              "26-32 deg"
+            ],
+            [
+              "565-585 km",
+              "97.7 deg (sun-synchronous)"
+            ],
+            [
+              "686-718 km",
+              "30 deg"
+            ],
+            [
+              "707-744 km",
+              "97.2 deg (sun-synchronous)"
+            ],
+            [
+              "946-978 km",
+              "30 deg"
+            ],
+            [
+              "967-1,002 km",
+              "99.4 deg (sun-synchronous)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Starmind deployment milestones (DA 26-1273, condition 10)",
+          "items": [
+            {
+              "date": "Nov 25, 2033",
+              "title": "First satellite",
+              "detail": "Deploy, place in assigned orbit and operate one authorized satellite."
+            },
+            {
+              "date": "Nov 25, 2035",
+              "title": "10% of authorized maximum",
+              "detail": "100,000 satellites at the full 1,000,000 count (AerospaceQuant calculation)."
+            },
+            {
+              "date": "Nov 25, 2038",
+              "title": "50% of authorized maximum",
+              "detail": "500,000 satellites at the full count (AerospaceQuant calculation)."
+            },
+            {
+              "date": "Nov 25, 2040",
+              "title": "Remainder of the constellation",
+              "detail": "Miss a milestone and the authorization becomes null and void."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor",
+    "title": "Shenzhou-24 Flies Pakistan's First Astronaut, Tiangong's First Foreign Visitor",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-11-25T00:18:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor.jpg",
+    "imageAlt": "A Long March 2F rocket lifts off beside its launch tower at Jiuquan, silhouetted against an orange dawn sky, carrying Shenzhou-24 on November 25, 2026",
+    "imageCredit": "China News Service (CC BY 4.0, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success,_Two_Astronaut_Crews_Meet_in_Space.png",
+    "excerpt": "Long March 2F Y24 launched Shenzhou-24 on Nov 25 with Pakistani payload specialist Muhammad Zeeshan Ali, who spent 5 days on Tiangong and landed on Shenzhou-23.",
+    "keyTakeaways": [
+      "A Long March 2F (Y24) launched Shenzhou-24 from Jiuquan at 00:18 UTC on November 25, 2026, and the ship docked at Tianhe's forward port at 03:56 UTC after a 3.5-hour fast rendezvous.",
+      "Pakistan Air Force pilot Muhammad Zeeshan Ali flew as a payload specialist and became the first foreign astronaut aboard China's space station, running four joint China-Pakistan experiments.",
+      "Ali returned with Shenzhou-23 crew Zhang Zhiyuan and Li Jiaying, landing at Dongfeng at 21:21 UTC on November 29 after 5 days in orbit; Tang Hongbo, Wu Yi and Zhu Yangzhu stay aboard."
+    ],
+    "body": [
+      "China launched Shenzhou-24 at 08:18 Beijing time on November 25, 2026 (00:18 UTC) on a Long March 2F rocket, serial Y24, from the Jiuquan Satellite Launch Center, the China Manned Space Agency (CMSA) said. The spacecraft separated from the rocket about 10 minutes after liftoff. CMSA counted it as the eighth crewed flight of the station's application and development phase, the 41st launch of the human spaceflight program and the 680th flight of a Long March rocket.",
+      "The crew is commander Tang Hongbo, who flew on Shenzhou-12 and Shenzhou-17 and becomes the first astronaut to visit Tiangong three times; Wu Yi, from China's third astronaut group, on his first flight; and Muhammad Zeeshan Ali of Pakistan, flying as a payload specialist on a short-duration stay. CMSA spokesperson Zhang Jingbo told the pre-launch briefing on November 24 that Ali would be the first foreign astronaut to visit Tiangong. Al Jazeera described him as a 40-year-old Pakistan Air Force pilot.",
+      "Shenzhou-24 docked autonomously at the forward port of the Tianhe core module at 11:56 Beijing time (03:56 UTC) after a fast rendezvous of about 3.5 hours. The Shenzhou-23 crew opened the hatch at 14:35 Beijing time (06:35 UTC), putting six people aboard the station. Ali's assignment, per the briefing, was to install experiment samples and run four joint China-Pakistan projects in biotechnology and materials, including a cyanobacteria photosynthesis experiment, within a mission plan of about 90 experiments and technology tests.",
+      "The flight is also diplomatic. CMSA published congratulatory messages exchanged on November 25 by President Xi Jinping and Pakistani President Asif Ali Zardari, with Xi calling the two countries all-weather strategic partners. On November 28, Prime Minister Shehbaz Sharif and Field Marshal Syed Asim Munir spoke with Ali from the headquarters of Pakistan's space agency, SUPARCO, CMSA reported. The same day the two crews completed their in-orbit handover.",
+      "Ali came home on Shenzhou-23, not the ship he launched on. Shenzhou-23 undocked at 23:42 Beijing time on November 29 (15:42 UTC), and its capsule landed at the Dongfeng site at 05:21 Beijing time on November 30, which was 21:21 UTC on November 29. CMSA said Ali spent 5 days in orbit, while Shenzhou-23 commander Zhang Zhiyuan and Li Jiaying, the first astronaut from Hong Kong, spent 189 days, and that all three were in good condition.",
+      "Tang, Wu and Shenzhou-23 veteran Zhu Yangzhu now form the station crew, with Zhu assigned a one-year stay to study long-term health and life support. At the same briefing, Zhang said the Long March 10A rocket and Mengzhou crew ship will hold a combined rehearsal at the Wenchang launch site, to be followed by a Long March 10 technical verification flight, and that the Lanyue lander's first flight is progressing on schedule. He gave no dates.",
+      "As of December 13, CMSA's news listing showed no crew change since the Shenzhou-23 landing. Our Launch Tracker lists the Shenzhou-24 flight, and the Orbit Tracker carries current NORAD elements for Tiangong."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Shenzhou-24 and Shenzhou-23 timeline (UTC, from CMSA releases)",
+          "items": [
+            {
+              "date": "Nov 25",
+              "time": "00:18",
+              "title": "Shenzhou-24 launch",
+              "detail": "Long March 2F Y24, Jiuquan Satellite Launch Center"
+            },
+            {
+              "date": "Nov 25",
+              "time": "03:56",
+              "title": "Docking",
+              "detail": "Tianhe core module forward port, about 3.5 hours after launch"
+            },
+            {
+              "date": "Nov 25",
+              "time": "06:35",
+              "title": "Crew enters Tiangong",
+              "detail": "Six astronauts aboard, including the first foreign astronaut"
+            },
+            {
+              "date": "Nov 28",
+              "title": "Call with Pakistan's leaders and crew handover",
+              "detail": "PM Shehbaz Sharif and Field Marshal Asim Munir speak with Ali from SUPARCO headquarters"
+            },
+            {
+              "date": "Nov 29",
+              "time": "15:42",
+              "title": "Shenzhou-23 undocks",
+              "detail": "Zhang Zhiyuan, Li Jiaying and Muhammad Zeeshan Ali aboard"
+            },
+            {
+              "date": "Nov 29",
+              "time": "21:21",
+              "title": "Shenzhou-23 lands at Dongfeng",
+              "detail": "05:21 Beijing time on Nov 30; Ali after 5 days, Zhang and Li after 189 days"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CMSA: Shenzhou-24 launch a complete success (Nov 25, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57891.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-24 mission press conference (Nov 24, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-24 docks with the station (Nov 25, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57897.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-24 crew enters Tiangong (Nov 25, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57903.html"
+      },
+      {
+        "label": "CMSA: Xi Jinping and President Zardari exchange messages (Nov 25, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261125_57899.html"
+      },
+      {
+        "label": "CMSA: Pakistan's prime minister and army chief call the Pakistani astronaut (Nov 28, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57906.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-23 undocks from the station (Nov 29, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-23 return capsule lands (Nov 30, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html"
+      },
+      {
+        "label": "Al Jazeera: Pakistan's first astronaut returns to Earth after historic space mission",
+        "url": "https://www.aljazeera.com/news/2026/11/30/pakistans-first-astronaut-returns-to-earth-after-historic-space-mission"
+      }
+    ]
+  },
+  {
+    "slug": "650-satellite-airbus-u-s-space-unit-to-be-acquired-by-cerberus-capital",
+    "title": "650-Satellite Airbus U.S. Space Unit to Be Acquired by Cerberus Capital",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-11-24T14:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/650-satellite-airbus-u-s-space-unit-to-be-acquired-by-cerberus-capital.jpg",
+    "imageAlt": "File photo: the OneWeb Satellites building in Florida, the satellite factory now run by Airbus U.S. Space & Defense, in July 2019",
+    "imageCredit": "Anthony Quintano (CC BY 2.0, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:One_Web_Satellites_Florida_Headquarters_(52635628380).jpg",
+    "excerpt": "Cerberus funds agreed to buy the Merritt Island, Florida satellite business of Airbus U.S. Space & Defense, which has built over 650 satellites. No price was disclosed; closing is due by year-end.",
+    "keyTakeaways": [
+      "Cerberus Capital Management said on November 24, 2026 that funds it manages signed an agreement to acquire the U.S. Space Systems business of Airbus U.S. Space & Defense, with closing expected by the end of 2026 subject to customary conditions; no price was disclosed.",
+      "The Merritt Island, Florida business has an approximately 200,000-square-foot plant next to Kennedy Space Center and has produced and launched over 650 satellites; it began as the OneWeb Satellites joint venture and builds the Arrow satellite bus.",
+      "Cerberus plans to invest in engineering, products and U.S. supply chain to create an independent, U.S.-owned satellite maker, while Airbus U.S. says it is refocusing on aviation, drones, military helicopters and fixed-wing aircraft."
+    ],
+    "body": [
+      "Cerberus Capital Management said on November 24, 2026 that certain of its funds and accounts have signed an agreement to acquire the U.S. Space Systems business of Airbus U.S. Space & Defense, the satellite manufacturing unit headquartered in Merritt Island, Florida. The transaction is expected to close by the end of 2026, subject to customary closing conditions. Neither Cerberus nor Airbus disclosed a price, and Airbus does not report the U.S. arm's annual revenue, Breaking Defense reported.",
+      "According to Cerberus, the business has an approximately 200,000-square-foot production facility adjacent to Kennedy Space Center and has produced and launched over 650 satellites. It started in 2016 as OneWeb Satellites, a joint venture between Airbus Defence and Space and OneWeb, opened the Florida factory in 2019 and built the first-generation OneWeb constellation, Via Satellite reported. Eutelsat, which acquired OneWeb in 2023, sold its 50% stake in the venture to Airbus U.S. Space & Defense in early 2024. The Florida plant is not building the second-generation OneWeb satellites; Airbus is building 669 of those in Toulouse, France.",
+      "The unit builds the Arrow satellite bus in two sizes, the roughly 100 kg Arrow150 used for OneWeb and the larger Arrow450, according to Via Satellite. It supplied 42 satellite platforms as a subcontractor on Northrop Grumman's Space Development Agency Tranche 1 Transport Layer award, and Loft Orbital has ordered more than 30 buses from it.",
+      "Cerberus said it intends to invest in the business's engineering organization, product portfolio and U.S. supply chain \"to build a leading independent, U.S.-owned satellite platform,\" citing customer demand for proliferated space architectures and U.S. spacecraft production capacity. The deal sits in Cerberus Supply Chain, a platform that has made more than two dozen investments since its first dedicated fund in 2022. Its senior managing director is retired Gen. John W. \"Jay\" Raymond, the first Chief of Space Operations of the U.S. Space Force. Danil Subkhankulov, a managing director of the platform, said the business is positioned \"as a trusted, independent merchant supplier of spacecraft.\"",
+      "On the seller's side, an Airbus U.S. spokesperson told Breaking Defense the company \"is doubling down on its core aviation business and expanding its autonomous aircraft capabilities.\" In a statement to Via Satellite, Airbus said it remains committed to its investments in unmanned aerial systems, military helicopters and fixed-wing aircraft. The sale covers only the space systems business, not all of Airbus U.S. Space & Defense.",
+      "As of December 13, 2026, AerospaceQuant found no announcement that the transaction had closed; Cerberus's release still sets the expected closing for the end of 2026. Audited revenue, margins and backlog for the listed defense primes that compete for the same national security satellite work are on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "Cerberus Capital Management: Cerberus to Acquire the U.S. Space Systems Business of Airbus (Nov. 24, 2026)",
+        "url": "https://www.cerberus.com/media/cerberus-to-acquire-the-u-s-space-systems-business-of-airbus/"
+      },
+      {
+        "label": "PR Newswire: Cerberus to Acquire the U.S. Space Systems Business of Airbus (Nov. 24, 2026, 09:00 ET)",
+        "url": "https://www.prnewswire.com/news-releases/cerberus-to-acquire-the-us-space-systems-business-of-airbus-302949473.html"
+      },
+      {
+        "label": "Breaking Defense: Investment firm Cerberus to buy space business of US Airbus arm",
+        "url": "https://breakingdefense.com/2026/11/investment-firm-cerberus-to-buy-space-business-of-us-airbus-arm/"
+      },
+      {
+        "label": "Via Satellite: Cerberus Capital Management acquires satellite manufacturing business from Airbus U.S. Space & Defense",
+        "url": "https://satellitetoday.com/finance/2026/11/24/cerberus-capital-management-acquires-satellite-manufacturing-business-from-airbus-u-s-space-defense"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Deal terms as disclosed (Cerberus release, Nov. 24, 2026)",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Buyer",
+              "Certain funds and accounts managed by Cerberus Capital Management"
+            ],
+            [
+              "Asset",
+              "U.S. Space Systems business of Airbus U.S. Space & Defense"
+            ],
+            [
+              "Site",
+              "Merritt Island, Fla.; about 200,000 sq ft, adjacent to Kennedy Space Center"
+            ],
+            [
+              "Track record",
+              "Over 650 satellites produced and launched"
+            ],
+            [
+              "Price",
+              "Not disclosed"
+            ],
+            [
+              "Expected close",
+              "By end of 2026, subject to customary conditions"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Space is a contested warfighting domain, vital to our national security and that of our allies. Delivering reliable, resilient space capabilities is an imperative. With dedicated U.S. ownership and continued investment, we believe the Business can innovate and scale to meet growing mission requirements, strengthen our nation's space industrial base, and secure our interests in, through, and from space.",
+          "attribution": "Gen. (Ret.) John W. \"Jay\" Raymond",
+          "role": "Senior Managing Director, Cerberus Supply Chain"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "air-force-orders-15-more-boeing-kc-46a-tankers-in-2-82b-lot-13-award",
+    "title": "Air Force Orders 15 More Boeing KC-46A Tankers, Lifting Total to 203",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-11-24T12:00:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/air-force-orders-15-more-boeing-kc-46a-tankers-in-2-82b-lot-13-award.jpg",
+    "imageAlt": "File photo: a U.S. Air Force KC-46A Pegasus from McConnell Air Force Base on the taxiway at Osan Air Base, Republic of Korea, in August 2019",
+    "imageCredit": "U.S. Air Force photo by 1st Lt. Daniel de La Fe (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:A_KC-46A_Pegasus_from_McConnell_Air_Force_Base.jpg",
+    "excerpt": "Boeing said Nov. 24 the Air Force ordered 15 more KC-46A tankers, taking orders to 203. The Pentagon listing, as reported, valued the Lot 13 award at $2.82 billion.",
+    "keyTakeaways": [
+      "Boeing said on November 24, 2026 that the U.S. Air Force awarded it a contract for 15 more KC-46A Pegasus tankers; the Pentagon's listing, as reported, valued the Lot 13 modification at $2,819,046,560.",
+      "Work is in Seattle through June 30, 2030, under the Air Force Life Cycle Management Center at Wright-Patterson Air Force Base, with fiscal 2027 aircraft procurement funds obligated at award, according to the reported listing.",
+      "Boeing puts the KC-46A total at 203 aircraft on contract or in service worldwide, with 116 delivered to the Air Force, up from 183 and 98 when Lot 12 was awarded in November 2025."
+    ],
+    "body": [
+      "The U.S. Air Force has ordered 15 more KC-46A Pegasus tankers from Boeing. Boeing announced the award on November 24, 2026, from Everett, Washington, and the Pentagon's contract listing for that day, as reported by ExecutiveBiz and Army Recognition, values the order at $2,819,046,560. It is a modification to the original 2011 tanker contract and covers the 13th production lot.",
+      "According to the reported listing, the modification covers the 15 aircraft plus G081 maintenance management support, subscriptions and licenses. Work will be performed in Seattle and is expected to be complete by June 30, 2030. The full amount was obligated at award from fiscal 2027 aircraft procurement funds, and the Air Force Life Cycle Management Center at Wright-Patterson Air Force Base, Ohio, is the contracting activity. Outlets including The Defense Post and Army Recognition say the lot completes the Air Force's original 188-aircraft production plan.",
+      "Boeing's release puts the program at 203 KC-46As on contract or in service worldwide. The Air Force has received 116, the Japan Air Self-Defense Force six and the Israeli Air Force two, and the U.S. fleet has passed 180,000 flight hours since the first delivery in 2019. \"We're grateful for the trust the U.S. Air Force continues to place in our team,\" said Jake Kwasnik, Boeing's KC-46 program vice president.",
+      "Lot 13 is the third straight 15-aircraft order. Boeing announced Lot 12 on November 25, 2025, at $2.47 billion, when it counted 183 KC-46As on contract or in service and 98 delivered to the Air Force; ExecutiveBiz reports Lot 11 in November 2024 at $2.38 billion. By AerospaceQuant's calculation, Lot 13 is about 14 percent above Lot 12 in dollar terms, and Air Force deliveries rose by 18 aircraft between the two announcements. The lot values include support items, so they are not a clean per-aircraft price.",
+      "Boeing's 2026 Form 10-K is not yet filed; its most recent audited revenue, cash flow and margins sit on AerospaceQuant's Defense Primes Scoreboard alongside the other listed primes."
+    ],
+    "sources": [
+      {
+        "label": "Boeing: Boeing to Build 15 Additional U.S. Air Force KC-46A Tankers (Nov. 24, 2026)",
+        "url": "https://boeing.mediaroom.com/news-releases-statements?item=131737"
+      },
+      {
+        "label": "Boeing: Boeing Awarded Contract for 15 Additional U.S. Air Force KC-46A Tankers (Lot 12, Nov. 25, 2025)",
+        "url": "https://boeing.mediaroom.com/news-releases-statements?item=131617"
+      },
+      {
+        "label": "ExecutiveBiz: Boeing books $2.8B Air Force Lot 13 KC-46A tanker modification (Nov. 25, 2026)",
+        "url": "https://executivebiz.com/articles/boeing-air-force-lot-13-kc-46a-tankers"
+      },
+      {
+        "label": "Army Recognition: Air Force orders 15 KC-46A tankers for $2.82 billion (contract terms, Nov. 26, 2026)",
+        "url": "https://www.armyrecognition.com/news/aerospace-news/2026/us-air-force-orders-15-boeing-kc-46a-pegasus-tankers-for-2-82-billion-to-replace-ageing-kc-135s"
+      },
+      {
+        "label": "The Defense Post: Boeing gets $2.82B US deal for 15 KC-46 tankers (Nov. 30, 2026)",
+        "url": "https://thedefensepost.com/2026/11/30/boeing-us-kc46-tanker-deal/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "KC-46A Lot 13 award, Nov. 24, 2026 (Pentagon listing as reported by ExecutiveBiz and Army Recognition; quantity confirmed by Boeing)",
+          "headers": [
+            "Contractor",
+            "Award",
+            "Value",
+            "Work through",
+            "Contracting office"
+          ],
+          "rows": [
+            [
+              "Boeing (Seattle)",
+              "Modification to 2011 KC-46A contract: Lot 13, 15 aircraft plus support items",
+              "$2,819,046,560",
+              "June 30, 2030",
+              "AFLCMC, Wright-Patterson AFB, Ohio"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Recent 15-aircraft KC-46A lots (Boeing releases; Lot 11 value per ExecutiveBiz)",
+          "headers": [
+            "Lot",
+            "Announced",
+            "Value",
+            "KC-46As on contract or in service",
+            "Delivered to USAF"
+          ],
+          "rows": [
+            [
+              "Lot 11",
+              "Nov 2024",
+              "$2.38 billion",
+              "n/a",
+              "n/a"
+            ],
+            [
+              "Lot 12",
+              "Nov 25, 2025",
+              "$2.47 billion",
+              "183",
+              "98"
+            ],
+            [
+              "Lot 13",
+              "Nov 24, 2026",
+              "$2.82 billion",
+              "203",
+              "116"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "vulcan-loses-40-amazon-leo-satellites-as-ula-traces-low-thrust-to-fuel-supply",
+    "title": "Vulcan Loses 40 Amazon Leo Satellites as ULA Traces Low Thrust to Fuel Supply",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-11-15T18:30:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/vulcan-loses-40-amazon-leo-satellites-as-ula-traces-low-thrust-to-fuel-supply.jpg",
+    "imageAlt": "File photo: a United Launch Alliance Vulcan rocket lifts off from Space Launch Complex-41 at Cape Canaveral on its second certification flight, October 4, 2024",
+    "imageCredit": "U.S. Space Force photo by Airman 1st Class Collin Wesson (public domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vulcan_Cert_2_Launch_(8699035).jpg",
+    "excerpt": "ULA's first Vulcan VC6L failed to reach orbit on November 15 with 40 Amazon Leo satellites. ULA says early data point to inadequate fuel supply to the BE-4 engines; no root cause yet.",
+    "keyTakeaways": [
+      "A Vulcan VC6L carrying 40 Amazon Leo satellites (LV-01) lifted off from SLC-41 at 17:40:30 UTC on November 15 and suffered an anomaly about 10 minutes into flight, failing to reach orbit.",
+      "ULA said on November 18 that preliminary indications are that low booster thrust came from inadequate fuel supply from the vehicle to the BE-4 engines, not from engine performance; the solid boosters and Centaur V appear to have performed nominally.",
+      "The FAA is overseeing the ULA-led investigation; as of December 13 ULA has published no root cause or return-to-flight date, and Breaking Defense reports the Space Force had already moved six NSSL missions from Vulcan to SpaceX."
+    ],
+    "body": [
+      "United Launch Alliance's Vulcan rocket failed to deliver 40 Amazon Leo broadband satellites to orbit on Sunday, November 15. The Vulcan VC6L lifted off from Space Launch Complex-41 at Cape Canaveral Space Force Station at 12:40 p.m. EST (17:40:30 UTC per Launch Library 2) on the LV-01 mission. At 1:30 p.m. EST, ULA said the vehicle \"suffered an anomaly 10 minutes into the flight and failed to deliver the Amazon mission to orbit.\" SpacePolicyOnline.com reported that it was the first launch failure in ULA's 20-year history and Vulcan's fifth flight.",
+      "The flight debuted new hardware. ULA's mission page describes a Vulcan with six GEM 63XL solid rocket boosters and a LEO-optimized Centaur V upper stage powered by two RL10C-1-1A engines, above a core booster with two Blue Origin BE-4 engines. Amazon said LV-01 was the first mission to fly the shorter Centaur V and the first in the six-booster configuration, and that its 40 satellites were the largest Leo payload yet. It was the first of 38 Vulcan launches Amazon has on contract with ULA, after eight Amazon deployment missions on Atlas V.",
+      "In a November 17 update, ULA said that while telemetry and the mission were lost about 10 minutes into flight, early indications are that \"just after liftoff the launch vehicle experienced low booster performance,\" so stage separation came when the vehicle was low in altitude and below the minimum velocity to reach orbit. The Centaur V and its RL10 engines started and ran as planned but could not recover the shortfall. ULA said all indications are that the solid rocket boosters performed nominally, following nozzle improvements made for this launch. The FAA will oversee the ULA-led investigation and approve its final report and any corrective actions.",
+      "On November 18, after an initial integrated review of flight data, ULA said that while work remains to determine cause, \"preliminary indications are that the low booster thrust was the result of inadequate fuel supply from the vehicle to the BE-4 engines, not from the performance of the engines.\" ULA chief executive Mark Peller had described \"a significant shortfall in booster, or first-stage performance\" to Breaking Defense.",
+      "Amazon said: \"There is risk with any launch, and that's especially true for inaugural missions like LV-01. ULA has been a trusted partner for Amazon, and we believe they'll learn from this mission and deliver on their long-term plans for Vulcan.\" Before the flight, Amazon had said its Cape Canaveral infrastructure would let LV-02 launch within weeks of LV-01; that schedule no longer holds while the investigation continues. Amazon has kept launching on other rockets: its mission page lists 36 satellites on Ariane 64 (LE-04) on November 24 and 24 more on Falcon 9 (LF-04) targeted for December 19.",
+      "The failure also matters for military launch. Breaking Defense reported that the Space Force had stopped flying National Security Space Launch missions on Vulcan in late February over repeated solid rocket booster problems, that the commercial LV-01 flight was meant to be a step toward Vulcan's return to that work, and that by October 1 the service had moved six NSSL missions from Vulcan to SpaceX. Apart from Vulcan, only SpaceX's Falcon 9 and Falcon Heavy are cleared for the most demanding Phase 3 Lane 2 payloads, the outlet reported.",
+      "As of December 13, ULA's Vulcan Leo 1 updates page has not been updated since November 18, and the company has announced neither a root cause nor a return-to-flight date. Vulcan's specifications are on AerospaceQuant's Vulcan Centaur vehicle page, and upcoming Cape Canaveral launches are on our Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "ULA: Vulcan Leo 1 updates (Nov. 15, 17 and 18, 2026)",
+        "url": "https://blog.ulalaunch.com/blog/vulcan-leo-1-updates"
+      },
+      {
+        "label": "ULA: Vulcan Leo 1 mission page",
+        "url": "https://www.ulalaunch.com/missions/next-launch/vulcan-leo-1"
+      },
+      {
+        "label": "Amazon: Amazon Leo mission updates, including LV-01 statement",
+        "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+      },
+      {
+        "label": "Amazon: Amazon Leo to launch 40 satellites on its first Vulcan mission (Nov. 9, 2026)",
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-vulcan-satellites-launch"
+      },
+      {
+        "label": "Launch Library 2: Vulcan VC6L | Amazon Leo (LV-01) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/ef9850ad-1096-425b-9d27-f7bbd186e61a/"
+      },
+      {
+        "label": "SpacePolicyOnline.com: ULA Investigating Low Booster Performance in Vulcan Launch Failure (Nov. 17, 2026)",
+        "url": "https://spacepolicyonline.com/news/ula-investigating-low-booster-performance-in-vulcan-launch-failure/"
+      },
+      {
+        "label": "Breaking Defense: Vulcan failure deepens concerns over US military launch capacity (Nov. 16, 2026)",
+        "url": "https://breakingdefense.com/2026/11/vulcan-failure-deepens-concerns-over-us-military-launch-capacity/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Vulcan LV-01: failure and investigation timeline",
+          "items": [
+            {
+              "date": "Nov 15",
+              "title": "Liftoff and anomaly",
+              "detail": "Vulcan VC6L lifts off from SLC-41 at 17:40:30 UTC; ULA confirms at 1:30 p.m. EST the mission failed to reach orbit."
+            },
+            {
+              "date": "Nov 17",
+              "title": "Low booster performance",
+              "detail": "ULA: low booster performance just after liftoff; solid boosters and Centaur V nominal; FAA to oversee the ULA-led investigation."
+            },
+            {
+              "date": "Nov 18",
+              "title": "Fuel supply to BE-4 engines",
+              "detail": "ULA: preliminary indications point to inadequate fuel supply from the vehicle to the BE-4 engines, not engine performance."
+            },
+            {
+              "date": "Nov 24",
+              "title": "Amazon flies on Ariane 6",
+              "detail": "Amazon Leo LE-04 launches 36 satellites on Ariane 64 from Kourou."
+            },
+            {
+              "date": "Dec 13",
+              "title": "No root cause yet",
+              "detail": "ULA has published no root cause or return-to-flight date."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "starship-flight-15-spacex-catches-ship-42-at-the-tower-for-the-first-time",
+    "title": "Starship Flight 15: SpaceX Catches Ship 42 at the Tower for the First Time",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-11-14T22:53:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/starship-flight-15-spacex-catches-ship-42-at-the-tower-for-the-first-time.jpg",
+    "imageAlt": "File photo: a Super Heavy booster descends beside the Starbase launch tower's catch arms on Starship's fifth flight test, October 13, 2024",
+    "imageCredit": "Steve Jurvetson via Wikimedia Commons (CC BY 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Return_on_Final_Approach_(54063904149).jpg",
+    "excerpt": "Starship returned to Starbase 22.5 hours after its November 13 launch and the tower's arms caught the ship for the first time. The Super Heavy booster cut its boostback short and diverted offshore.",
+    "keyTakeaways": [
+      "Starship Flight 15 lifted off from Pad 2 at Starbase at 22:47:36 UTC on November 13, deployed 26 Starlink V3 satellites, and was caught by the launch tower's arms on November 14, the first catch of the upper stage.",
+      "The Super Heavy booster relit 32 of 33 Raptor engines for boostback, but the burn ended early due to low fuel mass; its guidance system aborted the catch and diverted it to an offshore landing burn over the Gulf.",
+      "As of December 13, SpaceX still lists the booster's root cause as under investigation, and Booster 23 and Ship 43 have finished static fires for Flight 16."
+    ],
+    "body": [
+      "SpaceX caught a returning Starship upper stage at its launch tower for the first time at the end of Flight 15. The vehicle lifted off from Pad 2 at Starbase, Texas, on Friday, November 13, at 22:47:36 UTC according to Launch Library 2, and came back to the same site 22.5 hours later. In its mission summary, SpaceX said three Raptor engines ignited for a landing flip and slow descent \"into Mechazilla's waiting arms, which closed to catch Starship for the very first time.\" SpaceQ, which identified the vehicle as Ship 42, put the catch at about 3:20 p.m. Central time (21:20 UTC) on November 14, in line with the T+22:32:34 catch in SpaceX's published flight timeline by AerospaceQuant's calculation.",
+      "The ship's flight went to plan. After hot-staging, Starship completed its ascent burn, coasted, and relit a single Raptor engine for an orbital insertion burn. Once in orbit it deployed 26 Starlink V3 satellites, and SpaceX said it made contact with every one of them and that they were already raising their orbits. The ship then coasted for more than 20 hours while flight controllers monitored its systems, relit a single sea-level Raptor for a deorbit burn, and flew a final maneuver out over the Gulf before approaching Starbase.",
+      "The booster did not come home. SpaceX said Super Heavy relit 32 of its 33 planned Raptor engines for the boostback burn, which ended early due to low fuel mass, with the root cause under investigation. The booster's guidance, navigation and control system triggered an automated abort during the coast phase and diverted the stage to an offshore landing location, where it performed a landing burn and hovered over the Gulf. When the landing burn shut down, the booster's flight termination system was triggered. SpaceX's pre-flight timeline had planned a booster catch at T+6:35.",
+      "SpaceX staff described the abort afterward. SpaceQ reported that SpaceX's Kate Tice said \"early indications are that the booster ended its boostback [burn] early due to a low fuel mass alarm,\" and that Dan Huot said the guidance system aborted the catch because the booster \"was not in the place that it was supposed to be to proceed with a catch.\" SpaceX summed up the flight on X on November 14, writing that Starship \"returned to Starbase, Texas, and changed everything.\"",
+      "As of December 13, SpaceX's Flight 15 mission page still lists the cause of the early boostback shutdown as under investigation. The company said on December 12 that Super Heavy Booster 23 had completed a full-duration static fire for Flight 16, following earlier static fires of Ship 43, and it has not announced a launch date for that flight.",
+      "Follow Starship Flight 16 on AerospaceQuant's Global Launch Manifest, and compare Starship with other heavy-lift rockets on our Starship vehicle page."
+    ],
+    "sources": [
+      {
+        "label": "SpaceX: Starship Flight 15 mission summary and flight timeline",
+        "url": "https://www.spacex.com/launches/starship-flight-15"
+      },
+      {
+        "label": "SpaceX on X: Starship returned to Starbase, Texas (Nov. 14, 2026)",
+        "url": "https://x.com/SpaceX/status/2121738348804857963"
+      },
+      {
+        "label": "SpaceX on X: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 (Dec. 12, 2026)",
+        "url": "https://x.com/SpaceX/status/2131794819584491979"
+      },
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-2 (Starship Flight 15) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/0f867f0c-5422-4d44-93b8-d7faaae7019b/"
+      },
+      {
+        "label": "SpaceQ: Starship Flight 15 ship catch, booster lost (Nov. 16, 2026)",
+        "url": "https://spaceq.ca/starship-flight-15-ship-catch-booster-lost/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpaceX/status/2121738348804857963",
+          "caption": "SpaceX's November 14 post marking Starship's return to Starbase and first tower catch of the ship."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "rocket-lab-flies-100th-electron-deploying-iqps-yamatsumi-ii-radar-satellite",
+    "title": "Rocket Lab Flies 100th Electron, Deploying iQPS YAMATSUMI-II Radar Satellite",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-11-14T12:00:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/rocket-lab-flies-100th-electron-deploying-iqps-yamatsumi-ii-radar-satellite.jpg",
+    "imageAlt": "File photo: long-exposure streak of a Rocket Lab Electron launching NASA's CAPSTONE mission, seen from Nuhaka, New Zealand, June 28, 2022",
+    "imageCredit": "Yourong F. Wang via Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CAPSTONE-LAUNCH.jpg",
+    "excerpt": "Rocket Lab's 100th Electron, 'The Mountain God Rises,' lifted off from New Zealand on November 14 and placed iQPS's YAMATSUMI-II radar satellite in a 575 km orbit, nine years after Electron first flew.",
+    "keyTakeaways": [
+      "Rocket Lab announced mission success for its 100th Electron launch, 'The Mountain God Rises,' which lifted off from Launch Complex 1 in New Zealand at 6:30 p.m. local time on November 14 (05:30 UTC per Launch Library 2).",
+      "The rocket deployed iQPS's YAMATSUMI-II synthetic aperture radar satellite to a 575 km low Earth orbit; it was Rocket Lab's 11th Electron launch for iQPS, which has booked seven more through 2030.",
+      "Rocket Lab says Electron, first launched in 2017, reached 100 launches faster than any other commercially developed rocket; its next Electron flight, for BlackSky, is NET December 14 at 12:00 UTC."
+    ],
+    "body": [
+      "Rocket Lab flew its 100th Electron rocket on November 14, 2026. The mission, named \"The Mountain God Rises,\" lifted off from Rocket Lab Launch Complex 1 in New Zealand at 6:30 p.m. local time, which Launch Library 2 records as 05:30 UTC from Pad A. It deployed the YAMATSUMI-II synthetic aperture radar (SAR) Earth-imaging satellite to a 575 km low Earth orbit for the Institute for Q-shu Pioneers of Space (iQPS), according to the company's release, distributed through GlobeNewswire.",
+      "Rocket Lab said the flight set a record for reaching 100 launches faster than any other commercially developed rocket, a claim the company made in the release without listing the comparison rockets. Electron first launched in 2017, so the milestone came in under a decade. The company said the rocket has deployed hundreds of satellites for commercial constellation operators, national security agencies and scientific institutions from pads in New Zealand and Virginia.",
+      "The mission was Rocket Lab's 11th Electron launch for iQPS, with 100% mission success since 2023, and iQPS has booked seven more dedicated Electron launches through 2030 to complete its radar satellite constellation, the company said. SatNews reported the launch as the 100th Electron flight and the 11th dedicated mission for iQPS.",
+      "\"Few rockets reach 100 launches in their total operational lifetime,\" founder and chief executive Sir Peter Beck said in the release. \"The next 100 Electrons are already booked so we're only accelerating from here.\"",
+      "As of December 13, Electron has flown again: Launch Library 2 records Synspective's StriX Launch 14 mission, \"Night Owls Never Sleep,\" as a success on November 27 at 00:15 UTC, and lists the next Electron, BlackSky Gen-3 6 from New Zealand, as Go for no earlier than December 14 at 12:00 UTC.",
+      "Electron's specifications are on AerospaceQuant's Electron vehicle page, and the BlackSky flight is on our Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Rocket Lab via GlobeNewswire: Rocket Lab Hits 100 Electron Launches, Fastest Commercial Rocket to Reach the Milestone (Nov. 14, 2026)",
+        "url": "https://www.globenewswire.com/news-release/2026/11/14/3403041/0/en/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone.html"
+      },
+      {
+        "label": "Rocket Lab release, wire copy on Finviz (Nov. 14, 2026)",
+        "url": "https://finviz.com/news/422837/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket-to-reach-the-milestone"
+      },
+      {
+        "label": "Rocket Lab on YouTube: LAUNCH 100 - The Mountain God Rises",
+        "url": "https://www.youtube.com/watch?v=kyR8kZ2XlhQ"
+      },
+      {
+        "label": "Launch Library 2: Electron | The Mountain God Rises launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/db3500ac-965b-4ad8-b417-cb8d8d005586/"
+      },
+      {
+        "label": "Launch Library 2: Electron | Night Owls Never Sleep (StriX Launch 14) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/2093e4fc-ac8c-4296-a1b5-deececee6a72/"
+      },
+      {
+        "label": "SatNews: Rocket Lab completes 100th Electron launch with 11th mission for iQPS (Nov. 16, 2026)",
+        "url": "https://satnews.com/2026/11/16/rocket-lab-completes-100th-electron-launch-with-11th-mission-for-iqps/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=kyR8kZ2XlhQ",
+          "caption": "Rocket Lab's launch webcast for Electron's 100th flight, 'The Mountain God Rises.'"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "intuitive-machines-q3-revenue-hits-269m-as-backlog-reaches-1-87b",
+    "title": "Intuitive Machines Q3 Revenue Hits $269M as Backlog Reaches $1.87 Billion",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-11-12T12:32:47Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/intuitive-machines-q3-revenue-hits-269m-as-backlog-reaches-1-87b.jpg",
+    "imageAlt": "File photo: lunar lander models on display at NASA Goddard on May 31, 2019, with Intuitive Machines' Nova-C at center between Astrobotic's and Orbit Beyond's landers",
+    "imageCredit": "NASA/Goddard/Rebecca Roth via Wikimedia Commons (CC BY 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NASA_Selects_First_Commercial_Moon_Landing_Services_for_Artemis_Program_(47974872533).jpg",
+    "excerpt": "Intuitive Machines' Q3 revenue rose to $269.3M from $52.4M after its Lanteris purchase, backlog hit $1.87B, and it narrowed 2026 revenue guidance to $920M-$950M.",
+    "keyTakeaways": [
+      "Intuitive Machines' third-quarter revenue rose to $269.3 million from $52.4 million, including $215.1 million of product revenue, a line it did not have before buying spacecraft maker Lanteris in January 2026.",
+      "Backlog reached $1.87 billion on September 30, up from $213.1 million at the end of 2025, on $1.77 billion of new awards plus $644.5 million acquired with Lanteris and Goonhilly.",
+      "The company narrowed its 2026 revenue outlook to $920 million-$950 million from $900 million-$1 billion; a separate November 30 filing named an interim head for its Production Flight Systems business."
+    ],
+    "body": [
+      "Intuitive Machines (Nasdaq: LUNR) reported third-quarter 2026 results in a Form 8-K that the SEC accepted at 7:32 a.m. Eastern on November 12, before its 8:30 a.m. conference call. Revenue for the quarter ended September 30 rose to $269.3 million from $52.4 million a year earlier. Product revenue, which was zero in the third quarter of 2025, contributed $215.1 million, while service revenue rose to $54.1 million from $51.0 million. The total beat a consensus estimate of $247.56 million, 24/7 Wall St. reported.",
+      "The jump reflects the January 13, 2026 acquisition of Lanteris Space Holdings, previously known as Maxar Space Systems, which the 10-Q describes as a spacecraft manufacturer bought from Advent International for aggregate consideration of $853.3 million. Gross margin, revenue minus the cost of revenues before depreciation, was $69.3 million, or 26%, which the company said included net favorable one-time program adjustments. Higher costs kept the company in the red: general and administrative expense rose to $82.9 million from $16.3 million and depreciation and amortization to $13.2 million from $0.8 million, leaving an operating loss of $34.2 million against $15.4 million a year earlier.",
+      "The net loss narrowed to $3.4 million from $10.0 million, helped by a $30.0 million gain from the change in fair value of warrant liabilities and a $3.6 million gain on contingent consideration. Adjusted EBITDA, a non-GAAP measure, was $8.3 million against a loss of $13.2 million. Operating cash flow was $66.2 million and capital spending $32.7 million, but free cash flow for the first nine months was negative $112.3 million, and cash and cash equivalents fell to $463.8 million from $582.6 million at the end of 2025.",
+      "Backlog reached $1.867 billion on September 30, compared with $213.1 million on December 31, 2025. The increase includes $612.8 million of backlog acquired with Lanteris, $31.7 million from the August acquisition of Goonhilly Earth Station and $1.77 billion of new awards, led by a three-satellite commercial program, the Space Development Agency's Tranche 3 Tracking Layer, the Accelerated Missile Defense Tranche 3 constellation, NASA Jet Propulsion Laboratory's EAGLE-VSWIR mission and two IM 300 series platforms for a national security space application. The company also said it was named a vendor on NASA's CLPS 2 lunar delivery IDIQ, which the 10-Q says has a combined $10 billion ceiling across all awardees and an optional $5 billion extension.",
+      "Intuitive Machines now expects full-year 2026 revenue of $920 million to $950 million, narrowed from the $900 million to $1 billion range in its August 13 release, and positive full-year adjusted EBITDA. Chief executive Steve Altemus said the IM-3 lunar mission and the first Altus-1 lunar satellite remain on track for a planned launch in the March/April timeframe. The 10-Q says IM-3 has been a loss contract since 2021, with $91.3 million of estimated revenue and a period of performance running through March 2027. It also reports a material weakness in internal control over financial reporting as of September 30, tied to the review of purchase accounting for acquisitions.",
+      "On November 30 the company filed a further 8-K under Item 8.01, Other Events. It disclosed that Christopher Johnson, President of Production Flight Systems, told the company on November 23 that he would resign effective December 11, 2026, and that Corey Leal, chief financial officer of Lanteris Space LLC (Production Flight Systems), would serve as interim president of that business in addition to his current role until a permanent president is appointed. As of December 13, the company's EDGAR filings show no later 8-K naming a permanent successor.",
+      "Follow upcoming lunar and national security launches, including IM-3 once it is scheduled, on AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Intuitive Machines Form 8-K, Exhibit 99.1: Third Quarter 2026 Financial Results (Nov. 12, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm"
+      },
+      {
+        "label": "Intuitive Machines Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073512/lunr-20260930.htm"
+      },
+      {
+        "label": "Intuitive Machines Form 8-K, Item 8.01: Production Flight Systems leadership change (Nov. 30, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526482127/d43477d8k.htm"
+      },
+      {
+        "label": "Intuitive Machines Form 8-K, Exhibit 99.1: Second Quarter 2026 results and prior outlook (Aug. 13, 2026, SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm"
+      },
+      {
+        "label": "24/7 Wall St.: Intuitive Machines LUNR Q3 2026: Backlog Hits $1.87 Billion After Lanteris Deal",
+        "url": "https://247wallst.com/cards/intuitive-machines-q3-2026-earnings-lunr-01m77w5xy18kfr25tebzx9sp6b"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Intuitive Machines third-quarter results, 2025 vs 2026 ($ millions; Form 8-K Exhibit 99.1, Nov. 12, 2026)",
+          "headers": [
+            "Measure",
+            "Q3 2025",
+            "Q3 2026"
+          ],
+          "rows": [
+            [
+              "Total revenue",
+              "52.4",
+              "269.3"
+            ],
+            [
+              "Product revenue",
+              "0.0",
+              "215.1"
+            ],
+            [
+              "Operating loss",
+              "(15.4)",
+              "(34.2)"
+            ],
+            [
+              "Net loss",
+              "(10.0)",
+              "(3.4)"
+            ],
+            [
+              "Adjusted EBITDA (non-GAAP)",
+              "(13.2)",
+              "8.3"
+            ],
+            [
+              "Operating cash flow",
+              "(7.2)",
+              "66.2"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "Intuitive Machines backlog, Dec. 31, 2025 vs Sept. 30, 2026",
+          "categories": [
+            "Dec. 31, 2025",
+            "Sept. 30, 2026"
+          ],
+          "series": [
+            {
+              "name": "Backlog ($ millions)",
+              "data": [
+                213.1,
+                1866.8
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Contracted backlog as reported in Intuitive Machines' Form 8-K Exhibit 99.1 of November 12, 2026 (SEC EDGAR); includes $612.8 million acquired with Lanteris and $31.7 million with Goonhilly."
+        }
       }
     ]
   }

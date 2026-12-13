@@ -43,7 +43,7 @@ FEEDS = {
     'Space.com': 'https://www.space.com/feeds/all',
 }
 # Listed space names we cover often, beyond the primes file (CIKs resolved from SEC's ticker map)
-EXTRA_TICKERS = ['RKLB', 'LUNR', 'ASTS', 'PL', 'RDW', 'FLY', 'IRDM', 'VSAT', 'KTOS', 'AVAV', 'BKSY', 'SATS']
+EXTRA_TICKERS = ['RKLB', 'LUNR', 'ASTS', 'PL', 'RDW', 'IRDM', 'VSAT', 'KTOS', 'AVAV', 'BKSY', 'SATS']
 
 
 def get(url: str, timeout: int = 30) -> bytes:
