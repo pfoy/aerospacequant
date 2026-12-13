@@ -26,7 +26,7 @@ const articleSchema = {
   headline: article.title,
   description: article.excerpt,
   datePublished: article.publishedAt,
-  dateModified: article.publishedAt,
+  dateModified: article.updatedAt ?? article.publishedAt,
   image: [`${SITE_URL}${article.image}`],
   author: { '@type': 'Organization', name: article.author },
   publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
@@ -48,6 +48,7 @@ const articleSchema = {
       <span>By {article.author}</span>
       <span>&middot;</span>
       <time datetime={article.publishedAt}>{formatShortDate(article.publishedAt)}</time>
+      {article.updatedAt && (<><span>&middot;</span><span>Updated <time datetime={article.updatedAt}>{formatShortDate(article.updatedAt)}</time></span></>)}
       <span>&middot;</span>
       <span>{article.readTime}</span>
     </div>

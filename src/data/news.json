@@ -761,16 +761,17 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch.jpg",
     "imageAlt": "File photo: A Rocket Lab HASTE rocket lifts off at night from Launch Complex 2 at NASA's Wallops Flight Facility in Virginia on February 27, 2026",
-    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket, as Wallops prepares for the HASTE Blizzard mission, NET December 14.",
+    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket, as Wallops prepares for the HASTE Blizzard mission, now NET December 15.",
     "keyTakeaways": [
       "On December 10, 2026, Rocket Lab and Lockheed Martin announced that HASTE will fly a Lockheed Martin exo-atmospheric missile defense demonstration from Wallops Island, Virginia, in February 2027.",
       "Lockheed Martin says the internally funded midcourse kill vehicle was developed in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization.",
-      "Launch Library 2 lists two Rocket Lab flights on December 14: Electron with BlackSky Gen-3 6 no earlier than 12:00 UTC and HASTE Blizzard no earlier than 17:30 UTC."
+      "Launch Library 2 now lists HASTE Blizzard no earlier than 17:30 UTC on December 15, a day later than before, after Electron with BlackSky Gen-3 6 no earlier than 12:00 UTC on December 14."
     ],
     "body": [
+      "Update (Dec 13): Launch Library 2 moved HASTE Blizzard back one day. As of 19:21 UTC on December 13 it lists the Wallops launch no earlier than 17:30 UTC on December 15, with a window closing at 23:15 UTC and status Go for Launch. Electron with BlackSky Gen-3 6 from New Zealand is unchanged at no earlier than 12:00 UTC on December 14. No reason for the move was given.",
       "Rocket Lab said on December 10, 2026 that it will launch a Lockheed Martin missile defense demonstration on its Hypersonic Accelerator Suborbital Test Electron (HASTE) rocket in February 2027 from Rocket Lab Launch Complex 2 within the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia. Lockheed Martin said the same day that the kill vehicle had recently shipped to the Wallops Island launch site for a February launch.",
       "According to Lockheed Martin, the payload is an internally funded exo-atmospheric kill vehicle, developed, integrated and tested in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization. It is designed to intercept long-range threats during the midcourse phase of flight, outside the atmosphere. On the test flight it will separate from the rocket, fire on-board propulsion and demonstrate attitude control and sensing, kill chain sequencing, communications and a virtual intercept.",
-      "Rocket Lab's near-term schedule mixes commercial and defense work. As of 12:34 UTC on December 13, Launch Library 2 lists Electron with BlackSky Gen-3 6 from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than 12:00 UTC on December 14, followed by the suborbital HASTE Blizzard mission from Wallops Launch Area 0C no earlier than 17:30 UTC the same day. Launch Library 2 gives no customer or payload details for Blizzard.",
+      "Rocket Lab's near-term schedule mixes commercial and defense work. As of 12:34 UTC on December 13, Launch Library 2 lists Electron with BlackSky Gen-3 6 from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than 12:00 UTC on December 14, followed by the suborbital HASTE Blizzard mission from Wallops Launch Area 0C, which was then listed for 17:30 UTC the same day. Launch Library 2 gives no customer or payload details for Blizzard.",
       "Rocket Lab reported backlog of $3.57 billion as of September 30, 2026, up from $1.85 billion at the end of 2025, according to its third-quarter Form 10-Q, which also says the company now expects Neutron's inaugural launch to occur in 2027. As of December 13, Rocket Lab has four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
       "Compare dedicated Electron and rideshare launch economics across any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
@@ -800,14 +801,15 @@
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:NASA_Wallops_Supports_First_Rocket_Lab_HASTE_Launch_of_2026_(pad-image-feb-2026).jpg",
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "quote": {
           "text": "Flight testing is where theories meet reality, and taking on the upfront risk ourselves proves our absolute confidence in this architecture.",
           "attribution": "Johnathon Caldwell",
           "role": "Vice President and General Manager, Strategic and Missile Defense Systems, Lockheed Martin"
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-13T22:45:00Z"
   },
   {
     "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",

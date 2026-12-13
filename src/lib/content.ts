@@ -19,6 +19,7 @@ export interface NewsArticle {
   title: string;
   category: string;
   publishedAt: string;
+  updatedAt?: string;
   readTime: string;
   author: string;
   image: string;
