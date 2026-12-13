@@ -25,7 +25,11 @@ filing, routine Starlink batches (count them in the launch tracker, not as stori
 2. **Gather.** `python3 pipeline/desk_scan.py $W --hours <since last slot, 4-10>`. Read the `== health:` line;
    report any `error`, never work around a block. `tail -6 pipeline/desk_log.md` for what earlier slots did and skipped.
    - **DoD contracts:** the war.gov contract pages return 403 to us. Use them only if they load normally; otherwise
-     report an award only when a service release, company release or SEC filing gives the figures.
+     report an award only when a service release, company release or SEC filing gives the figures. Outlet copies
+     of a DoD listing are never enough on their own (owner decision 2026-12-13; the Air Force APAC story was pulled
+     for this).
+   - **Blocked means blocked:** a 403/401/429 from one tool is final for that site. Don't retry it with another
+     fetch tool, a mirror, cache or archive; use a different official source or drop the claim.
    - **What others shipped:** the outlet lists in leads.md are a dupe/demand check. Our own titles are at the bottom:
      a real new development on one of ours is an UPDATE (set `updatedAt`, add an "Update (Mon D)" first paragraph,
      fix text it makes wrong, same slug), not a new story.
