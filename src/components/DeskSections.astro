@@ -69,8 +69,8 @@ const desks = DESKS.map((d) => {
 }).filter((d): d is NonNullable<typeof d> => d !== null);
 
 const leftovers = stories.filter((a) => !used.has(a.slug));
-const wire = leftovers.length >= 3 ? leftovers.slice(0, 12) : latest.slice(0, 9);
-const wireTitle = leftovers.length >= 3 ? 'More Headlines' : 'Latest Wire';
+const wire = leftovers.slice(0, 12); // only stories not already shown above; hidden when every story has a desk
+const wireTitle = 'More Headlines';
 const gridClass = (n: number) => (n % 3 === 0 || n >= 5 ? 'ds-3' : n === 4 ? 'ds-4' : 'ds-2');
 const time = (iso: string) => iso.slice(11, 16) + ' UTC';
 ---
