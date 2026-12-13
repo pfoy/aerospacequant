@@ -1,5 +1,60 @@
 [
   {
+    "slug": "kazakhstan-becomes-79th-artemis-accords-signatory-in-record-20-nation-year",
+    "title": "Kazakhstan Becomes 79th Artemis Accords Signatory in Record 20-Nation Year",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-13T16:59:26Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/kazakhstan-becomes-79th-artemis-accords-signatory-in-record-20-nation-year.jpg",
+    "imageAlt": "File photo: a Soyuz rocket is raised into position at the Site 31 launch pad of the Baikonur Cosmodrome in Kazakhstan on July 11, 2026, ahead of the Soyuz MS-29 launch",
+    "imageCredit": "NASA/Bill Ingalls",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ202607110043",
+    "excerpt": "Kazakhstan signed the Artemis Accords at the G20 in Miami Beach on Dec. 13, becoming the 79th signatory and the 20th of 2026, the most nations to join in a single year.",
+    "keyTakeaways": [
+      "Kazakhstan became the 79th signatory to the Artemis Accords on December 13, 2026, signing in Miami Beach on the sidelines of the G20 Leaders' Summit.",
+      "NASA says the signing brought 2026's total to a record 20 nations, the most in a single year; NASA's dated signatory list shows the prior high was 16 in 2024.",
+      "Deputy Prime Minister Zhaslan Madiyev signed for Kazakhstan, home of the Baikonur Cosmodrome, with NASA Administrator Jared Isaacman present; the signing was an official G20 deliverable for both countries."
+    ],
+    "body": [
+      "Kazakhstan became the 79th signatory to the Artemis Accords on Sunday, December 13, 2026, NASA said. The signing brought the number of countries joining the accords in 2026 to 20, which NASA called a record and the most in a single year.",
+      "Zhaslan Madiyev, Kazakhstan's Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development, signed in Miami Beach on the sidelines of the Group of 20 Leaders' Summit. NASA Administrator Jared Isaacman and S. Paul Kapur, the State Department's Assistant Secretary for South and Central Asian Affairs, were present. NASA said the signing was an official G20 deliverable for the United States and Kazakhstan and took place before a meeting between Isaacman and Kazakhstan President Kassym-Jomart Tokayev, who was present when the accession was announced.",
+      "\"Kazakhstan's accession to the Artemis Accords reflects our commitment to the peaceful, safe, and responsible exploration of space for the benefit of all humanity,\" Madiyev said, adding that Kazakhstan wants to turn the step into practical cooperation with NASA and the other signatories.",
+      "The talks started earlier this year, when Isaacman visited the Baikonur Cosmodrome to watch the Soyuz MS-29 launch to the International Space Station, which carried NASA astronaut Anil Menon and two Roscosmos cosmonauts. NASA's ties to Kazakhstan date to the March 1995 launch of NASA astronaut Norm Thagard from Baikonur, which has since been the departure point for many NASA astronauts flying on Russian spacecraft.",
+      "The pace has picked up. NASA's dated list of signatories records 49 nations through Panama on December 11, 2024, including 16 that joined in 2024, the previous high in that list. In a September 28, 2026 release marking Albania, Croatia, Côte d'Ivoire and San Marino, NASA put the total at 76 and Isaacman said nearly one third of all signatories had joined since the start of President Trump's second term. NASA's accords page lists Vietnam as the 78th signatory, on October 28, 2026.",
+      "The accords now tie into NASA's lunar plans. NASA has invited every signatory to take part in its Moon Base through science payloads, technology demonstrations, CubeSats and other capabilities. Five days before Kazakhstan signed, Italy, one of the eight original 2020 signatories, agreed to design the Moon Base's Multi-Purpose Habitation module.",
+      "The United States, led by NASA and the State Department, and seven other nations launched the accords in 2020 as a set of practical principles for safety and coordination on the Moon, Mars and beyond, covering peaceful purposes, transparency, interoperability, emergency assistance, registration, scientific data release, heritage sites, space resources, deconfliction and orbital debris."
+    ],
+    "sources": [
+      {
+        "label": "NASA release: Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year (Dec. 13, 2026)",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      },
+      {
+        "label": "NASA: Artemis Accords overview page (78th signatory Vietnam, Oct. 28, 2026)",
+        "url": "https://www.nasa.gov/artemis-accords/"
+      },
+      {
+        "label": "NASA: List of the Signatories by Date (PDF, through Dec. 11, 2024)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2024/10/signatories-02.pdf"
+      },
+      {
+        "label": "NASA release: NASA Celebrates as Artemis Accords Surpasses 75 Signatories (Sept. 28, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-celebrates-as-artemis-accords-surpasses-75-signatories/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Kazakhstan has been at the center of humanity's journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration.",
+          "attribution": "Jared Isaacman",
+          "role": "Administrator, NASA"
+        }
+      }
+    ]
+  },
+  {
     "slug": "22b-for-subs-2b-for-ai-in-stopgap-signed-through-march-19-2027",
     "title": "$22B for Navy Ships, $2B for AI in Stopgap Signed Through March 19, 2027",
     "category": "Space Business & Policy",
@@ -172,6 +227,56 @@
         }
       }
     ]
+  },
+  {
+    "slug": "nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit",
+    "title": "NASA Taps Northrop CASTOR 30B Kick Stage to Put Orion in Low Lunar Orbit",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-12T15:02:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit.jpg",
+    "imageAlt": "File photo: the European Service Module for NASA's Artemis III Orion spacecraft, surrounded by stacks of speakers for acoustic testing at Kennedy Space Center on May 7, 2026",
+    "excerpt": "NASA chose a Northrop Grumman CASTOR 30B variant kick stage to place Orion in low lunar orbit. A phased proposal would restart the CASTOR line in Utah and deliver up to 10 motors by 2028.",
+    "keyTakeaways": [
+      "NASA said on December 12, 2026 it is working with Northrop Grumman on a CASTOR 30B variant kick stage that would attach to Orion's European Service Module and help place Orion in low lunar orbit.",
+      "The two are working through a phased proposal: long-lead materials and a restart of the CASTOR production line in Promontory, Utah first, then up to 10 motors by 2028 for testing, certification and flight.",
+      "No contract value or award has been announced; NASA plans static-fire tests in ambient and vacuum conditions after initial production."
+    ],
+    "body": [
+      "NASA said on December 12, 2026 that it is working with Northrop Grumman to develop a kick stage that would give Orion extra propulsion and maneuvering capability on Artemis lunar missions. Under the new approach, a variant of Northrop Grumman's CASTOR 30B solid motor could be attached to Orion's European Service Module to help place the spacecraft in low lunar orbit. NASA framed the effort as support for its goal of returning crew to the lunar surface in 2028.",
+      "The rationale is the lander rendezvous. By placing Orion into a lunar orbit optimized for lander operations, NASA said, the stage could cut the complex orbit-transfer maneuvers needed for rendezvous and docking with a commercial human landing system, improve propellant margins and reduce overall mission complexity and risk. NASA said it reviewed potential kick stage options through technical assessments, mission analyses and architecture evaluations, and determined the CASTOR-based approach was the best option. The assessments showed the stage could do the job without significant modifications to the motor or its operations, and integration studies showed it could fit the existing Artemis architecture in time for future landing missions.",
+      "The hardware plan is concrete, but the deal is not final. NASA and Northrop Grumman are working through a phased proposal, NASA said. Initial efforts would focus on procuring long-lead materials and restarting the CASTOR production line at Northrop Grumman's facilities in Promontory, Utah. Follow-on work would support production and delivery of up to 10 motors by 2028, including units for testing, certification and flight. NASA did not give a contract value, an award date or which Artemis mission would fly the stage first.",
+      "After initial production, NASA and Northrop Grumman plan a test campaign that includes a series of static-fire tests in both ambient and vacuum conditions to refine design parameters and demonstrate operation in flight-like environments.",
+      "The stage would be added to Orion's European Service Module, the module NASA has been testing at Kennedy Space Center for Artemis III, which AerospaceQuant covered in \"NASA Targets Dec. 28 Artemis III SLS Short Stack Rollout to Pad 39B.\" That mission is planned to test rendezvous and docking with lander test articles in low Earth orbit; NASA did not say which later landing mission would be the first to carry the kick stage. The announcement follows the congressional agreement covered in \"NASA Authorization Deal Sets $26.07B FY2027 Topline and 2030 Moon Base Goal.\"",
+      "Compare lunar transfer burns using AerospaceQuant's Hohmann Transfer Calculator and Orbital Mechanics Calculator."
+    ],
+    "sources": [
+      {
+        "label": "NASA Missions blog: NASA, Northrop Grumman Work Toward Extra Kick for Artemis (Dec. 12, 2026)",
+        "url": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Our analyses have long shown that getting Orion closer to the Moon can reduce operational complexity for our commercial lunar landers and increase the probability of mission success.",
+          "attribution": "Jared Isaacman",
+          "role": "Administrator, NASA"
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We've spent years evaluating ways to strengthen and accelerate the Artemis architecture, and our assessments show that placing Orion into low lunar orbit is the right long-term solution.",
+          "attribution": "Jeremy Parsons",
+          "role": "Artemis Program Manager, NASA"
+        }
+      }
+    ],
+    "imageCredit": "NASA/Jess Ruffa",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20260507-PH-JNR01_0001"
   },
   {
     "slug": "texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres",
@@ -1718,6 +1823,137 @@
     ]
   },
   {
+    "slug": "45-8m-moon-base-transportation-support-task-order-goes-to-a-i-solutions",
+    "title": "$45.8M Moon Base Transportation Support Task Order Goes to a.i. solutions",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-09T21:58:09Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/45-8m-moon-base-transportation-support-task-order-goes-to-a-i-solutions.jpg",
+    "imageAlt": "File photo: Moon Base Program leaders, including Mark Wiese of the Moon Base Transportation Office, at a NASA Moon Base update at Kennedy Space Center on November 7, 2026",
+    "imageCredit": "NASA/Kim Shiflett",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20261107-PH-KLS02_0049",
+    "excerpt": "NASA picked a.i. solutions for the Moon Base Transportation Engineering Support (TENS) task order at Kennedy, a fixed-price, level-of-effort award worth up to about $45.8 million.",
+    "keyTakeaways": [
+      "NASA selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at Kennedy Space Center, under the Moon Base Transportation Engineering Support (TENS) award.",
+      "TENS is a fixed-price, level-of-effort task order under the company's existing One Acquisition Solution for Integrated Services Plus contract with the General Services Administration, with a total potential value of approximately $45.8 million.",
+      "The base period runs from January 4 through September 30, 2027; with four one-year options and a final two-month option, work could continue through November 29, 2031."
+    ],
+    "body": [
+      "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at Kennedy Space Center in Florida, the agency announced on December 9, 2026. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain NASA's Moon Base.",
+      "The Moon Base Transportation Engineering Support (TENS) award is a fixed-price, level-of-effort task order under the company's existing One Acquisition Solution for Integrated Services Plus contract with the U.S. General Services Administration. NASA puts the total potential value at approximately $45.8 million. The base period runs from January 4 through September 30, 2027. If NASA exercises all four one-year options and the final two-month option, work will continue through November 29, 2031.",
+      "Under TENS, engineers at Kennedy will independently analyze how commercial spacecraft and their cargo will perform during launch and flight. They will review spacecraft designs and test results to help NASA judge whether a provider can meet the requirements for each delivery. In short, the contractor checks the commercial delivery vehicles on NASA's behalf rather than flying cargo itself.",
+      "By AerospaceQuant's calculation, the full term from January 4, 2027 to November 29, 2031 is just under five years, so the potential value averages roughly $0.78 million a month if every option is exercised. NASA did not break out the value of the base period.",
+      "The award came a day after NASA signed its first major Moon Base partnership agreement, with the Italian Space Agency, under which NASA will integrate, launch and deliver an Italian-designed habitation module to the lunar surface. NASA's TENS release does not say which deliveries the task order will cover.",
+      "Congress is also writing the Moon Base into law. Section 208 of the NASA Authorization Act of 2026 agreement released on December 8 directs NASA to prioritize initial Moon Base elements on the surface no later than December 31, 2030. Commercial lunar launches and Artemis milestones are tracked on AerospaceQuant's launch tracker."
+    ],
+    "sources": [
+      {
+        "label": "NASA release: NASA Awards Moon Base Transportation Engineering Support Contract (Dec. 9, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Moon Base Transportation Engineering Support (TENS) award, as stated in NASA's December 9, 2026 release",
+          "headers": [
+            "Contractor",
+            "Potential value",
+            "Contract type and vehicle",
+            "Period of performance",
+            "Customer"
+          ],
+          "rows": [
+            [
+              "a.i. solutions Inc.",
+              "Approximately $45.8 million",
+              "Fixed-price, level-of-effort task order under GSA One Acquisition Solution for Integrated Services Plus",
+              "Base Jan. 4 to Sept. 30, 2027; through Nov. 29, 2031 with four one-year options and a two-month option",
+              "Moon Base Transportation Office, NASA Kennedy Space Center"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "italy-to-design-30-day-moon-base-habitat-as-nasa-plans-2-asi-astronaut-flights",
+    "title": "Italy to Design 30-Day Moon Base Habitat as NASA Plans 2 ASI Astronaut Flights",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-08T22:09:10Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/italy-to-design-30-day-moon-base-habitat-as-nasa-plans-2-asi-astronaut-flights.jpg",
+    "imageAlt": "NASA Administrator Jared Isaacman and Italian Space Agency Special Commissioner Mario Cospito shake hands after signing the Multi-Purpose Habitation module agreement as Artemis III astronauts applaud at the Embassy of Italy in Washington on December 8, 2026",
+    "imageCredit": "NASA/Aubrey Gemignani",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ202612080003",
+    "excerpt": "ASI will design and develop the Multi-Purpose Habitation module and NASA will integrate, launch and land it, in the first major partnership agreement of NASA's Moon Base.",
+    "keyTakeaways": [
+      "NASA and the Italian Space Agency (ASI) signed an agreement on December 8, 2026 for the Multi-Purpose Habitation module, which NASA calls the first major partnership agreement since it announced the Moon Base.",
+      "ASI will design and develop the pressurized habitat; NASA will integrate it, launch it and deliver it to the lunar surface, where U.S. and international astronauts can live in it for up to 30 days.",
+      "NASA intends to give ASI two astronaut flight opportunities on future lunar surface missions; the release sets no launch date for the module or the flights."
+    ],
+    "body": [
+      "NASA and the Italian Space Agency (ASI) signed an agreement on December 8, 2026 for the design and development of a lunar habitation module, the Multi-Purpose Habitation module. NASA called it the first major partnership agreement since it announced the Moon Base earlier this year. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito signed it during Italian Space Day at the Embassy of Italy in Washington.",
+      "The split of work is simple. ASI will design and develop the habitat, and NASA will integrate, launch and deliver it to the lunar surface. U.S. and international astronauts will be able to live in it for up to 30 days. In return, NASA intends to provide ASI with two astronaut flight opportunities on future lunar surface missions, with timing set through NASA's normal manifesting and crew assignment process.",
+      "The pressurized module is meant to let more astronauts live and work on the Moon for longer and travel farther within the lunar South Pole region. Working with other Artemis and Moon Base systems, NASA says it will support scientific research, environmental control and life support, food preparation and storage, sleeping quarters, hygiene and communications.",
+      "NASA's release gives no launch date, mass or dimensions for the module. It says international partnerships are essential to a sustainable lunar presence by the end of the decade. That matches the target in the NASA Authorization Act of 2026 agreement released the same day, whose Section 208 directs NASA to prioritize initial Moon Base elements on the surface no later than December 31, 2030, as AerospaceQuant reported. The bill had not been enacted as of December 13, 2026.",
+      "On the industrial side, Universe Today reports that Thales Alenia Space is ASI's prime contractor for the habitat, following a 2023 agreement between ASI and the company. Italian Ambassador Marco Peronaci said the presence of Italy's leading aerospace companies at the signing \"highlights the vast opportunities emerging in this sector.\"",
+      "Italy and the United States were among the eight original signatories of the Artemis Accords in 2020. NASA counted 78 signatories when it announced the habitat deal; Kazakhstan became the 79th on December 13. Italian ESA astronaut Luca Parmitano, the Artemis III pilot, attended the ceremony with NASA's Artemis III crew members.",
+      "Artemis III hardware work continues in Florida, where NASA is targeting no earlier than December 28, 2026 to roll the SLS short stack to Launch Pad 39B. Artemis milestones are tracked on AerospaceQuant's launch tracker."
+    ],
+    "sources": [
+      {
+        "label": "NASA release: NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat (Dec. 8, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+      },
+      {
+        "label": "Universe Today: NASA and Italian Space Agency Partner to Build and Launch Lunar Base Habitat (Dec. 2026)",
+        "url": "https://www.universetoday.com/articles/nasa-and-italian-space-agency-partner-to-build-and-launch-lunar-base-habitat"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Who does what under the Multi-Purpose Habitation module agreement (NASA release, December 8, 2026)",
+          "headers": [
+            "Party",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Italian Space Agency (ASI)",
+              "Designs and develops the pressurized habitat"
+            ],
+            [
+              "NASA",
+              "Integrates, launches and delivers it to the lunar surface"
+            ],
+            [
+              "Crew use",
+              "U.S. and international astronauts, stays of up to 30 days"
+            ],
+            [
+              "ASI return",
+              "NASA intends to provide two astronaut flight opportunities on future lunar surface missions"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Italy brings decades of human spaceflight expertise to this endeavor, and its habitation module will be a foundational element of NASA's Moon Base.",
+          "attribution": "Jared Isaacman",
+          "role": "Administrator, NASA"
+        }
+      }
+    ]
+  },
+  {
     "slug": "aerovironment-raises-fy2027-outlook-to-2-275b-as-funded-backlog-hits-2b",
     "title": "AeroVironment Raises FY2027 Outlook to $2.275B as Funded Backlog Hits $2B",
     "category": "Defense Primes & Earnings",
@@ -1839,6 +2075,92 @@
         }
       }
     ]
+  },
+  {
+    "slug": "2001-mars-odyssey-ends-25-year-mission-after-wheel-failure-and-low-fuel",
+    "title": "2001 Mars Odyssey Ends 25-Year Mission After Wheel Failure and Low Fuel",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-08T17:05:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/2001-mars-odyssey-ends-25-year-mission-after-wheel-failure-and-low-fuel.jpg",
+    "imageAlt": "File photo: a worker checks out the 2001 Mars Odyssey orbiter in Space Assembly and Encapsulation Facility 2 in Florida in March 2001, before launch",
+    "excerpt": "NASA sent Mars Odyssey an end-of-mission command on Dec. 7 after a second reaction wheel failed and its hydrazine ran low. Perseverance, slowed by radio faults, is back to normal relay use.",
+    "keyTakeaways": [
+      "NASA's 2001 Mars Odyssey, in Mars orbit since October 2001 and the longest-operating mission at the planet, received an end-of-mission command sequence on December 7, 2026.",
+      "A reaction wheel that malfunctioned in early November was declared no longer viable, leaving two working wheels of the three needed; a Dec. 6 tank pressure drop showed only a day or two of hydrazine left.",
+      "Perseverance, which relays data through Mars orbiters, resumed science on Dec. 1 and returned its primary UHF radio to normal use on Dec. 9 after a relay test with Mars Reconnaissance Orbiter."
+    ],
+    "body": [
+      "NASA's 2001 Mars Odyssey orbiter has come to the end of its mission. In a December 8 update, NASA said engineers sent an end-of-mission command sequence to the spacecraft on December 7, 2026, after concluding that a reaction wheel which malfunctioned in early November is no longer viable for mission operations. Odyssey launched in April 2001, entered Mars orbit in October 2001 on a mission designed to last just over 2.5 years, and has operated around the planet longer than any other mission, according to NASA. By AerospaceQuant's calculation, that is roughly 25 years in orbit, about 10 times its design life.",
+      "The end came down to attitude control and fuel. Odyssey launched with four reaction wheels, one of which failed in 2013, and at least three are needed to orient the spacecraft. The orbiter went into safe mode between November 4 and 6, when engineers found a second wheel had stopped spinning. Without three wheels, Odyssey had to rely on its hydrazine thrusters alone. It launched with almost 500 pounds (225.3 kilograms) of hydrazine, but there is no fuel gauge, so engineers inferred consumption indirectly. Their estimate of one to two months of thruster-only operations carried enough uncertainty that the fuel could run out at any time.",
+      "On December 6, the team saw a pressure drop in the propellant tanks of the kind expected when the tanks are almost empty, and NASA estimated Odyssey had only a day or two of fuel left. The end-of-mission sequence went up the next day. The spacecraft was led by NASA's Jet Propulsion Laboratory and built and operated by Lockheed Martin, NASA said in a November 19 update.",
+      "Odyssey's legacy is both science and communications. NASA credits it with the first global maps detailing the composition of the Martian surface, maps used to identify landing site hazards and to chart water molecules in the top 3 feet (1 meter) of the surface, including buried ice. It was also part of NASA's Mars Relay Network, sending back data from surface missions including the first post-landing images from the Phoenix lander and the Spirit, Opportunity and Curiosity rovers.",
+      "The loss lands as Perseverance recovers from its own relay trouble. On October 30, the rover's primary UHF radio, which sends data to Mars orbiters for relay to Earth, stopped sending its heartbeat signal; after 25 missed heartbeats, about 100 seconds, fault protection switched to the backup radio and put the rover in safe mode. The backup was then found transmitting at about half its expected power, so the team fell back to a slower direct-to-Earth X-band link and paused science. Science resumed on December 1 on the backup radio, which NASA said could carry roughly 70% to 80% of normal data volume at half power.",
+      "The primary radio passed a full relay test with NASA's Mars Reconnaissance Orbiter on December 3, and normal use of it began on December 9, NASA said on December 11. The rover team is now preparing to grind a patch on a new rock target. On December 8, Perseverance was commanded to send a symbolic message thanking Odyssey for more than 25 years of Mars exploration. NASA's updates did not say how the relay passes Odyssey handled will be redistributed among the remaining orbiters.",
+      "Odyssey's end is the second long-lived deep space mission in the news this week, after AerospaceQuant's report \"Voyager 1 Resumes Telemetry After 24-Day Outage as NASA Resets Data Computer.\" Follow upcoming missions in AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "NASA Mars blog: NASA's 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science (Dec. 8, 2026)",
+        "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
+      },
+      {
+        "label": "NASA Mars blog: NASA's Perseverance Returns to Normal Radio Operations (Dec. 11, 2026)",
+        "url": "https://science.nasa.gov/blogs/mars/2026/12/11/nasas-perseverance-returns-to-normal-radio-operations/"
+      },
+      {
+        "label": "NASA Mars blog: NASA's Perseverance, Odyssey Teams Investigate Technical Issues (Nov. 19, 2026)",
+        "url": "https://science.nasa.gov/blogs/mars/2026/11/19/nasas-perseverance-odyssey-teams-investigate-technical-issues/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Odyssey and Perseverance, Oct. 30 to Dec. 9, 2026 (NASA)",
+          "items": [
+            {
+              "date": "Oct 30",
+              "title": "Perseverance primary UHF radio faults",
+              "detail": "Rover swaps to backup radio and enters safe mode; backup later found at about half power"
+            },
+            {
+              "date": "Nov 4-6",
+              "title": "Odyssey in safe mode",
+              "detail": "Second of four reaction wheels found to have stopped spinning (first failed in 2013)"
+            },
+            {
+              "date": "Dec 1",
+              "title": "Perseverance resumes science",
+              "detail": "Backup UHF radio cleared for limited use, about 70% to 80% of normal data volume"
+            },
+            {
+              "date": "Dec 3",
+              "title": "Relay test with Mars Reconnaissance Orbiter",
+              "detail": "Full relay test on Perseverance's primary UHF radio"
+            },
+            {
+              "date": "Dec 6",
+              "title": "Odyssey tank pressure drop",
+              "detail": "Consistent with nearly empty tanks; a day or two of hydrazine estimated"
+            },
+            {
+              "date": "Dec 7",
+              "title": "Odyssey end-of-mission command sequence sent",
+              "detail": "Mission ends after about 25 years in Mars orbit"
+            },
+            {
+              "date": "Dec 9",
+              "title": "Perseverance primary UHF back to normal use",
+              "detail": "Backup radio remains available"
+            }
+          ]
+        }
+      }
+    ],
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC01pp0601"
   },
   {
     "slug": "nasa-picks-rocket-lab-and-impulse-space-for-gdc-space-weather-mission",
