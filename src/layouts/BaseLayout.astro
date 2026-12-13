@@ -12,6 +12,8 @@ interface Props {
   ogImage?: string;
   ogType?: 'website' | 'article';
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** Thin pages awaiting a rewrite: `noindex, follow` (and left out of the sitemap by the page's section). */
+  noindex?: boolean;
 }
 
 const {
@@ -21,6 +23,7 @@ const {
   ogImage = '/images/rocket-launch.jpg',
   ogType = 'website',
   jsonLd,
+  noindex = false,
 } = Astro.props;
 
 const fullTitle = title === SITE_NAME ? `${SITE_NAME} | Orbital Launches, Satellite Telemetry & Defense Primes` : `${title} | ${SITE_NAME}`;
@@ -49,6 +52,7 @@ const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objec
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS Feed`} href="/rss.xml" />
 

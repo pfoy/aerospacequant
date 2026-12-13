@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DeepContent from '../../components/DeepContent.astro';
+import { getDeep } from '../../lib/deep';
 import { SITE_NAME, SITE_URL } from '../../config';
 import { LAUNCH_VEHICLES, type LaunchVehicle } from '../../data/launch_vehicles';
 
@@ -46,9 +48,12 @@ const jsonLd = {
   publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
   mainEntityOfPage: `${SITE_URL}/vehicles/${vehicle.slug}/`,
 };
+
+// Thin until rewritten: noindex unless src/data/deep/vehicles/<slug>.json exists (see src/lib/deep.ts).
+const deep = getDeep('vehicles', vehicle.slug);
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={jsonLd}>
+<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd} noindex={!deep}>
   <div class="page-header">
     <p class="eyebrow">
       <a href="/vehicles/">Launch Vehicles</a> / {vehicle.operator} &middot; {vehicle.country}
@@ -204,6 +209,8 @@ const jsonLd = {
       </ul>
     </div>
   </div>
+
+  {deep && <DeepContent deep={deep} />}
 
   <div class="section-head">
     <h2>Closest Payload-Class Competitors</h2>

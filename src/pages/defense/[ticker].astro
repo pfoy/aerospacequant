@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DeepContent from '../../components/DeepContent.astro';
+import { getDeep } from '../../lib/deep';
 import { SITE_NAME, SITE_URL } from '../../config';
 import primesData from '../../data/defense_primes.json';
 import { DEFENSE_PRIME_PROFILES, type DefensePrimeProfile } from '../../data/defense_prime_profiles';
@@ -89,9 +91,12 @@ const jsonLd = [
     dateModified: primesData.fetchedAt,
   },
 ];
+
+// Thin until rewritten: noindex unless src/data/deep/defense/<slug>.json exists (see src/lib/deep.ts).
+const deep = getDeep('defense', company.ticker.toLowerCase());
 ---
 
-<BaseLayout title={pageTitle} description={pageDesc} jsonLd={jsonLd}>
+<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd} noindex={!deep}>
   <div class="page-header">
     <p class="eyebrow">
       <a href="/defense/">Defense Primes 10-K</a> / {profile.exchange}: {company.ticker} &middot; CIK {company.cik}
@@ -292,6 +297,8 @@ const jsonLd = [
       </div>
     ))}
   </div>
+
+  {deep && <DeepContent deep={deep} />}
 
   <div class="section-head">
     <h2>Compare Other SEC 10-K Defense &amp; Space Primes</h2>
