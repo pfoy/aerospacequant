@@ -50,7 +50,8 @@ Model: DollarQuant's routine (`/Users/peterfoy/code/dollarquant/pipeline/evergre
   3. **Orbital objects / ISS tracker** upgrade of /satellites/: ISS and Tiangong altitude history (store each
      fetch's elements in a small history file), reboost events visible as steps, objects by group (stations,
      Starlink, OneWeb counts from CelesTrak GP groups), plain explanation of decay and reboosts.
-  4. Later: DoD contract awards tracker (defense.gov daily announcements, aerospace awards over $100M).
+  4. DoD contracts tracker `/defense/contracts/` from the USAspending API (war.gov listings are 403 to us;
+     label the ~90-day DoD reporting lag). Aim and order of all P1 builds: `pipeline/CATEGORY_KING.md`.
 - **P2. Rewrites** of thin vehicle and prime pages, 12 per push from `queue.md` (DEEP_BRIEF.md).
 - **P3. Guides:** new explainers people search (how NSSL Phase 3 lanes work, what a static fire tests, how DoD
   contract announcements are read, orbital debris rules), same bar as P2, each tied to our data or calculators.

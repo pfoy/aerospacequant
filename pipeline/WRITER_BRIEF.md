@@ -38,6 +38,8 @@ Exploration; a launch *contract* award is Defense Programs & Contracts). The lis
 - Own math (cost per kg, margins, path loss) is fine; label it as AerospaceQuant's calculation.
 - Zero em dashes. No hype (massive, stunning, unprecedented, revolutionary, titans, game-changer, skyrocket,
   plummet, landscape, delve). Headline 55-80 characters, specific, number first when there is one.
+  Write the headline as a plain sentence (who did what, with the number). No "Number: Generic Tag" or
+  "Name: What It Means" colon formula (see pipeline/CATEGORY_KING.md).
 - `publishedAt` = when the news broke (ISO UTC). `author`: "AerospaceQuant Launch Desk", "AerospaceQuant Orbit
   Desk" or "AerospaceQuant Defense Desk". `readTime`: "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars.
 - `body`: 4-8 plain-text paragraphs (no HTML, no markdown). The last paragraph may point readers to the relevant
