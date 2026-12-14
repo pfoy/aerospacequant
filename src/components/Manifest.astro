@@ -14,7 +14,7 @@ const sample=manifest(data,Date.now())
       <div class="table-wrap" tabindex="0"><table>
         <thead><tr><th>NET (UTC)</th><th>Mission and provider</th><th>Orbit</th><th>Report</th></tr></thead>
         <tbody data-group={key}>
-          {sample[key].map((r,i)=><tr data-id={r.id} hidden={compact && i>=6}>
+          {sample[key].map((r,i)=><tr id={compact?undefined:'report-'+r.id} data-id={r.id} hidden={compact && i>=6}>
             <td>{r.label}</td><td><a href={`https://ll.thespacedevs.com/2.2.0/launch/${r.id}/`}>{r.name}</a><br/>{r.provider}{!compact && ' · '+r.location}</td>
             <td>{r.orbit}</td><td>{r.status}<br/><span data-state>{key==='other'?r.state:''}</span></td>
           </tr>)}
@@ -25,6 +25,7 @@ const sample=manifest(data,Date.now())
 </section>
 
 <style>
+tr:target{outline:2px solid var(--teal);outline-offset:-2px}tr[id]{scroll-margin-top:85px}
 section{min-width:0}h3{margin:24px 0 10px}input{display:block;width:100%;padding:12px;border:1px solid var(--border-strong);font:inherit}
 @media(max-width:600px){td,th{padding:9px 5px;white-space:normal;overflow-wrap:anywhere;font-size:12px}td:nth-child(2){width:38%}}
 </style>

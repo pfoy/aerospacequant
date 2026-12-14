@@ -5,6 +5,8 @@ import {resolve,join} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {JSDOM} from 'jsdom'
 import source from '../src/data/orbit-history.json' with {type:'json'}
+import schedules from '../src/data/schedules.json' with {type:'json'}
+import {scheduleView} from '../src/lib/schedule.mjs'
 import {orbitView} from '../src/lib/orbits.mjs'
 
 const root=resolve(process.argv[2]||'.runs/phase/dist')
@@ -100,9 +102,21 @@ await open('/defense/financials/#PLTR')
 assert.equal(q('#forget').hidden,true)
 await open('/launches/')
 const mission=q('[id^="mission-"]').id
-await open('/launches/#'+mission)
+function snapshotThrough(stamp){
+const historical=structuredClone(schedules)
+for(const m of Object.values(historical)){
+  m.events=m.events.filter(e=>e.first<=stamp)
+  for(const e of m.events)e.checked=e.checks.filter(t=>t<=stamp).at(-1)
+}
+return scheduleView(Object.fromEntries(Object.entries(historical).filter(([,m])=>m.events.length)))
+}
+await open('/launches/#'+mission,{baseline:snapshotThrough('2026-12-14T17:07:10+00:00')})
 assert(q('#'+mission+' #keep'))
 q('#keep').click()
+await open('/launches/#'+mission,{baseline:snapshotThrough('2026-12-14T19:06:59+00:00')})
+assert.match(q('#difference').textContent,/Saved release 2026-12-14T17:07:10/)
+assert.match(q('#difference').textContent,/Current 2026-12-14T19:06:59.*No changes/)
+q('#forget').click()
 const prior=structuredClone(source)
 for(const [k,v] of Object.entries(prior.groups))if(v.checked>'2026-12-14T18:00')delete prior.groups[k]
 for(const stamp of Object.keys(prior.stations))if(stamp>'2026-12-14T18:00')delete prior.stations[stamp]
@@ -123,10 +137,15 @@ assert.ok(q('main').textContent.includes(JSON.parse(readFileSync('src/data/prime
 current.close()
 await open('/launches/')
 const field=q('[data-search]')
-field.value='Metop'
+const report=q('[data-manifest] [data-id] td a')
+field.value=report.textContent
 field.dispatchEvent(event('input'))
-assert.equal(q('[data-count=scheduled]').textContent,'1')
-assert.equal(document.querySelectorAll('[data-group=scheduled] tr:not([hidden])').length,1)
+assert.equal(report.closest('tr').hidden,false)
+for(const key of ['scheduled','other','recent']){
+  const visible=[...document.querySelectorAll('[data-group='+key+'] tr:not([hidden])')]
+  assert.equal(q('[data-count='+key+']').textContent,String(visible.length))
+  assert.ok(visible.every(row=>row.textContent.includes(field.value)))
+}
 assert(q('.skip-main').hash==='#main-content'&&q('#main-content').tabIndex===-1)
 await open('/launches/2026/')
 change('exclude',true)

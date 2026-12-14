@@ -15,3 +15,11 @@ assert.match(weeklySchedule([one,next,{checks:['2026-12-11'],report:a}],week),/^
 assert.match(weeklySchedule([one],weekEnding(['2027-01-03'])),/^No checks/)
 assert.deepEqual(weeklyOutlooks(outlooks,week).map(r=>[r.entry.issuer,r.delta]),[['PL',-3]])
 assert.deepEqual(weeklyOutlooks([outlooks[0],{...outlooks[1],year:2028}],week),[])
+import {weeklyLaunches} from '../src/lib/week.mjs'
+const win={id:'a',status:'Success',net:'2026-12-08T00:00:00Z',precision:'Minute'}
+const sample={fetchedAt:'2026-12-14T17:00:00Z',upcoming:[win],recent:[
+  win,{...win,id:'b',status:'Partial Failure'},{...win,id:'c',status:'Failure'},
+  {...win,id:'d',net:'2026-12-07T23:59:59Z'},{...win,id:'e',status:'In Flight'},
+  {...win,id:'f',net:'2026-12-14T18:00:00Z'}]}
+assert.deepEqual(weeklyLaunches(sample,week).results.map(r=>r.count),[1,1,1])
+assert.equal(weeklyLaunches(sample,weekEnding(['2026-12-22'])).reports.length,0)

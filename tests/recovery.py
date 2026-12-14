@@ -40,3 +40,16 @@ with tempfile.TemporaryDirectory() as work:
     except ValueError:pass
     else:raise AssertionError('Accepted partial schedule')
     assert len(history['a']['events'])==3
+with tempfile.TemporaryDirectory() as work:
+    sample=Path(work)/'launches.json'
+    sample.write_text('prior')
+    valid={'count':1,'results':[mission]}
+    for bad in [dict(valid,count=2),dict(valid,count=2,results=[mission,mission]),dict(valid,count=None)]:
+        with patch.object(fetch_data,'DATA_DIR',work),patch.object(fetch_data,'fetch_json',side_effect=[valid,bad]):
+            try:fetch_data.pull_launches()
+            except ValueError:pass
+            else:raise AssertionError('Accepted malformed manifest')
+            assert sample.read_text()=='prior'
+    with patch.object(fetch_data,'DATA_DIR',work),patch.object(fetch_data,'fetch_json',side_effect=[valid,valid]):
+        fetch_data.pull_launches()
+        assert json.loads(sample.read_text())['recent'][0]['id']==mission['id']

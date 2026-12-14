@@ -65,9 +65,13 @@ def pull_launches():
     out = {"fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
            "source": "Launch Library 2", "upcoming": list(map(parse_launch, up_raw["results"])),
            "recent": list(map(parse_launch, prev_raw["results"]))}
-    for key in ("upcoming", "recent"):
-        if not out[key] or any(not row["id"] for row in out[key]):
-            raise ValueError("Incomplete manifest")
+    for key,source,limit in (("upcoming",up_raw,30),("recent",prev_raw,15)):
+        rows=out[key]
+        count=source.get("count")
+        if (type(count) is not int or count<1 or len(rows)!=min(count,limit)
+                or len({row["id"] for row in rows})!=len(rows)
+                or any(not row["id"] for row in rows)):
+            raise ValueError("Incomplete or duplicate manifest slice")
     path = os.path.join(DATA_DIR, "launches.json")
     with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)

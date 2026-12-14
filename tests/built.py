@@ -56,3 +56,13 @@ eligible=[r for r in latest_by_ticker.values() if r['growthPct'] and r['operatin
 positive=[r for r in eligible if Decimal(r['growthPct'])>0 and Decimal(r['operatingCashUSD'])>0]
 assert f'{len(positive)} of {len(eligible)} issuers with comparable figures' in finance
 assert all(r['revenueUSD'] for r in rows if int(r['fiscalYear'])==2025 and r['ticker'] in ('LUNR','AVAV'))
+satellites=read('satellites')
+for order in ('DA-26-36','DA-23-362','DA-24-224','DA-26-553','DA-26-1273'):
+    assert 'https://docs.fcc.gov/public/attachments/'+order+'A1.pdf' in satellites
+assert 'no matched catalog sample for Starmind' in satellites
+weekly=read('changes')
+assert '/changes/#launch-week' in annual and 'id="launch-week"' in weekly
+for anchor in re.findall(r'href="/launches/#(report-[^"]+)"',weekly):
+    assert f'id="{anchor}"' in manifest
+starmind=read('news/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline')
+assert starmind.count('href="/satellites/#regulatory"')==1

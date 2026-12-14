@@ -38,3 +38,7 @@ for(const id of Object.keys(missions)){
   assert.equal(view.evidence[id],'#mission-'+id)
   assert.ok(view.records[id].includes(' · '))
 }
+assert.equal(dateLabel({net:'2026-02-31T12:00:00Z',precision:'Day'}),'Unknown date')
+assert.equal(dateLabel({net:'2026-03-01T00:15:00+01:00',precision:'Minute'}),'2026-02-28 23:15')
+assert.equal(check([{...row,net:'2026-02-01T00:15:00+01:00',precision:'Minute'}]).other[0].state,'Awaiting update')
+assert.equal(check([{...row,net:'2026-02-01T00:15:00'}]).other[0].state,'Uncertain')

@@ -9,8 +9,17 @@ const stopped = ['Hold','Postponed','Cancelled','Canceled']
 const priority = r => outcomes.has(r.status) ? 3 : pending.includes(r.status) ? 2 :
   [...scheduled,...stopped].includes(r.status) ? 1 : 0
 
+function utcStamp(net) {
+  if(typeof net!=='string')return null
+  const match=net.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}):\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:\d{2})$/)
+  if(!match || Number(match[2])>23 || !Number.isFinite(Date.parse(net)))return null
+  if(new Date(match[1]).toISOString().slice(0,10)!==match[1])return null
+  return new Date(net).toISOString()
+}
+
 export function dateLabel({net, precision}) {
-  if (!Number.isFinite(Date.parse(net))) return 'Unknown date'
+  net=utcStamp(net)
+  if (!net) return 'Unknown date'
   if (/^Quarter [1-4]$/.test(precision)) return net.slice(0,4)+' Q'+precision.at(-1)
   const length = {Year:4,Month:7,Day:10,Hour:13,Minute:16,Second:19}[precision]
   return length ? net.slice(0,length).replace('T',' ') + (length===13?'h':'') :
@@ -35,9 +44,9 @@ export function manifest(data, now) {
     const conflict = group.some(x=>terminal ? outcomes.has(x.status) && (outcomes.get(x.status)!==terminal ||
       (stamp(x)===stamp(r) && x.net!==r.net)) :
       priority(x)===priority(r) && stamp(x)===stamp(r) && (x.net!==r.net || x.status!==r.status))
-    const date = Date.parse(r.net)
-    const valid = Number.isFinite(date) && /^\d{4}-\d{2}-\d{2}T/.test(r.net) &&
-      new Date(date).toISOString().slice(0,10)===r.net.slice(0,10)
+    const utc=utcStamp(r.net)
+    const date=Date.parse(utc)
+    const valid=utc!==null
     let state = 'Uncertain'
     if (conflict) state='Conflicting reports'
     else if (pending.includes(r.status)) state='Pending'
@@ -46,7 +55,7 @@ export function manifest(data, now) {
       if (terminal && date<=asOf) state='Reported outcome'
       if (scheduled.includes(r.status)) state=date>now?'Scheduled':'Awaiting update'
     }
-    rows.push({...r,orbit:!r.orbit || r.orbit==='N/A'?'Unknown':r.orbit,state,label:dateLabel(r),status:terminal||r.status})
+    rows.push({...r,net:utc??r.net,orbit:!r.orbit || r.orbit==='N/A'?'Unknown':r.orbit,state,label:dateLabel(r),status:terminal||r.status})
   }
   rows.sort((a,b)=>String(a.net).localeCompare(String(b.net)))
   return {stale, scheduled:rows.filter(r=>r.state==='Scheduled'),

@@ -5,14 +5,18 @@ import orbit from '../data/orbit-history.json'
 import schedules from '../data/schedules.json'
 import {latestYear} from '../lib/releases'
 import outlooks from '../data/outlooks.json'
-import {weekEnding,weeklyOutlooks,weeklySchedule} from '../lib/week.mjs'
+import {getAllNews} from '../lib/content'
+import launches from '../data/launches.json'
+import {weekEnding,weeklyOutlooks,weeklySchedule,weeklyLaunches} from '../lib/week.mjs'
 const series=Object.entries(orbit.stations).sort()
-const period=weekEnding([...series.map(([stamp])=>stamp),...Object.values(orbit.groups).map(g=>g.checked),
+const period=weekEnding([launches.fetchedAt,...series.map(([stamp])=>stamp),...Object.values(orbit.groups).map(g=>g.checked),
   ...Object.values(schedules).flatMap(m=>m.events.map(e=>e.checked)),...outlooks.map(o=>o.disclosed)])
 const week=series.filter(([stamp])=>period.includes(stamp))
 const first=week[0]
 const last=week.at(-1)
 const revisions=weeklyOutlooks(outlooks,period)
+const launchWeek=weeklyLaunches(launches,period)
+const coverage=getAllNews().filter(a=>a.category==='Launch & Exploration' && period.includes(a.publishedAt))
 ---
 <BaseLayout title="Saved comparisons and weekly changes" description="Reopen saved AerospaceQuant views and review changes between dated source captures." noindex>
   <div class="page-header">
@@ -25,6 +29,17 @@ const revisions=weeklyOutlooks(outlooks,period)
   </div>
   <h2>Week ending {period.end}</h2>
   <p>Seven UTC days from {period.start} through the latest observation or disclosure in this review. A gap between observations can hide a change.</p>
+  <h2 id="launch-week">Reported launch outcomes</h2>
+  <p>The <a href="/launches/">LL2 manifest</a> checked {launches.fetchedAt.slice(0,16).replace('T',' ')} UTC includes {launchWeek.reports.length} resolved reports with dates in this window. This limited sample includes orbital and suborbital flights and can miss launches. The <a href={'/launches/'+latestYear+'/'}>annual orbital comparison</a> uses completed months only.</p>
+  {launchWeek.reports.length>0 && <details>
+    <summary>{launchWeek.results.map(r=>r.status+' · '+r.count).join(' / ')}</summary>
+    <ul>{launchWeek.reports.map(r=><li>{r.label} UTC · <a href={'/launches/#report-'+r.id}>{r.name}</a> · {r.status}</li>)}</ul>
+  </details>}
+  {coverage.length>0 && <details>
+    <summary>Launch and exploration stories published this week ({coverage.length})</summary>
+    <p>Publication dates can differ from flight dates. These stories are separate from the outcome count.</p>
+    <ul>{coverage.map(a=><li>{a.publishedAt.slice(0,10)} · <a href={'/news/'+a.slug+'/'}>{a.title}</a></li>)}</ul>
+  </details>}
   <h2>Management outlook</h2>
   {!revisions.length && <p>No comparable forecast updates recorded this week.</p>}
   {revisions.map(({prior,entry,delta})=><p>
@@ -78,4 +93,4 @@ const revisions=weeklyOutlooks(outlooks,period)
   addEventListener('storage',render)
   render()
 </script>
-<style>h2{margin:24px 0 12px}nav{margin-top:20px}ul{overflow-wrap:anywhere}ul :global(button){padding:10px;margin:6px;cursor:pointer}</style>
+<style>details{padding:10px 0}summary{cursor:pointer;font-weight:600}li{margin:8px 0}#launch-week{scroll-margin-top:80px}h2{margin:24px 0 12px}nav{margin-top:20px}ul{overflow-wrap:anywhere}ul :global(button){padding:10px;margin:6px;cursor:pointer}</style>

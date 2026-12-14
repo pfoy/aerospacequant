@@ -34,3 +34,13 @@ export function weeklyOutlooks(rows,week){
   }
   return result
 }
+
+import {manifest} from './manifest.mjs'
+export function weeklyLaunches(data,period){
+  const at=Date.parse(data.fetchedAt)
+  const reports=manifest(data,at).recent.filter(r=>period.includes(r.net))
+  const results=['Success','Partial Failure','Failure'].map(status=>({
+    status,count:reports.filter(r=>r.status===status).length
+  }))
+  return {reports,results}
+}

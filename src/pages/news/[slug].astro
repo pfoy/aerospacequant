@@ -18,6 +18,7 @@ interface Props {
 
 const { article } = Astro.props;
 import {storyIssuers} from '../../lib/storyIssuers.mjs'
+const operatorStory=/\b(Starlink|OneWeb|Amazon Leo|Kuiper|Starmind)\b/i.test(article.title)
 const originalScoreboard=article.slug==='aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins'
 const issuers=originalScoreboard?['GE','PLTR']:storyIssuers(article.title)
 const exhibits = article.exhibits ?? [];
@@ -94,6 +95,7 @@ const articleSchema = {
       </div>
     )}
   {article.category==='Defense Programs & Contracts' && <p><a href="/defense/contracts/">Compare historical federal contract obligations →</a></p>}
+  {operatorStory && <p><a href="/satellites/#regulatory">Compare dated FCC orders with civilian catalog coverage →</a></p>}
   {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
   {originalScoreboard && <p><strong>Data update · December 14, 2026</strong> · The $444.2 billion figure reflects the earlier dataset. The <a href="/defense/lhx/">L3Harris filing</a> puts FY2025 revenue at $21.865 billion. The updated 12-company total was $444.8 billion across different fiscal years. <a href="/defense/#common">Check the latest filings and common-year comparison →</a></p>}
   {issuers.length>0 ? <p>{issuers.map(t=><a href={'/defense/financials/#'+t}>{t} quarterly filings → </a>)}</p> :
@@ -117,9 +119,7 @@ const articleSchema = {
           </div>
           <h3><a href={`/news/${r.slug}/`}>{r.title}</a></h3>
         </div>
-      {article.category==='Defense Programs & Contracts' && <p><a href="/defense/contracts/">Compare historical federal contract obligations →</a></p>}
-  {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
-  </article>
+        </article>
     ))}
   </div>
 </BaseLayout>

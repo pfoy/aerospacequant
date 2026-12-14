@@ -1,7 +1,7 @@
 ---
 import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import {releases} from '../../lib/releases'
+import {latestYear,releases} from '../../lib/releases'
 import {dimensions,options,draw,compare,familyOptions} from '../../lib/annual.mjs'
 export function getStaticPaths(){
   return releases.map(data=>({params:{year:String(data.year)},props:{data}}))
@@ -18,6 +18,7 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
       <p>Checked {data.observed.slice(0,10)} · <a href="https://thespacedevs.com/llapi">The Space Devs, Launch Library 2</a>
       <strong id="lag">{data.failedAt?' · Refresh failed, showing last verified release':''}</strong></p>
     </div>
+    {data.year===latestYear && <p><a href="/changes/#launch-week">Weekly launch reports and newsroom coverage →</a> · <a href="/launches/">Civilian schedule changes →</a></p>}
     <form id="filters" hidden>
       {Object.entries(dimensions).map(([k,label])=><label>{label}<select name={k}><option value="">All</option>{options(data.rows,k).map(v=><option>{v}</option>)}</select></label>)}
       <label>LL2 family<select name="family"><option value="">All</option>{familyOptions(data.rows).map(v=><option>{v}</option>)}</select></label>
