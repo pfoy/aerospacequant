@@ -1,5 +1,6 @@
 ---
 import Follow from '../../components/Follow.astro'
+import {outlookRecord} from '../../lib/outlooks.mjs'
 import outlooks from '../../data/outlooks.json'
 import Outlook from '../../components/Outlook.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
@@ -21,7 +22,11 @@ const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','gr
  ...ledger.map(r=>[r.ticker,r.cik,r.year,r.quarter,r.start,r.end,r.revenue,growth(r),r.income,margin(r),r.operatingCash,r.cash,r.checked,
  [...new Set(Object.values(r.sources).flat().map(x=>x.url))].join(' ')])].map(r=>r.join(',')).join('\r\n')
 const financialView={
-  vintage:ledger.map(r=>r.checked).sort().at(-1),
+  vintage:[...ledger.map(r=>r.checked),...outlooks.map(r=>r.disclosed)].sort().at(-1),
+  dates:Object.fromEntries([
+    ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,r.checked]),
+    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,r.disclosed])
+  ]),
   evidence:Object.fromEntries([
     ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,'#'+r.ticker+r.end]),
     ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,'#outlook-'+r.issuer])
@@ -29,7 +34,7 @@ const financialView={
   records:Object.fromEntries([
     ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,
       'USD m · Revenue '+money(r.revenue)+' · Operating income '+money(r.income)+' · Cash flow '+money(r.operatingCash)+' · Cash '+money(r.cash)]),
-    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,'FY'+r.year+' '+r.measure+' · USD m '+r.low+' to '+r.high+' · backlog '+r.backlog])
+    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,outlookRecord(r)])
   ])
 }
 ---
@@ -41,7 +46,8 @@ const financialView={
     <p>{companies.map(t=><a href={'#'+t}>{t} · </a>)}<a download="financials.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download exact dollars</a></p>
   </div>
   <Follow view={financialView}/>
-  <p>Outlook histories · <a href="#outlook-PL">Planet Labs</a> · <a href="#outlook-LMT">Lockheed Martin</a></p>
+  <p>Outlook histories · {companies.filter(t=>outlooks.some(r=>r.issuer===t)).map(t=><a href={'#outlook-'+t}>{t} · </a>)}<a href="/outlooks.csv" download>Download the disclosure history</a></p>
+  <p>Backlog definitions differ across issuers. Each history uses the company’s own basis. A change in the forecast year, scope or measure starts a new comparison.</p>
   <h2>Latest quarter by issuer</h2>
   <p>{cashGrowth.length} of {comparable.length} issuers with comparable figures reported both year-over-year revenue growth and positive quarterly operating cash flow. The ledger covers {companies.length} issuers. Each latest quarter uses the period end shown.</p>
   {excluded.length>0 && <p>Excluded from this count · {excluded.map(r=><a href={'#'+r.ticker}>{r.ticker} ({[growth(r)==null?'no revenue comparison':'',r.operatingCash==null?'missing operating cash flow':''].filter(Boolean).join(', ')}) </a>)}</p>}

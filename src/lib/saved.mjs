@@ -16,6 +16,10 @@ export function difference(before,now){
     const a=before.records[id],b=now.records[id]
     if(a===b)continue
     let kind=a===undefined?'New to view':b===undefined?'Left view':'Revised'
+    if(/^\w+ outlook \d{4}-\d{2}-\d{2}$/.test(id)){
+      if(a===undefined)kind=id.slice(-10)>before.vintage.slice(0,10)?'New disclosure':'Newly covered disclosure'
+      else if(b!==undefined)kind='Updated disclosure record'
+    }
     if(before.stop && now.stop){
       // Both years expand by the same number of months.
       const lastMonth=Number(before.stop.slice(5,7))||1
@@ -46,5 +50,7 @@ export function scopedView(data,location){
     const mission=entries.filter(([key])=>evidence[key]===hash)
     if(mission.length){selected=mission;focus=hash}
   }
-  return {...data,path:pathname+focus,records:Object.fromEntries(selected),focus}
+  const {dates,...view}=data
+  const vintage=dates?selected.map(([id])=>dates[id]).filter(Boolean).sort().at(-1)??data.vintage:data.vintage
+  return {...view,vintage,path:pathname+focus,records:Object.fromEntries(selected),focus}
 }

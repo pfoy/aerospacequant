@@ -23,16 +23,9 @@ export function weeklySchedule(events,week){
   return [state,checks.length+' checks',gaps+' outside sample',day(first.stamp)+' to '+day(last.stamp)].join(' · ')
 }
 
+import {timeline} from './outlooks.mjs'
 export function weeklyOutlooks(rows,week){
-  const previous=new Map(),result=[]
-  for(const entry of [...rows].sort((a,b)=>a.disclosed.localeCompare(b.disclosed))){
-    const key=[entry.issuer,entry.year,entry.measure].join('/')
-    const prior=previous.get(key)
-    if(prior && prior.disclosed<entry.disclosed && week.includes(entry.disclosed))
-      result.push({prior,entry,delta:(entry.low+entry.high-prior.low-prior.high)/2})
-    previous.set(key,entry)
-  }
-  return result
+  return timeline(rows).filter(r=>r.delta!==null && week.includes(r.entry.disclosed))
 }
 
 import {manifest} from './manifest.mjs'

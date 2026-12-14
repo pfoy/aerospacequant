@@ -33,3 +33,10 @@ assert.deepEqual(selected('#PL2026-07-31').records,{'PL Q2':32})
 assert.equal(selected('#unknown').path,'/defense/financials/')
 const missionView=scopedView({records:{a:'Go',b:'Hold'},evidence:{a:'#mission-a',b:'#mission-b'}},{pathname:'/launches/',hash:'#mission-a'})
 assert.deepEqual(missionView.records,{a:'Go'})
+const disclosure='PL outlook 2026-12-10'
+const item={records:{[disclosure]:'new'},dates:{[disclosure]:'2026-12-10'},evidence:{[disclosure]:'#outlook-PL'},vintage:'2026-12-14'}
+const savedOutlook=scopedView(item,{pathname:'/defense/financials/',hash:'#outlook-PL'})
+assert.equal(savedOutlook.vintage,'2026-12-10')
+for(const [vintage,label] of [['2026-12-11','Newly covered disclosure'],['2026-09-03','New disclosure']])
+  assert.equal(difference({vintage,records:{}},savedOutlook)[0].kind,label)
+assert.equal(difference({records:{[disclosure]:'previous'}},savedOutlook)[0].kind,'Updated disclosure record')

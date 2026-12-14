@@ -1,0 +1,82 @@
+"""Read-only comparison of public product pages and CSVs with a tested static build."""
+import argparse
+import hashlib
+from html.parser import HTMLParser
+from pathlib import Path
+import subprocess
+import tempfile
+
+origin='https://aerospacequant.com'
+
+
+class Evidence(HTMLParser):
+    """Compare visible main content, evidence destinations and saved comparison data."""
+    def __init__(self,body):
+        super().__init__()
+        self.in_main=False
+        self.canonical=[]
+        self.parts=[]
+        self.feed(body.decode())
+        self.close()
+
+    def handle_starttag(self,tag,attrs):
+        values=dict(attrs)
+        if tag=='link' and values.get('rel')=='canonical':
+            self.canonical.append(values.get('href'))
+        if tag=='main':
+            self.in_main=True
+        if self.in_main:
+            for name in ['href','data-id','id','download','src']:
+                if values.get(name):
+                    self.parts.append((name,values[name]))
+
+    def handle_endtag(self,tag):
+        if tag=='main':
+            self.in_main=False
+
+    def handle_data(self,data):
+        if self.in_main and data.strip():
+            self.parts.append(('text',' '.join(data.split())))
+
+
+def verify(route,candidate,live):
+    if route.endswith('.csv'):
+        if not candidate or hashlib.sha256(candidate).digest()!=hashlib.sha256(live).digest():
+            raise ValueError('CSV bytes differ')
+        return
+    a,b=Evidence(candidate),Evidence(live)
+    if a.canonical!=[origin+route] or b.canonical!=a.canonical:
+        raise ValueError('Canonical mismatch')
+    if not a.parts or a.parts!=b.parts:
+        raise ValueError('Main content or evidence links differ')
+
+
+def routes(dist):
+    annual=sorted('/launches/'+p.parent.name+'/' for p in (dist/'launches').glob('[0-9][0-9][0-9][0-9]/index.html'))
+    if not annual:
+        raise ValueError('No annual build')
+    return [*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
+            '/outlooks.csv','/obligations.csv','/purchase-orders.csv']
+
+
+def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument('dist',type=Path)
+    args=parser.parse_args()
+    with tempfile.TemporaryDirectory() as work:
+        output=Path(work)/'response'
+        for route in routes(args.dist):
+            candidate=(args.dist/route[1:]/'index.html' if route.endswith('/') else args.dist/route[1:]).read_bytes()
+            status=subprocess.check_output(['curl','-sS','--max-time','45','--compressed','-o',str(output),
+                                            '-w','%{http_code}',origin+route],text=True)
+            if status!='200':
+                raise SystemExit(f'{route} HTTP {status}. Stopping before further requests.')
+            try:
+                verify(route,candidate,output.read_bytes())
+            except ValueError as exc:
+                raise SystemExit(f'{route} {exc}') from exc
+            print('Matched',route)
+
+
+if __name__=='__main__':
+    main()

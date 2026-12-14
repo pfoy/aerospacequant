@@ -66,3 +66,21 @@ for anchor in re.findall(r'href="/launches/#(report-[^"]+)"',weekly):
     assert f'id="{anchor}"' in manifest
 starmind=read('news/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline')
 assert starmind.count('href="/satellites/#regulatory"')==1
+forecasts=list(csv.DictReader((dist/'outlooks.csv').open()))
+source_rows=json.loads(Path('src/data/outlooks.json').read_text())
+assert len(forecasts)==len(source_rows) and 'href="/outlooks.csv"' in finance
+prior={}
+for row in forecasts:
+    key=row['issuer']
+    release=next(r for r in source_rows if r['issuer']==key and r['disclosed']==row['disclosed'])
+    assert row['outlookSource']==release['url'] and row['outlookSource'] in finance
+    assert row['backlogBasis']==release['backlogBasis'] and row['backlogBasis'] in finance
+    assert Decimal(row['midpointUSDm'])==(Decimal(release['low'])+Decimal(release['high']))/2
+    if row['priorDisclosure']:
+        assert row['priorDisclosure']==prior[key]['disclosed']
+        assert Decimal(row['midpointChangeUSDm'])==Decimal(row['midpointUSDm'])-Decimal(prior[key]['midpointUSDm'])
+    prior[key]=row
+    quarter=next(r for r in rows if r['ticker']==key and r['end']==row['quarterEnd'])
+    assert Decimal(row['quarterRevenueUSDm'])*1000000==Decimal(quarter['revenueUSD'])
+    assert row['revenueSources'] and all(url in quarter['filings'] for url in row['revenueSources'].split())
+    assert f'id="outlook-{key}"' in finance

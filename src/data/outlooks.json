@@ -1,22 +1,114 @@
 [
   {
-    "issuer":"PL","year":2027,"measure":"revenue","disclosed":"2026-09-03","end":"2026-07-31",
-    "low":430,"high":441,"backlog":814.863,"nextQuarter":[101,105],
-    "url":"https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm"
+    "issuer": "PL",
+    "year": 2027,
+    "measure": "revenue",
+    "disclosed": "2026-09-03",
+    "end": "2026-07-31",
+    "low": 430,
+    "high": 441,
+    "backlog": 814.863,
+    "nextQuarter": [
+      101,
+      105
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Planet backlog"
   },
   {
-    "issuer":"PL","year":2027,"measure":"revenue","disclosed":"2026-12-10","end":"2026-10-31",
-    "low":430,"high":435,"backlog":778.109,"nextQuarter":[113,118],
-    "url":"https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm"
+    "issuer": "PL",
+    "year": 2027,
+    "measure": "revenue",
+    "disclosed": "2026-12-10",
+    "end": "2026-10-31",
+    "low": 430,
+    "high": 435,
+    "backlog": 778.109,
+    "nextQuarter": [
+      113,
+      118
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Planet backlog"
   },
   {
-    "issuer":"LMT","year":2026,"measure":"sales","disclosed":"2026-07-23","end":"2026-06-28",
-    "low":79750,"high":81750,"backlog":230000,
-    "url":"https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-second-quarter-2026-financial-results"
+    "issuer": "LMT",
+    "year": 2026,
+    "measure": "sales",
+    "disclosed": "2026-07-23",
+    "end": "2026-06-28",
+    "low": 79750,
+    "high": 81750,
+    "backlog": 230000,
+    "url": "https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-second-quarter-2026-financial-results",
+    "scope": "consolidated",
+    "backlogBasis": "Total backlog"
   },
   {
-    "issuer":"LMT","year":2026,"measure":"sales","disclosed":"2026-10-22","end":"2026-09-27",
-    "low":80000,"high":82000,"backlog":292000,
-    "url":"https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-third-quarter-2026-financial-results"
+    "issuer": "LMT",
+    "year": 2026,
+    "measure": "sales",
+    "disclosed": "2026-10-22",
+    "end": "2026-09-27",
+    "low": 80000,
+    "high": 82000,
+    "backlog": 292000,
+    "url": "https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-third-quarter-2026-financial-results",
+    "scope": "consolidated",
+    "backlogBasis": "Total backlog"
+  },
+  {
+    "issuer": "AVAV",
+    "year": 2027,
+    "measure": "revenue",
+    "disclosed": "2026-09-09",
+    "end": "2026-08-01",
+    "low": 2125,
+    "high": 2225,
+    "backlog": 1500,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926106304/avav-20260909xex99d1.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Funded backlog"
+  },
+  {
+    "issuer": "AVAV",
+    "year": 2027,
+    "measure": "revenue",
+    "disclosed": "2026-12-08",
+    "end": "2026-10-31",
+    "low": 2175,
+    "high": 2275,
+    "backlog": 2000,
+    "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Funded backlog"
+  },
+  {
+    "issuer": "LUNR",
+    "year": 2026,
+    "measure": "revenue",
+    "disclosed": "2026-08-13",
+    "end": "2026-06-30",
+    "low": 900,
+    "high": 1000,
+    "backlog": 1800,
+    "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Contracted backlog"
+  },
+  {
+    "issuer": "LUNR",
+    "year": 2026,
+    "measure": "revenue",
+    "disclosed": "2026-11-12",
+    "end": "2026-09-30",
+    "low": 920,
+    "high": 950,
+    "backlog": 1900,
+    "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Contracted backlog"
   }
 ]
