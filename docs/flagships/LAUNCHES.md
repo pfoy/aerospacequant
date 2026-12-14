@@ -4,7 +4,7 @@
 
 **Next chat prompt**
 
-> Work only in AerospaceQuant. Read docs/flagships/README.md, RESEARCH.md and LAUNCHES.md there and the linked runbooks. Start at the first open pass in the [release log](README.md). A0 through A5 have local implementations. Implement it, run the checks, update the release log and identify the next pass. Preserve concurrent newsroom work. Keep changes local pending release instructions.
+> Work only in AerospaceQuant. Read docs/flagships/README.md, RESEARCH.md and LAUNCHES.md there and the linked runbooks. Start at the first open pass in the [release log](README.md). A0 through A5 shipped on December 14. Check the production scorecard for the next refresh, run the checks and update the release log. Preserve concurrent newsroom work. Keep changes local pending release instructions.
 
 ## A0 · Make existing counts trustworthy
 

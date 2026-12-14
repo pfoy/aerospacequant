@@ -12,7 +12,7 @@ Aim to be the public record of the space business. A curious reader can check a 
 
 ## Phase 1 scorecard
 
-Four builds in the founder's strategy, eight reader tasks. **0/8 accepted on the public site under these new criteria.** All eight tasks now have local implementations with varying evidence coverage. See [refresh and recovery instructions](OPERATIONS.md). Count a task once readers can complete it on mobile, inspect sources and freshness, reproduce the answer and still get an honest result after a failed refresh.
+**All four builds and eight reader tasks are live.** Production serves release [2c0a80c](https://github.com/pfoy/aerospacequant/commit/2c0a80cd6853bebdc7c046621779b4995d1e4c7c) from [Cloudflare deployment 30fb18dd](https://30fb18dd.aerospacequant.pages.dev/). The owner waived interactive browser checks for this release. Production HTTP checks verified content and downloads. Compiled interaction tests ran locally. Phone layout and keyboard behavior remain unverified. See [refresh and recovery instructions](OPERATIONS.md).
 
 |Task|Reader question|Evidence required for acceptance|
 |---|---|---|
@@ -25,18 +25,18 @@ Four builds in the founder's strategy, eight reader tasks. **0/8 accepted on the
 |7 · Civilian orbit trends|How is a constellation or station changing?|Observed counts or altitude trends show coverage, missing days and separate regulatory context.|
 |8 · Follow changes|What's changed since my last visit?|Save a view locally, reopen it after a new snapshot and inspect a sourced difference or an explicit unchanged state.|
 
-## Local checkpoint · December 14
+## Production checkpoint · December 14
 
-|Tasks|Working locally|Evidence still needed|
+|Tasks|Public evidence|Follow-up on refresh|
 |---|---|---|
-|1–2|/launches/2026/ with 565 attempts, matched filters, aggregate CSV and LL2 family evidence|Browser checks, reuse review and next real rollover after simulated close|
-|3|/launches/ with 36 observations for four civilian missions and a separate refreshed manifest|First real date change. Repeated reports to date are unchanged|
-|4–5|/defense/financials/ with 21 issuers, 158 fiscal periods and four issuer outlook histories with eight disclosures|All revenue cells covered. Verify remaining income and cash gaps on refresh. Annual hub shows both latest filings and common FY2025|
-|6|/defense/contracts/ with 675,390 June and July transactions covering A/B/C/D and an independent purchase-order check|Synthetic revision and rollback passed. Repeat with a later reporting day|
-|7|/satellites/ with station altitude changes and two checks per sampled operator and four dated FCC records|Continue collection for longer trends|
-|8|/changes/ and local saved views across all five pages|Phone and keyboard verification after compiled DOM tests|
+|1–2|[Launch pace and outcomes](https://aerospacequant.com/launches/2026/) · 565 attempts, matched filters, aggregate CSV and LL2 family evidence|January rollover rehearsed offline. Recheck the real close and provider reuse terms before expanding downloads.|
+|3|[Civilian schedules](https://aerospacequant.com/launches/) · 36 observations for four missions|All nine checks agree on each date. Verify the first real move when one occurs.|
+|4–5|[Financials](https://aerospacequant.com/defense/financials/) · 21 issuers, 158 fiscal periods and [eight disclosures](https://aerospacequant.com/outlooks.csv). [Annual hub](https://aerospacequant.com/defense/) shows latest filings and common FY2025.|All revenue cells covered. Verify remaining income and cash gaps on refresh.|
+|6|[Federal obligations](https://aerospacequant.com/defense/contracts/) · 675,390 transactions covering A/B/C/D. The [full export](https://aerospacequant.com/obligations.csv) and [purchase orders](https://aerospacequant.com/purchase-orders.csv) reconcile. Separate same-day July order files show no revisions.|Repeat on a later reporting day for all types. Late additions, changed recipients and rollback were tested with fixtures.|
+|7|[Civilian orbits](https://aerospacequant.com/satellites/) · Station altitude changes, two checks per sampled operator and four FCC records|Continue collection for longer trends. No matched Starmind catalog sample.|
+|8|[Saved comparisons and weekly changes](https://aerospacequant.com/changes/) · Five product pages support saving. Compiled tests reproduced changed operator evidence and unchanged mission reports.|Recheck on the next release. Browser verification was skipped at owner request.|
 
-**Next pass** is live HTTP and export verification. The owner authorized production release on December 14 and waived the interactive browser checks for this release. Record those checks as skipped. Keep observed evidence and outstanding real refresh checks separate from deployment status.
+**Next pass** is maintenance. Keep newsroom changes separate. Use the operations checklist to reconcile the next real source revisions. No recurring jobs were added.
 
 ## Sequence and checkpoints
 
@@ -145,3 +145,4 @@ At each checkpoint record the artifact, checks, public status, remaining gaps an
 - 2026-12-14 · J4 · Checked all 309 product fragments across 117 HTML pages for a unique destination and added the audit to tests/check.sh. No missing or duplicate targets. Next J5 compare deployed product evidence with the candidate build and document the outstanding gates.
 - 2026-12-14 · J5 · Added read-only release comparison for canonical URLs, main content, evidence destinations and three CSVs. Local tests accepted the exact build and rejected changed evidence, links, canonical and CSV data. Public check stopped on /launches/2026/ HTTP 404. Last Chrome QA tab no longer exists. Next J6 verify checkpoint and release status.
 - 2026-12-14 · J6 · Owner authorized production and waived browser checks. All 86 current sitemap entries remain, with three indexable product additions. Newsroom JSON matches current main. Exact output passed TypeScript, 117 pages, 309 anchors, exports, offline checks, facts and compiled interactions. 17 short pages, 2/3/0/0% repetition. Next J7 production upload and HTTP verification.
+- 2026-12-14 · J7 · Released 2c0a80c to aerospacequant.com through Cloudflare Pages deployment 30fb18dd. Initial /changes/ 404 cleared during propagation. All seven public product pages matched the tested evidence and canonical URLs. Three CSV downloads, four scripts and the homepage matched byte for byte. Verified all 57 newsroom URLs in the sitemap and fetched the latest three articles. The homepage links to the manifest. Interactive browser checks were waived. Next maintenance pass is a later source refresh.
