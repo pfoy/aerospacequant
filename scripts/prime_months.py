@@ -1,6 +1,6 @@
 """Publish only fully reconciled signed federal contract aggregates."""
-from datetime import date,timedelta
-import argparse,calendar,hashlib,json,shutil
+from datetime import date,timedelta,datetime,timezone
+import argparse,calendar,hashlib,json,shutil,tempfile
 from pathlib import Path
 from obligations import root,months,load,cents,summarize,bridge
 
@@ -35,8 +35,9 @@ def windows(packets):
         raise ValueError('Missing closing window')
 
 
-def monthly(directory,packets,orders):
-    records={}
+def monthly(directory,packets,orders,records=None):
+    if records is None:
+        records={}
     sources=[]
     breakdown={k:[0,0] for k in types}
     bridges=[]
@@ -71,25 +72,118 @@ def monthly(directory,packets,orders):
     return dict(**report,types=breakdown,sources=sources,ordersBridge=bridges)
 
 
+def reconcile(before,after,old_totals,new_totals):
+    result=[]
+    for i,month in enumerate(months):
+        a={k:v for k,v in before.items() if v['action_date'].startswith(month)}
+        b={k:v for k,v in after.items() if v['action_date'].startswith(month)}
+        diff=bridge(a,b)
+        if (sum(map(cents,a.values()))!=old_totals[i] or sum(map(cents,b.values()))!=new_totals[i]
+                or old_totals[i]+sum(diff[k] for k in ('added','removed','revisions'))!=new_totals[i]):
+            raise ValueError('Unreconciled monthly revision')
+        result.append(dict(month=month,prior=old_totals[i],current=new_totals[i],
+                           addedCount=len(b.keys()-a.keys()),removedCount=len(a.keys()-b.keys()),**diff))
+    return result
+
+
+def read_packets(folder):
+    return [json.loads(path.read_text()) for path in sorted(folder.glob('2026-*.json'))]
+
+
+def snapshot_id(packets):
+    return hashlib.sha256(json.dumps(packets,sort_keys=True).encode()).hexdigest()
+
+
+def later(previous,current):
+    def instant(s):
+        dt=datetime.fromisoformat(s['checked'])
+        if dt.tzinfo is None or dt>datetime.now(timezone.utc):
+            raise ValueError('Invalid retrieval time')
+        return dt.astimezone(timezone.utc).date()
+    if (min(map(instant,current))<=max(map(instant,previous))
+            or {s['file'] for s in previous} & {s['file'] for s in current}):
+        raise ValueError('Need a complete new set of downloads from a later UTC day')
+
+
+def folder_for(key):
+    if key=='baseline':
+        return archive
+    if len(key)!=64 or any(c not in 'abcdef0123456789' for c in key):
+        raise ValueError('Invalid archive key')
+    return archive/key
+
+
+def replay(key,orders):
+    folder=folder_for(key)
+    packets=read_packets(folder)
+    if key!='baseline' and snapshot_id(packets)!=key:
+        raise ValueError('Archive manifest mismatch')
+    rows={}
+    report=monthly(folder,packets,orders,rows)
+    return report,rows
+
+
+def preserve(packets,key):
+    folder=folder_for(key)
+    if not folder.exists():
+        with tempfile.TemporaryDirectory(dir=archive) as tmp:
+            candidate=Path(tmp)/'snapshot'
+            candidate.mkdir()
+            for packet in packets:
+                name=packet['status']['file_name']
+                shutil.copy2(stage/name,candidate/name)
+                start=packet['query']['filters']['time_period'][0]['start_date']
+                (candidate/(start+'.json')).write_text(json.dumps(packet,indent=2))
+            if snapshot_id(read_packets(candidate))!=key:
+                raise ValueError('Staged manifest changed')
+            for packet in packets:
+                if hashlib.sha256((candidate/packet['status']['file_name']).read_bytes()).hexdigest()!=packet['sha256']:
+                    raise ValueError('Staged ZIP changed')
+            candidate.rename(folder)
+    else:
+        if snapshot_id(read_packets(folder))!=key:
+            raise ValueError('Conflicting archive')
+        for packet in packets:
+            if hashlib.sha256((folder/packet['status']['file_name']).read_bytes()).hexdigest()!=packet['sha256']:
+                raise ValueError('Conflicting ZIP')
+
+
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--stage',action='store_true',help='Validate new downloads before archiving')
+    parser.add_argument('--stage',action='store_true',help='Preview a later complete download without publishing')
+    parser.add_argument('--promote',help='Promote the reviewed stage digest')
     args=parser.parse_args()
-    folder=stage if args.stage else archive
-    packets=[json.loads(path.read_text()) for path in folder.glob('2026-*.json')]
-    pilot=json.loads((root/'src/data/obligations.json').read_text())
-    report=monthly(folder,packets,load(root/'pipeline'/pilot['file'],92735))
-    print(report['count'],report['total'],report['types'],report['ordersBridge'])
-    if any(d['changed'] or d['added'] or d['removed'] for d in report['ordersBridge']):
-        raise ValueError('Order sample changed. Review before publishing')
-    if args.stage:
-        archive.mkdir(exist_ok=True)
-        for packet in packets:
-            name=packet['status']['file_name']
-            shutil.copy2(stage/name,archive/name)
-            start=packet['query']['filters']['time_period'][0]['start_date']
-            (archive/(start+'.json')).write_text(json.dumps(packet,indent=2))
     target=root/'src/data/prime-months.json'
+    active=json.loads(target.read_text()) if target.exists() else {}
+    history=active.get('history',['baseline'])
+    pilot=json.loads((root/'src/data/obligations.json').read_text())
+    orders=load(root/'pipeline'/pilot['file'],92735)
+    if args.stage or args.promote:
+        packets=read_packets(stage)
+        key=snapshot_id(packets)
+        if args.promote and args.promote!=key:
+            raise ValueError('Stage differs from reviewed digest')
+        rows={}
+        report=monthly(stage,packets,orders,rows)
+        history=history+[key]
+    else:
+        report,rows=replay(history[-1],orders)
+    print(report['count'],report['total'],report['types'],report['ordersBridge'])
+    if len(history)>1:
+        prior,before=replay(history[-2],orders)
+        later(prior['sources'],report['sources'])
+        diff=reconcile(before,rows,prior['total'],report['total'])
+        report.update(history=history,previousSources=prior['sources'],revisions=diff)
+        print(json.dumps(diff,indent=2))
+        if args.stage or args.promote:
+            if prior['sources']!=active['sources'] or prior['total']!=active['total']:
+                raise ValueError('Published baseline differs from archived inputs')
+            print('Review digest',key)
+            if not args.promote:
+                return
+            preserve(packets,key)
+    elif any(any(d.values()) for d in report['ordersBridge']):
+        raise ValueError('Baseline order reconciliation failed')
     tmp=target.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(report))
     tmp.replace(target)

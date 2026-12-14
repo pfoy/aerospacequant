@@ -27,15 +27,32 @@ def add(mission,at,report):
     if events and events[-1]['checked']>=at:
         return
     if events and events[-1]['report']==report:
+        events[-1]['checks'].append(at)
         events[-1]['checked']=at
     else:
-        events.append(dict(first=at,checked=at,report=report))
+        events.append(dict(first=at,checked=at,report=report,checks=[at]))
+
+
+def import_capture(history,file):
+    stamp=datetime.fromtimestamp(file.stat().st_mtime,timezone.utc)
+    rows=json.loads(file.read_text())
+    if stamp>datetime.now(timezone.utc) or not isinstance(rows,list) or len(rows)!=12:
+        raise ValueError('Expected an original twelve-row capture')
+    for r in rows:
+        if (not r['id'] or not r['name'] or not r['status']['abbrev']
+                or datetime.fromisoformat(r['net'].replace('Z','+00:00')).tzinfo is None
+                or not r['url'].startswith('https://ll.thespacedevs.com/')):
+            raise ValueError('Incomplete schedule entry')
+    at=stamp.isoformat(timespec='seconds')
+    if history and at<=max(m['events'][-1]['checked'] for m in history.values()):
+        return
+    observe(history,rows,at)
 
 
 if __name__=='__main__':
     history=json.loads(target.read_text()) if target.exists() else {}
     for file in sorted(map(Path,sys.argv[1:]),key=lambda p:p.stat().st_mtime):
-        observe(history,json.loads(file.read_text()),datetime.fromtimestamp(file.stat().st_mtime,timezone.utc).isoformat(timespec='seconds'))
+        import_capture(history,file)
     tmp=target.with_suffix('.json.tmp')
     tmp.write_text(json.dumps(history,indent=2))
     tmp.replace(target)

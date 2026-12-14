@@ -7,6 +7,8 @@ import {money,change,pp,share,codes,summary} from '../../lib/contracts'
 const {table,services,totals}=summary(false)
 const source='https://files.usaspending.gov/generated_downloads/'
 const vintage=report.sources.map(s=>s.checked).sort().at(-1)
+type Revision={month:string,prior:number,current:number,addedCount:number,removedCount:number,added:number,removed:number,revisions:number,changed:number,reassigned:number}
+const {previousSources=[],revisions=[]}=report as typeof report & {previousSources?:typeof report.sources,revisions?:Revision[]}
 const metrics=[
   ...services.map(([name,v])=>({name,v,anchor:'#services'})),
   ...table.map(([id,n,v])=>({name:id||n,v,anchor:'#recipients'})),
@@ -20,7 +22,7 @@ const view={vintage,scope:'DoD-ABCD-2026-06-07',
   <div class="page-header">
     <a href="/defense/">Defense desk</a>
     <h1>Defense contract obligations</h1>
-    <p class="lead">Net obligations rose from {money(totals[0])} in June to {money(totals[1])} in July 2026. The comparison covers {report.count.toLocaleString('en-US')} prime transactions under the Department of Defense awarding agency filter.</p>
+    <p class="lead">Net obligations went from {money(totals[0])} in June to {money(totals[1])} in July 2026. The comparison covers {report.count.toLocaleString('en-US')} prime transactions under the Department of Defense awarding agency filter.</p>
     <p>Downloaded {vintage?.slice(0,10)} · <a href="#sources">Federal extracts</a> · <a href="/obligations.csv" download>All recipients, services and award types (CSV)</a></p>
   </div>
   <Follow view={view}/>
@@ -50,8 +52,21 @@ const view={vintage,scope:'DoD-ABCD-2026-06-07',
   <h2 id="sources">Federal downloads and revisions</h2>
   <p>We use the most recently modified record per transaction key and sum federal action obligations in cents. These figures measure commitments. Ceilings, cash outlays, announcements and supplier sales are separate measures.</p>
   <ul>{report.sources.map(s=><li><a href={source+s.file}>{s.start_date} through {s.end_date}</a> · {s.count.toLocaleString('en-US')} rows · checked {s.checked.slice(0,19)} UTC</li>)}</ul>
+  {revisions.length ? <>
+    <h3>Changes since the previous download</h3>
+    <p>Previous files {previousSources.map(s=><a href={source+s.file}>{s.start_date} to {s.end_date} (checked {s.checked.slice(0,10)}) </a>)}</p>
+    <p>Add the three signed adjustments to the earlier total. A changed action month counts as a removal in one month and an addition in the other. Recipient changes can leave dollars unchanged.</p>
+    {revisions.map(d=><section>
+      <h4>{d.month}</h4>
+      <p>{money(d.prior)} previously · {money(d.current)} now</p>
+      <ul><li>{d.addedCount} added · {money(d.added)}</li>
+      <li>{d.removedCount} removed · {money(d.removed)}</li>
+      <li>{d.changed} updated · {money(d.revisions)} net · {d.reassigned} changed recipient ID</li></ul>
+    </section>)}
+  </> : <p>First full download. A later reporting day is needed to measure revisions across all four types.</p>}
   <h3>Purchase order cross-check</h3>
-  <p>Code B totals tie to a <a href={source+orders.file}>separate two-month download</a>. A <a href={source+orders.check}>July-only check</a> reconciled {money(orders.total[1])} to {money(orders.revised)}. Additions {money(orders.diff.added)}, removals {money(orders.diff.removed)}, revisions {money(orders.diff.revisions)}. {orders.diff.reassigned} recipient IDs changed. <a href="/purchase-orders.csv" download>Download the purchase order comparison</a>.</p>
-  <p>The extracts were generated on the same day. Later corrections remain possible. <a href="https://www.usaspending.gov/data/about-the-data-download.pdf#page=9">USAspending documents a 90-day publication delay</a>. Recent months may be incomplete and are omitted.</p>
+  <p>Compare current code B totals with the December 14 <a href={source+orders.file}>separate two-month download</a>. A <a href={source+orders.check}>July-only check</a> reconciled {money(orders.total[1])} to {money(orders.revised)}. Additions {money(orders.diff.added)}, removals {money(orders.diff.removed)}, revisions {money(orders.diff.revisions)}. {orders.diff.reassigned} recipient IDs changed. <a href="/purchase-orders.csv" download>Download the purchase order comparison</a>.</p>
+  {report.ordersBridge.map((d,i)=><p>{i===0?'June':'July'} · {money(orders.total[i])} originally · {money(report.types.B[i])} in the full extract. Additions {money(d.added)}, removals {money(d.removed)}, revisions {money(d.revisions)}. {d.reassigned} recipient IDs changed.</p>)}
+  <p>The two independent purchase order extracts were generated on the same day. Later corrections remain possible. <a href="https://www.usaspending.gov/data/about-the-data-download.pdf#page=9">USAspending documents a 90-day publication delay</a>. Recent months may be incomplete and are omitted.</p>
 </BaseLayout>
 <style>h2,h3{margin:26px 0 12px;scroll-margin-top:80px}td{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th{white-space:normal}small{color:var(--ink-secondary)}tfoot{font-weight:bold}@media(max-width:650px){td,th{padding:10px 6px;font-size:12px}th:first-child{min-width:130px}}</style>

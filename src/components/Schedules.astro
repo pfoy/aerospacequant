@@ -23,6 +23,10 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
         {i>0 && <p>{shift(m.events[i-1].report,e.report)} · Observed between {utc(m.events[i-1].checked)} and {utc(e.first)}</p>}
       </li>)}</ol>
     </details>}
+    <details>
+      <summary>Observation times ({m.events.flatMap(e=>e.checks).length})</summary>
+      <ul>{m.events.map(e=><li>{reportText(e.report)} · {e.checks.map(utc).join(', ')}</li>)}</ul>
+    </details>
     <a href={m.url}>Current LL2 record →</a>
   </section>
 })}

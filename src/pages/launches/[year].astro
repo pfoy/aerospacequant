@@ -2,7 +2,7 @@
 import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import {releases} from '../../lib/releases'
-import {dimensions,options,draw,compare} from '../../lib/annual.mjs'
+import {dimensions,options,draw,compare,familyOptions} from '../../lib/annual.mjs'
 export function getStaticPaths(){
   return releases.map(data=>({params:{year:String(data.year)},props:{data}}))
 }
@@ -20,6 +20,7 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
     </div>
     <form id="filters" hidden>
       {Object.entries(dimensions).map(([k,label])=><label>{label}<select name={k}><option value="">All</option>{options(data.rows,k).map(v=><option>{v}</option>)}</select></label>)}
+      <label>LL2 family<select name="family"><option value="">All</option>{familyOptions(data.rows).map(v=><option>{v}</option>)}</select></label>
       <label>Group by<select name="by">{Object.entries(dimensions).map(([k,v])=><option value={k}>{v}</option>)}</select></label>
       <label><input name="exclude" type="checkbox" value="1"/> Exclude SpaceX</label>
       <button type="reset">Reset filters</button><a id="export" download={data.year+'-attempts.csv'}>Download CSV</a>
@@ -29,8 +30,9 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
     <div id="report" set:html={draw(data,new URLSearchParams())}/>
     <h2>How to read this comparison</h2>
     <p>Each distinct orbital attempt in the LL2 previous feed counts once by UTC NET date. Geography and site refer to the launch location. Both years use identical filters. Change is the later count minus the earlier count. A provider absent in one window contributes zero there.</p>
+    <p>A vehicle can belong to several LL2 families. Choose one family to count each matching attempt once. Adding overlapping families would count some attempts twice. Unmapped means LL2 supplied no family. Expand the attempt lists to check names and IDs against each source.</p>
     <p>Contributions describe volume. They cannot establish causes, payload mass or future performance. The source may revise older records. <a href={data.batches[0].pages[0]}>Prior refresh query</a> · <a href={data.batches[1].pages[0]}>Current refresh query</a></p>
-    <script type="application/json" id="ledger" set:html={JSON.stringify({...data,rows:data.rows.map(({id,net,provider,country,vehicle,vehicleId,site,status,url,ordinal}:any)=>({id,net,provider,country,vehicle,vehicleId,site,status,url,ordinal}))}).replaceAll('<','\\u003c')}/>
+    <script type="application/json" id="ledger" set:html={JSON.stringify({...data,rows:data.rows.map(({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal}:any)=>({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal}))}).replaceAll('<','\\u003c')}/>
   </article>
 </BaseLayout>
 <script>

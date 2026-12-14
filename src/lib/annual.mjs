@@ -3,11 +3,16 @@ const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 export const value=(r,k)=>(r[k]||'Unknown')+(k==='vehicle'&&r.vehicleId?' #'+r.vehicleId:'')
 export const options=(rows,k)=>[...new Set(rows.map(r=>value(r,k)))].sort()
 const signed=x=>x>0?'+'+x:String(x)
+export function memberships(row){
+  return row.families?.length?row.families.map(([id,name])=>name+' #'+id):['Unmapped']
+}
+export const familyOptions=rows=>[...new Set(rows.flatMap(memberships))].sort()
 export function compare(data,params){
   const years=[data.year-1,data.year]
   const keys=Object.keys(dimensions)
   const group=keys.includes(params.get('by'))?params.get('by'):'provider'
   const sample=data.rows.filter(r=>keys.every(k=>!params.get(k)||value(r,k)===params.get(k))&&
+    (!params.get('family')||memberships(r).includes(params.get('family')))&&
     !(params.get('exclude')==='1'&&r.provider==='SpaceX'))
   const pair=rows=>years.map(y=>rows.filter(r=>+r.net.slice(0,4)===y).length)
   const counts=pair(sample)
@@ -52,8 +57,8 @@ export function outcomes(rows){
 }
 function evidence(rows,title){
   return '<details><summary>'+title+' · '+rows.length+'</summary>'+table(
-    ['UTC date','Configuration','Provider','Site','Outcome','LL2'],
-    rows.map(r=>[r.net.slice(0,10),esc(value(r,'vehicle')),esc(value(r,'provider')),esc(value(r,'site')),
+    ['UTC date','Configuration','LL2 families','Provider','Site','Outcome','LL2'],
+    rows.map(r=>[r.net.slice(0,10),esc(value(r,'vehicle')),esc(memberships(r).join(', ')),esc(value(r,'provider')),esc(value(r,'site')),
       esc(r.status),'<a href="'+esc(r.url)+'">#'+r.ordinal+'</a>']))+'</details>'
 }
 function results(data,sample,years){
@@ -66,7 +71,7 @@ function results(data,sample,years){
 export function cohortParams(search){
   const supplied=new URLSearchParams(search)
   const clean=new URLSearchParams()
-  for(const key of Object.keys(dimensions)){
+  for(const key of [...Object.keys(dimensions),'family']){
     const v=supplied.get(key)
     if(v)clean.set(key,v)
   }

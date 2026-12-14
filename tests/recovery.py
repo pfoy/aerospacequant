@@ -32,3 +32,11 @@ for at,row in enumerate([mission,mission,dict(mission,id='b',name='Other'),missi
     schedules.observe(history,[row],str(at))
 events=history['a']['events']
 assert len(events)==3 and events[0]['checked']=='2' and events[1]['report'] is None and events[-1]['report']
+assert events[0]['checks']==['1','2']
+with tempfile.TemporaryDirectory() as work:
+    file=Path(work)/'ll2_upcoming.json'
+    file.write_text(json.dumps([mission]))
+    try:schedules.import_capture(history,file)
+    except ValueError:pass
+    else:raise AssertionError('Accepted partial schedule')
+    assert len(history['a']['events'])==3
