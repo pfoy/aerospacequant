@@ -1,5 +1,337 @@
 [
   {
+    "slug": "spacex-and-tesla-end-merger-talks-after-failing-to-agree-on-valuation",
+    "title": "SpaceX and Tesla End Merger Talks After Failing to Agree on Valuation",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-14T22:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/spacex-and-tesla-end-merger-talks-after-failing-to-agree-on-valuation.jpg",
+    "imageAlt": "File photo: aerial view of a SpaceX Falcon 9 rocket on Launch Complex 39A at NASA's Kennedy Space Center, with the Vehicle Assembly Building behind it, February 18, 2017",
+    "imageCredit": "NASA/Kim Shiflett",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20170218-PH_KLS01_0114",
+    "excerpt": "Both companies told the SEC on December 7 that their special committees could not agree on price and other terms, ended talks on a combination and dissolved the committees.",
+    "keyTakeaways": [
+      "SpaceX and Tesla each filed a Form 8-K on December 7, 2026 saying merger discussions had ended after their special committees could not agree on terms, including valuation.",
+      "Tesla dissolved its special committee and ended its advisers' engagements; SpaceX's board dissolved its committee and said SpaceX will focus on its stand-alone strategy.",
+      "TechCrunch reported Tesla shares were set to open down about 9% on December 7, while SpaceX shares were up slightly before the market opened."
+    ],
+    "body": [
+      "SpaceX and Tesla have ended talks on combining the two Elon Musk-led companies. In separate Form 8-K filings with the Securities and Exchange Commission on Monday, December 7, 2026, both said their special committees could not reach agreement on terms. Tesla's filing says the committees were \"unable to reach agreement on the terms, including among other things, with respect to valuation,\" and that \"the companies have terminated discussions regarding a potential business combination.\"",
+      "Tesla said its board had formed a special committee to explore deepening its relationship with SpaceX, which could include a business combination. That committee has now been dissolved and the engagements of its advisers have been terminated, according to the filing, which is signed by Tesla General Counsel Brandon Ehrhart.",
+      "SpaceX's filing, signed by Chief Financial Officer Bret Johnsen, says the parties \"were unable to reach agreement on price and other terms.\" Its special committee has discontinued its evaluation of a combination with Tesla, the board has dissolved the committee, and \"SpaceX will continue to focus on executing its stand-alone strategy and mission,\" the company said.",
+      "The committees were set up in October 2026, TechCrunch reported, after merger talk gained momentum following xAI's merger into SpaceX in February and SpaceX's initial public offering in June. TechCrunch also cited a Wall Street Journal report that a deal could have forced Tesla to sell its China operations because of SpaceX's U.S. defense contracts. On the morning of December 7, Tesla shares were set to open down about 9%, while SpaceX shares were up slightly in pre-market trading, TechCrunch reported.",
+      "Neither filing rules out future talks, and neither gives a figure for the valuations the two sides discussed. The two 8-K filings are the companies' only formal statements on the outcome.",
+      "SpaceX's upcoming launches are listed in AerospaceQuant's Launch Tracker, drawn from the Launch Library 2 manifest."
+    ],
+    "sources": [
+      {
+        "label": "Tesla, Inc. Form 8-K, Item 8.01 (Dec. 7, 2026), SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+      },
+      {
+        "label": "Space Exploration Technologies Corp. Form 8-K, Item 8.01 (Dec. 7, 2026), SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+      },
+      {
+        "label": "TechCrunch: Tesla, SpaceX call off merger over disagreements on valuation (Dec. 7, 2026)",
+        "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "I do think there's a lot of merit to combining the companies as we are pretty much in the superintelligence singularity",
+          "attribution": "Elon Musk",
+          "role": "SpaceX and Tesla; remarks in October 2026, as quoted by TechCrunch"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "f-15ex-directs-anduril-yfq-44a-fury-to-fire-aim-120-at-live-target",
+    "title": "F-15EX Directs Anduril YFQ-44A Fury to Fire AIM-120 at a Live Target",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-14T22:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/f-15ex-directs-anduril-yfq-44a-fury-to-fire-aim-120-at-live-target.jpg",
+    "imageAlt": "A U.S. Air Force F-15EX Eagle II flies alongside a YFQ-44A Fury Collaborative Combat Aircraft during Emerald Flag at Tyndall Air Force Base, Florida, on Dec. 9, 2026",
+    "imageCredit": "U.S. Air Force photo by Tech. Sgt. William O'Brien (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:U.S._Air_Force_F-15EX_Eagle_II_flies_alongside_a_U.S._Air_Force_YFQ-44A_during_Emerald_Flag_-_Tyndall_Air_Force_Base,_Florida_-_Dec_9_2026.jpg",
+    "excerpt": "Gen. Ken Wilsbach, flying an F-15EX at Emerald Flag, tasked an Anduril Fury drone to fire an AIM-120 at a live target, the first CCA shot that was not at a digital target.",
+    "keyTakeaways": [
+      "Air Force Chief of Staff Gen. Ken Wilsbach flew an F-15EX Eagle II that tasked an Anduril YFQ-44 Fury Collaborative Combat Aircraft to fire an AIM-120 AMRAAM at a live target during the Emerald Flag test event in Florida, the Air Force announced Dec. 11, according to DefenseScoop and Air & Space Forces Magazine.",
+      "Every earlier CCA missile shot, Fury's in July and General Atomics' YFQ-42A Vengeance shot in November, was fired at a simulated digital target; the Air Force has not said whether this missile hit.",
+      "The Fury flew with Shield AI's Hivemind autonomy software, while Air Force Secretary Troy Meink flew an F-16 alongside a Vengeance running Collins Aerospace autonomy software."
+    ],
+    "body": [
+      "An Anduril-built Collaborative Combat Aircraft (CCA) has fired an air-to-air missile at a live target for the first time, on orders from a crewed fighter. Air Force Chief of Staff Gen. Ken Wilsbach flew an F-15EX Eagle II that tasked a YFQ-44 Fury to launch an AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM), DefenseScoop and Air & Space Forces Magazine reported on December 14, citing a Department of the Air Force announcement on December 11. The Aviationist reported the same account on December 12.",
+      "The shot was part of Emerald Flag, a test event hosted by the 96th Test Wing at Eglin Air Force Base, Florida, during the week of December 7. Air & Space Forces Magazine describes it as the first large-force engagement exercise for CCAs, with two YFQ-42A Vengeance and two YFQ-44 Fury drones taking part from Eglin and nearby Tyndall Air Force Base. Four of the drones flew from Creech Air Force Base, Nevada, to Eglin on December 3 without refueling or crewed escorts, the magazine reported.",
+      "The Air Force release does not say whether the missile destroyed the target, DefenseScoop noted, and none of the three outlets describes the target itself. Anduril referred questions to the Air Force. The Fury was flying with Shield AI's Hivemind mission autonomy software, according to DefenseScoop and Air & Space Forces Magazine.",
+      "The live target is what sets this shot apart. Fury fired the program's first AIM-120 in July, at a digital target over the Mojave Desert. In November, General Atomics' YFQ-42A released an AMRAAM from its internal weapons bay over the China Lake range, also at a digital target, as AerospaceQuant reported in \"YFQ-42A Vengeance Fires Live Missile From Internal Bay in First CCA Shot.\" DefenseScoop notes Fury carries its missile on an external wing mount, while Vengeance carries it internally.",
+      "Vengeance also flew at Emerald Flag. Air Force Secretary Troy Meink flew an F-16 alongside a YFQ-42A running Collins Aerospace's mission autonomy software, Air & Space Forces Magazine reported. DefenseScoop said the release does not state whether Vengeance fired a weapon during the event, and General Atomics did not respond in time for its story.",
+      "\"Teaming with these semi-autonomous systems provides our aircrew with unparalleled tactical options in contested airspace,\" Meink said in the Air Force release, as quoted by both outlets. Anduril and General Atomics both hold Increment 1 production contracts, DefenseScoop reported. Days before Emerald Flag, on December 7, Anduril said two Fury aircraft had flown autonomous tests in which airmen in an F-16 and an F-15E directed the drones through tactical maneuvers, according to DefenseScoop."
+    ],
+    "sources": [
+      {
+        "label": "DefenseScoop: F-15 tasks Anduril CCA drone with missile live fire in program first (Dec. 14, 2026)",
+        "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Here's What Collaborative Combat Aircraft Did at Emerald Flag Exercise (Dec. 14, 2026)",
+        "url": "https://www.airandspaceforces.com/heres-what-collaborative-combat-aircraft-did-at-emerald-flag-exercise-and-how-air-force-chief-wilsbach-played-a-part/"
+      },
+      {
+        "label": "The Aviationist: F-15EX Eagle II Tasks YFQ-44 CCA to Fire AIM-120 at Live Target for the First Time (Dec. 12, 2026)",
+        "url": "https://theaviationist.com/2026/12/12/f-15ex-eagle-ii-tasks-yfq-44-cca-to-fire-aim-120/"
+      },
+      {
+        "label": "U.S. Air Force: Collaborative Combat Aircraft test multi-domain airpower (Dec. 11 release; af.mil blocked automated access, details via the outlets above)",
+        "url": "https://www.af.mil/News/Article-Display/Article/4674439/collaborative-combat-aircraft-test-multi-domain-airpower/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We're pushing the envelope faster than ever before to deliver new capabilities to our warfighters.",
+          "attribution": "Gen. Ken Wilsbach",
+          "role": "Chief of Staff, U.S. Air Force (Air Force release, as quoted by DefenseScoop and Air & Space Forces Magazine)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "oshkosh-defense-wins-152m-marine-corps-deal-as-second-jltv-supplier",
+    "title": "Oshkosh Wins $152M Marine Corps Deal to Return as Second JLTV Supplier",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-14T22:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/oshkosh-defense-wins-152m-marine-corps-deal-as-second-jltv-supplier.jpg",
+    "imageAlt": "File photo: Marines of the 31st Marine Expeditionary Unit offload Joint Light Tactical Vehicles during exercise Talisman Sabre 23 at Midge Point, Australia, on July 25, 2023",
+    "imageCredit": "U.S. Marine Corps photo via DVIDS (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:31st_MEU_Marines_offload_from_JLTVs_at_Midge_Point.jpg",
+    "excerpt": "The Marines picked Oshkosh as a second JLTV source in a $152M deal for fewer than 300 A1 trucks, due from June 2027, after receiving no field-ready A2s from AM General.",
+    "keyTakeaways": [
+      "Oshkosh Defense said on December 11 that the Marine Corps selected it as a second production source for the Joint Light Tactical Vehicle (JLTV), with a contract worth up to $152 million to produce and support the JLTV A1.1.",
+      "The Marine Corps told Breaking Defense the deal covers fewer than 300 A1 vehicles, that it expects to place its first order by the end of December, and that deliveries should start by June 2027.",
+      "The service said it has not received any field-ready A2 JLTVs from AM General, which won the follow-on production contract from Oshkosh in 2023."
+    ],
+    "body": [
+      "Oshkosh Defense is returning to build Joint Light Tactical Vehicles (JLTVs) for the Marine Corps. The company said on Friday, December 11, that the Marine Corps had selected it as a second production source for the vehicle, with a $152 million contract to produce and support its JLTV A1.1, according to Breaking Defense, Defense Daily and FOX11. The Pentagon's contract announcement for December 11 lists the award as a firm-fixed-price indefinite-delivery/indefinite-quantity (IDIQ) contract worth up to $152 million, as reported by The Defense Post and HigherGov. AerospaceQuant first noted the award in its December 11 contracts roundup, \"BAE Systems Leads Dec. 11 Pentagon Awards With $421M F-16 IFF Contract.\"",
+      "The $152 million is a ceiling, not money in hand. According to The Defense Post, the Marine Corps will obligate the minimum order after award and fund the rest through later orders. Work will be done in Oshkosh, Wisconsin, and is expected to finish in fiscal 2028. The contract was placed without full and open competition, on grounds of \"unusual and compelling urgency.\"",
+      "The Marine Corps gave Breaking Defense the numbers the announcement left out. The contract covers fewer than 300 A1 vehicles, the service said; it expects to place its first order by the end of this month, and A1 vehicles are expected to start arriving by June 2027. On those figures, the ceiling works out to more than $500,000 per vehicle including support, an AerospaceQuant calculation that will change with the final order mix.",
+      "The urgency is about deliveries. \"To mitigate ongoing JLTV delivery delays, the Marine Corps identified a second source of supply for the platform,\" Jenn Moore, program manager for motor transport at Portfolio Acquisition Executive Marine Corps, told Breaking Defense. The Marine Corps also said it has not received any \"field-ready\" A2 JLTVs. AM General won the follow-on JLTV production contract for the A2 variant in 2023, ending Oshkosh's run as sole supplier under its 2015 contract, and AM General's CEO said in June that he expects to reach full-rate production by 2027, Breaking Defense reported. AM General did not immediately respond to the outlet.",
+      "\"This is about making sure Marines get the vehicles they need, when they need them,\" Jeff Heggemeier, vice president and general manager of Oshkosh Defense, said in the company's statement. Oshkosh said it will work with the Marine Corps to confirm contract scope, schedule and requirements, building on its existing production line and supplier network. The company had pitched a production bridge that it said could reach 1,200 JLTVs a year and put the first vehicles with Marines within 10 months, Breaking Defense reported.",
+      "In May, the Marine Corps had asked industry about an additional supplier for up to 7,500 vehicles and 4,000 trailers, The Defense Post reported, so this first award covers a small slice of that potential demand. Oshkosh parent Oshkosh Corporation trades on the NYSE as OSK."
+    ],
+    "sources": [
+      {
+        "label": "Breaking Defense: Oshkosh Defense tapped as second JLTV supplier for Marine Corps, firm says (Dec. 14, 2026)",
+        "url": "https://breakingdefense.com/2026/12/oshkosh-defense-tapped-as-second-jltv-supplier-for-marine-corps-firm-says/"
+      },
+      {
+        "label": "The Defense Post: US Marine Corps Fast-Tracks Oshkosh Light Tactical Vehicle Buy in $152M Deal (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-marine-corps-fast-tracks-oshkosh-light-tactical-vehicle-buy-in-152m-deal/"
+      },
+      {
+        "label": "Defense Daily: Marines Select Oshkosh Defense To Return To JLTV Program As Second Source Supplier (Dec. 11, 2026)",
+        "url": "https://www.defensedaily.com/marines-select-oshkosh-defense-to-return-to-jltv-program-as-second-source-supplier/navy-usmc/"
+      },
+      {
+        "label": "FOX11: Oshkosh Defense wins bid to be Marine Corps' second supplier of JLTVs (Dec. 11, 2026)",
+        "url": "https://fox11online.com/news/local/oshkosh-defense-joint-light-tactical-vehicle-second-supplier-united-states-marine-corps-contract"
+      },
+      {
+        "label": "HigherGov: Oshkosh Defense Wins $152 Million Marine Corps JLTV Contract (Dec. 11, 2026)",
+        "url": "https://www.highergov.com/news/oshkosh-defense-wins-152-million-marine-corps-joi-6504880/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Marine Corps JLTV second-source award, Dec. 11, 2026 (Pentagon contract announcement as reported by The Defense Post and HigherGov; quantity per the Marine Corps to Breaking Defense)",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Contract type",
+            "Work through",
+            "Quantity"
+          ],
+          "rows": [
+            [
+              "Oshkosh Defense LLC (Oshkosh, Wis.)",
+              "Up to $152 million",
+              "Firm-fixed-price IDIQ, other than full and open competition (urgency)",
+              "Fiscal 2028",
+              "Fewer than 300 JLTV A1 vehicles"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "To mitigate ongoing JLTV delivery delays, the Marine Corps identified a second source of supply for the platform.",
+          "attribution": "Jenn Moore",
+          "role": "Program manager for motor transport, Portfolio Acquisition Executive Marine Corps (to Breaking Defense)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "katalyst-space-wins-space-force-funding-for-pod-geo-refueling-depot",
+    "title": "Katalyst Space Wins Space Force Funding to Prototype a GEO Fuel Depot",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-14T22:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/katalyst-space-wins-space-force-funding-for-pod-geo-refueling-depot.jpg",
+    "imageAlt": "File photo: NASA astronaut Anne McClain and Canadian Space Agency astronaut David Saint-Jacques install NASA's Robotic Refueling Mission 3 experiment on the Kibo airlock slide table aboard the International Space Station on Feb. 19, 2019",
+    "excerpt": "Space Systems Command and SpaceWERX are funding Katalyst's POD, a modular refueling system meant to deliver metric tons of propellant a year in GEO. The value was not disclosed.",
+    "keyTakeaways": [
+      "Space Systems Command and SpaceWERX are funding Katalyst Space to build a prototype of its Propellant Orbital Delivery (POD) refueling system under a Tactical Funding Increase (TACFI) effort, the company said on December 14, 2026.",
+      "Katalyst says POD is meant to deliver \"multiple metric tons\" of propellant a year in geosynchronous orbit and can handle multiple propellant types and refueling interfaces; the initial on-orbit target is still being evaluated.",
+      "The contract value was not disclosed; Breaking Defense notes TACFI awards generally range from about $375,000 to nearly $2 million, without saying that range applies here."
+    ],
+    "body": [
+      "Katalyst Space has won Space Force funding to prototype an on-orbit refueling system for satellites in geosynchronous orbit (GEO). Space Systems Command (SSC) and SpaceWERX are funding the company's Propellant Orbital Delivery (POD) system through a Tactical Funding Increase (TACFI) effort, Katalyst said in a release on December 14, 2026. Breaking Defense reported the award the same day, describing POD as a refueling hub for GEO satellites.",
+      "Neither the company nor the Space Force has disclosed the value. Katalyst did not respond to Breaking Defense's question about it. Breaking Defense notes that TACFI grants generally range from about $375,000 to nearly $2 million and typically cover a 24-month performance period, though it does not say this award falls in that range. Katalyst's release gives no schedule beyond saying the initial on-orbit target is still being evaluated and that the work is meant to lead to a \"rapid operational capability.\"",
+      "Katalyst describes POD as a modular, interoperable system that is not tied to a single refueling spacecraft and that can \"accommodate multiple propellant types, refueling interfaces, and spacecraft architectures.\" The company says the goal is to deliver \"multiple metric tons\" of propellant each year in GEO, so that one architecture can serve different missions without a new end-to-end refueling system for each satellite.",
+      "POD is designed to run on NEXUS, Katalyst's robotic servicing spacecraft. Paired with NEXUS, the company says, robotic arms can capture and position a client satellite for refueling instead of requiring the two vehicles to dock directly, which eases constraints on mass distribution and docking geometry. Separately, Breaking Defense reports that Katalyst's SIGHT space domain awareness payload is slated for SSC's ROOSTER-5 mission, which launches in 2027; the ROOSTER program was started in 2021 to test robotic servicing missions in GEO.",
+      "The idea started inside the Space Force. According to Katalyst, the POD concept was first presented by Capt. Ginny Weinert, a mission assurance engineer in SSC's System Delta 80, at the 2025 Fight Tonight workforce innovation competition, with Katalyst as the industry partner. \"On-orbit refueling with POD changes that equation by making propellant delivery more flexible, modular, and interoperable,\" Katalyst CEO Ghonhee Lee said in the release.",
+      "The award adds to the Space Force's work on refueling and satellite servicing, which Breaking Defense says already includes experiments with Northrop Grumman and Astroscale."
+    ],
+    "sources": [
+      {
+        "label": "Katalyst Space: Space Systems Command Funds Katalyst Space for Prototype of Modular On-Orbit Refueling System (Dec. 14, 2026)",
+        "url": "https://www.katalystspace.com/news/space-systems-command-funds-katalyst-space-for-prototype-of-modular-on-orbit-refueling-system"
+      },
+      {
+        "label": "Breaking Defense: Space firm Katalyst to demo on-orbit fuel depot for Space Force (Dec. 14, 2026)",
+        "url": "https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Operators are many times forced to make tradeoffs between what a spacecraft has to do now versus what it may need to do later.",
+          "attribution": "Ghonhee Lee",
+          "role": "CEO, Katalyst Space"
+        }
+      }
+    ],
+    "imageCredit": "NASA/David Saint-Jacques",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss058e015664"
+  },
+  {
+    "slug": "boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v",
+    "title": "Boeing's Uncrewed Starliner-1 Targets January 2027 Launch on Atlas V",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-14T22:40:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "NASA opened media accreditation for Starliner-1, an uncrewed engineering flight to the ISS as early as January 2027; no official launch date is set yet.",
+    "keyTakeaways": [
+      "NASA said on December 14 that Boeing's uncrewed Starliner-1 could fly to the International Space Station as early as January 2027 on a ULA Atlas V from Space Launch Complex 41; an official target date has not been set.",
+      "Starliner-1 is an engineering mission that also carries some cargo; it will test thermal fixes to the service module after the 2024 Crew Flight Test, which NASA later declared a Type A mishap.",
+      "NASA plans to return astronauts to Starliner on Starliner-2 by 2028, and to certify Vulcan for the program after Atlas V's final flight; Vulcan has had no return-to-flight date since its November 15 failure."
+    ],
+    "body": [
+      "Boeing's Starliner is heading back to the launch pad, without a crew. NASA opened media accreditation on December 14 for Starliner-1, saying NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner to the International Space Station as early as January 2027. The agency calls it an engineering mission that will evaluate the system's technical performance and inform spacecraft redesigns needed for crew rotation flights as early as 2028. The capsule will also carry some cargo and supplies to the station.",
+      "Starliner-1 will launch on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. NASA said mission teams are completing readiness assessments and that an official launch target date has not been set. Media must apply for credentials by 11:59 p.m. on Friday, December 18, a deadline NASA said protects launch opportunities throughout January. As of December 14, Launch Library 2 lists Atlas V N22 | Starliner-1 with a no-earlier-than date of January 14, 2027, at day precision and status To Be Determined.",
+      "The flight will be Starliner's first since its Crew Flight Test. That mission launched NASA astronauts Butch Wilmore and Suni Williams on June 5, 2024, the spacecraft's third orbital flight. On June 6, as Starliner approached the station, NASA and Boeing found helium leaks and problems with its reaction control thrusters. A mission planned for eight to 14 days stretched to 93, and NASA brought the capsule home empty, landing at White Sands Space Harbor, New Mexico, at 10:01 p.m. MDT on September 6, 2024. Wilmore and Williams returned on SpaceX's Crew-9 in March 2025.",
+      "On February 19, 2026, NASA released its Program Investigation Team's report and declared the Crew Flight Test a Type A mishap, its highest classification, citing the loss of maneuverability as the crew approached the station. NASA later said the investigation produced 61 recommendations and traced the service module thruster problems to a combination of factors, including the thermal environment and features of the design. Administrator Jared Isaacman said NASA had let the goal of having two crew providers \"influence engineering and operational decisions\" and pledged to return Starliner to flight \"only when ready.\"",
+      "The return has slipped since then. In a September 28 update, NASA said Starliner-1 could fly in December 2026 or January 2027 and would verify thermal modifications Boeing made to the service module. After the flight, NASA and Boeing plan a thruster valve redesign aimed at poppet seal extrusion, plus new crew module thrusters, new batteries and minor parachute changes. Isaacman said the current plan is to return astronauts on Starliner-2 by 2028, and NASA intends to exercise options for a fifth and sixth Starliner flight to and from the station.",
+      "Starliner's rocket is also in flux. NASA said in September it will work with Boeing and United Launch Alliance to certify Vulcan for Starliner after the Atlas V's final flight. Vulcan has its own problem: its first Amazon Leo launch failed on November 15, and as of December 13 ULA had announced neither a root cause nor a return-to-flight date, as covered in our story \"Vulcan Loses 40 Amazon Leo Satellites as ULA Traces Low Thrust to Fuel Supply.\" Starliner-1 does not depend on Vulcan because it flies on Atlas V.",
+      "Track the Starliner-1 date on AerospaceQuant's Global Launch Manifest, which follows Launch Library 2 NETs for every scheduled orbital launch, and see the rocket NASA plans to certify next on our Vulcan Centaur vehicle page."
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA Invites Media to Boeing's Starliner Launch (Dec. 14, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+      },
+      {
+        "label": "NASA: NASA, Boeing Share Update on Commercial Starliner Development Plans (Sept. 28, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-boeing-share-update-on-commercial-starliner-development-plans/"
+      },
+      {
+        "label": "NASA: NASA Releases Report on Starliner Crewed Flight Test Investigation (Feb. 19, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-report-on-starliner-crewed-flight-test-investigation/"
+      },
+      {
+        "label": "NASA: NASA, Boeing Welcome Starliner Spacecraft to Earth, Close Mission (Sept. 7, 2024)",
+        "url": "https://www.nasa.gov/news-release/nasa-boeing-welcome-starliner-spacecraft-to-earth-close-mission/"
+      },
+      {
+        "label": "Launch Library 2: Atlas V N22 | Starliner-1 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Starliner's road back to the station",
+          "items": [
+            {
+              "date": "Jun 5, 2024",
+              "title": "Crew Flight Test launches",
+              "detail": "Wilmore and Williams lift off on Atlas V; helium leaks and thruster issues follow on June 6."
+            },
+            {
+              "date": "Sep 6, 2024",
+              "title": "Uncrewed return",
+              "detail": "Starliner lands at White Sands Space Harbor after 93 days; crew stays on the ISS."
+            },
+            {
+              "date": "Feb 19, 2026",
+              "title": "Type A mishap declared",
+              "detail": "NASA releases the Program Investigation Team report."
+            },
+            {
+              "date": "Sep 28, 2026",
+              "title": "Starliner-1 goes uncrewed",
+              "detail": "NASA eyes December 2026 or January 2027; Starliner-2 crew by 2028."
+            },
+            {
+              "date": "NET Jan 2027",
+              "title": "Starliner-1 launch",
+              "detail": "Atlas V from SLC-41; no official target date yet. Launch Library 2: NET Jan 14 (TBD)."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "src": "/images/news/fig/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-1.jpg",
+          "alt": "iss071e182982",
+          "caption": "File photo: Starliner docked to the space station's Harmony module on June 13, 2024, during the Crew Flight Test that ended with the capsule returning empty.",
+          "source": "NASA",
+          "sourceUrl": "https://images.nasa.gov/details/iss071e182982"
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Starliner's next flight is a critical step on the path to achieving full system certification and ensuring a sustained human presence in low Earth orbit.",
+          "attribution": "Dana Weigel",
+          "role": "Manager, Low Earth Orbit Program, NASA"
+        }
+      }
+    ],
+    "image": "/images/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v.jpg",
+    "imageCredit": "NASA/Joel Kowsky",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ202405040019",
+    "imageAlt": "File photo: the crew access arm swings into place beside Boeing's Starliner capsule atop an Atlas V at Space Launch Complex 41 on May 4, 2024, before the Crew Flight Test"
+  },
+  {
     "slug": "space-command-nominee-says-us-commanders-not-spacex-will-run-starshield",
     "title": "Space Command Nominee Says U.S. Commanders, Not SpaceX, Will Run Starshield",
     "category": "Defense Programs & Contracts",
@@ -848,13 +1180,14 @@
     "keyTakeaways": [
       "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
       "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review.",
-      "No Florida launch date is set: the Starship upper stage is due at Kennedy in January, and Launch Library 2 lists Flight 17 from LC-39A only as a January 2027 placeholder."
+      "No Florida launch date is set: the Starship upper stage is due at Kennedy in January, and Launch Library 2 lists Flight 17 from LC-39A only as a January 2027 placeholder; Texas Flight 16 with Booster 23 targets no earlier than December 20 at 21:00 UTC."
     ],
     "body": [
+      "Update (Dec 14): The Super Heavy that SpaceX test-fired this week is not the Florida booster. SpaceX posted on X on December 12 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16, and Space.com reports the test took place on December 11 at Starbase, Texas. Booster 23 is for the Texas flight; the booster now at Kennedy, Booster 24 per Spaceflight Now, remains the one slated for the first Florida launch, which Space.com reports is targeted for January 2027. SpaceX's Flight 16 mission page, posted December 14, sets that launch for no earlier than Sunday, December 20, pending regulatory approval, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), backup attempts on December 21 and 22, and a stand-down until January 4 if needed.",
       "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
       "Self-propelled modular transporters then carried the booster about 4 miles to the Gigabay, SpaceX's Starship processing and integration hangar at Kennedy, where it will be prepared for testing at Launch Complex 39A, Spaceflight Now reported. The booster arrived without its 33 Raptor engines. Only one stage can be shipped at a time, so the Starship upper stage is expected at Kennedy in January.",
       "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 2027 placeholder date as of December 14, and NASA Administrator Jared Isaacman welcomed the booster on X.",
-      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" Spaceflight Now reports it is tentatively set for no earlier than December 20 from Starbase with Booster 23, while Launch Library 2 still lists it from Orbital Launch Pad 2 with no fixed date as of December 14.",
+      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" SpaceX now targets no earlier than December 20 at 21:00 UTC from Starbase, and as of December 14 Launch Library 2 lists the same time from Orbital Launch Pad 2 with status To Be Confirmed. SpaceX says Flight 16 will try to catch both Super Heavy and Starship at the tower, which would be the first full recovery of an orbital launch system.",
       "Two Florida pads have federal environmental decisions behind them. The FAA's Final Environmental Impact Statement and Record of Decision for LC-39A, noticed in the Federal Register on February 3, 2026, cover up to 44 Starship-Super Heavy launches a year, up to 44 Super Heavy landings and up to 44 Starship landings, at the pad, on Atlantic droneships or in the ocean.",
       "At Cape Canaveral Space Force Station, the Department of the Air Force signed a Record of Decision on November 20, 2025 allowing SpaceX to redevelop Space Launch Complex 37 and conduct up to 76 launches and 152 landings a year, once the FAA completes a supplemental analysis of airspace impacts; the Air Force says it will finalize a revised decision before any Starship launch or landing there. The FAA opened that Supplemental EIS in September 2026, and SpaceX needs an FAA license modification before flying from SLC-37. Combined, the two decisions cover up to 120 Starship launches a year from the Space Coast (AerospaceQuant's sum of 44 and 76).",
       "Follow Starship Flight 16 and Flight 17 on AerospaceQuant's Global Launch Manifest, which tracks Launch Library 2 NETs for every scheduled orbital launch."
@@ -883,6 +1216,18 @@
       {
         "label": "Launch Library 2: upcoming Starship launches (Flight 16 and Flight 17 records)",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Starship"
+      },
+      {
+        "label": "SpaceX on X: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 (Dec. 12, 2026)",
+        "url": "https://x.com/SpaceX/status/2131794819584491979"
+      },
+      {
+        "label": "SpaceX: Starship Flight 16 mission page (Dec. 14, 2026)",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      {
+        "label": "Space.com: SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (Dec. 14, 2026)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
       }
     ],
     "exhibits": [
@@ -890,12 +1235,20 @@
         "after": 0,
         "embed": {
           "type": "x",
+          "url": "https://x.com/SpaceX/status/2131794819584491979",
+          "caption": "SpaceX's December 12 post on Booster 23's full-duration static fire for Flight 16 at Starbase."
+        }
+      },
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
           "url": "https://x.com/SpaceX/status/2132196745656356975",
           "caption": "SpaceX's December 13 post on Super Heavy's arrival at Kennedy Space Center."
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "agenda": {
           "title": "Starship's road to Florida",
           "items": [
@@ -912,7 +1265,7 @@
             {
               "date": "NET Dec 20",
               "title": "Flight 16 from Starbase",
-              "detail": "Tentative per Spaceflight Now; no fixed date in Launch Library 2."
+              "detail": "21:00 UTC, 75-minute window; backups Dec 21-22, then Jan 4 (SpaceX)."
             },
             {
               "date": "January",
@@ -931,7 +1284,8 @@
     "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch.jpg",
     "imageCredit": "NASA/John Kraus",
     "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260903_admin_0002",
-    "imageAlt": "File photo: Artemis III crew members in hard hats and safety vests look up at the Starship launch tower at Launch Complex 39A, Kennedy Space Center, on September 3, 2026"
+    "imageAlt": "File photo: Artemis III crew members in hard hats and safety vests look up at the Starship launch tower at Launch Complex 39A, Kennedy Space Center, on September 3, 2026",
+    "updatedAt": "2026-12-14T22:40:00Z"
   },
   {
     "slug": "nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit",
@@ -3769,18 +4123,18 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch.jpg",
     "imageAlt": "File photo: A Rocket Lab HASTE rocket lifts off at night from Launch Complex 2 at NASA's Wallops Flight Facility in Virginia on February 27, 2026",
-    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket, as Wallops prepares for the HASTE Blizzard mission, now NET December 15.",
+    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket, as Wallops prepares for the HASTE Blizzard mission, now NET December 16.",
     "keyTakeaways": [
       "On December 10, 2026, Rocket Lab and Lockheed Martin announced that HASTE will fly a Lockheed Martin exo-atmospheric missile defense demonstration from Wallops Island, Virginia, in February 2027.",
       "Lockheed Martin says the internally funded midcourse kill vehicle was developed in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization.",
-      "Launch Library 2 now lists HASTE Blizzard no earlier than 17:30 UTC on December 15, a day later than before, after Electron with BlackSky Gen-3 6 no earlier than 12:00 UTC on December 14."
+      "Launch Library 2 now lists HASTE Blizzard no earlier than 17:30 UTC on December 16, another day later, after Electron launched BlackSky Gen-3 6 successfully at 12:34 UTC on December 14."
     ],
     "body": [
-      "Update (Dec 13): Launch Library 2 moved HASTE Blizzard back one day. As of 19:21 UTC on December 13 it lists the Wallops launch no earlier than 17:30 UTC on December 15, with a window closing at 23:15 UTC and status Go for Launch. Electron with BlackSky Gen-3 6 from New Zealand is unchanged at no earlier than 12:00 UTC on December 14. No reason for the move was given.",
+      "Update (Dec 14): Launch Library 2 moved HASTE Blizzard back another day. As of its 19:29 UTC update on December 14, it lists the Wallops launch no earlier than 17:30 UTC on December 16, with a window closing at 23:15 UTC and status Go for Launch; on December 13 it had shown December 15. No reason for the move was given. Electron's BlackSky Gen-3 6 mission from New Zealand is now listed as a successful launch at 12:34 UTC on December 14.",
       "Rocket Lab said on December 10, 2026 that it will launch a Lockheed Martin missile defense demonstration on its Hypersonic Accelerator Suborbital Test Electron (HASTE) rocket in February 2027 from Rocket Lab Launch Complex 2 within the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia. Lockheed Martin said the same day that the kill vehicle had recently shipped to the Wallops Island launch site for a February launch.",
       "According to Lockheed Martin, the payload is an internally funded exo-atmospheric kill vehicle, developed, integrated and tested in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization. It is designed to intercept long-range threats during the midcourse phase of flight, outside the atmosphere. On the test flight it will separate from the rocket, fire on-board propulsion and demonstrate attitude control and sensing, kill chain sequencing, communications and a virtual intercept.",
-      "Rocket Lab's near-term schedule mixes commercial and defense work. As of 12:34 UTC on December 13, Launch Library 2 lists Electron with BlackSky Gen-3 6 from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than 12:00 UTC on December 14, followed by the suborbital HASTE Blizzard mission from Wallops Launch Area 0C, which was then listed for 17:30 UTC the same day. Launch Library 2 gives no customer or payload details for Blizzard.",
-      "Rocket Lab reported backlog of $3.57 billion as of September 30, 2026, up from $1.85 billion at the end of 2025, according to its third-quarter Form 10-Q, which also says the company now expects Neutron's inaugural launch to occur in 2027. As of December 13, Rocket Lab has four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
+      "Rocket Lab's near-term schedule mixes commercial and defense work. Launch Library 2 records Electron's BlackSky Gen-3 6 mission, named Insight In Shining Armor, lifting off from Launch Complex 1 on New Zealand's Mahia Peninsula at 12:34 UTC on December 14 with status Launch Successful. Next is the suborbital HASTE Blizzard mission from Wallops Launch Area 0C, which Launch Library 2 lists as a Government/Top Secret mission, no earlier than 17:30 UTC on December 16, with no customer or payload details.",
+      "Rocket Lab reported backlog of $3.57 billion as of September 30, 2026, up from $1.85 billion at the end of 2025, according to its third-quarter Form 10-Q, which also says the company now expects Neutron's inaugural launch to occur in 2027. As of December 13, Rocket Lab had four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
       "Compare dedicated Electron and rideshare launch economics across any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
@@ -3817,7 +4171,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-13T22:45:00Z"
+    "updatedAt": "2026-12-14T22:40:00Z"
   },
   {
     "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
