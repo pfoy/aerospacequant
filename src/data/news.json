@@ -607,22 +607,23 @@
   },
   {
     "slug": "spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award",
-    "title": "SpaceX Readies USSF-321 Polar Launch After $93M Space Force SDA-5 Award",
+    "title": "SpaceX Launches USSF-321 From Vandenberg After $93M Space Force SDA-5 Award",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:05:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award.jpg",
     "imageAlt": "File photo: A SpaceX Falcon 9 carrying Starlink 17-32 lifts off from Space Launch Complex 4 East at Vandenberg Space Force Base in February 2026",
-    "excerpt": "SpaceX targets USSF-321 from Vandenberg no earlier than 02:10 UTC on Dec. 14, with USSF-491 to follow, after a $93M SDA-5 launch task order from Space Systems Command.",
+    "excerpt": "Falcon 9 launched the classified USSF-321 mission from Vandenberg at 02:10 UTC on Dec. 14 and landed its booster at sea, with USSF-491 next on Dec. 17.",
     "keyTakeaways": [
-      "Falcon 9 is set to launch the classified USSF-321 mission from Vandenberg SLC-4E no earlier than 02:10 UTC on December 14, 2026, inside a four-hour window that SpaceX says opens at 00:11 UTC.",
+      "Falcon 9 launched the classified USSF-321 mission from Vandenberg SLC-4E at 02:10:58 UTC on December 14, 2026; Launch Library 2 records it as a success.",
       "Launch Library 2 lists USSF-491, described as Starshield satellites for the Space Data Network Backbone, from the same pad no earlier than 02:21 UTC on December 17.",
       "Space Systems Command awarded SpaceX the $93 million SDA-5 task order on November 30 for one Falcon 9 launch of Rocket Lab-built Tranche 2 Transport Layer satellites from Cape Canaveral in the first quarter of fiscal 2028."
     ],
     "body": [
-      "SpaceX is preparing its second national security launch in three days from Vandenberg Space Force Base in California. After the December 11 Falcon 9 launch of NROL-53 for the National Reconnaissance Office, the company is targeting the classified USSF-321 mission for the U.S. Space Force from Space Launch Complex 4 East (SLC-4E). SpaceX's mission page puts the opening of a four-hour window at 4:11 p.m. PT on December 13 (00:11 UTC on December 14). As of 12:32 UTC on December 13, Launch Library 2 lists liftoff no earlier than 02:10 UTC on December 14, with status Go for Launch.",
-      "SpaceX says this is the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that the booster will land on the Of Course I Still Love You droneship in the Pacific Ocean. Launch Library 2 lists a polar orbit and says the payload is possibly a batch of Starshield satellites for the Space Force's SB-AMTI airborne target tracking program; SpaceX's mission page does not describe the payload.",
+      "Update (Dec 14): Falcon 9 lifted off with USSF-321 at 02:10:58 UTC on December 14, 2026 (6:10 p.m. PT on December 13), and Launch Library 2 records the launch as successful. First-stage booster B1103 landed on the Of Course I Still Love You droneship in the Pacific after its eighth flight. Neither SpaceX nor the Space Force has described the payload; Launch Library 2 lists a polar orbit and says it is possibly Starshield satellites for the SB-AMTI airborne target tracking program.",
+      "Before launch, SpaceX was preparing its second national security launch in three days from Vandenberg Space Force Base in California. After the December 11 Falcon 9 launch of NROL-53 for the National Reconnaissance Office, the company is targeting the classified USSF-321 mission for the U.S. Space Force from Space Launch Complex 4 East (SLC-4E). SpaceX's mission page puts the opening of a four-hour window at 4:11 p.m. PT on December 13 (00:11 UTC on December 14). As of 12:32 UTC on December 13, Launch Library 2 lists liftoff no earlier than 02:10 UTC on December 14, with status Go for Launch.",
+      "SpaceX says this is the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that the booster would land on the Of Course I Still Love You droneship in the Pacific Ocean. Launch Library 2 lists a polar orbit and says the payload is possibly a batch of Starshield satellites for the Space Force's SB-AMTI airborne target tracking program; SpaceX's mission page does not describe the payload.",
       "Three days later, Launch Library 2 lists USSF-491 from the same pad no earlier than 02:21 UTC on December 17 (as of December 13), describing it as a classified Space Force mission carrying Starshield satellites for the Space Data Network (SDN) Backbone, a proliferated low Earth orbit constellation.",
       "The launches follow new launch work for SpaceX from Space Systems Command. On November 30, the command's Space Access Portfolio Acquisition Executive awarded SpaceX the SDA-5 mission under National Security Space Launch (NSSL) Phase 3 Lane 1, a task order with a total value of $93 million. It covers one Falcon 9 launch for the Missile Warning and Tracking Portfolio Acquisition Executive in the first quarter of fiscal year 2028 from Cape Canaveral Space Force Station, Florida, placing multiple Tranche 2 Transport Layer satellites built by Rocket Lab into orbit. The command announced the award on December 7.",
       "As of December 13, SpaceX accounts for 18 of the 35 upcoming and recent launches in AerospaceQuant's Launch Library 2 window, ahead of China Aerospace Science and Technology Corporation (6) and Rocket Lab (4).",
@@ -652,13 +653,17 @@
       {
         "label": "Tesla North: SpaceX wins $93 million to launch satellites built by Rocket Lab",
         "url": "https://teslanorth.com/2026/12/08/spacex-wins-93-million-to-launch-satellites-built-by-rocket-lab"
+      },
+      {
+        "label": "Launch Library 2: USSF-321 launch record (Launch Successful, B1103 landed on OCISLY)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/"
       }
     ],
     "imageCredit": "U.S. Space Force photo by 2nd Lt. Andrew Taller (public domain)",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Vandenberg_Space_Force_Base%E2%80%99s_Seventh_Launch_of_2026_(9511465).jpg",
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "figure": {
           "src": "/images/news/fig/spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award-1.jpg",
           "alt": "SpaceX Falcon 9 rocket rolling out to Space Launch Complex 4E at Vandenberg Space Force Base",
@@ -668,7 +673,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "table": {
           "caption": "SDA-5 launch task order (Space Systems Command, awarded Nov. 30, announced Dec. 7, 2026)",
           "headers": [
@@ -689,7 +694,8 @@
           ]
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-14T07:20:00Z"
   },
   {
     "slug": "nasa-targets-dec-28-artemis-iii-sls-short-stack-rollout-to-pad-39b",
