@@ -1,9 +1,184 @@
 [
   {
+    "slug": "pentagon-poses-30-questions-on-tying-contractor-profit-to-commercial-peers",
+    "title": "Pentagon Poses 30 Questions on Tying Contractor Profit to Commercial Peers",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-14T13:11:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/pentagon-poses-30-questions-on-tying-contractor-profit-to-commercial-peers.jpg",
+    "imageAlt": "File photo: aerial view of the Pentagon in Arlington, Virginia, with the Potomac River and Washington skyline behind it",
+    "imageCredit": "Carol M. Highsmith / Library of Congress (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon,_Arlington,_Virginia_LCCN2011632609.tif",
+    "excerpt": "A DoD request for information asks industry how to replace parts of the weighted-guidelines profit method with commercial benchmarks such as ROIC versus WACC. Comments are due Feb. 8, 2027.",
+    "keyTakeaways": [
+      "The Defense Acquisition Regulations System published a request for information, \"Modernizing Department of Defense Profit Policy\" (Docket DARS-2026-0661), in the Federal Register on Dec. 10, 2026; comments are due Feb. 8, 2027.",
+      "It sets no new profit rates yet. It poses 30 questions on rewarding value delivered, risk carried and private capital invested, including how to anchor profit objectives in commercial indicators such as ROIC relative to WACC without creating profit caps.",
+      "The notice cites the 2023 Defense Contract Finance Study's finding that suppliers do not get the favorable cash flow primes do, and asks how a new policy could push margins, financing and faster payment down to lower tiers."
+    ],
+    "body": [
+      "The Pentagon has formally opened its rewrite of how much profit defense contractors are allowed to target in negotiations. A request for information titled \"Modernizing Department of Defense Profit Policy,\" published by the Defense Acquisition Regulations System in the Federal Register on December 10, 2026 (Docket DARS-2026-0661, 91 FR 80973), asks industry 30 questions about replacing or supplementing the structured method contracting officers now use to set profit and fee objectives. Comments are due February 8, 2027, through regulations.gov.",
+      "The notice does not change any profit rate yet. It says the department is revising its structured approach \"so that negotiated margins better reflect value delivered, performance risk carried, and private capital invested,\" implementing the Deputy Secretary's September 14, 2026 memorandum \"Fostering One Strong Industrial Base.\" Today that approach is the weighted guidelines (WGL) method in DFARS 215.404-970 and 215.404-971 as rewritten under the RFO overhaul of federal acquisition rules, which sets a profit objective contract by contract. DoD lists five outcomes it wants: reward value, risk and capital investment; inform objectives with commercial benchmarks; reward speed, performance and efficiency; strengthen the supply chain; and sustain the industrial base's financial health.",
+      "The core question is whether defense margins should be set against commercial yardsticks. Question 4 asks what factors DoD should weigh in a structured approach \"anchored in commercial financial indicators,\" naming return on invested capital (ROIC) relative to weighted average cost of capital (WACC) and commercial peer operating margins. The notice says commercial benchmarks should inform objectives \"without establishing artificial statutory or regulatory profit caps,\" and Question 13 asks what safeguards would keep them from becoming de facto caps. Question 9 asks how to discount those benchmarks for the cash-flow benefit of government-provided financing, which commercial customers rarely give.",
+      "Other questions go to contract structure and cash. DoD asks how to design a tiered profit-sharing mechanism for realized efficiencies such as unit cost reductions, how multi-year, fixed-price incentive and value-engineering contracts should affect objective profit, and what incentives would lead contractors to reinvest higher margins into research, facilities and production capacity \"rather than distribute those returns to shareholders.\" It also asks how DoD should define a \"sustained loss position\" and treat sustained losses when setting profit on follow-on work.",
+      "Suppliers are a stated target. Citing the 2023 Defense Contract Finance Study, the notice says that while the industry is financially healthy in aggregate, subcontractors and suppliers generally do not receive the favorable cash-flow benefits that traditional major contractors get from DoD financing. Question 25 asks how a modernized policy can push prime contractors to flow reasonable margins, financing and expedited payment terms down to lower tiers, and Question 27 asks how subcontractors could share actual cost and margin data with the government while protecting proprietary pricing.",
+      "The RFI follows an October 27, 2026 memo signed by John Tenaglia, principal director of Defense Pricing, Contracting, and Acquisition Policy, and DCAA Director Jennifer Desautel. It says that on fixed-price contracts and other transactions, margin earned through \"superior execution, productivity gains, or private investment\" is \"not, by itself, an indicator of waste,\" encourages tiered profit-sharing on long-term sole-source production programs, and says those principles will be reflected in the department's \"forthcoming profit modernization initiative.\" As of December 14 we had not found coverage of the RFI itself in Breaking Defense, Defense News, Federal News Network or Bloomberg Government.",
+      "For the listed primes the stakes are their defense margins. As of their latest 10-K filings in our data (fetched December 13, 2026), net margins were 6.7% at Lockheed Martin, 7.6% at RTX, 8.0% at General Dynamics, 10.0% at Northrop Grumman and 4.8% at Huntington Ingalls, against 19.0% at GE Aerospace, 20.0% at TransDigm and 36.3% at Palantir, as covered in our story \"Defense Primes Post $444.2B in 10-K Revenue as GE and Palantir Lead Margins.\" Those are company-wide figures, not contract-level profit, so they do not show what any new policy would pay. Figures for each company are on the AerospaceQuant defense primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "The 30 questions in DoD's profit policy RFI, by outcome (Docket DARS-2026-0661, 91 FR 80973, Dec. 10, 2026; comments due Feb. 8, 2027)",
+          "headers": [
+            "Outcome",
+            "Questions",
+            "Examples asked"
+          ],
+          "rows": [
+            [
+              "Reward value delivered, risk carried, capital investment",
+              "1-6 (6)",
+              "Documenting private investment; ROIC vs. WACC as a structured approach"
+            ],
+            [
+              "Inform objectives via commercial benchmarks",
+              "7-13 (7)",
+              "Which peer data to use; adjusting for government financing; avoiding de facto caps"
+            ],
+            [
+              "Reward speed, performance, efficiency",
+              "14-19 (6)",
+              "Tiered profit-sharing; reinvesting margin rather than paying shareholders"
+            ],
+            [
+              "Strengthen and expand the supply chain",
+              "20-25 (6)",
+              "Flowing margin, financing and faster payment to lower tiers"
+            ],
+            [
+              "Sustain industrial base financial health",
+              "26-30 (5)",
+              "Follow-on pricing; defining a sustained loss position"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Modernizing Department of Defense Profit Policy, request for information (Dec. 10, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy"
+      },
+      {
+        "label": "GovInfo PDF: 91 FR 80973-80975 (FR Doc. 2026-25087)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25087.pdf"
+      },
+      {
+        "label": "DPCAP and DCAA memo: Efficiency Assurance for Fixed-Price Contracts and Other Transactions (Oct. 27, 2026)",
+        "url": "https://www.acq.osd.mil/dpap/policy/policyvault/USA003070-26-DPCAP-DCAA.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "fcc-weighs-138-ghz-of-d-band-for-satellites-and-weird-space-stuff",
+    "title": "FCC Weighs 138.25 GHz of D-Band for Satellites and Weird Space Stuff",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-14T13:11:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "excerpt": "FCC proposals now in the Federal Register would open 1,450 MHz of Ku/Ka spectrum and 138.25 GHz of D-band to satellites and add TT&C bands for in-space servicing and lunar missions.",
+    "keyTakeaways": [
+      "The FCC's Satellite Spectrum Abundance and Weird Space Stuff further notices (FCC 26-65, SB Docket Nos. 25-180 and 26-54) were published in the Federal Register on Dec. 10, 2026, setting comments for Jan. 11, 2027 and replies for Feb. 8, 2027.",
+      "The FCC seeks comment on freeing 1,450 MHz in the Ku- and Ka-bands and 138.25 GHz in seven D-band segments between 122.25 and 300 GHz for satellite communications, and on adopting WRC-23 inter-satellite allocations at 18.1-18.6, 18.8-20.2 and 27.5-30 GHz.",
+      "For \"emergent space operations\" such as servicing, assembly, manufacturing and lunar missions, it asks about 2360-2395 MHz, 13.25-13.4 GHz (limited to space research and ISAM), 100-300 GHz and inter-satellite link bands for telemetry, tracking and command."
+    ],
+    "body": [
+      "The Federal Communications Commission's next round of satellite spectrum proposals is now open for comment. Its \"Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff\" proposed rule, a synopsis of two further notices of proposed rulemaking in FCC 26-65, was published in the Federal Register on December 10, 2026 (91 FR 80917). Comments are due January 11, 2027 and reply comments February 8, 2027, in SB Docket Nos. 25-180 and 26-54. The Commission adopted the item on September 30 and released it October 1, 2026, alongside a report and order that opened more than 1,000 megahertz in the 12.7 GHz and 42 GHz bands for satellite use.",
+      "The Spectrum Abundance notice proposes freeing 1,450 megahertz in the Ku- and Ka-bands for more intensive satellite communications, particularly by non-geostationary (NGSO) systems. In the Ku-band it looks at loosening limits at 13.75-14.0 GHz that protect NASA's TDRSS relay satellites, which NASA stopped assigning to new missions in November 2024, including the 4.5-meter minimum earth station antenna in footnote US356. It proposes adding a fixed-satellite service uplink allocation at 14.5-15.35 GHz, which the FCC says would add 850 megahertz of contiguous uplink capacity, and opening 15.43-15.63 GHz beyond NGSO mobile-satellite feeder links.",
+      "In the Ka-band, the FCC proposes lifting the geostationary-only limit at 18.6-18.8 GHz and the mobile-satellite feeder link limits at 19.4-19.6 GHz and 29.1-29.25 GHz. The notice records that Iridium \"repeatedly opposes\" applications to use 29.1-29.25 GHz for anything other than mobile-satellite feeder links. It also asks whether to drop the GSO restriction at 18.6-18.8 GHz despite added interference risk to passive Earth-sensing satellites that share the band.",
+      "The largest block is the D-band. The FCC seeks comment on primary fixed-satellite allocations in seven segments from 122.25-148.5 GHz to 252-300 GHz, which it says total 138.25 gigahertz, \"more spectrum than is available in all spectrum below 100 GHz.\" The notice says SpaceX has applied to operate bi-directional links in the D-band. The FCC also proposes adopting the inter-satellite service allocations agreed at WRC-23 in the 18.1-18.6 GHz, 18.8-20.2 GHz and 27.5-30 GHz bands, citing an NTIA and NASA report that backed using 18.1-18.6 GHz for inter-satellite links.",
+      "The Weird Space Stuff notice targets what the FCC calls emergent space operations: servicing spacecraft in orbit, assembly and manufacturing in space, commercial lunar surface missions and other activities beyond satellite communications. It asks whether 2360-2395 MHz, now used for aeronautical flight-test telemetry and some launch telemetry, could carry telemetry, tracking and command (TT&C) for such missions; whether 13.25-13.4 GHz could get a space research or space operations downlink limited to research and in-space servicing, assembly and manufacturing (ISAM), including video during rendezvous and docking, but not large constellations; and whether bands from 100 GHz to 300 GHz and inter-satellite links could serve them. It also asks whether optical inter-satellite links could reduce the need for new radio spectrum.",
+      "\"New spectrum for telemetry, tracking, and control will also open the door to a wide range of industrial and commercial innovations in space that we are only beginning to imagine,\" Chairman Brendan Carr said in his statement on the item, adding that the decision \"tees up thousands more gigahertz of spectrum for future consideration.\" Commissioner Olivia Trusty said the item builds on the proceeding \"by making more spectrum available for emerging activities such as in-space servicing, assembly, and manufacturing, as well as lunar missions,\" and strengthens the U.S. position heading into the World Radiocommunication Conference in 2027.",
+      "Spacecraft and constellations that could use these bands are tracked on AerospaceQuant's satellites page, and the companies launching them on the launch tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Bands in the FCC's Dec. 10, 2026 Federal Register proposals (FCC 26-65; comments Jan. 11, 2027, replies Feb. 8, 2027)",
+          "headers": [
+            "Band",
+            "Docket",
+            "What the FCC proposes or asks"
+          ],
+          "rows": [
+            [
+              "13.75-14.0 GHz",
+              "25-180",
+              "Ease TDRSS coordination and 4.5 m antenna minimum for FSS uplinks"
+            ],
+            [
+              "14.5-15.35 GHz",
+              "25-180",
+              "New FSS uplink allocation (850 MHz contiguous)"
+            ],
+            [
+              "15.43-15.63 GHz; 18.6-18.8; 19.4-19.6; 29.1-29.25 GHz",
+              "25-180",
+              "Remove limits to GSO or MSS feeder-link use"
+            ],
+            [
+              "Seven D-band segments, 122.25-300 GHz",
+              "25-180",
+              "Primary FSS allocations, 138.25 GHz in total"
+            ],
+            [
+              "18.1-18.6, 18.8-20.2, 27.5-30 GHz",
+              "25-180, 26-54",
+              "Inter-satellite service allocations from WRC-23"
+            ],
+            [
+              "2360-2395 MHz; 13.25-13.4 GHz; 100-300 GHz",
+              "26-54",
+              "TT&C and data for servicing, ISAM and lunar missions"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Over the past 18 months, the Commission has been pursuing an agenda of \"spectrum abundance.\" The goal of this strategy is to remove spectrum scarcity as a constraint on innovation.",
+          "attribution": "Brendan Carr",
+          "role": "Chairman, Federal Communications Commission"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff, proposed rule (Dec. 10, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff"
+      },
+      {
+        "label": "GovInfo PDF: 91 FR 80917-80937 (FR Doc. 2026-25064)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25064.pdf"
+      },
+      {
+        "label": "FCC 26-65 full text, with statements of Chairman Carr and Commissioner Trusty",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-26-65A1.pdf"
+      }
+    ],
+    "image": "/images/fcc-weighs-138-ghz-of-d-band-for-satellites-and-weird-space-stuff.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/s135e007544",
+    "imageAlt": "File photo: NASA astronaut Mike Fossum carries the Robotic Refueling Mission module, a satellite-servicing demonstration, during a July 2011 spacewalk at the International Space Station, with the Dextre robot nearby"
+  },
+  {
     "slug": "trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits",
     "title": "Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits",
     "category": "Space Business & Policy",
-    "publishedAt": "2026-12-14T02:12:00Z",
+    "publishedAt": "2026-12-14T13:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
     "excerpt": "Trump told reporters he may veto the FY2027 NDAA if it restricts military action against Iran, as Sen. Duckworth said a deal to bar offensive war funding can be made.",
@@ -98,7 +273,7 @@
     "slug": "spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch",
     "title": "SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch",
     "category": "Launch & Exploration",
-    "publishedAt": "2026-12-13T19:31:00Z",
+    "publishedAt": "2026-12-14T13:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "excerpt": "Booster 24 reached Kennedy Space Center by barge and rolled to SpaceX's Gigabay; the FAA's LC-39A decision covers up to 44 Starship launches a year.",
@@ -189,6 +364,305 @@
     "imageCredit": "NASA/John Kraus",
     "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260903_admin_0002",
     "imageAlt": "File photo: Artemis III crew members in hard hats and safety vests look up at the Starship launch tower at Launch Complex 39A, Kennedy Space Center, on September 3, 2026"
+  },
+  {
+    "slug": "bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract",
+    "title": "BAE Systems Leads Dec. 11 Pentagon Awards With $421M F-16 IFF Contract",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-14T13:04:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract.jpg",
+    "imageAlt": "File photo: two U.S. Air Force Thunderbirds F-16 Fighting Falcons fly in formation with two F-5 jets above the Artemis II rocket at Launch Complex 39B, Kennedy Space Center, on Feb. 8, 2026",
+    "imageCredit": "NASA/John Kraus",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260208_admin_0004",
+    "excerpt": "BAE's up-to-$421M F-16 friend-or-foe deal topped the Pentagon's Dec. 11 list, with D-Fend counter-drone, Oshkosh JLTV, CACI, B-2 repair and submarine launcher awards.",
+    "keyTakeaways": [
+      "BAE Systems won a sole-source IDIQ worth up to $421 million for Advanced Identification Friend or Foe hardware on F-16 Block 40/42 jets, with $22,485,341 obligated at award and work through December 2037.",
+      "Army-led JIATF 401 gave D-Fend Solutions a $200 million counter-drone IDIQ, and the Marine Corps placed an urgency-based JLTV contract with Oshkosh worth up to $152 million plus a $150 million ceiling increase on CACI's GCSS-MC logistics contract.",
+      "Northrop Grumman won $141.1 million for B-2 tailpipe repairs, and Navy Strategic Systems Programs added $86.9 million for Northrop launchers and $77.6 million for General Dynamics fire control on Columbia and Dreadnought submarines."
+    ],
+    "body": [
+      "BAE Systems Information and Electronic Systems Integration, of Greenlawn, New York, won an indefinite-delivery/indefinite-quantity contract worth up to $421 million for Advanced Identification Friend or Foe hardware on F-16 Block 40/42 aircraft, according to the Pentagon's Dec. 11, 2026 contract announcement, as reported by ClearanceJobs and The Defense Post. It was the largest award in that day's listing as ClearanceJobs reproduced it. The sole-source contract also covers interim contractor support repair services and customer support for select hardware, with work in Greenlawn through December 2037. The $421 million is a ceiling: only $22,485,341 in fiscal 2027 aircraft procurement funds was obligated at award, ClearanceJobs reported, and the Air Force Life Cycle Management Center at Hill Air Force Base, Utah, is the contracting activity.",
+      "The Army's largest item was counter-drone gear. Joint Interagency Task Force 401 awarded D-Fend Solutions an IDIQ contract with a base value of $200 million, including a $2.7 million delivery order for D-Fend sensors supporting U.S. Army Western Hemisphere Command, the Army said on Dec. 11. The service said the contract supports Domestic Shield and enterprise defense work and that D-Fend's non-kinetic system uses radio-frequency cyber-takeover to detect, track, identify and mitigate drones. ClearanceJobs reported the contract is firm-fixed-price, drew 76 bids, runs to an estimated Dec. 10, 2029, and lists Army Contracting Command at Detroit Arsenal, Michigan, as the contracting activity.",
+      "The Marine Corps placed two awards. Oshkosh Defense received a firm-fixed-price IDIQ worth up to $152 million for the production and delivery of Joint Light Tactical Vehicles and related support, awarded under the unusual and compelling urgency exception to full and open competition, with work in Oshkosh, Wisconsin, through fiscal 2028, as reported by ClearanceJobs and The Defense Post. Funding follows individual orders, and the minimum order is to be obligated after award. CACI's contract for the Global Combat Support System-Marine Corps got a $150 million ceiling increase, from $312,451,039 to $462,451,039, and a 36-month extension of its ordering period to Dec. 25, 2029, as reported by ClearanceJobs, TheFly and Pulse 2.0. No funds were obligated at award; Pulse 2.0 reported the work covers sustainment, cybersecurity and cloud hosting, and support for the move to a cloud-hosted Logistics Chain Management System.",
+      "For the bomber fleet, the Air Force awarded Northrop Grumman a $141,086,604 sole-source, firm-fixed-price contract to repair B-2 Spirit tailpipe assemblies, with $89.1 million in fiscal 2027 working capital funds obligated at award and work expected to be completed by Dec. 11, 2031, as reported by ClearanceJobs and The Defense Post. Both outlets name the Air Force Sustainment Center at Tinker Air Force Base, Oklahoma, as the office managing the contract.",
+      "Navy Strategic Systems Programs added two sole-source modifications for the US Columbia-class and UK Dreadnought-class ballistic missile submarines, both including foreign military sales to the United Kingdom, as reported by ClearanceJobs and The Defense Post. Northrop Grumman Marine Systems in Sunnyvale, California, received $86,903,082 for launcher production, with options that could raise the value to $106,257,869 and work through Jan. 8, 2032. General Dynamics Mission Systems in Pittsfield, Massachusetts, received $77,579,280 for Strategic Weapon System fire control subsystems, a figure that includes $63,176,039 in optional line items, with work through Dec. 31, 2030. Together the two come to about $164.5 million by AerospaceQuant's calculation.",
+      "By AerospaceQuant's calculation, the seven awards in the table carry about $1.23 billion in face value, but most of that is IDIQ ceiling or option value that depends on future orders rather than money obligated on Dec. 11. Audited revenue, margins and backlog for Northrop Grumman and General Dynamics are on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 11, 2026 (original announcement)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
+      },
+      {
+        "label": "ClearanceJobs: BAE Systems Lands Up to $421M for F-16 Identification Upgrades (Dec. 11, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/11/bae-systems-lands-up-to-421m-for-f-16-identification-upgrades/"
+      },
+      {
+        "label": "The Defense Post: BAE to Supply F-16 Friend-or-Foe Gear in Deal Worth Up to $421M (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/bae-to-supply-f-16-friend-or-foe-gear-in-deal-worth-up-to-421m/"
+      },
+      {
+        "label": "U.S. Army: JIATF 401 Awards IDIQ Contract to D-Fend for Advanced Counter-UAS Capabilities (Dec. 11, 2026)",
+        "url": "https://www.army.mil/article/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
+      },
+      {
+        "label": "The Defense Post: US Marine Corps Fast-Tracks Oshkosh Light Tactical Vehicle Buy in $152M Deal (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-marine-corps-fast-tracks-oshkosh-light-tactical-vehicle-buy-in-152m-deal/"
+      },
+      {
+        "label": "TheFly via TipRanks: CACI awarded $150M Navy contract modification (Dec. 11, 2026)",
+        "url": "https://www.tipranks.com/news/the-fly/caci-awarded-150m-navy-contract-modification-thefly-news"
+      },
+      {
+        "label": "Pulse 2.0: CACI Receives $150 Million Navy Contract Ceiling Increase For Marine Corps Logistics Systems",
+        "url": "https://pulse2.com/caci-receives-150-million-navy-contract-ceiling-increase-for-marine-corps-logistics-systems/"
+      },
+      {
+        "label": "The Defense Post: US Air Force Awards Northrop $141M to Fix B-2 Stealth Bomber Exhaust Parts (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-air-force-awards-northrop-141m-to-fix-b-2-stealth-bomber-exhaust-parts/"
+      },
+      {
+        "label": "The Defense Post: US Navy Orders $164M in Launchers, Fire Control for Columbia, Dreadnought Subs (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-navy-orders-164m-in-launchers-fire-control-for-columbia-dreadnought-subs/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Selected awards from the Pentagon's Dec. 11, 2026 contract announcement, as reported by ClearanceJobs and The Defense Post (D-Fend per U.S. Army; CACI also per TheFly and Pulse 2.0). Values as listed; most are ceilings, not obligated funds.",
+          "headers": [
+            "Contractor",
+            "Service",
+            "Value",
+            "What for",
+            "Work through"
+          ],
+          "rows": [
+            [
+              "BAE Systems Information and Electronic Systems Integration",
+              "Air Force",
+              "Up to $421,000,000 (IDIQ max)",
+              "Advanced IFF hardware for F-16 Block 40/42, repair and support",
+              "December 2037"
+            ],
+            [
+              "D-Fend Solutions",
+              "Army (JIATF 401)",
+              "$200,000,000 (IDIQ)",
+              "Counter-drone equipment for Domestic Shield",
+              "Dec. 10, 2029 (est.)"
+            ],
+            [
+              "Oshkosh Defense",
+              "Marine Corps",
+              "Up to $152,000,000 (IDIQ max)",
+              "Joint Light Tactical Vehicle production and support",
+              "Fiscal 2028"
+            ],
+            [
+              "CACI",
+              "Marine Corps",
+              "$150,000,000 (ceiling increase)",
+              "GCSS-MC logistics system support",
+              "Dec. 25, 2029"
+            ],
+            [
+              "Northrop Grumman",
+              "Air Force",
+              "$141,086,604",
+              "B-2 tailpipe assembly repair",
+              "Dec. 11, 2031"
+            ],
+            [
+              "Northrop Grumman Marine Systems",
+              "Navy (SSP)",
+              "$86,903,082 (modification)",
+              "Columbia and Dreadnought launcher production",
+              "Jan. 8, 2032"
+            ],
+            [
+              "General Dynamics Mission Systems",
+              "Navy (SSP)",
+              "$77,579,280 (modification)",
+              "Strategic Weapon System fire control",
+              "Dec. 31, 2030"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "These IDIQ awards represent the operational foundation of the C-UAS Marketplace",
+          "attribution": "Brig. Gen. Matt Ross",
+          "role": "Director, Joint Interagency Task Force 401, U.S. Army"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks",
+    "title": "Carnegie Robotics Wins $605.7M Army Contract to Automate PLS Trucks",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-14T13:04:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks.jpg",
+    "imageAlt": "File photo: U.S. Army soldiers of the 208th Transportation Company demonstrate a Palletized Load System truck lifting a cargo flatrack at Fort McCoy, Wisconsin, in July 2011",
+    "imageCredit": "U.S. Army photo via DVIDS (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Palletized_Loading_System_430107.jpg",
+    "excerpt": "The Army awarded Pittsburgh's Carnegie Robotics a $605.7 million IDIQ to produce autonomy kits for its Palletized Load System trucks under the ATV-S program, with work through December 2036.",
+    "keyTakeaways": [
+      "Carnegie Robotics of Pittsburgh won a $605.7 million firm-fixed-price IDIQ contract for the Army's Autonomous Transport Vehicle System (ATV-S), according to the Pentagon's Dec. 10 contract announcement as reported by Breaking Defense and ClearanceJobs.",
+      "Breaking Defense calls it the program's first production contract: software kits that let the Army's Palletized Load System A2 logistics trucks drive autonomously, so convoys need fewer soldiers.",
+      "Army Contracting Command, Detroit Arsenal, solicited one bid and received one, ClearanceJobs reports; work locations and funding are set per order, and work is expected to finish by December 10, 2036."
+    ],
+    "body": [
+      "The U.S. Army has awarded Carnegie Robotics a $605.7 million contract to produce autonomy kits that let its logistics trucks drive themselves. The award to the Pittsburgh company is for the Autonomous Transport Vehicle System (ATV-S), according to the Pentagon's contract announcement for December 10, 2026, as reported by Breaking Defense and ClearanceJobs. Breaking Defense describes it as the program's first production contract.",
+      "ClearanceJobs lists the value as $605,686,173 on a firm-fixed-price, indefinite-delivery/indefinite-quantity contract (W912CH-27-D-A001) to produce, refurbish and continuously develop software for the system, plus spare parts, test support, and logistics development and support. One bid was solicited and one received. Work locations and funding will be determined with each order, and the estimated completion date is December 10, 2036. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity. Defense Daily also reported the $605.7 million award on December 11.",
+      "The program targets the Palletized Load System (PLS) A2, the heavy logistics truck built by Oshkosh Defense. Breaking Defense reports that the goal is to cut the number of soldiers needed to run logistics convoys and limit their exposure to threats, and that the Army also wants the kits to be adaptable to other tactical wheeled vehicles.",
+      "The award follows a long road to autonomous convoys. According to Breaking Defense, the Army began fitting PLS trucks with autonomy software under the Expedient Leader Follower program in 2017, wound that effort down in 2023 in favor of commercial solutions, and launched ATV-S. That year it worked with the Defense Innovation Unit to give prototyping agreements to Carnegie Robotics, Neya Systems and Robotics Research Autonomous Industries, now Forterra.",
+      "In April 2026 the Army selected Carnegie Robotics as the sole ATV-S provider, Breaking Defense reports, and said at the time that the first unit would receive the system by the second quarter of fiscal 2027. The production IDIQ gives the service a contract vehicle to order kits, refurbishment and software updates over the next ten years.",
+      "Carnegie Robotics is marked as a small business in the listing, according to ClearanceJobs. Because the listing says funding will be determined with each order, the $605.7 million is spread across orders placed over the next decade rather than obligated in full at award."
+    ],
+    "sources": [
+      {
+        "label": "Breaking Defense: Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles (Dec. 11, 2026)",
+        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/"
+      },
+      {
+        "label": "ClearanceJobs: Army awards $606M Autonomous Transport Vehicle contract to Carnegie Robotics (Dec. 10, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/10/army-awards-606m-autonomous-transport-vehicle-contract-to-carnegie-robotics/"
+      },
+      {
+        "label": "Defense Daily: Defense Watch (Dec. 11, 2026)",
+        "url": "https://www.defensedaily.com/defense-watch-karman-award-icebreaker-news/defense-watch/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ATV-S production award, Dec. 10, 2026 (Pentagon contract announcement as reproduced by ClearanceJobs)",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Contract type",
+            "Work through",
+            "Contracting office"
+          ],
+          "rows": [
+            [
+              "Carnegie Robotics LLC (Pittsburgh, Pa.)",
+              "$605,686,173",
+              "Firm-fixed-price IDIQ, W912CH-27-D-A001 (1 bid received)",
+              "Dec. 10, 2036",
+              "Army Contracting Command, Detroit Arsenal, Mich."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal",
+    "title": "Globalstar Asks South Africa to Move Licences to Amazon in $11.6B Deal",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-14T13:04:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal.jpg",
+    "imageAlt": "File photo: a Boeing Delta II rocket lifts off from Launch Complex 17A at Cape Canaveral carrying Globalstar satellites on April 24, 1998",
+    "imageCredit": "U.S. Department of Defense, Defense Visual Information Center (public domain), via National Archives and Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_Boeing_Delta_II_Space_Launch_vehicle_lifts_off_from_complex_17A_at_Cape_Canaveral_carrying_the_Globalstar-2_satellite_into_orbit._Liftoff_occurred_at_6-38_P.M._EDT_-_DPLA_-_ea6cf2acf6fddca1697b0890a4f60de8.jpeg",
+    "excerpt": "Globalstar's South African unit asked ICASA to pass control of its licences and 1.6 GHz and 2.4 GHz spectrum to Amazon, one of the last approvals for the $11.6 billion takeover.",
+    "keyTakeaways": [
+      "Globalstar Satellite Services, Globalstar's South African subsidiary, has asked regulator ICASA to approve a transfer of control of its I-ECNS and I-ECS licences and its 1.6 GHz and 2.4 GHz spectrum to Amazon, TechCentral and Space in Africa report.",
+      "The filing follows Amazon's April 13, 2026 merger agreement to buy Globalstar for $90 a share in cash or Amazon stock, a deal TechCentral, Space in Africa and SiliconANGLE put at about $11.6 billion.",
+      "Globalstar's latest 10-Q says the HSR waiting period expired July 17 and the FCC approved the transfer of its U.S. authorizations on October 27, 2026; the deal can be terminated if not closed by April 13, 2027, with extensions to April 2028."
+    ],
+    "body": [
+      "Globalstar's South African subsidiary has asked the country's telecom regulator to let Amazon take control of its licences, one of the remaining approvals for Amazon's purchase of the satellite operator. TechCentral reported on December 10, 2026 that a notice in the Government Gazette on December 9 published the request by Globalstar Satellite Services to the Independent Communications Authority of South Africa (ICASA). Space in Africa reported the same application on December 14.",
+      "The application covers Globalstar Satellite Services' individual electronic communications network service (I-ECNS) and individual electronic communications service (I-ECS) licences, two radio frequency spectrum licences in the 1.6 GHz and 2.4 GHz bands, and a separate 2.4 GHz ancillary terrestrial component authorisation, according to Space in Africa. ICASA will weigh the effect on competition, consumer interests and ownership by historically disadvantaged persons (HDPs). Both outlets report that the company says HDPs hold 30% of its equity. TechCentral says interested parties have 14 working days from publication to comment, a period running to about December 31.",
+      "The South African filing is one piece of a larger deal. On April 13, 2026, Globalstar signed a merger agreement with Amazon, according to its Form 8-K. Each Globalstar share can be exchanged for $90.00 in cash or Amazon stock at an exchange ratio of 0.3210 shares if Amazon's measurement price is below $280.38, with cash elections capped at 40% of shares. The consideration can be cut by up to $110 million if Globalstar misses operational milestones tied to its agreements with Apple, its main customer. Thermo, which held about 57.6% of Globalstar's shares, approved the merger by written consent the same day. TechCentral, Space in Africa and SiliconANGLE put the deal at about $11.6 billion; Reuters gave $11.57 billion.",
+      "Most of the U.S. conditions are already met. Globalstar's quarterly report for the period ended September 30, 2026, filed November 5, says the Hart-Scott-Rodino waiting period expired on July 17, Amazon's Form S-4 became effective on August 18, the 20-day information statement period lapsed on September 7, and the FCC approved the transfer of control of Globalstar's FCC authorizations to Amazon on October 27, 2026. The filing says all required antitrust and foreign investment approvals had been obtained, and that certain approvals under satellite and telecom laws for transferring licences had been obtained; South Africa's is among those still pending.",
+      "The 10-Q also updates the Apple adjustment and the break fees. The maximum payment to Apple that could reduce the merger consideration has fallen to about $70 million from $110 million because Globalstar has hit some milestones since signing. Closing also depends on milestones for its HIBLEO-4 replacement satellites. Either side can terminate if the deal has not closed by April 13, 2027, a date that can be extended to October 13, 2027 and again to April 13, 2028. Globalstar would owe Amazon a fee of about $419.8 million in certain cases, and Amazon would owe Globalstar about $592.1 million in others, including some regulatory failures.",
+      "For South Africa, the licences matter because Amazon has so far entered the market only through partners. Herotel agreed in July to sell Amazon Leo broadband under its Evry brand, both outlets report, and TechCentral says Telkom became a second distributor in November. Globalstar's spectrum supports satellite messaging to phones rather than broadband, so the transfer alone would not authorise Amazon Leo broadband service. Amazon has said it plans to start deploying its own direct-to-device satellite system in 2028.",
+      "The filing contrasts with SpaceX's position. TechCentral reports that SpaceX has refused to meet South Africa's 30% HDP ownership requirement for Starlink, and Space in Africa notes that ICASA served SpaceX a notice of non-compliance on October 14."
+    ],
+    "sources": [
+      {
+        "label": "TechCentral: Amazon about to acquire the South African licence Starlink can't (Dec. 10, 2026)",
+        "url": "https://techcentral.co.za/amazon-globalstar-local-licence-starlink/289438/"
+      },
+      {
+        "label": "Space in Africa: Globalstar Seeks Approval to Transfer South African Licences to Amazon (Dec. 14, 2026)",
+        "url": "https://spaceinafrica.com/2026/12/14/globalstar-seeks-approval-to-transfer-south-african-licences-to-amazon/"
+      },
+      {
+        "label": "Globalstar Form 8-K: Agreement and Plan of Merger with Amazon.com (filed April 14, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1366868/000114036126014528/ef20070409_8k.htm"
+      },
+      {
+        "label": "Globalstar Form 10-Q for the quarter ended September 30, 2026 (filed Nov. 5, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1366868/000136686826000046/gsat-20260930.htm"
+      },
+      {
+        "label": "Amazon: Amazon to acquire Globalstar and expand Amazon Leo satellite network",
+        "url": "https://www.aboutamazon.com/md/news/company-news/amazon-globalstar-apple"
+      },
+      {
+        "label": "SiliconANGLE: Amazon to acquire internet satellite operator Globalstar for $11.6B (April 14, 2026)",
+        "url": "https://siliconangle.com/2026/04/14/amazon-acquire-internet-satellite-operator-globalstar-11-6b/"
+      },
+      {
+        "label": "Reuters via CTV News: Amazon to buy satellite firm Globalstar in US$11.57 billion deal (April 14, 2026)",
+        "url": "https://www.ctvnews.ca/business/article/amazon-to-buy-satellite-firm-globalstar-in-us1157-billion-deal-to-take-on-musks-starlink/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Amazon-Globalstar merger: approvals and deadlines (Globalstar SEC filings; ICASA dates per TechCentral)",
+          "items": [
+            {
+              "date": "Apr 13, 2026",
+              "title": "Merger agreement signed",
+              "detail": "$90 a share in cash or Amazon stock; Thermo (about 57.6%) approves by written consent."
+            },
+            {
+              "date": "Jul 17, 2026",
+              "title": "HSR waiting period expires",
+              "detail": "U.S. antitrust condition satisfied."
+            },
+            {
+              "date": "Aug 18, 2026",
+              "title": "Amazon's Form S-4 effective",
+              "detail": "Information statement period lapses Sept. 7."
+            },
+            {
+              "date": "Oct 27, 2026",
+              "title": "FCC approves transfer of control",
+              "detail": "Globalstar's FCC authorizations move to Amazon at closing."
+            },
+            {
+              "date": "Dec 9, 2026",
+              "title": "ICASA application gazetted",
+              "detail": "South African licences and 1.6/2.4 GHz spectrum; comments run to about Dec. 31."
+            },
+            {
+              "date": "Apr 13, 2027",
+              "title": "Outside date",
+              "detail": "Extendable to Oct. 13, 2027 and April 13, 2028 if approvals or satellite milestones are pending."
+            }
+          ]
+        }
+      }
+    ]
   },
   {
     "slug": "kazakhstan-becomes-79th-artemis-accords-signatory-in-record-20-nation-year",
@@ -1009,144 +1483,6 @@
     "updatedAt": "2026-12-13T22:45:00Z"
   },
   {
-    "slug": "bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract",
-    "title": "BAE Systems Leads Dec. 11 Pentagon Awards With $421M F-16 IFF Contract",
-    "category": "Defense Programs & Contracts",
-    "publishedAt": "2026-12-11T22:50:00Z",
-    "readTime": "4 min read",
-    "author": "AerospaceQuant Defense Desk",
-    "image": "/images/bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract.jpg",
-    "imageAlt": "File photo: two U.S. Air Force Thunderbirds F-16 Fighting Falcons fly in formation with two F-5 jets above the Artemis II rocket at Launch Complex 39B, Kennedy Space Center, on Feb. 8, 2026",
-    "imageCredit": "NASA/John Kraus",
-    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260208_admin_0004",
-    "excerpt": "BAE's up-to-$421M F-16 friend-or-foe deal topped the Pentagon's Dec. 11 list, with D-Fend counter-drone, Oshkosh JLTV, CACI, B-2 repair and submarine launcher awards.",
-    "keyTakeaways": [
-      "BAE Systems won a sole-source IDIQ worth up to $421 million for Advanced Identification Friend or Foe hardware on F-16 Block 40/42 jets, with $22,485,341 obligated at award and work through December 2037.",
-      "Army-led JIATF 401 gave D-Fend Solutions a $200 million counter-drone IDIQ, and the Marine Corps placed an urgency-based JLTV contract with Oshkosh worth up to $152 million plus a $150 million ceiling increase on CACI's GCSS-MC logistics contract.",
-      "Northrop Grumman won $141.1 million for B-2 tailpipe repairs, and Navy Strategic Systems Programs added $86.9 million for Northrop launchers and $77.6 million for General Dynamics fire control on Columbia and Dreadnought submarines."
-    ],
-    "body": [
-      "BAE Systems Information and Electronic Systems Integration, of Greenlawn, New York, won an indefinite-delivery/indefinite-quantity contract worth up to $421 million for Advanced Identification Friend or Foe hardware on F-16 Block 40/42 aircraft, according to the Pentagon's Dec. 11, 2026 contract announcement, as reported by ClearanceJobs and The Defense Post. It was the largest award in that day's listing as ClearanceJobs reproduced it. The sole-source contract also covers interim contractor support repair services and customer support for select hardware, with work in Greenlawn through December 2037. The $421 million is a ceiling: only $22,485,341 in fiscal 2027 aircraft procurement funds was obligated at award, ClearanceJobs reported, and the Air Force Life Cycle Management Center at Hill Air Force Base, Utah, is the contracting activity.",
-      "The Army's largest item was counter-drone gear. Joint Interagency Task Force 401 awarded D-Fend Solutions an IDIQ contract with a base value of $200 million, including a $2.7 million delivery order for D-Fend sensors supporting U.S. Army Western Hemisphere Command, the Army said on Dec. 11. The service said the contract supports Domestic Shield and enterprise defense work and that D-Fend's non-kinetic system uses radio-frequency cyber-takeover to detect, track, identify and mitigate drones. ClearanceJobs reported the contract is firm-fixed-price, drew 76 bids, runs to an estimated Dec. 10, 2029, and lists Army Contracting Command at Detroit Arsenal, Michigan, as the contracting activity.",
-      "The Marine Corps placed two awards. Oshkosh Defense received a firm-fixed-price IDIQ worth up to $152 million for the production and delivery of Joint Light Tactical Vehicles and related support, awarded under the unusual and compelling urgency exception to full and open competition, with work in Oshkosh, Wisconsin, through fiscal 2028, as reported by ClearanceJobs and The Defense Post. Funding follows individual orders, and the minimum order is to be obligated after award. CACI's contract for the Global Combat Support System-Marine Corps got a $150 million ceiling increase, from $312,451,039 to $462,451,039, and a 36-month extension of its ordering period to Dec. 25, 2029, as reported by ClearanceJobs, TheFly and Pulse 2.0. No funds were obligated at award; Pulse 2.0 reported the work covers sustainment, cybersecurity and cloud hosting, and support for the move to a cloud-hosted Logistics Chain Management System.",
-      "For the bomber fleet, the Air Force awarded Northrop Grumman a $141,086,604 sole-source, firm-fixed-price contract to repair B-2 Spirit tailpipe assemblies, with $89.1 million in fiscal 2027 working capital funds obligated at award and work expected to be completed by Dec. 11, 2031, as reported by ClearanceJobs and The Defense Post. Both outlets name the Air Force Sustainment Center at Tinker Air Force Base, Oklahoma, as the office managing the contract.",
-      "Navy Strategic Systems Programs added two sole-source modifications for the US Columbia-class and UK Dreadnought-class ballistic missile submarines, both including foreign military sales to the United Kingdom, as reported by ClearanceJobs and The Defense Post. Northrop Grumman Marine Systems in Sunnyvale, California, received $86,903,082 for launcher production, with options that could raise the value to $106,257,869 and work through Jan. 8, 2032. General Dynamics Mission Systems in Pittsfield, Massachusetts, received $77,579,280 for Strategic Weapon System fire control subsystems, a figure that includes $63,176,039 in optional line items, with work through Dec. 31, 2030. Together the two come to about $164.5 million by AerospaceQuant's calculation.",
-      "By AerospaceQuant's calculation, the seven awards in the table carry about $1.23 billion in face value, but most of that is IDIQ ceiling or option value that depends on future orders rather than money obligated on Dec. 11. Audited revenue, margins and backlog for Northrop Grumman and General Dynamics are on AerospaceQuant's Defense Primes Scoreboard."
-    ],
-    "sources": [
-      {
-        "label": "U.S. Department of War: Contracts for Dec. 11, 2026 (original announcement)",
-        "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
-      },
-      {
-        "label": "ClearanceJobs: BAE Systems Lands Up to $421M for F-16 Identification Upgrades (Dec. 11, 2026)",
-        "url": "https://news.clearancejobs.com/2026/12/11/bae-systems-lands-up-to-421m-for-f-16-identification-upgrades/"
-      },
-      {
-        "label": "The Defense Post: BAE to Supply F-16 Friend-or-Foe Gear in Deal Worth Up to $421M (Dec. 12, 2026)",
-        "url": "https://thedefensepost.com/2026/12/12/bae-to-supply-f-16-friend-or-foe-gear-in-deal-worth-up-to-421m/"
-      },
-      {
-        "label": "U.S. Army: JIATF 401 Awards IDIQ Contract to D-Fend for Advanced Counter-UAS Capabilities (Dec. 11, 2026)",
-        "url": "https://www.army.mil/article/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
-      },
-      {
-        "label": "The Defense Post: US Marine Corps Fast-Tracks Oshkosh Light Tactical Vehicle Buy in $152M Deal (Dec. 12, 2026)",
-        "url": "https://thedefensepost.com/2026/12/12/us-marine-corps-fast-tracks-oshkosh-light-tactical-vehicle-buy-in-152m-deal/"
-      },
-      {
-        "label": "TheFly via TipRanks: CACI awarded $150M Navy contract modification (Dec. 11, 2026)",
-        "url": "https://www.tipranks.com/news/the-fly/caci-awarded-150m-navy-contract-modification-thefly-news"
-      },
-      {
-        "label": "Pulse 2.0: CACI Receives $150 Million Navy Contract Ceiling Increase For Marine Corps Logistics Systems",
-        "url": "https://pulse2.com/caci-receives-150-million-navy-contract-ceiling-increase-for-marine-corps-logistics-systems/"
-      },
-      {
-        "label": "The Defense Post: US Air Force Awards Northrop $141M to Fix B-2 Stealth Bomber Exhaust Parts (Dec. 12, 2026)",
-        "url": "https://thedefensepost.com/2026/12/12/us-air-force-awards-northrop-141m-to-fix-b-2-stealth-bomber-exhaust-parts/"
-      },
-      {
-        "label": "The Defense Post: US Navy Orders $164M in Launchers, Fire Control for Columbia, Dreadnought Subs (Dec. 12, 2026)",
-        "url": "https://thedefensepost.com/2026/12/12/us-navy-orders-164m-in-launchers-fire-control-for-columbia-dreadnought-subs/"
-      }
-    ],
-    "exhibits": [
-      {
-        "after": 0,
-        "table": {
-          "caption": "Selected awards from the Pentagon's Dec. 11, 2026 contract announcement, as reported by ClearanceJobs and The Defense Post (D-Fend per U.S. Army; CACI also per TheFly and Pulse 2.0). Values as listed; most are ceilings, not obligated funds.",
-          "headers": [
-            "Contractor",
-            "Service",
-            "Value",
-            "What for",
-            "Work through"
-          ],
-          "rows": [
-            [
-              "BAE Systems Information and Electronic Systems Integration",
-              "Air Force",
-              "Up to $421,000,000 (IDIQ max)",
-              "Advanced IFF hardware for F-16 Block 40/42, repair and support",
-              "December 2037"
-            ],
-            [
-              "D-Fend Solutions",
-              "Army (JIATF 401)",
-              "$200,000,000 (IDIQ)",
-              "Counter-drone equipment for Domestic Shield",
-              "Dec. 10, 2029 (est.)"
-            ],
-            [
-              "Oshkosh Defense",
-              "Marine Corps",
-              "Up to $152,000,000 (IDIQ max)",
-              "Joint Light Tactical Vehicle production and support",
-              "Fiscal 2028"
-            ],
-            [
-              "CACI",
-              "Marine Corps",
-              "$150,000,000 (ceiling increase)",
-              "GCSS-MC logistics system support",
-              "Dec. 25, 2029"
-            ],
-            [
-              "Northrop Grumman",
-              "Air Force",
-              "$141,086,604",
-              "B-2 tailpipe assembly repair",
-              "Dec. 11, 2031"
-            ],
-            [
-              "Northrop Grumman Marine Systems",
-              "Navy (SSP)",
-              "$86,903,082 (modification)",
-              "Columbia and Dreadnought launcher production",
-              "Jan. 8, 2032"
-            ],
-            [
-              "General Dynamics Mission Systems",
-              "Navy (SSP)",
-              "$77,579,280 (modification)",
-              "Strategic Weapon System fire control",
-              "Dec. 31, 2030"
-            ]
-          ]
-        }
-      },
-      {
-        "after": 1,
-        "quote": {
-          "text": "These IDIQ awards represent the operational foundation of the C-UAS Marketplace",
-          "attribution": "Brig. Gen. Matt Ross",
-          "role": "Director, Joint Interagency Task Force 401, U.S. Army"
-        }
-      }
-    ]
-  },
-  {
     "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",
     "title": "SpaceX NROL-53 Leads Three Orbital Launches on Dec. 11 With Angara, Long March",
     "category": "Launch & Exploration",
@@ -1827,70 +2163,6 @@
     "imageCreditUrl": "https://images.nasa.gov/details/PIA23682"
   },
   {
-    "slug": "carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks",
-    "title": "Carnegie Robotics Wins $605.7M Army Contract to Automate PLS Trucks",
-    "category": "Defense Programs & Contracts",
-    "publishedAt": "2026-12-10T22:00:00Z",
-    "readTime": "3 min read",
-    "author": "AerospaceQuant Defense Desk",
-    "image": "/images/carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks.jpg",
-    "imageAlt": "File photo: U.S. Army soldiers of the 208th Transportation Company demonstrate a Palletized Load System truck lifting a cargo flatrack at Fort McCoy, Wisconsin, in July 2011",
-    "imageCredit": "U.S. Army photo via DVIDS (public domain), via Wikimedia Commons",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Palletized_Loading_System_430107.jpg",
-    "excerpt": "The Army awarded Pittsburgh's Carnegie Robotics a $605.7 million IDIQ to produce autonomy kits for its Palletized Load System trucks under the ATV-S program, with work through December 2036.",
-    "keyTakeaways": [
-      "Carnegie Robotics of Pittsburgh won a $605.7 million firm-fixed-price IDIQ contract for the Army's Autonomous Transport Vehicle System (ATV-S), according to the Pentagon's Dec. 10 contract announcement as reported by Breaking Defense and ClearanceJobs.",
-      "Breaking Defense calls it the program's first production contract: software kits that let the Army's Palletized Load System A2 logistics trucks drive autonomously, so convoys need fewer soldiers.",
-      "Army Contracting Command, Detroit Arsenal, solicited one bid and received one, ClearanceJobs reports; work locations and funding are set per order, and work is expected to finish by December 10, 2036."
-    ],
-    "body": [
-      "The U.S. Army has awarded Carnegie Robotics a $605.7 million contract to produce autonomy kits that let its logistics trucks drive themselves. The award to the Pittsburgh company is for the Autonomous Transport Vehicle System (ATV-S), according to the Pentagon's contract announcement for December 10, 2026, as reported by Breaking Defense and ClearanceJobs. Breaking Defense describes it as the program's first production contract.",
-      "ClearanceJobs lists the value as $605,686,173 on a firm-fixed-price, indefinite-delivery/indefinite-quantity contract (W912CH-27-D-A001) to produce, refurbish and continuously develop software for the system, plus spare parts, test support, and logistics development and support. One bid was solicited and one received. Work locations and funding will be determined with each order, and the estimated completion date is December 10, 2036. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity. Defense Daily also reported the $605.7 million award on December 11.",
-      "The program targets the Palletized Load System (PLS) A2, the heavy logistics truck built by Oshkosh Defense. Breaking Defense reports that the goal is to cut the number of soldiers needed to run logistics convoys and limit their exposure to threats, and that the Army also wants the kits to be adaptable to other tactical wheeled vehicles.",
-      "The award follows a long road to autonomous convoys. According to Breaking Defense, the Army began fitting PLS trucks with autonomy software under the Expedient Leader Follower program in 2017, wound that effort down in 2023 in favor of commercial solutions, and launched ATV-S. That year it worked with the Defense Innovation Unit to give prototyping agreements to Carnegie Robotics, Neya Systems and Robotics Research Autonomous Industries, now Forterra.",
-      "In April 2026 the Army selected Carnegie Robotics as the sole ATV-S provider, Breaking Defense reports, and said at the time that the first unit would receive the system by the second quarter of fiscal 2027. The production IDIQ gives the service a contract vehicle to order kits, refurbishment and software updates over the next ten years.",
-      "Carnegie Robotics is marked as a small business in the listing, according to ClearanceJobs. Because the listing says funding will be determined with each order, the $605.7 million is spread across orders placed over the next decade rather than obligated in full at award."
-    ],
-    "sources": [
-      {
-        "label": "Breaking Defense: Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles (Dec. 11, 2026)",
-        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/"
-      },
-      {
-        "label": "ClearanceJobs: Army awards $606M Autonomous Transport Vehicle contract to Carnegie Robotics (Dec. 10, 2026)",
-        "url": "https://news.clearancejobs.com/2026/12/10/army-awards-606m-autonomous-transport-vehicle-contract-to-carnegie-robotics/"
-      },
-      {
-        "label": "Defense Daily: Defense Watch (Dec. 11, 2026)",
-        "url": "https://www.defensedaily.com/defense-watch-karman-award-icebreaker-news/defense-watch/"
-      }
-    ],
-    "exhibits": [
-      {
-        "after": 1,
-        "table": {
-          "caption": "ATV-S production award, Dec. 10, 2026 (Pentagon contract announcement as reproduced by ClearanceJobs)",
-          "headers": [
-            "Contractor",
-            "Value",
-            "Contract type",
-            "Work through",
-            "Contracting office"
-          ],
-          "rows": [
-            [
-              "Carnegie Robotics LLC (Pittsburgh, Pa.)",
-              "$605,686,173",
-              "Firm-fixed-price IDIQ, W912CH-27-D-A001 (1 bid received)",
-              "Dec. 10, 2036",
-              "Army Contracting Command, Detroit Arsenal, Mich."
-            ]
-          ]
-        }
-      }
-    ]
-  },
-  {
     "slug": "planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal",
     "title": "Planet Labs Q3 Revenue Rises 32% to $107M, Adds €450M European Defense Deal",
     "category": "Defense Primes & Earnings",
@@ -2143,181 +2415,6 @@
     ]
   },
   {
-    "slug": "pentagon-poses-30-questions-on-tying-contractor-profit-to-commercial-peers",
-    "title": "Pentagon Poses 30 Questions on Tying Contractor Profit to Commercial Peers",
-    "category": "Defense Primes & Earnings",
-    "publishedAt": "2026-12-10T11:00:00Z",
-    "readTime": "5 min read",
-    "author": "AerospaceQuant Defense Desk",
-    "image": "/images/pentagon-poses-30-questions-on-tying-contractor-profit-to-commercial-peers.jpg",
-    "imageAlt": "File photo: aerial view of the Pentagon in Arlington, Virginia, with the Potomac River and Washington skyline behind it",
-    "imageCredit": "Carol M. Highsmith / Library of Congress (public domain), via Wikimedia Commons",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Pentagon,_Arlington,_Virginia_LCCN2011632609.tif",
-    "excerpt": "A DoD request for information asks industry how to replace parts of the weighted-guidelines profit method with commercial benchmarks such as ROIC versus WACC. Comments are due Feb. 8, 2027.",
-    "keyTakeaways": [
-      "The Defense Acquisition Regulations System published a request for information, \"Modernizing Department of Defense Profit Policy\" (Docket DARS-2026-0661), in the Federal Register on Dec. 10, 2026; comments are due Feb. 8, 2027.",
-      "It sets no new profit rates yet. It poses 30 questions on rewarding value delivered, risk carried and private capital invested, including how to anchor profit objectives in commercial indicators such as ROIC relative to WACC without creating profit caps.",
-      "The notice cites the 2023 Defense Contract Finance Study's finding that suppliers do not get the favorable cash flow primes do, and asks how a new policy could push margins, financing and faster payment down to lower tiers."
-    ],
-    "body": [
-      "The Pentagon has formally opened its rewrite of how much profit defense contractors are allowed to target in negotiations. A request for information titled \"Modernizing Department of Defense Profit Policy,\" published by the Defense Acquisition Regulations System in the Federal Register on December 10, 2026 (Docket DARS-2026-0661, 91 FR 80973), asks industry 30 questions about replacing or supplementing the structured method contracting officers now use to set profit and fee objectives. Comments are due February 8, 2027, through regulations.gov.",
-      "The notice does not change any profit rate yet. It says the department is revising its structured approach \"so that negotiated margins better reflect value delivered, performance risk carried, and private capital invested,\" implementing the Deputy Secretary's September 14, 2026 memorandum \"Fostering One Strong Industrial Base.\" Today that approach is the weighted guidelines (WGL) method in DFARS 215.404-970 and 215.404-971 as rewritten under the RFO overhaul of federal acquisition rules, which sets a profit objective contract by contract. DoD lists five outcomes it wants: reward value, risk and capital investment; inform objectives with commercial benchmarks; reward speed, performance and efficiency; strengthen the supply chain; and sustain the industrial base's financial health.",
-      "The core question is whether defense margins should be set against commercial yardsticks. Question 4 asks what factors DoD should weigh in a structured approach \"anchored in commercial financial indicators,\" naming return on invested capital (ROIC) relative to weighted average cost of capital (WACC) and commercial peer operating margins. The notice says commercial benchmarks should inform objectives \"without establishing artificial statutory or regulatory profit caps,\" and Question 13 asks what safeguards would keep them from becoming de facto caps. Question 9 asks how to discount those benchmarks for the cash-flow benefit of government-provided financing, which commercial customers rarely give.",
-      "Other questions go to contract structure and cash. DoD asks how to design a tiered profit-sharing mechanism for realized efficiencies such as unit cost reductions, how multi-year, fixed-price incentive and value-engineering contracts should affect objective profit, and what incentives would lead contractors to reinvest higher margins into research, facilities and production capacity \"rather than distribute those returns to shareholders.\" It also asks how DoD should define a \"sustained loss position\" and treat sustained losses when setting profit on follow-on work.",
-      "Suppliers are a stated target. Citing the 2023 Defense Contract Finance Study, the notice says that while the industry is financially healthy in aggregate, subcontractors and suppliers generally do not receive the favorable cash-flow benefits that traditional major contractors get from DoD financing. Question 25 asks how a modernized policy can push prime contractors to flow reasonable margins, financing and expedited payment terms down to lower tiers, and Question 27 asks how subcontractors could share actual cost and margin data with the government while protecting proprietary pricing.",
-      "The RFI follows an October 27, 2026 memo signed by John Tenaglia, principal director of Defense Pricing, Contracting, and Acquisition Policy, and DCAA Director Jennifer Desautel. It says that on fixed-price contracts and other transactions, margin earned through \"superior execution, productivity gains, or private investment\" is \"not, by itself, an indicator of waste,\" encourages tiered profit-sharing on long-term sole-source production programs, and says those principles will be reflected in the department's \"forthcoming profit modernization initiative.\" As of December 14 we had not found coverage of the RFI itself in Breaking Defense, Defense News, Federal News Network or Bloomberg Government.",
-      "For the listed primes the stakes are their defense margins. As of their latest 10-K filings in our data (fetched December 13, 2026), net margins were 6.7% at Lockheed Martin, 7.6% at RTX, 8.0% at General Dynamics, 10.0% at Northrop Grumman and 4.8% at Huntington Ingalls, against 19.0% at GE Aerospace, 20.0% at TransDigm and 36.3% at Palantir, as covered in our story \"Defense Primes Post $444.2B in 10-K Revenue as GE and Palantir Lead Margins.\" Those are company-wide figures, not contract-level profit, so they do not show what any new policy would pay. Figures for each company are on the AerospaceQuant defense primes tracker."
-    ],
-    "exhibits": [
-      {
-        "after": 1,
-        "table": {
-          "caption": "The 30 questions in DoD's profit policy RFI, by outcome (Docket DARS-2026-0661, 91 FR 80973, Dec. 10, 2026; comments due Feb. 8, 2027)",
-          "headers": [
-            "Outcome",
-            "Questions",
-            "Examples asked"
-          ],
-          "rows": [
-            [
-              "Reward value delivered, risk carried, capital investment",
-              "1-6 (6)",
-              "Documenting private investment; ROIC vs. WACC as a structured approach"
-            ],
-            [
-              "Inform objectives via commercial benchmarks",
-              "7-13 (7)",
-              "Which peer data to use; adjusting for government financing; avoiding de facto caps"
-            ],
-            [
-              "Reward speed, performance, efficiency",
-              "14-19 (6)",
-              "Tiered profit-sharing; reinvesting margin rather than paying shareholders"
-            ],
-            [
-              "Strengthen and expand the supply chain",
-              "20-25 (6)",
-              "Flowing margin, financing and faster payment to lower tiers"
-            ],
-            [
-              "Sustain industrial base financial health",
-              "26-30 (5)",
-              "Follow-on pricing; defining a sustained loss position"
-            ]
-          ]
-        }
-      }
-    ],
-    "sources": [
-      {
-        "label": "Federal Register: Modernizing Department of Defense Profit Policy, request for information (Dec. 10, 2026)",
-        "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25087/modernizing-department-of-defense-profit-policy"
-      },
-      {
-        "label": "GovInfo PDF: 91 FR 80973-80975 (FR Doc. 2026-25087)",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25087.pdf"
-      },
-      {
-        "label": "DPCAP and DCAA memo: Efficiency Assurance for Fixed-Price Contracts and Other Transactions (Oct. 27, 2026)",
-        "url": "https://www.acq.osd.mil/dpap/policy/policyvault/USA003070-26-DPCAP-DCAA.pdf"
-      }
-    ]
-  },
-  {
-    "slug": "fcc-weighs-138-ghz-of-d-band-for-satellites-and-weird-space-stuff",
-    "title": "FCC Weighs 138.25 GHz of D-Band for Satellites and Weird Space Stuff",
-    "category": "Satellites & Orbital Ops",
-    "publishedAt": "2026-12-10T11:00:00Z",
-    "readTime": "5 min read",
-    "author": "AerospaceQuant Orbit Desk",
-    "excerpt": "FCC proposals now in the Federal Register would open 1,450 MHz of Ku/Ka spectrum and 138.25 GHz of D-band to satellites and add TT&C bands for in-space servicing and lunar missions.",
-    "keyTakeaways": [
-      "The FCC's Satellite Spectrum Abundance and Weird Space Stuff further notices (FCC 26-65, SB Docket Nos. 25-180 and 26-54) were published in the Federal Register on Dec. 10, 2026, setting comments for Jan. 11, 2027 and replies for Feb. 8, 2027.",
-      "The FCC seeks comment on freeing 1,450 MHz in the Ku- and Ka-bands and 138.25 GHz in seven D-band segments between 122.25 and 300 GHz for satellite communications, and on adopting WRC-23 inter-satellite allocations at 18.1-18.6, 18.8-20.2 and 27.5-30 GHz.",
-      "For \"emergent space operations\" such as servicing, assembly, manufacturing and lunar missions, it asks about 2360-2395 MHz, 13.25-13.4 GHz (limited to space research and ISAM), 100-300 GHz and inter-satellite link bands for telemetry, tracking and command."
-    ],
-    "body": [
-      "The Federal Communications Commission's next round of satellite spectrum proposals is now open for comment. Its \"Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff\" proposed rule, a synopsis of two further notices of proposed rulemaking in FCC 26-65, was published in the Federal Register on December 10, 2026 (91 FR 80917). Comments are due January 11, 2027 and reply comments February 8, 2027, in SB Docket Nos. 25-180 and 26-54. The Commission adopted the item on September 30 and released it October 1, 2026, alongside a report and order that opened more than 1,000 megahertz in the 12.7 GHz and 42 GHz bands for satellite use.",
-      "The Spectrum Abundance notice proposes freeing 1,450 megahertz in the Ku- and Ka-bands for more intensive satellite communications, particularly by non-geostationary (NGSO) systems. In the Ku-band it looks at loosening limits at 13.75-14.0 GHz that protect NASA's TDRSS relay satellites, which NASA stopped assigning to new missions in November 2024, including the 4.5-meter minimum earth station antenna in footnote US356. It proposes adding a fixed-satellite service uplink allocation at 14.5-15.35 GHz, which the FCC says would add 850 megahertz of contiguous uplink capacity, and opening 15.43-15.63 GHz beyond NGSO mobile-satellite feeder links.",
-      "In the Ka-band, the FCC proposes lifting the geostationary-only limit at 18.6-18.8 GHz and the mobile-satellite feeder link limits at 19.4-19.6 GHz and 29.1-29.25 GHz. The notice records that Iridium \"repeatedly opposes\" applications to use 29.1-29.25 GHz for anything other than mobile-satellite feeder links. It also asks whether to drop the GSO restriction at 18.6-18.8 GHz despite added interference risk to passive Earth-sensing satellites that share the band.",
-      "The largest block is the D-band. The FCC seeks comment on primary fixed-satellite allocations in seven segments from 122.25-148.5 GHz to 252-300 GHz, which it says total 138.25 gigahertz, \"more spectrum than is available in all spectrum below 100 GHz.\" The notice says SpaceX has applied to operate bi-directional links in the D-band. The FCC also proposes adopting the inter-satellite service allocations agreed at WRC-23 in the 18.1-18.6 GHz, 18.8-20.2 GHz and 27.5-30 GHz bands, citing an NTIA and NASA report that backed using 18.1-18.6 GHz for inter-satellite links.",
-      "The Weird Space Stuff notice targets what the FCC calls emergent space operations: servicing spacecraft in orbit, assembly and manufacturing in space, commercial lunar surface missions and other activities beyond satellite communications. It asks whether 2360-2395 MHz, now used for aeronautical flight-test telemetry and some launch telemetry, could carry telemetry, tracking and command (TT&C) for such missions; whether 13.25-13.4 GHz could get a space research or space operations downlink limited to research and in-space servicing, assembly and manufacturing (ISAM), including video during rendezvous and docking, but not large constellations; and whether bands from 100 GHz to 300 GHz and inter-satellite links could serve them. It also asks whether optical inter-satellite links could reduce the need for new radio spectrum.",
-      "\"New spectrum for telemetry, tracking, and control will also open the door to a wide range of industrial and commercial innovations in space that we are only beginning to imagine,\" Chairman Brendan Carr said in his statement on the item, adding that the decision \"tees up thousands more gigahertz of spectrum for future consideration.\" Commissioner Olivia Trusty said the item builds on the proceeding \"by making more spectrum available for emerging activities such as in-space servicing, assembly, and manufacturing, as well as lunar missions,\" and strengthens the U.S. position heading into the World Radiocommunication Conference in 2027.",
-      "Spacecraft and constellations that could use these bands are tracked on AerospaceQuant's satellites page, and the companies launching them on the launch tracker."
-    ],
-    "exhibits": [
-      {
-        "after": 3,
-        "table": {
-          "caption": "Bands in the FCC's Dec. 10, 2026 Federal Register proposals (FCC 26-65; comments Jan. 11, 2027, replies Feb. 8, 2027)",
-          "headers": [
-            "Band",
-            "Docket",
-            "What the FCC proposes or asks"
-          ],
-          "rows": [
-            [
-              "13.75-14.0 GHz",
-              "25-180",
-              "Ease TDRSS coordination and 4.5 m antenna minimum for FSS uplinks"
-            ],
-            [
-              "14.5-15.35 GHz",
-              "25-180",
-              "New FSS uplink allocation (850 MHz contiguous)"
-            ],
-            [
-              "15.43-15.63 GHz; 18.6-18.8; 19.4-19.6; 29.1-29.25 GHz",
-              "25-180",
-              "Remove limits to GSO or MSS feeder-link use"
-            ],
-            [
-              "Seven D-band segments, 122.25-300 GHz",
-              "25-180",
-              "Primary FSS allocations, 138.25 GHz in total"
-            ],
-            [
-              "18.1-18.6, 18.8-20.2, 27.5-30 GHz",
-              "25-180, 26-54",
-              "Inter-satellite service allocations from WRC-23"
-            ],
-            [
-              "2360-2395 MHz; 13.25-13.4 GHz; 100-300 GHz",
-              "26-54",
-              "TT&C and data for servicing, ISAM and lunar missions"
-            ]
-          ]
-        }
-      },
-      {
-        "after": 5,
-        "quote": {
-          "text": "Over the past 18 months, the Commission has been pursuing an agenda of \"spectrum abundance.\" The goal of this strategy is to remove spectrum scarcity as a constraint on innovation.",
-          "attribution": "Brendan Carr",
-          "role": "Chairman, Federal Communications Commission"
-        }
-      }
-    ],
-    "sources": [
-      {
-        "label": "Federal Register: Satellite Spectrum Abundance; Spectrum Abundance for Weird Space Stuff, proposed rule (Dec. 10, 2026)",
-        "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25064/satellite-spectrum-abundance-spectrum-abundance-for-weird-space-stuff"
-      },
-      {
-        "label": "GovInfo PDF: 91 FR 80917-80937 (FR Doc. 2026-25064)",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25064.pdf"
-      },
-      {
-        "label": "FCC 26-65 full text, with statements of Chairman Carr and Commissioner Trusty",
-        "url": "https://docs.fcc.gov/public/attachments/FCC-26-65A1.pdf"
-      }
-    ],
-    "image": "/images/fcc-weighs-138-ghz-of-d-band-for-satellites-and-weird-space-stuff.jpg",
-    "imageCredit": "NASA",
-    "imageCreditUrl": "https://images.nasa.gov/details/s135e007544",
-    "imageAlt": "File photo: NASA astronaut Mike Fossum carries the Robotic Refueling Mission module, a satellite-servicing demonstration, during a July 2011 spacewalk at the International Space Station, with the Dextre robot nearby"
-  },
-  {
     "slug": "bepicolombo-mpo-and-mio-separate-in-mercury-orbit",
     "title": "BepiColombo Splits Into 2 Mercury Orbiters as MPO and Mio Separate in Orbit",
     "category": "Launch & Exploration",
@@ -2395,103 +2492,6 @@
       {
         "label": "Jiji Press via Nippon.com: Japan's Mercury probe separates from European probe (Dec 10, 2026)",
         "url": "https://nippon.com/en/articles/-/58706"
-      }
-    ]
-  },
-  {
-    "slug": "globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal",
-    "title": "Globalstar Asks South Africa to Move Licences to Amazon in $11.6B Deal",
-    "category": "Satellites & Orbital Ops",
-    "publishedAt": "2026-12-10T07:00:00Z",
-    "readTime": "4 min read",
-    "author": "AerospaceQuant Orbit Desk",
-    "image": "/images/globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal.jpg",
-    "imageAlt": "File photo: a Boeing Delta II rocket lifts off from Launch Complex 17A at Cape Canaveral carrying Globalstar satellites on April 24, 1998",
-    "imageCredit": "U.S. Department of Defense, Defense Visual Information Center (public domain), via National Archives and Wikimedia Commons",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_Boeing_Delta_II_Space_Launch_vehicle_lifts_off_from_complex_17A_at_Cape_Canaveral_carrying_the_Globalstar-2_satellite_into_orbit._Liftoff_occurred_at_6-38_P.M._EDT_-_DPLA_-_ea6cf2acf6fddca1697b0890a4f60de8.jpeg",
-    "excerpt": "Globalstar's South African unit asked ICASA to pass control of its licences and 1.6 GHz and 2.4 GHz spectrum to Amazon, one of the last approvals for the $11.6 billion takeover.",
-    "keyTakeaways": [
-      "Globalstar Satellite Services, Globalstar's South African subsidiary, has asked regulator ICASA to approve a transfer of control of its I-ECNS and I-ECS licences and its 1.6 GHz and 2.4 GHz spectrum to Amazon, TechCentral and Space in Africa report.",
-      "The filing follows Amazon's April 13, 2026 merger agreement to buy Globalstar for $90 a share in cash or Amazon stock, a deal TechCentral, Space in Africa and SiliconANGLE put at about $11.6 billion.",
-      "Globalstar's latest 10-Q says the HSR waiting period expired July 17 and the FCC approved the transfer of its U.S. authorizations on October 27, 2026; the deal can be terminated if not closed by April 13, 2027, with extensions to April 2028."
-    ],
-    "body": [
-      "Globalstar's South African subsidiary has asked the country's telecom regulator to let Amazon take control of its licences, one of the remaining approvals for Amazon's purchase of the satellite operator. TechCentral reported on December 10, 2026 that a notice in the Government Gazette on December 9 published the request by Globalstar Satellite Services to the Independent Communications Authority of South Africa (ICASA). Space in Africa reported the same application on December 14.",
-      "The application covers Globalstar Satellite Services' individual electronic communications network service (I-ECNS) and individual electronic communications service (I-ECS) licences, two radio frequency spectrum licences in the 1.6 GHz and 2.4 GHz bands, and a separate 2.4 GHz ancillary terrestrial component authorisation, according to Space in Africa. ICASA will weigh the effect on competition, consumer interests and ownership by historically disadvantaged persons (HDPs). Both outlets report that the company says HDPs hold 30% of its equity. TechCentral says interested parties have 14 working days from publication to comment, a period running to about December 31.",
-      "The South African filing is one piece of a larger deal. On April 13, 2026, Globalstar signed a merger agreement with Amazon, according to its Form 8-K. Each Globalstar share can be exchanged for $90.00 in cash or Amazon stock at an exchange ratio of 0.3210 shares if Amazon's measurement price is below $280.38, with cash elections capped at 40% of shares. The consideration can be cut by up to $110 million if Globalstar misses operational milestones tied to its agreements with Apple, its main customer. Thermo, which held about 57.6% of Globalstar's shares, approved the merger by written consent the same day. TechCentral, Space in Africa and SiliconANGLE put the deal at about $11.6 billion; Reuters gave $11.57 billion.",
-      "Most of the U.S. conditions are already met. Globalstar's quarterly report for the period ended September 30, 2026, filed November 5, says the Hart-Scott-Rodino waiting period expired on July 17, Amazon's Form S-4 became effective on August 18, the 20-day information statement period lapsed on September 7, and the FCC approved the transfer of control of Globalstar's FCC authorizations to Amazon on October 27, 2026. The filing says all required antitrust and foreign investment approvals had been obtained, and that certain approvals under satellite and telecom laws for transferring licences had been obtained; South Africa's is among those still pending.",
-      "The 10-Q also updates the Apple adjustment and the break fees. The maximum payment to Apple that could reduce the merger consideration has fallen to about $70 million from $110 million because Globalstar has hit some milestones since signing. Closing also depends on milestones for its HIBLEO-4 replacement satellites. Either side can terminate if the deal has not closed by April 13, 2027, a date that can be extended to October 13, 2027 and again to April 13, 2028. Globalstar would owe Amazon a fee of about $419.8 million in certain cases, and Amazon would owe Globalstar about $592.1 million in others, including some regulatory failures.",
-      "For South Africa, the licences matter because Amazon has so far entered the market only through partners. Herotel agreed in July to sell Amazon Leo broadband under its Evry brand, both outlets report, and TechCentral says Telkom became a second distributor in November. Globalstar's spectrum supports satellite messaging to phones rather than broadband, so the transfer alone would not authorise Amazon Leo broadband service. Amazon has said it plans to start deploying its own direct-to-device satellite system in 2028.",
-      "The filing contrasts with SpaceX's position. TechCentral reports that SpaceX has refused to meet South Africa's 30% HDP ownership requirement for Starlink, and Space in Africa notes that ICASA served SpaceX a notice of non-compliance on October 14."
-    ],
-    "sources": [
-      {
-        "label": "TechCentral: Amazon about to acquire the South African licence Starlink can't (Dec. 10, 2026)",
-        "url": "https://techcentral.co.za/amazon-globalstar-local-licence-starlink/289438/"
-      },
-      {
-        "label": "Space in Africa: Globalstar Seeks Approval to Transfer South African Licences to Amazon (Dec. 14, 2026)",
-        "url": "https://spaceinafrica.com/2026/12/14/globalstar-seeks-approval-to-transfer-south-african-licences-to-amazon/"
-      },
-      {
-        "label": "Globalstar Form 8-K: Agreement and Plan of Merger with Amazon.com (filed April 14, 2026)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1366868/000114036126014528/ef20070409_8k.htm"
-      },
-      {
-        "label": "Globalstar Form 10-Q for the quarter ended September 30, 2026 (filed Nov. 5, 2026)",
-        "url": "https://www.sec.gov/Archives/edgar/data/1366868/000136686826000046/gsat-20260930.htm"
-      },
-      {
-        "label": "Amazon: Amazon to acquire Globalstar and expand Amazon Leo satellite network",
-        "url": "https://www.aboutamazon.com/md/news/company-news/amazon-globalstar-apple"
-      },
-      {
-        "label": "SiliconANGLE: Amazon to acquire internet satellite operator Globalstar for $11.6B (April 14, 2026)",
-        "url": "https://siliconangle.com/2026/04/14/amazon-acquire-internet-satellite-operator-globalstar-11-6b/"
-      },
-      {
-        "label": "Reuters via CTV News: Amazon to buy satellite firm Globalstar in US$11.57 billion deal (April 14, 2026)",
-        "url": "https://www.ctvnews.ca/business/article/amazon-to-buy-satellite-firm-globalstar-in-us1157-billion-deal-to-take-on-musks-starlink/"
-      }
-    ],
-    "exhibits": [
-      {
-        "after": 3,
-        "agenda": {
-          "title": "Amazon-Globalstar merger: approvals and deadlines (Globalstar SEC filings; ICASA dates per TechCentral)",
-          "items": [
-            {
-              "date": "Apr 13, 2026",
-              "title": "Merger agreement signed",
-              "detail": "$90 a share in cash or Amazon stock; Thermo (about 57.6%) approves by written consent."
-            },
-            {
-              "date": "Jul 17, 2026",
-              "title": "HSR waiting period expires",
-              "detail": "U.S. antitrust condition satisfied."
-            },
-            {
-              "date": "Aug 18, 2026",
-              "title": "Amazon's Form S-4 effective",
-              "detail": "Information statement period lapses Sept. 7."
-            },
-            {
-              "date": "Oct 27, 2026",
-              "title": "FCC approves transfer of control",
-              "detail": "Globalstar's FCC authorizations move to Amazon at closing."
-            },
-            {
-              "date": "Dec 9, 2026",
-              "title": "ICASA application gazetted",
-              "detail": "South African licences and 1.6/2.4 GHz spectrum; comments run to about Dec. 31."
-            },
-            {
-              "date": "Apr 13, 2027",
-              "title": "Outside date",
-              "detail": "Extendable to Oct. 13, 2027 and April 13, 2028 if approvals or satellite milestones are pending."
-            }
-          ]
-        }
       }
     ]
   },

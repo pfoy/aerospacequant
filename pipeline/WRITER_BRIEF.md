@@ -44,7 +44,8 @@ Exploration; a launch *contract* award is Defense Programs & Contracts). The lis
   with a bare number ("$45.8M Moon Base Task Order Goes to...") and the "Number: Generic Tag" / "Name: What It
   Means" colon formula. The headline is the most newsworthy number or change, never "reports results". Never end
   with ", SpaceNews reports" (outlet in the title only for a genuine exclusive); "NASA says" is fine.
-- `publishedAt` = when the news broke (ISO UTC). `author`: "AerospaceQuant Launch Desk", "AerospaceQuant Orbit
+- `publishedAt` = when WE publish (now, ISO UTC), never the older date the news broke (owner 2026-12-14: back-dated
+  stories hid a whole day's output and look stale to Discover). Say when the event happened in the text itself. `author`: "AerospaceQuant Launch Desk", "AerospaceQuant Orbit
   Desk" or "AerospaceQuant Defense Desk". `readTime`: "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars.
 - `body`: 4-8 plain-text paragraphs (no HTML, no markdown). The last paragraph may point readers to the relevant
   tracker or calculator by name.
