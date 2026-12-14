@@ -3,6 +3,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import primesData from '../../data/defense_primes.json';
 import { SEC_PRIMES_SUMMARY } from '../../data/facts';
 
+import ledger from '../../data/quarters.json'
+import {fiscalBridge} from '../../lib/fiscal.mjs'
+const common=fiscalBridge(ledger,primesData.companies)
+const millions=(v:number|null)=>v==null?'Missing':(v/1e6).toLocaleString('en-US',{maximumFractionDigits:6})
+const bridgeCsv=common && [Object.keys(common.rows[0]),...common.rows.map(r=>Object.values(r))].map(r=>r.join(',')).join('\r\n')
 const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
@@ -15,7 +20,7 @@ const datasetSchema = {
 
 <BaseLayout
   title="Aerospace, Defense & Space Primes SEC 10-K Scoreboard"
-  description="Mixed fiscal periods financials across Boeing, RTX, Lockheed Martin, General Dynamics, GE Aerospace, Northrop Grumman, L3Harris, Huntington Ingalls, TransDigm, Palantir, Kratos, and Rocket Lab."
+  description="Annual results for different fiscal periods across Boeing, RTX, Lockheed Martin, General Dynamics, GE Aerospace, Northrop Grumman, L3Harris, Huntington Ingalls, TransDigm, Palantir, Kratos, and Rocket Lab."
   jsonLd={datasetSchema}
 >
   <div class="page-header">
@@ -23,7 +28,7 @@ const datasetSchema = {
     <a href="/defense/contracts/">Compare federal contract obligations →</a>
     <h1>Aerospace, Defense &amp; Space Primes Scoreboard</h1>
     <p class="lead">
-      Audited annual financials across {primesData.companyCount} publicly traded defense contractors, propulsion leaders, defense AI platforms, and launch providers with different fiscal periods. The L3Harris row here still uses FY2024. <a href="/defense/financials/">See corrected FY2025 and quarterly financials →</a>
+      Audited annual financials across {primesData.companyCount} publicly traded defense contractors, propulsion leaders, defense AI platforms, and launch providers with different fiscal periods. <a href="#common">Compare the same fiscal year</a> or <a href="/defense/financials/">review quarterly financials →</a>
     </p>
   </div>
 
@@ -50,11 +55,13 @@ const datasetSchema = {
     </div>
   </div>
 
+  <h2>Latest annual filing by issuer</h2>
+  <p>Checked {primesData.fetchedAt.slice(0,10)}. The totals use exact dollars before rounding. Company fiscal years can end in different months. Select a year end to open the filing.</p>
   <div class="filter-bar">
-    <input id="prime-search" type="search" placeholder="Filter by ticker (LMT, RTX, GE, NOC, PLTR, RKLB) or segment..." />
+    <input aria-label="Filter companies" id="prime-search" type="search" placeholder="Filter by ticker (LMT, RTX, GE, NOC, PLTR, RKLB) or segment..." />
   </div>
 
-  <div class="table-wrap">
+  <div class="table-wrap" tabindex="0">
     <table id="prime-table">
       <thead>
         <tr>
@@ -86,13 +93,30 @@ const datasetSchema = {
             </td>
             <td class="num">{c.netMarginPct !== null ? `${c.netMarginPct.toFixed(1)}%` : 'N/A'}</td>
             <td class="num">${c.operatingCashFlowB.toFixed(2)}B</td>
-            <td class="num" style="color:var(--ink-muted);">{c.fiscalYearEnd}</td>
+            <td class="num" style="color:var(--ink-muted);"><a href={c.filingUrl}>FY{c.fiscalYear} · {c.fiscalYearEnd}</a></td>
           </tr>
         ))}
       </tbody>
     </table>
   </div>
 
+  <section id="common">
+    <h2>Annual filings compared with four quarters</h2>
+    {common && bridgeCsv ? <>
+      <p>FY{common.year} is the latest fiscal year with four periods and an annual filing for every issuer here. Their annual filings show USD {millions(common.rows.reduce((n,r)=>n+r.revenue,0))} million in revenue and USD {millions(common.rows.reduce((n,r)=>n+r.operatingCash,0))} million in operating cash flow. Fiscal years can cover different calendar dates.</p>
+      <p>USD millions. Each difference equals the annual filing less the sum of the four quarters. The quarterly ledger uses standalone disclosures when available and subtracts cumulative amounts for derived quarters. A difference remains visible even if it offsets another company’s difference.</p>
+      <div class="table-wrap" tabindex="0"><table>
+        <thead><tr><th>Issuer</th><th>Fiscal period</th><th>Annual revenue</th><th>Quarter sum</th><th>Difference</th><th>Annual operating cash flow</th><th>Quarter sum</th><th>Difference</th></tr></thead>
+        <tbody>{common.rows.map(r=><tr>
+          <th scope="row"><a href={'/defense/financials/#'+r.ticker}>{r.ticker}</a></th>
+          <td><a href={r.source}>{r.start} to {r.end}</a></td>
+          {[r.revenue,r.sales,r.salesGap,r.operatingCash,r.flow,r.cashGap].map(v=><td class="num">{millions(v)}</td>)}
+        </tr>)}</tbody>
+      </table></div>
+      <p><a download={'annual-'+common.year+'.csv'} href={'data:text/csv;charset=utf-8,'+encodeURIComponent(bridgeCsv)}>Download the comparison in exact dollars</a>. The sales and flow columns sum the quarters. The gap columns show the differences.</p>
+    </> : <p>No fiscal year has sufficient coverage across all issuers.</p>}
+  </section>
+  <style>h2{margin:28px 0 12px}#common{scroll-margin-top:80px}#common td{white-space:nowrap}#common th{white-space:normal}</style>
   <script is:inline>
     const qEl = document.getElementById('prime-search');
     const rows = Array.from(document.querySelectorAll('#prime-table tbody tr'));

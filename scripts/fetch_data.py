@@ -130,7 +130,10 @@ def save_stations(raw, checked):
     return out
 
 
-def pull_sec_defense():
+def pull_sec_defense(cache=None):
+    from sec_periods import annual_filing
+    from pathlib import Path
+    checked=[]
     print("Fetching SEC EDGAR 10-K filings for 12 aerospace & defense primes...")
     companies = [
         ("RTX", "0000101829", "RTX Corporation", "Aerospace & Missiles"),
@@ -147,83 +150,47 @@ def pull_sec_defense():
         ("RKLB", "0001819994", "Rocket Lab USA", "Orbital Launch & Space"),
     ]
 
-    rev_tags = [
-        "Revenues",
-        "RevenueFromContractWithCustomerExcludingAssessedTax",
-        "RevenueFromContractWithCustomerIncludingAssessedTax",
-        "SalesRevenueNet",
-    ]
-    ni_tags = ["NetIncomeLoss", "ProfitLoss"]
-    rd_tags = ["ResearchAndDevelopmentExpense", "ResearchAndDevelopmentExpenseExcludingAcquiredInProcessCost"]
-    ocf_tags = ["NetCashProvidedByUsedInOperatingActivities"]
-
-    def latest_10k(us_gaap, tags, end=None):
-        """Latest full-year 10-K value across tags; with end=YYYY-MM-DD, only that fiscal year."""
-        best = None
-        for tag in tags:
-            node = us_gaap.get(tag)
-            if not node:
-                continue
-            for item in (node.get("units") or {}).get("USD") or []:
-                if item.get("form") != "10-K":
-                    continue
-                if item.get("start") and item.get("end"):
-                    try:
-                        d1 = datetime.strptime(item["start"], "%Y-%m-%d")
-                        d2 = datetime.strptime(item["end"], "%Y-%m-%d")
-                        if (d2 - d1).days < 300:
-                            continue
-                    except Exception:
-                        continue
-                end_dt = item.get("end") or ""
-                if end and end_dt != end:
-                    continue
-                filed = item.get("filed") or ""
-                val = item.get("val")
-                if val is None:
-                    continue
-                cand = (end_dt, filed, float(val))
-                if best is None or cand[:2] > best[:2]:
-                    best = cand
-        return (best[2], best[0]) if best else (None, None)
-
     results = []
     for ticker, cik, name, segment in companies:
         url = f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
         try:
-            data = fetch_json(url, timeout=20)
-            us_gaap = (data.get("facts") or {}).get("us-gaap") or {}
-            rev, rev_end = latest_10k(us_gaap, rev_tags)
-            # Every metric must come from the same fiscal year as revenue. (L3Harris tags its FY2025 net income
-            # but not FY2025 annual revenue, which used to pair FY2024 revenue with FY2025 net income.)
-            ni, _ = latest_10k(us_gaap, ni_tags, rev_end)
-            rd, _ = latest_10k(us_gaap, rd_tags, rev_end)
-            ocf, _ = latest_10k(us_gaap, ocf_tags, rev_end)
+            if cache:
+                file=Path(cache)/(cik+'.json')
+                data=json.loads(file.read_text())
+                stamp=datetime.fromtimestamp(file.stat().st_mtime,timezone.utc)
+            else:
+                data=fetch_json(url, timeout=20)
+                stamp=datetime.now(timezone.utc)
+            checked.append(stamp)
+            filing=annual_filing(data,ticker,cik)
+            rev,ni,rd,ocf=(filing[k] for k in ('revenue','income','rd','cash'))
+            rev_end=filing['fiscalYearEnd']
             margin = round((ni / rev) * 100, 1) if rev and ni is not None and rev != 0 else None
             results.append({
                 "ticker": ticker,
                 "cik": cik,
                 "name": name,
                 "segment": segment,
-                "fiscalYearEnd": rev_end or "2025-12-31",
+                **filing,
+                "checked":stamp.isoformat(),
                 "revenueB": round((rev or 0) / 1e9, 2),
                 "netIncomeB": round((ni or 0) / 1e9, 2),
-                "rdB": round((rd or 0) / 1e9, 2) if rd else None,
+                "rdB": round(rd / 1e9, 2) if rd is not None else None,
                 "operatingCashFlowB": round((ocf or 0) / 1e9, 2),
                 "netMarginPct": margin,
             })
             print(f"  {ticker}: Rev ${round((rev or 0)/1e9, 2)}B | NI ${round((ni or 0)/1e9, 2)}B | FY {rev_end}")
-            time.sleep(0.15)
+            if not cache: time.sleep(0.15)
         except Exception as e:
             print(f"  SEC error {ticker}: {e}")
 
     if len(results)!=len(companies) or any(r["revenueB"]<=0 for r in results):
         raise ValueError("Incomplete annual SEC sample, keeping prior release")
     results.sort(key=lambda r: r["revenueB"], reverse=True)
-    total_rev = round(sum(r["revenueB"] for r in results), 1)
-    total_ni = round(sum(r["netIncomeB"] for r in results), 1)
+    total_rev = round(sum(r["revenue"] for r in results)/1e9, 1)
+    total_ni = round(sum(r["income"] for r in results)/1e9, 1)
     out = {
-        "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "fetchedAt": max(checked).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "SEC EDGAR XBRL CompanyFacts 10-K Filings (data.sec.gov)",
         "companyCount": len(results),
         "combinedRevenueB": total_rev,
@@ -231,6 +198,12 @@ def pull_sec_defense():
         "companies": results,
     }
     path = os.path.join(DATA_DIR, "defense_primes.json")
+    if os.path.exists(path):
+        prior={r['ticker']:r for r in json.loads(Path(path).read_text())['companies']}
+        for row in results:
+            old=prior.get(row['ticker'],{})
+            if (row['fiscalYearEnd'],row['filed'])<(old.get('fiscalYearEnd',''),old.get('filed','')):
+                raise ValueError('Older annual filing, keeping prior release')
     with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)
     os.replace(path + ".tmp", path)

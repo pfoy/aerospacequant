@@ -109,8 +109,8 @@ def main() -> int:
     # Validate defense_primes.json integrity
     primes_path = root / "src" / "data" / "defense_primes.json"
     primes = json.loads(primes_path.read_text(encoding="utf-8"))
-    sum_rev = round(sum(c["revenueB"] for c in primes["companies"]), 1)
-    rev_drift = abs(sum_rev - primes["combinedRevenueB"]) > 0.2
+    sum_rev = round(sum(c["revenue"] for c in primes["companies"])/1e9, 1)
+    rev_drift = sum_rev != primes["combinedRevenueB"] or round(sum(c["income"] for c in primes["companies"])/1e9,1)!=primes["combinedNetIncomeB"]
 
     print(f"Total HTML pages: {len(html_files)}")
     print(f"Em-dash violations: {len(em_hits)}")

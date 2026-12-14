@@ -108,6 +108,8 @@ const deep = getDeep('defense', company.ticker.toLowerCase());
     </div>
     <h1>{company.name} ({company.ticker}) SEC 10-K Profile</h1>
     <p class="lead">{profile.summary}</p>
+    <p><a href={company.filingUrl}>FY{company.fiscalYear} filing</a> · {company.fiscalYearStart} through {company.fiscalYearEnd} · <a href={'/defense/financials/#'+company.ticker}>Quarterly results</a> · <a href="/defense/#common">Common fiscal year comparison</a></p>
+    {company.ticker==='LHX' && company.accession==='0000202058-26-000015' && <p>The annual statement reports $21,865 million in revenue. We use its full fiscal year because the structured revenue entry carries a fourth-quarter start date.</p>}
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
@@ -186,7 +188,7 @@ const deep = getDeep('defense', company.ticker.toLowerCase());
     <div class="card">
       <h2 style="font-size:1.25rem;margin-bottom:10px;">12-Prime Sector Benchmark</h2>
       <p style="margin:0 0 12px;color:var(--ink-secondary);font-size:14.5px;">
-        How {company.ticker} compares against the combined ${primesData.combinedRevenueB}B AerospaceQuant 12-prime SEC 10-K cohort.
+        How {company.ticker} compares against the combined ${primesData.combinedRevenueB}B AerospaceQuant 12-prime SEC 10-K cohort. This comparison uses each issuer’s latest fiscal year. The dates differ.
       </p>
       <div class="table-wrap">
         <table>

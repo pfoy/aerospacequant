@@ -9,7 +9,7 @@ issuers=json.loads((data/'issuers.json').read_text())['companies']
 tags={'revenue':'RevenueFromContractWithCustomerExcludingAssessedTax',
       'income':'OperatingIncomeLoss','operatingCash':'NetCashProvidedByUsedInOperatingActivities',
       'cash':'CashAndCashEquivalentsAtCarryingValue'}
-lhx='https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm'
+from sec_periods import corrected_start,lhx
 
 
 def ledger(ticker,raw):
@@ -23,13 +23,22 @@ def ledger(ticker,raw):
             concept='Revenues'
         if ticker=='ASTS' and metric=='revenue':
             concept='RevenueFromContractWithCustomerIncludingAssessedTax'
-        for item in raw['facts']['us-gaap'].get(concept,{}).get('units',{}).get('USD',[]):
+        concepts=[concept]
+        if metric=='revenue' and ticker in ('AVAV','LUNR'):
+            concepts.append('RevenueFromContractWithCustomerIncludingAssessedTax' if ticker=='AVAV' else tags['revenue'])
+        candidates=((tag,item) for tag in concepts
+                    for item in raw['facts']['us-gaap'].get(tag,{}).get('units',{}).get('USD',[]))
+        for concept,item in candidates:
             fy=item.get('fy')
             if not fy or fy<2025 or item['form'] not in ('10-K','10-K/A','10-Q','10-Q/A'):
                 continue
             q={'Q1':1,'Q2':2,'Q3':3,'FY':4}.get(item['fp'])
             if not q:
                 continue
+            if len(concepts)>1:
+                historical=fy==2025 and (ticker=='AVAV' or q<=2)
+                if concept!=concepts[int(historical)]:
+                    continue
             end=date.fromisoformat(item['end'])
             month={'PL':2,'AVAV':5,'VSAT':4,'TDG':10}.get(ticker,1)
             base=date(fy-int(month!=1),month,1)
@@ -38,7 +47,7 @@ def ledger(ticker,raw):
             acc=item['accn']
             url=f'https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace("-","")}/{acc}-index.htm'
             start=item.get('start')
-            if ticker=='LHX' and metric=='revenue' and acc=='0000202058-26-000015' and item['val']==21865000000:
+            if corrected_start(ticker,concept,item)!=start:
                 start,concept_name,url='2025-01-04','10-K consolidated revenue (manual period correction)',lhx
             else:
                 concept_name=concept
@@ -87,6 +96,19 @@ def ledger(ticker,raw):
     return result
 
 
+def validate_refresh(old,rows):
+    current={(r['ticker'],r['end']):r for r in rows}
+    if len(current)!=len(rows):
+        raise ValueError('Duplicate fiscal period')
+    for prior in old:
+        row=current.get((prior['ticker'],prior['end']))
+        if not row or row['checked']<prior['checked']:
+            raise ValueError('Period lost or older source')
+        for metric in tags:
+            if prior[metric] is not None and row[metric] is None:
+                raise ValueError(f"Lost {prior['ticker']} {prior['end']} {metric}")
+
+
 def build():
     rows=[]
     for t in issuers:
@@ -99,8 +121,9 @@ def build():
     dest=data/'quarters.json'
     if dest.exists():
         old=json.loads(dest.read_text())
-        if not {(r['ticker'],r['end']) for r in old}<={(r['ticker'],r['end']) for r in rows}:
-            raise ValueError('Period lost')
+        validate_refresh(old,rows)
+        if rows==old:
+            return
         archive=root/'pipeline/quarters-archive'
         archive.mkdir(exist_ok=True)
         (archive/(datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%f')+'.json')).write_bytes(dest.read_bytes())

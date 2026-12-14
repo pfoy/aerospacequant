@@ -17,7 +17,9 @@ interface Props {
 }
 
 const { article } = Astro.props;
-const issuer = Object.entries({RKLB:/Rocket Lab/i,LMT:/Lockheed Martin/i,LHX:/L3Harris/i,PL:/Planet Labs/i,AVAV:/AeroVironment/i,LUNR:/Intuitive Machines/i,GE:/GE Aerospace/i,BA:/Boeing/i,ASTS:/AST SpaceMobile/i,ECHO:/EchoStar/i}).find(([,re])=>re.test(article.title))?.[0]
+import {storyIssuers} from '../../lib/storyIssuers.mjs'
+const originalScoreboard=article.slug==='aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins'
+const issuers=originalScoreboard?['GE','PLTR']:storyIssuers(article.title)
 const exhibits = article.exhibits ?? [];
 const exhibitsAfter = (i: number) => exhibits.filter((e) => e.after === i);
 const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
@@ -93,7 +95,8 @@ const articleSchema = {
     )}
   {article.category==='Defense Programs & Contracts' && <p><a href="/defense/contracts/">Compare historical federal contract obligations →</a></p>}
   {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
-  {issuer ? <a href={'/defense/financials/#'+issuer}>Explore this company’s quarterly filings →</a> :
+  {originalScoreboard && <p><strong>Data update · December 14, 2026</strong> · The $444.2 billion figure reflects the earlier dataset. The <a href="/defense/lhx/">L3Harris filing</a> puts FY2025 revenue at $21.865 billion. The updated 12-company total was $444.8 billion across different fiscal years. <a href="/defense/#common">Check the latest filings and common-year comparison →</a></p>}
+  {issuers.length>0 ? <p>{issuers.map(t=><a href={'/defense/financials/#'+t}>{t} quarterly filings → </a>)}</p> :
     article.category==='Defense Primes & Earnings' && <a href="/defense/financials/">Compare quarterly results for the covered issuers →</a>}
   </article>
 

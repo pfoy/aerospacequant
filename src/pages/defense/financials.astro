@@ -14,7 +14,9 @@ const growth=(r:any)=>{
 }
 const pct=(n:number|null)=>n==null?'N/A':n.toFixed(1)+'%'
 const latest=companies.map(t=>ledger.filter(r=>r.ticker===t).at(-1)!)
-const cashGrowth=latest.filter(r=>r.operatingCash!=null&&r.operatingCash>0&&(growth(r)??0)>0)
+const comparable=latest.filter(r=>growth(r)!=null && r.operatingCash!=null)
+const excluded=latest.filter(r=>!comparable.includes(r))
+const cashGrowth=comparable.filter(r=>r.operatingCash!=null&&r.operatingCash>0&&(growth(r)??0)>0)
 const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','growthPct','operatingIncomeUSD','marginPct','operatingCashUSD','cashUSD','checked','filings'],
  ...ledger.map(r=>[r.ticker,r.cik,r.year,r.quarter,r.start,r.end,r.revenue,growth(r),r.income,margin(r),r.operatingCash,r.cash,r.checked,
  [...new Set(Object.values(r.sources).flat().map(x=>x.url))].join(' ')])].map(r=>r.join(',')).join('\r\n')
@@ -41,7 +43,17 @@ const financialView={
   <Follow view={financialView}/>
   <p>Outlook histories · <a href="#outlook-PL">Planet Labs</a> · <a href="#outlook-LMT">Lockheed Martin</a></p>
   <h2>Latest quarter by issuer</h2>
-  <p>{cashGrowth.length} of {companies.length} covered issuers reported both year-over-year revenue growth and positive quarterly operating cash flow. Each row links to the fiscal history and filing inputs.</p>
+  <p>{cashGrowth.length} of {comparable.length} issuers with comparable figures reported both year-over-year revenue growth and positive quarterly operating cash flow. The ledger covers {companies.length} issuers. Each latest quarter uses the period end shown.</p>
+  {excluded.length>0 && <p>Excluded from this count · {excluded.map(r=><a href={'#'+r.ticker}>{r.ticker} ({[growth(r)==null?'no revenue comparison':'',r.operatingCash==null?'missing operating cash flow':''].filter(Boolean).join(', ')}) </a>)}</p>}
+  <details>
+    <summary>Coverage across {ledger.length} quarterly records</summary>
+    <ul>{Object.entries({revenue:'Revenue',income:'Operating income',operatingCash:'Operating cash flow',cash:'Cash and equivalents'}).map(([key,label])=>{
+      const missing=ledger.filter(r=>r[key as 'revenue'|'income'|'operatingCash'|'cash']==null)
+      return <li>{label} · {ledger.length-missing.length} of {ledger.length} available
+        {missing.length>0 && <span> · Missing for {[...new Set(missing.map(r=>r.ticker))].join(', ')}</span>}</li>
+    })}</ul>
+    <p>Cash totals including restricted cash can be broader than closing cash and equivalents. We keep them separate. We also exclude continuing-operations-only cash flows from the consolidated measure. Missing operating income leaves the margin blank or marked N/A.</p>
+  </details>
   <div class="table-wrap" tabindex="0"><table>
     <thead><tr><th>Issuer</th><th>Period end</th><th>Revenue</th><th>YoY</th><th>Operating margin</th><th>Cash flow from operations</th><th>Closing cash</th></tr></thead>
     <tbody>{latest.map(r=><tr>
@@ -54,6 +66,8 @@ const financialView={
     return <section id={t}>
       <h2>{issuers.companies[t].name} · {t}</h2>
       <Outlook ticker={t}/>
+      {t==='AVAV' && <p>FY2025 uses the revenue tag including assessed taxes. From FY2026 the tag excludes assessed taxes. The later comparative figures agree with FY2025. The <a href="https://www.sec.gov/Archives/edgar/data/1368622/000110465926096693/tm264086d2_ars.pdf#page=5">annual report</a> confirms $820.627 million for FY2025.</p>}
+      {t==='LUNR' && <p>Q1 and Q2 of FY2025 use contract revenue. The <a href="https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R55.htm">comparative disclosure</a> shows no grant revenue in that half. Later periods use total revenue, which includes grants.</p>}
       <p>SEC CIK {rows[0].cik} · Checked {rows[0].checked.slice(0,10)} · Fiscal dates may differ by days or weeks.</p>
       <div class="table-wrap" tabindex="0"><table>
         <thead><tr><th>Fiscal period</th><th>Revenue</th><th>YoY</th><th>Operating margin</th><th>Operating cash flow</th><th>Closing cash</th></tr></thead>

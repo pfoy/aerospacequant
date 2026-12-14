@@ -7286,7 +7286,18 @@
     "year": 2025,
     "quarter": 1,
     "sources": {
-      "revenue": [],
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2025-01-01",
+          "end": "2025-03-31",
+          "amount": 62524000,
+          "accession": "0001844452-25-000043",
+          "form": "10-Q",
+          "filed": "2025-05-13",
+          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000184445225000043/0001844452-25-000043-index.htm"
+        }
+      ],
       "income": [
         {
           "concept": "OperatingIncomeLoss",
@@ -7324,7 +7335,7 @@
         }
       ]
     },
-    "revenue": null,
+    "revenue": 62524000,
     "income": -10077000,
     "operatingCash": 19419000,
     "cash": 373253000,
@@ -7338,7 +7349,18 @@
     "year": 2025,
     "quarter": 2,
     "sources": {
-      "revenue": [],
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2025-04-01",
+          "end": "2025-06-30",
+          "amount": 50313000,
+          "accession": "0001844452-25-000054",
+          "form": "10-Q",
+          "filed": "2025-08-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1844452/000184445225000054/0001844452-25-000054-index.htm"
+        }
+      ],
       "income": [
         {
           "concept": "OperatingIncomeLoss",
@@ -7387,7 +7409,7 @@
         }
       ]
     },
-    "revenue": null,
+    "revenue": 50313000,
     "income": -28640000,
     "operatingCash": -19263000,
     "cash": 344901000,
@@ -10594,7 +10616,18 @@
     "year": 2025,
     "quarter": 1,
     "sources": {
-      "revenue": [],
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "start": "2024-05-01",
+          "end": "2024-07-27",
+          "amount": 189483000,
+          "accession": "0001558370-24-012587",
+          "form": "10-Q",
+          "filed": "2024-09-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368622/000155837024012587/0001558370-24-012587-index.htm"
+        }
+      ],
       "income": [
         {
           "concept": "OperatingIncomeLoss",
@@ -10632,7 +10665,7 @@
         }
       ]
     },
-    "revenue": null,
+    "revenue": 189483000,
     "income": 23059000,
     "operatingCash": 28351000,
     "cash": 81162000,
@@ -10646,7 +10679,18 @@
     "year": 2025,
     "quarter": 2,
     "sources": {
-      "revenue": [],
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "start": "2024-07-28",
+          "end": "2024-10-26",
+          "amount": 188458000,
+          "accession": "0001558370-24-016018",
+          "form": "10-Q",
+          "filed": "2024-12-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368622/000155837024016018/0001558370-24-016018-index.htm"
+        }
+      ],
       "income": [
         {
           "concept": "OperatingIncomeLoss",
@@ -10695,7 +10739,7 @@
         }
       ]
     },
-    "revenue": null,
+    "revenue": 188458000,
     "income": 7006000,
     "operatingCash": -3642000,
     "cash": 68960000,
@@ -10709,7 +10753,18 @@
     "year": 2025,
     "quarter": 3,
     "sources": {
-      "revenue": [],
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "start": "2024-10-27",
+          "end": "2025-01-25",
+          "amount": 167636000,
+          "accession": "0001558370-25-002198",
+          "form": "10-Q",
+          "filed": "2025-03-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368622/000155837025002198/0001558370-25-002198-index.htm"
+        }
+      ],
       "income": [
         {
           "concept": "OperatingIncomeLoss",
@@ -10758,7 +10813,7 @@
         }
       ]
     },
-    "revenue": null,
+    "revenue": 167636000,
     "income": -3087000,
     "operatingCash": -25763000,
     "cash": 47000000,
@@ -10772,7 +10827,29 @@
     "year": 2025,
     "quarter": 4,
     "sources": {
-      "revenue": [],
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "start": "2024-05-01",
+          "end": "2025-01-25",
+          "amount": 545577000,
+          "accession": "0001558370-25-002198",
+          "form": "10-Q",
+          "filed": "2025-03-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368622/000155837025002198/0001558370-25-002198-index.htm",
+          "subtract": true
+        },
+        {
+          "concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "start": "2024-05-01",
+          "end": "2025-04-30",
+          "amount": 820627000,
+          "accession": "0001558370-25-008838",
+          "form": "10-K",
+          "filed": "2025-06-25",
+          "url": "https://www.sec.gov/Archives/edgar/data/1368622/000155837025008838/0001558370-25-008838-index.htm"
+        }
+      ],
       "income": [
         {
           "concept": "OperatingIncomeLoss",
@@ -10832,7 +10909,7 @@
         }
       ]
     },
-    "revenue": null,
+    "revenue": 275050000,
     "income": 13817000,
     "operatingCash": -264000,
     "cash": 40862000,

@@ -35,3 +35,24 @@ assert f'{amounts[1]:,.2f}' in read('defense/contracts')
 assert 'Same catalog IDs' in read('satellites')
 assert '2.07 million above' in finance
 print('Static HTML, canonical routes, manifest parity and both financial exports passed')
+hub=read('defense')
+bridge=list(csv.DictReader(io.StringIO(unquote(re.search(r'data:text/csv;charset=utf-8,([^"]+)',hub).group(1)))))
+assert len(bridge)==12 and len({r['year'] for r in bridge})==1
+for row in bridge:
+    assert row['source'] in hub
+    for annual_key,quarter_key,diff_key in [('revenue','sales','salesGap'),('operatingCash','flow','cashGap')]:
+        if row[quarter_key]:
+            assert int(row[annual_key])-int(row[quarter_key])==int(row[diff_key])
+assert 'still uses FY2024' not in hub
+for story in json.loads(Path('src/data/news.json').read_text()):
+    if story['category']!='Defense Primes & Earnings':continue
+    html=read('news/'+story['slug'])
+    assert '/defense/financials/' in html
+    if '444.2' in story['title']:
+        assert all(v in html for v in ['#GE','#PLTR','/defense/#common','Data update'])
+    if 'Planet Labs' in story['title']:assert '/defense/financials/#PL' in html
+latest_by_ticker={r['ticker']:r for r in sorted(rows,key=lambda r:r['end'])}
+eligible=[r for r in latest_by_ticker.values() if r['growthPct'] and r['operatingCashUSD']]
+positive=[r for r in eligible if Decimal(r['growthPct'])>0 and Decimal(r['operatingCashUSD'])>0]
+assert f'{len(positive)} of {len(eligible)} issuers with comparable figures' in finance
+assert all(r['revenueUSD'] for r in rows if int(r['fiscalYear'])==2025 and r['ticker'] in ('LUNR','AVAV'))
