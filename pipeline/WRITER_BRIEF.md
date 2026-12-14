@@ -37,9 +37,13 @@ Exploration; a launch *contract* award is Defense Programs & Contracts). The lis
 - Numbers from our data files are dated: say "as of <date>" for telemetry and manifest counts.
 - Own math (cost per kg, margins, path loss) is fine; label it as AerospaceQuant's calculation.
 - Zero em dashes. No hype (massive, stunning, unprecedented, revolutionary, titans, game-changer, skyrocket,
-  plummet, landscape, delve). Headline 55-80 characters, specific, number first when there is one.
-  Write the headline as a plain sentence (who did what, with the number). No "Number: Generic Tag" or
-  "Name: What It Means" colon formula (see pipeline/CATEGORY_KING.md).
+  plummet, landscape, delve). Headline: aim for 55-75 characters (not a hard cap; go longer only
+  when accuracy needs it). Write it as a plain sentence that leads with the entity, then the concrete number or
+  change (MLQ's Discover rule: front-load "who + number" so mobile cards don't cut the hook; secondary clauses go
+  in the excerpt). Good: "Blue Origin Raises $10B+ at $140B Valuation After 120 New Glenn Orders". Avoid leading
+  with a bare number ("$45.8M Moon Base Task Order Goes to...") and the "Number: Generic Tag" / "Name: What It
+  Means" colon formula. The headline is the most newsworthy number or change, never "reports results". Never end
+  with ", SpaceNews reports" (outlet in the title only for a genuine exclusive); "NASA says" is fine.
 - `publishedAt` = when the news broke (ISO UTC). `author`: "AerospaceQuant Launch Desk", "AerospaceQuant Orbit
   Desk" or "AerospaceQuant Defense Desk". `readTime`: "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars.
 - `body`: 4-8 plain-text paragraphs (no HTML, no markdown). The last paragraph may point readers to the relevant

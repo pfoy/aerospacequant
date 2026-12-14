@@ -1,5 +1,196 @@
 [
   {
+    "slug": "trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits",
+    "title": "Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-14T02:12:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Trump told reporters he may veto the FY2027 NDAA if it restricts military action against Iran, as Sen. Duckworth said a deal to bar offensive war funding can be made.",
+    "keyTakeaways": [
+      "President Trump said on December 13 he may veto the FY2027 NDAA if it includes limits on military action against Iran, according to Reuters and The Defense Post.",
+      "The House and Senate texts carry a $1.14 trillion national defense topline, per Breaking Defense; Reuters and AFP describe the bill as $1.15 trillion. The House rule to bring it to the floor failed 197-224 on December 10.",
+      "The stalled bill also carries the space provisions in our FY27 NDAA story, including repeal of the Space Development Agency and Space RCO charters, so they take effect only if an NDAA is enacted."
+    ],
+    "body": [
+      "President Donald Trump said on December 13 that he may veto the fiscal 2027 National Defense Authorization Act if Congress adds a provision restricting military action against Iran. Asked by reporters at his golf club in Doral, Florida, whether he would veto a bill with such restrictions, Trump said he might: \"Well, I think you'd have to because we may go offensive and just finish it all up,\" according to Reuters. The Defense Post reported the same remarks, made before a meeting with Saudi Arabia's defense minister.",
+      "The language at issue is a Democratic amendment introduced in the House last week that would bar funds for \"uses of military force\" in or against Iran without congressional authorization or a formal declaration of war, Reuters reported. The compromise bill itself leaves out limits on the war and requires only a report on its full cost by April 1, 2027, according to The Defense Post. Any veto could be overridden only by a two-thirds vote in both chambers.",
+      "On the same day, Sen. Tammy Duckworth (D-Ill.) told CBS News' \"Face the Nation\" that \"I think a deal can be made\" to bar Pentagon funding for offensive operations against Iran while allowing the military to defend itself and allies and conduct intelligence operations. She said she would vote against the NDAA without the provision, that she would like it in the defense bill, and that \"we can also pass this on its own as well.\" Secretary of State Marco Rubio has said the administration would not support Congress \"intruding on the President's rights and obligations under our Constitution to keep our country safe,\" CBS reported.",
+      "The bill is already stalled. On December 10 the House rejected the procedural rule needed to bring it to the floor, 197 to 224, with 14 Republicans joining Democrats, AFP and The Defense Post reported. Rep. Adam Smith, the top Democrat on the House Armed Services Committee, has said he will not vote for it unless \"meaningful language to end Trump's war of choice with Iran\" is added. Democrats take control of both chambers when the new Congress is seated on January 3, and AFP notes that failing to enact an NDAA this year would break a streak dating to 1961.",
+      "The dollar figure varies by outlet. Breaking Defense reported that the House and Senate texts released December 8 both carry a $1.14 trillion topline, and Smith put it at $1.141 trillion; Reuters and AFP describe the bill as $1.15 trillion, and House Armed Services Chairman Mike Rogers framed the bill against the president's $1.15 trillion discretionary budget request. The NDAA authorizes spending levels; the money itself comes from separate appropriations bills.",
+      "For space programs, the bill carries the provisions covered in our story \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO\": Section 1601 of the House text, H.R. 11244, repeals the statutes behind the Space Development Agency and the Space Rapid Capabilities Office. SatNews reports the House and Senate texts set a $56.7 billion Space Force topline, about $536 million below the request, and Breaking Defense reports Golden Dome is authorized at its full request. None of it takes effect unless a final NDAA is enacted.",
+      "Compare audited financials for the defense primes that build Space Force and missile defense systems on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Yahoo News: Trump says he may veto defense spending bill if it restricts military action in Iran (Dec. 14, 2026)",
+        "url": "https://sg.news.yahoo.com/trump-says-may-veto-defense-021210093.html"
+      },
+      {
+        "label": "The Defense Post: Trump Signals Veto of US Defense Bill Over Iran War Limits (Dec. 14, 2026)",
+        "url": "https://thedefensepost.com/2026/12/14/trump-signals-veto-defense-bill/"
+      },
+      {
+        "label": "CBS News: Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran (Dec. 13, 2026)",
+        "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/"
+      },
+      {
+        "label": "AFP via Arab News: US House blocks $1.15 trillion defense bill amid Iran war dispute (Dec. 11, 2026)",
+        "url": "https://www.arabnews.pk/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3009643"
+      },
+      {
+        "label": "Breaking Defense: In $1.1T defense policy bill, no defense department renaming or Iran restrictions (Dec. 8, 2026)",
+        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+      },
+      {
+        "label": "H.R. 11244, FY2027 NDAA as introduced Dec. 8, 2026, Sec. 1601 (GPO govinfo bill text)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+      },
+      {
+        "label": "SatNews: House and Senate FY27 NDAA sets $56.7 billion Space Force topline (Dec. 10, 2026)",
+        "url": "https://satnews.com/2026/12/10/house-and-senate-fy27-ndaa-sets-56-7-billion-space-force-topline-dissolves-sda-and-space-rco/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Well, I think you'd have to because we may go offensive and just finish it all up.",
+          "attribution": "Donald Trump",
+          "role": "President of the United States, to reporters in Doral, Florida (Reuters)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "FY2027 NDAA in December",
+          "items": [
+            {
+              "date": "Dec 8",
+              "title": "House and Senate release NDAA texts",
+              "detail": "$1.14 trillion topline; no Iran restrictions (Breaking Defense)."
+            },
+            {
+              "date": "Dec 10",
+              "title": "House rule fails, 197-224",
+              "detail": "14 Republicans join Democrats (AFP)."
+            },
+            {
+              "date": "Dec 13",
+              "title": "Trump says he may veto over Iran limits",
+              "detail": "Duckworth says a deal on offensive-operations funding can be made (CBS)."
+            },
+            {
+              "date": "Jan 3",
+              "title": "New Congress seated",
+              "detail": "Democrats take control of both chambers (The Defense Post)."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits.jpg",
+    "imageCredit": "NASA/Aubrey Gemignani",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ201611140005",
+    "imageAlt": "File photo: The full moon rises beside the lit dome of the U.S. Capitol in Washington on November 13, 2016"
+  },
+  {
+    "slug": "spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch",
+    "title": "SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-13T19:31:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Booster 24 reached Kennedy Space Center by barge and rolled to SpaceX's Gigabay; the FAA's LC-39A decision covers up to 44 Starship launches a year.",
+    "keyTakeaways": [
+      "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
+      "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review.",
+      "No Florida launch date is set: the Starship upper stage is due at Kennedy in January, and Launch Library 2 lists Flight 17 from LC-39A only as a January 2027 placeholder."
+    ],
+    "body": [
+      "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
+      "Self-propelled modular transporters then carried the booster about 4 miles to the Gigabay, SpaceX's Starship processing and integration hangar at Kennedy, where it will be prepared for testing at Launch Complex 39A, Spaceflight Now reported. The booster arrived without its 33 Raptor engines. Only one stage can be shipped at a time, so the Starship upper stage is expected at Kennedy in January.",
+      "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 2027 placeholder date as of December 14, and NASA Administrator Jared Isaacman welcomed the booster on X.",
+      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" Spaceflight Now reports it is tentatively set for no earlier than December 20 from Starbase with Booster 23, while Launch Library 2 still lists it from Orbital Launch Pad 2 with no fixed date as of December 14.",
+      "Two Florida pads have federal environmental decisions behind them. The FAA's Final Environmental Impact Statement and Record of Decision for LC-39A, noticed in the Federal Register on February 3, 2026, cover up to 44 Starship-Super Heavy launches a year, up to 44 Super Heavy landings and up to 44 Starship landings, at the pad, on Atlantic droneships or in the ocean.",
+      "At Cape Canaveral Space Force Station, the Department of the Air Force signed a Record of Decision on November 20, 2025 allowing SpaceX to redevelop Space Launch Complex 37 and conduct up to 76 launches and 152 landings a year, once the FAA completes a supplemental analysis of airspace impacts; the Air Force says it will finalize a revised decision before any Starship launch or landing there. The FAA opened that Supplemental EIS in September 2026, and SpaceX needs an FAA license modification before flying from SLC-37. Combined, the two decisions cover up to 120 Starship launches a year from the Space Coast (AerospaceQuant's sum of 44 and 76).",
+      "Follow Starship Flight 16 and Flight 17 on AerospaceQuant's Global Launch Manifest, which tracks Launch Library 2 NETs for every scheduled orbital launch."
+    ],
+    "sources": [
+      {
+        "label": "SpaceX on X: Super Heavy has arrived at NASA's Kennedy Space Center (Dec. 13, 2026)",
+        "url": "https://x.com/SpaceX/status/2132196745656356975"
+      },
+      {
+        "label": "Spaceflight Now: SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing (Dec. 14, 2026)",
+        "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+      },
+      {
+        "label": "Federal Register: FAA Notice of Availability of the Final EIS and Record of Decision for Starship-Super Heavy at LC-39A (Feb. 3, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02108/notice-of-availability-of-the-final-environmental-impact-statement-and-record-of-decision-for-spacex"
+      },
+      {
+        "label": "Federal Register: Department of the Air Force Notice of Record of Decision for Starship-Super Heavy at Cape Canaveral SFS (Dec. 18, 2025)",
+        "url": "https://www.federalregister.gov/d/2025-23314"
+      },
+      {
+        "label": "Federal Register: FAA Notice of Intent to prepare a Supplemental EIS for Starship-Super Heavy at SLC-37 (Sept. 29, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19897/office-of-commercial-space-transportation-notice-of-intent-to-prepare-a-supplemental-environmental"
+      },
+      {
+        "label": "Launch Library 2: upcoming Starship launches (Flight 16 and Flight 17 records)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Starship"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpaceX/status/2132196745656356975",
+          "caption": "SpaceX's December 13 post on Super Heavy's arrival at Kennedy Space Center."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Starship's road to Florida",
+          "items": [
+            {
+              "date": "Dec 12",
+              "title": "Booster 24 reaches Kennedy's turn basin",
+              "detail": "Barge You'll Thank Me Later, from Starbase (Spaceflight Now)."
+            },
+            {
+              "date": "Dec 13",
+              "title": "Roll-off and move to the Gigabay",
+              "detail": "About 4 miles by self-propelled transporters."
+            },
+            {
+              "date": "NET Dec 20",
+              "title": "Flight 16 from Starbase",
+              "detail": "Tentative per Spaceflight Now; no fixed date in Launch Library 2."
+            },
+            {
+              "date": "January",
+              "title": "Starship upper stage due at Kennedy",
+              "detail": "Shipped separately; one stage per barge trip."
+            },
+            {
+              "date": "Jan 2027 (TBD)",
+              "title": "Flight 17 from LC-39A",
+              "detail": "Launch Library 2 placeholder; SpaceX has announced no date."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch.jpg",
+    "imageCredit": "NASA/John Kraus",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260903_admin_0002",
+    "imageAlt": "File photo: Artemis III crew members in hard hats and safety vests look up at the Starship launch tower at Launch Complex 39A, Kennedy Space Center, on September 3, 2026"
+  },
+  {
     "slug": "kazakhstan-becomes-79th-artemis-accords-signatory-in-record-20-nation-year",
     "title": "Kazakhstan Becomes 79th Artemis Accords Signatory in Record 20-Nation Year",
     "category": "Space Business & Policy",
@@ -56,7 +247,7 @@
   },
   {
     "slug": "22b-for-subs-2b-for-ai-in-stopgap-signed-through-march-19-2027",
-    "title": "$22B for Navy Ships, $2B for AI in Stopgap Signed Through March 19, 2027",
+    "title": "Stopgap Through March 19, 2027 Adds $22B for Navy Ships and $2B for AI",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-12T17:51:00Z",
     "readTime": "4 min read",
@@ -818,6 +1009,144 @@
     "updatedAt": "2026-12-13T22:45:00Z"
   },
   {
+    "slug": "bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract",
+    "title": "BAE Systems Leads Dec. 11 Pentagon Awards With $421M F-16 IFF Contract",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-11T22:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract.jpg",
+    "imageAlt": "File photo: two U.S. Air Force Thunderbirds F-16 Fighting Falcons fly in formation with two F-5 jets above the Artemis II rocket at Launch Complex 39B, Kennedy Space Center, on Feb. 8, 2026",
+    "imageCredit": "NASA/John Kraus",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260208_admin_0004",
+    "excerpt": "BAE's up-to-$421M F-16 friend-or-foe deal topped the Pentagon's Dec. 11 list, with D-Fend counter-drone, Oshkosh JLTV, CACI, B-2 repair and submarine launcher awards.",
+    "keyTakeaways": [
+      "BAE Systems won a sole-source IDIQ worth up to $421 million for Advanced Identification Friend or Foe hardware on F-16 Block 40/42 jets, with $22,485,341 obligated at award and work through December 2037.",
+      "Army-led JIATF 401 gave D-Fend Solutions a $200 million counter-drone IDIQ, and the Marine Corps placed an urgency-based JLTV contract with Oshkosh worth up to $152 million plus a $150 million ceiling increase on CACI's GCSS-MC logistics contract.",
+      "Northrop Grumman won $141.1 million for B-2 tailpipe repairs, and Navy Strategic Systems Programs added $86.9 million for Northrop launchers and $77.6 million for General Dynamics fire control on Columbia and Dreadnought submarines."
+    ],
+    "body": [
+      "BAE Systems Information and Electronic Systems Integration, of Greenlawn, New York, won an indefinite-delivery/indefinite-quantity contract worth up to $421 million for Advanced Identification Friend or Foe hardware on F-16 Block 40/42 aircraft, according to the Pentagon's Dec. 11, 2026 contract announcement, as reported by ClearanceJobs and The Defense Post. It was the largest award in that day's listing as ClearanceJobs reproduced it. The sole-source contract also covers interim contractor support repair services and customer support for select hardware, with work in Greenlawn through December 2037. The $421 million is a ceiling: only $22,485,341 in fiscal 2027 aircraft procurement funds was obligated at award, ClearanceJobs reported, and the Air Force Life Cycle Management Center at Hill Air Force Base, Utah, is the contracting activity.",
+      "The Army's largest item was counter-drone gear. Joint Interagency Task Force 401 awarded D-Fend Solutions an IDIQ contract with a base value of $200 million, including a $2.7 million delivery order for D-Fend sensors supporting U.S. Army Western Hemisphere Command, the Army said on Dec. 11. The service said the contract supports Domestic Shield and enterprise defense work and that D-Fend's non-kinetic system uses radio-frequency cyber-takeover to detect, track, identify and mitigate drones. ClearanceJobs reported the contract is firm-fixed-price, drew 76 bids, runs to an estimated Dec. 10, 2029, and lists Army Contracting Command at Detroit Arsenal, Michigan, as the contracting activity.",
+      "The Marine Corps placed two awards. Oshkosh Defense received a firm-fixed-price IDIQ worth up to $152 million for the production and delivery of Joint Light Tactical Vehicles and related support, awarded under the unusual and compelling urgency exception to full and open competition, with work in Oshkosh, Wisconsin, through fiscal 2028, as reported by ClearanceJobs and The Defense Post. Funding follows individual orders, and the minimum order is to be obligated after award. CACI's contract for the Global Combat Support System-Marine Corps got a $150 million ceiling increase, from $312,451,039 to $462,451,039, and a 36-month extension of its ordering period to Dec. 25, 2029, as reported by ClearanceJobs, TheFly and Pulse 2.0. No funds were obligated at award; Pulse 2.0 reported the work covers sustainment, cybersecurity and cloud hosting, and support for the move to a cloud-hosted Logistics Chain Management System.",
+      "For the bomber fleet, the Air Force awarded Northrop Grumman a $141,086,604 sole-source, firm-fixed-price contract to repair B-2 Spirit tailpipe assemblies, with $89.1 million in fiscal 2027 working capital funds obligated at award and work expected to be completed by Dec. 11, 2031, as reported by ClearanceJobs and The Defense Post. Both outlets name the Air Force Sustainment Center at Tinker Air Force Base, Oklahoma, as the office managing the contract.",
+      "Navy Strategic Systems Programs added two sole-source modifications for the US Columbia-class and UK Dreadnought-class ballistic missile submarines, both including foreign military sales to the United Kingdom, as reported by ClearanceJobs and The Defense Post. Northrop Grumman Marine Systems in Sunnyvale, California, received $86,903,082 for launcher production, with options that could raise the value to $106,257,869 and work through Jan. 8, 2032. General Dynamics Mission Systems in Pittsfield, Massachusetts, received $77,579,280 for Strategic Weapon System fire control subsystems, a figure that includes $63,176,039 in optional line items, with work through Dec. 31, 2030. Together the two come to about $164.5 million by AerospaceQuant's calculation.",
+      "By AerospaceQuant's calculation, the seven awards in the table carry about $1.23 billion in face value, but most of that is IDIQ ceiling or option value that depends on future orders rather than money obligated on Dec. 11. Audited revenue, margins and backlog for Northrop Grumman and General Dynamics are on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 11, 2026 (original announcement)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/"
+      },
+      {
+        "label": "ClearanceJobs: BAE Systems Lands Up to $421M for F-16 Identification Upgrades (Dec. 11, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/11/bae-systems-lands-up-to-421m-for-f-16-identification-upgrades/"
+      },
+      {
+        "label": "The Defense Post: BAE to Supply F-16 Friend-or-Foe Gear in Deal Worth Up to $421M (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/bae-to-supply-f-16-friend-or-foe-gear-in-deal-worth-up-to-421m/"
+      },
+      {
+        "label": "U.S. Army: JIATF 401 Awards IDIQ Contract to D-Fend for Advanced Counter-UAS Capabilities (Dec. 11, 2026)",
+        "url": "https://www.army.mil/article/297437/jiatf_401_awards_idiq_contract_to_d_fend_for_advanced_counter_uas_capabilities"
+      },
+      {
+        "label": "The Defense Post: US Marine Corps Fast-Tracks Oshkosh Light Tactical Vehicle Buy in $152M Deal (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-marine-corps-fast-tracks-oshkosh-light-tactical-vehicle-buy-in-152m-deal/"
+      },
+      {
+        "label": "TheFly via TipRanks: CACI awarded $150M Navy contract modification (Dec. 11, 2026)",
+        "url": "https://www.tipranks.com/news/the-fly/caci-awarded-150m-navy-contract-modification-thefly-news"
+      },
+      {
+        "label": "Pulse 2.0: CACI Receives $150 Million Navy Contract Ceiling Increase For Marine Corps Logistics Systems",
+        "url": "https://pulse2.com/caci-receives-150-million-navy-contract-ceiling-increase-for-marine-corps-logistics-systems/"
+      },
+      {
+        "label": "The Defense Post: US Air Force Awards Northrop $141M to Fix B-2 Stealth Bomber Exhaust Parts (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-air-force-awards-northrop-141m-to-fix-b-2-stealth-bomber-exhaust-parts/"
+      },
+      {
+        "label": "The Defense Post: US Navy Orders $164M in Launchers, Fire Control for Columbia, Dreadnought Subs (Dec. 12, 2026)",
+        "url": "https://thedefensepost.com/2026/12/12/us-navy-orders-164m-in-launchers-fire-control-for-columbia-dreadnought-subs/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Selected awards from the Pentagon's Dec. 11, 2026 contract announcement, as reported by ClearanceJobs and The Defense Post (D-Fend per U.S. Army; CACI also per TheFly and Pulse 2.0). Values as listed; most are ceilings, not obligated funds.",
+          "headers": [
+            "Contractor",
+            "Service",
+            "Value",
+            "What for",
+            "Work through"
+          ],
+          "rows": [
+            [
+              "BAE Systems Information and Electronic Systems Integration",
+              "Air Force",
+              "Up to $421,000,000 (IDIQ max)",
+              "Advanced IFF hardware for F-16 Block 40/42, repair and support",
+              "December 2037"
+            ],
+            [
+              "D-Fend Solutions",
+              "Army (JIATF 401)",
+              "$200,000,000 (IDIQ)",
+              "Counter-drone equipment for Domestic Shield",
+              "Dec. 10, 2029 (est.)"
+            ],
+            [
+              "Oshkosh Defense",
+              "Marine Corps",
+              "Up to $152,000,000 (IDIQ max)",
+              "Joint Light Tactical Vehicle production and support",
+              "Fiscal 2028"
+            ],
+            [
+              "CACI",
+              "Marine Corps",
+              "$150,000,000 (ceiling increase)",
+              "GCSS-MC logistics system support",
+              "Dec. 25, 2029"
+            ],
+            [
+              "Northrop Grumman",
+              "Air Force",
+              "$141,086,604",
+              "B-2 tailpipe assembly repair",
+              "Dec. 11, 2031"
+            ],
+            [
+              "Northrop Grumman Marine Systems",
+              "Navy (SSP)",
+              "$86,903,082 (modification)",
+              "Columbia and Dreadnought launcher production",
+              "Jan. 8, 2032"
+            ],
+            [
+              "General Dynamics Mission Systems",
+              "Navy (SSP)",
+              "$77,579,280 (modification)",
+              "Strategic Weapon System fire control",
+              "Dec. 31, 2030"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "These IDIQ awards represent the operational foundation of the C-UAS Marketplace",
+          "attribution": "Brig. Gen. Matt Ross",
+          "role": "Director, Joint Interagency Task Force 401, U.S. Army"
+        }
+      }
+    ]
+  },
+  {
     "slug": "spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march",
     "title": "SpaceX NROL-53 Leads Three Orbital Launches on Dec. 11 With Angara, Long March",
     "category": "Launch & Exploration",
@@ -913,7 +1242,7 @@
   },
   {
     "slug": "aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins",
-    "title": "12 Defense Primes Post $444.2B in 10-K Revenue; GE and Palantir Lead Margins",
+    "title": "Defense Primes Post $444.2B in 10-K Revenue as GE and Palantir Lead Margins",
     "category": "Defense Primes & Earnings",
     "publishedAt": "2026-12-11T20:40:00Z",
     "readTime": "5 min read",
@@ -1247,7 +1576,7 @@
   },
   {
     "slug": "lockheed-flies-30-drone-swarm-and-guided-quadstar-stinger-replacement-test",
-    "title": "30-Plus Drone Swarm and Guided QuadStar Shot Headline Lockheed Tests",
+    "title": "Lockheed Flies 30-Plus Drone Swarm and Guided QuadStar Stinger Replacement",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-11T15:37:00Z",
     "readTime": "4 min read",
@@ -1498,6 +1827,70 @@
     "imageCreditUrl": "https://images.nasa.gov/details/PIA23682"
   },
   {
+    "slug": "carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks",
+    "title": "Carnegie Robotics Wins $605.7M Army Contract to Automate PLS Trucks",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-10T22:00:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks.jpg",
+    "imageAlt": "File photo: U.S. Army soldiers of the 208th Transportation Company demonstrate a Palletized Load System truck lifting a cargo flatrack at Fort McCoy, Wisconsin, in July 2011",
+    "imageCredit": "U.S. Army photo via DVIDS (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Palletized_Loading_System_430107.jpg",
+    "excerpt": "The Army awarded Pittsburgh's Carnegie Robotics a $605.7 million IDIQ to produce autonomy kits for its Palletized Load System trucks under the ATV-S program, with work through December 2036.",
+    "keyTakeaways": [
+      "Carnegie Robotics of Pittsburgh won a $605.7 million firm-fixed-price IDIQ contract for the Army's Autonomous Transport Vehicle System (ATV-S), according to the Pentagon's Dec. 10 contract announcement as reported by Breaking Defense and ClearanceJobs.",
+      "Breaking Defense calls it the program's first production contract: software kits that let the Army's Palletized Load System A2 logistics trucks drive autonomously, so convoys need fewer soldiers.",
+      "Army Contracting Command, Detroit Arsenal, solicited one bid and received one, ClearanceJobs reports; work locations and funding are set per order, and work is expected to finish by December 10, 2036."
+    ],
+    "body": [
+      "The U.S. Army has awarded Carnegie Robotics a $605.7 million contract to produce autonomy kits that let its logistics trucks drive themselves. The award to the Pittsburgh company is for the Autonomous Transport Vehicle System (ATV-S), according to the Pentagon's contract announcement for December 10, 2026, as reported by Breaking Defense and ClearanceJobs. Breaking Defense describes it as the program's first production contract.",
+      "ClearanceJobs lists the value as $605,686,173 on a firm-fixed-price, indefinite-delivery/indefinite-quantity contract (W912CH-27-D-A001) to produce, refurbish and continuously develop software for the system, plus spare parts, test support, and logistics development and support. One bid was solicited and one received. Work locations and funding will be determined with each order, and the estimated completion date is December 10, 2036. Army Contracting Command, Detroit Arsenal, Michigan, is the contracting activity. Defense Daily also reported the $605.7 million award on December 11.",
+      "The program targets the Palletized Load System (PLS) A2, the heavy logistics truck built by Oshkosh Defense. Breaking Defense reports that the goal is to cut the number of soldiers needed to run logistics convoys and limit their exposure to threats, and that the Army also wants the kits to be adaptable to other tactical wheeled vehicles.",
+      "The award follows a long road to autonomous convoys. According to Breaking Defense, the Army began fitting PLS trucks with autonomy software under the Expedient Leader Follower program in 2017, wound that effort down in 2023 in favor of commercial solutions, and launched ATV-S. That year it worked with the Defense Innovation Unit to give prototyping agreements to Carnegie Robotics, Neya Systems and Robotics Research Autonomous Industries, now Forterra.",
+      "In April 2026 the Army selected Carnegie Robotics as the sole ATV-S provider, Breaking Defense reports, and said at the time that the first unit would receive the system by the second quarter of fiscal 2027. The production IDIQ gives the service a contract vehicle to order kits, refurbishment and software updates over the next ten years.",
+      "Carnegie Robotics is marked as a small business in the listing, according to ClearanceJobs. Because the listing says funding will be determined with each order, the $605.7 million is spread across orders placed over the next decade rather than obligated in full at award."
+    ],
+    "sources": [
+      {
+        "label": "Breaking Defense: Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles (Dec. 11, 2026)",
+        "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/"
+      },
+      {
+        "label": "ClearanceJobs: Army awards $606M Autonomous Transport Vehicle contract to Carnegie Robotics (Dec. 10, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/10/army-awards-606m-autonomous-transport-vehicle-contract-to-carnegie-robotics/"
+      },
+      {
+        "label": "Defense Daily: Defense Watch (Dec. 11, 2026)",
+        "url": "https://www.defensedaily.com/defense-watch-karman-award-icebreaker-news/defense-watch/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ATV-S production award, Dec. 10, 2026 (Pentagon contract announcement as reproduced by ClearanceJobs)",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Contract type",
+            "Work through",
+            "Contracting office"
+          ],
+          "rows": [
+            [
+              "Carnegie Robotics LLC (Pittsburgh, Pa.)",
+              "$605,686,173",
+              "Firm-fixed-price IDIQ, W912CH-27-D-A001 (1 bid received)",
+              "Dec. 10, 2036",
+              "Army Contracting Command, Detroit Arsenal, Mich."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal",
     "title": "Planet Labs Q3 Revenue Rises 32% to $107M, Adds €450M European Defense Deal",
     "category": "Defense Primes & Earnings",
@@ -1611,7 +2004,7 @@
   },
   {
     "slug": "2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake",
-    "title": "€2.05B ICEYE Bid for Avio Tests Italy as Leonardo Eyes 29.9% Stake",
+    "title": "ICEYE's €2.05B Bid for Avio Tests Italy as Leonardo Eyes 29.9% Stake",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-10T19:01:00Z",
     "readTime": "4 min read",
@@ -1701,7 +2094,7 @@
   },
   {
     "slug": "28-firm-terran-r-launches-for-amazon-leo-as-relativity-plans-second-cape-pad",
-    "title": "28 Firm Terran R Launches for Amazon Leo as Relativity Plans Second Cape Pad",
+    "title": "Amazon Leo Books 28 Terran R Launches as Relativity Plans Second Cape Pad",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-10T15:00:00Z",
     "readTime": "4 min read",
@@ -1831,8 +2224,105 @@
     ]
   },
   {
+    "slug": "globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal",
+    "title": "Globalstar Asks South Africa to Move Licences to Amazon in $11.6B Deal",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-10T07:00:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal.jpg",
+    "imageAlt": "File photo: a Boeing Delta II rocket lifts off from Launch Complex 17A at Cape Canaveral carrying Globalstar satellites on April 24, 1998",
+    "imageCredit": "U.S. Department of Defense, Defense Visual Information Center (public domain), via National Archives and Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_Boeing_Delta_II_Space_Launch_vehicle_lifts_off_from_complex_17A_at_Cape_Canaveral_carrying_the_Globalstar-2_satellite_into_orbit._Liftoff_occurred_at_6-38_P.M._EDT_-_DPLA_-_ea6cf2acf6fddca1697b0890a4f60de8.jpeg",
+    "excerpt": "Globalstar's South African unit asked ICASA to pass control of its licences and 1.6 GHz and 2.4 GHz spectrum to Amazon, one of the last approvals for the $11.6 billion takeover.",
+    "keyTakeaways": [
+      "Globalstar Satellite Services, Globalstar's South African subsidiary, has asked regulator ICASA to approve a transfer of control of its I-ECNS and I-ECS licences and its 1.6 GHz and 2.4 GHz spectrum to Amazon, TechCentral and Space in Africa report.",
+      "The filing follows Amazon's April 13, 2026 merger agreement to buy Globalstar for $90 a share in cash or Amazon stock, a deal TechCentral, Space in Africa and SiliconANGLE put at about $11.6 billion.",
+      "Globalstar's latest 10-Q says the HSR waiting period expired July 17 and the FCC approved the transfer of its U.S. authorizations on October 27, 2026; the deal can be terminated if not closed by April 13, 2027, with extensions to April 2028."
+    ],
+    "body": [
+      "Globalstar's South African subsidiary has asked the country's telecom regulator to let Amazon take control of its licences, one of the remaining approvals for Amazon's purchase of the satellite operator. TechCentral reported on December 10, 2026 that a notice in the Government Gazette on December 9 published the request by Globalstar Satellite Services to the Independent Communications Authority of South Africa (ICASA). Space in Africa reported the same application on December 14.",
+      "The application covers Globalstar Satellite Services' individual electronic communications network service (I-ECNS) and individual electronic communications service (I-ECS) licences, two radio frequency spectrum licences in the 1.6 GHz and 2.4 GHz bands, and a separate 2.4 GHz ancillary terrestrial component authorisation, according to Space in Africa. ICASA will weigh the effect on competition, consumer interests and ownership by historically disadvantaged persons (HDPs). Both outlets report that the company says HDPs hold 30% of its equity. TechCentral says interested parties have 14 working days from publication to comment, a period running to about December 31.",
+      "The South African filing is one piece of a larger deal. On April 13, 2026, Globalstar signed a merger agreement with Amazon, according to its Form 8-K. Each Globalstar share can be exchanged for $90.00 in cash or Amazon stock at an exchange ratio of 0.3210 shares if Amazon's measurement price is below $280.38, with cash elections capped at 40% of shares. The consideration can be cut by up to $110 million if Globalstar misses operational milestones tied to its agreements with Apple, its main customer. Thermo, which held about 57.6% of Globalstar's shares, approved the merger by written consent the same day. TechCentral, Space in Africa and SiliconANGLE put the deal at about $11.6 billion; Reuters gave $11.57 billion.",
+      "Most of the U.S. conditions are already met. Globalstar's quarterly report for the period ended September 30, 2026, filed November 5, says the Hart-Scott-Rodino waiting period expired on July 17, Amazon's Form S-4 became effective on August 18, the 20-day information statement period lapsed on September 7, and the FCC approved the transfer of control of Globalstar's FCC authorizations to Amazon on October 27, 2026. The filing says all required antitrust and foreign investment approvals had been obtained, and that certain approvals under satellite and telecom laws for transferring licences had been obtained; South Africa's is among those still pending.",
+      "The 10-Q also updates the Apple adjustment and the break fees. The maximum payment to Apple that could reduce the merger consideration has fallen to about $70 million from $110 million because Globalstar has hit some milestones since signing. Closing also depends on milestones for its HIBLEO-4 replacement satellites. Either side can terminate if the deal has not closed by April 13, 2027, a date that can be extended to October 13, 2027 and again to April 13, 2028. Globalstar would owe Amazon a fee of about $419.8 million in certain cases, and Amazon would owe Globalstar about $592.1 million in others, including some regulatory failures.",
+      "For South Africa, the licences matter because Amazon has so far entered the market only through partners. Herotel agreed in July to sell Amazon Leo broadband under its Evry brand, both outlets report, and TechCentral says Telkom became a second distributor in November. Globalstar's spectrum supports satellite messaging to phones rather than broadband, so the transfer alone would not authorise Amazon Leo broadband service. Amazon has said it plans to start deploying its own direct-to-device satellite system in 2028.",
+      "The filing contrasts with SpaceX's position. TechCentral reports that SpaceX has refused to meet South Africa's 30% HDP ownership requirement for Starlink, and Space in Africa notes that ICASA served SpaceX a notice of non-compliance on October 14."
+    ],
+    "sources": [
+      {
+        "label": "TechCentral: Amazon about to acquire the South African licence Starlink can't (Dec. 10, 2026)",
+        "url": "https://techcentral.co.za/amazon-globalstar-local-licence-starlink/289438/"
+      },
+      {
+        "label": "Space in Africa: Globalstar Seeks Approval to Transfer South African Licences to Amazon (Dec. 14, 2026)",
+        "url": "https://spaceinafrica.com/2026/12/14/globalstar-seeks-approval-to-transfer-south-african-licences-to-amazon/"
+      },
+      {
+        "label": "Globalstar Form 8-K: Agreement and Plan of Merger with Amazon.com (filed April 14, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1366868/000114036126014528/ef20070409_8k.htm"
+      },
+      {
+        "label": "Globalstar Form 10-Q for the quarter ended September 30, 2026 (filed Nov. 5, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1366868/000136686826000046/gsat-20260930.htm"
+      },
+      {
+        "label": "Amazon: Amazon to acquire Globalstar and expand Amazon Leo satellite network",
+        "url": "https://www.aboutamazon.com/md/news/company-news/amazon-globalstar-apple"
+      },
+      {
+        "label": "SiliconANGLE: Amazon to acquire internet satellite operator Globalstar for $11.6B (April 14, 2026)",
+        "url": "https://siliconangle.com/2026/04/14/amazon-acquire-internet-satellite-operator-globalstar-11-6b/"
+      },
+      {
+        "label": "Reuters via CTV News: Amazon to buy satellite firm Globalstar in US$11.57 billion deal (April 14, 2026)",
+        "url": "https://www.ctvnews.ca/business/article/amazon-to-buy-satellite-firm-globalstar-in-us1157-billion-deal-to-take-on-musks-starlink/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Amazon-Globalstar merger: approvals and deadlines (Globalstar SEC filings; ICASA dates per TechCentral)",
+          "items": [
+            {
+              "date": "Apr 13, 2026",
+              "title": "Merger agreement signed",
+              "detail": "$90 a share in cash or Amazon stock; Thermo (about 57.6%) approves by written consent."
+            },
+            {
+              "date": "Jul 17, 2026",
+              "title": "HSR waiting period expires",
+              "detail": "U.S. antitrust condition satisfied."
+            },
+            {
+              "date": "Aug 18, 2026",
+              "title": "Amazon's Form S-4 effective",
+              "detail": "Information statement period lapses Sept. 7."
+            },
+            {
+              "date": "Oct 27, 2026",
+              "title": "FCC approves transfer of control",
+              "detail": "Globalstar's FCC authorizations move to Amazon at closing."
+            },
+            {
+              "date": "Dec 9, 2026",
+              "title": "ICASA application gazetted",
+              "detail": "South African licences and 1.6/2.4 GHz spectrum; comments run to about Dec. 31."
+            },
+            {
+              "date": "Apr 13, 2027",
+              "title": "Outside date",
+              "detail": "Extendable to Oct. 13, 2027 and April 13, 2028 if approvals or satellite milestones are pending."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "45-8m-moon-base-transportation-support-task-order-goes-to-a-i-solutions",
-    "title": "$45.8M Moon Base Transportation Support Task Order Goes to a.i. solutions",
+    "title": "a.i. solutions Wins $45.8M NASA Moon Base Transportation Support Task Order",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-09T21:58:09Z",
     "readTime": "3 min read",
@@ -2636,7 +3126,7 @@
   },
   {
     "slug": "430m-kepler-series-d-includes-141m-from-canadian-public-investors",
-    "title": "$430M Kepler Series D Includes $141M From Canadian Public Investors",
+    "title": "Kepler Raises $430M Series D With $141M From Canadian Public Investors",
     "category": "Space Business & Policy",
     "publishedAt": "2026-11-30T11:09:00Z",
     "readTime": "4 min read",
@@ -2775,7 +3265,7 @@
   },
   {
     "slug": "1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline",
-    "title": "1 Million SpaceX Starmind Satellites Approved by FCC, With 2040 Deadline",
+    "title": "FCC Approves 1 Million SpaceX Starmind Satellites With a 2040 Deadline",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-11-25T16:09:00Z",
     "readTime": "5 min read",
@@ -3003,7 +3493,7 @@
   },
   {
     "slug": "650-satellite-airbus-u-s-space-unit-to-be-acquired-by-cerberus-capital",
-    "title": "650-Satellite Airbus U.S. Space Unit to Be Acquired by Cerberus Capital",
+    "title": "Cerberus to Buy Airbus U.S. Satellite Unit That Has Built 650+ Satellites",
     "category": "Space Business & Policy",
     "publishedAt": "2026-11-24T14:00:00Z",
     "readTime": "4 min read",

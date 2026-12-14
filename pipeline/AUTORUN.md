@@ -12,22 +12,29 @@ Each run is one slot. Schedule (UTC, every day; cron times are local CET = UTC+1
 Zero is fine on a quiet slot; never lower the bar to fill one. Rules for stories, desks and visuals:
 `pipeline/WRITER_BRIEF.md`. Only the 5 desks in `src/data/desks.ts`.
 
-## Story bar
+## Story bar (loosened 2026-12-14 to MLQ's bar; owner: "you are probably being too cautious")
 A primary source (agency or service release, DoD contract announcement, SEC filing, FCC filing, bill text,
-LL2 launch record plus the provider's own page, company release) and at least one of: a launch or test happened
-(or its NET moved materially), a contract or deal with a dollar value, an official schedule or program change,
-a filing with numbers (earnings, guidance, backlog), a rule or law that changes what a program or company can do.
-Out of scope: opinion pieces, sponsored content, foreign items with no US/space-industry angle, rumors with no
-filing, routine Starlink batches (count them in the launch tracker, not as stories, unless something went wrong).
+LL2 launch record plus the provider's own page, company release) **or two reputable outlets** that agree (attribute
+them by name: "according to the Pentagon's Dec. 11 contract announcement, as reported by X and Y"), and at least one of:
+a launch or test happened (or its NET moved materially), a contract or deal with a dollar value, an official schedule
+or program change, a filing with numbers (earnings, guidance, backlog), a rule or law that changes what a program or
+company can do, a leadership change at the top, or a big-name move with one striking number or conflict (SpaceX/Musk,
+Blue Origin, NASA missions in trouble, Pentagon money). Science missions are in when there is a problem, a first or a
+flagship result. Out of scope: opinion pieces, sponsored content, stock-promo pieces, foreign items with no US or
+space-industry angle, rumors with nothing on record, routine Starlink/Chinese constellation batches (count them in
+the launch tracker, not as stories, unless something went wrong).
+Hit traits (MLQ data: top 10 stories = half of Discover clicks, 73% of a story's clicks come on days 0-1): big name +
+one number + surprise/conflict, published fast. Headlines per WRITER_BRIEF.md (entity first, 55-75 chars).
 
 ## Steps
 1. **Tree.** `git status --short`; only ever stage your own files. `W=/Users/peterfoy/code/aerospacequant/.runs/$(date +%m%d-%H%M)` (gitignored).
-2. **Gather.** `python3 pipeline/desk_scan.py $W --hours <since last slot, 4-10>`. Read the `== health:` line;
+2. **Gather.** `python3 pipeline/desk_scan.py $W --hours <since last slot, 4-10>`.
+   Then `python3 pipeline/wide_scan.py $W --hours <same>` (Google News, Spaceflight News API, USAspending
+   NASA/DoD awards, Federal Register, more trade feeds and SEC names; clusters marked xN outlets / COVERED). Leads only. Read the `== health:` line;
    report any `error`, never work around a block. `tail -6 pipeline/desk_log.md` for what earlier slots did and skipped.
-   - **DoD contracts:** the war.gov contract pages return 403 to us. Use them only if they load normally; otherwise
-     report an award only when a service release, company release or SEC filing gives the figures. Outlet copies
-     of a DoD listing are never enough on their own (owner decision 2026-12-13; the Air Force APAC story was pulled
-     for this).
+   - **DoD contracts:** the war.gov contract pages return 403 to us. Report an award from a service release, company
+     release or SEC filing, or from two reputable outlets quoting the DoD announcement (attributed, link the war.gov
+     announcement as the original). The Dec 11-type daily listings are worth a roundup story with a table.
    - **Blocked means blocked:** a 403/401/429 from one tool is final for that site. Don't retry it with another
      fetch tool, a mirror, cache or archive; use a different official source or drop the claim.
    - **What others shipped:** the outlet lists in leads.md are a dupe/demand check. Our own titles are at the bottom:
