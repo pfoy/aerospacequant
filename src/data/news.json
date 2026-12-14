@@ -1,5 +1,274 @@
 [
   {
+    "slug": "space-command-nominee-says-us-commanders-not-spacex-will-run-starshield",
+    "title": "Space Command Nominee Says U.S. Commanders, Not SpaceX, Will Run Starshield",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-14T17:17:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/space-command-nominee-says-us-commanders-not-spacex-will-run-starshield.jpg",
+    "imageAlt": "File photo: Space Force Lt. Gen. David N. Miller Jr., then commander of Space Operations Command, speaks at a podium at the Space Force Sourcing Conference at Peterson Space Force Base, Colorado, on Oct. 22, 2024",
+    "imageCredit": "U.S. Space Force photo by David Grim (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Lt_Gen_David_N_Miller_kicks_off_Space_Force_Sourcing_Conference_(241022-F-WA228-1099).jpg",
+    "excerpt": "At his Dec. 10 confirmation hearing, Lt. Gen. David Miller told senators no vendor will decide military communications on the government-owned Starshield network.",
+    "keyTakeaways": [
+      "Lt. Gen. David Miller, nominated to lead U.S. Space Command, told the Senate Armed Services Committee on Dec. 10 that a U.S. commander, not contract language, will make decisions on the government-owned Starshield network.",
+      "Miller said Ukraine's Starlink service came through Space Systems Command's Commercial Space Office, not the military's Starshield constellation.",
+      "On launch, Miller said he sees no imminent risk to national security payloads after Sen. Jack Reed said SpaceX had stated it would no longer take part in DoD launch services."
+    ],
+    "body": [
+      "Lt. Gen. David Miller, the nominee to lead U.S. Space Command, told senators at his Dec. 10 confirmation hearing that the Pentagon, not SpaceX, will decide how the military's SpaceX-built Starshield network is used. \"We will not leave those decisions up to the vicissitudes of contract language,\" Miller told the Senate Armed Services Committee, according to DefenseScoop. \"That'll be a commander who will make those decisions on a U.S. government-owned and operated Starshield.\" SpaceNews reported the same exchange under the headline \"Space Command nominee assures senators U.S. controls SpaceX-built military network.\"",
+      "The question came from Sen. Jeanne Shaheen, D-N.H., who raised the Pentagon's heavy reliance on SpaceX's Starshield services amid recent slowdowns in Ukraine, DefenseScoop reported. Starshield is the basis of the Space Data Network Backbone, for which the Space Force gave SpaceX a $2.29 billion other transaction authority award in May. Miller added later: \"No vendor will be making decisions about providing communications to the U.S. military for critical communications.\"",
+      "Miller separated that network from the commercial service used in Ukraine. Ukraine's Starlink capability was provided through Space Systems Command's Commercial Space Office and did not draw on the military's Starshield constellation, he said. \"But it was not provided by the U.S. military,\" Miller said. \"There was no decision-making there.\" Todd Harrison of the American Enterprise Institute told DefenseScoop that SpaceX does control the Starlink satellites Ukraine uses.",
+      "Senators also pressed Miller on launch. Sen. Jack Reed, D-R.I., the committee's ranking member, said the Defense Department \"contributed significant resources to get them literally off the ground\" and that \"now the company has stated they would no longer participate in DOD launch services,\" according to DefenseScoop, which described SpaceX as stepping back from launch services as it sunsets Falcon 9. Miller answered: \"Right now we do not see a concern, imminently, about the ability to launch national security payloads or meet priority missions because we can prioritize those launches.\" He said the Air Force secretary and acquisition executive have devised new ways to strengthen United Launch Alliance and Blue Origin, and that negotiations with SpaceX on providing that capability will continue. SpaceX did not immediately reply to DefenseScoop.",
+      "The White House nominated Miller, currently the Space Force's deputy chief of space operations for strategy, plans, programs and requirements, in September to succeed Gen. Stephen Whiting, who is expected to retire by January 2027, Air & Space Forces Magazine reported. If confirmed, Miller would also oversee Space Command's move from Peterson Space Force Base, Colorado, to a new headquarters at Redstone Arsenal in Huntsville, Alabama, a phased transition slated to finish in 2031.",
+      "National security launches and the providers flying them are tracked on our Launch Tracker."
+    ],
+    "sources": [
+      {
+        "label": "DefenseScoop: Space Command nominee confronts senators' concerns over SpaceX reliance (Dec. 10, 2026)",
+        "url": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller/"
+      },
+      {
+        "label": "SpaceNews: Space Command nominee assures senators U.S. controls SpaceX-built military network (Dec. 10, 2026)",
+        "url": "https://spacenews.com/space-command-nominee-assures-senators-u-s-controls-spacex-built-military-network/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: White House Taps Miller to Lead US Space Command (Sept. 30, 2026)",
+        "url": "https://www.airandspaceforces.com/white-house-miller-nominated-lead-us-space-command/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "No vendor will be making decisions about providing communications to the U.S. military for critical communications.",
+          "attribution": "Lt. Gen. David Miller",
+          "role": "Nominee for commander, U.S. Space Command, at his Dec. 10 Senate confirmation hearing (via DefenseScoop)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "spacex-commands-1000-starlink-satellites-to-deorbit-under-new-safety-rule",
+    "title": "SpaceX Commands 1,000 Starlink Satellites to Deorbit Under New Safety Rule",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-14T17:17:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/spacex-commands-1000-starlink-satellites-to-deorbit-under-new-safety-rule.jpg",
+    "imageAlt": "File photo: a line of Starlink satellites crosses the night sky above Earth's limb and a green aurora, photographed from the International Space Station in April 2020",
+    "imageCredit": "NASA (public domain), via Wikimedia Commons",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:ISS-62_Earth%27s_glow_and_Aurora_australis_with_Starlink_satellite_constellation.jpg",
+    "excerpt": "Starlink said Dec. 1 it now requires every satellite to keep continuous ground contact and is lowering about 1,000 that fall short into controlled reentries over open ocean.",
+    "keyTakeaways": [
+      "Starlink said on X on Dec. 1 that it raised its safety criteria to require continuous contact with the ground and is commanding about 1,000 satellites into a controlled deorbit.",
+      "The company said the satellites will keep active collision avoidance on the way down, with reentries targeted over open ocean and coordinated with U.S. Space Command.",
+      "Jonathan McDowell's catalog counted 11,171 Starlinks in orbit on Dec. 8, with 1,295 lowered out of their operational shells and 348 already lowering toward reentry."
+    ],
+    "body": [
+      "SpaceX's Starlink unit is bringing about 1,000 of its satellites down in controlled reentries after tightening its own safety rules. In a Dec. 1 post on X, Starlink said it had \"raised its safety criteria to require all satellites to have continuous contact with the ground. We are commanding ~1,000 satellites into a controlled deorbit to align to this requirement,\" according to Space.com, which reported the plan on Dec. 14.",
+      "The post opens by calling Starlink the world's largest satellite constellation operator and says it uses the most conservative maneuver thresholds in the industry and publicly shares high-precision ephemerides. Per Space.com, it adds that all Starlink satellites are designed to fully demise on reentry, and that the deorbiting satellites will keep active collision avoidance through descent, with reentries targeted over the open ocean, away from populated islands, in coordination with other operators and U.S. Space Command.",
+      "Starlink did not say which satellites fail the new contact requirement or how long the disposal campaign will take. Space.com reports that SpaceX has launched more than 13,000 Starlink satellites since it began building the network in late 2019, about 11,000 of which are active.",
+      "Independent tracking shows a large block of the fleet already outside its working orbits. Astronomer Jonathan McDowell's Starlink statistics, last updated Dec. 8, count 13,122 Starlinks launched and 11,171 still in orbit, of which 9,278 sit in operational shells. Another 1,295 had been lowered out of their shells while still maneuvering, and 348 were in disposal, lowering toward reentry. Most of those are first-generation V1.0 and V1.5 satellites: 1,168 lowered and 333 retiring out of 3,066 Gen1 craft in orbit. McDowell's table does not say which satellites belong to the roughly 1,000 Starlink announced.",
+      "This is not the first cull. SpaceNews reported in February 2024 that SpaceX would deorbit 100 older Starlink satellites. The new campaign is about ten times larger, and it comes while the network's launch mix is shifting: Starship deployed 26 Starlink V3 satellites on each of its last two test flights, on Sept. 28 and Nov. 13, per Space.com, and Ars Technica reported on Dec. 11 that Falcon 9 had not launched a Starlink batch since October, with at least two more Falcon 9 Starlink flights planned for late December.",
+      "Upcoming Starlink and Starship missions are listed on our Launch Tracker, and our Orbital Mechanics Calculator shows how orbital period and speed change as a satellite is lowered."
+    ],
+    "sources": [
+      {
+        "label": "Starlink on X, Dec. 1, 2026: space safety and controlled deorbit of ~1,000 satellites",
+        "url": "https://x.com/Starlink/status/2127899959060222013"
+      },
+      {
+        "label": "Space.com: SpaceX is bringing 1,000 of its Starlink satellites back down to Earth (Dec. 14, 2026)",
+        "url": "https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth"
+      },
+      {
+        "label": "Jonathan McDowell: Starlink statistics, summary status table (updated Dec. 8, 2026)",
+        "url": "https://planet4589.org/space/con/star/stats.html"
+      },
+      {
+        "label": "SpaceNews: SpaceX to deorbit 100 older Starlink satellites (Feb. 2024)",
+        "url": "https://spacenews.com/spacex-to-deorbit-100-older-starlink-satellites/"
+      },
+      {
+        "label": "Ars Technica: Rocket Report, Starlink no longer relies on Falcon 9 (Dec. 2026)",
+        "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/Starlink/status/2127899959060222013",
+          "caption": "Starlink's Dec. 1 post announcing the controlled deorbit of about 1,000 satellites."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Starlink satellites in orbit by generation and orbital status, Jonathan McDowell's catalog as of Dec. 8, 2026",
+          "headers": [
+            "Generation",
+            "In orbit",
+            "In operational shell",
+            "Lowered from shell",
+            "Retiring (disposal)"
+          ],
+          "rows": [
+            [
+              "Gen1 (V1.0, V1.5)",
+              "3,066",
+              "1,539",
+              "1,168",
+              "333"
+            ],
+            [
+              "Gen2 (V2 Mini)",
+              "8,053",
+              "7,739",
+              "127",
+              "15"
+            ],
+            [
+              "Gen3 (V3)",
+              "52",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "Total",
+              "11,171",
+              "9,278",
+              "1,295",
+              "348"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "rocket-lab-wins-591m-viasat-order-for-160-equatys-satellite-buses",
+    "title": "Rocket Lab Wins $591M Viasat Order for 160 Equatys Satellite Buses",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-14T17:12:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/rocket-lab-wins-591m-viasat-order-for-160-equatys-satellite-buses.jpg",
+    "imageAlt": "File photo: NASA's twin ESCAPADE spacecraft, built by Rocket Lab, on dollies in a high bay of the Astrotech Space Operations Facility near Kennedy Space Center, Aug. 22, 2024",
+    "imageCredit": "NASA/Kim Shiflett",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20240822-PH-KLS01_0016",
+    "excerpt": "Viasat picked Rocket Lab's Flatellite for the 160 buses of Equatys' first direct-to-device constellation, plus options worth about $1B. The award equals 16.5% of Rocket Lab's Sept. 30 backlog.",
+    "keyTakeaways": [
+      "Rocket Lab said on December 14 that Viasat, as prime contractor, awarded it a $591 million contract to design and build 160 satellite buses for Equatys, with options for more buses worth about $1 billion at Viasat's discretion.",
+      "Equatys, the direct-to-device and mobile satellite services company Viasat and Space42 set up in Ireland, gave Viasat a prime contract of up to $2.6 billion on December 9 for 160 LEO satellites and ground systems, with commercial service targeted by the end of 2029.",
+      "By AerospaceQuant's calculation the award equals about 16.5% of Rocket Lab's $3,573.0 million backlog at September 30, 2026, and about 34% of its $1,724.7 million space systems backlog; neither release gives a delivery schedule."
+    ],
+    "body": [
+      "Rocket Lab said on December 14, 2026 that it has been awarded a $591 million contract by prime contractor Viasat to design and build 160 satellite buses for Equatys, the company Viasat and Space42 formed to provide direct-to-device (D2D) and advanced mobile satellite services (MSS). Viasat also holds options to order more buses with a potential incremental value of approximately $1 billion, which the release's forward-looking statements describe as exercisable solely at Viasat's discretion. Rocket Lab called the award the first commercial constellation for Flatellite, the stackable, high-power satellite platform it introduced in February 2025.",
+      "Viasat and Space42 announced the incorporation of Equatys on December 9, and Viasat said that day that Equatys had awarded it a prime technology contract of up to $2.6 billion to design, build and deliver an initial constellation of 160 low Earth orbit satellites and the associated ground infrastructure, with commercial service expected to begin by the end of 2029 and a platform that could scale to about 2,800 satellites. SatNews reported that Equatys DAC is incorporated in Ireland and that Viasat and Space42 each made an initial $200 million equity investment; Viasat said its own founder equity is capped at $400 million and phased over development. Equatys plans to use more than 100 MHz of globally coordinated MSS spectrum and its founders' commercial relationships with more than 400 mobile network operators.",
+      "Under the Rocket Lab award, Rocket Lab supplies the satellite platforms and its InterMission ground software, while Viasat, as prime technology contractor, manufactures the payloads, leads spacecraft assembly, integration and test, and provides the integrated ground systems. Rocket Lab said Flatellite's wide, low-profile deck accommodates the large phased-array antennas needed to connect directly with cell phones, and that its stackable structure maximizes the number of satellites per launch. The company listed solar arrays, reaction wheels, star trackers, radios, batteries, avionics, flight software and electric propulsion among the components it builds in house.",
+      "Neither the Rocket Lab release nor Viasat's December 9 release gives a delivery schedule for the buses, a launch provider or launch dates. The only public milestone is the end-2029 target for commercial service; SatNews reported that the next three years are focused on production, ground station integration and launch manifesting.",
+      "For scale, Rocket Lab's Form 10-Q for the third quarter of 2026 reports backlog of $3,573.0 million at September 30, 2026, up from $1,847.3 million at the end of 2025, of which $1,724.7 million related to space systems and $1,848.3 million to launch services. By AerospaceQuant's calculation, the $591 million award equals about 16.5% of that total backlog and 34.3% of the space systems portion, works out to about $3.7 million per bus on average, and is about 23% of the ceiling on Viasat's Equatys prime contract. The 10-Q says backlog excludes customer options that have not been exercised, so the roughly $1 billion in options would not count until Viasat orders the buses. Investing.com reported that Rocket Lab shares rose 2.5% in premarket trading after the announcement.",
+      "The contract is the latest in a run of Rocket Lab news this month. On December 8, NASA named Rocket Lab and Impulse Space as the first vendors for its reformulated Geospace Dynamics Constellation. In a December 9 letter in FCC GN Docket 26-257, Rocket Lab asked the FCC to promptly approve its $8 billion acquisition of Iridium. And a few hours before the Viasat announcement, Electron flew Rocket Lab's 23rd launch of 2026, extending its annual launch record, for a customer it did not name.",
+      "Rocket Lab's Electron and its planned Neutron rocket are profiled on AerospaceQuant's launch vehicle pages, and upcoming Rocket Lab missions are on our Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Rocket Lab via GlobeNewswire, wire copy on Finviz: Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys' Global Direct-to-Device and Advanced MSS Connectivity Constellation (Dec. 14, 2026)",
+        "url": "https://finviz.com/news/433153/rocket-lab-selected-by-viasat-to-build-160-satellite-buses-for-equatys-global-direct-to-device-and-advanced-mss-connectivity-constellation"
+      },
+      {
+        "label": "Rocket Lab release on Yahoo Finance (GlobeNewswire, Dec. 14, 2026)",
+        "url": "https://finance.yahoo.com/technology/articles/rocket-lab-selected-viasat-build-133000213.html"
+      },
+      {
+        "label": "Viasat via GlobeNewswire, wire copy on Finviz: Viasat Awarded Up to $2.6 Billion Equatys Prime Technology Contract (Dec. 9, 2026)",
+        "url": "https://finviz.com/news/431724/viasat-awarded-up-to-26-billion-equatys-prime-technology-contract-creating-multi-year-revenue-growth-opportunity-and-multiple-pathways-for-value-creation"
+      },
+      {
+        "label": "SatNews: Viasat and Space42 fund Equatys with $400 million and award Viasat up to $2.6 billion satellite contract (Dec. 9, 2026)",
+        "url": "https://satnews.com/2026/12/09/viasat-and-space42-fund-equatys-with-400-million-and-award-viasat-up-to-2-6-billion-satellite-contract/"
+      },
+      {
+        "label": "Rocket Lab Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+      },
+      {
+        "label": "Investing.com: Rocket Lab stock rises on $591M Viasat satellite bus contract (Dec. 14, 2026)",
+        "url": "https://ca.investing.com/news/stock-market-news/rocket-lab-stock-rises-on-591m-viasat-satellite-bus-contract-5012526"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Equatys initial-constellation contracts announced so far (Viasat release Dec. 9, 2026; Rocket Lab release Dec. 14, 2026)",
+          "headers": [
+            "Contractor",
+            "Awarded by",
+            "Value",
+            "Scope",
+            "Announced"
+          ],
+          "rows": [
+            [
+              "Viasat (prime technology contractor)",
+              "Equatys",
+              "Up to $2.6 billion",
+              "160 LEO satellites and ground segment: payloads, assembly, integration and test, integrated ground systems",
+              "Dec. 9, 2026"
+            ],
+            [
+              "Rocket Lab",
+              "Viasat",
+              "$591 million, plus options of about $1 billion",
+              "160 Flatellite satellite buses and InterMission ground software",
+              "Dec. 14, 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Direct-to-device connectivity demands large, powerful satellites built at a pace the industry has rarely seen. Flatellite was designed for exactly this kind of mission, and our vertically integrated supply chain lets us control quality and cost while moving at constellation speed.",
+          "attribution": "Sir Peter Beck",
+          "role": "Founder and CEO, Rocket Lab"
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "Viasat award vs. Rocket Lab backlog ($ millions)",
+          "categories": [
+            "Launch services backlog, Sept. 30",
+            "Space systems backlog, Sept. 30",
+            "Viasat options (potential)",
+            "Viasat Equatys bus award"
+          ],
+          "series": [
+            {
+              "name": "$ millions",
+              "data": [
+                1848.3,
+                1724.7,
+                1000,
+                591
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Backlog at Sept. 30, 2026 from Rocket Lab's Q3 2026 Form 10-Q (SEC EDGAR); backlog excludes unexercised options. Award and approximate option value from Rocket Lab's Dec. 14, 2026 release."
+        }
+      }
+    ]
+  },
+  {
     "slug": "pentagon-poses-30-questions-on-tying-contractor-profit-to-commercial-peers",
     "title": "Pentagon Poses 30 Questions on Tying Contractor Profit to Commercial Peers",
     "category": "Defense Primes & Earnings",
@@ -173,197 +442,6 @@
     "imageCredit": "NASA",
     "imageCreditUrl": "https://images.nasa.gov/details/s135e007544",
     "imageAlt": "File photo: NASA astronaut Mike Fossum carries the Robotic Refueling Mission module, a satellite-servicing demonstration, during a July 2011 spacewalk at the International Space Station, with the Dextre robot nearby"
-  },
-  {
-    "slug": "trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits",
-    "title": "Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits",
-    "category": "Space Business & Policy",
-    "publishedAt": "2026-12-14T13:04:00Z",
-    "readTime": "4 min read",
-    "author": "AerospaceQuant Defense Desk",
-    "excerpt": "Trump told reporters he may veto the FY2027 NDAA if it restricts military action against Iran, as Sen. Duckworth said a deal to bar offensive war funding can be made.",
-    "keyTakeaways": [
-      "President Trump said on December 13 he may veto the FY2027 NDAA if it includes limits on military action against Iran, according to Reuters and The Defense Post.",
-      "The House and Senate texts carry a $1.14 trillion national defense topline, per Breaking Defense; Reuters and AFP describe the bill as $1.15 trillion. The House rule to bring it to the floor failed 197-224 on December 10.",
-      "The stalled bill also carries the space provisions in our FY27 NDAA story, including repeal of the Space Development Agency and Space RCO charters, so they take effect only if an NDAA is enacted."
-    ],
-    "body": [
-      "President Donald Trump said on December 13 that he may veto the fiscal 2027 National Defense Authorization Act if Congress adds a provision restricting military action against Iran. Asked by reporters at his golf club in Doral, Florida, whether he would veto a bill with such restrictions, Trump said he might: \"Well, I think you'd have to because we may go offensive and just finish it all up,\" according to Reuters. The Defense Post reported the same remarks, made before a meeting with Saudi Arabia's defense minister.",
-      "The language at issue is a Democratic amendment introduced in the House last week that would bar funds for \"uses of military force\" in or against Iran without congressional authorization or a formal declaration of war, Reuters reported. The compromise bill itself leaves out limits on the war and requires only a report on its full cost by April 1, 2027, according to The Defense Post. Any veto could be overridden only by a two-thirds vote in both chambers.",
-      "On the same day, Sen. Tammy Duckworth (D-Ill.) told CBS News' \"Face the Nation\" that \"I think a deal can be made\" to bar Pentagon funding for offensive operations against Iran while allowing the military to defend itself and allies and conduct intelligence operations. She said she would vote against the NDAA without the provision, that she would like it in the defense bill, and that \"we can also pass this on its own as well.\" Secretary of State Marco Rubio has said the administration would not support Congress \"intruding on the President's rights and obligations under our Constitution to keep our country safe,\" CBS reported.",
-      "The bill is already stalled. On December 10 the House rejected the procedural rule needed to bring it to the floor, 197 to 224, with 14 Republicans joining Democrats, AFP and The Defense Post reported. Rep. Adam Smith, the top Democrat on the House Armed Services Committee, has said he will not vote for it unless \"meaningful language to end Trump's war of choice with Iran\" is added. Democrats take control of both chambers when the new Congress is seated on January 3, and AFP notes that failing to enact an NDAA this year would break a streak dating to 1961.",
-      "The dollar figure varies by outlet. Breaking Defense reported that the House and Senate texts released December 8 both carry a $1.14 trillion topline, and Smith put it at $1.141 trillion; Reuters and AFP describe the bill as $1.15 trillion, and House Armed Services Chairman Mike Rogers framed the bill against the president's $1.15 trillion discretionary budget request. The NDAA authorizes spending levels; the money itself comes from separate appropriations bills.",
-      "For space programs, the bill carries the provisions covered in our story \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO\": Section 1601 of the House text, H.R. 11244, repeals the statutes behind the Space Development Agency and the Space Rapid Capabilities Office. SatNews reports the House and Senate texts set a $56.7 billion Space Force topline, about $536 million below the request, and Breaking Defense reports Golden Dome is authorized at its full request. None of it takes effect unless a final NDAA is enacted.",
-      "Compare audited financials for the defense primes that build Space Force and missile defense systems on AerospaceQuant's SEC Defense Primes Scoreboard."
-    ],
-    "sources": [
-      {
-        "label": "Reuters via Yahoo News: Trump says he may veto defense spending bill if it restricts military action in Iran (Dec. 14, 2026)",
-        "url": "https://sg.news.yahoo.com/trump-says-may-veto-defense-021210093.html"
-      },
-      {
-        "label": "The Defense Post: Trump Signals Veto of US Defense Bill Over Iran War Limits (Dec. 14, 2026)",
-        "url": "https://thedefensepost.com/2026/12/14/trump-signals-veto-defense-bill/"
-      },
-      {
-        "label": "CBS News: Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran (Dec. 13, 2026)",
-        "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/"
-      },
-      {
-        "label": "AFP via Arab News: US House blocks $1.15 trillion defense bill amid Iran war dispute (Dec. 11, 2026)",
-        "url": "https://www.arabnews.pk/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3009643"
-      },
-      {
-        "label": "Breaking Defense: In $1.1T defense policy bill, no defense department renaming or Iran restrictions (Dec. 8, 2026)",
-        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
-      },
-      {
-        "label": "H.R. 11244, FY2027 NDAA as introduced Dec. 8, 2026, Sec. 1601 (GPO govinfo bill text)",
-        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
-      },
-      {
-        "label": "SatNews: House and Senate FY27 NDAA sets $56.7 billion Space Force topline (Dec. 10, 2026)",
-        "url": "https://satnews.com/2026/12/10/house-and-senate-fy27-ndaa-sets-56-7-billion-space-force-topline-dissolves-sda-and-space-rco/"
-      }
-    ],
-    "exhibits": [
-      {
-        "after": 0,
-        "quote": {
-          "text": "Well, I think you'd have to because we may go offensive and just finish it all up.",
-          "attribution": "Donald Trump",
-          "role": "President of the United States, to reporters in Doral, Florida (Reuters)"
-        }
-      },
-      {
-        "after": 3,
-        "agenda": {
-          "title": "FY2027 NDAA in December",
-          "items": [
-            {
-              "date": "Dec 8",
-              "title": "House and Senate release NDAA texts",
-              "detail": "$1.14 trillion topline; no Iran restrictions (Breaking Defense)."
-            },
-            {
-              "date": "Dec 10",
-              "title": "House rule fails, 197-224",
-              "detail": "14 Republicans join Democrats (AFP)."
-            },
-            {
-              "date": "Dec 13",
-              "title": "Trump says he may veto over Iran limits",
-              "detail": "Duckworth says a deal on offensive-operations funding can be made (CBS)."
-            },
-            {
-              "date": "Jan 3",
-              "title": "New Congress seated",
-              "detail": "Democrats take control of both chambers (The Defense Post)."
-            }
-          ]
-        }
-      }
-    ],
-    "image": "/images/trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits.jpg",
-    "imageCredit": "NASA/Aubrey Gemignani",
-    "imageCreditUrl": "https://images.nasa.gov/details/NHQ201611140005",
-    "imageAlt": "File photo: The full moon rises beside the lit dome of the U.S. Capitol in Washington on November 13, 2016"
-  },
-  {
-    "slug": "spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch",
-    "title": "SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch",
-    "category": "Launch & Exploration",
-    "publishedAt": "2026-12-14T13:04:00Z",
-    "readTime": "4 min read",
-    "author": "AerospaceQuant Launch Desk",
-    "excerpt": "Booster 24 reached Kennedy Space Center by barge and rolled to SpaceX's Gigabay; the FAA's LC-39A decision covers up to 44 Starship launches a year.",
-    "keyTakeaways": [
-      "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
-      "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review.",
-      "No Florida launch date is set: the Starship upper stage is due at Kennedy in January, and Launch Library 2 lists Flight 17 from LC-39A only as a January 2027 placeholder."
-    ],
-    "body": [
-      "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
-      "Self-propelled modular transporters then carried the booster about 4 miles to the Gigabay, SpaceX's Starship processing and integration hangar at Kennedy, where it will be prepared for testing at Launch Complex 39A, Spaceflight Now reported. The booster arrived without its 33 Raptor engines. Only one stage can be shipped at a time, so the Starship upper stage is expected at Kennedy in January.",
-      "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 2027 placeholder date as of December 14, and NASA Administrator Jared Isaacman welcomed the booster on X.",
-      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" Spaceflight Now reports it is tentatively set for no earlier than December 20 from Starbase with Booster 23, while Launch Library 2 still lists it from Orbital Launch Pad 2 with no fixed date as of December 14.",
-      "Two Florida pads have federal environmental decisions behind them. The FAA's Final Environmental Impact Statement and Record of Decision for LC-39A, noticed in the Federal Register on February 3, 2026, cover up to 44 Starship-Super Heavy launches a year, up to 44 Super Heavy landings and up to 44 Starship landings, at the pad, on Atlantic droneships or in the ocean.",
-      "At Cape Canaveral Space Force Station, the Department of the Air Force signed a Record of Decision on November 20, 2025 allowing SpaceX to redevelop Space Launch Complex 37 and conduct up to 76 launches and 152 landings a year, once the FAA completes a supplemental analysis of airspace impacts; the Air Force says it will finalize a revised decision before any Starship launch or landing there. The FAA opened that Supplemental EIS in September 2026, and SpaceX needs an FAA license modification before flying from SLC-37. Combined, the two decisions cover up to 120 Starship launches a year from the Space Coast (AerospaceQuant's sum of 44 and 76).",
-      "Follow Starship Flight 16 and Flight 17 on AerospaceQuant's Global Launch Manifest, which tracks Launch Library 2 NETs for every scheduled orbital launch."
-    ],
-    "sources": [
-      {
-        "label": "SpaceX on X: Super Heavy has arrived at NASA's Kennedy Space Center (Dec. 13, 2026)",
-        "url": "https://x.com/SpaceX/status/2132196745656356975"
-      },
-      {
-        "label": "Spaceflight Now: SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing (Dec. 14, 2026)",
-        "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
-      },
-      {
-        "label": "Federal Register: FAA Notice of Availability of the Final EIS and Record of Decision for Starship-Super Heavy at LC-39A (Feb. 3, 2026)",
-        "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02108/notice-of-availability-of-the-final-environmental-impact-statement-and-record-of-decision-for-spacex"
-      },
-      {
-        "label": "Federal Register: Department of the Air Force Notice of Record of Decision for Starship-Super Heavy at Cape Canaveral SFS (Dec. 18, 2025)",
-        "url": "https://www.federalregister.gov/d/2025-23314"
-      },
-      {
-        "label": "Federal Register: FAA Notice of Intent to prepare a Supplemental EIS for Starship-Super Heavy at SLC-37 (Sept. 29, 2026)",
-        "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19897/office-of-commercial-space-transportation-notice-of-intent-to-prepare-a-supplemental-environmental"
-      },
-      {
-        "label": "Launch Library 2: upcoming Starship launches (Flight 16 and Flight 17 records)",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Starship"
-      }
-    ],
-    "exhibits": [
-      {
-        "after": 0,
-        "embed": {
-          "type": "x",
-          "url": "https://x.com/SpaceX/status/2132196745656356975",
-          "caption": "SpaceX's December 13 post on Super Heavy's arrival at Kennedy Space Center."
-        }
-      },
-      {
-        "after": 3,
-        "agenda": {
-          "title": "Starship's road to Florida",
-          "items": [
-            {
-              "date": "Dec 12",
-              "title": "Booster 24 reaches Kennedy's turn basin",
-              "detail": "Barge You'll Thank Me Later, from Starbase (Spaceflight Now)."
-            },
-            {
-              "date": "Dec 13",
-              "title": "Roll-off and move to the Gigabay",
-              "detail": "About 4 miles by self-propelled transporters."
-            },
-            {
-              "date": "NET Dec 20",
-              "title": "Flight 16 from Starbase",
-              "detail": "Tentative per Spaceflight Now; no fixed date in Launch Library 2."
-            },
-            {
-              "date": "January",
-              "title": "Starship upper stage due at Kennedy",
-              "detail": "Shipped separately; one stage per barge trip."
-            },
-            {
-              "date": "Jan 2027 (TBD)",
-              "title": "Flight 17 from LC-39A",
-              "detail": "Launch Library 2 placeholder; SpaceX has announced no date."
-            }
-          ]
-        }
-      }
-    ],
-    "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch.jpg",
-    "imageCredit": "NASA/John Kraus",
-    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260903_admin_0002",
-    "imageAlt": "File photo: Artemis III crew members in hard hats and safety vests look up at the Starship launch tower at Launch Complex 39A, Kennedy Space Center, on September 3, 2026"
   },
   {
     "slug": "bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract",
@@ -663,6 +741,197 @@
         }
       }
     ]
+  },
+  {
+    "slug": "trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits",
+    "title": "Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-14T13:04:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Trump told reporters he may veto the FY2027 NDAA if it restricts military action against Iran, as Sen. Duckworth said a deal to bar offensive war funding can be made.",
+    "keyTakeaways": [
+      "President Trump said on December 13 he may veto the FY2027 NDAA if it includes limits on military action against Iran, according to Reuters and The Defense Post.",
+      "The House and Senate texts carry a $1.14 trillion national defense topline, per Breaking Defense; Reuters and AFP describe the bill as $1.15 trillion. The House rule to bring it to the floor failed 197-224 on December 10.",
+      "The stalled bill also carries the space provisions in our FY27 NDAA story, including repeal of the Space Development Agency and Space RCO charters, so they take effect only if an NDAA is enacted."
+    ],
+    "body": [
+      "President Donald Trump said on December 13 that he may veto the fiscal 2027 National Defense Authorization Act if Congress adds a provision restricting military action against Iran. Asked by reporters at his golf club in Doral, Florida, whether he would veto a bill with such restrictions, Trump said he might: \"Well, I think you'd have to because we may go offensive and just finish it all up,\" according to Reuters. The Defense Post reported the same remarks, made before a meeting with Saudi Arabia's defense minister.",
+      "The language at issue is a Democratic amendment introduced in the House last week that would bar funds for \"uses of military force\" in or against Iran without congressional authorization or a formal declaration of war, Reuters reported. The compromise bill itself leaves out limits on the war and requires only a report on its full cost by April 1, 2027, according to The Defense Post. Any veto could be overridden only by a two-thirds vote in both chambers.",
+      "On the same day, Sen. Tammy Duckworth (D-Ill.) told CBS News' \"Face the Nation\" that \"I think a deal can be made\" to bar Pentagon funding for offensive operations against Iran while allowing the military to defend itself and allies and conduct intelligence operations. She said she would vote against the NDAA without the provision, that she would like it in the defense bill, and that \"we can also pass this on its own as well.\" Secretary of State Marco Rubio has said the administration would not support Congress \"intruding on the President's rights and obligations under our Constitution to keep our country safe,\" CBS reported.",
+      "The bill is already stalled. On December 10 the House rejected the procedural rule needed to bring it to the floor, 197 to 224, with 14 Republicans joining Democrats, AFP and The Defense Post reported. Rep. Adam Smith, the top Democrat on the House Armed Services Committee, has said he will not vote for it unless \"meaningful language to end Trump's war of choice with Iran\" is added. Democrats take control of both chambers when the new Congress is seated on January 3, and AFP notes that failing to enact an NDAA this year would break a streak dating to 1961.",
+      "The dollar figure varies by outlet. Breaking Defense reported that the House and Senate texts released December 8 both carry a $1.14 trillion topline, and Smith put it at $1.141 trillion; Reuters and AFP describe the bill as $1.15 trillion, and House Armed Services Chairman Mike Rogers framed the bill against the president's $1.15 trillion discretionary budget request. The NDAA authorizes spending levels; the money itself comes from separate appropriations bills.",
+      "For space programs, the bill carries the provisions covered in our story \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO\": Section 1601 of the House text, H.R. 11244, repeals the statutes behind the Space Development Agency and the Space Rapid Capabilities Office. SatNews reports the House and Senate texts set a $56.7 billion Space Force topline, about $536 million below the request, and Breaking Defense reports Golden Dome is authorized at its full request. None of it takes effect unless a final NDAA is enacted.",
+      "Compare audited financials for the defense primes that build Space Force and missile defense systems on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Yahoo News: Trump says he may veto defense spending bill if it restricts military action in Iran (Dec. 14, 2026)",
+        "url": "https://sg.news.yahoo.com/trump-says-may-veto-defense-021210093.html"
+      },
+      {
+        "label": "The Defense Post: Trump Signals Veto of US Defense Bill Over Iran War Limits (Dec. 14, 2026)",
+        "url": "https://thedefensepost.com/2026/12/14/trump-signals-veto-defense-bill/"
+      },
+      {
+        "label": "CBS News: Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran (Dec. 13, 2026)",
+        "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/"
+      },
+      {
+        "label": "AFP via Arab News: US House blocks $1.15 trillion defense bill amid Iran war dispute (Dec. 11, 2026)",
+        "url": "https://www.arabnews.pk/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3009643"
+      },
+      {
+        "label": "Breaking Defense: In $1.1T defense policy bill, no defense department renaming or Iran restrictions (Dec. 8, 2026)",
+        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+      },
+      {
+        "label": "H.R. 11244, FY2027 NDAA as introduced Dec. 8, 2026, Sec. 1601 (GPO govinfo bill text)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11244ih/html/BILLS-119hr11244ih.htm"
+      },
+      {
+        "label": "SatNews: House and Senate FY27 NDAA sets $56.7 billion Space Force topline (Dec. 10, 2026)",
+        "url": "https://satnews.com/2026/12/10/house-and-senate-fy27-ndaa-sets-56-7-billion-space-force-topline-dissolves-sda-and-space-rco/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Well, I think you'd have to because we may go offensive and just finish it all up.",
+          "attribution": "Donald Trump",
+          "role": "President of the United States, to reporters in Doral, Florida (Reuters)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "FY2027 NDAA in December",
+          "items": [
+            {
+              "date": "Dec 8",
+              "title": "House and Senate release NDAA texts",
+              "detail": "$1.14 trillion topline; no Iran restrictions (Breaking Defense)."
+            },
+            {
+              "date": "Dec 10",
+              "title": "House rule fails, 197-224",
+              "detail": "14 Republicans join Democrats (AFP)."
+            },
+            {
+              "date": "Dec 13",
+              "title": "Trump says he may veto over Iran limits",
+              "detail": "Duckworth says a deal on offensive-operations funding can be made (CBS)."
+            },
+            {
+              "date": "Jan 3",
+              "title": "New Congress seated",
+              "detail": "Democrats take control of both chambers (The Defense Post)."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits.jpg",
+    "imageCredit": "NASA/Aubrey Gemignani",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ201611140005",
+    "imageAlt": "File photo: The full moon rises beside the lit dome of the U.S. Capitol in Washington on November 13, 2016"
+  },
+  {
+    "slug": "spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch",
+    "title": "SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-14T13:04:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Booster 24 reached Kennedy Space Center by barge and rolled to SpaceX's Gigabay; the FAA's LC-39A decision covers up to 44 Starship launches a year.",
+    "keyTakeaways": [
+      "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
+      "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review.",
+      "No Florida launch date is set: the Starship upper stage is due at Kennedy in January, and Launch Library 2 lists Flight 17 from LC-39A only as a January 2027 placeholder."
+    ],
+    "body": [
+      "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
+      "Self-propelled modular transporters then carried the booster about 4 miles to the Gigabay, SpaceX's Starship processing and integration hangar at Kennedy, where it will be prepared for testing at Launch Complex 39A, Spaceflight Now reported. The booster arrived without its 33 Raptor engines. Only one stage can be shipped at a time, so the Starship upper stage is expected at Kennedy in January.",
+      "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 2027 placeholder date as of December 14, and NASA Administrator Jared Isaacman welcomed the booster on X.",
+      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" Spaceflight Now reports it is tentatively set for no earlier than December 20 from Starbase with Booster 23, while Launch Library 2 still lists it from Orbital Launch Pad 2 with no fixed date as of December 14.",
+      "Two Florida pads have federal environmental decisions behind them. The FAA's Final Environmental Impact Statement and Record of Decision for LC-39A, noticed in the Federal Register on February 3, 2026, cover up to 44 Starship-Super Heavy launches a year, up to 44 Super Heavy landings and up to 44 Starship landings, at the pad, on Atlantic droneships or in the ocean.",
+      "At Cape Canaveral Space Force Station, the Department of the Air Force signed a Record of Decision on November 20, 2025 allowing SpaceX to redevelop Space Launch Complex 37 and conduct up to 76 launches and 152 landings a year, once the FAA completes a supplemental analysis of airspace impacts; the Air Force says it will finalize a revised decision before any Starship launch or landing there. The FAA opened that Supplemental EIS in September 2026, and SpaceX needs an FAA license modification before flying from SLC-37. Combined, the two decisions cover up to 120 Starship launches a year from the Space Coast (AerospaceQuant's sum of 44 and 76).",
+      "Follow Starship Flight 16 and Flight 17 on AerospaceQuant's Global Launch Manifest, which tracks Launch Library 2 NETs for every scheduled orbital launch."
+    ],
+    "sources": [
+      {
+        "label": "SpaceX on X: Super Heavy has arrived at NASA's Kennedy Space Center (Dec. 13, 2026)",
+        "url": "https://x.com/SpaceX/status/2132196745656356975"
+      },
+      {
+        "label": "Spaceflight Now: SpaceX's Starship Super Heavy booster arrives in Florida for pre-launch testing (Dec. 14, 2026)",
+        "url": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/"
+      },
+      {
+        "label": "Federal Register: FAA Notice of Availability of the Final EIS and Record of Decision for Starship-Super Heavy at LC-39A (Feb. 3, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02108/notice-of-availability-of-the-final-environmental-impact-statement-and-record-of-decision-for-spacex"
+      },
+      {
+        "label": "Federal Register: Department of the Air Force Notice of Record of Decision for Starship-Super Heavy at Cape Canaveral SFS (Dec. 18, 2025)",
+        "url": "https://www.federalregister.gov/d/2025-23314"
+      },
+      {
+        "label": "Federal Register: FAA Notice of Intent to prepare a Supplemental EIS for Starship-Super Heavy at SLC-37 (Sept. 29, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/09/29/2026-19897/office-of-commercial-space-transportation-notice-of-intent-to-prepare-a-supplemental-environmental"
+      },
+      {
+        "label": "Launch Library 2: upcoming Starship launches (Flight 16 and Flight 17 records)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Starship"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpaceX/status/2132196745656356975",
+          "caption": "SpaceX's December 13 post on Super Heavy's arrival at Kennedy Space Center."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Starship's road to Florida",
+          "items": [
+            {
+              "date": "Dec 12",
+              "title": "Booster 24 reaches Kennedy's turn basin",
+              "detail": "Barge You'll Thank Me Later, from Starbase (Spaceflight Now)."
+            },
+            {
+              "date": "Dec 13",
+              "title": "Roll-off and move to the Gigabay",
+              "detail": "About 4 miles by self-propelled transporters."
+            },
+            {
+              "date": "NET Dec 20",
+              "title": "Flight 16 from Starbase",
+              "detail": "Tentative per Spaceflight Now; no fixed date in Launch Library 2."
+            },
+            {
+              "date": "January",
+              "title": "Starship upper stage due at Kennedy",
+              "detail": "Shipped separately; one stage per barge trip."
+            },
+            {
+              "date": "Jan 2027 (TBD)",
+              "title": "Flight 17 from LC-39A",
+              "detail": "Launch Library 2 placeholder; SpaceX has announced no date."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch.jpg",
+    "imageCredit": "NASA/John Kraus",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260903_admin_0002",
+    "imageAlt": "File photo: Artemis III crew members in hard hats and safety vests look up at the Starship launch tower at Launch Complex 39A, Kennedy Space Center, on September 3, 2026"
   },
   {
     "slug": "nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit",
@@ -3881,29 +4150,34 @@
   },
   {
     "slug": "rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m",
-    "title": "Rocket Lab Readies Electron for BlackSky Gen-3 6 as 2025 Revenue Hits $602M",
+    "title": "Rocket Lab Launches Record 23rd Electron of 2026, Deploys Imaging Satellite",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-11T22:47:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m.jpg",
     "imageAlt": "File photo: Long exposure of a Rocket Lab Electron launching NASA's CAPSTONE mission from New Zealand's Mahia Peninsula, seen from Nuhaka on June 28, 2022",
-    "excerpt": "Launch Library 2 lists Electron with BlackSky Gen-3 6 no earlier than Dec. 14 at 12:00 UTC, as Rocket Lab's 2025 Form 10-K shows revenue of $601.8 million and a $198.2 million net loss.",
+    "excerpt": "Electron's 'Insight In Shining Armor' mission lifted off at 12:34 UTC on Dec. 14 and put one Earth observation satellite in a 470 km orbit, Rocket Lab's 23rd launch of 2026, all successful.",
     "keyTakeaways": [
-      "Launch Library 2 lists Electron with BlackSky Gen-3 6 from Mahia, New Zealand, no earlier than 12:00 UTC on December 14, 2026, while noting that payload and customer identities are uncertain.",
-      "Rocket Lab's February 2026 deal for four more dedicated Electron launches brought its total for BlackSky since 2019 to 17.",
+      "Electron lifted off from Launch Complex 1 in New Zealand at 12:34 UTC on December 14 (1:34 a.m. NZDT December 15) and deployed a single Earth observation satellite to a 470 km low Earth orbit, Rocket Lab said.",
+      "Rocket Lab called it its 102nd Electron mission and 23rd launch of 2026, extending its annual launch record with a 100% mission success rate this year; its release names only a confidential customer, while Launch Library 2 lists the mission as BlackSky Gen-3 6.",
       "Rocket Lab's 2025 Form 10-K reports revenue of $601.8 million, up from $436.2 million in 2024, and a net loss of $198.2 million."
     ],
     "body": [
-      "Rocket Lab's next orbital Electron flight on the Launch Library 2 manifest is BlackSky Gen-3 6, listed as of 12:34 UTC on December 13 for no earlier than 12:00 UTC on December 14 from Launch Complex 1 on New Zealand's Mahia Peninsula, with status Go for Launch. The entry describes the payload as the sixth BlackSky Gen-3 high-resolution Earth-imaging satellite but notes that payload and customer identities are uncertain.",
-      "Rocket Lab calls itself the primary launch provider for BlackSky's AI-enabled Gen-3 Earth observation constellation. In February 2026 it announced four more dedicated Electron launches for BlackSky, bringing the total number of Electron launches for the company since 2019 to 17, with Rocket Lab's Advanced Lightband separation systems integrated into each mission.",
+      "Update (Dec 14): Electron has flown. Rocket Lab's \"Insight In Shining Armor\" mission lifted off from Rocket Lab Launch Complex 1 on New Zealand's Mahia Peninsula at 1:34 a.m. NZDT on December 15, which is 12:34 UTC on December 14, and deployed a single Earth observation satellite to a 470 km low Earth orbit, the company said in a release distributed through GlobeNewswire. Launch Library 2 records the flight, from Pad A, as a success, 34 minutes after the 12:00 UTC opening it had listed the day before.",
+      "Rocket Lab said the flight was its 102nd Electron mission overall and its 23rd launch of 2026, extending its annual launch cadence record, and that all 23 launches this year have succeeded. The release describes the payload owner only as a confidential customer and does not name BlackSky. Launch Library 2 lists the mission as BlackSky Gen-3 6, the sixth of BlackSky's Gen-3 high-resolution Earth-imaging satellites, while noting that payload and customer identities were not publicly announced.",
+      "Rocket Lab also supplied the Motorized Lightband separation system that released the satellite. The company calls itself the primary launch provider for BlackSky's AI-enabled Gen-3 Earth observation constellation: in February 2026 it announced four more dedicated Electron launches for BlackSky, bringing the total number of Electron launches for the company since 2019 to 17, with Rocket Lab's Advanced Lightband separation systems integrated into each mission. Launch Library 2 already lists BlackSky Gen-3 7 on Electron from New Zealand, with a placeholder date of December 31 and status To Be Determined.",
       "Rocket Lab's annual report on Form 10-K shows revenue of $601.8 million for 2025, up from $436.2 million in 2024 and $244.6 million in 2023, while its net loss widened to $198.2 million from $190.2 million. Its third-quarter 2026 Form 10-Q says the company now expects Neutron, its medium-lift rocket, to make its inaugural launch in 2027.",
-      "As of December 13, Rocket Lab has four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
-      "Benchmark dedicated Electron missions against Falcon 9 rideshare slots for any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
+      "Rocket Lab's next flight on Launch Library 2 is HASTE Blizzard from Wallops Island, Virginia, Go for Launch no earlier than 17:30 UTC on December 15, as of 17:10 UTC on December 14. The launch release puts Rocket Lab's total manifest across Electron, HASTE and Neutron at more than 100 launches. Earlier on December 14, Rocket Lab announced a $591 million Viasat contract to build 160 Flatellite satellite buses for the Equatys direct-to-device constellation, which AerospaceQuant covers in a separate story.",
+      "Electron's specifications are on AerospaceQuant's Electron vehicle page, HASTE Blizzard is on our Global Launch Manifest, and the Launch Cost $/kg Calculator benchmarks dedicated Electron missions against Falcon 9 rideshare slots."
     ],
     "sources": [
       {
-        "label": "Launch Library 2: Electron | BlackSky Gen-3 6 launch record",
+        "label": "Rocket Lab via GlobeNewswire, wire copy on Finviz: MISSION SUCCESS: Rocket Lab Launches 102nd Electron Mission and 23rd Launch in 2026 (Dec. 14, 2026)",
+        "url": "https://finviz.com/news/433203/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026"
+      },
+      {
+        "label": "Launch Library 2: Electron | Insight In Shining Armor (BlackSky Gen-3 6) launch record",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/548df42c-ae26-4cc9-921a-f0042941911a/"
       },
       {
@@ -3917,6 +4191,10 @@
       {
         "label": "Rocket Lab Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR)",
         "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+      },
+      {
+        "label": "Launch Library 2: upcoming Rocket Lab launches (HASTE Blizzard, BlackSky Gen-3 7)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?lsp__name=Rocket%20Lab&limit=3&mode=list"
       }
     ],
     "exhibits": [
@@ -3946,7 +4224,8 @@
       }
     ],
     "imageCredit": "Yourong F. Wang via Wikimedia Commons (CC BY-SA 4.0)",
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CAPSTONE-LAUNCH.jpg"
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CAPSTONE-LAUNCH.jpg",
+    "updatedAt": "2026-12-14T17:11:00Z"
   },
   {
     "slug": "ge-aerospace-87b-profit-proves-jet-propulsion-aftermarkets-rule-aerospace-cash-flow",
