@@ -1,0 +1,38 @@
+---
+import history from '../data/orbit-history.json'
+const samples=Object.entries(history.stations).sort()
+const daily=new Map(samples.map(([at,row])=>[at.slice(0,10),{at,row}]))
+const start=Date.parse(samples[0][0].slice(0,10))
+const end=Date.parse(samples.at(-1)![0].slice(0,10))
+const days=Array.from({length:1+(end-start)/86400000},(_,i)=>new Date(start+i*86400000).toISOString().slice(0,10))
+---
+<h2>Station altitude history</h2>
+<p>Last check each UTC day. Perigee and apogee in kilometres use the mean motion and eccentricity in <a href="https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json">CelesTrak station elements</a>. We derive the semi-major axis from the orbital period and subtract an equatorial radius of 6,378.137 km. Small differences can reflect rounding. The table cannot establish why an orbit changed.</p>
+<div class="table-wrap" tabindex="0"><table>
+  <thead><tr><th>Checked UTC</th><th>ISS · km</th><th>Tiangong · km</th></tr></thead>
+  <tbody>{days.map(day=>{
+    const point=daily.get(day)
+    return <tr><th scope="row">{point?point.at.slice(0,19).replace('T',' '):day}</th>
+      {(['25544','48274'] as const).map(id=>{
+        const entry=point?.row[id]
+        return <td>{entry?<><strong>{entry.perigeeKm} × {entry.apogeeKm}</strong><br/>Epoch {entry.epoch.replace('T',' ')} UTC
+        {Date.parse(point!.at)-Date.parse(entry.epoch+'Z')>172800000?' · Older than 48 hours':''}</>:'No sample'}</td>
+      })}
+    </tr>
+  })}</tbody>
+</table></div>
+<style>h2{margin:24px 0 12px}.table-wrap{margin-bottom:24px}</style>
+<h2>Civilian operator groups</h2>
+<p>Each row counts distinct catalog IDs returned in one CelesTrak group, including older observations. A catalog entry alone cannot establish service status. Changes may reflect coverage or group membership. A single check provides a baseline only.</p>
+<div class="table-wrap" tabindex="0"><table>
+  <thead><tr><th>Source group</th><th>UTC check</th><th>Catalog IDs</th><th>Epoch over 48h old</th><th>Epoch range UTC</th></tr></thead>
+  <tbody>{['starlink','oneweb','kuiper'].map(group=>{
+    const checks=Object.values(history.groups).filter(s=>s.group===group)
+    return checks.length?checks.map(s=><tr>
+      <th scope="row"><a href={'https://celestrak.org/NORAD/elements/gp.php?GROUP='+group+'&FORMAT=json'}>{group==='kuiper'?'Amazon Leo (Kuiper)':group==='oneweb'?'OneWeb':'Starlink'}</a></th>
+      <td>{s.checked.slice(0,19)}</td><td>{s.count.toLocaleString('en-US')}</td><td>{s.olderThan48h}</td><td>{s.earliest.slice(0,16)} to {s.latest.slice(0,16)}</td>
+    </tr>):<tr><th>{group}</th><td colspan="4">No sample</td></tr>
+  })}</tbody>
+</table></div>
+<h2>Amazon Leo regulatory record</h2>
+<p>On March 8, 2024 the FCC <a href="https://docs.fcc.gov/public/attachments/DA-24-224A1.pdf">modified Kuiper’s first-generation authorization</a> from 3,236 to 3,232 satellites. The <a href="https://docs.fcc.gov/public/attachments/DA-26-553A1.pdf#page=2">2026 FCC order</a> distinguishes Gen1 from subsequent systems. The catalog group does not identify a matching regulatory generation, so no deployment percentage is calculated.</p>

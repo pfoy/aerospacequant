@@ -1,0 +1,73 @@
+---
+const {view=null}=Astro.props
+---
+<aside id="follow" hidden>
+  <div>
+    <button id="keep" type="button">Save this view</button>
+    <button id="forget" type="button" hidden>Remove</button>
+    <a href="/changes/">Saved views and weekly changes</a>
+  </div>
+  <p role="status" id="difference"></p>
+  <details hidden id="changes"><summary>Inspect changes</summary><ul></ul></details>
+  <script type="application/json" id="snapshot" set:html={JSON.stringify(view).replaceAll('<','\\u003c')}/>
+</aside>
+<script>
+  import {read,save,difference} from '../lib/saved.mjs'
+  import {compare} from '../lib/annual.mjs'
+  const panel=document.getElementById('follow')!
+  const keep=document.getElementById('keep')!
+  const forget=document.getElementById('forget')!
+  const message=document.getElementById('difference')!
+  const details=document.getElementById('changes')!
+  const list=details.querySelector('ul')!
+  const data=JSON.parse(document.getElementById('snapshot')!.textContent!)
+  const annual=document.getElementById('ledger')
+  const book=annual && JSON.parse(annual.textContent!)
+  function current(){
+    const path=location.pathname+location.search+location.hash
+    if(!book)return {...data,path}
+    const {sample}=compare(book,new URLSearchParams(location.search))
+    return {path,vintage:book.observed,stop:book.stop,records:Object.fromEntries(sample.map((r:any)=>[r.id,
+      [r.net.slice(0,10),r.provider,r.country,r.vehicle,r.site,r.status].join(' · ')]))}
+  }
+  function update(action=''){
+    panel.hidden=false
+    try{
+      const view=current()
+      if(action)save(localStorage,view,action==='forget')
+      const previous=read(localStorage).find((s:any)=>s.path===view.path)
+      forget.hidden=!previous
+      keep.textContent=previous?'Update saved baseline':'Save this view'
+      list.replaceChildren()
+      const changes=previous?difference(previous,view):[]
+      details.hidden=!changes.length
+      const expired=previous && !Object.keys(previous.records).some(id=>Object.hasOwn(view.records,id)) && Object.keys(previous.records).length>0
+      message.textContent=expired?'The saved sample no longer overlaps this release. Review the periods before updating your baseline.':previous?
+        'Saved release '+previous.vintage+' · Current '+view.vintage+' · '+(changes.length?changes.length+' differences. Membership can change after source corrections.':'No changes in the saved figures.'):
+        'Save a baseline on this device to compare future releases. The URL also works as a bookmark.'
+      for(const row of changes){
+        const li=document.createElement('li')
+        li.textContent=row.kind+' · '+row.id+' · '+(row.old??'Absent')+' → '+(row.current??'Absent')
+        if(book && /^[a-f0-9-]{36}$/i.test(row.id)){
+          const link=document.createElement('a')
+          link.href='https://ll.thespacedevs.com/2.3.0/launches/'+row.id+'/'
+          link.textContent=' LL2 record'
+          li.append(link)
+        }
+        list.append(li)
+      }
+    }catch{
+      message.textContent='Could not access saved views. Bookmark this URL instead.'
+    }
+  }
+  keep.onclick=()=>update('save')
+  forget.onclick=()=>update('forget')
+  for(const name of ['popstate','hashchange','viewchange','storage','pageshow'])window.addEventListener(name,()=>update())
+  update()
+</script>
+<style>
+aside{background:white;border-left:4px solid var(--teal);padding:16px;margin:18px 0;overflow-wrap:anywhere}
+div{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+button{background:var(--teal);color:white;border:0;border-radius:4px;padding:12px;cursor:pointer;font:inherit}
+p{margin:8px 0 0;font-size:14px}
+</style>

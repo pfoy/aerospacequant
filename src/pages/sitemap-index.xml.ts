@@ -1,3 +1,4 @@
+import { releases } from '../lib/releases';
 import type { APIRoute } from 'astro';
 import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
@@ -11,8 +12,11 @@ export const GET: APIRoute = () => {
   const staticUrls = [
     '/',
     '/launches/',
+    ...releases.map(d=>'/launches/'+d.year+'/'),
     '/vehicles/',
     '/defense/',
+    '/defense/contracts/',
+    '/defense/financials/',
     '/satellites/',
     '/calculators/',
     '/news/',

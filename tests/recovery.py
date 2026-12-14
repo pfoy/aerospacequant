@@ -1,0 +1,34 @@
+"""Simulate interrupted refreshes entirely in temporary directories."""
+import sys,tempfile,json
+from pathlib import Path
+from unittest.mock import patch
+from datetime import datetime,timezone
+sys.path.insert(0,'scripts')
+import annual,fetch_data,schedules
+
+with tempfile.TemporaryDirectory() as work:
+    folder=Path(work)
+    now=datetime.now(timezone.utc)
+    year=now.year-int(now.month==1)
+    target=folder/f'{year}.json'
+    seed=json.loads((annual.DATA/'2026.json').read_text())
+    target.write_text(json.dumps(seed))
+    with patch.object(annual,'DATA',folder),patch.object(annual,'get',side_effect=ConnectionError('interrupted')):
+        try: annual.main()
+        except ConnectionError: pass
+        else: raise AssertionError
+    retained=json.loads(target.read_text())
+    assert retained.pop('failedAt') and retained==seed
+    sample=folder/'launches.json'
+    sample.write_text('prior')
+    with patch.object(fetch_data,'DATA_DIR',work),patch.object(fetch_data,'fetch_json',side_effect=[{'results':[]},ConnectionError()]):
+        try: fetch_data.pull_launches()
+        except ConnectionError: pass
+    assert sample.read_text()=='prior'
+assert fetch_data.parse_launch({})['orbit']=='Unknown'
+history={}
+mission=dict(id='a',url='https://ll.thespacedevs.com/',name='Example | Metop-SG',status={'abbrev':'Go'},net='2027-01-02T00:00:00Z')
+for at,row in enumerate([mission,mission,dict(mission,id='b',name='Other'),mission],1):
+    schedules.observe(history,[row],str(at))
+events=history['a']['events']
+assert len(events)==3 and events[0]['checked']=='2' and events[1]['report'] is None and events[-1]['report']

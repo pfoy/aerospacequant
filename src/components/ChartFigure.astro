@@ -11,19 +11,7 @@
  *   footnote?: string
  * }
  */
-export interface ChartSeries {
-  name: string;
-  data: number[];
-}
-
-export interface ChartSpec {
-  type?: 'bar' | 'line' | 'hbar';
-  title?: string;
-  categories?: string[];
-  series?: ChartSeries[];
-  y_axis_format?: string;
-  footnote?: string;
-}
+import type { ChartSeries, ChartSpec } from '../lib/exhibitTypes';
 
 interface Props {
   chart: ChartSpec;

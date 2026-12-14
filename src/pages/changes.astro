@@ -1,0 +1,60 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import orbit from '../data/orbit-history.json'
+import schedules from '../data/schedules.json'
+import {latestYear} from '../lib/releases'
+const series=Object.entries(orbit.stations).sort()
+const end=series.at(-1)![0]
+const week=series.filter(([stamp])=>Date.parse(end)-Date.parse(stamp)<7*86400000)
+const first=week[0]
+const last=week.at(-1)!
+const stable=Object.values(schedules).filter(m=>m.events.length===1 && m.events[0].checked!==m.events[0].first)
+---
+<BaseLayout title="Saved comparisons and weekly changes" description="Reopen saved AerospaceQuant views and review changes between dated source captures." noindex>
+  <div class="page-header">
+    <p class="eyebrow">Data desk</p>
+    <h1>Saved comparisons</h1>
+    <p class="lead">Reopen a view to check it against the current release. Comparisons are stored in this browser.</p>
+    <p id="empty">Open a comparison and choose Save this view. JavaScript and local storage are required for saving.</p>
+    <ul id="saved"></ul>
+    <nav aria-label="Comparisons"><a href={'/launches/'+latestYear+'/'}>Launch pace</a> · <a href="/launches/">Civilian schedules</a> · <a href="/defense/financials/">Quarterly results</a> · <a href="/defense/contracts/">Purchase orders</a> · <a href="/satellites/">Orbit history</a></nav>
+  </div>
+  <h2>Week ending {end.slice(0,10)}</h2>
+  <p>Station checks cover {new Set(week.map(([stamp])=>stamp.slice(0,10))).size} of seven UTC days. Comparing the first and last available observations, {first[0].slice(0,10)} and {end.slice(0,10)}.</p>
+  {(['25544','48274'] as const).map(id=>{
+    const a=first[1][id],b=last[1][id]
+    return <p><strong>{id==='25544'?'ISS':'Tiangong'}</strong> · {a&&b&&a.epoch!==b.epoch?
+      `Apogee went from ${a.apogeeKm} to ${b.apogeeKm} km. Perigee went from ${a.perigeeKm} to ${b.perigeeKm} km.`:'No comparable pair of epochs.'}</p>
+  })}
+  <a href="/satellites/">Check the elements, epochs and missing days →</a>
+  <h2>Schedule checks</h2>
+  <p>{stable.length} civilian missions had repeated identical reports across their recorded checks. A gap between observations can hide a change.</p>
+  <a href="/launches/">Inspect dated mission reports →</a>
+</BaseLayout>
+<script>
+  import {read,save} from '../lib/saved.mjs'
+  function render(){
+    const list=document.getElementById('saved')!
+    const label=document.getElementById('empty')!
+    list.replaceChildren()
+    try{
+      const items=read(localStorage)
+      label.textContent=items.length?'Choose a saved view.':'No saved views on this device.'
+      for(const entry of items){
+        const li=document.createElement('li')
+        const a=document.createElement('a')
+        a.href=entry.path
+        a.textContent=entry.path+' · '+entry.vintage
+        const button=document.createElement('button')
+        button.textContent='Remove'
+        button.onclick=()=>{try{save(localStorage,entry,true);render()}catch{label.textContent='Unable to remove this view.'}}
+        li.append(a,button)
+        list.append(li)
+      }
+    }catch{label.textContent='Storage unavailable. You can bookmark comparisons instead.'}
+  }
+  addEventListener('pageshow',render)
+  addEventListener('storage',render)
+  render()
+</script>
+<style>h2{margin:24px 0 12px}nav{margin-top:20px}ul{overflow-wrap:anywhere}ul :global(button){padding:10px;margin:6px;cursor:pointer}</style>

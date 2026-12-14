@@ -1,135 +1,20 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import launchesData from '../../data/launches.json';
-
-const statusBadge = (s: string) => {
-  if (s === 'Success' || s === 'Go') return 'badge-teal';
-  if (s === 'Failure' || s === 'Hold') return 'badge-crimson';
-  return 'badge-amber';
-};
-
-// Belt and braces: fetch_data.py already moves flown launches to "recent"; never show one as upcoming.
-const FLOWN = new Set(['Success', 'Failure', 'Partial Failure', 'In Flight']);
-const upcoming = launchesData.upcoming.filter((l) => !FLOWN.has(l.status));
-
-const datasetSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Dataset',
-  name: 'Global Orbital Launch Manifest & Recent Flights (Launch Library 2)',
-  description: 'Live upcoming and recently completed orbital rocket launches worldwide across SpaceX, ULA, Rocket Lab, CNSA, Arianespace, and Roscosmos.',
-  creator: { '@type': 'Organization', name: 'The Space Devs Launch Library 2' },
-  dateModified: launchesData.fetchedAt,
-};
+import Follow from '../../components/Follow.astro'
+import history from '../../data/schedules.json'
+import {latestYear} from '../../lib/releases'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Schedules from '../../components/Schedules.astro'
+import Manifest from '../../components/Manifest.astro'
 ---
-
-<BaseLayout
-  title="Global Orbital Launch Manifest & Recent Rocket Flights"
-  description="Live schedule of upcoming global orbital rocket launches and recently completed missions across SpaceX Falcon 9, Rocket Lab, ULA, CNSA, and Arianespace."
-  jsonLd={datasetSchema}
->
+<BaseLayout title="Launch manifest and reported outcomes" description="Check dated launch schedules and reported outcomes from Launch Library 2.">
   <div class="page-header">
-    <p class="eyebrow">Live Launch Library 2 Orbital Manifest</p>
-    <h1>Global Orbital Launch Manifest</h1>
-    <p class="lead">
-      Tracking {launchesData.totalScheduledGlobal} scheduled global orbital launches alongside the latest completed missions across SpaceX, Rocket Lab, ULA, CASC, and international spaceports.
-    </p>
+    <p class="eyebrow">Mission desk</p>
+    <h1>Launch manifest</h1>
+    <p class="lead">A snapshot of the upcoming and previous feeds from <a href="https://thespacedevs.com/llapi">The Space Devs</a>. Each mission appears once. Includes orbital and suborbital reports. Use the annual comparison for orbital success rates.</p>
   </div>
-
-  <div class="grid-4" style="margin-bottom:24px;">
-    <div class="kpi-card">
-      <div class="kpi-label">Scheduled Globally</div>
-      <div class="kpi-value">{launchesData.totalScheduledGlobal}</div>
-      <div class="kpi-sub">Active Launch Library 2 queue</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">Historical Catalog</div>
-      <div class="kpi-value">{launchesData.totalHistoricalGlobal.toLocaleString()}</div>
-      <div class="kpi-sub">Logged orbital missions</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">Most Active Provider</div>
-      <div class="kpi-value" style="font-size:1.2rem;">{launchesData.topProviders[0]?.provider ?? 'SpaceX'}</div>
-      <div class="kpi-sub">{launchesData.topProviders[0]?.count ?? 0} launches in active window</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">Primary Target Orbit</div>
-      <div class="kpi-value">{launchesData.topOrbits[0]?.orbit ?? 'LEO'}</div>
-      <div class="kpi-sub">{launchesData.topOrbits[0]?.count ?? 0} missions in manifest</div>
-    </div>
-  </div>
-
-  <div class="section-head">
-    <h2>Upcoming Orbital Launches</h2>
-  </div>
-  <div class="filter-bar">
-    <input id="launch-search" type="search" placeholder="Filter by provider (SpaceX, Rocket Lab, CASC), vehicle (Falcon 9, Long March), or orbit (LEO, SSO, GTO)..." />
-  </div>
-  <div class="table-wrap" style="margin-bottom:30px;">
-    <table id="launch-table">
-      <thead>
-        <tr>
-          <th>NET (UTC)</th>
-          <th>Mission &amp; Vehicle</th>
-          <th>Provider</th>
-          <th>Orbit</th>
-          <th>Status</th>
-          <th>Spaceport</th>
-        </tr>
-      </thead>
-      <tbody>
-        {upcoming.map((l) => (
-          <tr data-text={`${l.name} ${l.provider} ${l.vehicle} ${l.orbit} ${l.location}`.toLowerCase()}>
-            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{l.net.replace('T', ' ').replace('Z', '')}</td>
-            <td>
-              <div style="font-weight:700;">{l.name}</div>
-              {l.description && <div style="font-size:12px;color:var(--ink-muted);margin-top:2px;">{l.description.slice(0, 120)}</div>}
-            </td>
-            <td style="font-weight:600;">{l.provider}</td>
-            <td><span class="badge badge-indigo">{l.orbit}</span></td>
-            <td><span class:list={['badge', statusBadge(l.status)]}>{l.status}</span></td>
-            <td style="font-size:12.5px;color:var(--ink-secondary);">{l.location}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
-
-  <div class="section-head">
-    <h2>Recently Completed Orbital Missions</h2>
-  </div>
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Launch Time (UTC)</th>
-          <th>Mission</th>
-          <th>Provider</th>
-          <th>Orbit</th>
-          <th>Outcome</th>
-        </tr>
-      </thead>
-      <tbody>
-        {launchesData.recent.map((l) => (
-          <tr>
-            <td class="mono" style="white-space:nowrap;font-size:12.5px;">{l.net.replace('T', ' ').replace('Z', '')}</td>
-            <td style="font-weight:700;">{l.name}</td>
-            <td>{l.provider}</td>
-            <td><span class="badge badge-indigo">{l.orbit}</span></td>
-            <td><span class:list={['badge', statusBadge(l.status)]}>{l.status}</span></td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
-
-  <script is:inline>
-    const inp = document.getElementById('launch-search');
-    const rows = Array.from(document.querySelectorAll('#launch-table tbody tr'));
-    inp.addEventListener('input', () => {
-      const q = (inp.value || '').trim().toLowerCase();
-      for (const r of rows) {
-        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
-      }
-    });
-  </script>
+  <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital attempts by provider, location and vehicle →</a>
+  <Follow view={{vintage:Object.values(history).map(m=>m.events.at(-1)!.checked).sort().at(-1),
+    records:Object.fromEntries(Object.entries(history).map(([id,m])=>[id,m.name+' · '+JSON.stringify(m.events.at(-1)?.report)]))}}/>
+  <Schedules />
+  <Manifest />
 </BaseLayout>

@@ -15,14 +15,15 @@ const datasetSchema = {
 
 <BaseLayout
   title="Aerospace, Defense & Space Primes SEC 10-K Scoreboard"
-  description="Audited SEC Form 10-K financials across Boeing, RTX, Lockheed Martin, General Dynamics, GE Aerospace, Northrop Grumman, L3Harris, Huntington Ingalls, TransDigm, Palantir, Kratos, and Rocket Lab."
+  description="Mixed fiscal periods financials across Boeing, RTX, Lockheed Martin, General Dynamics, GE Aerospace, Northrop Grumman, L3Harris, Huntington Ingalls, TransDigm, Palantir, Kratos, and Rocket Lab."
   jsonLd={datasetSchema}
 >
   <div class="page-header">
-    <p class="eyebrow">Live SEC EDGAR XBRL Form 10-K Filings</p>
+    <p class="eyebrow">Dated SEC EDGAR XBRL Form 10-K Filings</p>
+    <a href="/defense/contracts/">Compare federal purchase orders →</a>
     <h1>Aerospace, Defense &amp; Space Primes Scoreboard</h1>
     <p class="lead">
-      Audited annual financials across {primesData.companyCount} publicly traded defense contractors, propulsion leaders, defense AI platforms, and launch providers generating ${primesData.combinedRevenueB} billion in combined revenue.
+      Audited annual financials across {primesData.companyCount} publicly traded defense contractors, propulsion leaders, defense AI platforms, and launch providers with different fiscal periods. The L3Harris row here still uses FY2024. <a href="/defense/financials/">See corrected FY2025 and quarterly financials →</a>
     </p>
   </div>
 
@@ -30,12 +31,12 @@ const datasetSchema = {
     <div class="kpi-card">
       <div class="kpi-label">Combined 12-Prime Rev</div>
       <div class="kpi-value">${primesData.combinedRevenueB}B</div>
-      <div class="kpi-sub">Audited SEC Form 10-K</div>
+      <div class="kpi-sub">Mixed fiscal periods</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Combined Net Income</div>
       <div class="kpi-value" style="color:var(--teal);">${primesData.combinedNetIncomeB}B</div>
-      <div class="kpi-sub">Total sector bottom line</div>
+      <div class="kpi-sub">Mixed fiscal periods</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Top Profit Generator</div>

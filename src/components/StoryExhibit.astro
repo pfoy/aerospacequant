@@ -11,46 +11,9 @@
  * - table (compact <=5 column numeric comparison table)
  * - embed (an official X post or YouTube video that IS the story or its primary source)
  */
-import ChartFigure, { type ChartSpec } from './ChartFigure.astro';
+import ChartFigure from './ChartFigure.astro';
 
-export interface AgendaItem {
-  date?: string;
-  time?: string;
-  title: string;
-  detail?: string;
-}
-
-export interface FigureSpec {
-  src: string;
-  alt?: string;
-  caption?: string;
-  source?: string;
-  sourceUrl?: string;
-}
-
-export interface QuoteSpec {
-  text: string;
-  attribution?: string;
-  role?: string;
-}
-
-export interface TvChartSpec {
-  symbol: string;
-  range?: string;
-  caption?: string;
-}
-
-export interface EmbedSpec {
-  type: 'x' | 'youtube';
-  url: string;
-  caption?: string;
-}
-
-export interface TableSpec {
-  caption?: string;
-  headers: string[];
-  rows: string[][];
-}
+import type { ChartSpec, AgendaItem, FigureSpec, QuoteSpec, TvChartSpec, EmbedSpec, TableSpec } from '../lib/exhibitTypes';
 
 interface Props {
   chart?: ChartSpec;

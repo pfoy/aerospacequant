@@ -11,9 +11,9 @@ export interface NewsDesk {
 }
 
 export const NEWS_DESKS: NewsDesk[] = [
-  { title: 'Launch & Exploration', link: '/launches/', linkLabel: 'Global launch manifest', max: 6, prefer: 'feature' },
+  { title: 'Launch & Exploration', link: '/launches/', linkLabel: 'Launch manifest', max: 6, prefer: 'feature' },
   { title: 'Defense Programs & Contracts', link: '/news/', linkLabel: 'All stories', max: 6, prefer: 'split' },
-  { title: 'Satellites & Orbital Ops', link: '/satellites/', linkLabel: 'Live NORAD tracker', max: 3, prefer: 'band', note: 'CelesTrak NORAD telemetry' },
+  { title: 'Satellites & Orbital Ops', link: '/satellites/', linkLabel: 'Station history', max: 3, prefer: 'band', note: 'CelesTrak NORAD telemetry' },
   { title: 'Space Business & Policy', link: '/guides/', linkLabel: 'Space economy guides', max: 6, prefer: 'mirror' },
   { title: 'Defense Primes & Earnings', link: '/defense/', linkLabel: 'SEC 10-K scoreboard', max: 6, prefer: 'grid' },
 ];

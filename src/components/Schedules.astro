@@ -1,0 +1,15 @@
+---
+import history from '../data/schedules.json'
+import {dateLabel} from '../lib/manifest.mjs'
+import {shift} from '../lib/schedule.mjs'
+---
+<h2>Civilian schedule history</h2>
+<p>Selected weather and communications missions from dated LL2 captures. Times below are UTC file observations of the first 12 upcoming records. A gap means the mission left that sample. No cause or cancellation is inferred. Identical reports are collapsed.</p>
+{Object.entries(history).map(([id,m])=><details id={'mission-'+id}>
+  <summary>{m.name} · {m.events.at(-1)?.report?.status || 'Outside sample'} · {m.events.length===1 && m.events[0].checked!==m.events[0].first?'No observed change':'View history'}</summary>
+  <ol>{m.events.map((e,i)=><li>
+    {e.first.slice(0,19).replace('T',' ')} through {e.checked.slice(0,19).replace('T',' ')} · {e.report?dateLabel(e.report)+' · '+e.report.status:'Outside sample'}
+    {i>0 && <p>{shift(m.events[i-1].report,e.report)} · Observed between {m.events[i-1].checked} and {e.first}</p>}
+  </li>)}</ol><a href={m.url}>Current LL2 record</a>
+</details>)}
+<style>details{background:white;border-bottom:1px solid var(--border);padding:16px}summary{cursor:pointer;font-weight:600}li{overflow-wrap:anywhere}</style>

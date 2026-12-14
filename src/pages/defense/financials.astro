@@ -1,0 +1,65 @@
+---
+import Follow from '../../components/Follow.astro'
+import Outlook from '../../components/Outlook.astro'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import ledger from '../../data/quarters.json'
+import issuers from '../../data/issuers.json'
+const companies=Object.keys(issuers.companies).sort() as (keyof typeof issuers.companies)[]
+const money=(n:number|null)=>n==null?'Missing':(n/1e6).toLocaleString('en-US',{maximumFractionDigits:3})
+const margin=(r:any)=>r.income!=null&&r.revenue?100*r.income/r.revenue:null
+const growth=(r:any)=>{
+  const prior=ledger.find(p=>p.ticker===r.ticker&&p.year===r.year-1&&p.quarter===r.quarter)
+  return prior?.revenue&&r.revenue!=null?100*(r.revenue/prior.revenue-1):null
+}
+const pct=(n:number|null)=>n==null?'N/A':n.toFixed(1)+'%'
+const latest=companies.map(t=>ledger.filter(r=>r.ticker===t).at(-1)!)
+const cashGrowth=latest.filter(r=>r.operatingCash!=null&&r.operatingCash>0&&(growth(r)??0)>0)
+const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','growthPct','operatingIncomeUSD','marginPct','operatingCashUSD','cashUSD','checked','filings'],
+ ...ledger.map(r=>[r.ticker,r.cik,r.year,r.quarter,r.start,r.end,r.revenue,growth(r),r.income,margin(r),r.operatingCash,r.cash,r.checked,
+ [...new Set(Object.values(r.sources).flat().map(x=>x.url))].join(' ')])].map(r=>r.join(',')).join('\r\n')
+---
+<BaseLayout title="Quarterly space and defense financials" description="Trace quarterly sales, operating margins, cash flow and balances to SEC filings.">
+  <div class="page-header">
+    <a href="/defense/">Annual scoreboard</a>
+    <h1>Quarterly financials</h1>
+    <p class="lead">Compare revenue growth with cash from operations. Amounts in USD millions. Each company uses its own fiscal calendar.</p>
+    <p>{companies.map(t=><a href={'#'+t}>{t} · </a>)}<a download="financials.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download exact dollars</a></p>
+  </div>
+  <Follow view={{vintage:ledger.map(r=>r.checked).sort().at(-1),records:Object.fromEntries(ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,
+    'USD m · Revenue '+money(r.revenue)+' · Operating income '+money(r.income)+' · Cash flow '+money(r.operatingCash)+' · Cash '+money(r.cash)]))}}/>
+  <h2>Latest quarter by issuer</h2>
+  <p>{cashGrowth.length} of {companies.length} covered issuers reported both year-over-year revenue growth and positive quarterly operating cash flow. Each row links to the fiscal history and filing inputs.</p>
+  <div class="table-wrap" tabindex="0"><table>
+    <thead><tr><th>Issuer</th><th>Period end</th><th>Revenue</th><th>YoY</th><th>Operating margin</th><th>Cash flow from operations</th><th>Closing cash</th></tr></thead>
+    <tbody>{latest.map(r=><tr>
+      <th scope="row"><a href={'#'+r.ticker}>{r.ticker}</a></th><td>{r.end}</td><td>{money(r.revenue)}</td><td>{pct(growth(r))}</td>
+      <td>{pct(margin(r))}</td><td>{money(r.operatingCash)}</td><td>{money(r.cash)}</td>
+    </tr>)}</tbody>
+  </table></div>
+  <Outlook />
+  {companies.map(t=>{
+    const rows=ledger.filter(r=>r.ticker===t).reverse()
+    return <section id={t}>
+      <h2>{issuers.companies[t].name} · {t}</h2>
+      <p>SEC CIK {rows[0].cik} · Checked {rows[0].checked.slice(0,10)} · Fiscal dates may differ by days or weeks.</p>
+      <div class="table-wrap" tabindex="0"><table>
+        <thead><tr><th>Fiscal period</th><th>Revenue</th><th>YoY</th><th>Operating margin</th><th>Operating cash flow</th><th>Closing cash</th></tr></thead>
+        <tbody>{rows.map(r=><tr>
+          <th scope="row"><a href={'#'+t+r.end}>FY{r.year} Q{r.quarter}</a><br/>{r.start||'Unknown'} to {r.end}</th>
+          <td>{money(r.revenue)}</td><td>{pct(growth(r))}</td><td>{pct(margin(r))}</td><td>{money(r.operatingCash)}</td><td>{money(r.cash)}</td>
+        </tr>)}</tbody>
+      </table></div>
+      {rows.map(r=><details id={t+r.end}>
+        <summary>Source cells · FY{r.year} Q{r.quarter}</summary>
+        {Object.entries(r.sources).map(([k,cells])=><div><strong>{{revenue:'Revenue',income:'Operating income',operatingCash:'Operating cash flow',cash:'Cash and equivalents'}[k]}</strong>{!cells.length&&' · Missing'}
+          {cells.map((c:any,i:number)=><div>{c.subtract?'Subtract':i===cells.length-1?'Use':'Earlier version'} · {c.concept} · {c.start||'Balance at'} {c.end} · {money(c.amount)}m · <a href={c.url}>{c.form} filed {c.filed} · {c.accession}</a></div>)}</div>)}
+      </details>)}
+    </section>
+  })}
+  <h2>Reproducing the figures</h2>
+  <p>Q1 uses reported year-to-date flows. We prefer standalone quarterly facts when available. Otherwise later quarters subtract the preceding cumulative figure with the same fiscal start. Q4 uses the annual filing less nine months. Cash and equivalents are closing balances. Operating margin divides operating income by revenue. Growth compares the same fiscal quarter one year earlier. Reported quarters can differ from cumulative differences due to rounding. N/A means no usable comparison. Missing indicates no aligned fact under the selected concept. AST SpaceMobile includes assessed taxes in its revenue concept. Planet, Viasat, AeroVironment and TransDigm have offset fiscal years. Compare the dates before comparing companies.</p>
+  <p>L3Harris reported $21,865 million in the <a href="https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm">FY2025 consolidated statement</a>. The revenue tag carries a three-month duration. We used the statement’s annual period and subtracted $16,217 million for nine months to get $5,648 million for Q4.</p>
+</BaseLayout>
+<style>
+td,th{white-space:nowrap}h2{margin:22px 0 10px}section{margin:30px 0;scroll-margin-top:80px}details{background:white;padding:10px;border-bottom:1px solid var(--border);overflow-wrap:anywhere}summary{cursor:pointer}details:target{outline:2px solid var(--teal)}td{font-variant-numeric:tabular-nums;text-align:right}
+</style>

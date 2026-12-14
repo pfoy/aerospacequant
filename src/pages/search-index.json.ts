@@ -1,3 +1,4 @@
+import { releases } from '../lib/releases';
 import type { APIRoute } from 'astro';
 import { CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
@@ -6,10 +7,13 @@ import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
 
 export const GET: APIRoute = () => {
   const items = [
-    { type: 'Tracker', title: 'Global Orbital Launch Manifest (Launch Library 2)', url: '/launches/', excerpt: 'Upcoming and recently completed global orbital rocket launches across SpaceX, Rocket Lab, ULA, and CASC.' },
+    ...releases.map(d=>({type:'Tracker',title:d.year+' orbital launch comparison',url:'/launches/'+d.year+'/',excerpt:'Attempts and full success by provider, geography, site and vehicle.'})),
+    {type:'Tracker',title:'Quarterly financials',url:'/defense/financials/',excerpt:'Revenue, operating margin, cash flow and outlook.'},
+    {type:'Tracker',title:'Defense purchase orders',url:'/defense/contracts/',excerpt:'Signed prime obligations by recipient and service.'},
+    { type: 'Tracker', title: 'Launch manifest (Launch Library 2)', url: '/launches/', excerpt: 'A dated sample of schedules, uncertain reports and outcomes.' },
     { type: 'Database', title: 'Orbital Launch Vehicle Spec & Economics Database', url: '/vehicles/', excerpt: 'Compare payload to LEO/GTO, vacuum Isp, $/kg launch cost, thrust, and reusability across 14 global orbital rockets.' },
     { type: 'Tracker', title: 'Aerospace, Defense & Space Primes SEC 10-K Scoreboard', url: '/defense/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 defense and space primes.' },
-    { type: 'Tracker', title: 'Live NORAD Space Stations & Orbital Ephemeris', url: '/satellites/', excerpt: 'Real-time CelesTrak NORAD GP altitude, inclination, velocity, and period for ISS, Tiangong, and visiting modules.' },
+    { type: 'Tracker', title: 'NORAD Space Stations & Orbital Ephemeris', url: '/satellites/', excerpt: 'Dated CelesTrak NORAD GP altitude, inclination, velocity, and period for ISS, Tiangong, and visiting modules.' },
     ...LAUNCH_VEHICLES.map((v) => ({
       type: 'Launch Vehicle',
       title: `${v.name} (${v.operator}) Specs & $/kg Economics`,

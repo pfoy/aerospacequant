@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
+import {manifest} from '../lib/manifest.mjs';
 import launchesData from '../data/launches.json';
 import satData from '../data/satellites.json';
 import primesData from '../data/defense_primes.json';
@@ -41,7 +42,7 @@ const orgSchema = {
 };
 
 const schemas = [orgSchema, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
-const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objects[0];
+const iss = satData.objects.find((o) => o.noradId===25544);
 ---
 
 <!doctype html>
@@ -79,19 +80,19 @@ const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objec
     ))}
   </head>
   <body>
-    <div class="mission-bar" aria-label="Live orbital and defense prime telemetry">
+    <div class="mission-bar" aria-label="Sampled orbital and defense prime telemetry">
       <div class="container mission-inner">
         <a href="/launches/" class="mission-item">
           <span class="mission-tag">MANIFEST</span>
-          <span class="mission-val">{launchesData.totalScheduledGlobal} Scheduled Global Launches</span>
+          <span class="mission-val" data-scheduled>{manifest(launchesData,Date.now()).scheduled.length} scheduled · sample {launchesData.fetchedAt.slice(0,10)}</span>
         </a>
         <a href="/satellites/" class="mission-item">
           <span class="mission-tag">ISS NORAD</span>
-          <span class="mission-val">{iss?.perigeeKm}x{iss?.apogeeKm} km &middot; {iss?.velocityKms} km/s</span>
+          <span class="mission-val">{iss ? `${iss.perigeeKm}x${iss.apogeeKm} km · ${satData.fetchedAt.slice(0,10)}` : 'Unavailable'}</span>
         </a>
         <a href="/defense/" class="mission-item">
           <span class="mission-tag">PRIMES 10-K</span>
-          <span class="mission-val">${primesData.combinedRevenueB}B Combined Rev ({primesData.companyCount} Issuers)</span>
+          <span class="mission-val">${primesData.combinedRevenueB}B Mixed FY ({primesData.companyCount} Issuers)</span>
         </a>
       </div>
     </div>
@@ -132,9 +133,10 @@ const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objec
             </p>
           </div>
           <div class="footer-col">
-            <h4>Live Trackers</h4>
+            <h4>Data Trackers</h4>
             <ul>
-              <li><a href="/launches/">Global Launch Manifest</a></li>
+              <li><a href="/changes/">Saved views and changes</a></li>
+              <li><a href="/launches/">Launch Manifest</a></li>
               <li><a href="/vehicles/">Launch Vehicle Database</a></li>
               <li><a href="/defense/">SEC 10-K Defense Primes</a></li>
               <li><a href="/satellites/">NORAD Space Stations</a></li>
@@ -173,5 +175,8 @@ const iss = satData.objects.find((o) => o.name.includes('ISS')) ?? satData.objec
         </div>
       </div>
     </footer>
+  <script>
+      import '../lib/updateManifest'
+    </script>
   </body>
 </html>

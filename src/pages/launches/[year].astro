@@ -1,0 +1,83 @@
+---
+import Follow from '../../components/Follow.astro'
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import {releases} from '../../lib/releases'
+import {dimensions,options,draw,compare} from '../../lib/annual.mjs'
+export function getStaticPaths(){
+  return releases.map(data=>({params:{year:String(data.year)},props:{data}}))
+}
+const {data}=Astro.props
+const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
+---
+<BaseLayout title={data.year+' orbital launches by provider, vehicle and site'} description="Compare orbital attempts across matched UTC months and inspect the underlying launch reports.">
+  <article class="ledger">
+    <div class="page-header">
+      <a href="/launches/">Launch manifest</a>
+      <h1>Orbital launches in {data.year}</h1>
+      <p class="lead">January through {last} UTC · Same months of {data.year-1} and {data.year}. Only closed months are included.</p>
+      <p>Checked {data.observed.slice(0,10)} · <a href="https://thespacedevs.com/llapi">The Space Devs, Launch Library 2</a>
+      <strong id="lag">{data.failedAt?' · Refresh failed, showing last verified release':''}</strong></p>
+    </div>
+    <form id="filters" hidden>
+      {Object.entries(dimensions).map(([k,label])=><label>{label}<select name={k}><option value="">All</option>{options(data.rows,k).map(v=><option>{v}</option>)}</select></label>)}
+      <label>Group by<select name="by">{Object.entries(dimensions).map(([k,v])=><option value={k}>{v}</option>)}</select></label>
+      <label><input name="exclude" type="checkbox" value="1"/> Exclude SpaceX</label>
+      <button type="reset">Reset filters</button><a id="export" download={data.year+'-attempts.csv'}>Download CSV</a>
+    </form>
+    <Follow />
+    <div id="report" set:html={draw(data,new URLSearchParams())}/>
+    <h2>How to read this comparison</h2>
+    <p>Each distinct orbital attempt in the LL2 previous feed counts once by UTC NET date. Geography and site refer to the launch location. Both years use identical filters. Change is the later count minus the earlier count. A provider absent in one window contributes zero there.</p>
+    <p>Contributions describe volume. They cannot establish causes, payload mass or future performance. The source may revise older records. <a href={data.batches[0].pages[0]}>Prior refresh query</a> · <a href={data.batches[1].pages[0]}>Current refresh query</a></p>
+    <script type="application/json" id="ledger" set:html={JSON.stringify({...data,rows:data.rows.map(({id,net,provider,country,vehicle,vehicleId,site,status,url,ordinal}:any)=>({id,net,provider,country,vehicle,vehicleId,site,status,url,ordinal}))}).replaceAll('<','\\u003c')}/>
+  </article>
+</BaseLayout>
+<script>
+  import {draw,csv} from '../../lib/annual.mjs'
+  const data=JSON.parse(document.getElementById('ledger')!.textContent!)
+  const form=document.querySelector<HTMLFormElement>('#filters')!
+  const output=document.getElementById('report')!
+  const link=document.querySelector<HTMLAnchorElement>('#export')!
+  const now=new Date()
+  if(!data.failedAt && new Date(data.stop)<new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1)) && data.stop.slice(5,7)!=='01')
+    document.getElementById('lag')!.textContent=' · Newer closed months unavailable'
+  function render(){
+    const params=new URLSearchParams(location.search)
+    for(const input of form.querySelectorAll('select,input')){
+      const v=params.get(input.name)
+      if(input instanceof HTMLInputElement)input.checked=v==='1'
+      else input.value=v||input.options[0].value
+    }
+    window.dispatchEvent(new Event('viewchange'))
+    output.innerHTML=draw(data,params)
+    output.querySelector('.score')?.setAttribute('role','status')
+    link.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv(data,params))
+  }
+  form.onsubmit=e=>e.preventDefault()
+  form.onchange=()=>{
+    const url=new URL(location.href)
+    url.search=''
+    for(const [key,v] of new FormData(form))if(v)url.searchParams.set(key,String(v))
+    history.pushState(null,'',url)
+    render()
+  }
+  form.onreset=e=>{e.preventDefault();history.pushState(null,'',location.pathname);render()}
+  addEventListener('popstate',render)
+  form.hidden=false
+  render()
+</script>
+<style is:global>
+.ledger form:not([hidden]),.ledger .compare {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.ledger form {background:white;padding:18px;border:1px solid var(--border);border-radius:8px;align-items:center}
+.ledger select,.ledger button {display:block;width:100%;padding:11px;background:white;border:1px solid var(--border-strong);font:inherit;border-radius:5px}
+.ledger button {background:var(--ink);color:white;cursor:pointer}
+.ledger .score {background:#0d3042;color:white;padding:20px;margin:20px 0 12px;font-variant-numeric:tabular-nums}
+.ledger .score strong {font-size:clamp(24px,4vw,36px);display:block}
+.ledger h2 {margin:24px 0 12px}
+.ledger th,.ledger td {white-space:normal;overflow-wrap:anywhere;padding:10px 7px;text-transform:none;letter-spacing:normal}
+.ledger td {text-align:right;font-variant-numeric:tabular-nums}
+.ledger .meter {display:block;padding:4px;background:linear-gradient(to right,var(--paint) var(--width),transparent var(--width))}
+.ledger .table-wrap {max-height:590px;overflow:auto}
+.ledger thead {position:sticky;top:0;background:var(--surface-alt)}
+@media(max-width:760px){.ledger form:not([hidden]),.ledger .compare {grid-template-columns:minmax(0,1fr)}.ledger table{min-width:0}}
+</style>

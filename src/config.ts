@@ -2,7 +2,7 @@ export const SITE_NAME = 'AerospaceQuant';
 export const SITE_URL = 'https://aerospacequant.com';
 export const SITE_TAGLINE = 'Quantitative Space Launches, Orbital Telemetry & Defense Prime Intelligence';
 export const SITE_DESCRIPTION =
-  'Live global orbital launch manifests, CelesTrak NORAD space station telemetry, SEC EDGAR 10-K defense prime financials, and aerospace physics calculators.';
+  'Dated launch schedules and outcomes, CelesTrak NORAD space station telemetry, SEC EDGAR 10-K defense prime financials, and aerospace physics calculators.';
 export const INDEXNOW_KEY = 'aq82c64d1f9b7e3a504c28f1d6e9a7b3';
 export const EDITORIAL_EMAIL = 'editorial@aerospacequant.com';
 

@@ -1,7 +1,6 @@
 import newsItems from '../data/news.json';
 import guideItems from '../data/guides.json';
-import type { ChartSpec } from '../components/ChartFigure.astro';
-import type { FigureSpec, EmbedSpec, QuoteSpec, TableSpec, AgendaItem } from '../components/StoryExhibit.astro';
+import type { ChartSpec, FigureSpec, EmbedSpec, QuoteSpec, TableSpec, AgendaItem } from './exhibitTypes';
 
 /** An in-story visual, rendered after body paragraph `after` (0-based; -1 = before the first paragraph). */
 export interface StoryExhibitSpec {

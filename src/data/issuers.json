@@ -1,0 +1,111 @@
+{
+  "checked": "2026-12-14",
+  "source": "https://www.sec.gov/files/company_tickers.json",
+  "companies": {
+    "BA": {
+      "cik": "0000012927",
+      "name": "BOEING CO",
+      "existing": true
+    },
+    "RTX": {
+      "cik": "0000101829",
+      "name": "RTX Corp",
+      "existing": true
+    },
+    "LMT": {
+      "cik": "0000936468",
+      "name": "LOCKHEED MARTIN CORP",
+      "existing": true
+    },
+    "GD": {
+      "cik": "0000040533",
+      "name": "GENERAL DYNAMICS CORP",
+      "existing": true
+    },
+    "GE": {
+      "cik": "0000040545",
+      "name": "GENERAL ELECTRIC CO",
+      "existing": true
+    },
+    "NOC": {
+      "cik": "0001133421",
+      "name": "NORTHROP GRUMMAN CORP /DE/",
+      "existing": true
+    },
+    "LHX": {
+      "cik": "0000202058",
+      "name": "L3HARRIS TECHNOLOGIES, INC. /DE/",
+      "existing": true
+    },
+    "HII": {
+      "cik": "0001501585",
+      "name": "HUNTINGTON INGALLS INDUSTRIES, INC.",
+      "existing": true
+    },
+    "TDG": {
+      "cik": "0001260221",
+      "name": "TransDigm Group INC",
+      "existing": true
+    },
+    "PLTR": {
+      "cik": "0001321655",
+      "name": "Palantir Technologies Inc.",
+      "existing": true
+    },
+    "KTOS": {
+      "cik": "0001069258",
+      "name": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
+      "existing": true
+    },
+    "RKLB": {
+      "cik": "0001819994",
+      "name": "Rocket Lab Corp",
+      "existing": true
+    },
+    "ASTS": {
+      "cik": "0001780312",
+      "name": "AST SpaceMobile, Inc.",
+      "existing": false
+    },
+    "PL": {
+      "cik": "0001836833",
+      "name": "Planet Labs PBC",
+      "existing": false
+    },
+    "LUNR": {
+      "cik": "0001844452",
+      "name": "Intuitive Machines, Inc.",
+      "existing": false
+    },
+    "RDW": {
+      "cik": "0001819810",
+      "name": "Redwire Corp",
+      "existing": false
+    },
+    "BKSY": {
+      "cik": "0001753539",
+      "name": "BlackSky Technology Inc.",
+      "existing": false
+    },
+    "IRDM": {
+      "cik": "0001418819",
+      "name": "Iridium Communications Inc.",
+      "existing": false
+    },
+    "VSAT": {
+      "cik": "0000797721",
+      "name": "VIASAT INC",
+      "existing": false
+    },
+    "ECHO": {
+      "cik": "0001415404",
+      "name": "EchoStar CORP",
+      "existing": false
+    },
+    "AVAV": {
+      "cik": "0001368622",
+      "name": "AeroVironment Inc",
+      "existing": false
+    }
+  }
+}

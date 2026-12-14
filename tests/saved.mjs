@@ -1,0 +1,27 @@
+import assert from 'node:assert/strict'
+import {read,save,difference} from '../src/lib/saved.mjs'
+let data
+const storage={getItem:()=>data,setItem:(k,v)=>{data=v}}
+const old={path:'/launches/2026/?exclude=1',vintage:'a',records:{x:'Failure',y:'Success'}}
+assert.deepEqual(read(storage),[])
+save(storage,old)
+assert.deepEqual(read(storage),[old])
+assert.deepEqual(difference(old,{...old,vintage:'b'}),[])
+assert.deepEqual(difference(old,{records:{x:'Success',z:'Success'}}).map(c=>c.kind),['Revised','Left view','New to view'])
+save(storage,old,true)
+assert.deepEqual(read(storage),[])
+assert.throws(()=>save({getItem(){throw Error()}},old))
+data='[{"path":"//example.org","records":{},"vintage":"a"}]'
+assert.deepEqual(read(storage),[])
+import orbit from '../src/data/orbit-history.json' with {type:'json'}
+const snapshots=Object.entries(orbit.stations)
+function snapshot(index){
+ const [vintage,s]=snapshots[index]
+ return {path:'/satellites/',vintage,records:Object.fromEntries(Object.entries(s).map(([k,v])=>[k,v.apogeeKm]))}
+}
+save(storage,snapshot(1))
+assert.deepEqual(difference(read(storage)[0],snapshot(2)),[])
+assert.equal(difference(read(storage)[0],snapshot(-1+snapshots.length)).length,2)
+const prior={stop:'2026-11-01',records:{a:'2025-02-10 · old'}}
+const next={stop:'2026-12-01',records:{a:'2025-02-10 · new',b:'2025-11-03',c:'2026-02-01'}}
+assert.deepEqual(difference(prior,next).map(c=>c.kind),['Source revision','Newly covered month','Added to a previously covered period'])

@@ -1,0 +1,30 @@
+---
+import data from '../data/launches.json'
+import {manifest} from '../lib/manifest.mjs'
+const {compact=false}=Astro.props
+const sample=manifest(data,Date.now())
+---
+<section data-manifest>
+  <p>Launch Library 2 sample · Checked {data.fetchedAt} · <strong data-age>{sample.stale?'Stale (over 24 hours)':'Within 24 hours'}</strong></p>
+  <p>NET means no earlier than. An elapsed date leaves the schedule until the source confirms a result.</p>
+  {!compact && <label>Filter missions, providers or orbits <input type="search" data-search /></label>}
+  {(['scheduled','other','recent'] as const).map(key=> (!compact || key==='scheduled') &&
+    <section>
+      <h3>{{scheduled:'Scheduled',other:'Pending and other reports',recent:'Reported outcomes'}[key]} · <span data-count={key}>{sample[key].length}</span></h3>
+      <div class="table-wrap" tabindex="0"><table>
+        <thead><tr><th>NET (UTC)</th><th>Mission and provider</th><th>Orbit</th><th>Report</th></tr></thead>
+        <tbody data-group={key}>
+          {sample[key].map((r,i)=><tr data-id={r.id} hidden={compact && i>=6}>
+            <td>{r.label}</td><td><a href={`https://ll.thespacedevs.com/2.2.0/launch/${r.id}/`}>{r.name}</a><br/>{r.provider}{!compact && ' · '+r.location}</td>
+            <td>{r.orbit}</td><td>{r.status}<br/><span data-state>{key==='other'?r.state:''}</span></td>
+          </tr>)}
+        </tbody>
+      </table></div>
+    </section>)}
+  {compact && <a href="/launches/">View all reports and outcomes</a>}
+</section>
+
+<style>
+section{min-width:0}h3{margin:24px 0 10px}input{display:block;width:100%;padding:12px;border:1px solid var(--border-strong);font:inherit}
+@media(max-width:600px){td,th{padding:9px 5px;white-space:normal;overflow-wrap:anywhere;font-size:12px}td:nth-child(2){width:38%}}
+</style>

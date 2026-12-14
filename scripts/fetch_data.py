@@ -10,7 +10,7 @@ import math
 import os
 import time
 import urllib.request
-from collections import Counter
+
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,12 +43,14 @@ def parse_launch(item):
     return {
         "id": item.get("id") or "",
         "name": clean(item.get("name") or "Orbital Launch"),
+        "precision": (item.get("net_precision") or {}).get("name"),
+        "updatedAt": item.get("last_updated"),
         "net": item.get("net") or "",
-        "status": clean(status.get("abbrev") or status.get("name") or "TBD"),
+        "status": clean(status.get("abbrev") or status.get("name") or "Unknown"),
         "provider": clean(lsp.get("name") or "Launch Provider"),
         "vehicle": clean(rocket.get("name") or rocket.get("full_name") or "Orbital Vehicle"),
         "missionType": clean(mission.get("type") or "Payload") if isinstance(mission, dict) else "Payload",
-        "orbit": clean(orbit.get("abbrev") or orbit.get("name") or "LEO"),
+        "orbit": clean(orbit.get("abbrev") or orbit.get("name") or "Unknown"),
         "pad": clean(pad.get("name") or "Launch Complex"),
         "location": clean(loc.get("name") or "Global Spaceport"),
         "country": clean(loc.get("country_code") or "INTL"),
@@ -56,61 +58,42 @@ def parse_launch(item):
     }
 
 
-FLOWN_STATUSES = {"Success", "Failure", "Partial Failure", "Launch Successful", "Launch Failure",
-                  "Launch was a Partial Failure"}
-
-
-def has_flown(launch):
-    """True once LL2 reports an outcome. In-flight launches also count as flown."""
-    return launch["status"] in FLOWN_STATUSES or launch["status"] in {"In Flight", "Launch in Flight"}
-
-
 def pull_launches():
-    print("Fetching Launch Library 2 upcoming & recent orbital launches...")
-    # LL2's /upcoming/ endpoint keeps a launch for a while after liftoff (status Success/Failure), so we ask
-    # for extra rows and move anything that has already flown into "recent". /launches/ and the homepage
-    # must never list a flown launch as upcoming.
     up_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30", timeout=20)
     prev_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=15", timeout=20)
 
-    upcoming_all = [parse_launch(x) for x in (up_raw.get("results") or [])]
-    previous = [parse_launch(x) for x in (prev_raw.get("results") or [])]
-    flown = [x for x in upcoming_all if has_flown(x)]
-    upcoming = [x for x in upcoming_all if not has_flown(x)][:20]
-    seen = {x["id"] for x in previous}
-    previous = sorted(previous + [x for x in flown if x["id"] not in seen], key=lambda x: x["net"], reverse=True)[:15]
-    if flown:
-        print(f"  moved {len(flown)} already-flown launch(es) from upcoming to recent")
-
-    prov_counts = Counter(x["provider"] for x in upcoming + previous)
-    orbit_counts = Counter(x["orbit"] for x in upcoming + previous)
-
-    out = {
-        "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "source": "The Space Devs Launch Library 2 (ll.thespacedevs.com)",
-        "totalScheduledGlobal": max(int(up_raw.get("count") or len(upcoming)) - len(flown), len(upcoming)),
-        "totalHistoricalGlobal": int(prev_raw.get("count") or len(previous)),
-        "topProviders": [{"provider": k, "count": v} for k, v in prov_counts.most_common(8)],
-        "topOrbits": [{"orbit": k, "count": v} for k, v in orbit_counts.most_common(6)],
-        "upcoming": upcoming,
-        "recent": previous,
-    }
-    with open(os.path.join(DATA_DIR, "launches.json"), "w") as fp:
+    out = {"fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "source": "Launch Library 2", "upcoming": list(map(parse_launch, up_raw["results"])),
+           "recent": list(map(parse_launch, prev_raw["results"]))}
+    for key in ("upcoming", "recent"):
+        if not out[key] or any(not row["id"] for row in out[key]):
+            raise ValueError("Incomplete manifest")
+    path = os.path.join(DATA_DIR, "launches.json")
+    with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)
-    print(f"Saved {len(upcoming)} upcoming + {len(previous)} recent launches (total scheduled: {out['totalScheduledGlobal']})")
+    os.replace(path + ".tmp", path)
     return out
 
 
 def pull_celestrak_stations():
     print("Fetching CelesTrak NORAD active space stations GP telemetry...")
     raw = fetch_json("https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json", timeout=15)
+    return save_stations(raw, datetime.now(timezone.utc).isoformat())
+
+
+def save_stations(raw, checked):
+    if not raw or len({r["NORAD_CAT_ID"] for r in raw})!=len(raw):
+        raise ValueError("Missing or duplicate station feed")
     MU = 398600.4418  # Earth gravitational parameter km^3/s^2
     RE = 6378.137     # Earth equatorial radius km
     rows = []
     for item in raw:
-        mm = float(item.get("MEAN_MOTION") or 15.5)  # rev/day
-        ecc = float(item.get("ECCENTRICITY") or 0.0)
-        inc = float(item.get("INCLINATION") or 0.0)
+        mm = float(item["MEAN_MOTION"])  # rev/day
+        ecc = float(item["ECCENTRICITY"])
+        inc = float(item["INCLINATION"])
+        if not (0 < mm < 20 and 0 <= ecc < 1 and 0 <= inc <= 180):
+            raise ValueError("Invalid elements")
+        datetime.fromisoformat(item["EPOCH"].rstrip("Z"))
         n_rad_s = (mm * 2 * math.pi) / 86400.0
         sma = (MU / (n_rad_s ** 2)) ** (1 / 3)
         perigee = round(sma * (1 - ecc) - RE, 1)
@@ -132,13 +115,17 @@ def pull_celestrak_stations():
         })
 
     out = {
-        "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "fetchedAt": checked,
         "source": "CelesTrak NORAD General Perturbations Telemetry (celestrak.org)",
         "objectCount": len(rows),
         "objects": rows,
     }
-    with open(os.path.join(DATA_DIR, "satellites.json"), "w") as fp:
+    from orbit_history import record
+    record(out)
+    path = os.path.join(DATA_DIR, "satellites.json")
+    with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)
+    os.replace(path + ".tmp", path)
     print(f"Saved {len(rows)} NORAD orbital station objects!")
     return out
 
@@ -230,6 +217,8 @@ def pull_sec_defense():
         except Exception as e:
             print(f"  SEC error {ticker}: {e}")
 
+    if len(results)!=len(companies) or any(r["revenueB"]<=0 for r in results):
+        raise ValueError("Incomplete annual SEC sample, keeping prior release")
     results.sort(key=lambda r: r["revenueB"], reverse=True)
     total_rev = round(sum(r["revenueB"] for r in results), 1)
     total_ni = round(sum(r["netIncomeB"] for r in results), 1)
@@ -241,8 +230,10 @@ def pull_sec_defense():
         "combinedNetIncomeB": total_ni,
         "companies": results,
     }
-    with open(os.path.join(DATA_DIR, "defense_primes.json"), "w") as fp:
+    path = os.path.join(DATA_DIR, "defense_primes.json")
+    with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)
+    os.replace(path + ".tmp", path)
     print(f"Saved {len(results)} defense/space primes! Combined Rev: ${total_rev}B")
     return out
 
