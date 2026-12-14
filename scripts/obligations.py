@@ -9,11 +9,11 @@ root=Path(__file__).resolve().parents[1]
 months=['2026-06','2026-07']
 
 
-def latest(rows):
+def latest(rows,allowed=('B',)):
     by_id={}
     for row in rows:
         key=row['contract_transaction_unique_key']
-        if not key or row['award_type_code']!='B':
+        if not key or row['award_type_code'] not in allowed:
             raise ValueError('Unexpected type or missing key')
         prev=by_id.get(key)
         modified=datetime.fromisoformat(row['last_modified_date'].replace('+00','+00:00') if row['last_modified_date'].endswith('+00') else row['last_modified_date'])
@@ -24,7 +24,7 @@ def latest(rows):
     return {k:v for k,(_,v) in by_id.items()}
 
 
-def load(file,expected):
+def load(file,expected,allowed=('B',)):
     with zipfile.ZipFile(file) as z:
         records=[]
         for n in z.namelist():
@@ -33,7 +33,7 @@ def load(file,expected):
                     records.extend(csv.DictReader(io.TextIOWrapper(stream,encoding='utf-8-sig')))
     if len(records)!=expected or expected>=500000:
         raise ValueError('Download count mismatch or capped')
-    return latest(records)
+    return latest(records,allowed)
 
 
 def cents(r):
@@ -77,7 +77,9 @@ def main():
     rows=load(file,92735)
     report=summarize(rows)
     report.update(file=file.name,sha256=hashlib.sha256(file.read_bytes()).hexdigest())
-    if len(sys.argv)>1:
+    if len(sys.argv)!=3:
+        raise ValueError('Provide the independent July comparison and expected count')
+    if len(sys.argv)==3:
         check=Path(sys.argv[1])
         new=load(check,int(sys.argv[2]))
         if not new or any(not r['action_date'].startswith(months[1]) for r in new.values()):

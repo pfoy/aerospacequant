@@ -6,7 +6,7 @@ import schedules from '../data/schedules.json'
 import {latestYear} from '../lib/releases'
 const series=Object.entries(orbit.stations).sort()
 const end=series.at(-1)![0]
-const week=series.filter(([stamp])=>Date.parse(end)-Date.parse(stamp)<7*86400000)
+const week=series.filter(([stamp])=>Date.parse(stamp)>=Date.parse(end.slice(0,10))-6*86400000)
 const first=week[0]
 const inWeek=(s:{checked:string})=>s.checked.slice(0,10)<=end.slice(0,10) && Date.parse(s.checked)>=Date.parse(end.slice(0,10))-6*86400000
 const last=week.at(-1)!
@@ -19,7 +19,7 @@ const stable=Object.values(schedules).filter(m=>m.events.length===1 && m.events[
     <p class="lead">Reopen a view to check it against the current release. Comparisons are stored in this browser.</p>
     <p id="empty">Open a comparison and choose Save this view. JavaScript and local storage are required for saving.</p>
     <ul id="saved"></ul>
-    <nav aria-label="Comparisons"><a href={'/launches/'+latestYear+'/'}>Launch pace</a> · <a href="/launches/">Civilian schedules</a> · <a href="/defense/financials/">Quarterly results</a> · <a href="/defense/contracts/">Purchase orders</a> · <a href="/satellites/">Orbit history</a></nav>
+    <nav aria-label="Comparisons"><a href={'/launches/'+latestYear+'/'}>Launch pace</a> · <a href="/launches/">Civilian schedules</a> · <a href="/defense/financials/">Quarterly results</a> · <a href="/defense/contracts/">Contract obligations</a> · <a href="/satellites/">Orbit history</a></nav>
   </div>
   <h2>Week ending {end.slice(0,10)}</h2>
   <p>Station checks cover {new Set(week.map(([stamp])=>stamp.slice(0,10))).size} of seven UTC days. Comparing the first and last available observations, {first[0].slice(0,10)} and {end.slice(0,10)}.</p>

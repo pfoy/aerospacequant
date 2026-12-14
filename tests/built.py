@@ -21,7 +21,12 @@ rows=list(csv.DictReader(io.StringIO(content)))
 assert len(rows)==len(json.loads(Path('src/data/quarters.json').read_text()))
 assert sum(int(r['revenueUSD']) for r in rows if r['ticker']=='LHX' and r['fiscalYear']=='2025')==21865000000
 assert '983,015,140.94' in read('defense/contracts')
-obligations=list(csv.DictReader((dist/'obligations.csv').open()))
-for basis in ['recipient','subagency']:
-    assert sum(Decimal(r['July2026USD']) for r in obligations if r['basis']==basis)==Decimal('983015140.94')
+for filename,totals in [('obligations.csv',['44455781955.52','46075995357.22']),('purchase-orders.csv',['1077162381.49','983015140.94'])]:
+    records=list(csv.DictReader((dist/filename).open()))
+    for basis in ['recipient','subagency']+(['award type'] if filename=='obligations.csv' else []):
+        for i,k in enumerate(['June2026USD','July2026USD']):
+            assert sum(Decimal(r[k]) for r in records if r['basis']==basis)==Decimal(totals[i])
+assert '46,075,995,357.22' in read('defense/contracts')
+assert 'Same catalog IDs' in read('satellites')
+assert '2.07 million above' in finance
 print('Static HTML, canonical routes, manifest parity and both financial exports passed')

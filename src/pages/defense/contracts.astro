@@ -1,37 +1,57 @@
 ---
 import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
-import report from '../../data/obligations.json'
-const money=(c:number)=>(c/100).toLocaleString('en-US',{style:'currency',currency:'USD'})
-const share=(v:number[])=>100*(v[1]/report.total[1]-v[0]/report.total[0])
-const totals=report.total
-const top=report.primes.slice(0,30)
-const rest=totals.map((v,i)=>v-top.reduce((n,r)=>n+Number(r[2][i]),0))
-const primes=[...top.sort((a,b)=>share(b[2] as number[])-share(a[2] as number[])),['','Other recipients',rest]]
+import report from '../../data/prime-months.json'
+import orders from '../../data/obligations.json'
+import {money,change,pp,share,codes,summary} from '../../lib/contracts'
+const {table,services,totals}=summary(false)
 const source='https://files.usaspending.gov/generated_downloads/'
+const vintage=report.sources.map(s=>s.checked).sort().at(-1)
+const metrics=[
+  ...services.map(([name,v])=>({name,v,anchor:'#services'})),
+  ...table.map(([id,n,v])=>({name:id||n,v,anchor:'#recipients'})),
+  ...Object.entries(codes).map(([k,name])=>({name,v:report.types[k as keyof typeof codes],anchor:'#types'}))
+]
+const view={vintage,scope:'DoD-ABCD-2026-06-07',
+  evidence:Object.fromEntries(metrics.map(m=>[m.name,m.anchor])),
+  records:Object.fromEntries(metrics.map(({name,v})=>[name,money(v[0])+' / '+money(v[1])]))}
 ---
-<BaseLayout title="Defense purchase order obligations" description="Compare two months of signed federal purchase order obligations by awarding office and prime recipient.">
+<BaseLayout title="Defense contract obligations by recipient and service" description="Reconcile federal prime obligations across four contract types by recipient, service and action month.">
   <div class="page-header">
     <a href="/defense/">Defense desk</a>
-    <h1>Defense purchase orders</h1>
-    <p class="lead">Net obligations moved from {money(totals[0])} in June to {money(totals[1])} in July 2026. The comparison covers {report.count.toLocaleString('en-US')} prime transactions in the Department of Defense awarding agency filter.</p>
-    <p>Downloaded December 14, 2026 · <a href={source+report.file}>Federal extract</a> · <a href="/obligations.csv" download>All recipients and services (CSV)</a></p>
+    <h1>Defense contract obligations</h1>
+    <p class="lead">Net obligations rose from {money(totals[0])} in June to {money(totals[1])} in July 2026. The comparison covers {report.count.toLocaleString('en-US')} prime transactions under the Department of Defense awarding agency filter.</p>
+    <p>Downloaded {vintage?.slice(0,10)} · <a href="#sources">Federal extracts</a> · <a href="/obligations.csv" download>All recipients, services and award types (CSV)</a></p>
   </div>
-  <Follow view={{vintage:report.file,records:Object.fromEntries([...report.services,...primes.map(([id,n,v])=>[id||n,v])].map(([key,v])=>[key,money(Number(v[0]))+' / '+money(Number(v[1]))]))}}/>
-  <h2>Which recipients gained share?</h2>
-  <p>Largest 30 recipients by combined net amount, sorted by change in share. Percentage points compare each recipient’s fraction of that month’s net obligations. Unique Entity Identifiers keep subsidiaries separate. The latest reported name labels each ID.</p>
+  <Follow view={view}/>
+  <h2 id="recipients">Which recipients gained share?</h2>
+  <p>The largest 30 recipients by combined net amount are sorted by change in share. Each share uses that month’s net total. We keep Unique Entity Identifiers (UEIs) separate even when names match. One parent may have several entities. Each ID uses the latest reported name in these files.</p>
   <div class="table-wrap" tabindex="0"><table>
     <thead><tr><th>Prime recipient</th><th>June</th><th>July</th><th>Change (pp)</th></tr></thead>
-    <tbody>{primes.map(([id,name,v])=><tr><th scope="row">{name}<br/>{id}</th><td>{money(Number(v[0]))}</td><td>{money(Number(v[1]))}</td><td>{share(v as number[]).toFixed(3)}</td></tr>)}</tbody>
+    <tbody>{table.map(([id,name,v])=><tr>
+      <th scope="row">{name}<br/>{id}</th>
+      {v.map((amount,i)=><td>{money(amount)}<br/><small>{share(amount,totals[i])?.toFixed(3)}%</small></td>)}
+      <td>{pp(change(v,totals))}</td>
+    </tr>)}</tbody>
   </table></div>
-  <h2>Services and other awarding agencies</h2>
+  <h2 id="services">Services and other awarding agencies</h2>
   <div class="table-wrap" tabindex="0"><table>
     <thead><tr><th>Awarding subagency</th><th>June</th><th>July</th></tr></thead>
-    <tbody>{[...report.services,['Total',totals]].map(([name,v])=><tr><th scope="row">{name}</th><td>{money(Number(v[0]))}</td><td>{money(Number(v[1]))}</td></tr>)}</tbody>
+    <tbody>{services.map(([name,v])=><tr><th scope="row">{name}</th><td>{money(v[0])}</td><td>{money(v[1])}</td></tr>)}</tbody>
+    <tfoot><tr><th>Total</th>{totals.map(v=><td>{money(v)}</td>)}</tr></tfoot>
   </table></div>
-  <h2>Coverage and corrections</h2>
-  <p>Only purchase orders (code B) with action dates from June 1 through July 31 are included. Other contract types and subawards are outside this sample. Negative adjustments of {money(report.negative[0])} and {money(report.negative[1])} are included respectively. Obligations are commitments. Ceilings, cash outlays, announcements and supplier sales are separate measures.</p>
-  <p>We keep the most recently modified record per transaction key. The <a href={source+report.check}>second July download</a> on December 14 moved the total from {money(totals[1])} to {money(report.revised)}. Additions {money(report.diff.added)}, removals {money(report.diff.removed)}, revisions {money(report.diff.revisions)}. {report.diff.reassigned} recipient IDs changed.</p>
-  <p>Both downloads were generated on the same day. Later corrections remain possible. <a href="https://www.usaspending.gov/data/about-the-data-download.pdf#page=9">USAspending documents a 90-day publication delay</a>. Recent months may be incomplete and are omitted.</p>
+  <h2 id="types">What the totals include</h2>
+  <p>Action dates run from June 1 through July 31. Signed amounts include adjustments of {money(report.negative[0])} in June and {money(report.negative[1])} in July that reduced obligations. We exclude subawards. Do not add the recipient, service and award type tables together. Each one describes the same commitments.</p>
+  <div class="table-wrap" tabindex="0"><table>
+    <thead><tr><th>Award type</th><th>June</th><th>July</th></tr></thead>
+    <tbody>{Object.entries(codes).map(([k,name])=><tr><th scope="row">{k} · {name}</th>
+      {report.types[k as keyof typeof codes].map(v=><td>{money(v)}</td>)}</tr>)}</tbody>
+  </table></div>
+  <h2 id="sources">Federal downloads and revisions</h2>
+  <p>We use the most recently modified record per transaction key and sum federal action obligations in cents. These figures measure commitments. Ceilings, cash outlays, announcements and supplier sales are separate measures.</p>
+  <ul>{report.sources.map(s=><li><a href={source+s.file}>{s.start_date} through {s.end_date}</a> · {s.count.toLocaleString('en-US')} rows · checked {s.checked.slice(0,19)} UTC</li>)}</ul>
+  <h3>Purchase order cross-check</h3>
+  <p>Code B totals tie to a <a href={source+orders.file}>separate two-month download</a>. A <a href={source+orders.check}>July-only check</a> reconciled {money(orders.total[1])} to {money(orders.revised)}. Additions {money(orders.diff.added)}, removals {money(orders.diff.removed)}, revisions {money(orders.diff.revisions)}. {orders.diff.reassigned} recipient IDs changed. <a href="/purchase-orders.csv" download>Download the purchase order comparison</a>.</p>
+  <p>The extracts were generated on the same day. Later corrections remain possible. <a href="https://www.usaspending.gov/data/about-the-data-download.pdf#page=9">USAspending documents a 90-day publication delay</a>. Recent months may be incomplete and are omitted.</p>
 </BaseLayout>
-<style>h2{margin:26px 0 12px}td{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th{white-space:normal}</style>
+<style>h2,h3{margin:26px 0 12px;scroll-margin-top:80px}td{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}th{white-space:normal}small{color:var(--ink-secondary)}tfoot{font-weight:bold}@media(max-width:650px){td,th{padding:10px 6px;font-size:12px}th:first-child{min-width:130px}}</style>

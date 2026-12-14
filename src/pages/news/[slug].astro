@@ -91,6 +91,7 @@ const articleSchema = {
         </ul>
       </div>
     )}
+  {article.category==='Defense Programs & Contracts' && <p><a href="/defense/contracts/">Compare historical federal contract obligations →</a></p>}
   {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
   {issuer ? <a href={'/defense/financials/#'+issuer}>Explore this company’s quarterly filings →</a> :
     article.category==='Defense Primes & Earnings' && <a href="/defense/financials/">Compare quarterly results for the covered issuers →</a>}
@@ -113,7 +114,8 @@ const articleSchema = {
           </div>
           <h3><a href={`/news/${r.slug}/`}>{r.title}</a></h3>
         </div>
-      {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
+      {article.category==='Defense Programs & Contracts' && <p><a href="/defense/contracts/">Compare historical federal contract obligations →</a></p>}
+  {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
   </article>
     ))}
   </div>

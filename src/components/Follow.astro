@@ -46,14 +46,16 @@ const {view=null}=Astro.props
           target.querySelector('summary')?.after(panel)
         }else target.prepend(panel)
       }
-      if(!target)document.getElementById('follow-origin')!.after(panel)
+      const start=document.getElementById('follow-origin')!
+      if(!target && start.nextElementSibling!==panel)start.after(panel)
       forget.hidden=!previous
       keep.textContent=previous?'Update saved baseline':focus?'Save selected comparison':'Save this view'
       list.replaceChildren()
-      const changes=previous?difference(previous,view):[]
+      const scopeChanged=previous && previous.scope!==view.scope
+      const changes=previous && !scopeChanged?difference(previous,view):[]
       details.hidden=!changes.length
       const expired=previous && !Object.keys(previous.records).some(id=>Object.hasOwn(view.records,id)) && Object.keys(previous.records).length>0
-      message.textContent=expired?'The saved sample no longer overlaps this release. Review the periods before updating your baseline.':previous?
+      message.textContent=scopeChanged?'The comparison now covers a different set of records. Save a new baseline to compare like periods.':expired?'The saved sample no longer overlaps this release. Review the periods before updating your baseline.':previous?
         'Saved release '+previous.vintage+' · Current '+view.vintage+' · '+(changes.length?changes.length+' differences. Membership can change after source corrections.':'No changes in the saved figures.'):
         'Save a baseline on this device to compare future releases. The URL also works as a bookmark.'
       for(const row of changes){

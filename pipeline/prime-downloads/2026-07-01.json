@@ -1,0 +1,93 @@
+{
+  "query": {
+    "filters": {
+      "agencies": [
+        {
+          "type": "awarding",
+          "tier": "toptier",
+          "name": "Department of Defense"
+        }
+      ],
+      "time_period": [
+        {
+          "start_date": "2026-07-01",
+          "end_date": "2026-07-31"
+        }
+      ],
+      "award_type_codes": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "file_format": "csv",
+    "columns": [
+      "contract_transaction_unique_key",
+      "action_date",
+      "federal_action_obligation",
+      "recipient_uei",
+      "recipient_name",
+      "awarding_sub_agency_name",
+      "last_modified_date",
+      "award_type_code"
+    ]
+  },
+  "response": {
+    "status_url": "https://api.usaspending.gov/api/v2/download/status?file_name=PrimeTransactionsAndSubawards_2026-12-14_H18M30S31807217.zip",
+    "file_name": "PrimeTransactionsAndSubawards_2026-12-14_H18M30S31807217.zip",
+    "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-12-14_H18M30S31807217.zip",
+    "download_request": {
+      "columns": [
+        "contract_transaction_unique_key",
+        "action_date",
+        "federal_action_obligation",
+        "recipient_uei",
+        "recipient_name",
+        "awarding_sub_agency_name",
+        "last_modified_date",
+        "award_type_code"
+      ],
+      "download_types": [
+        "elasticsearch_transactions",
+        "elasticsearch_sub_awards"
+      ],
+      "file_format": "csv",
+      "filters": {
+        "agencies": [
+          {
+            "name": "Department of Defense",
+            "tier": "toptier",
+            "type": "awarding"
+          }
+        ],
+        "award_type_codes": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "time_period": [
+          {
+            "end_date": "2026-07-31",
+            "start_date": "2026-07-01"
+          }
+        ]
+      },
+      "limit": 500000,
+      "request_type": "award"
+    }
+  },
+  "status": {
+    "status": "finished",
+    "message": null,
+    "file_name": "PrimeTransactionsAndSubawards_2026-12-14_H18M30S31807217.zip",
+    "file_url": "https://files.usaspending.gov/generated_downloads/PrimeTransactionsAndSubawards_2026-12-14_H18M30S31807217.zip",
+    "total_size": 6100.242,
+    "total_columns": 8,
+    "total_rows": 349783,
+    "seconds_elapsed": "522.810499"
+  },
+  "sha256": "075a743c77da0d6e516ddf3266f0efd880140ab5f15e1f206ac59d3842b1e902",
+  "retrieved": "2026-12-14T18:39:58.357549+00:00"
+}

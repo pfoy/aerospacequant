@@ -9,7 +9,7 @@ export const GET: APIRoute = () => {
   const items = [
     ...releases.map(d=>({type:'Tracker',title:d.year+' orbital launch comparison',url:'/launches/'+d.year+'/',excerpt:'Attempts and full success by provider, geography, site and vehicle.'})),
     {type:'Tracker',title:'Quarterly financials',url:'/defense/financials/',excerpt:'Revenue, operating margin, cash flow and outlook.'},
-    {type:'Tracker',title:'Defense purchase orders',url:'/defense/contracts/',excerpt:'Signed prime obligations by recipient and service.'},
+    {type:'Tracker',title:'Defense contract obligations',url:'/defense/contracts/',excerpt:'Signed prime obligations by recipient and service.'},
     { type: 'Tracker', title: 'Launch manifest (Launch Library 2)', url: '/launches/', excerpt: 'A dated sample of schedules, uncertain reports and outcomes.' },
     { type: 'Database', title: 'Orbital Launch Vehicle Spec & Economics Database', url: '/vehicles/', excerpt: 'Compare payload to LEO/GTO, vacuum Isp, $/kg launch cost, thrust, and reusability across 14 global orbital rockets.' },
     { type: 'Tracker', title: 'Aerospace, Defense & Space Primes SEC 10-K Scoreboard', url: '/defense/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 defense and space primes.' },

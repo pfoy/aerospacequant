@@ -80,6 +80,7 @@ const iss = satData.objects.find((o) => o.noradId===25544);
     ))}
   </head>
   <body>
+    <a class="skip-main" href="#main-content">Skip to content</a>
     <div class="mission-bar" aria-label="Sampled orbital and defense prime telemetry">
       <div class="container mission-inner">
         <a href="/launches/" class="mission-item">
@@ -117,7 +118,7 @@ const iss = satData.objects.find((o) => o.noradId===25544);
       </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <div class="container">
         <slot />
       </div>

@@ -11,3 +11,21 @@ report=json.loads((root/'src/data/obligations.json').read_text())
 assert report['total'][1]==report['revised']==98301514094
 for key in ['services','primes']:
     assert [sum(r[-1][i] for r in report[key]) for i in [0,1]]==report['total']
+from prime_months import windows,archive
+from copy import deepcopy
+from hashlib import sha256
+packets=[json.loads(path.read_text()) for path in sorted(archive.glob('2026-*.json'))]
+for month,period,status,packet in windows(packets):
+    assert sha256((archive/status['file_name']).read_bytes()).hexdigest()==packet['sha256']
+altered=deepcopy(packets)
+altered[0]['query']['filters']['award_type_codes']=['B']
+for invalid in [packets[1:],packets[:-1],packets+packets,altered]:
+    try:list(windows(invalid))
+    except ValueError: continue
+    raise AssertionError('Accepted malformed monthly download')
+alltypes=json.loads((root/'src/data/prime-months.json').read_text())
+assert alltypes['count']==675390 and alltypes['types']['B']==report['total']
+assert alltypes['total']==[4445578195552,4607599535722]
+for k in ['primes','services']:
+    assert [sum(r[-1][i] for r in alltypes[k]) for i in [0,1]]==alltypes['total']
+assert all(not any(changes.values()) for changes in alltypes['ordersBridge'])
