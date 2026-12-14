@@ -1,5 +1,6 @@
 ---
 import Follow from '../../components/Follow.astro'
+import outlooks from '../../data/outlooks.json'
 import Outlook from '../../components/Outlook.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import ledger from '../../data/quarters.json'
@@ -17,6 +18,18 @@ const cashGrowth=latest.filter(r=>r.operatingCash!=null&&r.operatingCash>0&&(gro
 const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','growthPct','operatingIncomeUSD','marginPct','operatingCashUSD','cashUSD','checked','filings'],
  ...ledger.map(r=>[r.ticker,r.cik,r.year,r.quarter,r.start,r.end,r.revenue,growth(r),r.income,margin(r),r.operatingCash,r.cash,r.checked,
  [...new Set(Object.values(r.sources).flat().map(x=>x.url))].join(' ')])].map(r=>r.join(',')).join('\r\n')
+const financialView={
+  vintage:ledger.map(r=>r.checked).sort().at(-1),
+  evidence:Object.fromEntries([
+    ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,'#'+r.ticker+r.end]),
+    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,'#outlook-'+r.issuer])
+  ]),
+  records:Object.fromEntries([
+    ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,
+      'USD m · Revenue '+money(r.revenue)+' · Operating income '+money(r.income)+' · Cash flow '+money(r.operatingCash)+' · Cash '+money(r.cash)]),
+    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,'FY'+r.year+' '+r.measure+' · USD m '+r.low+' to '+r.high+' · backlog '+r.backlog])
+  ])
+}
 ---
 <BaseLayout title="Quarterly space and defense financials" description="Trace quarterly sales, operating margins, cash flow and balances to SEC filings.">
   <div class="page-header">
@@ -25,8 +38,8 @@ const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','gr
     <p class="lead">Compare revenue growth with cash from operations. Amounts in USD millions. Each company uses its own fiscal calendar.</p>
     <p>{companies.map(t=><a href={'#'+t}>{t} · </a>)}<a download="financials.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download exact dollars</a></p>
   </div>
-  <Follow view={{vintage:ledger.map(r=>r.checked).sort().at(-1),records:Object.fromEntries(ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,
-    'USD m · Revenue '+money(r.revenue)+' · Operating income '+money(r.income)+' · Cash flow '+money(r.operatingCash)+' · Cash '+money(r.cash)]))}}/>
+  <Follow view={financialView}/>
+  <p>Outlook histories · <a href="#outlook-PL">Planet Labs</a> · <a href="#outlook-LMT">Lockheed Martin</a></p>
   <h2>Latest quarter by issuer</h2>
   <p>{cashGrowth.length} of {companies.length} covered issuers reported both year-over-year revenue growth and positive quarterly operating cash flow. Each row links to the fiscal history and filing inputs.</p>
   <div class="table-wrap" tabindex="0"><table>
@@ -36,11 +49,11 @@ const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','gr
       <td>{pct(margin(r))}</td><td>{money(r.operatingCash)}</td><td>{money(r.cash)}</td>
     </tr>)}</tbody>
   </table></div>
-  <Outlook />
   {companies.map(t=>{
     const rows=ledger.filter(r=>r.ticker===t).reverse()
     return <section id={t}>
       <h2>{issuers.companies[t].name} · {t}</h2>
+      <Outlook ticker={t}/>
       <p>SEC CIK {rows[0].cik} · Checked {rows[0].checked.slice(0,10)} · Fiscal dates may differ by days or weeks.</p>
       <div class="table-wrap" tabindex="0"><table>
         <thead><tr><th>Fiscal period</th><th>Revenue</th><th>YoY</th><th>Operating margin</th><th>Operating cash flow</th><th>Closing cash</th></tr></thead>

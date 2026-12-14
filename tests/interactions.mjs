@@ -1,0 +1,102 @@
+// Exercise the built client modules in an isolated DOM, without a network or browser profile.
+import assert from 'node:assert/strict'
+import {readFileSync} from 'node:fs'
+import {resolve,join} from 'node:path'
+import {pathToFileURL} from 'node:url'
+import {JSDOM} from 'jsdom'
+import source from '../src/data/orbit-history.json' with {type:'json'}
+import {orbitView} from '../src/lib/orbits.mjs'
+
+const root=resolve(process.argv[2]||'.runs/phase/dist')
+const origin='https://test.invalid'
+const stored=new Map()
+let count=0,current
+const q=selector=>document.querySelector(selector)
+const event=name=>new window.Event(name,{bubbles:true})
+const change=(key,value)=>{
+  const input=q('[name="'+key+'"]')
+  if(input.type==='checkbox')input.checked=value
+  else input.value=value
+  input.dispatchEvent(event('change'))
+}
+
+async function open(route,{disabled=false,baseline}={}){
+  current?.close()
+  const url=new URL(route,origin)
+  const html=readFileSync(join(root,url.pathname,'index.html'),'utf8')
+  current=new JSDOM(html,{url}).window
+  const w=current
+  for(const name of ['window','location','history','document','Event','FormData','Option','HTMLInputElement'])
+    Object.defineProperty(globalThis,name,{value:w[name],configurable:true})
+  globalThis.addEventListener=w.addEventListener.bind(w)
+  globalThis.setInterval=()=>0
+  Object.defineProperty(globalThis,'localStorage',{configurable:true,get(){
+    if(disabled)throw new Error('Storage disabled')
+    return {getItem:k=>stored.get(k)??null,setItem:(k,v)=>stored.set(k,v)}
+  }})
+  if(baseline)q('#snapshot').textContent=JSON.stringify(baseline)
+  for(const script of document.querySelectorAll('script[type="module"][src]')){
+    const name=script.getAttribute('src')
+    assert(name.startsWith('/_astro/')&&!name.includes('..'))
+    await import(pathToFileURL(join(root,name)).href+'?run='+count++)
+  }
+  w.dispatchEvent(event('pageshow'))
+}
+
+await open('/launches/2026/')
+assert.equal(q('#filters').hidden,false)
+assert.match(q('.score').textContent,/281 attempts against 284/)
+change('exclude',true)
+change('by','vehicle')
+assert.match(q('.score').textContent,/151 attempts against 132/)
+const saved=location.href
+assert.equal(location.search,'?by=vehicle&exclude=1')
+const csv=decodeURIComponent(q('#export').href.split(',')[1])
+assert.match(csv,/"Attempts","132","151","19"/)
+q('#keep').click()
+assert.match(q('#difference').textContent,/No changes/)
+change('provider','SpaceX')
+assert.match(q('#report').textContent,/No matching records/)
+await new Promise(resolve=>{window.addEventListener('popstate',resolve,{once:true});history.back()})
+assert.equal(location.href,saved)
+assert.match(q('.score').textContent,/151 attempts/)
+q('button[type=reset]').click()
+assert.equal(location.search,'')
+assert.match(q('.score').textContent,/281 attempts/)
+await open('/changes/')
+assert.equal(q('#saved a').href,saved)
+await open(saved)
+assert.equal(q('[name=exclude]').checked,true)
+assert.match(q('#difference').textContent,/No changes/)
+q('#forget').click()
+await open('/changes/')
+assert.equal(q('#saved a'),null)
+await open('/launches/2026/?provider=Retired')
+assert.equal(q('[name=provider]').value,'Retired')
+assert.match(q('#report').textContent,/No matching records/)
+await open('/launches/2026/',{disabled:true})
+assert.match(q('#difference').textContent,/Bookmark/)
+change('exclude',true)
+assert.match(q('.score').textContent,/151 attempts/)
+await open('/defense/financials/#PL')
+assert(q('#PL #keep'))
+q('#keep').click()
+await open('/defense/financials/#PLTR')
+assert.equal(q('#forget').hidden,true)
+await open('/launches/')
+const mission=q('[id^="mission-"]').id
+await open('/launches/#'+mission)
+assert(q('#'+mission+' #keep'))
+q('#keep').click()
+const prior=structuredClone(source)
+for(const [k,v] of Object.entries(prior.groups))if(v.checked>'2026-12-14T18:00')delete prior.groups[k]
+for(const stamp of Object.keys(prior.stations))if(stamp>'2026-12-14T18:00')delete prior.stations[stamp]
+await open('/satellites/',{baseline:orbitView(prior)})
+q('#keep').click()
+await open('/satellites/')
+assert.match(q('#changes li').textContent,/Starlink.*58 over.*62 over/)
+assert.equal(q('#changes li a').hash,'#operator-groups')
+q('#keep').click()
+assert.match(q('#difference').textContent,/No changes/)
+current.close()
+console.log('Compiled DOM checks passed for URL, Back, reset, filters, CSV, storage, issuer, mission and two real operator checks')

@@ -23,3 +23,6 @@ assert.deepEqual(compare(data,p),compare(data,reopened))
 const leap={year:2025,stop:'2025-03-01T00:00:00Z',rows:[{net:'2024-02-29',provider:'A'},{net:'2025-02-28',provider:'B'}]}
 assert.deepEqual(compare(leap,new URLSearchParams()).months,[['Jan',0,0],['Feb',1,1]])
 assert(draw(leap,new URLSearchParams({provider:'B'})).includes('no baseline'))
+import {cohortParams} from '../src/lib/annual.mjs'
+assert.equal(cohortParams('?exclude=1&utm_source=test&by=provider&country=India').toString(),'country=India&exclude=1')
+assert.equal(cohortParams('?by=vehicle&provider=Rocket+Lab&by=site').toString(),'provider=Rocket+Lab&by=vehicle')

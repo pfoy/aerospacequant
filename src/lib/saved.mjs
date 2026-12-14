@@ -27,3 +27,24 @@ export function difference(before,now){
   }
   return changes
 }
+
+// Resolve anchors against the rendered evidence map, so an issuer or mission
+// bookmark tracks only its own figures. Ignore tracking query parameters.
+export function scopedView(data,location){
+  const {pathname,hash}=location
+  const entries=Object.entries(data.records)
+  const evidence=data.evidence||{}
+  let focus='',selected=entries
+  if(hash && pathname==='/defense/financials/'){
+    const exact=entries.filter(([key])=>evidence[key]===hash)
+    const issuer=entries.filter(([key])=>key.split(' ')[0]===hash.slice(1))
+    if(exact.length || issuer.length){
+      selected=exact.length?exact:issuer
+      focus=hash
+    }
+  }else if(hash && pathname==='/launches/' && hash.startsWith('#mission-')){
+    const mission=entries.filter(([key])=>evidence[key]===hash)
+    if(mission.length){selected=mission;focus=hash}
+  }
+  return {...data,path:pathname+focus,records:Object.fromEntries(selected),focus}
+}

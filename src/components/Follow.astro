@@ -1,6 +1,7 @@
 ---
 const {view=null}=Astro.props
 ---
+<span hidden id="follow-origin"></span>
 <aside id="follow" hidden>
   <div>
     <button id="keep" type="button">Save this view</button>
@@ -12,8 +13,8 @@ const {view=null}=Astro.props
   <script type="application/json" id="snapshot" set:html={JSON.stringify(view).replaceAll('<','\\u003c')}/>
 </aside>
 <script>
-  import {read,save,difference} from '../lib/saved.mjs'
-  import {compare} from '../lib/annual.mjs'
+  import {read,save,difference,scopedView} from '../lib/saved.mjs'
+  import {compare,cohortParams} from '../lib/annual.mjs'
   const panel=document.getElementById('follow')!
   const keep=document.getElementById('keep')!
   const forget=document.getElementById('forget')!
@@ -24,9 +25,10 @@ const {view=null}=Astro.props
   const annual=document.getElementById('ledger')
   const book=annual && JSON.parse(annual.textContent!)
   function current(){
-    const path=location.pathname+location.search+location.hash
-    if(!book)return {...data,path}
-    const {sample}=compare(book,new URLSearchParams(location.search))
+    if(!book)return scopedView(data,location)
+    const params=cohortParams(location.search)
+    const path=location.pathname+(params.size?'?'+params:'')
+    const {sample}=compare(book,params)
     return {path,vintage:book.observed,stop:book.stop,records:Object.fromEntries(sample.map((r:any)=>[r.id,
       [r.net.slice(0,10),r.provider,r.country,r.vehicle,r.site,r.status].join(' · ')]))}
   }
@@ -34,10 +36,19 @@ const {view=null}=Astro.props
     panel.hidden=false
     try{
       const view=current()
-      if(action)save(localStorage,view,action==='forget')
+      if(action)save(localStorage,{...view,evidence:undefined},action==='forget')
       const previous=read(localStorage).find((s:any)=>s.path===view.path)
+      const focus='focus' in view && view.focus
+      const target=focus?document.getElementById(focus.slice(1)):null
+      if(target && !target.contains(panel)){
+        if(target.tagName==='DETAILS'){
+          target.setAttribute('open','')
+          target.querySelector('summary')?.after(panel)
+        }else target.prepend(panel)
+      }
+      if(!target)document.getElementById('follow-origin')!.after(panel)
       forget.hidden=!previous
-      keep.textContent=previous?'Update saved baseline':'Save this view'
+      keep.textContent=previous?'Update saved baseline':focus?'Save selected comparison':'Save this view'
       list.replaceChildren()
       const changes=previous?difference(previous,view):[]
       details.hidden=!changes.length
@@ -52,6 +63,13 @@ const {view=null}=Astro.props
           const link=document.createElement('a')
           link.href='https://ll.thespacedevs.com/2.3.0/launches/'+row.id+'/'
           link.textContent=' LL2 record'
+          li.append(link)
+        }
+        const evidence=view.evidence?.[row.id]
+        if(typeof evidence==='string' && evidence.startsWith('#')){
+          const link=document.createElement('a')
+          link.href=evidence
+          link.textContent=' Inspect source'
           li.append(link)
         }
         list.append(li)

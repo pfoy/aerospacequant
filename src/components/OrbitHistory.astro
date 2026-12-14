@@ -1,4 +1,5 @@
 ---
+import {groups,groupSeries,groupDifference} from '../lib/orbits.mjs'
 import history from '../data/orbit-history.json'
 const samples=Object.entries(history.stations).sort()
 const daily=new Map(samples.map(([at,row])=>[at.slice(0,10),{at,row}]))
@@ -6,7 +7,7 @@ const start=Date.parse(samples[0][0].slice(0,10))
 const end=Date.parse(samples.at(-1)![0].slice(0,10))
 const days=Array.from({length:1+(end-start)/86400000},(_,i)=>new Date(start+i*86400000).toISOString().slice(0,10))
 ---
-<h2>Station altitude history</h2>
+<h2 id="station-history">Station altitude history</h2>
 <p>Last check each UTC day. Perigee and apogee in kilometres use the mean motion and eccentricity in <a href="https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json">CelesTrak station elements</a>. We derive the semi-major axis from the orbital period and subtract an equatorial radius of 6,378.137 km. Small differences can reflect rounding. The table cannot establish why an orbit changed.</p>
 <div class="table-wrap" tabindex="0"><table>
   <thead><tr><th>Checked UTC</th><th>ISS · km</th><th>Tiangong · km</th></tr></thead>
@@ -22,16 +23,16 @@ const days=Array.from({length:1+(end-start)/86400000},(_,i)=>new Date(start+i*86
   })}</tbody>
 </table></div>
 <style>h2{margin:24px 0 12px}.table-wrap{margin-bottom:24px}</style>
-<h2>Civilian operator groups</h2>
-<p>Each row counts distinct catalog IDs returned in one CelesTrak group, including older observations. A catalog entry alone cannot establish service status. Changes may reflect coverage or group membership. A single check provides a baseline only.</p>
+<h2 id="operator-groups">Civilian operator groups</h2>
+<p>Each row counts distinct catalog IDs returned in one CelesTrak group, including older observations. A catalog entry alone cannot establish service status. Changes may reflect coverage or group membership. We compare the sorted set of catalog IDs at each check. An increase in the number of older elements can reflect time passing.</p>
 <div class="table-wrap" tabindex="0"><table>
-  <thead><tr><th>Source group</th><th>UTC check</th><th>Catalog IDs</th><th>Epoch over 48h old</th><th>Epoch range UTC</th></tr></thead>
-  <tbody>{['starlink','oneweb','kuiper'].map(group=>{
-    const checks=Object.values(history.groups).filter(s=>s.group===group)
-    return checks.length?checks.map(s=><tr>
-      <th scope="row"><a href={'https://celestrak.org/NORAD/elements/gp.php?GROUP='+group+'&FORMAT=json'}>{group==='kuiper'?'Amazon Leo (Kuiper)':group==='oneweb'?'OneWeb':'Starlink'}</a></th>
-      <td>{s.checked.slice(0,19)}</td><td>{s.count.toLocaleString('en-US')}</td><td>{s.olderThan48h}</td><td>{s.earliest.slice(0,16)} to {s.latest.slice(0,16)}</td>
-    </tr>):<tr><th>{group}</th><td colspan="4">No sample</td></tr>
+  <thead><tr><th>Source group</th><th>UTC check</th><th>Catalog IDs</th><th>Epoch over 48h old</th><th>Epoch range UTC</th><th>Since prior check</th></tr></thead>
+  <tbody>{Object.entries(groups).map(([group,label])=>{
+    const checks=groupSeries(history,group)
+    return checks.length?checks.map((s,i)=><tr>
+      <th scope="row"><a href={'https://celestrak.org/NORAD/elements/gp.php?GROUP='+group+'&FORMAT=json'}>{label}</a></th>
+      <td>{s.checked.slice(0,19)}</td><td>{s.count.toLocaleString('en-US')}</td><td>{s.olderThan48h}</td><td>{s.earliest.slice(0,16)} to {s.latest.slice(0,16)}</td><td>{groupDifference(checks[i-1],s)}</td>
+    </tr>):<tr><th>{label}</th><td colspan="5">No sample</td></tr>
   })}</tbody>
 </table></div>
 <h2>Amazon Leo regulatory record</h2>

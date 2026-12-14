@@ -1,15 +1,35 @@
 ---
 import history from '../data/schedules.json'
-import {dateLabel} from '../lib/manifest.mjs'
-import {shift} from '../lib/schedule.mjs'
+import {reportText,observationPair,shift} from '../lib/schedule.mjs'
+const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
 ---
 <h2>Civilian schedule history</h2>
-<p>Selected weather and communications missions from dated LL2 captures. Times below are UTC file observations of the first 12 upcoming records. A gap means the mission left that sample. No cause or cancellation is inferred. Identical reports are collapsed.</p>
-{Object.entries(history).map(([id,m])=><details id={'mission-'+id}>
-  <summary>{m.name} · {m.events.at(-1)?.report?.status || 'Outside sample'} · {m.events.length===1 && m.events[0].checked!==m.events[0].first?'No observed change':'View history'}</summary>
-  <ol>{m.events.map((e,i)=><li>
-    {e.first.slice(0,19).replace('T',' ')} through {e.checked.slice(0,19).replace('T',' ')} · {e.report?dateLabel(e.report)+' · '+e.report.status:'Outside sample'}
-    {i>0 && <p>{shift(m.events[i-1].report,e.report)} · Observed between {m.events[i-1].checked} and {e.first}</p>}
-  </li>)}</ol><a href={m.url}>Current LL2 record</a>
-</details>)}
-<style>details{background:white;border-bottom:1px solid var(--border);padding:16px}summary{cursor:pointer;font-weight:600}li{overflow-wrap:anywhere}</style>
+<p>Selected weather and communications missions from the first twelve records in dated LL2 upcoming captures. All observation times use UTC. A gap means a mission left this sample. We cannot infer a scrub or cancellation.</p>
+{Object.entries(history).map(([id,m])=>{
+  const pair=observationPair(m.events)
+  const latest=m.events.at(-1)!
+  const lastReported=m.events.filter(e=>e.report).at(-1)
+  return <section id={'mission-'+id}>
+    <h3><a href={'#mission-'+id}>{m.name}</a></h3>
+    <p><strong>{pair?.change || 'First observation'}</strong> · Last checked {utc(latest.checked)}</p>
+    <div class="observations">
+      {pair && <div><small>Before · {utc(pair.before)}</small>{reportText(pair.from)}</div>}
+      <div><small>{pair?'After':'Observed'} · {utc(pair?.after||latest.first)}</small>{reportText(latest.report)}</div>
+    </div>
+    {!latest.report && lastReported && <p>Last confirmed report · {reportText(lastReported.report)} on {utc(lastReported.checked)}</p>}
+    {m.events.length>1 && <details>
+      <summary>All changes and gaps</summary>
+      <ol>{m.events.map((e,i)=><li>{utc(e.first)} through {utc(e.checked)} · {reportText(e.report)}
+        {i>0 && <p>{shift(m.events[i-1].report,e.report)} · Observed between {utc(m.events[i-1].checked)} and {utc(e.first)}</p>}
+      </li>)}</ol>
+    </details>}
+    <a href={m.url}>Current LL2 record →</a>
+  </section>
+})}
+<style>
+  section{background:white;border:1px solid var(--border);padding:16px;margin:12px 0;scroll-margin-top:80px}
+  .observations{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;margin-bottom:12px}
+  .observations div{background:var(--bg);padding:12px;font-variant-numeric:tabular-nums}
+  small{display:block;color:var(--ink-secondary);margin-bottom:5px}
+  summary{cursor:pointer;font-weight:600}li{overflow-wrap:anywhere}
+</style>

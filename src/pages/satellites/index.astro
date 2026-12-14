@@ -1,5 +1,6 @@
 ---
 import Follow from '../../components/Follow.astro'
+import {orbitView} from '../../lib/orbits.mjs'
 import orbit from '../../data/orbit-history.json'
 import OrbitHistory from '../../components/OrbitHistory.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -33,9 +34,7 @@ const css = satData.objects.find((o) => o.noradId===48274);
     </div>
   </div>
 
-  <Follow view={{vintage:satData.fetchedAt,records:Object.fromEntries([
-    ...Object.entries(orbit.stations).flatMap(([stamp,s])=>Object.entries(s).map(([id,r])=>[id+' at '+r.epoch,r.perigeeKm+' × '+r.apogeeKm+' km'])),
-    ...Object.values(orbit.groups).map(g=>[g.group+' at '+g.checked,g.count+' catalog IDs'])])}}/>
+  <Follow view={orbitView(orbit)}/>
   <OrbitHistory />
   <div class="table-wrap">
     <table>

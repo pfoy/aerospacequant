@@ -25,3 +25,11 @@ assert.equal(difference(read(storage)[0],snapshot(-1+snapshots.length)).length,2
 const prior={stop:'2026-11-01',records:{a:'2025-02-10 · old'}}
 const next={stop:'2026-12-01',records:{a:'2025-02-10 · new',b:'2025-11-03',c:'2026-02-01'}}
 assert.deepEqual(difference(prior,next).map(c=>c.kind),['Source revision','Newly covered month','Added to a previously covered period'])
+import {scopedView} from '../src/lib/saved.mjs'
+const financial={records:{'PL Q1':20,'PL Q2':32,'PLTR Q1':3},evidence:{'PL Q1':'#PL2026-04-30','PL Q2':'#PL2026-07-31','PLTR Q1':'#PLTR2026-03-31'}}
+const selected=hash=>scopedView(financial,{pathname:'/defense/financials/',hash})
+assert.deepEqual(selected('#PL').records,{'PL Q1':20,'PL Q2':32})
+assert.deepEqual(selected('#PL2026-07-31').records,{'PL Q2':32})
+assert.equal(selected('#unknown').path,'/defense/financials/')
+const missionView=scopedView({records:{a:'Go',b:'Hold'},evidence:{a:'#mission-a',b:'#mission-b'}},{pathname:'/launches/',hash:'#mission-a'})
+assert.deepEqual(missionView.records,{a:'Go'})

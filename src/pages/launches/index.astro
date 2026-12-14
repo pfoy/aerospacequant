@@ -1,5 +1,6 @@
 ---
 import Follow from '../../components/Follow.astro'
+import {scheduleView} from '../../lib/schedule.mjs'
 import history from '../../data/schedules.json'
 import {latestYear} from '../../lib/releases'
 import BaseLayout from '../../layouts/BaseLayout.astro'
@@ -13,8 +14,7 @@ import Manifest from '../../components/Manifest.astro'
     <p class="lead">A snapshot of the upcoming and previous feeds from <a href="https://thespacedevs.com/llapi">The Space Devs</a>. Each mission appears once. Includes orbital and suborbital reports. Use the annual comparison for orbital success rates.</p>
   </div>
   <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital attempts by provider, location and vehicle →</a>
-  <Follow view={{vintage:Object.values(history).map(m=>m.events.at(-1)!.checked).sort().at(-1),
-    records:Object.fromEntries(Object.entries(history).map(([id,m])=>[id,m.name+' · '+JSON.stringify(m.events.at(-1)?.report)]))}}/>
+  <Follow view={scheduleView(history)} />
   <Schedules />
   <Manifest />
 </BaseLayout>

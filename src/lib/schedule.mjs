@@ -7,3 +7,25 @@ export function shift(a,b){
   const delta=(Date.parse(b.net)-Date.parse(a.net))/1000/unit
   return Number.isInteger(delta)?(delta>0?'+':'')+delta+' '+b.precision.toLowerCase()+(Math.abs(delta)===1?'':'s'):'Dates not comparable'
 }
+
+import {dateLabel} from './manifest.mjs'
+export function reportText(report){
+  if(!report)return 'Outside sample'
+  return [dateLabel(report),report.precision||'Unknown precision',report.status].join(' · ')
+}
+export function scheduleView(history){
+  const entries=Object.entries(history)
+  return {
+    vintage:entries.map(([,m])=>m.events.at(-1).checked).sort().at(-1),
+    records:Object.fromEntries(entries.map(([id,m])=>[id,m.name+' · '+reportText(m.events.at(-1).report)])),
+    evidence:Object.fromEntries(entries.map(([id])=>[id,'#mission-'+id]))
+  }
+}
+export function observationPair(events){
+  const last=events.at(-1)
+  if(!last)return null
+  const previous=events.at(-2)
+  if(previous)return {before:previous.checked,from:previous.report,after:last.first,to:last.report,change:shift(previous.report,last.report)}
+  if(last.first===last.checked)return null
+  return {before:last.first,from:last.report,after:last.checked,to:last.report,change:'Unchanged'}
+}

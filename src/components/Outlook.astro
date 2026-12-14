@@ -1,12 +1,28 @@
-<section id="outlook">
-  <h2>Lockheed Martin’s 2026 sales outlook</h2>
-  <p>The company raised each end of its full-year sales range by $250 million in October. Management cited momentum across the business. The midpoint rose from $80.75 billion to $81 billion.</p>
+---
+import outlooks from '../data/outlooks.json'
+import ledger from '../data/quarters.json'
+const {ticker}=Astro.props
+const releases=outlooks.filter(r=>r.issuer===ticker)
+const first=releases[0]
+const fmt=(n:number)=>n.toLocaleString('en-US',{maximumFractionDigits:3})
+---
+{first && <section id={'outlook-'+ticker}>
+  <h3>FY{first.year} {first.measure} outlook</h3>
+  {ticker==='PL' ? <p>Planet kept its $430 million floor and cut the top of its range by $6 million. The midpoint fell $3 million. In September, Planet forecast $101 million to $105 million for Q3. The <a href="#PL2026-10-31">October quarter</a> came in $2.07 million above that range. The December forecast covers a fiscal year ending January 31, 2027.</p> :
+    <p>Lockheed Martin raised both ends of its annual sales forecast by $250 million in October. Management cited momentum across the business. The midpoint rose from $80.75 billion to $81 billion.</p>}
+  <p>USD millions · Forecasts belong to the disclosure date. Backlog and actuals use the quarter end shown.</p>
   <div class="table-wrap" tabindex="0"><table>
-    <thead><tr><th>Disclosure</th><th>FY2026 sales guidance</th><th>Quarter-end backlog</th></tr></thead>
-    <tbody>
-      <tr><td><a href="https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-second-quarter-2026-financial-results">July 23, 2026</a></td><td>$79.75B to $81.75B</td><td>$230B · June 28</td></tr>
-      <tr><td><a href="https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-third-quarter-2026-financial-results">October 22, 2026</a></td><td>$80B to $82B</td><td>$292B · September 27</td></tr>
-    </tbody>
+    <thead><tr><th>Disclosure</th><th>Full year forecast</th><th>Midpoint</th><th>Quarter end</th><th>Quarterly actual</th><th>Reported backlog</th></tr></thead>
+    <tbody>{releases.map(r=>{
+      const actual=ledger.find(q=>q.ticker===ticker && q.end===r.end)?.revenue
+      return <tr>
+        <th scope="row"><a href={r.url}>{r.disclosed}</a></th>
+        <td>{fmt(r.low)} to {fmt(r.high)}</td><td>{fmt((r.low+r.high)/2)}</td>
+        <td>{r.end}</td><td>{actual==null?'Missing':fmt(actual/1e6)}</td><td>{fmt(r.backlog)}</td>
+      </tr>
+    })}</tbody>
   </table></div>
-  <p>Guidance is management’s forecast. Backlog is the company’s reported total across its segments, including multi-year awards. It can change before sales are recognized. Reported quarterly results appear separately below. Other issuers’ forecasts have yet to be reconciled.</p>
-</section>
+  {ticker==='PL' ? <p>Planet adds certain cancelable commitments and orders awaiting appropriations to remaining performance obligations. Unexercised options are excluded. <a href="/news/planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal/">Read the Q3 report →</a></p> :
+    <p>Lockheed Martin’s total includes multi-year awards across its business segments. Backlog can change before sales are recognized. Different issuer definitions limit comparisons.</p>}
+</section>}
+<style>section{padding:16px;background:white;border-left:3px solid var(--teal);margin:14px 0}td,th{white-space:nowrap}td{text-align:right}</style>

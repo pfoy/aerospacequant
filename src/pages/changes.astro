@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
+import {groups,groupSeries,groupDifference} from '../lib/orbits.mjs'
 import orbit from '../data/orbit-history.json'
 import schedules from '../data/schedules.json'
 import {latestYear} from '../lib/releases'
@@ -7,6 +8,7 @@ const series=Object.entries(orbit.stations).sort()
 const end=series.at(-1)![0]
 const week=series.filter(([stamp])=>Date.parse(end)-Date.parse(stamp)<7*86400000)
 const first=week[0]
+const inWeek=(s:{checked:string})=>s.checked.slice(0,10)<=end.slice(0,10) && Date.parse(s.checked)>=Date.parse(end.slice(0,10))-6*86400000
 const last=week.at(-1)!
 const stable=Object.values(schedules).filter(m=>m.events.length===1 && m.events[0].checked!==m.events[0].first)
 ---
@@ -27,6 +29,14 @@ const stable=Object.values(schedules).filter(m=>m.events.length===1 && m.events[
       `Apogee went from ${a.apogeeKm} to ${b.apogeeKm} km. Perigee went from ${a.perigeeKm} to ${b.perigeeKm} km.`:'No comparable pair of epochs.'}</p>
   })}
   <a href="/satellites/">Check the elements, epochs and missing days →</a>
+  <h2>Catalog coverage</h2>
+  {Object.entries(groups).map(([group,label])=>{
+    const checks=groupSeries(orbit,group).filter(inWeek)
+    const current=checks.at(-1)
+    return <p><strong>{label}</strong> · {groupDifference(checks.at(-2),current)}
+      {current && ' · Checked '+current.checked.slice(0,16).replace('T',' ')+' UTC'}</p>
+  })}
+  <a href="/satellites/">Review group counts and CelesTrak sources →</a>
   <h2>Schedule checks</h2>
   <p>{stable.length} civilian missions had repeated identical reports across their recorded checks. A gap between observations can hide a change.</p>
   <a href="/launches/">Inspect dated mission reports →</a>

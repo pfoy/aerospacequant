@@ -33,7 +33,7 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
   </article>
 </BaseLayout>
 <script>
-  import {draw,csv} from '../../lib/annual.mjs'
+  import {draw,csv,cohortParams} from '../../lib/annual.mjs'
   const data=JSON.parse(document.getElementById('ledger')!.textContent!)
   const form=document.querySelector<HTMLFormElement>('#filters')!
   const output=document.getElementById('report')!
@@ -42,11 +42,19 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
   if(!data.failedAt && new Date(data.stop)<new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1)) && data.stop.slice(5,7)!=='01')
     document.getElementById('lag')!.textContent=' · Newer closed months unavailable'
   function render(){
-    const params=new URLSearchParams(location.search)
+    const params=cohortParams(location.search)
     for(const input of form.querySelectorAll('select,input')){
       const v=params.get(input.name)
       if(input instanceof HTMLInputElement)input.checked=v==='1'
-      else input.value=v||input.options[0].value
+      else {
+        for(const opt of input.querySelectorAll('option[data-expired]'))opt.remove()
+        if(v && !Array.from(input.options).some(opt=>opt.value===v)){
+          const missing=new Option('Unavailable · '+v,v)
+          missing.dataset.expired='1'
+          input.add(missing)
+        }
+        input.value=v||input.options[0].value
+      }
     }
     window.dispatchEvent(new Event('viewchange'))
     output.innerHTML=draw(data,params)
@@ -58,6 +66,7 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
     const url=new URL(location.href)
     url.search=''
     for(const [key,v] of new FormData(form))if(v)url.searchParams.set(key,String(v))
+    url.search=cohortParams(url.search).toString()
     history.pushState(null,'',url)
     render()
   }

@@ -1,0 +1,22 @@
+[
+  {
+    "issuer":"PL","year":2027,"measure":"revenue","disclosed":"2026-09-03","end":"2026-07-31",
+    "low":430,"high":441,"backlog":814.863,"nextQuarter":[101,105],
+    "url":"https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm"
+  },
+  {
+    "issuer":"PL","year":2027,"measure":"revenue","disclosed":"2026-12-10","end":"2026-10-31",
+    "low":430,"high":435,"backlog":778.109,"nextQuarter":[113,118],
+    "url":"https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm"
+  },
+  {
+    "issuer":"LMT","year":2026,"measure":"sales","disclosed":"2026-07-23","end":"2026-06-28",
+    "low":79750,"high":81750,"backlog":230000,
+    "url":"https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-second-quarter-2026-financial-results"
+  },
+  {
+    "issuer":"LMT","year":2026,"measure":"sales","disclosed":"2026-10-22","end":"2026-09-27",
+    "low":80000,"high":82000,"backlog":292000,
+    "url":"https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-third-quarter-2026-financial-results"
+  }
+]

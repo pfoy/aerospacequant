@@ -62,3 +62,16 @@ function results(data,sample,years){
     table(['Year','Success','Partial failure','Failure','Unresolved','Full share'],years.map(y=>[y,...outcomes(sample.filter(r=>r.net.startsWith(String(y))))]))+
     evidence(sample,'Matching attempts')+evidence(data.rows.filter(r=>!included.has(r)),'Excluded by filters')
 }
+
+export function cohortParams(search){
+  const supplied=new URLSearchParams(search)
+  const clean=new URLSearchParams()
+  for(const key of Object.keys(dimensions)){
+    const v=supplied.get(key)
+    if(v)clean.set(key,v)
+  }
+  const by=supplied.get('by')
+  if(by!=='provider' && Object.hasOwn(dimensions,by))clean.set('by',by)
+  if(supplied.get('exclude')==='1')clean.set('exclude','1')
+  return clean
+}
