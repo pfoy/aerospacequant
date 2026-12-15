@@ -93,11 +93,10 @@ const jsonLd = [
   },
 ];
 
-// Thin until rewritten: noindex unless src/data/deep/defense/<slug>.json exists (see src/lib/deep.ts).
 const deep = getDeep('defense', company.ticker.toLowerCase());
 ---
 
-<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd} noindex={!deep && !reviewedCompany(company)}>
+<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd}>
   <div class="page-header">
     <p class="eyebrow">
       <a href="/defense/">Defense Primes 10-K</a> / {profile.exchange}: {company.ticker} &middot; CIK {company.cik}

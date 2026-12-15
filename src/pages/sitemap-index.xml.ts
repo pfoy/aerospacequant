@@ -4,8 +4,6 @@ import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
-import { reviewedCompany } from '../lib/companyReview';
-import { hasDeep } from '../lib/deep';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -33,12 +31,11 @@ export const GET: APIRoute = () => {
 
   const entries = [
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
-    // Vehicle and prime pages are listed only once rewritten (deep file); thin ones are noindex.
-    ...LAUNCH_VEHICLES.filter((v) => hasDeep('vehicles', v.slug)).map((v) => ({
+    ...LAUNCH_VEHICLES.map((v) => ({
       path: `/vehicles/${v.slug}/`,
       lastmod: today,
     })),
-    ...primesData.companies.filter((c) => hasDeep('defense', c.ticker.toLowerCase()) || reviewedCompany(c)).map((c) => ({
+    ...primesData.companies.map((c) => ({
       path: `/defense/${c.ticker.toLowerCase()}/`,
       lastmod: primesMod,
     })),

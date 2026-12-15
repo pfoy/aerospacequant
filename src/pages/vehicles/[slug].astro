@@ -49,11 +49,10 @@ const jsonLd = {
   mainEntityOfPage: `${SITE_URL}/vehicles/${vehicle.slug}/`,
 };
 
-// Thin until rewritten: noindex unless src/data/deep/vehicles/<slug>.json exists (see src/lib/deep.ts).
 const deep = getDeep('vehicles', vehicle.slug);
 ---
 
-<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd} noindex={!deep}>
+<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd}>
   <div class="page-header">
     <p class="eyebrow">
       <a href="/vehicles/">Launch Vehicles</a> / {vehicle.operator} &middot; {vehicle.country}
