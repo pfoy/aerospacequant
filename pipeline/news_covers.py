@@ -11,7 +11,7 @@ with "File photo") rather than a photo of the actual event. Real photos of the e
 photo) stay. Prompt: the story's `imagePrompt`, else one built from its title.
 
 Ingest trims the bottom/right margin (Gemini's corner watermark), takes the largest centered 16:9 region, resamples to
-1280x720 JPEG (q84) with macOS `sips`, writes public/images/<slug>.jpg, and sets imageCredit/imageAlt under the
+1280x720 JPEG (q84) with macOS `sips`, writes public/images/<slug>-ai.jpg (new name per cover: /images/ is cached immutable), and sets imageCredit/imageAlt under the
 news.json lock. Look at every image before ingesting.
 """
 from __future__ import annotations
@@ -56,7 +56,11 @@ def todo() -> list[dict]:
 
 def ingest(slug: str, src: Path) -> None:
     IMG.mkdir(parents=True, exist_ok=True)
-    out = IMG / f'{slug}.jpg'
+    # New filename per cover: /images/ is served immutable for a year, so a replaced cover must get a new URL.
+    n, out = 1, IMG / f'{slug}-ai.jpg'
+    while out.exists():
+        n += 1
+        out = IMG / f'{slug}-ai{n}.jpg'
     with tempfile.TemporaryDirectory() as d:
         png = Path(d) / 'src.png'
         subprocess.run(['sips', '-s', 'format', 'png', str(src), '--out', str(png)], capture_output=True, check=True)
@@ -76,8 +80,11 @@ def ingest(slug: str, src: Path) -> None:
             if not hit:
                 sys.exit(f'no story {slug} in news.json')
             s = hit[0]
+            old = ROOT / 'public' / (s.get('image') or '').lstrip('/')
             new.replace(out)
-            s['image'] = f'/images/{slug}.jpg'
+            s['image'] = f'/images/{out.name}'
+            if s.get('image') and old.is_file() and old != out and old.parent == IMG:
+                old.unlink()
             s['imageCredit'] = CREDIT
             s.pop('imageCreditUrl', None)
             alt = s.get('imagePromptAlt') or s.get('imageAlt') or s['title']
