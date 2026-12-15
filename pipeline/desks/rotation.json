@@ -1,0 +1,132 @@
+{
+ "_doc": "AerospaceQuant desk rotation (owner 2026-12-15: 'too cautious, do news the MLQ rotation way'; modelled on DataCenterQuant/DollarQuant rotation.json, read only). Times are CET (machine clock; ET = CET-6, UTC = CET-1). Mon-Fri CET use weekday_slots; Sat/Sun use slots. Every slot runs the hits scan, the official scans, the trending read and the what-others-shipped check (AUTORUN.md). FULL = all desks.",
+ "desks": {
+  "launch": "Launch & Exploration: launches flown/scrubbed/failed, NETs that move, Starship/New Glenn/Vulcan/Neutron, NASA missions and Artemis, ESA/JAXA/ISRO/China with a US or industry angle",
+  "defense": "Defense Programs & Contracts: DoD daily contracts (17:00 ET), service releases (Air Force, Army, Navy, Space Force, SDA, MDA), Golden Dome, drones, hypersonics, CCA, GAO protests, Congress/NDAA/appropriations",
+  "sats": "Satellites & Orbital Ops: constellations (Starlink, Kuiper/Leo, AST), EO/SAR, spectrum and FCC, debris and conjunctions, in-space servicing, ground segment",
+  "business": "Space Business & Policy: funding rounds, M&A, IPO/SPAC filings, NASA/FAA/FCC/Commerce policy, export and licensing, international deals",
+  "primes": "Defense Primes & Earnings: Lockheed, RTX, Northrop, GD, Boeing, L3Harris, HII, GE Aerospace, Rocket Lab, Kratos, AeroVironment etc.: 8-Ks, guidance, backlog, plant investments, leadership"
+ },
+ "weekday_slots": {
+  "00:07": {
+   "label": "FULL:us-evening",
+   "desks": "all",
+   "why": "18:07 ET: US day done; evening launches, late agency releases and wires"
+  },
+  "02:37": {
+   "label": "launch+sats",
+   "desks": [
+    "launch",
+    "sats"
+   ],
+   "why": "20:37 ET: US evening/night launches (Florida, Vandenberg), Starlink batches"
+  },
+  "05:07": {
+   "label": "launch",
+   "desks": [
+    "launch"
+   ],
+   "why": "23:07 ET: overnight launches, China/NZ/India windows"
+  },
+  "08:07": {
+   "label": "FULL:europe-asia",
+   "desks": "all",
+   "why": "02:07 ET: ESA/JAXA/ISRO news, European defense and space business, Asia launches"
+  },
+  "10:07": {
+   "label": "defense+business",
+   "desks": [
+    "defense",
+    "business"
+   ],
+   "why": "04:07 ET: European primes and ministries (Airbus, BAE, Rheinmetall, Thales, UK MoD, NATO NSPA)"
+  },
+  "12:07": {
+   "label": "FULL:us-morning",
+   "desks": "all",
+   "why": "06:07 ET: Federal Register daily issue, overnight wires"
+  },
+  "13:37": {
+   "label": "primes+business",
+   "desks": [
+    "primes",
+    "business"
+   ],
+   "why": "07:37 ET: pre-market releases and 8-Ks"
+  },
+  "14:41": {
+   "label": "FULL:us-830",
+   "desks": "all",
+   "why": "08:41 ET: company releases (PRN/GlobeNewswire/BusinessWire 08:00-08:30 ET)"
+  },
+  "15:37": {
+   "label": "defense+sats",
+   "desks": [
+    "defense",
+    "sats"
+   ],
+   "why": "09:37 ET: service and SDA/Space Force releases, Pentagon briefings"
+  },
+  "16:37": {
+   "label": "launch+business",
+   "desks": [
+    "launch",
+    "business"
+   ],
+   "why": "10:37 ET: NASA briefings, FCC/FAA actions, hearings start"
+  },
+  "18:13": {
+   "label": "FULL:us-noon",
+   "desks": "all",
+   "why": "12:13 ET: midday releases, hearings, court and GAO rulings"
+  },
+  "19:37": {
+   "label": "defense+primes",
+   "desks": [
+    "defense",
+    "primes"
+   ],
+   "why": "13:37 ET: Congress, Pentagon afternoon releases, prime announcements"
+  },
+  "20:37": {
+   "label": "FULL:us-2pm",
+   "desks": "all",
+   "why": "14:37 ET: afternoon agency releases, trending"
+  },
+  "21:37": {
+   "label": "launch+sats",
+   "desks": [
+    "launch",
+    "sats"
+   ],
+   "why": "15:37 ET: afternoon launches, FCC filings, constellation news"
+  },
+  "23:13": {
+   "label": "FULL:us-close",
+   "desks": "all",
+   "why": "17:13 ET: DoD contracts (posted ~17:00 ET), after-close 8-Ks and earnings"
+  }
+ },
+ "slots": {
+  "00:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "18:17 ET Sat/Sun: US evening"
+  },
+  "06:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "00:17 ET: overnight launches"
+  },
+  "12:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "06:17 ET: Europe/Asia, morning wires"
+  },
+  "18:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "12:17 ET: US midday, weekend launches"
+  }
+ }
+}

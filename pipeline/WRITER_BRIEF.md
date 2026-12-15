@@ -28,6 +28,11 @@ Exploration; a launch *contract* award is Defense Programs & Contracts). The lis
   contract announcements at defense.gov/News/Contracts, NASA, Space Force/SSC/SDA, FCC filings, SEC filings,
   company releases, congress.gov bill text) plus one independent outlet. Your training data predates these events:
   never fill gaps from memory.
+- Verification bar (owner 2026-12-15, MLQ parity): the core claim needs ONE primary source, OR two independent
+  reputable reports, OR one reputable outlet's first-hand report (its own reporting, named or anonymous sources it
+  describes, documents it read) attributed by name in the lead ("Bloomberg reported Monday, citing three people...").
+  Reprints of one report count as one. If an official denies it on record, include the denial or drop the story.
+  Say plainly what is not confirmed. Don't skip a story only because no official release exists yet.
 - Cite the exact page (the specific contract announcement, release, filing or docket), never a homepage like
   `https://www.congress.gov/` or `https://www.rtx.com/news`. Never news.google.com redirects.
 - If a page blocks you (403/401), do not use search-snippet text as fact: find another official source or drop the
