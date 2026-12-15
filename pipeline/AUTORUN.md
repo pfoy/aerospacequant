@@ -53,12 +53,15 @@ one number + surprise/conflict, published fast. Headlines per WRITER_BRIEF.md (e
    lists new stories with no cover or only a generic "File photo" one. Load the Chrome tools (one ToolSearch), open a
    NEW tab at gemini.google.com and check the signed-in account (avatar, top right): peter.foy5 Google account
    first, peter@mlq.ai as backup, **never a dealroom.co account** (if only that is signed in, stop and ask in chat).
-   One prompt per image, "Generate an image: <imagePrompt>" (Landscape 16:9). Reject any result with text, logos,
-   garbled insignia or a person as the focus; regenerate once with a tighter prompt. Batch with an in-page loop
-   (fill `rich-textarea .ql-editor` via `document.execCommand('insertText', ...)`, Enter, wait for a new `img` with
-   naturalWidth > 500, keep it as a Blob via canvas.toBlob), then download each with `<a download="aq_<slug>.jpg">`
-   to ~/Downloads, LOOK at every image, run `python3 pipeline/news_covers.py <slug> ~/Downloads/aq_<slug>.jpg` and
-   delete the download. Close the tab when done. Real photos of the actual event stay; don't replace them.
+   One prompt per image, "Generate an image (landscape 16:9): <imagePrompt>. No text, no letters, no logos, no people
+   as the focus. Photorealistic." Reject any result with text, logos, garbled insignia or a person as the focus;
+   regenerate once with a tighter prompt. Batch with an in-page async loop (the JS tool times out at 45s, so start it
+   and poll): fill `[contenteditable="true"]` via `document.execCommand('insertText', ...)`, click
+   `button[aria-label="Send message"]`, wait for a new `img` with naturalWidth > 500, record `Date.now()` per item, click
+   the last `button[aria-label="Download full size"]` (canvas.toBlob fails: tainted). Files land in ~/Downloads as
+   `Gemini_Generated_Image (N).jpeg`. Other sessions share this account and folder: never move or delete a download
+   you cannot prove is yours; match by click time (file mtime within -2..240s of the click), LOOK at every image,
+   run `python3 pipeline/news_covers.py <slug> <file>` and delete only our own matched download. Close the tab when done. Real photos of the actual event stay; don't replace them.
 5. **Review + QA.** Remove anything a writer flags unverified. `python3 pipeline/news_figures.py` then
    `python3 pipeline/news_qa.py <every new/updated slug>`: no FAIL, act on every NOTE. Spot-read one story.
 6. **Build.** `npm run build && python3 scripts/check_facts.py`.

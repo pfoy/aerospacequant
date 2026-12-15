@@ -148,7 +148,7 @@ def notes(a: dict) -> list[str]:
     for s in a['sources']:
         if urlparse(s.get('url', '')).path in ('', '/'):
             out.append(f"source is only a homepage, cite the exact page: {s.get('url')}")
-    if a['image'].startswith('/images/') and not a.get('imageCredit'):
+    if a.get('image','').startswith('/images/') and not a.get('imageCredit'):
         out.append('cover has no imageCredit (say who made it; official/PD photos only)')
     return out
 
