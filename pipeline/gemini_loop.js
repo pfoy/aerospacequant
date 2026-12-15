@@ -19,17 +19,21 @@ window.__dlLast = async (k, idx) => {
   return 'ok';
 };
 window.__nOne = async (k) => {
+  // Detect the new image by a new "More options" button (img src can change on old images), clear the box first,
+  // and wait for the send button (it appears only once there is text).
   const S = ms => new Promise(r => setTimeout(r, ms));
-  const before = new Set([...document.querySelectorAll('img')].map(x => x.src));
+  const nMenus = () => [...document.querySelectorAll('button[aria-label="More options"]')].filter(__vis).length;
+  const m0 = nMenus();
   const e = document.querySelector('[contenteditable="true"]'); e.focus();
+  document.execCommand('selectAll'); document.execCommand('delete');
   document.execCommand('insertText', false, 'Generate an image (landscape 16:9): ' + window.__nP[k] + '. No text, no letters, no logos, no people as the focus. Photorealistic.');
-  await S(700);
-  document.querySelector('button[aria-label="Send message"]').click();
+  let send = null; for (let i = 0; i < 10 && !send; i++) { await S(500); send = document.querySelector('button[aria-label="Send message"]'); }
+  if (!send) return 'nosend';
+  send.click();
   const t0 = Date.now();
   while (Date.now() - t0 < 400000) {
     await S(3000);
-    const imgs = [...document.querySelectorAll('img')].filter(x => !before.has(x.src) && x.naturalWidth > 500 && x.complete);
-    if (imgs.length) { let r; for (let i = 0; i < 4; i++) { await S(3000); r = await window.__dlLast(k); if (r === 'ok') break; } await S(9000); return r; }  // menu is often not ready on the first try
+    if (nMenus() > m0) { let r; for (let i = 0; i < 4; i++) { await S(3000); r = await window.__dlLast(k, nMenus() - 1); if (r === 'ok') break; } await S(9000); return r; }  // menu is often not ready on the first try
   }
   return 'timeout';
 };

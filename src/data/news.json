@@ -1,5 +1,331 @@
 [
   {
+    "slug": "antares-raises-465m-series-d-at-4b-valuation-for-military-and-space-reactors",
+    "title": "Antares Raises $465M at $4B Valuation for Military and Space Reactors",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-15T19:46:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A compact unmarked brushed-steel cylindrical microreactor module, about the size of a shipping container, resting on a heavy steel test stand in a bright, clean high-bay factory hall with white epoxy floors, overhead gantry crane and rows of LED lights, a second identical module under assembly in the background, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a compact steel microreactor module on a test stand in a bright factory hall, with a second module under assembly behind it",
+    "excerpt": "Paradigm led the round, Antares' second in four months. The microreactor maker holds a $161M Space Force award for a space reactor and plans military base deployments in 2028.",
+    "keyTakeaways": [
+      "Antares announced a $465 million Series D at a $4 billion post-money valuation on December 14, 2026, led by Paradigm and mixing equity and debt, plus an extension of its credit facility.",
+      "The round follows a $470 million Series C in July; together the two total about $935 million in under five months, TechCrunch reported.",
+      "Antares' customers so far are military: planned reactors at the Army's Fort Bragg and the Air Force's Joint Base San Antonio, and a $161 million Space Force Strategic Breakthrough award to demonstrate a space reactor."
+    ],
+    "body": [
+      "Nuclear microreactor startup Antares said on Monday, December 14, 2026 that it raised a $465 million Series D at a $4 billion post-money valuation. Paradigm led the equity portion, the company said in an update on its website. The round mixes equity and debt and comes with an extension of Antares' existing credit facility; the company declined to break down the split, TechCrunch reported. No other investors were named.",
+      "The raise comes four months after Antares' $470 million Series C in July, bringing the two rounds to about $935 million in under five months, according to TechCrunch. Antares said the Series D was tied to two milestones: submitting the Preliminary Documented Safety Analysis for its Mark-1 reactor to the Department of Energy and doubling its contract value in a single quarter. It did not disclose contract totals.",
+      "The aerospace and defense angle is the customer list. Antares said it has secured planned nuclear power projects at the Army's Fort Bragg and the Air Force's Joint Base San Antonio, and a $161 million Strategic Breakthrough award from the Space Force to demonstrate a space reactor. Payload reported in September that the award came from the Office of the Assistant Secretary of the Air Force for Space Acquisition and Integration (SAF/SQ) and covers a ground demonstration of the R1-S, a version of Antares' heat-pipe microreactor, and integration with a spacecraft for flight certification. Antares called it the largest current Pentagon award in space nuclear power; that is the company's claim. No launch date for the space reactor has been disclosed.",
+      "On the ground program, Antares' Mark-0 demonstration reactor reached criticality at Idaho National Laboratory on June 4, 2026, which the company says made it the first privately funded, non-light-water reactor in the U.S. to do so in more than 40 years. The Department of Energy approved the Mark-1's Nuclear Safety Design Agreement in October, Interesting Engineering reported, and DOE must approve the safety analysis before the reactor can be built and tested at INL. Antares plans for Mark-1 to generate electricity for more than six months in 2027 and to deploy its first reactors to military installations in 2028. TechCrunch reported the company plans reactors producing 100 kilowatts to 1 megawatt.",
+      "The money goes to hiring, reactor production, testing infrastructure and fuel, Antares said. It has built out 322,000 square feet of manufacturing and research space and has lined up fuel supply across the chain: ConverDyn for natural uranium and conversion, Centrus, General Matter and Urenco for enrichment, and BWXT and Standard Nuclear for fabrication. Interesting Engineering reported the supply chain covers more than 20 microreactors.",
+      "\"What stands out is the high pace of execution,\" Paradigm Managing Partner Alana Palmedo said in Antares' announcement, adding that the next step comes \"in 2027 when Antares generates electricity at Idaho National Laboratory.\" Antares remains private, and the dates above are company targets, not confirmed schedules. Other space company funding rounds and valuations are covered on the Space Business & Policy desk."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "In 2026, we took our first reactor critical, built out our factory, and earned the trust of our first customers",
+          "attribution": "Jordan Bramble",
+          "role": "CEO, Antares (Series D announcement, Dec. 14, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Antares milestones and targets (company statements and reporting)",
+          "items": [
+            {
+              "date": "Jun 4, 2026",
+              "title": "Mark-0 reaches criticality",
+              "detail": "Idaho National Laboratory"
+            },
+            {
+              "date": "Jul 2026",
+              "title": "$470M Series C",
+              "detail": "Per TechCrunch"
+            },
+            {
+              "date": "Sep 2026",
+              "title": "$161M Space Force Strategic Breakthrough award",
+              "detail": "Space reactor demonstration, per Antares and Payload"
+            },
+            {
+              "date": "Oct 2026",
+              "title": "DOE approves Mark-1 Nuclear Safety Design Agreement",
+              "detail": "Per Interesting Engineering"
+            },
+            {
+              "date": "Dec 14, 2026",
+              "title": "$465M Series D at $4B",
+              "detail": "Led by Paradigm"
+            },
+            {
+              "date": "2027",
+              "title": "Mark-1 to generate electricity",
+              "detail": "Target: more than six months of operation at INL"
+            },
+            {
+              "date": "2028",
+              "title": "First reactors at military installations",
+              "detail": "Company target"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Antares: Series D announcement (Dec. 14, 2026)",
+        "url": "https://antaresindustries.com/updates/series-d"
+      },
+      {
+        "label": "TechCrunch via Yahoo Finance: Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise (Tim De Chant, Dec. 14, 2026)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/antares-nuclear-raised-935m-less-191347079.html"
+      },
+      {
+        "label": "Interesting Engineering: Antares gets fresh funds to build nuclear reactors for US military bases (Aman Tripathi, Dec. 15, 2026)",
+        "url": "https://interestingengineering.com/energy/antares-wins-new-backing-to-build-reactors"
+      },
+      {
+        "label": "Payload: Antares Wins $161M Award for Space Nuclear Power (Victoria Woodburn, Sept. 11, 2026)",
+        "url": "https://payloadspace.com/antares-wins-161m-award-for-space-nuclear-power/"
+      }
+    ],
+    "image": "/images/antares-raises-465m-series-d-at-4b-valuation-for-military-and-space-reactors-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "pentagon-names-4-drone-bomber-winners-plans-about-32m-in-prototype-orders",
+    "title": "Pentagon Names 4 Drone Bomber Winners, Plans About $32M in Prototype Orders",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-15T19:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Six small unmarked olive-drab multirotor drones with folded arms resting in open hard-shell transport cases on a gravel pad at the edge of a snowy pine forest in late autumn, a plain gray military cargo truck parked behind them, low overcast sky, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: six small unmarked multirotor drones in open transport cases on a gravel pad beside a snowy pine forest, with a gray cargo truck behind",
+    "excerpt": "Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech won Gauntlet 2.5, the Drone Dominance Program's contest for reusable bomber drones, from eight finalists.",
+    "keyTakeaways": [
+      "The Drone Dominance Program named Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech as the four winners of Gauntlet 2.5 on December 14, 2026, listed alphabetically and not ranked.",
+      "Eight companies reached the final event at Camp Grayling, Michigan, in November, out of 17 invited to the reusable bomber/dropper qualifier.",
+      "DefenseScoop reported the Pentagon expects about $32 million in initial prototype orders for up to 1,200 systems, delivered within five months of an order; no award values have been published."
+    ],
+    "body": [
+      "The Pentagon's Drone Dominance Program (DDP) named four winners of Gauntlet 2.5, its competition for reusable \"bomber\" drones, on Monday, December 14, 2026: Achiever UA, KrateoSky, Swarm Defense and UA Defense Tech. The program's announcement, posted under the Department of War's name, lists the winners in alphabetical order and does not rank them, unlike earlier Drone Dominance rounds. DefenseScoop and Defense Daily reported the results on December 15.",
+      "Gauntlet 2.5 is a side branch of the Drone Dominance Program, which until now had bought small one-way attack drones. The program launched the effort, which it calls Mission C, on July 20, 2026 with a request for solutions for reusable bomber/dropper platforms, saying warfighters need added strike capability that is low cost, scalable and backed by a resilient supply chain. The request closed on August 10, according to the NSTXL consortium's opportunity page. DefenseScoop described the systems as much smaller than crewed bombers and small enough to be carried by troops or light combat vehicles.",
+      "The field narrowed in stages. DDP invited 17 companies to a qualifier at Camp Grayling, Michigan, originally planned for October; it postponed the event on October 9, and the qualifier began on November 7. Twelve companies took part and eight advanced to the military-operated Gauntlet, which began on November 13. Besides the four winners, the finalists were Areya Corporation, Grim Tech, Meta Bureau US and UFORCE USA Services. Both stages were run by the Pentagon's Test Resource Management Center, DDP said. Shephard reported in November that all but two of the eight finalists were Ukrainian and described Swarm Defense as a U.S. manufacturer; DDP's announcement does not give the companies' nationalities.",
+      "Money and quantities are modest next to the rest of the program. When it launched Mission C in July, DDP said it would award approximately $30 million in initial prototype orders, with more orders planned in later phases, under an advance market commitment in which the department posts quantities and prices up front and awards fixed-price prototype deliveries to vendors that meet the Gauntlet requirements. DefenseScoop, citing the request for solutions, put the figure at about $32 million for up to 1,200 prototype systems and associated logistics packages, with all platforms to be delivered within five months of a delivery order. The December 14 announcement gives no order values or quantities per company, and AerospaceQuant found no contract announcement for the orders yet.",
+      "The buyer is the Drone Dominance Program itself, which posted the Mission C request for solutions through the NSTXL consortium. DefenseScoop said further orders are expected in subsequent phases. The next large round is Gauntlet III at Fort Pickett, Virginia, in March 2027, where DDP said on December 9 that 14 drones from 10 companies will compete for an order of up to 100,000 drones for the services. By comparison, DDP said after Gauntlet II in September that it would order 60,000 one-way attack drones from that round's top performers.",
+      "The results came a day before Defense Secretary Pete Hegseth laid out eight Drone Dominance product lines, covered in AerospaceQuant's story \"Hegseth Names Eight Drone Dominance Product Lines, $4.9B for Counter-Drone,\" and three days after the Pentagon named the winners of a separate drone software contest, covered in \"Anduril, Palantir and SpaceX Beat 200+ Entries for DIU Drone Fleet Software.\" Drone and counter-drone awards are tracked on the Defense Programs & Contracts desk, and the listed primes' SEC financials are on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Drone Dominance Gauntlet 2.5 (Mission C) milestones, per DDP announcements",
+          "items": [
+            {
+              "date": "Jul 20",
+              "title": "DDP launches RFS 2.5",
+              "detail": "Reusable bomber/dropper platforms; about $30M in initial prototype orders planned"
+            },
+            {
+              "date": "Aug 10",
+              "title": "Request for solutions closes",
+              "detail": "Per the NSTXL opportunity page"
+            },
+            {
+              "date": "Sep 21",
+              "title": "17 companies invited",
+              "detail": "Qualifier planned at Camp Grayling, Mich., in October"
+            },
+            {
+              "date": "Oct 9",
+              "title": "Start postponed",
+              "detail": "Moved to early November"
+            },
+            {
+              "date": "Nov 7",
+              "title": "Qualifier begins",
+              "detail": "12 companies took part"
+            },
+            {
+              "date": "Nov 13",
+              "title": "Gauntlet 2.5 begins",
+              "detail": "8 finalists advance"
+            },
+            {
+              "date": "Dec 14",
+              "title": "4 winners announced",
+              "detail": "Achiever UA, KrateoSky, Swarm Defense, UA Defense Tech"
+            },
+            {
+              "date": "Mar 2027",
+              "title": "Gauntlet III at Fort Pickett, Va.",
+              "detail": "Order of up to 100,000 drones at stake"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Drone Dominance Program (U.S. Department of War): Gauntlet 2.5 Winners Announced (Dec. 14, 2026)",
+        "url": "https://drone-dominance.io/announcements.html?post=gauntlet-25-winners-announced"
+      },
+      {
+        "label": "Drone Dominance Program: DDP Bomber Qualifier: 8 Companies Advance to Gauntlet 2.5 (Nov. 10, 2026)",
+        "url": "https://drone-dominance.io/announcements.html?post=ddp-bomber-qualifier-8-companies-advance"
+      },
+      {
+        "label": "Drone Dominance Program: DDP Launches RFS 2.5: Reusable Bomber/Dropper Platforms (July 20, 2026)",
+        "url": "https://drone-dominance.io/announcements.html?post=rfs-2-5-bomber-dropper-platforms"
+      },
+      {
+        "label": "DefenseScoop: 4 vendors win drone 'bomber' competition as Pentagon prepares to buy new robotic attack capabilities (Jon Harper, Dec. 15, 2026)",
+        "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/"
+      },
+      {
+        "label": "Defense Daily: Achiever, KrateoSky, Swarm Defense and UA Defense Tech Win Drone Bomber Gauntlet (Cal Biesecker, Dec. 15, 2026)",
+        "url": "https://www.defensedaily.com/achiever-krateosky-swarm-defense-and-ua-defense-tech-win-drone-bomber-gauntlet/unmanned-systems/"
+      },
+      {
+        "label": "Shephard: Pentagon's bomber UAV trials test how fast industry can respond (Kim Moore, Nov. 25, 2026)",
+        "url": "https://shephardmedia.com/news/air-warfare/pentagons-bomber-uav-trials-test-how-fast-industry-can-respond/"
+      },
+      {
+        "label": "NSTXL: Drone Dominance opportunity page",
+        "url": "https://nstxl.org/opportunity/drone-dominance/"
+      }
+    ],
+    "image": "/images/pentagon-names-4-drone-bomber-winners-plans-about-32m-in-prototype-orders-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "esa-ministers-back-260m-euro-shift-to-start-europes-own-crew-spacecraft",
+    "title": "ESA Ministers Back €260M Shift to Start Europe's Own Crew Spacecraft",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-15T19:41:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "ESA members meeting in Rome moved €260M of existing exploration funds, €100M of it to prepare a European crew vehicle for low Earth orbit. The full program faces a funding vote in 2028.",
+    "keyTakeaways": [
+      "ESA ministers in Rome adopted the Resolution on Boosting European Space Exploration on December 15, 2026, reallocating €260 million already subscribed to ESA's E3P exploration program; it is not new money.",
+      "€100 million goes to preparing a European crew transportation capability to and from low Earth orbit, with an invitation to tender for the first phase due immediately and Ariane 6 as the reference launcher.",
+      "The resolution does not approve the full program: development and qualification flights go to ministers at the 2028 Council (CM28), and European Spaceflight reports ESA puts the full capability at about €9 billion."
+    ],
+    "body": [
+      "Ministers from the European Space Agency's member states, meeting in Rome on December 15, 2026, adopted a Resolution on Boosting European Space Exploration that starts work on a European spacecraft able to carry astronauts to and from low Earth orbit. The resolution reallocates 260 million euros (at 2025 economic conditions) within funds already subscribed to ESA's E3P exploration program, so it adds no new money. ESA Director General Josef Aschbacher called it \"a historic decision.\"",
+      "The resolution splits the money three ways: 100 million euros to prepare a crew transportation capability; 100 million euros for robotic Moon missions by 2030, namely Luna Bridge leading to a twin mission with Japan, plus reorienting the already built Gateway habitation element toward low Earth orbit or lunar surface infrastructure; and 60 million euros on top of planned industrial work on European Service Modules 7 and 8 for NASA's Orion, as part of an overall agreement with NASA on Artemis. ESA said Ariane 6 is the reference launch system for crew transport, while preserving competition and compatibility with other European launchers.",
+      "For the crew vehicle, member states agreed to issue an invitation to tender for the first phase of a European \"end-to-end human space transportation capability\" immediately after the resolution's adoption, considering different procurement models. The text asks the Director General to weigh demand- and service-oriented, institutional or hybrid procurement with open competition as the guiding principle, \"considering also progress and lessons learned of the LEO Cargo Return Service,\" the cargo vehicle program the same resolution backs toward operational service. It also asks for options for future heavy-lift launch capacity, participation in commercial and partner-led stations after the International Space Station retires, and studies of a European-led human-tended outpost in orbit.",
+      "The motive is dependence on other nations for crew launches. In comments reported by The Irish Times on the morning of the vote, Aschbacher said \"Today we have three countries who can launch astronauts to space: China, Russia and the United States,\" adding that \"China and Russia today are not an option.\" The resolution itself calls a European crew capability \"indispensable for Europe to move from customer to provider\" and says Europe should pursue autonomous capabilities for human transport to low Earth orbit while still using international and commercial partnerships.",
+      "The money comes from existing programs. European Spaceflight reported that the 260 million euros was freed after NASA dropped the Gateway and Mars Sample Return programs and agreed to provide launch services for ESA's Rosalind Franklin rover, whose 2028 launch the resolution names as Europe's immediate Mars priority.",
+      "The real test comes in 2028. The resolution does not approve a full crew program; it tells the Director General to bring proposals, including development and qualification flights for the crew system, to the Council at Ministerial level in 2028 (CM28). European Spaceflight reported that ESA estimates an end-to-end crew transportation capability could cost about 9 billion euros, with funding sought in stages at the 2028, 2031 and 2034 ministerials and a first crewed flight targeted by 2036. The Irish Times separately reported Aschbacher's estimate of about 10 billion euros over 10 years for a European program, against roughly 6 billion euros to rent US commercial services over the same period. Neither figure has been funded.",
+      "Ariane 6, the reference launcher named in the resolution, is profiled on AerospaceQuant's Ariane 6 vehicle page, and upcoming flights are tracked in the Launch Tracker."
+    ],
+    "sources": [
+      {
+        "label": "ESA: Resolution on Boosting European Space Exploration (adopted Dec. 15, 2026), PDF",
+        "url": "https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf"
+      },
+      {
+        "label": "ESA: ESA Member States make historic decision for Europe's future in space exploration (Dec. 15, 2026)",
+        "url": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+      },
+      {
+        "label": "ESA: ESA Intermediate Ministerial Meeting 2026 (Rome, Dec. 15, 2026)",
+        "url": "https://www.esa.int/events/esa-intermediate-ministerial-meeting-2026"
+      },
+      {
+        "label": "European Spaceflight: Europe's Bid for Independent Human Spaceflight Faces Its Real Test in 2028 (Dec. 15, 2026)",
+        "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028"
+      },
+      {
+        "label": "The Irish Times: Europe bids to end dependence on US for space flight (Dec. 15, 2026)",
+        "url": "https://www.irishtimes.com/world/europe/2026/12/15/europe-bids-to-end-dependence-on-us-for-space-flight/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "How ESA reallocated €260 million at the Rome ministerial (€ millions)",
+          "categories": [
+            "Crew transportation preparation",
+            "Robotic Moon missions and Gateway habitat reuse",
+            "Extra work on Orion service modules 7 and 8"
+          ],
+          "series": [
+            {
+              "name": "€ millions (2025 economic conditions)",
+              "data": [
+                100,
+                100,
+                60
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Reallocation of existing contributions within ESA's E3P exploration program, per Section 31 of the Resolution on Boosting European Space Exploration adopted Dec. 15, 2026. Amounts at 2025 economic conditions. Source: ESA."
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Ministers have given ESA a mandate to develop autonomous European capabilities in space exploration.",
+          "attribution": "Josef Aschbacher",
+          "role": "Director General, European Space Agency"
+        }
+      }
+    ],
+    "imagePrompt": "A sleek white conical crew capsule with a dark heat shield sits atop a tall white rocket on a coastal launch pad at dawn, tropical forest and calm sea in the background, soft pink and orange sky, service tower beside the rocket, photorealistic, 16:9 landscape. No text, no letters, no logos, no readable insignia, no flags, no real people, no named landmarks.",
+    "imageAlt": "Illustration: a white conical crew capsule atop a rocket on a coastal launch pad at dawn",
+    "image": "/images/esa-ministers-back-260m-euro-shift-to-start-europes-own-crew-spacecraft-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "blue-origin-renames-blue-ring-spacecraft-raven-ahead-of-early-2027-launch",
+    "title": "Blue Origin Renames Blue Ring Spacecraft Raven Ahead of Early 2027 Launch",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-15T19:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Blue Ring is now Raven. Its first operational mission, Raven-1, is listed for New Glenn's return to flight no earlier than January 2027, carrying Scout Space and OpTech space-tracking sensors.",
+    "keyTakeaways": [
+      "Blue Origin has renamed its Blue Ring space mobility vehicle Raven, Aviation Week reported on December 15, 2026; the spacecraft is in thermal vacuum testing.",
+      "Raven-1 is listed in Launch Library 2 for New Glenn no earlier than January 2027 (month only, day not set) from Launch Complex 36A at Cape Canaveral, bound for geostationary transfer orbit.",
+      "The mission carries Scout Space's Owl and Optimum Technologies' Caracal space domain awareness sensors plus Blue Origin's own payloads."
+    ],
+    "body": [
+      "Blue Origin has renamed its Blue Ring space mobility vehicle Raven, Aviation Week reported on December 15, 2026. The outlet described Raven as Blue Origin's first operational multipurpose satellite and payload hosting platform and said the spacecraft is undergoing thermal vacuum testing ahead of New Glenn's return-to-flight mission, which it said is targeted for early 2027.",
+      "Launch Library 2 lists the mission as Raven-1 on New Glenn, no earlier than January 2027, with only the month set, from Launch Complex 36A at Cape Canaveral Space Force Station, as of December 15, 2026. Its listing describes Raven as a hybrid solar electric and chemical propulsion spacecraft and says the first mission will test operations in geostationary transfer orbit and then after reaching geostationary orbit.",
+      "The mission has outside payloads. Via Satellite reported in November 2025 that the first operational Blue Ring mission would carry Optimum Technologies' Caracal optical payload, built to gather data on resident space objects and orbital activity, along with Scout Space's Owl sensor and Blue Origin's in-house payloads, and would track and characterize objects in geostationary orbit. Caracal follows a 2024 award to Optimum Technologies from the U.S. Space Force's Tactically Responsive Space program. Launch Library 2 describes Owl as supporting the Space Force's space control mission set. At that time the mission was set to launch in 2026.",
+      "The slip into 2027 follows trouble for New Glenn. The rocket's most recent flight, on April 19, 2026, launched AST SpaceMobile's BlueBird 7 but left it in an unusable lower orbit, according to Launch Library 2, and Aviation Week calls the upcoming flight a return-to-flight mission.",
+      "Blue Origin's own announcement of the new name could not be reached by AerospaceQuant, so the company's stated reason for the name and any new customer details are not confirmed here. No contract values for the Owl or Caracal payloads have been disclosed in the sources reviewed.",
+      "New Glenn's specifications are on AerospaceQuant's New Glenn vehicle page, and the Raven-1 date is tracked in the Launch Tracker."
+    ],
+    "sources": [
+      {
+        "label": "Aviation Week: Blue Origin Renamed Raven Spacecraft In Testing Prior To Launch (Dec. 15, 2026)",
+        "url": "https://aviationweek.com/space/launch-vehicles-propulsion/blue-origin-renamed-raven-spacecraft-testing-prior-launch"
+      },
+      {
+        "label": "Launch Library 2: New Glenn | Raven-1 (accessed Dec. 15, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/a5e81552-ecdd-4d89-b6bd-b594e22ca891/"
+      },
+      {
+        "label": "Via Satellite: Blue Origin to Integrate Optical Payload on Blue Ring Vehicle for Space Domain Awareness Mission (Nov. 26, 2025)",
+        "url": "https://www.satellitetoday.com/technology/2025/11/26/blue-origin-to-integrate-optical-payload-on-blue-ring-vehicle-for-space-domain-awareness-mission/"
+      }
+    ],
+    "imagePrompt": "A boxy, gold-foil-wrapped spacecraft with a ring of small payload ports and two long dark blue solar array wings, drifting high above Earth with the planet's curved limb and thin blue atmosphere below, a faint glow from an electric thruster, deep black space, photorealistic, 16:9 landscape. No text, no letters, no logos, no readable insignia, no flags, no real people, no named landmarks.",
+    "imageAlt": "Illustration: a gold-foil-wrapped spacecraft with long solar arrays high above Earth",
+    "image": "/images/blue-origin-renames-blue-ring-spacecraft-raven-ahead-of-early-2027-launch-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "trump-tells-erdogan-turkey-fully-qualifies-for-f-35s-after-s-400-pledge",
     "title": "Trump Tells Erdogan Turkey 'Fully Qualifies' for F-35s After S-400 Pledge",
     "category": "Defense Programs & Contracts",
@@ -1471,13 +1797,14 @@
     "publishedAt": "2026-12-14T22:40:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "NASA opened media accreditation for Starliner-1, an uncrewed engineering flight to the ISS as early as January 2027; no official launch date is set yet.",
+    "excerpt": "ULA began stacking the Atlas V for Starliner-1 on Dec. 12; NASA says the uncrewed flight could go as early as January 2027, with no official launch date yet.",
     "keyTakeaways": [
+      "Update (Dec 15): ULA began stacking the Atlas V for Starliner-1 at Space Launch Complex 41 on December 12, NASA said; no official launch target date has been set.",
       "NASA said on December 14 that Boeing's uncrewed Starliner-1 could fly to the International Space Station as early as January 2027 on a ULA Atlas V from Space Launch Complex 41; an official target date has not been set.",
-      "Starliner-1 is an engineering mission that also carries some cargo; it will test thermal fixes to the service module after the 2024 Crew Flight Test, which NASA later declared a Type A mishap.",
-      "NASA plans to return astronauts to Starliner on Starliner-2 by 2028, and to certify Vulcan for the program after Atlas V's final flight; Vulcan has had no return-to-flight date since its November 15 failure."
+      "Starliner-1 is an engineering mission that also carries some cargo; it will test thermal fixes to the service module after the 2024 Crew Flight Test, which NASA later declared a Type A mishap."
     ],
     "body": [
+      "Update (Dec 15): United Launch Alliance has started building the rocket. NASA said in a December 14 Commercial Crew blog post that ULA began stacking the Atlas V for Starliner-1 on Saturday, December 12, moving the first-stage booster from its Advanced Spaceflight Operations Center to the Vertical Integration Facility at Space Launch Complex 41. Over the next month, teams plan to add the Centaur upper stage and two solid rocket boosters and run a series of tests before Boeing's Starliner is installed on top. NASA repeated that no official launch target date has been set. Separately, SpaceX CEO Elon Musk replied on X on December 14 to a clip of former Crew Flight Test commander Butch Wilmore recounting the 2024 thruster failures, writing, \"This is why SpaceX had to rescue the astronauts,\" as reported by Yahoo Finance and TipRanks. NASA and Boeing have not publicly responded to the post, and it does not change the Starliner-1 plan.",
       "Boeing's Starliner is heading back to the launch pad, without a crew. NASA opened media accreditation on December 14 for Starliner-1, saying NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner to the International Space Station as early as January 2027. The agency calls it an engineering mission that will evaluate the system's technical performance and inform spacecraft redesigns needed for crew rotation flights as early as 2028. The capsule will also carry some cargo and supplies to the station.",
       "Starliner-1 will launch on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. NASA said mission teams are completing readiness assessments and that an official launch target date has not been set. Media must apply for credentials by 11:59 p.m. on Friday, December 18, a deadline NASA said protects launch opportunities throughout January. As of December 14, Launch Library 2 lists Atlas V N22 | Starliner-1 with a no-earlier-than date of January 14, 2027, at day precision and status To Be Determined.",
       "The flight will be Starliner's first since its Crew Flight Test. That mission launched NASA astronauts Butch Wilmore and Suni Williams on June 5, 2024, the spacecraft's third orbital flight. On June 6, as Starliner approached the station, NASA and Boeing found helium leaks and problems with its reaction control thrusters. A mission planned for eight to 14 days stretched to 93, and NASA brought the capsule home empty, landing at White Sands Space Harbor, New Mexico, at 10:01 p.m. MDT on September 6, 2024. Wilmore and Williams returned on SpaceX's Crew-9 in March 2025.",
@@ -1506,11 +1833,23 @@
       {
         "label": "Launch Library 2: Atlas V N22 | Starliner-1 launch record",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/"
+      },
+      {
+        "label": "NASA Commercial Crew blog: ULA Team Begins Early Atlas V Preps for NASA's Boeing Starliner-1 (Dec. 14, 2026)",
+        "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/14/ula-team-begins-early-atlas-v-preps-for-nasas-boeing-starliner-1/"
+      },
+      {
+        "label": "Yahoo Finance: Shots Fired: Musk Says Starliner Is \"Why SpaceX Had to Rescue the Astronauts\" (Dec. 14, 2026)",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/shots-fired-musk-says-starliner-194757919.html"
+      },
+      {
+        "label": "TipRanks: Musk Says Boeing's Starliner Thruster Failures Show \"Why SpaceX Had to Rescue the Astronauts\" (Dec. 15, 2026)",
+        "url": "https://www.tipranks.com/news/spcx-stock-ticks-up-as-musk-says-boeings-starliner-thruster-failures-show-why-spacex-had-to-rescue-the-astronauts"
       }
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "agenda": {
           "title": "Starliner's road back to the station",
           "items": [
@@ -1535,6 +1874,11 @@
               "detail": "NASA eyes December 2026 or January 2027; Starliner-2 crew by 2028."
             },
             {
+              "date": "Dec 12, 2026",
+              "title": "Atlas V stacking begins",
+              "detail": "ULA starts stacking the Starliner-1 rocket in the Vertical Integration Facility at SLC-41."
+            },
+            {
               "date": "NET Jan 2027",
               "title": "Starliner-1 launch",
               "detail": "Atlas V from SLC-41; no official target date yet. Launch Library 2: NET Jan 14 (TBD)."
@@ -1543,7 +1887,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "figure": {
           "src": "/images/news/fig/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-1.jpg",
           "alt": "iss071e182982",
@@ -1553,7 +1897,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "quote": {
           "text": "Starliner's next flight is a critical step on the path to achieving full system certification and ensuring a sustained human presence in low Earth orbit.",
           "attribution": "Dana Weigel",
@@ -1563,7 +1907,8 @@
     ],
     "image": "/images/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "imageAlt": "Illustration: a capsule atop a rocket on a coastal launch pad at blue hour"
+    "imageAlt": "Illustration: a capsule atop a rocket on a coastal launch pad at blue hour",
+    "updatedAt": "2026-12-15T19:50:00Z"
   },
   {
     "slug": "space-command-nominee-says-us-commanders-not-spacex-will-run-starshield",
@@ -5364,27 +5709,36 @@
   },
   {
     "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
-    "title": "Rocket Lab Presses FCC on $8B Iridium Deal With 1,000-Beam Satellites",
+    "title": "Rocket Lab Wins FCC Approval for $8B Iridium Deal and Its L-Band Spectrum",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-12T11:45:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites-ai.jpg",
     "imageAlt": "Illustration: a satellite projecting a honeycomb of spot beams onto Earth",
-    "excerpt": "In a December 9 letter in FCC GN Docket 26-257, Rocket Lab asked for prompt approval of its $8 billion Iridium deal and, per reports, described next-generation satellites with 1,000+ beams.",
+    "excerpt": "The FCC approved Rocket Lab's roughly $8 billion Iridium acquisition on December 15, ending its review. Foreign approvals remain; Rocket Lab has said the deal should close in 2027.",
     "keyTakeaways": [
-      "Rocket Lab filed an ex parte letter dated December 9, 2026 in FCC GN Docket 26-257 asking for prompt approval of the transfer of control of Iridium's licenses; it describes the deal as unopposed.",
-      "Rocket Lab's 10-Q puts the Iridium deal at $54 per share in cash and stock, an enterprise value of about $8.0 billion, agreed on June 28, 2026.",
-      "According to reports on the 10-page letter, next-generation Iridium satellites would go from 48 beams to more than 1,000 and reuse frequencies about four times as often, for roughly 1,000 times the capacity per satellite."
+      "The FCC approved Rocket Lab's (RL Space's) acquisition of Iridium on December 15, 2026, covering 8 MHz of L-band spectrum for direct-to-device service, 66 satellites and ground facilities; the FCC said this concludes its review.",
+      "Rocket Lab's 10-Q puts the deal at $54 per Iridium share in cash and stock, an enterprise value of about $8.0 billion; certain foreign approvals remain and closing is expected in 2027.",
+      "Before the approval, Rocket Lab told the FCC in a December 9 letter that next-generation Iridium satellites would go from 48 beams to more than 1,000, per reports on the filing; those are company projections."
     ],
     "body": [
-      "Rocket Lab has asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contains no opposition and no transaction-specific harm. SpaceX and Globalstar have both filed in the docket.",
+      "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions, and AerospaceQuant has not reviewed the order itself. What's next: in its quarterly report for the period ended September 30, Rocket Lab said the transaction also required certain foreign regulatory approvals and other customary closing conditions and was expected to close in 2027. Neither company had filed a closing announcement with the SEC as of December 15.",
+      "Rocket Lab had asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contained no opposition and no transaction-specific harm. SpaceX and Globalstar both filed in the docket.",
       "The two companies signed the merger agreement on June 28, 2026. Rocket Lab's quarterly report for the period ended September 30 says it agreed to buy all outstanding Iridium shares for $54 per share in a cash and stock transaction, an enterprise value of about $8.0 billion, requiring more than $3.0 billion in cash. Iridium runs a 66-satellite low Earth orbit constellation providing mobile-satellite service in the 1617.775-1626.5 MHz band to more than 2.55 million subscribers, according to the FCC's public notice.",
       "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
-      "The deal would pair Iridium's L-band spectrum and subscriber base with Rocket Lab's spacecraft manufacturing and launch business. Rocket Lab reported remaining backlog of about $3.57 billion as of September 30, 2026, and said in November that it had fully funded the acquisition and won Iridium shareholder approval.",
+      "The deal would pair Iridium's L-band spectrum and subscriber base with Rocket Lab's spacecraft manufacturing and launch business. Rocket Lab reported remaining backlog of about $3.57 billion as of September 30, 2026, and said in November that it had fully funded the acquisition. Iridium stockholders approved the merger on September 24, and the Hart-Scott-Rodino waiting period expired on August 12, according to the 10-Q.",
       "Model L-band, S-band and Ku-band link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
+      {
+        "label": "FCC press release: FCC Approves RL Space's $8 Billion Acquisition of Iridium (Dec 15, 2026), as posted by Light Reading",
+        "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt4e764dbefe8a33ae/6b2190a09d42bab2603e8f8a/FCC_approves_Rocket_Lab-Iridium_PR_12-15-2026.pdf"
+      },
+      {
+        "label": "Light Reading: FCC approves Rocket Lab-Iridium deal (Dec 15, 2026)",
+        "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal"
+      },
       {
         "label": "FCC ECFS, GN Docket 26-257: Rocket Lab ex parte letter on the Iridium transaction (dated Dec 9, 2026)",
         "url": "https://www.fcc.gov/ecfs/document/26110086945/1"
@@ -5406,7 +5760,18 @@
         "url": "https://wisevoter.com/world/us/2026/12/11/rocket-lab-fcc-iridium-acquisition"
       }
     ],
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-15T19:50:00Z",
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "More critically, our decision will create a strong competitor that has committed to putting its spectrum to a higher, better, and more productive use, consistent with the policies articulated by this FCC.",
+          "attribution": "Brendan Carr",
+          "role": "Chairman, Federal Communications Commission"
+        }
+      }
+    ]
   },
   {
     "slug": "spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award",
