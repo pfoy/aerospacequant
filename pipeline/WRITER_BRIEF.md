@@ -31,7 +31,7 @@ Exploration; a launch *contract* award is Defense Programs & Contracts). The lis
 - Cite the exact page (the specific contract announcement, release, filing or docket), never a homepage like
   `https://www.congress.gov/` or `https://www.rtx.com/news`. Never news.google.com redirects.
 - If a page blocks you (403/401), do not use search-snippet text as fact: find another official source or drop the
-  claim. Never use the owner's Chrome. If the story can't be verified, skip it and say why.
+  claim. Writers never open Chrome (only the desk does, for Gemini covers). If the story can't be verified, skip it and say why.
 - Launch times: quote them in UTC with the date, say "no earlier than" (NET) for anything not yet flown, and check
   the current NET in Launch Library 2 (`https://ll.thespacedevs.com/2.2.0/launch/upcoming/`) right before you finish.
 - Numbers from our data files are dated: say "as of <date>" for telemetry and manifest counts.
@@ -49,13 +49,18 @@ Exploration; a launch *contract* award is Defense Programs & Contracts). The lis
   Desk" or "AerospaceQuant Defense Desk". `readTime`: "N min read". 3 `keyTakeaways`. `excerpt` <= 200 chars.
 - `body`: 4-8 plain-text paragraphs (no HTML, no markdown). The last paragraph may point readers to the relevant
   tracker or calculator by name.
-- **Cover** (`image`, `imageAlt`, `imageCredit`, `imageCreditUrl`): a real photo, never AI-generated, never reused
-  from another story. First choice: a NASA photo via `python3 pipeline/news_figures.py --nasa-search "<query>"`
-  then `--nasa <nasa_id> --slug <slug> --cover` (downloads it and fills the credit). Otherwise a US government
-  public-domain photo (Space Force, DoD/DVIDS, NOAA, FAA) or a Wikimedia Commons file (CC0/PD/CC BY/CC BY-SA,
-  >= 1200 px wide, license checked via the Commons API), saved as `public/images/<slug>.jpg` with credit filled
-  in. Company press photos only when the company's terms allow editorial use; say so in the credit. `imageAlt`
-  says what the photo actually shows (and "File photo:" when it shows an earlier event).
+- **Cover** (owner 2026-12-15: we use Gemini covers like RatesQuant, plus real photos where they fit). Two paths:
+  1. **Real photo of the actual event or thing** (this launch, this test, this spacecraft, this program's official
+     photo): a NASA photo via `python3 pipeline/news_figures.py --nasa-search "<query>"` then
+     `--nasa <nasa_id> --slug <slug> --cover`, or a US government public-domain / Commons (CC0/PD/CC BY/CC BY-SA,
+     >= 1200 px, license checked) photo saved as `public/images/<slug>.jpg` with `image`, `imageAlt`, `imageCredit`,
+     `imageCreditUrl` filled. Never reused from another story.
+  2. **Otherwise (contracts, deals, policy, earnings, or only a generic "file photo" exists): a Gemini cover.** Leave
+     `image` unset and give `imagePrompt`: one concrete photorealistic scene that fits the story (e.g. "a Patriot
+     launcher battery on a snowy European airfield at dusk"), no text, no logos, no readable insignia, no real
+     people, no named landmarks (Gemini refuses them), and not a scene recent covers used (`python3
+     pipeline/news_covers.py --prompts`). Also give `imageAlt` describing that scene. The desk generates it in
+     Gemini in Chrome; writers never open Chrome themselves.
 - Finish with `python3 pipeline/news_qa.py <your-slug>` and fix every FAIL. Read the NOTEs.
 
 ## Visuals where they fit (adapted from MLQ.ai's and DollarQuant's newsroom rules)

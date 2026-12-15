@@ -47,12 +47,22 @@ one number + surprise/conflict, published fast. Headlines per WRITER_BRIEF.md (e
 4. **Write.** General-purpose writer agents in parallel, 1-3 items each, prompt: "Read and follow
    pipeline/WRITER_BRIEF.md. Today is <date>. Items: <desk, primary-source lead URL, angle, internal links>.
    Insert/patch only with `python3 pipeline/news_upsert.py <file>` (locked; never hand-edit news.json). Do not
-   build, commit or deploy. Never use the owner's Chrome; never work around a 403." Writers re-check news.json
+   build, commit or deploy. Never open Chrome (the desk makes Gemini covers); never work around a 403." Writers re-check news.json
    titles right before writing.
+4b. **Gemini covers (owner 2026-12-15, same as RatesQuant SKILL.md step 5).** `python3 pipeline/news_covers.py --todo`
+   lists new stories with no cover or only a generic "File photo" one. Load the Chrome tools (one ToolSearch), open a
+   NEW tab at gemini.google.com and check the signed-in account (avatar, top right): peter.foy5 Google account
+   first, peter@mlq.ai as backup, **never a dealroom.co account** (if only that is signed in, stop and ask in chat).
+   One prompt per image, "Generate an image: <imagePrompt>" (Landscape 16:9). Reject any result with text, logos,
+   garbled insignia or a person as the focus; regenerate once with a tighter prompt. Batch with an in-page loop
+   (fill `rich-textarea .ql-editor` via `document.execCommand('insertText', ...)`, Enter, wait for a new `img` with
+   naturalWidth > 500, keep it as a Blob via canvas.toBlob), then download each with `<a download="aq_<slug>.jpg">`
+   to ~/Downloads, LOOK at every image, run `python3 pipeline/news_covers.py <slug> ~/Downloads/aq_<slug>.jpg` and
+   delete the download. Close the tab when done. Real photos of the actual event stay; don't replace them.
 5. **Review + QA.** Remove anything a writer flags unverified. `python3 pipeline/news_figures.py` then
    `python3 pipeline/news_qa.py <every new/updated slug>`: no FAIL, act on every NOTE. Spot-read one story.
 6. **Build.** `npm run build && python3 scripts/check_facts.py`.
-7. **Commit.** Stage only the new/updated `src/data/news.json`, `public/images/<slug>.jpg`, `public/images/news/fig/*`
+7. **Commit.** Stage only the new/updated `src/data/news.json`, `public/images/<slug>.jpg` (photo or Gemini cover), `public/images/news/fig/*`
    and pipeline files you changed. Message `newsroom: <label> <YYYY-MM-DD HH:MM> UTC (N new, M updated)` +
    `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Prefix with
    `GIT_AUTHOR_NAME="Peter Foy" GIT_AUTHOR_EMAIL="peterfoy@Peters-MacBook-Pro.local" GIT_COMMITTER_NAME="Peter Foy" GIT_COMMITTER_EMAIL="peterfoy@Peters-MacBook-Pro.local"`. Never push.
