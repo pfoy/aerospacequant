@@ -1,5 +1,89 @@
 [
   {
+    "slug": "house-rejects-1-14-trillion-ndaa-rule-212-216-second-failure-in-a-week",
+    "title": "House Rejects $1.14 Trillion NDAA Rule 212-216, Second Failure in a Week",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-15T23:09:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic dusk view of an empty, columned government building colonnade in winter, wet stone steps and bare trees, warm light glowing from tall windows, overcast sky, no people, no text, no flags, no seals, no recognizable landmark",
+    "imageAlt": "Illustration: an empty columned government building at dusk in winter, with wet stone steps and lit windows.",
+    "excerpt": "The House voted 212-216 on Dec. 15 against the rule for the FY2027 NDAA, days before its holiday break. Four Republicans joined every voting Democrat, per the House Clerk.",
+    "keyTakeaways": [
+      "The House rejected H.Res. 1699, the rule to bring the FY2027 NDAA (H.R. 11244) to the floor, 212-216 on December 15, according to House Clerk roll call 359. It was the second failed NDAA rule in less than a week.",
+      "Republicans Burchett, Davidson, Massie and Spartz voted no with all 212 voting Democrats. Breaking Defense reported Democrats objected because the bill does not restrict U.S. operations against Iran.",
+      "Lawmakers are scheduled to leave for the holidays by the end of the week and the bill's path this session is unclear, Breaking Defense reported. A new Democratic-controlled Congress arrives in January."
+    ],
+    "body": [
+      "The fiscal 2027 National Defense Authorization Act has no clear route to enactment this year after the House on Tuesday, December 15, again rejected the procedural rule needed to bring it to the floor. Lawmakers are scheduled to leave for the holidays by the end of the week, and Breaking Defense reported that the bill's path this session is unclear. Senate Majority Leader John Thune said the Senate would \"hopefully\" take up the NDAA if the House passed it, the outlet reported, but offered no plan if it did not.",
+      "The House Clerk's record shows the vote. Roll call 359, on agreeing to H.Res. 1699, the rule providing for consideration of H.R. 11244, the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, failed 212 to 216 at 4:54 p.m. Eastern. Republicans voted 211 to 4 in favor, Democrats voted 212 to 0 against, and one independent voted yes; four members did not vote. The four Republican no votes were Tim Burchett of Tennessee, Warren Davidson of Ohio, Thomas Massie of Kentucky and Victoria Spartz of Indiana. Their stated reasons were not in the reporting we reviewed. Minutes earlier, the House had ordered the previous question on the same rule 213 to 210 (roll call 358).",
+      "It is the second defeat in less than a week. On December 10 the House rejected H.Res. 1691, a rule that bundled the NDAA with a reauthorization of the Foreign Intelligence Surveillance Act, 197 to 224, with 14 Republicans joining Democrats (roll call 351). Breaking Defense reported that the Rules Committee then sent the NDAA and FISA to the floor under separate rules and again rejected an amendment from Rep. Jason Crow (D-Colo.) that would cut off federal funding for the war in Iran. Democrats opposed Tuesday's rule because the bill does not restrict U.S. operations against Iran, Breaking Defense reported. The Clerk's record shows no FISA rule vote on December 15.",
+      "Iran also drives the White House position. As covered in our story \"Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits,\" President Trump said on December 13 he may veto the bill if it restricts military action against Iran, so adding Crow-style language to win Democratic votes would invite a veto, while leaving it out has now cost the rule twice.",
+      "The process was already unusual. Breaking Defense reported that the House and Senate came out of negotiations with two separate versions of the bill rather than a conference report, after leaders disagreed over which non-defense legislation should ride on it. House Armed Services Chairman Mike Rogers (R-Ala.) said he \"would like to have come with a normal conference report,\" adding that it \"wasn't my call.\" The House version includes collective bargaining rights for Pentagon employees and the ROTOR Act aviation safety bill, according to the outlet.",
+      "If the bill slips past this session, it lands with the new Democratic-controlled Congress in January, and AFP has noted that failing to pass an NDAA by year end would break a streak dating to 1961. A January enactment would not be new: Byron Callan of Capital Alpha Partners told Breaking Defense that six of the last 27 defense policy bills were enacted in January. Breaking Defense reports the bill authorizes a record $1.14 trillion for national defense; other outlets have described it as $1.15 trillion.",
+      "For space programs, the stakes are the provisions in our story \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO\": Section 1601 of H.R. 11244 repeals the statutes behind the Space Development Agency and the Space Rapid Capabilities Office. None of it takes effect unless an NDAA is enacted. Compare audited financials for the primes that build Space Force and missile defense systems on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "FY2027 NDAA in the House, December 2026",
+          "items": [
+            {
+              "date": "Dec 10",
+              "title": "Combined NDAA and FISA rule fails 197-224",
+              "detail": "H.Res. 1691; 14 Republicans join Democrats (House Clerk roll call 351)."
+            },
+            {
+              "date": "Dec 13",
+              "title": "Trump says he may veto over Iran limits",
+              "detail": "Remarks reported by Reuters and The Defense Post."
+            },
+            {
+              "date": "Dec 15",
+              "title": "Separate NDAA rule fails 212-216",
+              "detail": "H.Res. 1699; Burchett, Davidson, Massie and Spartz vote no (House Clerk roll call 359)."
+            },
+            {
+              "date": "Week of Dec 14",
+              "title": "House scheduled to leave for the holidays",
+              "detail": "Per Breaking Defense; the bill's path this session is unclear."
+            },
+            {
+              "date": "January 2027",
+              "title": "New Democratic-controlled Congress",
+              "detail": "An unfinished NDAA would carry into the new Congress, per AFP."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "House Clerk roll call 359: H.Res. 1699, On Agreeing to the Resolution, failed 212-216 (Dec. 15, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll359.xml"
+      },
+      {
+        "label": "House Clerk roll call 358: H.Res. 1699, On Ordering the Previous Question, passed 213-210 (Dec. 15, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll358.xml"
+      },
+      {
+        "label": "House Clerk roll call 351: H.Res. 1691, On Agreeing to the Resolution, failed 197-224 (Dec. 10, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll351.xml"
+      },
+      {
+        "label": "Breaking Defense: House scuttles rule to advance $1.1T defense policy bill (Dec. 15, 2026)",
+        "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/"
+      },
+      {
+        "label": "AFP via Arab News: US House blocks $1.15 trillion defense bill amid Iran war dispute (Dec. 11, 2026)",
+        "url": "https://www.arabnews.pk/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3009643"
+      }
+    ],
+    "image": "/images/house-rejects-1-14-trillion-ndaa-rule-212-216-second-failure-in-a-week-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "senate-shelves-laneve-army-chief-nomination-renomination-expected-2027",
     "title": "Senate Shelves LaNeve Army Chief Nomination, Army Expects Renomination",
     "category": "Defense Programs & Contracts",
