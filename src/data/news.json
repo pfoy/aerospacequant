@@ -1795,15 +1795,16 @@
     "title": "Boeing's Uncrewed Starliner-1 Targets January 2027 Launch on Atlas V",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-14T22:40:00Z",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "ULA began stacking the Atlas V for Starliner-1 on Dec. 12; NASA says the uncrewed flight could go as early as January 2027, with no official launch date yet.",
+    "excerpt": "NASA's Administrator account called the 2024 flight \"life-threatening\" and said Starliner flies uncrewed in about a month; ULA began stacking the Atlas V on Dec. 12.",
     "keyTakeaways": [
-      "Update (Dec 15): ULA began stacking the Atlas V for Starliner-1 at Space Launch Complex 41 on December 12, NASA said; no official launch target date has been set.",
+      "Update (Dec 15): NASA's @NASAAdmin account said the 2024 Crew Flight Test put Wilmore and Williams \"in a life-threatening situation\" and that Starliner should fly again uncrewed \"in about a month\"; ULA began stacking the Atlas V on December 12.",
       "NASA said on December 14 that Boeing's uncrewed Starliner-1 could fly to the International Space Station as early as January 2027 on a ULA Atlas V from Space Launch Complex 41; an official target date has not been set.",
       "Starliner-1 is an engineering mission that also carries some cargo; it will test thermal fixes to the service module after the 2024 Crew Flight Test, which NASA later declared a Type A mishap."
     ],
     "body": [
+      "Update (Dec 15, later): NASA's leadership addressed the 2024 flight again on Tuesday. In a December 15 post on the NASA Administrator's official X account, @NASAAdmin, embedded by NASA Watch, the agency said the Crew Flight Test mishap put astronauts Butch Wilmore and Suni Williams \"in a life-threatening situation as they approached the International Space Station.\" The post said the pair regained control and docked, that Starliner suffered another thruster failure on its uncrewed descent before landing at White Sands, and that the crew came home on SpaceX's Crew-9 Dragon. It said one of the Administrator's first priorities was to \"address NASA's responsibility for the decisions leading up to the mishap and how we handled the investigation after the crew came home,\" and that the goal of maintaining two independent crew pathways to low Earth orbit had been allowed to \"override sound judgment and decision-making.\" On timing, it said: \"In about a month, we plan to fly Starliner again on an uncrewed test mission.\" The post gave no launch date, and it restates the findings NASA published in February rather than adding new technical detail. As of December 15, Launch Library 2 still lists Starliner-1 no earlier than January 14, 2027, status To Be Determined.",
       "Update (Dec 15): United Launch Alliance has started building the rocket. NASA said in a December 14 Commercial Crew blog post that ULA began stacking the Atlas V for Starliner-1 on Saturday, December 12, moving the first-stage booster from its Advanced Spaceflight Operations Center to the Vertical Integration Facility at Space Launch Complex 41. Over the next month, teams plan to add the Centaur upper stage and two solid rocket boosters and run a series of tests before Boeing's Starliner is installed on top. NASA repeated that no official launch target date has been set. Separately, SpaceX CEO Elon Musk replied on X on December 14 to a clip of former Crew Flight Test commander Butch Wilmore recounting the 2024 thruster failures, writing, \"This is why SpaceX had to rescue the astronauts,\" as reported by Yahoo Finance and TipRanks. NASA and Boeing have not publicly responded to the post, and it does not change the Starliner-1 plan.",
       "Boeing's Starliner is heading back to the launch pad, without a crew. NASA opened media accreditation on December 14 for Starliner-1, saying NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner to the International Space Station as early as January 2027. The agency calls it an engineering mission that will evaluate the system's technical performance and inform spacecraft redesigns needed for crew rotation flights as early as 2028. The capsule will also carry some cargo and supplies to the station.",
       "Starliner-1 will launch on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. NASA said mission teams are completing readiness assessments and that an official launch target date has not been set. Media must apply for credentials by 11:59 p.m. on Friday, December 18, a deadline NASA said protects launch opportunities throughout January. As of December 14, Launch Library 2 lists Atlas V N22 | Starliner-1 with a no-earlier-than date of January 14, 2027, at day precision and status To Be Determined.",
@@ -1814,6 +1815,14 @@
       "Track the Starliner-1 date on AerospaceQuant's Global Launch Manifest, which follows Launch Library 2 NETs for every scheduled orbital launch, and see the rocket NASA plans to certify next on our Vulcan Centaur vehicle page."
     ],
     "sources": [
+      {
+        "label": "NASA Watch: NASA: A \"Life-threatening Situation\" On Boeing Starliner, embedding @NASAAdmin's post (Dec. 15, 2026)",
+        "url": "https://nasawatch.com/2026/12/15/nasa-a-life-threatening-situation-on-boeing-starliner/"
+      },
+      {
+        "label": "@NASAAdmin on X: Starliner Crew Flight Test statement (Dec. 15, 2026)",
+        "url": "https://x.com/NASAAdmin/status/2132884904115687882"
+      },
       {
         "label": "NASA: NASA Invites Media to Boeing's Starliner Launch (Dec. 14, 2026)",
         "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
@@ -1849,7 +1858,15 @@
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/NASAAdmin/status/2132884904115687882",
+          "caption": "The NASA Administrator's December 15, 2026 post on the Starliner Crew Flight Test mishap."
+        }
+      },
+      {
+        "after": 4,
         "agenda": {
           "title": "Starliner's road back to the station",
           "items": [
@@ -1887,7 +1904,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "figure": {
           "src": "/images/news/fig/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-1.jpg",
           "alt": "iss071e182982",
@@ -1897,7 +1914,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "quote": {
           "text": "Starliner's next flight is a critical step on the path to achieving full system certification and ensuring a sustained human presence in low Earth orbit.",
           "attribution": "Dana Weigel",
@@ -1908,7 +1925,7 @@
     "image": "/images/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "imageAlt": "Illustration: a capsule atop a rocket on a coastal launch pad at blue hour",
-    "updatedAt": "2026-12-15T19:50:00Z"
+    "updatedAt": "2026-12-15T20:50:00Z"
   },
   {
     "slug": "space-command-nominee-says-us-commanders-not-spacex-will-run-starshield",
@@ -5442,26 +5459,44 @@
   },
   {
     "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
-    "title": "Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires",
+    "title": "SpaceX Targets Dec. 20 for Starship Flight 16, First Catch of Both Stages",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:57:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2-ai.jpg",
     "imageAlt": "Illustration: a giant booster firing its engines in a static fire test",
-    "excerpt": "SpaceX says Super Heavy Booster 23 and Ship 43 have finished static fires for Flight 16, the next test after Flight 15's first tower catch of a returning Starship upper stage.",
+    "excerpt": "Starship Flight 16 is set for no earlier than 21:00 UTC Dec. 20, aiming to catch Booster 23 and Ship 43, after reports that the FAA updated SpaceX's Starship launch license.",
     "keyTakeaways": [
-      "SpaceX posted on December 12, 2026 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16.",
-      "Ship 43 completed a single-engine static fire demonstrating a deorbit burn (posted December 5) and a full-duration six-engine static fire (posted December 6).",
-      "Launch Library 2 lists Flight 16 as the fifth Starship V3 flight, carrying Starlink Group 31-3 from Orbital Launch Pad 2, with no fixed launch date as of December 13."
+      "Launch Library 2 lists Starship Flight 16 as Go for Launch no earlier than 21:00 UTC (3 p.m. CT) on December 20, 2026, and on December 15 logged that FAA regulatory approval had been received.",
+      "Drive Tesla reported on December 15, citing a copy of the license, that the FAA issued Starship license VOL 23-129 Rev. 11.0, effective Monday, December 14, authorizing launch and return of Starship-Super Heavy; AerospaceQuant could not read the FAA document itself.",
+      "SpaceX plans to catch both Super Heavy Booster 23 and Ship 43 at Starbase, which would be the first full recovery of an orbital launch system; both stages completed static fires in December, and Ship 43 carries 24 Starlink V3 satellites."
     ],
     "body": [
-      "SpaceX has finished static fire testing on both stages for Starship Flight 16 at Starbase, Texas. In a December 12 post on X, the company said Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16. The upper stage, Ship 43, had already completed a single-engine static fire demonstrating a deorbit burn, posted December 5, and a full-duration six-engine static fire, posted December 6.",
-      "Flight 16 follows Flight 15, which lifted off from Pad 2 on November 13. According to SpaceX's mission summary, Starship reached orbit, deployed 26 Starlink V3 satellites, performed a deorbit burn after more than 20 hours in space and returned to Starbase 22.5 hours after launch, where the tower's arms closed to catch the ship for the first time. The Flight 15 booster did not come back to the tower: its boostback burn ended early due to low fuel mass, with the root cause under investigation, and it diverted itself to an offshore landing burn over the Gulf.",
-      "Launch Library 2's record for the mission describes Flight 16 as the 16th Starship test flight, the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites (Starlink Group 31-3) into low Earth orbit, launching from Orbital Launch Pad 2. As of December 13, the record lists the launch only as December 2026 with no fixed date, and SpaceX's static fire posts did not give one.",
-      "Track Starship Flight 16 alongside 473 scheduled global launches (Launch Library 2, as of December 13) on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
+      "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
+      "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval, according to Launch Library 2's record, which cites SpaceX's Flight 16 mission page. Drive Tesla and Starlust, which quoted SpaceX's announcement, report a 75-minute window opening at 3 p.m. CT, with backup opportunities on December 21 and 22. Launch Library 2's mission description says both the booster and the ship are planned to return to Pad 2 at Starbase to be caught by the tower. \"If successful, this will mark the first full recovery of an orbital launch system,\" SpaceX said, as quoted by Starlust.",
+      "Before the date was set, SpaceX finished static fire testing on both stages at Starbase, Texas. In a December 12 post on X, the company said Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16. The upper stage, Ship 43, had already completed a single-engine static fire demonstrating a deorbit burn, posted December 5, and a full-duration six-engine static fire, posted December 6.",
+      "Flight 16 follows Flight 15, which lifted off from Pad 2 on November 13. According to SpaceX's mission summary, Starship reached orbit, deployed 26 Starlink V3 satellites, performed a deorbit burn after more than 20 hours in space and returned to Starbase 22.5 hours after launch, where the tower's arms closed to catch the ship for the first time. The Flight 15 booster did not come back to the tower: its boostback burn ended early due to low fuel mass, with the root cause under investigation, and it diverted itself to an offshore landing burn over the Gulf. Drive Tesla reports SpaceX says Super Heavy will keep more propellant in reserve for its boostback and landing burns on Flight 16.",
+      "Launch Library 2's record describes Flight 16 as the 16th Starship test flight, the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites (Starlink Group 31-3). The ship is to carry 24 Starlink V3 satellites, three of them fitted with cameras to image Starship's heat shield, and to fly at about 275 km for roughly 14 orbits and more than 22 hours before attempting to return to Starbase for a catch, according to that record.",
+      "Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, NET and FAA approval updates (as of Dec. 15, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+      },
+      {
+        "label": "Drive Tesla: Starship Flight 16 targets catching both stages on December 20 after FAA licence update (Dec. 15, 2026)",
+        "url": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/"
+      },
+      {
+        "label": "Starlust: SpaceX sets December 20 launch window for Starship Flight 16 (Dec. 14, 2026)",
+        "url": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/"
+      },
+      {
+        "label": "SpaceX: Starship Flight 16 mission page",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
       {
         "label": "SpaceX on X: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 (Dec. 12, 2026)",
         "url": "https://x.com/SpaceX/status/2131794819584491979"
@@ -5493,7 +5528,8 @@
           "caption": "SpaceX's December 12 post on the Booster 23 static fire for Flight 16."
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-15T20:45:00Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
