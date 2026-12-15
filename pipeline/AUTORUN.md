@@ -57,8 +57,11 @@ one number + surprise/conflict, published fast. Headlines per WRITER_BRIEF.md (e
    as the focus. Photorealistic." Reject any result with text, logos, garbled insignia or a person as the focus;
    regenerate once with a tighter prompt. Batch with an in-page async loop (the JS tool times out at 45s, so start it
    and poll): fill `[contenteditable="true"]` via `document.execCommand('insertText', ...)`, click
-   `button[aria-label="Send message"]`, wait for a new `img` with naturalWidth > 500, record `Date.now()` per item, click
-   the last `button[aria-label="Download full size"]` (canvas.toBlob fails: tainted). Files land in ~/Downloads as
+   `button[aria-label="Send message"]`, wait for a new `img` with naturalWidth > 500, record `Date.now()` per item, open the
+   image's last visible `button[aria-label="More options"]` and click the menu item whose text ends "Download" (Gemini
+   UI 2026-12-15; menu items are position:fixed, so test visibility with getClientRects(), not offsetParent; older UI
+   had `button[aria-label="Download full size"]`; canvas.toBlob fails: tainted). If two images finish close together,
+   "last" may be the wrong one: download by index and LOOK. Files land in ~/Downloads as
    `Gemini_Generated_Image (N).jpeg`. Other sessions share this account and folder: never move or delete a download
    you cannot prove is yours; match by click time (file mtime within -2..240s of the click), LOOK at every image,
    run `python3 pipeline/news_covers.py <slug> <file>` and delete only our own matched download. Close the tab when done. Real photos of the actual event stay; don't replace them.
