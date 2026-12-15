@@ -4,6 +4,7 @@ import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
+import { reviewedCompany } from '../lib/companyReview';
 import { hasDeep } from '../lib/deep';
 
 export const GET: APIRoute = () => {
@@ -37,7 +38,7 @@ export const GET: APIRoute = () => {
       path: `/vehicles/${v.slug}/`,
       lastmod: today,
     })),
-    ...primesData.companies.filter((c) => hasDeep('defense', c.ticker.toLowerCase())).map((c) => ({
+    ...primesData.companies.filter((c) => hasDeep('defense', c.ticker.toLowerCase()) || reviewedCompany(c)).map((c) => ({
       path: `/defense/${c.ticker.toLowerCase()}/`,
       lastmod: primesMod,
     })),

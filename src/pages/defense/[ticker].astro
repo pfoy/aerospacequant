@@ -1,4 +1,5 @@
 ---
+import { reviewedCompany } from '../../lib/companyReview';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DeepContent from '../../components/DeepContent.astro';
 import { getDeep } from '../../lib/deep';
@@ -96,7 +97,7 @@ const jsonLd = [
 const deep = getDeep('defense', company.ticker.toLowerCase());
 ---
 
-<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd} noindex={!deep}>
+<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd} noindex={!deep && !reviewedCompany(company)}>
   <div class="page-header">
     <p class="eyebrow">
       <a href="/defense/">Defense Primes 10-K</a> / {profile.exchange}: {company.ticker} &middot; CIK {company.cik}
@@ -106,6 +107,7 @@ const deep = getDeep('defense', company.ticker.toLowerCase());
       <span class="badge badge-indigo">{company.segment}</span>
       <span class="badge badge-teal">FY End {company.fiscalYearEnd}</span>
     </div>
+     {reviewedCompany(company) && <a href={'https://data.sec.gov/api/xbrl/companyfacts/CIK'+String(company.cik).padStart(10,'0')+'.json'}>SEC company facts (JSON)</a>}
     <h1>{company.name} ({company.ticker}) SEC 10-K Profile</h1>
     <p class="lead">{profile.summary}</p>
     <p><a href={company.filingUrl}>FY{company.fiscalYear} filing</a> · {company.fiscalYearStart} through {company.fiscalYearEnd} · <a href={'/defense/financials/#'+company.ticker}>Quarterly results</a> · <a href="/defense/#common">Common fiscal year comparison</a></p>

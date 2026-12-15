@@ -284,7 +284,7 @@ export const DEFENSE_PRIME_PROFILES: Record<string, DefensePrimeProfile> = {
   },
   PLTR: {
     ticker: 'PLTR',
-    exchange: 'NYSE',
+    exchange: 'NASDAQ',
     headquarters: 'Denver, Colorado',
     founded: 2003,
     summary:
