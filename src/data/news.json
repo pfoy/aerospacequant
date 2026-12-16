@@ -1,5 +1,103 @@
 [
   {
+    "slug": "eu-signs-letter-with-arianespace-for-22-ariane-6-launches-to-deploy-iris2",
+    "title": "EU Signs Letter With Arianespace for 22 Ariane 6 Launches to Deploy IRIS²",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-16T07:20:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic interior of a bright satellite clean room: a tall stack of flat-panel communications satellites mounted on a cylindrical launch dispenser, white walls, cool overhead lighting, a polished floor, wrapped hardware on stands in the background, no people, no text, no logos, no flags",
+    "imageAlt": "Illustration: a stack of flat-panel communications satellites mounted on a launch dispenser in a bright clean room.",
+    "excerpt": "A Commission official said the EU signed a letter of agreement in October for 22 Ariane 6 launches to deploy the 348-satellite IRIS² network from 2029. Final contracts are still in negotiation.",
+    "keyTakeaways": [
+      "The European Commission signed a letter of agreement with Arianespace in early October 2026 for 22 Ariane 6 launches to deploy IRIS², Commission official Helmut Spitzl said at a December 10 webinar, as reported by European Spaceflight. SpaceNews also reported the agreement.",
+      "Spitzl said the Commission intends to rely exclusively on Arianespace, but the final launch service agreements are still under negotiation. No contract value has been disclosed, and neither the Commission nor Arianespace has issued a release.",
+      "The 22 launches would carry 348 satellites (330 in low Earth orbit, 18 in medium Earth orbit) between 2029 and 2032. ESA put the original 12-year IRIS² concession at €10.6 billion in 2024, before the August 2026 expansion added new costs."
+    ],
+    "body": [
+      "The European Commission has signed a letter of agreement with Arianespace for 22 Ariane 6 launches to deploy IRIS², the EU's planned secure satellite communications network, according to a Commission official speaking at a public webinar on December 10, 2026. European Spaceflight reported on December 14 that Helmut Spitzl of the Commission's Directorate-General for Defence Industry and Space (DG DEFIS) said the letter was signed at the beginning of October and that the Commission intends to rely exclusively on Arianespace to launch the constellation. SpaceNews separately reported, as summarized by SatNews, that a Commission official confirmed the letter of agreement on December 10.",
+      "It is not yet a contract. \"The final launch service agreements are still under negotiation,\" Spitzl said, according to European Spaceflight. No price, Ariane 6 variant (the two-booster Ariane 62 or four-booster Ariane 64) or launch-by-launch manifest has been made public, and neither the Commission nor Arianespace has announced the agreement. European Spaceflight described Spitzl as the IRIS² critical interfaces manager; the webinar's event page lists him as project control and quality manager at DG DEFIS.",
+      "The launches would deploy a constellation the Commission expanded on August 7, 2026, when it signed an implementation agreement with the SpaceRISE consortium of satellite operators SES, Eutelsat and Hispasat. That agreement added 66 satellites, bringing the main constellation to 348: 330 in low Earth orbit and 18 in medium Earth orbit, with first launches brought forward to 2029. According to European Spaceflight, deployment runs in three phases through 2032: 66 low Earth orbit satellites first, then the 18 medium Earth orbit satellites in three batches of six, then the remaining 264 low Earth orbit satellites. SatNews, citing SpaceNews, reported that Airbus builds the first 66 with antennas from MDA Space, OHB builds the medium Earth orbit satellites with SES payloads, and Ectro, formerly Aerospacelab, builds the final 264.",
+      "The open question is whether Ariane 6 can fly often enough. Spitzl acknowledged concerns about a shortage of European launch capacity toward the end of the decade but said the preliminary agreement was negotiated to fit the IRIS² schedule: \"for IRIS2, we do not see any effect.\" Ariane 6 flew four times in 2025, and Arianespace's 2026 target was six to eight flights, according to European Spaceflight, which reported that its 10th flight overall, on November 24, deployed 36 Amazon Leo satellites. Amazon has booked 24 Ariane 6 launches after ordering six more in September, four of them flown so far. By AerospaceQuant's calculation, 22 IRIS² launches spread over 2029 through 2032 average about 5.5 a year, close to Ariane 6's entire 2026 output.",
+      "If the letter becomes final contracts, the network the EU is building as its own sovereign option for government connectivity would be deployed on European rockets alone, according to Spitzl's description of the Arianespace plan. \"IRIS² is a clear answer to Europe's needs for sovereign and secure connectivity,\" ESA Director General Josef Aschbacher said when the August agreement was signed. When the Commission signed the 12-year SpaceRISE concession on December 16, 2024, ESA put its total cost at €10.6 billion, with €6 billion from the EU budget, €550 million from ESA and more than €4 billion from the private sector. The August expansion needs additional money from the EU's 2028-2034 budget and from member states; ESA listed commitments of €656 million from Poland and €500 million from Hungary, with Spain announcing €1.6 billion to €2 billion, but no updated total has been published.",
+      "On December 15, ESA ministers named Ariane 6 the reference launcher for a future European crew vehicle, as covered in our story \"ESA Ministers Back €260M Shift to Start Europe's Own Crew Spacecraft.\" The next Ariane 6 flight, an Ariane 62 carrying EUMETSAT's Metop-SG B1 weather satellite, is scheduled no earlier than December 18, 2026, at 00:36 UTC from the Guiana Space Centre, according to Launch Library 2 as of December 16. Follow it on the AerospaceQuant launch tracker and the Ariane 6 vehicle page."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We have signed a letter of agreement at the beginning of October in 2026 with Arianespace for 22 launches.",
+          "attribution": "Helmut Spitzl",
+          "role": "IRIS² official, DG DEFIS, European Commission (Dec. 10 webinar, as reported by European Spaceflight)"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "IRIS² launch timeline",
+          "items": [
+            {
+              "date": "Oct 2026",
+              "title": "Letter of agreement for 22 Ariane 6 launches",
+              "detail": "Signed with Arianespace, per Commission official Helmut Spitzl; final launch service agreements still under negotiation."
+            },
+            {
+              "date": "2029",
+              "title": "First launches: 66 LEO satellites",
+              "detail": "Phase 1 of deployment (European Spaceflight); Commission targets first launches in 2029."
+            },
+            {
+              "date": "2030-2031",
+              "title": "18 MEO satellites in batches of six",
+              "detail": "Phase 2 (European Spaceflight; MEO timing per SatNews citing SpaceNews)."
+            },
+            {
+              "date": "Through 2032",
+              "title": "Remaining 264 LEO satellites",
+              "detail": "Phase 3 completes the 348-satellite constellation (European Spaceflight)."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Spaceflight: EU preparing to award Arianespace 22-launch contract for IRIS2 (Andrew Parsonson, Dec. 14, 2026)",
+        "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2"
+      },
+      {
+        "label": "SatNews: European Commission secures 22 Ariane 6 launches for IRIS² constellation deployment (citing SpaceNews, Dec. 13, 2026)",
+        "url": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%C2%B2-constellation-deployment/"
+      },
+      {
+        "label": "EU Space: Webinar, Inside IRIS² - EU Secure Connectivity Programme (Dec. 10, 2026, speakers and recording)",
+        "url": "https://eu-space.europa.eu/events/webinar-inside-iris2-eu-secure-connectivity-programme"
+      },
+      {
+        "label": "European Commission: The European Union is accelerating and reinforcing IRIS² (Aug. 7, 2026)",
+        "url": "https://defence-industry-space.ec.europa.eu/european-union-accelerating-and-reinforcing-iris2-2026-08-07_en"
+      },
+      {
+        "label": "ESA: IRIS² reinforced and accelerated as implementation advances (Aug. 2026)",
+        "url": "https://www.esa.int/Applications/Connectivity_and_Secure_Communications/IRIS2_reinforced_and_accelerated_as_implementation_advances"
+      },
+      {
+        "label": "ESA: ESA to support the development of EU's secure communication satellites system (Dec. 16, 2024)",
+        "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_to_support_the_development_of_EU_s_secure_communication_satellites_system"
+      },
+      {
+        "label": "European Spaceflight: Arianespace completes 10th Ariane 6 flight with next expected on 17 December (Nov. 24, 2026)",
+        "url": "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/"
+      },
+      {
+        "label": "Launch Library 2: upcoming Ariane launches (Metop-SG B1 NET Dec. 18, 2026 00:36 UTC)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Ariane"
+      }
+    ],
+    "image": "/images/eu-signs-letter-with-arianespace-for-22-ariane-6-launches-to-deploy-iris2-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "house-rejects-1-14-trillion-ndaa-rule-212-216-second-failure-in-a-week",
     "title": "House Rejects $1.14 Trillion NDAA Rule 212-216, Second Failure in a Week",
     "category": "Space Business & Policy",
