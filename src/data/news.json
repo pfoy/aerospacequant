@@ -6040,21 +6040,22 @@
   },
   {
     "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
-    "title": "Rocket Lab Wins FCC Approval for $8B Iridium Deal and Its L-Band Spectrum",
+    "title": "Rocket Lab Wins FCC Approval for $8B Iridium Deal, Targets Dec. 17 Close",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-12T11:45:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites-ai.jpg",
     "imageAlt": "Illustration: a satellite projecting a honeycomb of spot beams onto Earth",
-    "excerpt": "The FCC approved Rocket Lab's roughly $8 billion Iridium acquisition on December 15, ending its review. Foreign approvals remain; Rocket Lab has said the deal should close in 2027.",
+    "excerpt": "Rocket Lab says all regulatory approvals for its roughly $8 billion Iridium acquisition are in after the FCC signed off, and expects the deal to close on or about Dec. 17.",
     "keyTakeaways": [
       "The FCC approved Rocket Lab's (RL Space's) acquisition of Iridium on December 15, 2026, covering 8 MHz of L-band spectrum for direct-to-device service, 66 satellites and ground facilities; the FCC said this concludes its review.",
       "Rocket Lab's 10-Q puts the deal at $54 per Iridium share in cash and stock, an enterprise value of about $8.0 billion; certain foreign approvals remain and closing is expected in 2027.",
       "Before the approval, Rocket Lab told the FCC in a December 9 letter that next-generation Iridium satellites would go from 48 beams to more than 1,000, per reports on the filing; those are company projections."
     ],
     "body": [
-      "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions, and AerospaceQuant has not reviewed the order itself. What's next: in its quarterly report for the period ended September 30, Rocket Lab said the transaction also required certain foreign regulatory approvals and other customary closing conditions and was expected to close in 2027. Neither company had filed a closing announcement with the SEC as of December 15.",
+      "Update (Dec 16): The deal is now set to close this week. In a Form 8-K filed with the SEC on December 15, Rocket Lab said that with the FCC's approval, \"all required regulatory approvals to complete the Transaction have now been received,\" and that the acquisition is expected to close on or about December 17, 2026, subject to the remaining customary closing conditions. That is earlier than the 2027 closing Rocket Lab had pointed to in its third-quarter report.",
+      "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions, and AerospaceQuant has not reviewed the order itself. In its quarterly report for the period ended September 30, Rocket Lab had said the transaction also required certain foreign regulatory approvals and was expected to close in 2027; that timetable has since moved up (see the Dec. 16 update above).",
       "Rocket Lab had asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contained no opposition and no transaction-specific harm. SpaceX and Globalstar both filed in the docket.",
       "The two companies signed the merger agreement on June 28, 2026. Rocket Lab's quarterly report for the period ended September 30 says it agreed to buy all outstanding Iridium shares for $54 per share in a cash and stock transaction, an enterprise value of about $8.0 billion, requiring more than $3.0 billion in cash. Iridium runs a 66-satellite low Earth orbit constellation providing mobile-satellite service in the 1617.775-1626.5 MHz band to more than 2.55 million subscribers, according to the FCC's public notice.",
       "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
@@ -6062,6 +6063,10 @@
       "Model L-band, S-band and Ku-band link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
+      {
+        "label": "Rocket Lab Form 8-K, Item 8.01: FCC approval received, closing expected on or about Dec. 17, 2026 (SEC EDGAR, filed Dec 15, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm"
+      },
       {
         "label": "FCC press release: FCC Approves RL Space's $8 Billion Acquisition of Iridium (Dec 15, 2026), as posted by Light Reading",
         "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt4e764dbefe8a33ae/6b2190a09d42bab2603e8f8a/FCC_approves_Rocket_Lab-Iridium_PR_12-15-2026.pdf"
@@ -6092,7 +6097,7 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-15T19:50:00Z",
+    "updatedAt": "2026-12-16T01:45:00Z",
     "exhibits": [
       {
         "after": 0,
