@@ -1,5 +1,276 @@
 [
   {
+    "slug": "cbo-puts-golden-dome-space-interceptors-at-33m-each-stands-by-1-2t",
+    "title": "CBO Puts Golden Dome Space Interceptors at $33M Each, Stands by $1.2T",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T20:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "In written answers to Sen. Dan Sullivan, CBO said its Golden Dome space interceptor costs already assume mass-production savings and offered a $33 million per-unit benchmark.",
+    "keyTakeaways": [
+      "The Congressional Budget Office says its space-based interceptor cost model \"already assumes substantial savings from mass production,\" SpaceNews reported on December 14, 2026, answering Pentagon criticism of its $1.2 trillion Golden Dome estimate.",
+      "In written answers released December 11 to questions from Sen. Dan Sullivan, CBO compared a space interceptor with the Navy's SM-3 Block IIA and put it at about $33 million each at a comparable production point, Interesting Engineering reported.",
+      "CBO's May 2026 report averaged $22 million per interceptor across more than 29,000 satellites including replacements; Golden Dome director Gen. Michael Guetlein has said CBO is not estimating what the Pentagon is building."
+    ],
+    "body": [
+      "The Congressional Budget Office is standing by the cost model behind its $1.2 trillion, 20-year estimate for a Golden Dome-style national missile defense system. SpaceNews reported on December 14, 2026 that CBO says its estimate for a constellation of space-based missile interceptors \"already assumes substantial savings from mass production,\" a response to Pentagon officials who argued the number ignores how cheaply satellites can now be built.",
+      "CBO made its case in written answers released December 11 to questions from Sen. Dan Sullivan following a September 29 hearing of the Senate Armed Services Subcommittee on Strategic Forces, Interesting Engineering reported. Asked about its cost projections and manufacturing assumptions, CBO compared a space-based interceptor with the Navy's SM-3 Block IIA missile at a comparable cumulative production point and arrived at about $33 million per interceptor. The report describes that as a production-stage comparison that does not replace CBO's earlier estimate.",
+      "The earlier figure, from CBO's May 2026 report, averaged about $22 million per interceptor across more than 29,000 satellites including replacements. According to Interesting Engineering, CBO applied a 90 percent learning curve to kill vehicles and satellite support structures and a 95 percent curve to booster components, so the final 100 satellites in its model cost about half as much as the first 100. For scale, the fiscal 2027 budget request seeks up to 136 SM-3 Block IIA interceptors at an average of about $30.3 million each, including the launch canister.",
+      "CBO also flagged risks in the other direction. It said the Golden Dome program office had not settled on an interceptor design and that it had no confirmation of a decision to deploy space-based interceptors, and it warned that competition for solid rocket motors from other missile programs could push costs higher, Interesting Engineering reported. SatNews reported on December 16 that CBO said its analysts had met with Golden Dome program officials but that the Defense Department had not provided detailed system designs, procurement schedules or a finalized architecture.",
+      "The dispute dates to May 12, when CBO put the 20-year cost of a system consistent with the \"Iron Dome for America\" executive order at about $1.2 trillion, with a space-based interceptor layer of $743 billion, about 60 percent of the total, Air & Space Forces Magazine reported. That is roughly seven times the Pentagon's own $185 billion, 10-year projection. Golden Dome director Gen. Michael Guetlein responded at the time: \"They're not estimating what we're building.\" He said CBO's assumptions relied on technology envisioned in the early 2000s and that CBO did not consult the program office before releasing its report.",
+      "The gap matters for what Congress funds next. SatNews reported that lawmakers in both chambers want future full-rate production of space-based interceptors tied to independent cost estimates, affordability targets and successful flight testing. Guetlein has told industry he wants lower-priced interceptors and said CBO's estimate does not meet the program's affordability targets. AerospaceQuant could not retrieve CBO's December 11 document directly; the figures above are as reported by SpaceNews, Interesting Engineering and SatNews.",
+      "For the companies competing on missile defense work, see the defense primes tracker, which lists 10-K revenue, backlog and margins for 12 listed contractors."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Interceptor unit cost benchmarks cited in the Golden Dome cost debate ($ millions per interceptor)",
+          "categories": [
+            "CBO May 2026 average, space interceptor",
+            "FY2027 request average, SM-3 Block IIA",
+            "CBO Dec. 2026 SM-3-comparable estimate, space interceptor"
+          ],
+          "series": [
+            {
+              "name": "$ millions per interceptor",
+              "data": [
+                22,
+                30.3,
+                33
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "CBO May 2026 figure averages more than 29,000 satellites including replacements; SM-3 Block IIA figure includes the launch canister; CBO December figure is a comparison at a comparable cumulative production point. All per Interesting Engineering's Dec. 14, 2026 report on CBO's written answers released Dec. 11, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "They're not estimating what we're building.",
+          "attribution": "Gen. Michael Guetlein",
+          "role": "Director, Golden Dome (May 2026, per Air & Space Forces Magazine)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceNews: CBO defends space interceptor cost model after Pentagon pushback (Sandra Erwin, Dec. 14, 2026)",
+        "url": "https://spacenews.com/cbo-defends-space-interceptor-cost-model-after-pentagon-pushback/"
+      },
+      {
+        "label": "Interesting Engineering: US Golden Dome's 7,800 space-based interceptors could cost $33M each (Aamir Khollam, Dec. 14, 2026)",
+        "url": "https://interestingengineering.com/military/golden-dome-space-based-interceptor-cost"
+      },
+      {
+        "label": "SatNews: Congressional Budget Office defends $1.2 trillion Golden Dome cost estimate amid Pentagon pushback (Dec. 16, 2026)",
+        "url": "https://satnews.com/2026/12/16/congressional-budget-office-defends-1-2-trillion-golden-dome-cost-estimate-amid-pentagon-pushback/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Pentagon pushes back on CBO's $1.2T Golden Dome estimate (Courtney Albon, May 14, 2026)",
+        "url": "https://www.airandspaceforces.com/pentagon-cbo-trillion-dollar-golden-dome-estimate/"
+      }
+    ],
+    "imagePrompt": "A tall white solid-fuel interceptor missile standing in an open vertical launch cell on a remote Arctic test range at twilight, frost on the steel launcher, flat snow-covered tundra stretching to a low horizon, a faint green aurora in the darkening sky, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: an interceptor missile in a frosted launch cell on snowy tundra under a faint aurora at twilight",
+    "image": "/images/cbo-puts-golden-dome-space-interceptors-at-33m-each-stands-by-1-2t-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "pentagon-offers-atomic-industries-up-to-1-125b-loan-for-tooling-plant",
+    "title": "Pentagon Offers Atomic Industries Up to $1.125B Loan for Tooling Plant",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T20:50:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "The Office of Strategic Capital gave Michigan mold and die maker Atomic Industries a conditional loan commitment of up to $1.125 billion for a plant that could employ 1,200 to 1,500.",
+    "keyTakeaways": [
+      "The Pentagon's Office of Strategic Capital announced a conditional commitment on December 16, 2026 for a loan of up to $1.125 billion to Atomic Industries, a Detroit-area maker of injection molds and dies, Reuters and Defense Daily reported.",
+      "The loan is not final: Atomic must clear financial, legal, technical and other due diligence over several months and raise up to $1.125 billion in matching equity, Reuters reported.",
+      "The new U.S. plant, site not yet chosen among six states, would combine die-making with the machines that use the dies and could employ 1,200 to 1,500 people; Atomic has about 100 employees today."
+    ],
+    "body": [
+      "The Defense Department's Office of Strategic Capital has signed a conditional commitment to lend up to $1.125 billion to Atomic Industries, a Michigan manufacturer of molds, dies and molded parts, Reuters and Defense Daily reported on December 16, 2026. The money would help fund a new U.S. factory that builds the tooling used in mass production, according to Reuters.",
+      "Defense Daily described Atomic as a designer and manufacturer of dual-use precision injection molds that also produces injection-molded components for commercial, industrial and defense customers. It said the financing would support a large-scale domestic manufacturing campus integrating mold design, toolmaking, polymer injection molding, high-pressure die casting and other capabilities.",
+      "The commitment is the first step, not a closed loan. Reuters reported that Atomic must complete financial, legal, technical and other due diligence before financial close, a process expected to take several months, and must raise up to $1.125 billion in matching equity for the project, separate from its earlier funding. Fully drawn, that would make a combined package of up to $2.25 billion (AerospaceQuant's calculation). CEO Aaron Slodov told Reuters the company's next capital raise comes in 2027.",
+      "Atomic has raised about $110 million, including a recent Series B round, and has about 100 employees and two factories in the Detroit area, according to Reuters. It already does automotive work along with consumer, industrial and some aerospace and defense business. The new plant would combine die-making with the machines that use the dies and produce parts in plastics, carbon-fiber-filled nylons, die-cast aluminum and bulk metallic glass, largely for aerospace and defense needs.",
+      "The factory is expected to create 1,200 to 1,500 jobs depending on its final configuration. Slodov said the site could be identified by the end of the second quarter of 2027, with a search under way in six states; Reuters reported the company prefers an existing industrial building of more than one million square feet with adequate power. Reuters noted that molds and dies have long been made largely by hand and that much of that work now sits in China, Taiwan, India, Thailand, Vietnam and Mexico. \"Commodity parts are one of the first things that get offshore,\" Slodov told Reuters.",
+      "Office of Strategic Capital director David Lorch said the investment is meant to accelerate Atomic's ability to expand domestic tooling and strengthen dual-use supply chains, according to Reuters. AerospaceQuant could not retrieve the Defense Department's own release; the war.gov news site returned an access error.",
+      "For the listed contractors that buy from suppliers like Atomic, see the defense primes tracker for 10-K revenue, backlog and margins."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Atomic Industries conditional loan commitment, announced Dec. 16, 2026 (per Reuters and Defense Daily)",
+          "headers": [
+            "Borrower",
+            "Lender",
+            "Loan",
+            "Conditions",
+            "Planned use"
+          ],
+          "rows": [
+            [
+              "Atomic Industries (Detroit area, Michigan)",
+              "DoD Office of Strategic Capital",
+              "Up to $1.125 billion (conditional)",
+              "Due diligence over several months; up to $1.125B matching equity",
+              "Tooling and manufacturing campus; 1,200 to 1,500 jobs; site in one of six states, TBD by end of Q2 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via Lufkin Daily News: Pentagon to back Detroit tool-and-die startup with loan of up to $1.125 billion (Mike Stone, Dec. 16, 2026)",
+        "url": "https://lufkindailynews.com/news_reuters/business/pentagon-to-back-detroit-tool-and-die-startup-with-loan-of-up-to-1-125/article_0c0528c6-6fc8-53fd-b14c-d2bf9bcd005c.html"
+      },
+      {
+        "label": "Reuters via Yahoo Finance: Pentagon to back Detroit tool-and-die startup with loan up to $1.125 billion (Dec. 16, 2026)",
+        "url": "https://finance.yahoo.com/small-business/articles/pentagon-back-detroit-tool-die-144424035.html"
+      },
+      {
+        "label": "Defense Daily: Defense Department's Office of Strategic Capital signs conditional loan commitment of up to $1.125 billion with Atomic Industries (Cameron Delean, Dec. 16, 2026)",
+        "url": "https://defensedaily.com/defense-departments-office-of-strategic-capital-signs-conditional-loan-commitment-of-up-to-1-125-billion-with-atomic-industries-inc/pentagon"
+      }
+    ],
+    "imagePrompt": "Inside a large clean modern tool-and-die shop, a polished steel injection mold half resting on a workbench beside a CNC milling machine, rows of industrial injection molding presses receding into the background under high skylights, warm late-afternoon light, metal shavings on the floor, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a polished steel injection mold on a workbench in a tool-and-die shop with molding presses behind",
+    "image": "/images/pentagon-offers-atomic-industries-up-to-1-125b-loan-for-tooling-plant-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "sentinel-icbm-cost-estimate-climbs-to-185-billion-air-force-targets-155b",
+    "title": "Sentinel ICBM Cost Estimate Climbs to $185 Billion, Air Force Targets $155B",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T20:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "A Pentagon review set a new $185 billion baseline for Northrop Grumman's Sentinel ICBM, Breaking Defense reported, while officials let the program continue and aim to cut $30 billion.",
+    "keyTakeaways": [
+      "A Pentagon review set a new Sentinel ICBM baseline cost estimate of $185 billion in calendar year 2020 dollars, officials said at a Pentagon briefing on December 16, 2026, Breaking Defense reported.",
+      "Officials also set a lower-bound \"achievable cost\" target of $155 billion, about $30 billion below the baseline, through steps such as faster software delivery and more efficient construction.",
+      "The program was formally cleared to continue, with the LGM-35A expected to be operational in the early to mid-2030s; the Pentagon's previous figure, from July 2024, was $140.9 billion."
+    ],
+    "body": [
+      "The Air Force's Sentinel intercontinental ballistic missile now carries a baseline cost estimate of $185 billion, Breaking Defense reported on December 16, 2026, from a Pentagon briefing in which officials announced that a review of the program found costs had once again surpassed earlier estimates. The figure is measured in calendar year 2020 dollars, to stay consistent with the program's original forecast, according to the report.",
+      "Officials paired the new baseline with a lower target. They set a lower-bound \"achievable cost\" of $155 billion, Breaking Defense reported: leaders will plan around $185 billion but try to cut about $30 billion, citing examples such as accelerating software delivery and making construction more efficient. AerospaceQuant found no Air Force or Pentagon written release with the new figures as of 20:45 UTC on December 16.",
+      "The new number sits well above the last public estimate. The Pentagon said in July 2024 that Sentinel could cost $140.9 billion under a revamped acquisition approach, Defense News reported in February 2026. Breaking Defense did not say whether the 2024 figure used the same calendar year 2020 dollar basis, so the two numbers may not compare one to one.",
+      "Despite the increase, officials formally cleared the program to continue and said the LGM-35A Sentinel should be operational by the early to mid-2030s. \"It's not where we want to be,\" Gen. Dale White, the Air Force officer who oversees Sentinel as direct reporting portfolio manager, told reporters, while adding that he had never been more confident in both the estimate and the plan. Air Force Secretary Troy Meink said the decision \"confirms Sentinel is moving forward with purpose and momentum.\"",
+      "Prime contractor Northrop Grumman said in a statement to Breaking Defense that it and its industry partners are committed to the way forward outlined by the Air Force. Sentinel had already triggered a critical Nunn-McCurdy breach, which occurs when projected costs exceed early estimates by at least 25 percent, and the overruns stemmed mainly from the decision to build new silos instead of adapting the decades-old Minuteman III sites, Air & Space Forces Magazine reported on December 15. Air & Space Forces Magazine described the program as emerging from that breach ready for a fresh Milestone B decision, a process that typically includes an independent cost estimate from the Pentagon's Office of Cost Assessment and Program Evaluation, a U.S. official told Defense News in February.",
+      "The scale explains the price. The Air Force plans to build 450 silos, 24 launch centers and three missile wing command centers across 32,000 square miles in five states, linked by about 5,000 miles of fiber optic cable, and to field at least 400 missiles with a life cycle running to about 2075, according to Air & Space Forces Magazine. The first Sentinel test launch is planned for 2027.",
+      "Politics is the next test. Democrats take control of both chambers of Congress in January, and lawmakers opposed to the program are likely to try again to cut or delay it, Air & Space Forces Magazine reported. Readers can follow Northrop Grumman's reported revenue, margins and backlog on AerospaceQuant's defense primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "I've never been more confident on both the estimate and the plan that we have in place.",
+          "attribution": "Gen. Dale White",
+          "role": "Direct Reporting Portfolio Manager for Sentinel, U.S. Air Force (Pentagon briefing, Dec. 16, 2026, per Breaking Defense)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Breaking Defense: New Sentinel ICBM costs rise again in newest estimate, up to $185 billion (Michael Marrow, Dec. 16, 2026)",
+        "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Sentinel ICBM, After Major Cost Breach, Ready for Big Year Ahead (Dec. 15, 2026)",
+        "url": "https://www.airandspaceforces.com/sentinel-icbm-after-major-cost-breach-ready-for-big-year-ahead/"
+      },
+      {
+        "label": "Defense News via Military Times: US Air Force sees early 2030s rollout for revamped Sentinel nuclear missile (Stephen Losey, Feb. 17, 2026)",
+        "url": "https://www.militarytimes.com/air/2026/02/17/us-air-force-sees-early-2030s-rollout-for-revamped-sentinel-nuclear-missile/"
+      }
+    ],
+    "imagePrompt": "A row of three empty concrete missile silo closure doors set flush into frozen prairie grassland under a low winter overcast sky, a chain-link security fence and a plain gravel access road in the foreground, distant snow-covered rolling plains, a few construction cranes and orange earthmoving equipment far in the background, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: concrete missile silo doors in frozen prairie grassland behind a security fence, with construction equipment in the distance",
+    "image": "/images/sentinel-icbm-cost-estimate-climbs-to-185-billion-air-force-targets-155b-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "boeing-delivers-first-737-max-7-to-southwest-seven-years-behind-schedule",
+    "title": "Boeing Delivers First 737 MAX 7 to Southwest Seven Years Behind Schedule",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-16T20:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Boeing handed Southwest its first 737-7 in Seattle on Dec. 15, about seven years late. Southwest has more than 240 on order and plans passenger flights from March 11, 2027.",
+    "keyTakeaways": [
+      "Boeing delivered the first 737-7 (MAX 7) to launch customer Southwest Airlines at its Seattle Delivery Center on December 15, 2026, more than four months after the FAA certified the model on August 3; first delivery had originally been expected in 2019.",
+      "Southwest has more than 240 737-7s on order, according to Boeing (267 per Cirium data cited by Reuters), and will fly them with 150 seats as replacements for its 137-seat 737-700s, with schedules starting March 11, 2027.",
+      "Boeing says it is still working to deliver the first 737-10, the largest MAX variant, in the coming months; Reuters reports the FAA certified the MAX 10 in October and that WestJet is expected to receive the first one early next year."
+    ],
+    "body": [
+      "Boeing delivered the first 737 MAX 7 to Southwest Airlines on December 15, 2026, at its Seattle Delivery Center, the company said, ending a wait of about seven years for the smallest member of the 737 MAX family. The MAX 7 first flew in March 2018 and its first delivery had been expected in 2019, Reuters reported. Air Data News reported that the jet, registered N7209U, flew from Boeing Field to Paine Field in Everett as flight WN8500, and noted The Air Current's report that the contractual handover took place a day earlier, on December 14.",
+      "The delay traces to the grounding of all 737 MAX jets after two fatal crashes in 2018 and 2019 that killed 346 people, and then to an unrelated engine anti-icing problem that regulators required Boeing to fix before they would certify the MAX 7 and MAX 10, Reuters reported. The FAA certified the MAX 7 on August 3, 2026, more than four months before this delivery, according to Air Data News.",
+      "Southwest is the launch customer and will be the model's largest operator. Boeing says the airline has more than 240 737-7s on order, while Reuters, citing Cirium data, puts Southwest's MAX 7 orders at 267, with another 14 from unidentified customers. Boeing built 27 MAX 7s ahead of certification, some of which spent years in storage, and teams at Moses Lake, Washington have been refurbishing them and adding the changes certification required, Air Data News reported.",
+      "Southwest chief operating officer Andrew Watterson said the airline will immediately start the operational and safety preparations needed before the jet enters revenue service in early 2027, Boeing said. Air Data News reported that Southwest's schedules put the MAX 7 into service from March 11, 2027, with 62 departures across 26 airports on the first day and more than 23,000 flights scheduled through September, though assignments can change.",
+      "Southwest will fly the MAX 7 with 150 seats, against 137 on the 737-700s it will gradually replace, Air Data News reported. Boeing lists the 737-7 at up to 172 seats and up to 3,800 nautical miles of range, the longest of any 737 MAX variant despite being the smallest.",
+      "The larger MAX 10 is next. Boeing said it continues work to deliver the first 737-10 \"in the coming months.\" Reuters reported that the FAA certified the MAX 10 in October and that Canadian carrier WestJet is expected to receive the first one early next year. Boeing says the 737 MAX family has more than 7,500 orders, with more than 2,500 delivered through the end of November 2026.",
+      "Boeing's annual financials, including backlog, are on our Defense Primes tracker at /defense/ba/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "737 MAX 7 and MAX 10 milestones",
+          "items": [
+            {
+              "date": "Mar 2018",
+              "title": "MAX 7 first flight",
+              "detail": "First delivery was then expected in 2019 (Reuters)."
+            },
+            {
+              "date": "Aug 3, 2026",
+              "title": "FAA certifies the MAX 7",
+              "detail": "Per Air Data News."
+            },
+            {
+              "date": "Oct 2026",
+              "title": "FAA certifies the MAX 10",
+              "detail": "Per Reuters."
+            },
+            {
+              "date": "Dec 15, 2026",
+              "title": "First MAX 7 delivered to Southwest",
+              "detail": "Seattle Delivery Center (Boeing)."
+            },
+            {
+              "date": "Mar 11, 2027",
+              "title": "Southwest MAX 7 schedules begin",
+              "detail": "62 departures across 26 airports on day one (Air Data News)."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boeing: Boeing delivers first 737-7 to customer (Dec. 2026)",
+        "url": "https://www.boeing.com/features/2026/12/boeing-delivers-first-737-7-to-airline"
+      },
+      {
+        "label": "Reuters via Investing.com: Boeing delivers first 737 MAX 7 to Southwest Airlines after years of delays (Dec. 15, 2026)",
+        "url": "https://www.investing.com/news/stock-market-news/boeing-delivers-first-737-max-7-to-southwest-airlines-5088514"
+      },
+      {
+        "label": "Air Data News: Boeing confirms delivery of first 737 MAX 7 to Southwest Airlines (Dec. 16, 2026)",
+        "url": "https://www.airdatanews.com/boeing-confirms-delivery-of-first-737-max-7-to-southwest-airlines/"
+      }
+    ],
+    "imagePrompt": "A brand-new narrowbody twin-engine jetliner in plain unpainted primer green and white parked on a wet apron outside a large aircraft delivery hangar at dawn, wheel chocks and a tow tractor beside the nose gear, low mist over distant evergreen hills, soft pink morning light reflecting on the tarmac, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a new narrowbody jetliner parked on a wet apron outside a delivery hangar at dawn, with a tow tractor by the nose gear",
+    "image": "/images/boeing-delivers-first-737-max-7-to-southwest-seven-years-behind-schedule-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "boeing-777x-faces-new-delay-risk-as-ge9x-mid-seal-fix-fails-tests",
     "title": "Boeing 777X Faces New Delay Risk as GE9X Mid-Seal Fix Fails Tests",
     "category": "Defense Primes & Earnings",
