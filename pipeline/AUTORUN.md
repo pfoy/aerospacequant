@@ -30,6 +30,21 @@ industry angle, unverifiable rumors, routine Starlink/Chinese constellation batc
 something went wrong). Hit traits (MLQ data: top 10 stories = half of Discover clicks, 73% of a story's clicks on
 days 0-1): big name + one number + surprise/conflict, published fast. Headlines per WRITER_BRIEF.md (55-75 chars).
 
+**Volume (owner 2026-12-16: "increase volume a bit more like mlq"; target about 12-20 new stories a day).** Same bar,
+no workarounds; these are now IN scope and should be written, short (300-450 words) is fine:
+1. **Foreign deals with a US or industry angle:** big foreign orders for US-built or allied systems (F-35 weapons,
+   Patriot, NASAMS, Kongsberg, Saab, Rheinmetall, Airbus, Leonardo) and major foreign military news (e.g. a new ICBM or
+   carrier milestone). One primary source (ministry/company release) or the outlet's first-hand report is enough.
+2. **Week-old backfill:** every FULL slot sweeps the last 7 days (desk research + `desk_log.md` skips) for real events
+   we never covered and writes them, leading with what's next and giving the event date in the text.
+3. **Launch results:** every non-routine launch flown gets a short result story (Chinese commercial and new vehicles,
+   European, Indian, Japanese, national-security, NASA, crewed, failures). Routine Starlink/Chinese constellation
+   batches stay tracker-only.
+4. **News-driven stock moves:** a big move (about 5%+) on a named aerospace/defense company is writable when a filing,
+   award, test or approval explains it; lead with the event. Still no price targets or "should you buy" pieces.
+5. **Planned pieces:** any slot with 0-1 stories adds at least one item from `pipeline/desks/QUEUE.md`.
+A weekday FULL slot normally publishes 2-5; a desk slot 1-2. Fewer needs named rejects in the log.
+
 ## Steps
 1. **Tree.** `git status --short`; only ever stage your own files. `W=/Users/peterfoy/code/aerospacequant/.runs/$(date +%m%d-%H%M)` (gitignored).
 2. **Gather.** All required:
