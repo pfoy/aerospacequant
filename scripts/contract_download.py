@@ -65,7 +65,7 @@ def collect(job):
 
 
 if __name__=='__main__':
-    stage.mkdir(exist_ok=True)
+    stage.mkdir(parents=True,exist_ok=True)
     for month in sys.argv[1:]:
         if month not in months:
             raise ValueError('Unsupported month')
@@ -73,4 +73,7 @@ if __name__=='__main__':
     for i in range(12):
         if all([collect(job) for job in sorted(stage.glob('2026-*.json'))]):
             break
-        time.sleep(45)
+        if i<11:
+            time.sleep(45)
+    else:
+        raise SystemExit('Pending USAspending windows. Resume in this same workspace.')

@@ -1,4 +1,5 @@
 ---
+import SourceChecks from '../components/SourceChecks.astro'
 import BaseLayout from '../layouts/BaseLayout.astro'
 import {groups,groupSeries,groupDifference} from '../lib/orbits.mjs'
 import orbit from '../data/orbit-history.json'
@@ -27,6 +28,7 @@ const coverage=getAllNews().filter(a=>a.category==='Launch & Exploration' && per
     <ul id="saved"></ul>
     <nav aria-label="Comparisons"><a href={'/launches/'+latestYear+'/'}>Launch pace</a> · <a href="/launches/">Civilian schedules</a> · <a href="/defense/financials/">Quarterly results</a> · <a href="/defense/contracts/">Contract obligations</a> · <a href="/satellites/">Orbit history</a></nav>
   </div>
+  <SourceChecks />
   <h2>Week ending {period.end}</h2>
   <p>Seven UTC days from {period.start} through the latest observation or disclosure in this review. A gap between observations can hide a change.</p>
   <h2 id="launch-week">Reported launch outcomes</h2>
@@ -92,5 +94,16 @@ const coverage=getAllNews().filter(a=>a.category==='Launch & Exploration' && per
   addEventListener('pageshow',render)
   addEventListener('storage',render)
   render()
+
+  function updateChecks(){
+    for(const node of document.querySelectorAll<HTMLElement>('[data-check]')){
+      const age=Date.now()-Date.parse(node.dataset.check!)
+      node.textContent=age<0?'Check device clock':age>=86400000?'Review due':'Within 24 hours'
+      node.classList.toggle('due',age>=86400000)
+    }
+  }
+  updateChecks()
+  window.addEventListener('pageshow',updateChecks)
+  setInterval(updateChecks,60000)
 </script>
 <style>details{padding:10px 0}summary{cursor:pointer;font-weight:600}li{margin:8px 0}#launch-week{scroll-margin-top:80px}h2{margin:24px 0 12px}nav{margin-top:20px}ul{overflow-wrap:anywhere}ul :global(button){padding:10px;margin:6px;cursor:pointer}</style>

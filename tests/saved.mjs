@@ -40,3 +40,20 @@ assert.equal(savedOutlook.vintage,'2026-12-10')
 for(const [vintage,label] of [['2026-12-11','Newly covered disclosure'],['2026-09-03','New disclosure']])
   assert.equal(difference({vintage,records:{}},savedOutlook)[0].kind,label)
 assert.equal(difference({records:{[disclosure]:'previous'}},savedOutlook)[0].kind,'Updated disclosure record')
+import {scheduleView} from '../src/lib/schedule.mjs'
+const report={net:'2026-12-22T20:16:00Z',precision:'Minute',status:'Go'}
+const historyView=reports=>scheduleView({test:{name:'Example',events:reports.map((report,i)=>({
+  first:'2026-12-'+(10+i)+'T10:00:00Z',checked:'2026-12-'+(10+i)+'T10:00:00Z',report
+}))}})
+const baseline=historyView([report])
+for(const [events,label] of [
+  [[report,null,report],/Outside sample.*return after gap/i],
+  [[report,{...report,status:'Hold'}],/Status changed/],
+  [[report,{...report,net:'2026-12-22T20:46:00Z'}],/\+30 minutes/],
+  [[report,{...report,precision:'Day'}],/Precision changed/]
+]){
+  const latest=historyView(events)
+  const [change]=difference(baseline,latest)
+  assert.match(change.current,label)
+  assert.deepEqual(difference(latest,latest),[])
+}

@@ -18,9 +18,10 @@ export function weeklySchedule(events,week){
     const a=checks[i-1].report,b=checks[i].report
     if(a && b && a!==b)changes.push(shift(a,b))
   }
+  const returned=checks.some((c,i)=>i>0 && c.report && !checks[i-1].report)
   const state=changes.length?changes.join(', '):gaps?'No continuous comparison':
     checks.length===1?'One check':'Unchanged'
-  return [state,checks.length+' checks',gaps+' outside sample',day(first.stamp)+' to '+day(last.stamp)].join(' · ')
+  return [state+(returned?' · Returned after gap':''),checks.length+' checks',gaps+' outside sample',day(first.stamp)+' to '+day(last.stamp)].join(' · ')
 }
 
 import {timeline} from './outlooks.mjs'

@@ -24,8 +24,12 @@ def record(snapshot):
     rows=snapshot['objects']
     if not rows or len(set(r['noradId'] for r in rows))!=len(rows):
         raise ValueError('Missing or duplicate catalog IDs')
-    save('stations',snapshot['fetchedAt'],{str(r['noradId']):{k:r[k] for k in ('epoch','perigeeKm','apogeeKm')}
-        for r in rows if r['noradId'] in ids})
+    save('stations',snapshot['fetchedAt'],station_sample(snapshot))
+
+
+def station_sample(snapshot):
+    return {str(r['noradId']):{k:r[k] for k in ('epoch','perigeeKm','apogeeKm')}
+        for r in snapshot['objects'] if r['noradId'] in ids}
 
 
 def group(rows,at):

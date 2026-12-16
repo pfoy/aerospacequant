@@ -69,6 +69,15 @@ q('button[type=reset]').click()
 assert.equal(location.search,'')
 assert.match(q('.score').textContent,new RegExp(total+' attempts'))
 await open('/changes/')
+const checks=[...document.querySelectorAll('[data-check]')]
+assert.equal(checks.length,6)
+for(const el of checks){
+  assert.equal(el.previousElementSibling.dateTime,el.dataset.check)
+  assert.equal(el.textContent,Date.now()-Date.parse(el.dataset.check)>=86400000?'Review due':'Within 24 hours')
+}
+checks[0].dataset.check='2000-01-01T00:00:00Z'
+window.dispatchEvent(event('pageshow'))
+assert.equal(checks[0].textContent,'Review due')
 assert.equal(q('#saved a').href,saved)
 await open(saved)
 assert.equal(q('[name=exclude]').checked,true)
@@ -117,14 +126,35 @@ await open('/launches/#'+mission,{baseline:snapshotThrough('2026-12-14T19:06:59+
 assert.match(q('#difference').textContent,/Saved release 2026-12-14T17:07:10/)
 assert.match(q('#difference').textContent,/Current 2026-12-14T19:06:59.*No changes/)
 q('#forget').click()
+for(const [term,expected,excluded] of [
+  ['Starlink Group 15-19',/Outside sample.*return after gap/i,/Status changed/],
+  ['Starship Flight 16',/Status changed.*Go/,/return after gap/i]
+]){
+  const id=Object.keys(schedules).find(k=>schedules[k].name.includes(term))
+  const stamp=term.includes('15-19')?'2026-12-14T19:06:59+00:00':'2026-12-15T18:37:15+00:00'
+  const route='/launches/#mission-'+id
+  const old=snapshotThrough(stamp)
+  delete old.transitions // Previously saved views have only the last known report.
+  await open(route,{baseline:old})
+  q('#keep').click()
+  await open(route)
+  assert.match(q('#changes li').textContent,expected)
+  assert.doesNotMatch(q('#changes li').textContent,excluded)
+  assert.equal(q('#changes li a').hash,'#mission-'+id)
+  q('#keep').click()
+  assert.match(q('#difference').textContent,/No changes/)
+  q('#forget').click()
+}
 const prior=structuredClone(source)
 for(const [k,v] of Object.entries(prior.groups))if(v.checked>'2026-12-14T18:00')delete prior.groups[k]
 for(const stamp of Object.keys(prior.stations))if(stamp>'2026-12-14T18:00')delete prior.stations[stamp]
 await open('/satellites/',{baseline:orbitView(prior)})
 q('#keep').click()
 await open('/satellites/')
-assert.match(q('#changes li').textContent,/Starlink.*58 over.*62 over/)
-assert.equal(q('#changes li a').hash,'#operator-groups')
+const starlinkChange=[...document.querySelectorAll('#changes li')].find(row=>row.textContent.includes('Starlink'))
+assert.match(starlinkChange.textContent,/Starlink.*58 over/)
+assert.ok(starlinkChange.textContent.includes(orbitView(source).records.Starlink))
+assert.equal(starlinkChange.querySelector('a').hash,'#operator-groups')
 q('#keep').click()
 assert.match(q('#difference').textContent,/No changes/)
 current.close()
@@ -159,7 +189,7 @@ delete older.records['AVAV outlook 2026-12-08']
 await open('/defense/financials/#outlook-AVAV',{baseline:older})
 q('#keep').click()
 await open('/defense/financials/#outlook-AVAV')
-assert.match(q('#difference').textContent,/2026-09-09.*2026-12-08.*1 differences/)
+assert.match(q('#difference').textContent,/2026-09-09.*2026-12-08.*1 difference/)
 assert.equal(document.querySelectorAll('#changes li').length,1)
 assert.match(q('#changes li').textContent,/New disclosure.*AVAV.*2175 to 2275/)
 assert.equal(q('#changes li a').hash,'#outlook-AVAV')

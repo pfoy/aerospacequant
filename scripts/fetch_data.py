@@ -7,6 +7,7 @@ Fetch live primary-source aerospace, orbital launch, satellite & defense prime d
 """
 import json
 import math
+import ll2_budget
 import os
 import time
 import urllib.request
@@ -58,11 +59,18 @@ def parse_launch(item):
     }
 
 
-def pull_launches():
-    up_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30", timeout=20)
-    prev_raw = fetch_json("https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=15", timeout=20)
+LAUNCH_URLS = ("https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=30",
+               "https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=15")
 
-    out = {"fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+
+def launch_pages():
+    with ll2_budget.batch('evergreen') as get:
+        return [get(url) for url in LAUNCH_URLS]
+
+
+def manifest(pages, stamp):
+    up_raw, prev_raw = pages
+    out = {"fetchedAt": stamp,
            "source": "Launch Library 2", "upcoming": list(map(parse_launch, up_raw["results"])),
            "recent": list(map(parse_launch, prev_raw["results"]))}
     for key,source,limit in (("upcoming",up_raw,30),("recent",prev_raw,15)):
@@ -72,6 +80,11 @@ def pull_launches():
                 or len({row["id"] for row in rows})!=len(rows)
                 or any(not row["id"] for row in rows)):
             raise ValueError("Incomplete or duplicate manifest slice")
+    return out
+
+
+def pull_launches():
+    out = manifest(launch_pages(), datetime.now(timezone.utc).isoformat())
     path = os.path.join(DATA_DIR, "launches.json")
     with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)
@@ -81,11 +94,11 @@ def pull_launches():
 
 def pull_celestrak_stations():
     print("Fetching CelesTrak NORAD active space stations GP telemetry...")
-    raw = fetch_json("https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json", timeout=15)
-    return save_stations(raw, datetime.now(timezone.utc).isoformat())
+    from stage_daily import evergreen
+    return evergreen('stations')
 
 
-def save_stations(raw, checked):
+def station_snapshot(raw, checked):
     if not raw or len({r["NORAD_CAT_ID"] for r in raw})!=len(raw):
         raise ValueError("Missing or duplicate station feed")
     MU = 398600.4418  # Earth gravitational parameter km^3/s^2
@@ -124,13 +137,18 @@ def save_stations(raw, checked):
         "objectCount": len(rows),
         "objects": rows,
     }
+    return out
+
+
+def save_stations(raw, checked):
+    out = station_snapshot(raw, checked)
     from orbit_history import record
     record(out)
     path = os.path.join(DATA_DIR, "satellites.json")
     with open(path + ".tmp", "w") as fp:
         json.dump(out, fp, indent=2)
     os.replace(path + ".tmp", path)
-    print(f"Saved {len(rows)} NORAD orbital station objects!")
+    print(f"Saved {out['objectCount']} NORAD orbital station objects!")
     return out
 
 
@@ -216,7 +234,8 @@ def pull_sec_defense(cache=None):
 
 
 if __name__ == "__main__":
-    pull_launches()
+    from stage_daily import evergreen
+    evergreen('manifest')
     pull_celestrak_stations()
     pull_sec_defense()
     print("ALL AEROSPACEQUANT LIVE DATA FETCHED SUCCESSFULLY.")

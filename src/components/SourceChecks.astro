@@ -1,0 +1,38 @@
+---
+import launches from '../data/launches.json'
+import schedules from '../data/schedules.json'
+import history from '../data/orbit-history.json'
+import quarters from '../data/quarters.json'
+import contracts from '../data/prime-months.json'
+import {groups,groupSeries} from '../lib/orbits.mjs'
+const latest=(dates:string[])=>dates.sort((a,b)=>Date.parse(b)-Date.parse(a))[0]
+const feeds=[
+  ['Launch manifest','/launches/',launches.fetchedAt],
+  ['Civilian schedules','/launches/',latest(Object.values(schedules).flatMap(m=>m.events.map(e=>e.checked)))],
+  ['Space stations','/satellites/#station-history',latest(Object.keys(history.stations))],
+  ...Object.entries(groups).map(([key,label])=>[label,'/satellites/#operator-groups',groupSeries(history,key).at(-1)?.checked])
+]
+const display=(stamp:string)=>new Date(stamp).toISOString().slice(0,16).replace('T',' ')
+const oldest=quarters.map(q=>q.checked).sort()[0]
+const federal=latest(contracts.sources.map(s=>s.checked))
+---
+<section id="source-checks" aria-labelledby="check-heading">
+  <h2 id="check-heading">When the data was checked</h2>
+  <p>Daily feeds are due for review after 24 hours. Times show when the source was read, which can be later than the event or orbital measurement.</p>
+  <ul>
+    {feeds.map(([name,href,stamp])=><li>
+      <a href={href}>{name}</a>
+      {stamp ? <><time datetime={stamp}>{display(stamp)} UTC</time><strong data-check={stamp}>Daily check</strong></> : <strong>No sample</strong>}
+    </li>)}
+  </ul>
+  <p><a href="/defense/financials/">Quarterly filings</a> · Oldest issuer check {display(oldest)} UTC. <a href="/defense/contracts/#sources">Federal contracts</a> · Last file checked {display(federal)} UTC for actions through {contracts.sources.map(s=>s.end_date).sort().at(-1)}.</p>
+</section>
+<style>
+  section{margin:28px 0}
+  ul{padding:0;list-style:none;border-top:1px solid var(--border-strong)}
+  li{display:grid;grid-template-columns:1fr 1.2fr 1fr;align-items:baseline;gap:6px 12px;border-bottom:1px solid var(--border-strong);padding:10px 0}
+  time,strong{font-size:.875rem;font-variant-numeric:tabular-nums;color:var(--ink-secondary)}
+  strong{text-align:right}
+  strong.due{color:#92400e}
+  @media(max-width:620px){li{grid-template-columns:1fr auto}time{grid-row:2;grid-column:1/-1}}
+</style>

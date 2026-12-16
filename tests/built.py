@@ -26,6 +26,15 @@ assert sum(int(r['revenueUSD']) for r in rows if r['ticker']=='LHX' and r['fisca
 assert '983,015,140.94' in read('defense/contracts')
 current=json.loads(Path('src/data/prime-months.json').read_text())
 amounts=[Decimal(c)/100 for c in current['total']]
+contracts=read('defense/contracts')
+for revision in current.get('revisions',[]):
+    caption=revision['month']+' revisions by award type'
+    assert caption in contracts
+    table=contracts.split(caption,1)[1].split('</table>',1)[0]
+    cells=re.findall(r'<td[^>]*>([^<]*)</td>',table)
+    expected=[Decimal(revision['byType'][code][field])/100 for code in 'ABCD'
+              for field in ('prior','added','removed','revisions','current')]
+    assert [Decimal(c.replace('$','').replace(',','')) for c in cells]==expected
 for filename,totals in [('obligations.csv',amounts),('purchase-orders.csv',['1077162381.49','983015140.94'])]:
     records=list(csv.DictReader((dist/filename).open()))
     for basis in ['recipient','subagency']+(['award type'] if filename=='obligations.csv' else []):

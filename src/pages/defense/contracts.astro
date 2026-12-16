@@ -7,7 +7,8 @@ import {money,change,pp,share,codes,summary} from '../../lib/contracts'
 const {table,services,totals}=summary(false)
 const source='https://files.usaspending.gov/generated_downloads/'
 const vintage=report.sources.map(s=>s.checked).sort().at(-1)
-type Revision={month:string,prior:number,current:number,addedCount:number,removedCount:number,added:number,removed:number,revisions:number,changed:number,reassigned:number}
+type Adjustment={prior:number,current:number,addedCount:number,removedCount:number,added:number,removed:number,revisions:number,changed:number,reassigned:number}
+type Revision=Adjustment & {month:string,byType?:Record<string,Adjustment>,reclassified:number,timestampOnly:number,movedIn:number,movedOut:number}
 const {previousSources=[],revisions=[]}=report as typeof report & {previousSources?:typeof report.sources,revisions?:Revision[]}
 const metrics=[
   ...services.map(([name,v])=>({name,v,anchor:'#services'})),
@@ -62,6 +63,17 @@ const view={vintage,scope:'DoD-ABCD-2026-06-07',
       <ul><li>{d.addedCount} added · {money(d.added)}</li>
       <li>{d.removedCount} removed · {money(d.removed)}</li>
       <li>{d.changed} updated · {money(d.revisions)} net · {d.reassigned} changed recipient ID</li></ul>
+      {d.byType && <>
+        <p>Only the modification timestamp changed for {d.timestampOnly} of the updated records. {d.movedIn} moved into this month and {d.movedOut} moved out. {d.reclassified} changed award type within the month. A type change appears in both affected rows below.</p>
+        <div class="table-wrap" tabindex="0"><table>
+          <caption>{d.month} revisions by award type</caption>
+          <thead><tr><th>Type</th><th>Previous</th><th>Added</th><th>Removed</th><th>Revised</th><th>Current</th></tr></thead>
+          <tbody>{Object.entries(d.byType).map(([code,r])=><tr>
+            <th scope="row">{code} · {codes[code as keyof typeof codes]}</th>
+            {[r.prior,r.added,r.removed,r.revisions,r.current].map(v=><td>{money(v)}</td>)}
+          </tr>)}</tbody>
+        </table></div>
+      </>}
     </section>)}
   </> : <p>First full download. A later reporting day is needed to measure revisions across all four types.</p>}
   <h3>Purchase order cross-check</h3>

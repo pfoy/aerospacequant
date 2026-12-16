@@ -26,6 +26,9 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'scripts'))
+import ll2_budget
+
 UA = {'User-Agent': 'AerospaceQuant/1.0 (editorial@aerospacequant.com)'}
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -85,9 +88,10 @@ def main() -> None:
             health[name] = f'error {e}'
 
     try:
-        prev = json.loads(get(f'https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=30&mode=list'
-                              f'&net__gte={since:%Y-%m-%dT%H:%M:%SZ}'))['results']
-        up = json.loads(get('https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=list'))['results']
+        with ll2_budget.batch('newsroom') as launch:
+            prev = launch(f'https://ll.thespacedevs.com/2.2.0/launch/previous/?limit=30&mode=list'
+                          f'&net__gte={since:%Y-%m-%dT%H:%M:%SZ}')['results']
+            up = launch('https://ll.thespacedevs.com/2.2.0/launch/upcoming/?limit=12&mode=list')['results']
         (run / 'll2_previous.json').write_text(json.dumps(prev, indent=1))
         (run / 'll2_upcoming.json').write_text(json.dumps(up, indent=1))
         health['LL2'] = f'ok {len(prev)} flown, {len(up)} upcoming'

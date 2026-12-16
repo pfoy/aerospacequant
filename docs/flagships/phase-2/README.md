@@ -1,0 +1,125 @@
+# AerospaceQuant Phase 2
+
+December 16, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
+
+**Start here.** Six of 30 sprints implemented. Next is **07**, building the accessible comparison chart and table. Read the [comparison brief](BRIEFS.md#b-interactive-comparisons) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
+
+The most useful return visit starts with a question. “I saved this comparison last week. Has the answer changed, and can I cite the reason?” Phase 2 gives the reader a dated answer, a chart they can reproduce and a way to follow the same question. The first release improves the evidence used by every later feature.
+
+## Release sequence
+
+Each row ends in a tested Git checkpoint. Cut a production release for reader-facing changes after the checks below. A sprint is a bounded deliverable, not a calendar day. The sequence assumes one product desk and makes no traffic or revenue forecast.
+
+|Checkpoint|Sprints|Reader outcome|Depends on|Release proof|
+|---|---|---|---|---|
+|A|01–06|Know when the underlying figures were checked|Phase 1|Two independent refresh cycles, one failed input, replay and rollback|
+|B|07–10|Share a chart that reconciles to its export|A|Same answer with keyboard, URL, table and CSV|
+|C|11–15|Follow an issuer through earnings and revisions|A, B|Two filings, a fiscal offset, one missing period and one amendment|
+|D|16–19|Explain a change in launch pace or civilian catalog coverage|A, B|Matched periods, original evidence and gaps preserved|
+|E|20–23|Follow several comparisons without an account|C, D|One new record, one correction, one unchanged return and one gap|
+|F|24–27|Go from a story to a reproducible answer and back|C, D|Every new link and indexed page passes editorial checks|
+|G|28–30|Measure repeat value and decide what to fund|E, F|Audited counts, privacy review and a documented investment decision|
+
+If a feed is late, continue independent work with fixtures. Mark the real observation pending. Allow C and D to trade places when a useful disclosure or a real schedule move arrives. Keep the release log chronological.
+
+## Sprint backlog
+
+The number in each row is permanent. A completed item has a dated log entry with evidence. Every other row is planned.
+
+### A · Data refresh and historical depth
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|01|Offline source inventory and schedule preview|Report all ten checks, stale or missing inputs, and unapplied captures without writing data. Test month boundaries and gaps.|
+|02|Replay new civilian observations into a staged history|Replay the four December captures twice. Preserve the missing interval and return, add a fifth mission once and show no invented postponement.|
+|03|Coordinate launch requests across desks|Show a dry run for one hour of newsroom, evergreen and annual calls. A simultaneous second job cannot spend an already reserved request. A 429 stops collection.|
+|04|Stage manifest, station and three operator updates|Validate identity, UTC dates and coverage. A failed group retains its last check. Never refetch a group inside its update interval.|
+|05|Reconcile SEC and federal history|Recheck the 21-issuer ledger and both spending months. Show a real later vintage or explicitly pending evidence. Compare all four contract types and reconcile every cent.|
+|06|Run a scheduled refresh with a manual fallback|Prove two separate cycles, collision handling, failed-source retention, rollback and delivery of a visible freshness label. Record the actual schedule and owner.|
+
+### B · Charts and comparisons
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|07|Accessible comparison chart and table component|Show exact values without hovering. At 360 px only the labeled table may scroll horizontally. Missing, negative and zero values remain distinct.|
+|08|Monthly launch comparison with contribution breakdown|The frozen January–November sample gives −3 overall and +19 excluding SpaceX. Provider contributions and monthly totals tie to both.|
+|09|Side-by-side issuer charts|Select two issuers, metric and fiscal window. Show quarter ends, offset warnings, gaps and filing links on every point.|
+|10|Spending share chart and portable comparison URLs|Select a recipient by UEI or a subagency. Reopen after Back and Reset. Signed amounts and percentage-point changes reproduce from the same export.|
+
+### C · Issuer profiles and earnings
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|11|Stable profile directory for all 21 issuers|Match on CIK. Old ticker aliases resolve once, existing 12 URLs survive and no duplicate canonical is created.|
+|12|Planet and Rocket Lab profile pilots|Show eight quarters when available, explicit missing periods, original filings, annual bridge and relevant news. Check currency and fiscal offsets.|
+|13|Earnings calendar and reported results|Separate confirmed dates, estimates and absent dates. Never infer a future release from an old filing. Corrected dates retain their previous value.|
+|14|Guidance and backlog history expansion|Review the four existing histories and two further candidates. Publish only supported ranges and definitions. A scope change breaks the series.|
+|15|Roll out reusable evidence to remaining issuers|All 21 have navigable quarterly evidence. Check missing data, amendments and aliases. Editorial depth controls indexability separately.|
+
+### D · Launch and civilian constellation analytics
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|16|Add one earlier matched orbital year|Reconcile all pages, unique IDs and annual ordinals. Keep the 565-attempt fixture unchanged. Surface unavailable months visibly.|
+|17|Mission history and schedule search|Filter by provider and precision. Show signed shifts only for comparable timestamps. A gap or a precision change cannot count as a slip.|
+|18|Station and operator history charts|Support 7, 30 and 90 days. Show actual sampled days, stale epochs and missing days. Never interpolate a gap or equate membership with service.|
+|19|Dated FCC records and group definitions|Cover all four regulatory records. Keep unmatched systems unobserved, link the original decision and reject ratios across generations.|
+
+### E · Watchlists and alerts
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|20|Named local watchlists|Add, rename, reorder and remove a saved cohort. Migrate existing entries losslessly. Disabled storage still permits bookmarks.|
+|21|Changes grouped by watchlist|Separate new coverage, updated records, changes in scope and gaps. Keep the previous baseline until the reader updates it.|
+|22|Opt-in alerts within the site|Preview one alert for a verified change. Silence repeats, stale sources, muted items and missing observations. No background messages.|
+|23|Weekly digest and portable watchlist file|Export, validate and reimport to a fresh profile. Reject unsafe paths, malformed data and duplicate entries. Link each digest item to evidence.|
+
+### F · Discovery and editorial depth
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|24|Audit story links and search coverage|Inventory current headlines, aliases and routes. Verify all covered earnings stories lead to the right issuer. Prevent repeated links on related cards.|
+|25|First 12 editorial rewrites from the live queue|Check every factual claim and calculation against its sources. Only passing pages lose noindex. Log any deferrals by slug.|
+|26|Next 12 and final two from the original 26|Use separate batches. Account for all 26 original pages, including work another desk has completed. Check duplicates and sitemap consistency.|
+|27|Publish two worked guides and review eight calculators|Reproduce the launch sign reversal and a fiscal-year reconciliation. Record the source, domain, example and edge test for each calculator reviewed.|
+
+### G · Product measurement and commercial foundations
+
+|ID|Deliverable|Acceptance test|
+|---|---|---|
+|28|Define and test the measurement plan|Replay a synthetic visit twice. Deduplicate events, exclude internal tests, and show precisely which metrics cannot yet be measured.|
+|29|Establish an initial retention baseline|Report observed denominators and missing coverage. Only completed seven-day windows count. Record a data gap if collection is unavailable.|
+|30|Evaluate one paid convenience feature|Compare a scheduled analyst brief with the free workflow. Record demand evidence, costs, rights, privacy and a go, revise or stop decision. Preserve free evidence and exports.|
+
+## How to ship
+
+1. Check the current branch, active work, [newsroom rotation](../../../pipeline/AUTORUN.md), [evergreen process](../../../pipeline/evergreen/EVERGREEN.md) and release log. Keep product changes separate from newsroom commits. Build from the latest compatible local worktree, preserving fresh stories and public assets.
+2. Run sprint-specific fixtures and the [release checks](BRIEFS.md#release-checks). Never silently promote failed inputs. Document real observations separately from synthetic tests.
+3. After **each sprint** append the date, ID, delivered files, test results, live status, known gaps and next ID here. Update the starting instruction. At each checkpoint push the scoped product branch, record its SHA and list any deferred evidence. Keep unrelated local newsroom history off the remote.
+4. For a production release follow [operations](../OPERATIONS.md), verify the exact deployed artifact and log public URLs. Reconcile all intervening newsroom changes first. A local pass alone cannot count as public verification.
+
+## Release log
+
+- 2026-12-15 · 01 · Local. Added [source inventory](../../../scripts/product_health.py) and [offline tests](../../../tests/product_health.py). Six daily checks were due at 19:20 UTC. The annual comparison was current. Four captures previewed one first report, one gap and one return. Age, failure, month rollover and source-preservation checks passed. The clean build from 73f7713 produced 139 pages. Offline checks, 317 product fragments and compiled interactions passed. All seven public product pages and three exports matched that build. No source refresh, schedule change or deployment. Next 02.
+
+- 2026-12-15 · 02 · Local. [Schedule replay](../../../scripts/schedules.py) verified the original 36 checks across four missions. The four audit captures produced 56 checks across five missions. The 19:37 UTC capture brought the count to 61. Starlink Group 15-19 left the sample and returned with the same NET. Flight 16 changed from TBC to Go at the same reported date. [Saved views](../../../src/lib/saved.mjs) and weekly reports expose both cases. The release includes the [capture hashes](../../../pipeline/schedule-captures/) without the raw feeds. Replays matched byte for byte. Corruption, timestamp conflicts, copied files, actual saved revisits in compiled DOM tests and simulated date shifts passed. Isolated build from 73f7713 with product edits passed TypeScript, 139 pages, 318 fragment checks, facts and repetition checks. 17 short pages remain. No deployment or interactive browser QA. Next 03.
+
+- 2026-12-15 · 03 · Local. The [shared budget](../../../scripts/ll2_budget.py) covers desk_scan.py, fetch_data.py, annual.py and the historical capture script. The 20:09 UTC [dry run](../OPERATIONS.md#shared-launch-library-budget) counted two recent calls, two for the 21:37 Amsterdam slot, two evergreen and up to eight annual calls. One of 15 remained. [Offline tests](../../../tests/launch_budget.py) admitted one of two processes competing for the final pair. Simulated 401, 403 and 429 responses paused other jobs and preserved the manifest. Expiry, malformed state, recovery and the full offline suite passed against the Sprint 02 build, including 318 links and compiled interactions. Manual traffic and independent checkouts can escape local accounting. No live collection, rotation change or deployment. Next 04.
+
+- 2026-12-15 · 04 · Local. [Daily staging](../../../scripts/stage_daily.py) collected five feeds at 21:50 UTC. The private candidate in .runs/daily-1c5vmjob contains 45 distinct launches, 17 station-feed objects and 11,149 Starlink, 683 OneWeb and 427 Kuiper catalog IDs. Offline replay reproduced all three files byte for byte. [Recovery tests](../../../tests/daily.py) covered one failed operator, original timestamps, shared evergreen reuse, invalid identities, incomplete coverage, cache corruption and provider cooldown. The [runbook](../OPERATIONS.md#daily-staging) explains the 10% review threshold. The isolated candidate build from 2119891 passed TypeScript, 143 pages, 318 fragments, saved comparisons, facts and repetition checks. The December 14 regression now uses its original time window. 17 short pages remain and there are no deep files to check. No promotion, scheduler or deployment. Next 05.
+
+- 2026-12-16 · 05 · Local. The [SEC collector](../../../scripts/stage_sec.py) verified 21 ticker, name and CIK mappings and reproduced 158 quarterly periods without any filing or value changes. All 12 annual revenue and operating cash cells matched their annual sources. The annual revenue less summed quarters remains −$1 million for GE FY2025 and TDG FY2026. Other revenue differences and all operating cash differences were zero. Private SEC evidence in .runs/sec-fk1gxpsj replayed byte for byte. Guidance was outside this filing check.
+- 05 · Six new USAspending windows produced 675,403 transactions versus 675,390 on December 14. [Reconciliation](../../../scripts/prime_months.py) and the [contracts page](../../../src/pages/defense/contracts.astro) now separate changes by award type. One key moved from June to July. No same-month award type or recipient ID changes occurred. Of 229 updated records, 223 changed only their modification timestamp. All signed adjustments, recipient, subagency, purchase order and type comparisons reconciled in cents. The [reviewed candidate](../OPERATIONS.md#federal-release-evidence) in .runs/sprint05.IdWxvc replayed byte for byte under digest `f17e3336d41e94864fe4c8a680797a2061b7163ce115e21de8c144dfe3d6c830`. Keep its pipeline/prime-downloads digest directory with prime-months.json at promotion.
+
+|Change from December 14 to 16|June 2026|July 2026|
+|---|---:|---:|
+|A · Blanket purchase agreement calls|$0.00|$0.00|
+|B · Purchase orders|−$1,850,258.09|+$1,839,826.00|
+|C · Delivery orders|+$12,804.43|+$378,955.52|
+|D · Definitive contracts|$0.00|$0.00|
+|Net change|−$1,837,453.66|+$2,218,781.52|
+|Revised obligations|$44,453,944,501.86|$46,078,214,138.74|
+
+- 05 · The isolated build from abef140 with the Sprint 04 and 05 candidates passed TypeScript, 159 pages, 321 fragments, all 40 displayed revision amounts, CSV sums, compiled interactions, facts and repetition checks. The offline suite also passed with the original published inputs. 17 short pages remain and no deep files were available. No production changes, scheduler or push. Next 06.
+
+- 2026-12-16 · 06 · [Scheduled staging and manual fallback](../OPERATIONS.md#scheduled-review-and-recovery) are active for the product desk. After the December 15 live acquisition, the December 16 cycle reused all five captures inside 24 hours and replayed 16 newer newsroom samples through 20:47 UTC. The manual run at 21:21:15 UTC and the launchd run at 21:21:34 UTC produced matching files. The latter was started with kickstart. The next calendar run is December 16 at 22:58 Amsterdam time. Publication stays manual. The [freshness panel](../../../src/components/SourceChecks.astro) dates each daily feed separately. Tests covered a simulated source timeout, concurrent jobs, changed news and HEAD, and a local switch to the prior artifact and back. The previous Pages deployment 5e9a0615 matched both public sitemaps, the latest three stories, seven product pages and three CSVs. The isolated candidate from abef140 passed TypeScript, 159 pages, 325 fragments, compiled interactions, exports, facts and repetition checks. 17 short pages remain. No interactive browser QA or deep files.

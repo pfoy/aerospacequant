@@ -44,3 +44,16 @@ for invalid in [rows[:-1],rows+rows[:1],[dict(rows[0],revenue=None),*rows[1:]],[
     try:validate_refresh(rows,invalid)
     except ValueError:continue
     raise AssertionError('Accepted incomplete refresh')
+
+from stage_sec import bridge,verify_directory,issuers
+directory={t:dict(ticker=t,cik_str=int(c['cik']),title=c['name']) for t,c in issuers.items()}
+verify_directory(directory)
+assert len(bridge(rows,annual))==12
+with patch.dict(directory['BA'],cik_str=1):
+    try:verify_directory(directory)
+    except ValueError:pass
+    else:raise AssertionError('Accepted changed SEC mapping')
+with patch.dict(annual['companies'][0],accession='mismatch'):
+    try:bridge(rows,annual)
+    except ValueError:pass
+    else:raise AssertionError('Accepted mixed annual evidence')
