@@ -1,5 +1,98 @@
 [
   {
+    "slug": "lockheed-and-three-laser-rivals-get-1m-each-after-pentagon-drone-shoot-off",
+    "title": "Lockheed and Three Laser Rivals Get $1M Each After Pentagon Drone Shoot-Off",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T11:10:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A boxy unmarked sand-colored laser turret with a round dark optical aperture mounted on the flatbed of a plain military utility truck, parked on a flat high-desert test range in winter at dusk, snow-dusted mountains on the horizon, a tiny quadcopter drone silhouetted high in a pale violet sky, sagebrush and frozen gravel in the foreground, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks, no visible beam.",
+    "imageAlt": "Illustration: an unmarked laser turret on a military utility truck on a snowy high-desert test range at dusk, with a small drone in the sky",
+    "excerpt": "JIATF 401 gave Allen Control Systems, Aurelius Systems, KORD Technologies and Lockheed Martin $1 million each after a laser gauntlet at Dugway that ended Dec. 9.",
+    "keyTakeaways": [
+      "The Pentagon's counter-drone task force, JIATF 401, awarded four laser vendors $1 million each when its Directed Energy Gauntlet at Dugway Proving Ground, Utah, ended on December 9, 2026, AFCEA SIGNAL reported from the event.",
+      "The awardees are Allen Control Systems (Bullfrog), Aurelius Systems (Archimedes), KORD Technologies (Firefly) and Lockheed Martin (Crossbow, from partner IPG Photonics); seven finalists were invited from 13 white papers, and four demonstrated.",
+      "Next, mature lasers move into a Directed Energy Weapons Readiness and Acceleration Program, and the results feed a separate 12-month directed-energy pilot at five U.S. bases that runs from December to December."
+    ],
+    "body": [
+      "The Pentagon's counter-drone task force says its next step is a year of live data from lasers and microwaves guarding U.S. bases, and it has just given four laser makers small follow-on awards to stay in that race. Joint Interagency Task Force 401 (JIATF 401) awarded Allen Control Systems, Aurelius Systems, KORD Technologies and Lockheed Martin $1 million each to continue their high-energy laser work when its Directed Energy Gauntlet at Dugway Proving Ground, Utah, concluded on December 9, 2026, AFCEA's SIGNAL magazine reported from the event on December 10.",
+      "The four systems differ in maturity. Austin-based Allen Control Systems brought its 3-kilowatt Bullfrog laser, San Francisco's Aurelius Systems its Archimedes laser, and Huntsville, Alabama-based KORD Technologies its Firefly laser. Lockheed Martin entered the Crossbow laser from its partner IPG Photonics in 3, 6 and 8 kW versions, SIGNAL reported. No award vehicle or contract type has been published, and AerospaceQuant found no JIATF 401 or Army release on the awards as of December 16.",
+      "The field was larger on paper than at the range. JIATF 401 first identified 13 potential directed energy vendors from white papers submitted to a request for information, invited seven finalists, including nontraditional startups, and four actively demonstrated, according to SIGNAL. DefenseScoop reported on November 16, citing a Pentagon release, that the seven finalists also included BlueHalo's LOCUST X1 (BlueHalo is an AeroVironment subsidiary), Thor Dynamics' Laser Armor and Yrikka's drone-mounted TALOS. SIGNAL did not say why three finalists did not demonstrate.",
+      "The event was co-hosted by the Pentagon research and engineering office's Scaled Directed Energy (SCADE) program and tested ground-based systems against Group 1 and 2 drones. Vendors worked through six scenarios, or vignettes, SIGNAL reported, including burning and defeating a drone at one aim point, hovering drones, a fixed-wing drone, a drone on a crossing flight path, and multiple drones at once, in one case three. \"Lasers are real. Lasers are effective,\" said Lt. Gen. Brian Gibson, military deputy to the direct reporting program manager for Golden Dome. SCADE senior official Christopher Vergien said some systems were \"a little more refined, while others are a little bit more developmental.\"",
+      "What comes next runs on two tracks. Mature high-energy laser systems will move into a Directed Energy Weapons Readiness and Acceleration Program aimed at manufacturing, logistics, thermal sustainment and supply-chain scale, according to JIATF 401 strategic communications adviser Lt. Col. Adam Scher. The gauntlet results will also feed the task force's 12-month directed-energy pilot for homeland defense and the southern border mission, at Fort Huachuca, Arizona; Fort Bliss, Texas; Grand Forks Air Force Base, North Dakota; Whiteman Air Force Base, Missouri; and Naval Base Kitsap, Washington.",
+      "For that pilot, JIATF 401 named four systems in October: AeroVironment's palletized high-energy laser, Epirus' Leonidas high-powered microwave, KORD's Firefly laser and Boeing's Compact Laser Weapon System, according to the Department of War announcement. KORD is the only company in both the pilot and the gauntlet awards. JIATF 401 director Brig. Gen. Matt Ross told reporters at Dugway that some pilot systems were already on site and all would be delivered by mid-month, and that the assessment \"will be a 12-month pilot, and so it'll run from December to December.\" He added: \"We would like to be able to incorporate new technology and new entrants into that assessment over time,\" which leaves a path for the four gauntlet awardees.",
+      "The awards follow Defense Secretary Pete Hegseth's December 15 outline of the Pentagon's counter-drone spending, covered in \"Hegseth Names Eight Drone Dominance Product Lines, $4.9B for Counter-Drone,\" and Lockheed's own drone work in \"Lockheed Flies 30-Drone Swarm and Guided Quadstar Stinger Replacement Test.\" Lockheed Martin's SEC financials are on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JIATF 401 Directed Energy Gauntlet awards, Dugway Proving Ground, Dec. 9, 2026 (per AFCEA SIGNAL)",
+          "headers": [
+            "Company",
+            "Headquarters",
+            "Laser system",
+            "Award"
+          ],
+          "rows": [
+            [
+              "Allen Control Systems",
+              "Austin, Texas",
+              "Bullfrog (3 kW)",
+              "$1 million"
+            ],
+            [
+              "Aurelius Systems",
+              "San Francisco",
+              "Archimedes",
+              "$1 million"
+            ],
+            [
+              "KORD Technologies",
+              "Huntsville, Ala.",
+              "Firefly",
+              "$1 million"
+            ],
+            [
+              "Lockheed Martin",
+              "Bethesda, Md.",
+              "Crossbow, from IPG Photonics (3, 6 and 8 kW)",
+              "$1 million"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "I am impressed with how quickly some of the vendors were able to close that last tactical mile.",
+          "attribution": "Brig. Gen. Matt Ross",
+          "role": "Director, Joint Interagency Task Force 401"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AFCEA SIGNAL: Sending a Clear and Predictable Signal to Industry About Directed Energy (Kimberly Underwood, Dec. 10, 2026)",
+        "url": "https://www.afcea.org/signal-media/defense-operations/sending-clear-and-predictable-signal-industry-about-directed-energy"
+      },
+      {
+        "label": "DefenseScoop: Pentagon invites seven teams to counter-drone high-energy laser shoot-off (Jon Harper, Nov. 16, 2026)",
+        "url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off/"
+      },
+      {
+        "label": "U.S. Department of War via I-Connect007: JIATF-401 Selects Directed-Energy Systems for Counter-Drone Pilot Program (Oct. 6, 2026)",
+        "url": "https://iconnect007.com/article/151868/jiatf401-selects-directedenergy-systems-for-counterdrone-pilot-program/151865/ein"
+      },
+      {
+        "label": "Drone U: Directed Energy Gauntlet at Dugway: four laser vendors get $1 million (Paul Aitken, Dec. 11, 2026)",
+        "url": "https://www.thedroneu.com/blog/directed-energy-gauntlet-dugway-four-laser-vendors-1-million-counter-drone-pilot-five-bases/"
+      }
+    ],
+    "image": "/images/lockheed-and-three-laser-rivals-get-1m-each-after-pentagon-drone-shoot-off-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "eu-signs-letter-with-arianespace-for-22-ariane-6-launches-to-deploy-iris2",
     "title": "EU Signs Letter With Arianespace for 22 Ariane 6 Launches to Deploy IRIS²",
     "category": "Space Business & Policy",
