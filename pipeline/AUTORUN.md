@@ -48,7 +48,7 @@ A weekday FULL slot normally publishes 2-5; a desk slot 1-2. Fewer needs named r
 ## Steps
 1. **Tree.** `git status --short`; only ever stage your own files. `W=/Users/peterfoy/code/aerospacequant/.runs/$(date +%m%d-%H%M)` (gitignored).
 2. **Gather.** All required:
-   - **Hits desk:** `python3 pipeline/desks/hitscan.py $W --hours <since this slot's desks last ran, min 6, max 12>`, then follow `pipeline/desks/HITS.md`.
+   - **Hits desk:** `python3 pipeline/desks/hitscan.py $W --hours <since this slot's desks last ran, min 6, max 12>` (default top 60: read it all), then follow `pipeline/desks/HITS.md`.
    - **Official layer:** `python3 pipeline/desk_scan.py $W --hours <since last slot, 3-10>` (DoD contracts index, NASA, trade feeds, LL2, SEC) and `python3 pipeline/wide_scan.py $W --hours <same>` (Google News clusters, Spaceflight News API, USAspending, Federal Register, more SEC names). Read every `== health:` line; report any `error`; never work around a block.
    - **Catalysts:** `python3 pipeline/desks/catalysts.py` (OUT items first; add dates you learn to `pipeline/desks/calendar.json`; events not out yet go to `pipeline/desks/carryover.txt`).
    - **Desk research:** WebSearch for the slot's desks (`desks` in rotation.json; FULL = all), plus carryover and the last slots' skips. Favour primary layers: service/agency newsrooms, SEC 8-Ks, FCC/FAA filings, company newsrooms, LL2.

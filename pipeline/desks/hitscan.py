@@ -31,7 +31,12 @@ FEEDS = {
     "DefenseScoop": "https://defensescoop.com/feed/",
     "Space.com": "https://www.space.com/feeds/all",
     "Ars Space": "https://arstechnica.com/space/feed/",
-    "Payload": "https://payloadspace.com/feed/",
+    # Payload dropped 2026-12-16 (403)
+    "Defense One": "https://www.defenseone.com/rss/all/",
+    "Spaceflight Now": "https://spaceflightnow.com/feed/",
+    "Naval News": "https://www.navalnews.com/feed/",
+    "SpacePolicyOnline": "https://spacepolicyonline.com/feed/",
+    # Via Satellite dropped 2026-12-16 (403 to the scanner)
     "NASASpaceflight": "https://www.nasaspaceflight.com/feed/",
     "CNBC Tech": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
     "Fortune": "https://fortune.com/feed/",
@@ -51,6 +56,10 @@ FEEDS = {
     "GN Pentagon money": GN.format("(Pentagon+OR+%22Air+Force%22+OR+Army+OR+Navy+OR+%22Space+Force%22)+(contract+OR+award)+(billion)"),
     "GN Golden Dome": GN.format("(%22Golden+Dome%22+OR+hypersonic+OR+%22drone+dominance%22+OR+interceptor)"),
     "GN primes": GN.format("(Lockheed+OR+Boeing+OR+RTX+OR+Northrop+OR+%22General+Dynamics%22+OR+L3Harris)+(billion+OR+jobs+OR+strike+OR+layoffs+OR+guidance)"),
+    "GN nuclear+watchdogs": GN.format("(Sentinel+OR+ICBM+OR+%22nuclear+modernization%22+OR+GAO+OR+CBO+OR+%22inspector+general%22)+(Pentagon+OR+%22Air+Force%22+OR+Navy+OR+Army+OR+NASA+OR+%22Space+Force%22)"),
+    "GN foreign deals": GN.format("(F-35+OR+Patriot+OR+NASAMS+OR+HIMARS+OR+Apache+OR+F-16+OR+Black+Hawk+OR+%22foreign+military+sale%22)+(buys+OR+orders+OR+approves+OR+deal+OR+sale)"),
+    "GN Starlink service": GN.format("Starlink+(outage+OR+price+OR+%22down%22+OR+ban+OR+license+OR+approved+OR+subscribers)"),
+    "GN exclusives": GN.format("(Reuters+OR+Bloomberg+OR+WSJ+OR+%22Financial+Times%22)+(exclusive+OR+%22people+familiar%22)+(SpaceX+OR+Boeing+OR+Pentagon+OR+Lockheed+OR+NASA+OR+Anduril+OR+%22Blue+Origin%22)"),
     "GN space business": GN.format("(space+OR+satellite+OR+rocket)+startup+(raises+OR+funding+OR+acquires+OR+IPO+OR+SPAC)"),
 }
 # Big names readers click (3) and other well-known names (2)
@@ -71,7 +80,11 @@ BEAT = (r"space|rocket|launch|satellite|\borbit|\bnasa\b|artemis|\bmoon\b|\bmars
         r"northrop|\brtx\b|raytheon|general dynamics|l3harris|anduril|pentagon|defense|military|air force|\barmy\b|\bnavy\b|"
         r"\bmarines?\b|space force|missile|\bdrones?\b|\bjets?\b|fighter|f-35|f-47|b-21|aircraft|bomber|tanker|helicopter|hypersonic|"
         r"golden dome|interceptor|\bnato\b|munitions|shipyard|submarine|warship|aerospace|astronaut|telescope|\bfaa\b|\bfcc\b|"
-        r"kuiper|rocket lab|\bula\b|firefly")
+        r"kuiper|rocket lab|\bula\b|firefly|icbm|sentinel|nuclear|\bgao\b|\bcbo\b|warship|frigate|destroyer|carrier|radar|"
+        r"munition|ammunition|artillery|tank\b|armou?r|hegseth|\bdod\b|war department|satellites?|space station|\biss\b")
+# Beat-native feeds skip the beat filter (2026-12-16: it dropped Breaking Defense's Sentinel $185B story)
+NATIVE = {"SpaceNews", "Breaking Defense", "Defense News", "The War Zone", "Air & Space Forces", "DefenseScoop", "Space.com",
+          "Ars Space", "NASASpaceflight", "Defense One", "Spaceflight News", "Spaceflight Now", "Naval News", "SpacePolicyOnline", "Via Satellite"}
 JUNK = r"price target|price prediction|stock is up|maintains .* at|outperform|underperform|shares (rise|fall|jump)|stock (to buy|pick)|best .* stocks?|should you buy|buy now|promo code|casino|sportsbook|betting|\bdeals?\b|% off|coupon|gift guide|review:|hands-on|how to watch|wordle|connections|horoscope|podcast|newsletter|quiz|giveaway|sponsored|webinar|whitepaper|^watch:|motley fool|space photo of the day|best .* games|telescope deals|night sky|meteor shower|skywatch"
 
 def get(url):
@@ -117,7 +130,7 @@ def feed(name, url, hours):
         ts = when(strip(next((g for g in (d.groups() if d else []) if g), "")))
         if not title or (ts and (NOW - ts).total_seconds() / 3600 > hours): continue
         if re.search(JUNK, title, re.I): continue
-        if name != "Trends US" and not re.search(BEAT, title, re.I): continue
+        if name != "Trends US" and name not in NATIVE and not re.search(BEAT, title, re.I): continue
         out.append(dict(src=name, title=title, url=strip((l.group(1) or l.group(2)) if l else ""),
                         age_h=round((NOW - ts).total_seconds() / 3600, 1) if ts else None,
                         traffic=strip(traffic.group(1)) if traffic else None))
