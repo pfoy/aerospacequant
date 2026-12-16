@@ -36,7 +36,7 @@ const {view=null}=Astro.props
     panel.hidden=false
     try{
       const view=current()
-      if(action)save(localStorage,{...view,evidence:undefined},action==='forget')
+      if(action)save(localStorage,{...view,evidence:undefined,transitions:undefined},action==='forget')
       const previous=read(localStorage).find((s:any)=>s.path===view.path)
       const focus='focus' in view && view.focus
       const target=focus?document.getElementById(focus.slice(1)):null
@@ -56,7 +56,7 @@ const {view=null}=Astro.props
       details.hidden=!changes.length
       const expired=previous && !Object.keys(previous.records).some(id=>Object.hasOwn(view.records,id)) && Object.keys(previous.records).length>0
       message.textContent=scopeChanged?'The comparison now covers a different set of records. Save a new baseline to compare like periods.':expired?'The saved sample no longer overlaps this release. Review the periods before updating your baseline.':previous?
-        'Saved release '+previous.vintage+' · Current '+view.vintage+' · '+(changes.length?changes.length+' differences. Membership can change after source corrections.':'No changes in the saved figures.'):
+        'Saved release '+previous.vintage+' · Current '+view.vintage+' · '+(changes.length?changes.length+(changes.length===1?' difference.':' differences.')+' Membership can change after source corrections.':'No changes in the saved figures.'):
         'Save a baseline on this device to compare future releases. The URL also works as a bookmark.'
       for(const row of changes){
         const li=document.createElement('li')

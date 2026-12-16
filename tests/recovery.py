@@ -4,16 +4,24 @@ from pathlib import Path
 from unittest.mock import patch
 from datetime import datetime,timezone
 sys.path.insert(0,'scripts')
-import annual,fetch_data,schedules
+import annual,fetch_data,schedules,ll2_budget
+import os,shutil
+
+def isolated(work):
+    folder=Path(work)/'pipeline/desks'
+    folder.mkdir(parents=True)
+    shutil.copy('pipeline/desks/rotation.json',folder)
+    os.environ['AQ_LL2_ROOT']=work
 
 with tempfile.TemporaryDirectory() as work:
+    isolated(work)
     folder=Path(work)
     now=datetime.now(timezone.utc)
     year=now.year-int(now.month==1)
     target=folder/f'{year}.json'
     seed=json.loads((annual.DATA/'2026.json').read_text())
     target.write_text(json.dumps(seed))
-    with patch.object(annual,'DATA',folder),patch.object(annual,'get',side_effect=ConnectionError('interrupted')):
+    with patch.object(annual,'DATA',folder),patch.object(ll2_budget,'download',side_effect=ConnectionError('interrupted')):
         try: annual.main()
         except ConnectionError: pass
         else: raise AssertionError
@@ -21,7 +29,7 @@ with tempfile.TemporaryDirectory() as work:
     assert retained.pop('failedAt') and retained==seed
     sample=folder/'launches.json'
     sample.write_text('prior')
-    with patch.object(fetch_data,'DATA_DIR',work),patch.object(fetch_data,'fetch_json',side_effect=[{'results':[]},ConnectionError()]):
+    with patch.object(fetch_data,'DATA_DIR',work),patch.object(ll2_budget,'download',side_effect=[{'results':[]},ConnectionError()]):
         try: fetch_data.pull_launches()
         except ConnectionError: pass
     assert sample.read_text()=='prior'
@@ -41,15 +49,16 @@ with tempfile.TemporaryDirectory() as work:
     else:raise AssertionError('Accepted partial schedule')
     assert len(history['a']['events'])==3
 with tempfile.TemporaryDirectory() as work:
+    isolated(work)
     sample=Path(work)/'launches.json'
     sample.write_text('prior')
     valid={'count':1,'results':[mission]}
     for bad in [dict(valid,count=2),dict(valid,count=2,results=[mission,mission]),dict(valid,count=None)]:
-        with patch.object(fetch_data,'DATA_DIR',work),patch.object(fetch_data,'fetch_json',side_effect=[valid,bad]):
+        with patch.object(fetch_data,'DATA_DIR',work),patch.object(ll2_budget,'download',side_effect=[valid,bad]):
             try:fetch_data.pull_launches()
             except ValueError:pass
             else:raise AssertionError('Accepted malformed manifest')
             assert sample.read_text()=='prior'
-    with patch.object(fetch_data,'DATA_DIR',work),patch.object(fetch_data,'fetch_json',side_effect=[valid,valid]):
+    with patch.object(fetch_data,'DATA_DIR',work),patch.object(ll2_budget,'download',side_effect=[valid,valid]):
         fetch_data.pull_launches()
         assert json.loads(sample.read_text())['recent'][0]['id']==mission['id']

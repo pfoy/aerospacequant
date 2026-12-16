@@ -59,3 +59,16 @@ for invalid in [s,s+t,[dict(t[0],file='a')],[dict(t[0],checked='2026-07-02T01:00
     try:later(s,invalid)
     except ValueError:continue
     raise AssertionError('Accepted mixed, reused or stale downloads')
+
+# Identical monthly totals can hide both a code change and a cross-month move.
+old={'x':june,'y':july,'z':june}
+new={'x':dict(june,award_type_code='D'),'y':dict(july,action_date='2026-06-03'),'z':dict(june,action_date='2026-07-01')}
+prior=dict(A=[0,0],B=[20000,-501],C=[0,0],D=[0,0])
+current=dict(A=[0,0],B=[-501,10000],C=[0,0],D=[10000,0])
+u,v=reconcile(old,new,[20000,-501],[9499,10000],prior,current)
+assert u['movedIn']==u['movedOut']==v['movedIn']==v['movedOut']==1
+assert u['reclassified']==1 and u['byType']['D']['added']==10000
+assert u['byType']['B']['removed']==-20000
+try:reconcile(old,new,[20000,-501],[9499,10000],prior,dict(current,B=[-502,10000]))
+except ValueError:pass
+else:raise AssertionError('Accepted one-cent type discrepancy')

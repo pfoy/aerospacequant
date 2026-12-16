@@ -62,8 +62,19 @@ with tempfile.TemporaryDirectory() as work:
         else:raise AssertionError('Promoted unreviewed digest')
         assert target.read_bytes()==original
         key=m.snapshot_id(m.read_packets(m.stage))
+        corrupted=json.loads(original)
+        corrupted['types']['A'][0]+=1
+        target.write_text(json.dumps(corrupted))
+        try:run('--promote',key)
+        except ValueError:pass
+        else:raise AssertionError('Accepted tampered published breakdown')
+        target.write_bytes(original)
         run('--promote',key)
         promoted=target.read_bytes()
+        for revision in json.loads(promoted)['revisions']:
+            assert set(revision['byType'])==set(m.types) and revision['timestampOnly']==2
+            assert revision['byType']['A']['revisions']==-300
+            assert revision['byType']['C']['reassigned']==1
         report=json.loads(promoted)
         assert report['total']==[100,100] and all(d['reassigned']==1 and d['revisions']==-300 for d in report['revisions'])
         run()

@@ -14,6 +14,13 @@ export function difference(before,now){
   const changes=[]
   for(const id of new Set([...Object.keys(before.records),...Object.keys(now.records)])){
     const a=before.records[id],b=now.records[id]
+    const updates=now.transitions?.[id]?.filter(e=>Date.parse(e.at)>Date.parse(before.vintage) &&
+      Date.parse(e.at)<=Date.parse(now.vintage))
+    if(a!==undefined && b!==undefined && updates?.length){
+      const trail=updates.map(e=>e.at.slice(0,19).replace('T',' ')+' UTC · '+e.kind+' · '+e.report)
+      changes.push({id,kind:'Schedule history',old:a,current:trail.join(' → ')})
+      continue
+    }
     if(a===b)continue
     let kind=a===undefined?'New to view':b===undefined?'Left view':'Revised'
     if(/^\w+ outlook \d{4}-\d{2}-\d{2}$/.test(id)){

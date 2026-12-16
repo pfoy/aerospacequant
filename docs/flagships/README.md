@@ -1,8 +1,10 @@
 # AerospaceQuant product desk
 
-Living Phase 1 plan · December 14, 2026
+[Phase 2 roadmap and current sprint](phase-2/README.md) · [Research](phase-2/RESEARCH.md) · [Implementation briefs](phase-2/BRIEFS.md)
 
-**Start here in a new chat.** Work in AerospaceQuant only. Read [the audit](RESEARCH.md), [the launch brief](LAUNCHES.md), [the existing strategy](../../pipeline/CATEGORY_KING.md), [evergreen process](../../pipeline/evergreen/EVERGREEN.md) and [newsroom rules](../../pipeline/AUTORUN.md). Open [the working comparison](report.html). Check git status and active work before editing. Pick the first unfinished pass, implement and test it, then update this log. If another desk has advanced the build, verify its output and move forward.
+Phase 1 production record · December 14, 2026
+
+**Start here in a new chat.** Work in AerospaceQuant only. Read [the audit](RESEARCH.md), [the launch brief](LAUNCHES.md), [the existing strategy](../../pipeline/CATEGORY_KING.md), [evergreen process](../../pipeline/evergreen/EVERGREEN.md) and [newsroom rules](../../pipeline/AUTORUN.md). Open [the working comparison](report.html). Check git status and active work before editing. Use the [Phase 2 release log](phase-2/README.md#release-log) for new sprints. Keep this log as the Phase 1 record. If another desk has advanced the build, verify its output and move forward.
 
 ## Why someone would return
 

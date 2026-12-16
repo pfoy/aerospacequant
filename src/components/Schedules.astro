@@ -8,6 +8,7 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
 {Object.entries(history).map(([id,m])=>{
   const pair=observationPair(m.events)
   const latest=m.events.at(-1)!
+  const preGap=m.events.at(-2)?.report===null?m.events.at(-3):null
   const lastReported=m.events.filter(e=>e.report).at(-1)
   return <section id={'mission-'+id}>
     <h3><a href={'#mission-'+id}>{m.name}</a></h3>
@@ -16,6 +17,7 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
       {pair && <div><small>Before · {utc(pair.before)}</small>{reportText(pair.from)}</div>}
       <div><small>{pair?'After':'Observed'} · {utc(pair?.after||latest.first)}</small>{reportText(latest.report)}</div>
     </div>
+    {preGap?.report && <p>Last report before the gap · {reportText(preGap.report)} at {utc(preGap.checked)} UTC. No date shift can be inferred across the gap.</p>}
     {!latest.report && lastReported && <p>Last confirmed report · {reportText(lastReported.report)} on {utc(lastReported.checked)}</p>}
     {m.events.length>1 && <details>
       <summary>All changes and gaps</summary>

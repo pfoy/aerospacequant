@@ -1,7 +1,7 @@
 """Manual LL2 reconciliation. Reserve up to eight calls alongside the newsroom and evergreen jobs."""
 import hashlib
 import json
-import subprocess
+import ll2_budget
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -10,11 +10,6 @@ from urllib.parse import parse_qs, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'src/data/annual'
 BASE = 'https://ll.thespacedevs.com/2.3.0/launches/previous/'
-
-
-def get(url):
-    return json.loads(subprocess.check_output(['curl','-fsS','--max-time','45','-A',
-        'AerospaceQuant research (https://aerospacequant.com/contact/)',url]))
 
 
 def collect(start, stop, fetch):
@@ -94,7 +89,8 @@ def main():
     file=DATA/f'{year}.json'
     old=json.loads(file.read_text()) if file.exists() else {}
     try:
-        batch=reconcile(old,year,stop,now.isoformat(),get,'--full' in sys.argv)
+        with ll2_budget.batch('annual') as get:
+            batch=reconcile(old,year,stop,now.isoformat(),get,'--full' in sys.argv)
         if old:
             archive=ROOT/'pipeline/annual-archive'
             archive.mkdir(exist_ok=True)

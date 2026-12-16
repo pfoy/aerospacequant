@@ -5,7 +5,7 @@ node docs/flagships/report.mjs | cmp - docs/flagships/report.html
 for file in tests/*.mjs; do
   if [ "$file" != tests/interactions.mjs ]; then node "$file"; fi
 done
-for file in annual quarters obligations vintages orbit recovery; do python3 -B "tests/$file.py"; done
+for file in annual quarters obligations vintages orbit recovery product_health schedules launch_budget daily refresh; do python3 -B "tests/$file.py"; done
 if [ "$#" -gt 0 ]; then
   python3 -B tests/built.py "$1"
   python3 -B tests/evidence.py "$1"

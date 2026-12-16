@@ -12,8 +12,12 @@ for(const key of Object.keys(groups)){
   assert.equal(groupDifference(b,a),'No comparable pair')
 }
 for(const [k,v] of Object.entries(before.groups))if(v.checked>'2026-12-14T18:00')delete before.groups[k]
+for(const stamp of Object.keys(before.stations))if(stamp>'2026-12-14T18:00')delete before.stations[stamp]
 const first=orbitView(before)
-const second=orbitView(history)
+const dec14=structuredClone(history)
+for(const [k,v] of Object.entries(dec14.groups))if(v.checked>'2026-12-14T23:59:59')delete dec14.groups[k]
+for(const stamp of Object.keys(dec14.stations))if(stamp>'2026-12-14T23:59:59')delete dec14.stations[stamp]
+const second=orbitView(dec14)
 assert.notEqual(first.vintage,second.vintage)
 const changes=difference(first,second)
 assert.equal(changes.length,1)

@@ -72,17 +72,37 @@ def monthly(directory,packets,orders,records=None):
     return dict(**report,types=breakdown,sources=sources,ordersBridge=bridges)
 
 
-def reconcile(before,after,old_totals,new_totals):
+def signed_change(a, b, prior, current):
+    diff = bridge(a, b)
+    if (sum(map(cents,a.values())) != prior or sum(map(cents,b.values())) != current
+            or prior + sum(diff[k] for k in ('added','removed','revisions')) != current):
+        raise ValueError('Unreconciled signed revision')
+    return dict(prior=prior, current=current, addedCount=len(b.keys()-a.keys()),
+                removedCount=len(a.keys()-b.keys()), **diff)
+
+
+def reconcile(before,after,old_totals,new_totals,old_types=None,new_types=None):
     result=[]
     for i,month in enumerate(months):
         a={k:v for k,v in before.items() if v['action_date'].startswith(month)}
         b={k:v for k,v in after.items() if v['action_date'].startswith(month)}
-        diff=bridge(a,b)
-        if (sum(map(cents,a.values()))!=old_totals[i] or sum(map(cents,b.values()))!=new_totals[i]
-                or old_totals[i]+sum(diff[k] for k in ('added','removed','revisions'))!=new_totals[i]):
-            raise ValueError('Unreconciled monthly revision')
-        result.append(dict(month=month,prior=old_totals[i],current=new_totals[i],
-                           addedCount=len(b.keys()-a.keys()),removedCount=len(a.keys()-b.keys()),**diff))
+        diff=signed_change(a,b,old_totals[i],new_totals[i])
+        if old_types is not None:
+            breakdown={}
+            for code in types:
+                left={k:v for k,v in a.items() if v['award_type_code']==code}
+                right={k:v for k,v in b.items() if v['award_type_code']==code}
+                breakdown[code]=signed_change(left,right,old_types[code][i],new_types[code][i])
+            for field in ('prior','current'):
+                if sum(d[field] for d in breakdown.values())!=diff[field]:
+                    raise ValueError('Type amounts differ from monthly total')
+            timestamp_only=sum(a[k]!=b[k] and all(a[k][field]==b[k][field] for field in a[k]
+                               if field!='last_modified_date') for k in a.keys() & b.keys())
+            diff.update(byType=breakdown, timestampOnly=timestamp_only,
+                        reclassified=sum(a[k]['award_type_code']!=b[k]['award_type_code'] for k in a.keys() & b.keys()),
+                        movedOut=sum(k in after and k not in b for k in a),
+                        movedIn=sum(k in before and k not in a for k in b))
+        result.append(dict(month=month,**diff))
     return result
 
 
@@ -172,11 +192,11 @@ def main():
     if len(history)>1:
         prior,before=replay(history[-2],orders)
         later(prior['sources'],report['sources'])
-        diff=reconcile(before,rows,prior['total'],report['total'])
+        diff=reconcile(before,rows,prior['total'],report['total'],prior['types'],report['types'])
         report.update(history=history,previousSources=prior['sources'],revisions=diff)
         print(json.dumps(diff,indent=2))
         if args.stage or args.promote:
-            if prior['sources']!=active['sources'] or prior['total']!=active['total']:
+            if any(json.loads(json.dumps(v))!=active.get(k) for k,v in prior.items()):
                 raise ValueError('Published baseline differs from archived inputs')
             print('Review digest',key)
             if not args.promote:

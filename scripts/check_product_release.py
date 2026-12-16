@@ -5,6 +5,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import subprocess
 import tempfile
+from xml.etree import ElementTree
 
 origin='https://aerospacequant.com'
 
@@ -40,6 +41,10 @@ class Evidence(HTMLParser):
 
 
 def verify(route,candidate,live):
+    if route.endswith('.xml'):
+        if not locations(candidate) or locations(candidate)!=locations(live):
+            raise ValueError('Sitemap locations differ')
+        return
     if route.endswith('.csv'):
         if not candidate or hashlib.sha256(candidate).digest()!=hashlib.sha256(live).digest():
             raise ValueError('CSV bytes differ')
@@ -51,11 +56,18 @@ def verify(route,candidate,live):
         raise ValueError('Main content or evidence links differ')
 
 
+def locations(body):
+    return [node.text for node in ElementTree.fromstring(body).findall('.//{*}loc')]
+
+
 def routes(dist):
     annual=sorted('/launches/'+p.parent.name+'/' for p in (dist/'launches').glob('[0-9][0-9][0-9][0-9]/index.html'))
     if not annual:
         raise ValueError('No annual build')
-    return [*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
+    stories=locations((dist/'news-sitemap.xml').read_bytes())[:3]
+    if any(not url.startswith(origin+'/news/') for url in stories):
+        raise ValueError('Unexpected news URL')
+    return ['/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
             '/outlooks.csv','/obligations.csv','/purchase-orders.csv']
 
 
