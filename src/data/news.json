@@ -1,5 +1,145 @@
 [
   {
+    "slug": "arianespace-ceo-cavailloles-moves-to-maiaspace-arnoux-takes-interim-role",
+    "title": "Arianespace CEO Cavaillolès Moves to Maiaspace, Arnoux Takes Interim Role",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-16T21:05:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "ArianeGroup moved Arianespace CEO David Cavaillolès to run its reusable-launcher unit Maiaspace, naming Caroline Arnoux interim Arianespace CEO two days before Ariane 6 flies Metop-SG B1.",
+    "keyTakeaways": [
+      "ArianeGroup announced on December 15, 2026 that David Cavaillolès, CEO of Arianespace since January 2025, becomes CEO of its Maiaspace subsidiary effective that day, succeeding Yohann Leroy.",
+      "Caroline Arnoux, director of Arianespace's Ariane Business Unit and with the company since 1996, becomes interim CEO of Arianespace. ArianeGroup did not name a permanent successor.",
+      "The change lands days after the EU's letter of agreement for 22 Ariane 6 launches for IRIS² and before Ariane 6 launches Metop-SG B1, no earlier than 00:36 UTC on December 18."
+    ],
+    "body": [
+      "ArianeGroup has moved David Cavaillolès from the top job at Arianespace to run Maiaspace, its subsidiary developing a reusable small launcher, the group announced on December 15, 2026. Cavaillolès becomes Maiaspace's CEO effective December 15, succeeding Yohann Leroy, who had led the company since it was created in 2022. Caroline Arnoux, director of the Ariane Business Unit at Arianespace, becomes interim CEO of Arianespace.",
+      "ArianeGroup said Cavaillolès will complete development of the Maia launcher and then lead its industrial scale-up and commercial expansion. ArianeGroup CEO Christophe Bruneau thanked Leroy for his work on Maia and said Cavaillolès's knowledge of the sector will accelerate Maiaspace's ramp-up, while Arnoux is suited to maintain Arianespace's momentum, according to the release. ArianeGroup did not give a reason for Leroy's departure, AFP reported, and it has not named a permanent Arianespace chief.",
+      "Cavaillolès took over Arianespace in January 2025 from Stéphane Israël, after earlier roles in the French public sector, including as a ministerial adviser on space policy, and five years at Capgemini. ArianeGroup credited him with the largest order intake since Ariane 6 entered service and with the success of Ariane 6's first ten launches. Arnoux joined Arianespace in 1996, led the Ariane 6 Business Line from 2016 and has headed the Ariane Business Unit since July 1, 2024, according to the release.",
+      "The handover comes at a busy point for Ariane 6. AerospaceQuant reported on December 16 that the European Commission signed a letter of agreement with Arianespace in October for 22 Ariane 6 launches to deploy the IRIS² secure connectivity constellation from 2029, with final launch service agreements still under negotiation. Arnoux's first launch in charge is Metop-SG B1, a European weather satellite, set for no earlier than 00:36 UTC on December 18, 2026 according to Launch Library 2.",
+      "Maiaspace is a wholly owned ArianeGroup subsidiary building what the group calls Europe's first reusable minilauncher. AFP reported that Maia's first launch has slipped twice, from 2025 to 2026 and now to late 2027, and that Leroy argued in early December that being competitive matters more than being first. German rival Isar Aerospace reached orbit on the second flight of its Spectrum rocket in September, according to the AFP report.",
+      "Upcoming European launches, including Metop-SG B1 on Ariane 6 and Vega-C's IRIDE mission, are listed in AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Arianespace and Maiaspace: key dates",
+          "items": [
+            {
+              "date": "Dec 15, 2026",
+              "title": "Leadership change takes effect",
+              "detail": "Cavaillolès becomes Maiaspace CEO; Caroline Arnoux becomes interim Arianespace CEO (ArianeGroup release)."
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "Ariane 6 Metop-SG B1, NET 00:36 UTC",
+              "detail": "Next Ariane 6 launch, per Launch Library 2 as of Dec 16."
+            },
+            {
+              "date": "2029",
+              "title": "First IRIS² launches planned",
+              "detail": "22 Ariane 6 launches under an EU letter of agreement; contracts still in negotiation."
+            },
+            {
+              "date": "Late 2027",
+              "title": "Maia first launch target",
+              "detail": "Per AFP, after slips from 2025 and 2026."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ArianeGroup/Arianespace: ArianeGroup announces leadership changes at Maiaspace and Arianespace (Dec. 15, 2026)",
+        "url": "https://newsroom.arianespace.com/arianegroup-announces-leadership-changes-at-maiaspace-and-arianespace/?lang=eng"
+      },
+      {
+        "label": "AFP via Boursorama: ArianeGroup voit partir le patron de Maiaspace à un moment critique (Dec. 16, 2026)",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/arianegroup-voit-partir-le-patron-de-maiaspace-a-un-moment-critique-11b7f97dfe51371226b52d238cab57e5"
+      },
+      {
+        "label": "Launch Library 2: upcoming Ariane launches",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Ariane"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide view of a slender white small rocket standing on a coastal launch pad at dawn, low tropical vegetation, calm sea in the distance, soft pink sky, steam drifting from the base, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a slender white small rocket on a coastal launch pad at dawn with the sea behind it",
+    "image": "/images/arianespace-ceo-cavailloles-moves-to-maiaspace-arnoux-takes-interim-role-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "cas-space-kinetica-1-launches-2-satellites-from-the-yellow-sea",
+    "title": "CAS Space Kinetica-1 Launches 2 Satellites in Second Sea Launch in 15 Days",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-16T21:05:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Kinetica-1 lifted off from the Yellow Sea off Rizhao at 03:21 UTC on Dec. 16 with China Mobile 03 and Taijing-6, its seventh flight of 2026 and second sea launch in 15 days.",
+    "keyTakeaways": [
+      "CAS Space's Kinetica-1 (Lijian-1) Y16 launched from the sea near Rizhao, Shandong at 03:21 UTC on December 16, 2026 and placed China Mobile 03 and Taijing-6 into orbit, Xinhua reported.",
+      "Launch Library 2 marks the launch successful and lists the pad as Haiyang Oriental Spaceport's Yellow Sea launch location 6, with a 530 km, 55-degree target orbit.",
+      "It was Kinetica-1's second sea launch after December 1 and, per Launch Library 2, its seventh flight of 2026, all successful."
+    ],
+    "body": [
+      "CAS Space's Kinetica-1 rocket, called Lijian-1 in Chinese, launched two satellites from the sea on December 16, 2026. The Lijian-1 Y16 lifted off at 11:21 a.m. Beijing time (03:21 UTC) from the sea near Rizhao in Shandong Province and placed the China Mobile 03 and Taijing-6 satellites into their planned orbits, Xinhua reported. The Taiyuan Satellite Launch Center conducted the mission.",
+      "Launch Library 2 marks the flight a success and lists the pad as Yellow Sea launch location 6 at Haiyang Oriental Spaceport, the Shandong port that supports China's sea launches. It describes the payloads as Taijing-6, a synthetic aperture radar Earth observation satellite, and China Mobile 03, a prototype low Earth orbit communications satellite, sharing a ride to a 530 km orbit inclined 55 degrees.",
+      "The flight came 15 days after Kinetica-1's first sea launch on December 1, when it lifted off from a South China Sea launch location carrying three navigation augmentation satellites for the Tiangang group, according to Launch Library 2. The five Kinetica-1 flights earlier in 2026, from April through September, all flew from the same land pad, Launch Area 130, the database shows. The December 16 mission was the first launch Launch Library 2 records from Yellow Sea launch location 6.",
+      "By Launch Library 2's count as of December 16, Kinetica-1 has flown seven times in 2026, all successful, and 18 times overall with 17 successes. CAS Space has made nine launch attempts this year, including two flights of its larger Kinetica-2, the most recent on November 3 with 18 satellites for the Spacesail G60 broadband constellation. Together the seven Kinetica-1 flights this year carried 40 satellites, AerospaceQuant's tally of the payload counts Launch Library 2 lists for each mission, with the busiest flight, on September 20, carrying nine.",
+      "Neither Xinhua nor Launch Library 2 gave details on the satellites' operators or mission plans beyond their names and types. Launch Library 2 lists 295 orbital launch attempts worldwide in 2026 through this flight, a count that includes every provider and country.",
+      "China's commercial launch providers and other orbital launches are tracked in AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "Satellites carried per Kinetica-1 flight in 2026",
+          "categories": [
+            "Apr 14",
+            "May 15",
+            "Jun 15",
+            "Jul 23",
+            "Sep 20",
+            "Dec 1 (sea)",
+            "Dec 16 (sea)"
+          ],
+          "series": [
+            {
+              "name": "Satellites",
+              "data": [
+                8,
+                5,
+                8,
+                5,
+                9,
+                3,
+                2
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Payload counts as listed in Launch Library 2 mission names and descriptions for each 2026 Kinetica-1 launch, as of Dec. 16, 2026. All seven flights are marked successful."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Xinhua: China's Lijian-1 rocket launches new satellites from sea (Dec. 16, 2026)",
+        "url": "https://english.news.cn/20261216/6f1351b2b8f4413cac392aed3181138e/c.html"
+      },
+      {
+        "label": "Launch Library 2: Kinetica 1 launches",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/?search=Kinetica&limit=3"
+      }
+    ],
+    "imagePrompt": "Photorealistic view of a white solid-fuel rocket lifting off from a flat launch barge on a grey sea at late morning, a bright exhaust plume and billowing white smoke spreading low over the water, overcast sky, distant flat coastline, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a white rocket lifting off from a launch barge on a grey sea under an overcast sky",
+    "image": "/images/cas-space-kinetica-1-launches-2-satellites-from-the-yellow-sea-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "cbo-puts-golden-dome-space-interceptors-at-33m-each-stands-by-1-2t",
     "title": "CBO Puts Golden Dome Space Interceptors at $33M Each, Stands by $1.2T",
     "category": "Defense Programs & Contracts",
@@ -141,6 +281,76 @@
     "imagePrompt": "Inside a large clean modern tool-and-die shop, a polished steel injection mold half resting on a workbench beside a CNC milling machine, rows of industrial injection molding presses receding into the background under high skylights, warm late-afternoon light, metal shavings on the floor, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
     "imageAlt": "Illustration: a polished steel injection mold on a workbench in a tool-and-die shop with molding presses behind",
     "image": "/images/pentagon-offers-atomic-industries-up-to-1-125b-loan-for-tooling-plant-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "starlink-is-largest-internet-provider-in-14-places-cloudflare-data-shows",
+    "title": "Starlink Is the Largest Internet Provider in 14 Places, Cloudflare Says",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-16T20:50:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A flat satellite internet dish mounted on a weathered wooden post beside a small farmhouse on a windswept treeless island, grey ocean and low clouds behind, sheep grazing in the distance, photorealistic, 16:9 landscape. No text, no letters, no logos, no readable insignia, no real people, no named landmarks.",
+    "imageAlt": "Illustration: a satellite internet dish on a post beside a farmhouse on a windswept island",
+    "excerpt": "Cloudflare's 2026 Year in Review counts Starlink as the top provider by traffic in 14 countries and territories and a top-five provider in 114, up from 84 in January.",
+    "keyTakeaways": [
+      "Cloudflare's Radar 2026 Year in Review, published Dec. 16, 2026, says Starlink is the largest internet provider by traffic in 14 countries and territories, including the Falkland Islands (70% of traffic), St. Helena (52%) and the Central African Republic (46%).",
+      "Starlink ranked among the five biggest providers in 114 countries and territories by year's end, up from 84 at the start of 2026, according to Cloudflare.",
+      "Cloudflare found Starlink outperforms local networks mainly where they are slow: it had more bandwidth in 45 of the 55 slowest countries in its Internet Quality Index but in only 5 of the 56 fastest."
+    ],
+    "body": [
+      "SpaceX's Starlink is now the largest internet provider by traffic in 14 countries and territories, according to Cloudflare's Radar 2026 Year in Review, published on December 16, 2026. The content delivery and security company, which sees a large share of global web traffic, said Starlink also ranks among the five biggest providers in 114 countries and territories, up from 84 at the start of the year. Cloudflare titled the section \"Starlink: from barely there to number one.\"",
+      "The places where Starlink leads are mostly small or poorly wired. Cloudflare named three examples: the Falkland Islands, where Starlink carries 70% of traffic; St. Helena, at 52%; and the Central African Republic, at 46%. It also cited large Starlink shares in Wallis and Futuna (nearly 50%), Eritrea (43%) and Tokelau (34%). The report does not publish the full list of 14.",
+      "Cloudflare tied Starlink's growth to weak terrestrial networks. Using its own Speed Test results from September to November, it found Starlink delivered faster downloads than local networks in 21 of 25 countries in the slowest third, but was slower on both download speed and latency in all 26 countries in the fastest third. Its Internet Quality Index, which covers 166 countries, showed the same pattern: Starlink had more bandwidth in 45 of the 55 slowest countries and in only 5 of the 56 fastest.",
+      "\"Satellite Internet is filling gaps, not taking over,\" Cloudflare wrote. It added that more than half of the year's biggest network shifts it tracked involved satellite internet arriving or growing, mostly driven by Starlink. The section does not discuss other low Earth orbit operators such as Amazon's Kuiper or Eutelsat OneWeb.",
+      "The figures measure traffic seen by Cloudflare, not subscriber counts or revenue, so they show where Starlink connections carry the most web requests rather than how many households pay for the service. Cloudflare's post does not name all 14 markets or report a market where Starlink traffic fell.",
+      "Starlink's footprint keeps expanding by licence as well as by launch: Syria licensed the service nationwide on December 15. Upcoming Starlink missions are listed on our Launch Tracker, and the constellation's orbital shells are covered on our Satellites page."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Starlink share of internet traffic in selected places, 2026 (%)",
+          "categories": [
+            "Falkland Islands",
+            "St. Helena",
+            "Central African Republic",
+            "Eritrea",
+            "Tokelau"
+          ],
+          "series": [
+            {
+              "name": "Starlink share of traffic (%)",
+              "data": [
+                70,
+                52,
+                46,
+                43,
+                34
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Share of traffic seen by Cloudflare, per the Cloudflare Radar 2026 Year in Review (Dec. 16, 2026). Wallis and Futuna (\"nearly 50%\") omitted because no exact figure was given. Cloudflare does not publish the full list of 14 places where Starlink leads."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Satellite Internet is filling gaps, not taking over.",
+          "attribution": "Cloudflare",
+          "role": "Radar 2026 Year in Review"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cloudflare: Radar 2026 Year in Review",
+        "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+      }
+    ],
+    "image": "/images/starlink-is-largest-internet-provider-in-14-places-cloudflare-data-shows-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
   },
   {
