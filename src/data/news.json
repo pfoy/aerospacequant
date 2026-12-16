@@ -5768,6 +5768,7 @@
       "SpaceX plans to catch both Super Heavy Booster 23 and Ship 43 at Starbase, which would be the first full recovery of an orbital launch system; both stages completed static fires in December, and Ship 43 carries 24 Starlink V3 satellites."
     ],
     "body": [
+      "Update (Dec 16): SpaceX reported a small fire at its Massey's test site at Starbase on the evening of Tuesday, December 15, Reuters reported. The company said the fire had no connection to the Starship vehicle or the testing under way, that no one was injured, that it posed no danger to the public, and that it had been put out. SpaceX did not say whether the fire affects the December 20 target for Flight 16, and as of early December 16 Launch Library 2 still listed the flight as Go for that date.",
       "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
       "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval, according to Launch Library 2's record, which cites SpaceX's Flight 16 mission page. Drive Tesla and Starlust, which quoted SpaceX's announcement, report a 75-minute window opening at 3 p.m. CT, with backup opportunities on December 21 and 22. Launch Library 2's mission description says both the booster and the ship are planned to return to Pad 2 at Starbase to be caught by the tower. \"If successful, this will mark the first full recovery of an orbital launch system,\" SpaceX said, as quoted by Starlust.",
       "Before the date was set, SpaceX finished static fire testing on both stages at Starbase, Texas. In a December 12 post on X, the company said Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16. The upper stage, Ship 43, had already completed a single-engine static fire demonstrating a deorbit burn, posted December 5, and a full-duration six-engine static fire, posted December 6.",
@@ -5776,6 +5777,10 @@
       "Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
+      {
+        "label": "Reuters: SpaceX reports small fire at Starbase test site in Texas, none injured (Dec 15, 2026), via StreetInsider",
+        "url": "https://www.streetinsider.com/Reuters/SpaceX+reports+small+fire+at+Starbase+test+site+in+Texas,+none+injured/27480677.html"
+      },
       {
         "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, NET and FAA approval updates (as of Dec. 15, 2026)",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
@@ -5824,7 +5829,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-15T20:45:00Z"
+    "updatedAt": "2026-12-16T04:20:00Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
