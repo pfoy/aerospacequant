@@ -1,5 +1,115 @@
 [
   {
+    "slug": "boeing-777x-faces-new-delay-risk-as-ge9x-mid-seal-fix-fails-tests",
+    "title": "Boeing 777X Faces New Delay Risk as GE9X Mid-Seal Fix Fails Tests",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-16T19:39:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A large widebody turbofan engine with its fan case removed, mounted on a yellow steel transport stand inside a bright engine test-cell preparation bay, exposed gray compressor and turbine sections, a coiled bundle of orange instrumentation cables trailing to a rolling cart, cool overhead fluorescent light on a sealed concrete floor, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a partly disassembled widebody turbofan engine on a yellow transport stand in a test-cell preparation bay, with orange instrumentation cables",
+    "excerpt": "GE told Boeing and the FAA its redesigned GE9X mid-seal failed validation tests, The Air Current reported Dec. 13. GE needs a new design approved before the 777-9 can be certified.",
+    "keyTakeaways": [
+      "The Air Current reported on December 13, 2026 that GE Aerospace told Boeing and the FAA the previous week that its redesigned GE9X mid-seal had not performed as expected and that it is switching to an alternative design; Boeing confirmed that new test results failed to validate GE's design.",
+      "The FAA said in October that the redesigned seal does not have to be on ETOPS test engines but must be approved before the 777-9 is certified, so GE now has to design, endurance-test and win approval for a new part with no timetable announced.",
+      "Boeing reaffirmed first 777X delivery in 2027 in its October 27 third-quarter results; neither company has said whether the failed fix pushes that date, and Boeing says 777-9 certification flight testing continues."
+    ],
+    "body": [
+      "GE Aerospace now has to design, test and win FAA approval for a second fix to a durability problem in the GE9X engine before Boeing's 777-9 can be certified, putting fresh pressure on Boeing's target of a first 777X delivery in 2027. The Air Current reported on December 13, 2026 that GE told Boeing and the FAA the previous week that its redesigned mid-seal, a part that connects the front and rear sections of the engine, had not performed as expected, and that GE is switching to an alternative design. Boeing and GE confirmed the reporting. \"GE Aerospace recently informed us that new test results failed to validate GE's design,\" Boeing said in a statement to The Air Current.",
+      "Boeing said it is working to understand the results and what they mean for the program, and that it continues to fly 777-9 certification flight tests under existing protocols, which AeroTime and AviationNews report include recurring engine inspections. A GE Aerospace spokesperson told Reuters that one solution to the issue did not meet the company's standards, according to AeroTime. Neither company has given a timetable for the new design or said whether it changes the 2027 delivery target.",
+      "The next steps run through the regulator. In October 2026, the FAA said the redesigned mid-seal does not have to be installed on the engines used for the 777-9's ETOPS (extended-range twin-engine operations) trials, which can proceed with the original part, but that approval of the redesigned seal is required for certification of the 777-9 itself, according to AviationNews and Air Data News. GE must now validate the alternative design through endurance testing and get it through FAA review. Boeing had already tied the start of ETOPS testing to settling the mid-seal certification plan: in September it said FAA approval to begin those flights was on hold pending resolution of the issue, Aviation Week reported, and CEO Kelly Ortberg said some testing could run into 2027.",
+      "The setback reverses a more confident message from GE. At a Morgan Stanley conference on September 17, GE Aerospace CFO Rahul Ghai said the existing mid-seal could be used for certification and that he expected FAA approval of the redesigned part \"in the next few months,\" AeroTime reported. GE began shipping GE9X engines with the redesigned seal to Boeing in the third quarter of 2026 and said in October it would not recognize revenue on those engines until the part was approved, according to Air Journal and Air Data News. Neither company has said how many engines carry the redesigned part or what the new design means for them.",
+      "The problem dates to January 2026, when a crack was found in a GE9X flight-test engine during a routine shop inspection, AviationNews reported. The 777X is already about seven years behind its original 2020 service entry. Boeing moved first delivery to 2027 in October 2025 with a $4.9 billion pre-tax charge, and its October 27, 2026 third-quarter release said the program \"remains on track for first delivery in 2027.\" Air Journal and AviationNews put the program's accumulated charges at more than $15 billion.",
+      "The money at stake next year is significant. AviationNews cited a TD Cowen estimate that $1 billion to $1.5 billion of Boeing's projected 2027 cash flow depends on delivering 10 to 15 777-9s, and reported that Emirates expects only three to five deliveries by late 2027. Shares of Boeing and GE Aerospace fell in early trading on Monday, December 14, AviationNews reported.",
+      "The 777X engine news comes in the same week Boeing filed a WARN notice to lay off about 835 Washington workers and shortly after GE Aerospace announced plans for a nearly $350 million Ohio plant for U.S. military engines, both covered on AerospaceQuant's Defense Primes & Earnings desk. Boeing's and GE's reported quarterly figures are on the defense financials tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We are working to better understand the test results and the implications to the program.",
+          "attribution": "Boeing",
+          "role": "Company statement to The Air Current, December 13, 2026"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "GE9X mid-seal: how the 777-9 got here",
+          "items": [
+            {
+              "date": "Jan 2026",
+              "title": "Crack found in flight-test engine",
+              "detail": "Found in a GE9X flight-test engine during a routine shop inspection (AviationNews)."
+            },
+            {
+              "date": "Sep 16",
+              "title": "ETOPS start on hold",
+              "detail": "Boeing says FAA approval to begin 777-9 ETOPS flights awaits resolution of the mid-seal issue (Aviation Week)."
+            },
+            {
+              "date": "Sep 17",
+              "title": "GE expects approval in months",
+              "detail": "CFO Rahul Ghai expects FAA approval of the redesigned seal \"in the next few months\" (AeroTime)."
+            },
+            {
+              "date": "Q3 2026",
+              "title": "Engines ship with redesigned seal",
+              "detail": "GE begins delivering GE9X engines with the modified mid-seal to Boeing."
+            },
+            {
+              "date": "Oct 2026",
+              "title": "FAA sets the rule",
+              "detail": "Redesigned seal not required on ETOPS test engines, but must be approved for 777-9 certification."
+            },
+            {
+              "date": "Oct 27",
+              "title": "Boeing keeps 2027 target",
+              "detail": "Q3 release: 777X remains on track for first delivery in 2027."
+            },
+            {
+              "date": "Dec 13",
+              "title": "Fix fails validation",
+              "detail": "The Air Current reports GE is switching to an alternative design; Boeing confirms."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Air Current: Boeing 777X hits new setback with GE forced to implement Plan B engine fix (Jon Ostrower and Julie Johnsson, Dec. 13, 2026)",
+        "url": "https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/"
+      },
+      {
+        "label": "AeroTime: Boeing 777X faces fresh setback after GE9X engine fix fails testing (Clement Charpentreau, Dec. 14, 2026)",
+        "url": "https://www.aerotime.aero/articles/boeing-777x-ge9x-engine-mid-seal-fix-fails"
+      },
+      {
+        "label": "AviationNews: Boeing 777X faces fresh setback after GE9X engine seal fix fails validation tests (Marcel van Leeuwen, Dec. 14, 2026)",
+        "url": "https://aviationnews.eu/news/2026/12/boeing-777x-faces-fresh-setback-after-ge9x-engine-seal-fix-fails-validation-tests/"
+      },
+      {
+        "label": "Air Journal: Boeing 777X: GE9X fix fails tests, 2027 schedule once again under threat (Joël Ricci, Dec. 14, 2026)",
+        "url": "https://www.air-journal.fr/en/2026-12-14-boeing-777x-ge9x-fix-fails-tests-2027-schedule-once-again-under-threat-5281425.html"
+      },
+      {
+        "label": "Air Data News: GE9X engine fix fails validation tests, putting Boeing 777X schedule under renewed pressure (Ricardo Meier, Dec. 14, 2026)",
+        "url": "https://www.airdatanews.com/ge-9-x-engine-fix-fails-validation-tests-putting-boeing-777-x-schedule-under-renewed-pressure/"
+      },
+      {
+        "label": "Aviation Week: GE9X Engine Mid-Seal Could Delay Boeing 777-9 ETOPS (Guy Norris, Sep. 16, 2026)",
+        "url": "https://aviationweek.com/aerospace/aircraft-propulsion/ge9x-engine-mid-seal-delays-boeing-777-9-etops"
+      },
+      {
+        "label": "Boeing: Boeing Reports Third Quarter Results (Oct. 27, 2026)",
+        "url": "https://boeing.mediaroom.com/2026-10-27-Boeing-Reports-Third-Quarter-Results"
+      }
+    ],
+    "image": "/images/boeing-777x-faces-new-delay-risk-as-ge9x-mid-seal-fix-fails-tests-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "usa-rare-earths-pentagon-funded-buyer-got-750m-owners-still-secret",
     "title": "USA Rare Earth's Pentagon-Funded Buyer Got $750M, Its Owners Still Secret",
     "category": "Defense Programs & Contracts",
