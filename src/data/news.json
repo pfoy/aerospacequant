@@ -1,5 +1,104 @@
 [
   {
+    "slug": "denali-jv-wins-5-38b-army-prototype-integration-contract-at-redstone",
+    "title": "Denali JV Wins $5.38B Army Prototype Integration Contract at Redstone",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T23:15:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic interior of a large military prototype integration workshop at night, technicians in coveralls seen from behind fitting wiring harnesses and sensor pods onto an unpainted armored vehicle hull, workbenches with cable spools and test equipment, cool overhead industrial lighting, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: technicians fitting wiring and sensor pods to an unpainted armored vehicle in a large integration workshop",
+    "excerpt": "An Anchorage joint venture won a $5.38B Army IDIQ for Redstone's Prototype Integration Facility, joined by a $7.57B DLA drug option and a $2.6B SOCOM services vehicle.",
+    "keyTakeaways": [
+      "Denali Defense Systems JV LLC won a $5,382,067,694 Army IDIQ for rapid-response hardware integration at Redstone Arsenal's Prototype Integration Facility, with one bid received and work estimated through Nov. 30, 2036.",
+      "The largest dollar item was a $7.57 billion DLA option for AmerisourceBergen pharmaceuticals, and SOCOM named 15 small firms to a $2.6 billion SOF Global Services Delivery IDIQ.",
+      "ClearanceJobs headlined the listing at more than $8.6 billion; most of the values are contract ceilings or option values rather than obligated funds."
+    ],
+    "body": [
+      "Denali Defense Systems JV LLC, of Anchorage, Alaska, was awarded a $5,382,067,694 indefinite-delivery/indefinite-quantity contract by the Army for rapid-response hardware integration at the Prototype Integration Facility at Redstone Arsenal, Alabama, according to the Pentagon contract announcement as reported by ClearanceJobs on Dec. 16, 2026. The contract covers labor, materiel and facilities supporting the Department of War and other federal agencies. Bids were solicited online and one was received. Work locations and funding will be set with each order, the estimated completion date is Nov. 30, 2036, and Army Contracting Command at Redstone Arsenal is the contracting activity.",
+      "ClearanceJobs headlined the day's awards as topping $8.6 billion; most listed values are ceilings or option values, not obligated funds. The biggest single figure was not a new weapons deal: AmerisourceBergen Drug Corp., of Conshohocken, Pennsylvania, received an estimated $7,570,880,641 modification exercising the second two-year option of a Defense Logistics Agency requirements contract for pharmaceutical products for the Defense Health Agency, running through Dec. 16, 2028.",
+      "U.S. Special Operations Command named 15 small companies, from Ascendancy One of Virginia Beach to Walsingham Group of Fayetteville, North Carolina, to the SOF Global Services Delivery contract, a multiple-award IDIQ with a combined maximum of $2.6 billion. SOCOM received 52 proposals, obligated $37,500 across all awards, and set completion for December 2033, ClearanceJobs reported. Washington Technology reported in March that the vehicle succeeds the 2020 SOF Core Services Support contract and covers training, program management, engineering and intelligence professional services.",
+      "DLA also awarded Carestream Health, of Rochester, New York, a maximum $394,128,109 competitive IDIQ for ultrasound systems after 25 responses, with ordering through Dec. 14, 2031, and Renk America, of Muskegon, Michigan, a sole-source maximum $257,616,834 IDIQ for diesel engines for the Army through Dec. 15, 2031.",
+      "At Fort Drum, New York, the Army Corps of Engineers awarded Structural Associates Inc., of East Syracuse, New York, a $116,827,600 firm-fixed-price contract to upgrade lighting at Wheeler-Sack Army Airfield and repave part of the main runway, fully obligated at award in fiscal 2027 military construction funds, with completion by May 8, 2028.",
+      "Most of these values are ceilings or option values that depend on future orders. Smaller items included a $57.9 million Navy option for Lockheed Martin Ship Self-Defense System engineering. Financials for the listed primes are on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of War: Contract announcements (original; not fetched, site blocks automated access)",
+        "url": "https://www.war.gov/News/Contracts/"
+      },
+      {
+        "label": "ClearanceJobs: Defense Contracts Top $8.6 Billion, Led by Army Integration Award (Dec. 16, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/16/defense-contracts-top-8-6-billion-led-by-army-integration-award/"
+      },
+      {
+        "label": "Washington Technology: Special Operations Command opens proposal window for $2.6B services contract (Mar. 31, 2026)",
+        "url": "https://www.washingtontechnology.com/contracts/2026/03/special-operations-command-opens-proposal-window-26b-services-contract/412525/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Awards of $100 million or more in the Pentagon contract announcement as reported by ClearanceJobs on Dec. 16, 2026. Values as listed; most are ceilings or option values, not obligated funds.",
+          "headers": [
+            "Contractor",
+            "Service",
+            "Value",
+            "What for",
+            "Work through"
+          ],
+          "rows": [
+            [
+              "AmerisourceBergen Drug Corp.",
+              "DLA (for Defense Health Agency)",
+              "$7,570,880,641 (est., option)",
+              "Pharmaceutical products",
+              "Dec. 16, 2028"
+            ],
+            [
+              "Denali Defense Systems JV LLC",
+              "Army",
+              "$5,382,067,694 (IDIQ)",
+              "Hardware integration at Redstone Prototype Integration Facility",
+              "Nov. 30, 2036 (est.)"
+            ],
+            [
+              "15 small businesses (SOF Global Services Delivery)",
+              "SOCOM",
+              "$2,600,000,000 (combined IDIQ max)",
+              "Professional, training and engineering services",
+              "December 2033"
+            ],
+            [
+              "Carestream Health Inc.",
+              "DLA (all services)",
+              "$394,128,109 (IDIQ max)",
+              "Ultrasound systems and accessories",
+              "Dec. 14, 2031"
+            ],
+            [
+              "Renk America LLC",
+              "DLA (for Army)",
+              "$257,616,834 (IDIQ max)",
+              "Diesel engines",
+              "Dec. 15, 2031"
+            ],
+            [
+              "Structural Associates Inc.",
+              "Army Corps of Engineers",
+              "$116,827,600",
+              "Wheeler-Sack airfield lighting and runway repaving",
+              "May 8, 2028"
+            ]
+          ]
+        }
+      }
+    ],
+    "image": "/images/denali-jv-wins-5-38b-army-prototype-integration-contract-at-redstone-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "amca-raises-960m-to-re-engineer-hard-to-source-defense-parts",
     "title": "Amca Raises $960M to Re-Engineer Hard-to-Source Defense Parts",
     "category": "Space Business & Policy",
@@ -5210,23 +5309,32 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal-ai.jpg",
     "imageAlt": "Illustration: a lunar surface base near the south pole",
-    "excerpt": "House Science and Senate Commerce leaders released an agreed NASA Authorization Act of 2026 with $26.07B for FY2027, a Moon base by 2030 and LEO presence through 2032.",
+    "excerpt": "The House put the agreed NASA Authorization Act, H.R. 7273, on its suspension calendar Dec 16: $26.07B for FY2027, a Moon base by 2030, LEO presence through 2032. No vote yet.",
     "keyTakeaways": [
-      "House Science and Senate Commerce committee leaders released agreed text of H.R. 7273, the NASA Authorization Act of 2026, on December 8, 2026, authorizing $26,072,336,000 for NASA in fiscal 2027.",
+      "House Science and Senate Commerce leaders released agreed text of H.R. 7273, the NASA Authorization Act of 2026, on December 8, 2026, authorizing $26,072,336,000 for NASA in fiscal 2027; on December 16 the House added it to this week's suspension calendar, which needs a two-thirds vote.",
       "The bill directs NASA to prioritize initial elements of a lunar surface outpost by December 31, 2030, keeps SLS and Orion for a 2028 crewed landing per the committees, and requires a U.S. human presence in low Earth orbit through September 30, 2032.",
       "Mars Sample Return gets a statutory program, but no implementation funds can be obligated until Congress approves an independent life-cycle cost estimate."
     ],
     "body": [
+      "Update (Dec 16): H.R. 7273, the NASA Authorization Act of 2026, is now on the House floor schedule. The House's official Bills This Week list for the week of December 14 added it on December 16 as a bill to be considered under suspension of the rules, \"as amended,\" linking the same H7273_SUS2 text described below. Suspension limits debate to 40 minutes, bars floor amendments and requires a two-thirds vote. No day was listed. As of about 6 p.m. Eastern on December 16, the Clerk's floor proceedings showed the House still working through other suspension bills and no action yet on H.R. 7273, and the Clerk had recorded no roll call vote on it. If the House passes it, the Senate would still need to pass the identical text before the 119th Congress ends on January 3.",
       "The leaders of the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee released a bipartisan, bicameral agreement on the NASA Authorization Act of 2026 on December 8, 2026. The text, H.R. 7273, comes from House Science Chairman Brian Babin (R-TX) and Ranking Member Zoe Lofgren (D-CA) and Senate Commerce Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA). It is drafted as an amendment for the House to pass under suspension of the rules, replacing the version the House committee approved in February.",
       "Section 101 authorizes $26,072,336,000 for NASA in fiscal 2027, led by $8.93 billion for Exploration, $7.43 billion for Science and $4.40 billion for Space Operations. An authorization sets policy and spending ceilings; appropriators decide actual funding. SpacePolicyOnline reported that the administration requested $18.8 billion, while House and Senate appropriators approved $24.4 billion and $24.9 billion.",
       "On the Moon, the committees say the bill keeps the Space Launch System and Orion available to return astronauts to the lunar surface in 2028 and authorizes use of Commercial Lunar Payload Services and Lunar Terrain Vehicle capabilities. Section 208, titled Moon Base, directs NASA to establish a lunar outpost and to prioritize its initial elements on the surface no later than December 31, 2030, with an architecture report followed by an implementation plan and cost estimate. Section 209 requires lunar terrain vehicles from at least two U.S. commercial providers, Section 204 tells NASA to buy human-rated landing and ascent capabilities from U.S. companies, and Section 206 asks only for a briefing on Gateway plans and hardware.",
       "For Mars, Section 201 reaffirms that each Artemis mission must demonstrate or advance a technology or operational concept for human missions to Mars and orders a coordination process across NASA's mission directorates. Section 607 directs NASA to establish a Mars Sample Return program and submit a plan and timeline, but bars obligating implementation funds until Congress approves an independent life-cycle cost estimate.",
       "In low Earth orbit, Section 304 requires NASA to sustain a continuous U.S. human presence through September 30, 2032, with a waiver if the International Space Station cannot be operated safely, and Section 306 moves the ISS date in 42 U.S.C. 18351(a) from 2030 to 2032. Section 311 bars NASA from deprioritizing ISS activities to pay for deorbit capabilities and requires an independent cost estimate of the deorbit vehicle.",
       "Science provisions include a steady cadence of large, medium and small missions (Section 601), a goal of at least 10 percent of Planetary Science funding for research and analysis (602), a plan to launch the VIPER rover by the end of 2027 (606), a statutory Planetary Defense Coordination Office (609), and a report on launching the Geospace Dynamics Constellation by the end of 2030 (624). Section 404 directs a fission surface power system ready for launch by the end of the decade.",
-      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3, that the House would need a two-thirds vote under suspension, and that the bill had not been listed for House floor consideration. As of December 13, 2026, AerospaceQuant found no recorded floor vote on the agreed text.",
+      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3 and that the House would need a two-thirds vote under suspension. At that point the bill had not been listed for floor consideration; it was added to the House suspension list on December 16.",
       "Artemis launch dates and SLS rollouts are tracked on AerospaceQuant's launch tracker."
     ],
     "sources": [
+      {
+        "label": "House Bills This Week, week of Dec. 14, 2026: H.R. 7273 added under suspension of the rules (Dec. 16, 2026)",
+        "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-14"
+      },
+      {
+        "label": "Office of the Clerk: House floor proceedings, December 16, 2026",
+        "url": "https://clerk.house.gov/FloorSummary?date=20261216"
+      },
       {
         "label": "House Science Committee release: Congressional Leaders Announce Bipartisan, Bicameral Agreement on NASA Authorization (Dec. 8, 2026)",
         "url": "https://science.house.gov/press-releases?id=E7BB5214-60C1-4258-8AD4-3B9A5AA12412"
@@ -5258,7 +5366,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "quote": {
           "text": "America cannot afford to lose ground to China in the race for space superiority.",
           "attribution": "Brian Babin",
@@ -5266,7 +5374,7 @@
         }
       },
       {
-        "after": 1,
+        "after": 2,
         "chart": {
           "type": "hbar",
           "title": "FY2027 NASA authorization by account ($B)",
@@ -5302,7 +5410,8 @@
         }
       }
     ],
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-16T23:15:00Z"
   },
   {
     "slug": "air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design",
