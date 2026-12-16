@@ -1,5 +1,54 @@
 [
   {
+    "slug": "democrats-bill-would-freeze-new-spacex-funding-until-ukraine-probe-ends",
+    "title": "Democrats' Bill Would Freeze New SpaceX Funding Until Ukraine Probe Ends",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-16T12:40:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A row of closed government file boxes and a document stamped with a blank red seal on a wooden committee table in an empty hearing room, a small satellite dish model beside them, cool morning window light, photorealistic, 16:9 landscape. No text, no letters, no logos, no readable insignia, no real people, no named landmarks.",
+    "imageAlt": "Illustration: file boxes and a sealed document beside a small satellite dish model on a committee table in an empty hearing room",
+    "excerpt": "Rep. Sam Liccardo's bill would pause new federal funds and FAA and FCC licenses for SpaceX until an independent commission finds who restricted Starlink and Starshield in Ukraine.",
+    "keyTakeaways": [
+      "Rep. Sam Liccardo, D-Calif., and six Democratic cosponsors are introducing the Ukraine Satellite Communications Accountability Act on Dec. 16, CNBC reported.",
+      "The bill would pause new federal funding and all new FAA and FCC licenses for SpaceX, and stop most new NASA launch and cargo deals, until an independent commission finishes its investigation.",
+      "Democrats take control of both chambers of Congress in January after the Nov. 3 midterms; no bill number or text was public on Liccardo's House site at the time of writing."
+    ],
+    "body": [
+      "House Democrats led by Rep. Sam Liccardo, D-Calif., are introducing a bill on Wednesday, Dec. 16, that would pause new federal funding for SpaceX and all new Federal Aviation Administration and Federal Communications Commission licenses for the company until an investigation into the Starlink and Starshield restrictions in Ukraine is complete, CNBC reported, citing the bill. The measure lands weeks before Democrats take control of both chambers of Congress in January, after winning the House and Senate in the Nov. 3 midterms, as NPR and CNBC reported.",
+      "The bill, called the Ukraine Satellite Communications Accountability Act, would set up an independent commission to determine who made or approved each Starlink and Starshield restriction in Ukraine and whether any federal official was involved, according to CNBC. Its cosponsors are Reps. Everton Blair, D-Ga., Sydney Kamlager-Dove, D-Calif., Joe Neguse, D-Colo., Nellie Pou, D-N.J., Mary Gay Scanlon, D-Pa., and Marilyn Strickland, D-Wash. CNBC did not give a bill number, and as of Wednesday the bill was not listed among the press releases on Liccardo's House website.",
+      "Under the freeze, NASA could not buy additional launches or cargo capacity from SpaceX, CNBC reported. Limited exceptions would cover protecting people in space or finishing a mission already underway, with notice to Congress within three days.",
+      "Liccardo told CNBC the bill does not specifically target SpaceX, since other satellite providers operate in Ukraine, and that it mostly requires companies to disclose information to Congress. \"It's critically important that American technology providers be trustworthy,\" he said. \"If a provider agrees that there will be no interruption to service, then there will be no adverse consequences.\"",
+      "The dispute dates to mid-October, when Ukraine's military reported losing Starshield connectivity once terminals moved faster than 160 km/h, Militarnyi reported. Service was stable above 400 km/h by Oct. 24, but on Nov. 12 President Volodymyr Zelensky said a 160 km/h limit had been reinstated along the front line and over occupied territory. SpaceX has attributed the disruptions to technical issues, President Donald Trump has denied any personal involvement, and the White House, SpaceX and the Pentagon have each denied sole responsibility for the changes, according to Militarnyi and CNBC. CNBC's report did not include a SpaceX response to the bill.",
+      "Pressure had been building. On Oct. 23, Liccardo, Ro Khanna and Jimmy Panetta asked White House Chief of Staff Susie Wiles for a government-wide investigation, writing that Congress \"must carefully consider whether to entrust over $700 million in taxpayer dollars\" to SpaceX for broadband service. On Nov. 20, Rep. Jim Himes, D-Conn., who is set to chair the House Intelligence Committee in January, warned in a letter to Director of National Intelligence Jay Clayton that the committee may hold back funding for some SpaceX-built government systems until it gets answers, Militarnyi and the Kyiv Independent reported, citing CNN. The Senate Foreign Relations Committee plans its own inquiry once Democrats take the majority.",
+      "The bill is separate from the question of who runs the military's own SpaceX-built network: at his Dec. 10 confirmation hearing, U.S. Space Command nominee Lt. Gen. David Miller told senators U.S. commanders, not SpaceX, will make decisions on Starshield, as we reported on Dec. 14. Starlink's constellation is tracked on our Satellite Tracker."
+    ],
+    "sources": [
+      {
+        "label": "CNBC: Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete (Dec. 16, 2026)",
+        "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
+      },
+      {
+        "label": "Rep. Liccardo, Khanna and Panetta letter to White House Chief of Staff Susie Wiles on the Starshield slowdown (Oct. 23, 2026)",
+        "url": "https://liccardo.house.gov/sites/evo-subsites/liccardo.house.gov/files/evo-media-document/10.23.26-starshield-slowdown-letter-to-wh.pdf"
+      },
+      {
+        "label": "Militarnyi: Democrats threaten to block funding for SpaceX projects due to Starshield disruptions in Ukraine (Nov. 21, 2026)",
+        "url": "https://militarnyi.com/en/news/democrats-threaten-funding-spacex-projects-starshield-disruptions-ukraine/"
+      },
+      {
+        "label": "Kyiv Independent: Incoming Democratic chairman warns US lawmakers could halt SpaceX funding (Nov. 21, 2026)",
+        "url": "https://kyivindependent.com/incoming-democratic-chairman-warns-us-lawmakers-could-halt-spacex-funding-following-starshield-slowdown-in-ukraine-cnn-reports/"
+      },
+      {
+        "label": "NPR via OPB: Democrats win full control of Congress (Nov. 4, 2026)",
+        "url": "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/"
+      }
+    ],
+    "image": "/images/democrats-bill-would-freeze-new-spacex-funding-until-ukraine-probe-ends-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "lockheed-and-three-laser-rivals-get-1m-each-after-pentagon-drone-shoot-off",
     "title": "Lockheed and Three Laser Rivals Get $1M Each After Pentagon Drone Shoot-Off",
     "category": "Defense Programs & Contracts",
