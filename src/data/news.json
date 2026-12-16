@@ -1,5 +1,492 @@
 [
   {
+    "slug": "amca-raises-960m-to-re-engineer-hard-to-source-defense-parts",
+    "title": "Amca Raises $960M to Re-Engineer Hard-to-Source Defense Parts",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-16T22:26:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A workbench in a bright machine shop holding a row of small precision-machined metal components, connectors and electrical switches laid out on a gray inspection mat beside a coordinate measuring machine, a CNC milling machine with its door open in the soft-focus background, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no readable screens, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: precision-machined metal components and switches on an inspection bench in a machine shop, with a CNC mill behind",
+    "excerpt": "The a16z-led Series C, $660M equity and $300M debt, funds an engineering system for parts the military cannot source, starting with an Army depot co-production deal.",
+    "keyTakeaways": [
+      "Amca announced a $960 million Series C on December 9, 2026: $660 million in equity led by Andreessen Horowitz and $300 million in debt arranged by J.P. Morgan and Erebor Bank.",
+      "The El Segundo, California company has raised more than $1.3 billion since its founding two years ago and runs nine factories; it did not disclose a valuation.",
+      "Next: a cooperative agreement with Tobyhanna Army Depot to re-engineer and co-produce parts the depot cannot reliably source, with early work spanning five subsystems."
+    ],
+    "body": [
+      "Amca will embed engineers at the Army's Tobyhanna Army Depot in Pennsylvania to redesign and co-produce parts the depot cannot reliably buy, the next step for a company that announced a $960 million Series C on December 9, 2026. The round pairs $660 million in equity, led by Andreessen Horowitz, with $300 million in debt, according to Amca's release.",
+      "Lightspeed Venture Partners, Caffeinated Capital, Altimeter, Lux Capital and Construct Capital joined the equity portion. J.P. Morgan and Erebor Bank jointly arranged the debt, with J.P. Morgan as administrative agent, Western Alliance Bank as documentation agent and First Citizens Innovation Banking as a participant lender, the company said. Amca says it has raised more than $1.3 billion since it was founded two years ago, including a $300 million Series B in May. Neither the release nor the Los Angeles Business Journal gave a Series C valuation.",
+      "Amca redesigns parts that the defense supply chain struggles to source, and it owns the plants to make them. It runs nine factories, including switch maker Electro-Mech Components, and says it is re-engineering and qualifying more than 60 additional products for systems such as the F-35 and the Ohio-class submarine. Manufacturing Dive described it as a Boeing and Lockheed Martin supplier. The company cited one example: connectors for Virginia-class submarine sensors that cost more than $3,000 each and took a year to procure, where it said it cut cost and lead time by 90%. Those results are Amca's claims and have not been independently verified.",
+      "The Tobyhanna agreement is a cooperative agreement, not a supply contract, and no dollar value was disclosed. Amca said its early work with the depot spans five subsystems and builds on a September partnership for a priority Army missile system. Tobyhanna is the Army's designated center of industrial and technical excellence for C5ISR equipment, Manufacturing Dive reported.",
+      "The money is meant to build what Amca calls an engineering system that links design, prototyping, testing and production for hard-to-source defense and aerospace components. Chief executive and co-founder Jai Malik said in the release the goal is to \"put engineering back at the heart of American industry.\" Connor Love, a general partner at Andreessen Horowitz and a former Army officer, said Amca \"turns decades of hard-won factory know-how into ready-to-qualify designs.\"",
+      "The round lands as investors pour money into defense manufacturing. U.S. advanced manufacturing had drawn more than $155 billion in funding this year as of December 9, more than double the previous ten years combined, the Los Angeles Business Journal reported, citing PitchBook. Other aerospace and defense funding rounds are covered on AerospaceQuant's Space Business & Policy desk."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Amca turns decades of hard-won factory know-how into ready-to-qualify designs",
+          "attribution": "Connor Love",
+          "role": "General Partner, Andreessen Horowitz (Amca release, Dec. 9, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amca via PR Newswire: Amca raises $960M to engineer what America needs (Dec. 9, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html"
+      },
+      {
+        "label": "Manufacturing Dive: Boeing supplier raises $960M, plans engineering platform buildout (Dec. 9, 2026)",
+        "url": "https://www.manufacturingdive.com/news/amca-960m-funding-engineering-platform-supply-chain-tobyhanna-u-s-army/876725/"
+      },
+      {
+        "label": "Los Angeles Business Journal: Amca raises $960 million Series C (Dec. 2026)",
+        "url": "https://labusinessjournal.com/manufacturing/amca-raises-960-million-series-c/"
+      }
+    ],
+    "image": "/images/amca-raises-960m-to-re-engineer-hard-to-source-defense-parts-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "putin-says-russias-sarmat-icbm-is-on-combat-duty-after-years-of-delays",
+    "title": "Putin Says Russia's Sarmat ICBM Is on Combat Duty After Years of Delays",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T22:25:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Putin told state TV the RS-28 Sarmat heavy ICBM went on combat duty a couple of months ago, TASS reported. Russia gave no location or numbers, and the claim has not been independently verified.",
+    "keyTakeaways": [
+      "Vladimir Putin told Russian state television that the RS-28 Sarmat heavy ICBM was placed on combat duty \"a couple of months ago,\" TASS reported on December 13, 2026; he gave no location or missile count.",
+      "The claim has not been independently verified; Sarmat development began in 2011, Putin's earlier deployment pledges for 2022 and 2023 slipped, and Western analysts judged a September 2024 test a catastrophic failure.",
+      "In May 2026 the Strategic Missile Forces commander said the first Sarmat regiment would go on duty at Uzhur in Krasnoyarsk Krai by the end of 2026; the U.S. replacement ICBM, Sentinel, now carries a $185 billion cost estimate."
+    ],
+    "body": [
+      "Russian President Vladimir Putin says the RS-28 Sarmat heavy intercontinental ballistic missile is now on combat duty. Putin told state television reporter Pavel Zarubin that the armed forces and defense manufacturers had \"accomplished the task assigned to them\" a couple of months ago and placed the system on duty, according to the state news agency TASS, which carried the remarks on December 13, 2026, as reported by Janes and The Defense Post.",
+      "Putin did not say where the missiles are deployed or how many there are, and the claim could not be independently verified, The Defense Post reported. Neither the Kremlin website nor the Russian Defense Ministry had published a statement when that outlet wrote its report. Putin repeated claims that Sarmat can fly over both poles on a suborbital path, has a range of more than 35,000 km and can penetrate any missile defense; AerospaceQuant has no way to check those figures.",
+      "The announcement caps a long and troubled program. Development of the silo-based, liquid-fueled missile by the Makeyev State Rocket Center began in 2011, according to the Kremlin, as a replacement for the Soviet-era Voyevoda. Putin said in 2022 that Sarmat would be deployed by the end of that year and repeated the pledge in February 2023. Western analysts concluded that a September 2024 test at the Plesetsk Cosmodrome ended in a catastrophic failure, and leaked documents reported by The Moscow Times pointed to component shortages and unresolved pricing, The Defense Post reported.",
+      "Russia's Defense Ministry reported a successful Sarmat test launch on May 12, 2026. That day, Strategic Missile Forces commander Col. Gen. Sergey Karakayev told Putin the first Sarmat regiment would go on combat duty with the Uzhur formation in Krasnoyarsk Krai by the end of the year, Janes reported. Putin's new remarks suggest that happened earlier, though he named no site. He also said Russia will keep refining the missile and conduct more test launches.",
+      "The claim lands with no treaty limits in place: New START, the last U.S.-Russia agreement capping strategic nuclear forces, expired in February 2026, The Defense Post noted. The U.S. answer to Russia's new silo-based missile is still years away. The Air Force's LGM-35A Sentinel, which will replace Minuteman III, now carries a $185 billion baseline cost estimate and is expected to be operational in the early to mid-2030s, as AerospaceQuant reported earlier on December 16, with its first test launch planned for 2027. Readers can follow Northrop Grumman's results on AerospaceQuant's defense primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Sarmat's road to combat duty, as reported",
+          "items": [
+            {
+              "date": "2011",
+              "title": "Development begins",
+              "detail": "Makeyev State Rocket Center starts work on a Voyevoda replacement, per the Kremlin (via The Defense Post)."
+            },
+            {
+              "date": "2022",
+              "title": "First deployment pledge",
+              "detail": "Putin says Sarmat will be deployed by year-end; he repeats the pledge in February 2023."
+            },
+            {
+              "date": "Sep 2024",
+              "title": "Failed test at Plesetsk",
+              "detail": "Western analysts conclude the test ended in a catastrophic failure."
+            },
+            {
+              "date": "May 12, 2026",
+              "title": "Test launch",
+              "detail": "Russia reports a successful launch; Karakayev targets the first Uzhur regiment by end-2026."
+            },
+            {
+              "date": "Dec 13, 2026",
+              "title": "Combat duty claim",
+              "detail": "Putin tells state TV Sarmat went on duty a couple of months earlier (TASS)."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Janes: Putin claims Sarmat ICBM is on combat duty (Dec. 16, 2026)",
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/putin-claims-sarmat-icbm-is-on-combat-duty"
+      },
+      {
+        "label": "The Defense Post: Putin Says Russia Has Put Sarmat Nuclear Missile on Combat Duty (Dec. 14, 2026)",
+        "url": "https://thedefensepost.com/2026/12/14/russia-sarmat-nuclear-missile/"
+      }
+    ],
+    "imagePrompt": "An open concrete missile silo hatch set into a snow-covered steppe at dusk, the heavy circular door swung back on its hinges, a chain-link security fence and a low unmarked utility building in the background, pale blue twilight sky with faint pink on the horizon, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no national insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: an open concrete missile silo hatch in a snow-covered steppe at dusk, with a security fence and a low utility building behind it",
+    "image": "/images/putin-says-russias-sarmat-icbm-is-on-combat-duty-after-years-of-delays-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "army-names-lockheed-ngc2-deployment-manager-under-90m-ceiling-deal",
+    "title": "Army Names Lockheed NGC2 Deployment Manager Under $90M Ceiling Deal",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T22:25:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Inside a camouflaged tactical command tent at night, several rugged laptops and two large wall displays showing abstract colored map overlays and network diagrams, folding tables with field radios and coiled cables, a generator light glowing through the open tent flap onto a muddy forest clearing with parked unmarked military trucks, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a tactical command tent at night with rugged laptops, map displays and field radios, military trucks parked outside",
+    "excerpt": "The Army gave Lockheed Martin a $90 million-ceiling OTA to act as deployment manager for Next Generation Command and Control as the system scales from two divisions to I Corps.",
+    "keyTakeaways": [
+      "The Army announced on December 16, 2026 an other transaction authority (OTA) agreement with a $90 million ceiling for Lockheed Martin Rotary and Mission Systems to serve as deployment manager for Next Generation Command and Control (NGC2).",
+      "Lockheed led NGC2 prototyping with the 25th Infantry Division, while Anduril prototyped with the 4th Infantry Division; I Corps headquarters and its subordinate formations are next to receive the system.",
+      "Anduril separately leads the NGC2 common data layer and disclosed in October an award worth up to $1.8 billion over five years; the Army says more than 60 companies contribute to NGC2."
+    ],
+    "body": [
+      "The Army has named Lockheed Martin deployment manager for Next Generation Command and Control (NGC2), its new battle management system, under an other transaction authority (OTA) agreement with a ceiling of $90 million, the service announced on December 16, 2026. The agreement goes to Lockheed Martin Rotary and Mission Systems, which the Army said will serve as deployment manager, \"enabling timely delivery and scaling efforts for the NGC2 full stack to additional formations.\" The Army release did not give a period of performance or a contracting office.",
+      "According to the Army release, as quoted by DefenseScoop, the company's role will be \"to ensure delivery execution and overall optimization across software and hardware.\" Breaking Defense reported that this work will span existing command and control and network capabilities. DefenseScoop said Lockheed's own release describes ensuring \"mission readiness through Systems Engineering Development and Model Management\" and working with the Army and commercial partners to deliver the NGC2 architecture to I Corps.",
+      "The award follows a prototyping phase in two divisions. Lockheed served as the lead for the 25th Infantry Division's NGC2 prototype, which Breaking Defense described as a vertical integration role making sure capabilities from different vendors fit a common architecture. Anduril provided NGC2 prototyping for the 4th Infantry Division. The Army said I Corps headquarters and its subordinate formations are next; DefenseScoop noted that the Pacific-focused corps is headquartered in Washington state.",
+      "Lockheed's role sits alongside other NGC2 awards. Anduril was chosen in June 2026 to lead the baseline for the common data layer, with Palantir and Raft, Breaking Defense reported, and in October Anduril disclosed a contract worth up to $1.8 billion over five years, with a $162.8 million base period, to expand NGC2 starting with the I Corps common data layer, according to DefenseScoop. DefenseScoop later added that Lockheed representatives said the company was never in the running to lead the data baseline. Striveworks leads the corps-level AI layer, announced in August, and nine companies received application awards totaling just under $100 million in October, Breaking Defense reported.",
+      "Brig. Gen. Shane Taylor, portfolio management executive for Command and Control Information Network, said in the Army release that I Corps will further mature the approach. Alexi Stershic, director of Lockheed's advanced expeditionary defense business, said the award \"reflects our ability to work hand in hand with the customer,\" according to DefenseScoop. The Army says more than 60 companies contribute to NGC2 across the full stack.",
+      "Lockheed Martin's latest 10-K revenue, margins and backlog are on the AerospaceQuant Defense Primes tracker at /defense/lmt/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Recent NGC2 industry awards, as announced by the Army and reported by DefenseScoop",
+          "headers": [
+            "Company",
+            "Value",
+            "Vehicle",
+            "Role",
+            "Announced"
+          ],
+          "rows": [
+            [
+              "Lockheed Martin Rotary and Mission Systems",
+              "$90 million ceiling",
+              "OTA agreement",
+              "Deployment manager for the NGC2 full stack",
+              "Dec. 16, 2026"
+            ],
+            [
+              "Anduril",
+              "Up to $1.8 billion over five years ($162.8 million base)",
+              "Not stated in coverage",
+              "Expand NGC2, starting with the I Corps common data layer",
+              "Oct. 6, 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "I Corps will further mature this approach, and our partnerships with units and industry remain critical to our success.",
+          "attribution": "Brig. Gen. Shane Taylor",
+          "role": "Portfolio Management Executive, Command and Control Information Network, U.S. Army"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Army: Army Announces Contract Award to Support Next Generation Command and Control Deployment and Scaling (Dec. 16, 2026)",
+        "url": "https://www.army.mil/article/297509/army_announces_contract_award_to_support_next_generation_command_and_control_deployment_and_scaling"
+      },
+      {
+        "label": "DefenseScoop: Army taps Lockheed Martin to serve as 'deployment manager' for Next Generation Command and Control capabilities (Jon Harper, Dec. 16, 2026)",
+        "url": "https://defensescoop.com/2026/12/16/army-contract-lockheed-martin-ngc2-deployment-manager/"
+      },
+      {
+        "label": "Breaking Defense: Mark Pomerleau on the Army naming Lockheed NGC2 deployment manager (Dec. 16, 2026)",
+        "url": "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control/"
+      },
+      {
+        "label": "DefenseScoop: Army awards Anduril contract worth up to $1.8B over five years to expand NGC2 (Oct. 6, 2026)",
+        "url": "https://defensescoop.com/2026/10/06/army-awards-anduril-1-8b-contract-expand-ngc2/"
+      }
+    ],
+    "readTime": "3 min read",
+    "image": "/images/army-names-lockheed-ngc2-deployment-manager-under-90m-ceiling-deal-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "gao-finds-41-of-53-military-aircraft-never-met-mission-capable-goals",
+    "title": "GAO Finds 41 of 53 Military Aircraft Never Met Mission-Capable Goals",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T22:25:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A large military aircraft maintenance hangar at night, an unmarked gray swept-wing bomber with access panels open and an engine removed on a stand, empty parts shelves and tool carts on the polished concrete floor, work lights casting long shadows, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: an unmarked bomber in a maintenance hangar at night with panels open and an engine on a stand",
+    "excerpt": "Breaking Defense, citing a new GAO report, says nearly two-thirds of 53 military aircraft were less ready in FY2025 than FY2016 as support costs rose $3.8 billion.",
+    "keyTakeaways": [
+      "Breaking Defense reported on December 16, 2026, citing a new GAO report (GAO-27-109568), that 41 of 53 aircraft reviewed never met their annual mission capable goals and nearly two-thirds had lower rates in fiscal 2025 than fiscal 2016.",
+      "Operating and support costs rose $3.8 billion since 2016 while flying hours fell more than 14 percent; maintenance costs reached $27.5 billion in fiscal 2024, nearly 42 percent of the total.",
+      "Officials for 41 of 48 aircraft with sustainment data cited parts shortages or delays; the B-1 bomber may lack replacement parts before it retires in the early 2030s."
+    ],
+    "body": [
+      "Most U.S. military aircraft fleets are less ready to fly their missions than they were a decade ago, Breaking Defense reported on December 16, 2026, citing a new congressionally mandated Government Accountability Office report, GAO-27-109568. GAO reviewed 53 aircraft: 24 Air Force, 16 Navy, 10 Marine Corps and 3 Army. Nearly two-thirds had lower mission capable rates in fiscal 2025 than in fiscal 2016, and 41 of the 53 never met their annual mission capable goals during the years reviewed, according to Breaking Defense.",
+      "The fleets cost more while flying less. Operating and support costs for the aircraft rose $3.8 billion since 2016, while flying hours fell by more than 14 percent, Breaking Defense reported. Maintenance costs for the selected fleets rose about 9 percent between fiscal 2016 and fiscal 2024, reaching $27.5 billion, or nearly 42 percent of total operating and support costs in fiscal 2024.",
+      "The Air Force had the steepest decline. Average mission capable rates for its 24 aircraft fell nearly 14 percent over the period, and Air Force officials cited the fleet's age, sustainment funding gaps and shortages of experienced maintainers and spare parts; one officer called age the primary reason. The average rate for the three Army aircraft fell 3.5 percent, which officials put down to aging aircraft, engine issues, personnel shortages and pandemic-era supply problems. Navy and Marine Corps readiness appeared to rise about 16 percent and 10.5 percent, but GAO noted both services changed how they measure readiness during the period.",
+      "Parts are a common thread. Officials for 41 of 48 aircraft with sustainment data cited parts shortages or delays. For the B-1 bomber, industry has stopped making some older, low-demand components because of the aircraft's age and small fleet, and the program may lack replacement parts before its end of service life in the early 2030s. Officials for 22 aircraft reported trouble obtaining technical data, and five programs, including the F-35 and F/A-18, said dependence on the original manufacturers contributes to maintenance delays and higher costs.",
+      "Congress has already acted on the problem. The fiscal 2026 National Defense Authorization Act requires the military departments to report on weapon systems that miss materiel readiness objectives for two consecutive years, including causes, mitigation plans and progress on corrective actions, Breaking Defense reported.",
+      "AerospaceQuant could not open the report on GAO's website, so the figures above are as reported by Breaking Defense; the coverage did not single out one worst-performing aircraft or give individual aircraft rates. Annual financials for Lockheed Martin and Boeing, which build the F-35, F/A-18 and B-1, are on the AerospaceQuant Defense Primes tracker at /defense/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Aircraft in GAO's readiness review, by service",
+          "categories": [
+            "Air Force",
+            "Navy",
+            "Marine Corps",
+            "Army"
+          ],
+          "series": [
+            {
+              "name": "Aircraft reviewed",
+              "data": [
+                24,
+                16,
+                10,
+                3
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Count of the 53 aircraft programs in GAO-27-109568, as reported by Breaking Defense on Dec. 16, 2026. 41 of the 53 never met their annual mission capable goals in the years reviewed."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Breaking Defense: Pentagon sees decade-long slip in aircraft readiness rates: GAO (Mikayla Easley, Dec. 16, 2026)",
+        "url": "https://breakingdefense.com/2026/12/pentagon-sees-decade-long-slip-in-aircraft-readiness-rates-gao/"
+      }
+    ],
+    "readTime": "3 min read",
+    "image": "/images/gao-finds-41-of-53-military-aircraft-never-met-mission-capable-goals-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "navy-stands-up-9th-fleet-with-6000-sailors-to-command-nuclear-deterrent",
+    "title": "Navy Stands Up 9th Fleet With 6,000 Sailors to Command Nuclear Deterrent",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T22:25:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A large unmarked black ballistic missile submarine running on the surface through gray Atlantic swells on an overcast winter morning, its long hull low in the water and spray over the bow, a gray four-engine military jet flying low in the distance under heavy clouds, photorealistic, 16:9 landscape. No text, no letters, no numbers, no hull numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a surfaced ballistic missile submarine in gray Atlantic swells with a military jet flying in the distance",
+    "excerpt": "The Navy created U.S. 9th Fleet in Norfolk on Dec. 10 to command its ballistic missile submarines, E-6B aircraft and strategic communications sites, replacing Task Force 114.",
+    "keyTakeaways": [
+      "Chief of Naval Operations Adm. Daryl Caudle announced U.S. 9th Fleet on December 10, 2026, headquartered in Norfolk, Virginia, with more than 6,000 active-duty sailors, Defense News and Stars and Stripes reported.",
+      "The fleet takes over Task Force 114's ballistic missile submarines, E-6B Mercury aircraft and strategic communications sites, and gives U.S. Strategic Command a numbered fleet as its maritime headquarters.",
+      "Stars and Stripes put the force at 14 Ohio-class submarines armed with Trident II D5 missiles; the Navy says those boats carry more than 70 percent of deployed U.S. nuclear weapons."
+    ],
+    "body": [
+      "The Navy has created a numbered fleet dedicated to nuclear deterrence. Chief of Naval Operations Adm. Daryl Caudle announced the establishment of U.S. 9th Fleet on December 10, 2026, putting the service's ballistic missile submarines, E-6B Mercury aircraft and strategic communications sites under one permanent command, Defense News and Stars and Stripes reported. The fleet is headquartered in Norfolk, Virginia, alongside Commander, Submarine Forces, and has more than 6,000 active-duty sailors.",
+      "9th Fleet replaces Task Force 114, which is being disestablished, and absorbs its missions and assigned forces. An administrative message quoted by Defense News described a \"transition from a task group construct to a permanent Numbered Fleet organization.\" Under it, Commander Task Groups 114.2, 114.3, 114.4 and 114.6 become Commander, Task Force 92, 93, 94 and 96.",
+      "The change gives U.S. Strategic Command a numbered fleet as its maritime headquarters. Until now it was the only combatant command with assigned Navy forces that lacked one, according to both outlets. The Navy says its strategic forces account for more than 10 percent of its deployed forces on any given day, and that its ballistic missile submarines carry more than 70 percent of the nation's deployed nuclear weapons. Stars and Stripes reported the fleet's submarine force as 14 Ohio-class boats armed with Trident II D5 missiles. The E-6B serves as an airborne link between nuclear command authorities and submerged submarines.",
+      "\"Aligning our strategic forces under U.S. 9th Fleet sharpens our warfighting advantage,\" Caudle said, according to Defense News. In a video posted with the announcement, Caudle said \"a mission this consequential deserves an enduring command structure,\" Stars and Stripes reported, adding: \"This isn't about adding bureaucracy; it's about organizing smarter.\"",
+      "Defense News noted that the announcement fell on the 44th anniversary of USS Ohio's return from its first deterrent patrol. Neither report we read named the fleet's first commander or gave a cost or staffing change for the reorganization. AerospaceQuant could not open the Navy's press release directly, so the details above come from Defense News and Stars and Stripes."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Aligning our strategic forces under U.S. 9th Fleet sharpens our warfighting advantage",
+          "attribution": "Adm. Daryl Caudle",
+          "role": "Chief of Naval Operations, U.S. Navy"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News: Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications (Riley Ceder, Dec. 10, 2026)",
+        "url": "https://defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/"
+      },
+      {
+        "label": "Stars and Stripes: Wyatt Olson on the Navy's new 9th Fleet and its ballistic missile submarines (Dec. 11, 2026)",
+        "url": "https://www.stripes.com/branches/navy/2026-12-11/navy-9th-fleet-ballistic-missile-submarines-23727104.html"
+      }
+    ],
+    "readTime": "3 min read",
+    "image": "/images/navy-stands-up-9th-fleet-with-6000-sailors-to-command-nuclear-deterrent-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "esa-signs-173m-euro-launcher-challenge-deal-with-maiaspace-after-delay",
+    "title": "ESA Signs €173M Launcher Challenge Contract With MaiaSpace After Delay",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-16T22:25:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A tall slender white two-stage rocket standing vertical on a coastal launch pad surrounded by dense green tropical forest under a humid overcast sky, a steel umbilical tower beside it and low clouds over the ocean in the distance, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a white two-stage rocket on a coastal launch pad surrounded by tropical forest under an overcast sky",
+    "excerpt": "ESA confirmed on Dec. 10 a €173M European Launcher Challenge contract for ArianeGroup's MaiaSpace, months after its three rivals. Maia must reach orbit by the end of 2027.",
+    "keyTakeaways": [
+      "ESA confirmed on December 10, 2026 that it signed a €173 million European Launcher Challenge contract with MaiaSpace, funded mainly by France with Germany and Switzerland contributing.",
+      "The award came more than three months after ESA's August 27 contracts with Isar Aerospace, Rocket Factory Augsburg and PLD Space; the four now total €716.6 million, European Spaceflight reported.",
+      "Next up: combined testing at MaiaSpace's French Guiana pad in the first half of 2027, a first integrated stage hot fire in the second half, and a first Maia flight targeted for the end of 2027."
+    ],
+    "body": [
+      "MaiaSpace now has a European Space Agency contract worth €173 million and roughly a year to reach orbit. ESA confirmed on December 10, 2026, in an update to its European Launcher Challenge page, that it had signed the contract with the ArianeGroup subsidiary, more than three months after it announced deals with MaiaSpace's three rivals on August 27. France is the main funder, with contributions from Germany and Switzerland, according to ESA.",
+      "The next milestones are on the ground. MaiaSpace plans combined testing at its launch facility at the Guiana Space Centre in the first half of 2027, using a mechanical prototype of its two-stage rocket that was shipped to French Guiana in November, European Spaceflight reported on December 10. The company does not expect the first hot fire of a fully integrated first stage until the second half of 2027, and it is targeting the end of 2027 for Maia's first flight. Production has started on the first two flight models, which will fly without customer payloads; the third flight is expected to carry a payload for Space Cargo Unlimited, the outlet reported.",
+      "That schedule leaves little margin. ESA says every challenger must achieve an orbital launch before 2028 to show it can deliver, and contract money is released as milestones are met. Challengers must also offer launch services to institutional and commercial customers, with ESA as one of them.",
+      "The signing took longer because MaiaSpace sought support through launch service contracts rather than co-funding upgrades to its vehicle, which complicated negotiations, European Spaceflight reported, citing ESA Director of Space Transportation Géraldine Naja. In October, Naja had called the signing a question of days. With MaiaSpace added, the four Launcher Challenge contracts total €716.6 million, the outlet reported (AerospaceQuant's sum of ESA's four published values matches).",
+      "ESA describes Maia as about 55 meters tall and 3.5 meters wide with four engines. The expendable version can carry up to 4,000 kg to inclined low Earth orbit with its Colibri kick stage, and a reusable option would land the first stage on a barge in the Atlantic. The other contracts went to Isar Aerospace (€197.8 million), Rocket Factory Augsburg (€186.9 million) and PLD Space (€158.9 million), according to ESA.",
+      "The contract lands amid a leadership change at MaiaSpace: on December 15 ArianeGroup moved Arianespace CEO David Cavaillolès to run the company, as AerospaceQuant reported. European launches on the books, including upcoming Ariane 6 and Vega-C flights, are tracked in AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "European Launcher Challenge contracts by company (€ millions)",
+          "categories": [
+            "Isar Aerospace",
+            "Rocket Factory Augsburg",
+            "MaiaSpace",
+            "PLD Space"
+          ],
+          "series": [
+            {
+              "name": "€ millions",
+              "data": [
+                197.8,
+                186.9,
+                173,
+                158.9
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Contract values as published by ESA on its European Launcher Challenge page (Aug. 27, 2026, updated Dec. 10, 2026 for MaiaSpace). Total €716.6 million."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESA: First contracts kick off European Launcher Challenge (Aug. 27, 2026; MaiaSpace update Dec. 10, 2026)",
+        "url": "https://www.esa.int/Enabling_Support/Space_Transportation/First_contracts_kick_off_European_Launcher_Challenge"
+      },
+      {
+        "label": "European Spaceflight: ESA awards MaiaSpace Launcher Challenge contract months after others (Dec. 10, 2026)",
+        "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/"
+      }
+    ],
+    "image": "/images/esa-signs-173m-euro-launcher-challenge-deal-with-maiaspace-after-delay-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "denmark-signs-nok-2-4b-deal-for-kongsberg-joint-strike-missiles-for-f-35s",
+    "title": "Denmark Signs NOK 2.4B Deal for Kongsberg Joint Strike Missiles for F-35s",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T22:20:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Kongsberg signed a deal worth about NOK 2.4 billion on Dec. 16 to supply Joint Strike Missiles for Denmark's F-35As, making Denmark the seventh nation to pick the stealthy, internally carried missile.",
+    "keyTakeaways": [
+      "Kongsberg said on December 16, 2026 that it signed a contract worth about NOK 2.4 billion to supply Joint Strike Missiles (JSM) for Denmark's F-35 fleet.",
+      "The deal is a government-to-government sale between Denmark's defence acquisition agency DALO and the Norwegian Defence Materiel Agency; Kongsberg did not disclose missile numbers or a delivery schedule.",
+      "JSM can be carried inside the F-35A's weapons bay; the U.S. Air Force, the largest F-35A operator, ordered the missile in 2024, and Denmark is the seventh nation to select it."
+    ],
+    "body": [
+      "Norway's Kongsberg said on December 16, 2026 that it has signed a contract worth about NOK 2.4 billion to supply Joint Strike Missiles (JSM) for Denmark's F-35 fighters. The deal is structured as a government-to-government sale between the Danish Ministry of Defence Acquisition and Logistics Organisation (DALO) and the Norwegian Defence Materiel Agency, according to the company's release.",
+      "Kongsberg did not say how many missiles Denmark is buying or when deliveries will start. \"We are pleased to welcome Denmark as the seventh nation to select the JSM,\" said Eirik Lie, Kongsberg's president and CEO, adding that the deliveries will further strengthen the country's defence capabilities. The company lists Australia, Canada, Germany, Japan, Norway and the United States as the other JSM nations.",
+      "The contract follows Denmark's October 22 announcement that it would buy JSM for its F-35As along with Covenant's ground-launched Anthem cruise missile, Breaking Defense reported at the time. Defence Minister Jeppe Bruus said then that the purchases send a \"strong signal that we have the ability to strike back.\" Kongsberg said in October that negotiations would set the scope and value of the package; the December contract supplies the value but still not the quantity. Denmark plans to operate 43 F-35s after pledging 16 more last year, according to Breaking Defense.",
+      "The U.S. angle is the jet. JSM is a stealthy air-to-surface missile that the F-35A can carry in its internal weapons bay, which keeps the aircraft's low-observable profile intact. Kongsberg and Raytheon signed a teaming agreement in July 2014 with JSM as its centerpiece, aimed at U.S. Navy offensive anti-surface warfare needs. In June 2024 Kongsberg won a not-to-exceed $141 million undefinitized contract to supply JSM for U.S. Air Force F-35As, with deliveries starting in 2026; Kongsberg called the Air Force the world's largest F-35A operator and said the award validated JSM as the F-35A's internal strike capability.",
+      "Each new European JSM buyer adds to the pool of countries arming and sustaining Lockheed Martin's fighter. The U.S. Navy this month exercised a $3.95 billion option for Lockheed to sustain the global F-35 fleet through December 2027, most of its initial funding from partner nations and foreign military sales, as AerospaceQuant reported. Readers can follow Lockheed Martin's revenue and backlog on AerospaceQuant's defense primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Danish JSM contract, Dec. 16, 2026 (Kongsberg release)",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Contract type",
+            "Quantity / deliveries",
+            "Buyer"
+          ],
+          "rows": [
+            [
+              "Kongsberg Gruppen (Norway)",
+              "About NOK 2.4 billion",
+              "Government-to-government sale via Norwegian Defence Materiel Agency",
+              "Not disclosed",
+              "Denmark (DALO)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "We are pleased to welcome Denmark as the seventh nation to select the JSM.",
+          "attribution": "Eirik Lie",
+          "role": "President and CEO, Kongsberg (company release, Dec. 16, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Kongsberg: Denmark acquires Joint Strike Missile (Dec. 16, 2026)",
+        "url": "https://www.kongsberg.com/news/news-archive/2026/denmark-acquires-joint-strike-missile"
+      },
+      {
+        "label": "Breaking Defense: 'Ability to strike back': Denmark commits to long-range missile orders (Tim Martin, Oct. 22, 2026)",
+        "url": "https://breakingdefense.com/2026/10/ability-to-strike-back-denmark-commits-to-long-range-missile-orders/"
+      },
+      {
+        "label": "Kongsberg: KONGSBERG to deliver Joint Strike Missiles (JSM) to USAF (June 3, 2024)",
+        "url": "https://www.kongsberg.com/news/news-archive/2024/kongsberg-to-deliver-joint-strike-missiles-jsm-to-usaf/"
+      },
+      {
+        "label": "Kongsberg: Raytheon and Kongsberg team to provide air-launched Offensive Anti-Surface Warfare solutions (July 15, 2014)",
+        "url": "https://www.kongsberg.com/news/news-archive/2014/raytheon-and-kongsberg-team-to-provide-air-launched-offensive-anti-surface/"
+      }
+    ],
+    "imagePrompt": "A long gray stealth cruise missile resting on a padded yellow weapons loading cart beside the open internal bay doors of an unmarked gray fighter jet inside a hardened aircraft shelter on a cold Nordic morning, frost on the concrete apron outside the open shelter doors, soft overcast light, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no national insignia, no roundels, no people, no named landmarks.",
+    "imageAlt": "Illustration: a gray stealth cruise missile on a loading cart beside the open weapons bay of an unmarked fighter jet in a hardened aircraft shelter on a frosty morning",
+    "image": "/images/denmark-signs-nok-2-4b-deal-for-kongsberg-joint-strike-missiles-for-f-35s-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "aeye-signs-five-year-lidar-deal-with-anduril-shares-close-up-83",
+    "title": "AEye Signs Five-Year Lidar Deal With Anduril, Shares Close Up 83%",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-16T22:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A compact matte-black rectangular sensor module with a dark glass window, mounted under the nose of a small unmarked gray fixed-wing uncrewed aircraft resting on a steel test stand inside a quiet engineering lab, a coil of thin cable and a laptop with a blank dark screen on a workbench beside it, cool white overhead light, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no readable screens, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a small black sensor module mounted under the nose of an unmarked gray drone on a test stand in an engineering lab",
+    "excerpt": "Yahoo Finance reported that AEye will supply Apollo lidar for Anduril's self-flying aerial vehicles from 2027 under a five-year deal. LIDR closed up 82.6% on Dec. 16.",
+    "keyTakeaways": [
+      "AEye (Nasdaq: LIDR) announced on Wednesday, December 16, 2026 a five-year deal to supply its Apollo software-defined lidar for Anduril Industries' self-flying aerial vehicles, Yahoo Finance reported, with deliveries beginning in 2027.",
+      "Financial terms and unit counts were not disclosed, according to Yahoo Finance; AEye will also work with Anduril engineers to improve detection performance on future missions.",
+      "AEye shares closed at $1.07 on December 16, up 82.6% from $0.5861, after trading as high as $1.24 on volume of about 197 million shares, per Yahoo Finance's quote page."
+    ],
+    "body": [
+      "AEye, a lidar maker, will supply its Apollo software-defined lidar for Anduril Industries' self-flying aerial vehicles under a five-year agreement announced on Wednesday, December 16, 2026, Yahoo Finance reported. Deliveries begin in 2027, with volumes expected to grow each year, and AEye will work with Anduril's engineers to improve detection performance on future missions, according to the report.",
+      "\"Financial terms and unit counts were not disclosed,\" Yahoo Finance wrote. AEye's own announcement could not be reached by AerospaceQuant, so the deal details here are as Yahoo Finance reported them.",
+      "In Anduril's aircraft, the lidar \"builds a real-time 3D picture of the surroundings and can spot hazards, such as power lines,\" Yahoo Finance reported. Shane Arnott, Anduril's senior vice president of engineering, said AEye's Apollo lidar \"provides the range and resolution necessary\" for the company's systems, according to the report. Yahoo Finance did not say which Anduril vehicles will carry the sensor.",
+      "The market reaction was large for a company of AEye's size. Yahoo Finance, which described AEye as \"a $51 million company,\" said the stock \"soared nearly 90% on the news,\" while competitor Microvision was down 12% as of Wednesday afternoon. LIDR closed at $1.07, up $0.4839 or 82.6% from the prior close of $0.5861, after trading between $1.00 and $1.24, on volume of about 196.8 million shares, according to Yahoo Finance's quote page. At the session high the stock was up about 112%, by AerospaceQuant's calculation.",
+      "Anduril has been adding autonomous aircraft programs. Its YFQ-44A Fury recently fired an AIM-120 at a live target under the direction of an F-15EX, as AerospaceQuant reported in \"F-15EX Directs Anduril YFQ-44A Fury to Fire AIM-120 at a Live Target,\" and it was one of three winners of the Pentagon's drone-fleet software challenge, covered in \"Anduril, Palantir and SpaceX Beat 200+ Entries for DIU Drone Fleet Software.\" Nothing reported so far ties Apollo to either program.",
+      "What is not known yet: the contract value, the number of units, which Anduril vehicles will carry Apollo, and whether AEye will file the agreement with the SEC. As of December 16, AEye's most recent 8-K on EDGAR was dated December 2."
+    ],
+    "sources": [
+      {
+        "label": "Yahoo Finance: AEye stock nearly doubles after lidar company lands 5-year deal with Anduril (Dec. 16, 2026)",
+        "url": "https://finance.yahoo.com/markets/stocks/article/aeye-stock-nearly-doubles-after-lidar-company-lands-5-year-deal-with-anduril-193738693.html"
+      },
+      {
+        "label": "Yahoo Finance: AEye, Inc. (LIDR) quote, close of Dec. 16, 2026",
+        "url": "https://finance.yahoo.com/quote/LIDR/"
+      },
+      {
+        "label": "SEC EDGAR: AEye, Inc. 8-K filings list",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001818644&type=8-K&dateb=&owner=include&count=10"
+      }
+    ],
+    "image": "/images/aeye-signs-five-year-lidar-deal-with-anduril-shares-close-up-83-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "arianespace-ceo-cavailloles-moves-to-maiaspace-arnoux-takes-interim-role",
     "title": "Arianespace CEO Cavaillolès Moves to Maiaspace, Arnoux Takes Interim Role",
     "category": "Space Business & Policy",
