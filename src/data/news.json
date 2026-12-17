@@ -1,5 +1,320 @@
 [
   {
+    "slug": "fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules",
+    "title": "FCC Votes 3-0 to Reopen Its 1997 Foreign Satellite Market-Access Rules",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-17T19:50:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "excerpt": "The FCC opened a rulemaking (FCC 26-89) on whether to keep, weaken or scrap the DISCO II presumption that lets foreign-licensed satellites into the U.S. market, citing EU rules.",
+    "keyTakeaways": [
+      "The FCC voted on December 17, 2026 to adopt a Notice of Proposed Rulemaking (FCC 26-89, GN Docket No. 26-48) on satellite market access reciprocity; Chairman Carr and Commissioners Gomez and Trusty all approved.",
+      "The notice asks whether to keep, make easier to rebut, or remove the 1997 DISCO II presumption that lets eligible foreign-licensed satellite systems into the U.S. market, and whether to mirror restrictions other countries place on U.S. operators.",
+      "The public draft names the EU Space Act, the Digital Networks Act and an EU plan for the 2 GHz mobile satellite band as main examples; the adopted text and comment deadlines were not yet posted on Dec. 17."
+    ],
+    "body": [
+      "The Federal Communications Commission voted on December 17, 2026 to open a rulemaking that could make it harder for foreign-licensed satellite operators to reach U.S. customers. The Notice of Proposed Rulemaking (FCC 26-89, GN Docket No. 26-48) asks whether to keep, weaken or remove the presumption, in place since the 1997 DISCO II order, that eligible foreign-licensed satellite systems should get U.S. market access, and whether to apply comparable restraints to operators from countries that restrict American satellite companies. Chairman Brendan Carr and Commissioners Gomez and Trusty all voted to approve and issued separate statements, according to the FCC's news release.",
+      "The vote does not change any rule or block any operator. It starts a comment cycle. The FCC release says the notice \"seeks comment on whether to mirror the regulatory approach of other nations by applying comparable restraints to satellite providers from countries that impose such restraints on American satellite providers,\" and that it \"contemplates whether and how to restructure the existing presumption.\" It also says the notice expresses the Commission's ongoing commitment to reciprocity and open markets. As of the evening of December 17 the adopted text, the commissioners' statements and the comment deadlines had not been posted on docs.fcc.gov, so the details below come from the public draft (FCC-CIRC2612-01) released November 24, which the FCC notes could change before adoption.",
+      "The draft lays out three main paths. The FCC could remove the DISCO II presumption and apply heightened scrutiny to all foreign-licensed systems, including those already operating under granted market access petitions, and it asks what process and retroactivity issues that would raise. It could keep the status quo, under which the presumption can still be rebutted case by case. Or it could keep the presumption but make it easier to rebut where an applicant's home government treats U.S. operators asymmetrically. The draft also asks about a three-tier country framework proposed by a George Washington Law School clinic, a \"white list\" for faster review of countries that offer equivalent access, and seeking an equivalence decision from the European Union. It asks whether operators that lose the presumption could still enter under specific market access conditions.",
+      "The EU is the main target of the draft's examples. It cites the proposed EU Space Act, which would add an EU-specific registration process for non-EU operators and collision-avoidance requirements that, the draft says, in practice only U.S. constellations would be large enough to trigger; the Digital Networks Act, which would require satellite operators seeking EU spectrum to be established in the EU; and a European Commission plan that would dedicate two-thirds of the 2 GHz mobile satellite band to European operations after current rights expire in May 2027. The draft also notes that the U.S. Trade Representative has for almost 20 years flagged barriers imposed by China and India, cites commenters' complaints about Canada's earth-station and control-center rules, and records that one commenter identified Brazil and Japan as constraining foreign operators.",
+      "The stakes are not small. The draft says about one-fourth of the more than 250 FCC-authorized satellite systems include market access grants for constellations licensed by foreign governments, and that 15 foreign governments have systems with U.S. market access approval. Most commenters did not ask the FCC to scrap the framework: Globalstar, AST SpaceMobile, Viasat, Eutelsat, SES and Myriota generally support keeping it, with SES and Viasat stressing reliance on three decades of stable U.S. access. AST SpaceMobile wants the presumption declared rebutted if the EU enacts the Digital Networks Act or Space Act with protectionist provisions, and SpaceX, while calling the long-standing approach correct, argued that any foreign pre-coordination requirement should be treated as a de facto barrier to entry. The draft says the FCC does not intend to adopt measures that would foreclose U.S. government use of foreign satellite systems, and asks about a safe harbor for national security and tactical missions.",
+      "Trusty, speaking at a Department of War commercial satellite communications workshop later the same day, said the Commission had voted \"to examine foreign regulatory measures that may disadvantage U.S.-licensed satellite operators\" and would consider \"whether changes to our own market access framework are warranted.\" Carr, announcing the item on November 23, said that if foreign nations restrict American providers, \"the Notice proposes to apply those or similar regulatory restraints to satellite providers from those countries that are operating here.\"",
+      "The proceeding began with a March 2, 2026 public notice from the Space Bureau and Office of International Affairs, which drew comments by April 1 and replies by April 16. Comment and reply deadlines for the new notice will be set once it is released and, typically, published in the Federal Register. Satellite operators affected by U.S. market access decisions can be tracked in AerospaceQuant's satellite tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 5,
+        "quote": {
+          "text": "Although every country has the right to conduct its own satellite licensing reviews, market access reciprocity does not require identical rules. We can respect differences and still expect transparent processes and fair treatment.",
+          "attribution": "Olivia Trusty",
+          "role": "Commissioner, Federal Communications Commission (Dec. 17, 2026)"
+        }
+      },
+      {
+        "after": 6,
+        "agenda": {
+          "title": "Satellite market access reciprocity, GN Docket No. 26-48",
+          "items": [
+            {
+              "date": "Mar 2, 2026",
+              "title": "Public notice DA 26-208",
+              "detail": "Space Bureau and Office of International Affairs seek comment on reciprocity."
+            },
+            {
+              "date": "Apr 1 / Apr 16",
+              "title": "Comments and replies due",
+              "detail": "Record cited throughout the NPRM."
+            },
+            {
+              "date": "Nov 23-24, 2026",
+              "title": "Carr announces vote; public draft released",
+              "detail": "FCC-CIRC2612-01 posted with a fact sheet."
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "NPRM adopted 3-0 (FCC 26-89)",
+              "detail": "Carr, Gomez and Trusty approve with separate statements."
+            },
+            {
+              "date": "TBD",
+              "title": "Comment and reply deadlines",
+              "detail": "Not yet announced as of Dec. 17."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCC news release: FCC Reviews Framework for Foreign Satellite Systems Operating in America (Dec. 17, 2026, FCC 26-89)",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-428424A1.pdf"
+      },
+      {
+        "label": "FCC fact sheet and public draft NPRM, Satellite Market Access Reciprocity, FCC-CIRC2612-01 (Nov. 24, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-427537A1.pdf"
+      },
+      {
+        "label": "FCC news release: FCC Proposes New Rules for Foreign Satellite Systems Operating in America, with Chairman Carr statement (Nov. 23, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-427492A1.pdf"
+      },
+      {
+        "label": "Remarks of FCC Commissioner Olivia Trusty, America's Commercial Space Advantage (Dec. 17, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-428436A1.pdf"
+      },
+      {
+        "label": "FCC public notice DA 26-208: Satellite Market Access Reciprocity (Mar. 2, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-208A1.pdf"
+      },
+      {
+        "label": "FCC: Tentative agenda for December 17, 2026 Open Meeting",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-427531A1.pdf"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide view of a satellite teleport ground station on open high desert at blue hour, a row of six large white parabolic dish antennas of different sizes tilted toward the sky, a low plain equipment building with small lit windows, chain-link fence in the foreground, faint stars appearing above distant mountains. No text, no letters, no logos, no flags, no readable signs, no real people, no named landmarks.",
+    "imageAlt": "Illustration: a row of large satellite dish antennas at a desert ground station at blue hour",
+    "image": "/images/fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "eu-defence-fund-sets-1-02b-euros-for-2027-railguns-lasers-and-drone-swarms",
+    "title": "EU Defence Fund Sets €1.02B for 2027 Railgun, Laser, Drone Swarm Work",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T19:40:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "The Commission's last EDF work programme of the 2021-2027 cycle splits €1.02B across 29 topics, from a €110M naval engagement project to a €24M railgun demonstrator and a €40M 100 kW laser.",
+    "keyTakeaways": [
+      "The European Commission adopted the 2027 European Defence Fund work programme on December 16, 2026, with a maximum EU contribution of €1,023,152,008: €723.4 million for development and €299.8 million for research.",
+      "The 29 topics include a full-scale electromagnetic railgun demonstrator (€24 million), a laser weapon above 100 kW (€40 million), drone swarm testing (€28 million), a short-range air-to-air missile (€44 million) and responsive space launch (€50 million).",
+      "Funding goes only to EU-based entities that are not controlled by a non-associated third country unless approved guarantees are given. Separately, MBDA said on December 17 that its HYDIS2dp consortium won a €100 million EDF grant for a hypersonic interceptor."
+    ],
+    "body": [
+      "The European Commission adopted the 2027 work programme of the European Defence Fund (EDF) on December 16, 2026. It sets a maximum EU contribution of €1,023,152,008 (about $1.1 billion): €723,352,008 for capability development and €299,800,000 for defense research, according to the Commission's financing decision. The money is spread across 29 topics, 12 for research and 17 for development, in eight competitive calls. Among the topics are a full-scale electromagnetic railgun demonstrator, a laser weapon rated above 100 kW and a technological challenge for drone swarms.",
+      "The Commission calls this the final annual work programme of the fund, which has a budget of nearly €7.3 billion for 2021-2027. Since 2021 it has funded 288 projects worth about €5 billion. The Commission says almost half of the 2027 budget supports major capabilities, including naval collaborative surveillance and engagement, AI-based multipurpose apertures and transceivers, a mine countermeasures toolbox, responsive space systems, air and missile defense, advanced air-to-air missiles and affordable drone-based mass munitions.",
+      "The biggest single topic is €110 million for naval collaborative surveillance and engagement. OCCAR, the European armaments agency, will run that call. The project is meant to coordinate threat evaluation and weapon assignment across a naval force against anti-ship missiles, drones and missile-carrying aircraft, with simulated and live firings at sea. Other large development topics are €60 million for an AI-based multipurpose aperture and transceiver, €55 million for a mine countermeasures prototype, €45 million each for integrated multi-layer air and missile defense and for networked sensing against integrated missile threats, and €44 million for a future short-range air-to-air missile meant to counter fifth- and sixth-generation fighters and cruise missiles.",
+      "About 8% of the budget, €84 million, goes to disruptive technologies. That includes €24 million for research on a full-scale railgun demonstrator covering the launcher, energy conversion and storage, and the projectile; €40 million to develop and test a European laser effector above 100 kW for ground and maritime use; and €20 million for photonic integrated circuits. The drone swarm challenge has €21 million for teams flying swarms in contested, GNSS-denied conditions, capped at €4.2 million per proposal, and €7 million for one consortium to run the common test campaign. Another €44 million goes to long-range, drone-based affordable munitions built on lessons from Ukraine's battlefield, at up to €8.8 million per proposal. In space, €50 million funds studies for a responsive launch system that could place small satellites in low or very low Earth orbit at short notice.",
+      "The 2027 rules come from the Defence Readiness Omnibus, which amended the EDF Regulation on October 21, 2026. It doubles the funding bonus for SMEs from 5% to 10% and allows up to 100% funding of eligible testing, qualification and certification costs. There is also a €50 million non-thematic call for SMEs and research organizations.",
+      "Access for non-European companies is narrow. The Commission's EDF page says recipients and subcontractors must be EU-based with executive management in the EU. They must not be controlled by a non-associated third country, unless approved guarantees are given. Entities from non-associated countries can take part under security conditions but cannot receive EDF funding. Norway and Ukraine are the associated countries. The page does not name the United States, but a European subsidiary of a U.S. prime would need such guarantees to be funded. Under the 2027 programme, cascade funding to smaller subcontractors is limited to entities established in and controlled from the EU, associated countries or Ukraine.",
+      "The Commission does not name contractors for the 2027 topics, which are awarded after the calls close. Results from earlier calls show who competes. MBDA, which Airbus, BAE Systems and Leonardo own, said on December 17 that the Commission had selected its HYDIS2dp consortium for a €100 million EDF grant to design and demonstrate a European hypersonic interceptor. The consortium has 50 participants from 17 countries, and MBDA is aiming for a system-level demonstrator flight by 2030. Defense News reported that HYDIS2dp beat the Hydef bid led by Spain's Sistemas de Misiles, with Diehl Defence as technical lead.",
+      "Compare the listed primes behind these programs on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Selected topics in the EDF 2027 work programme (indicative EU budget per topic; European Commission, Dec. 16, 2026)",
+          "headers": [
+            "Topic",
+            "Type",
+            "Indicative budget",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Naval collaborative surveillance and engagement",
+              "Development",
+              "€110M",
+              "Run by OCCAR; one proposal"
+            ],
+            [
+              "AI-based multipurpose aperture and transceiver",
+              "Development",
+              "€60M",
+              "Information superiority"
+            ],
+            [
+              "Mine countermeasures toolbox prototype",
+              "Development",
+              "€55M",
+              "Underwater warfare"
+            ],
+            [
+              "Responsive space launch system",
+              "Research (expedited)",
+              "€50M",
+              "Small satellites to LEO/VLEO"
+            ],
+            [
+              "Integrated multi-layer air and missile defense",
+              "Development",
+              "€45M",
+              "Plus €45M for networked missile-defense sensing"
+            ],
+            [
+              "Future short-range air-to-air missile",
+              "Development",
+              "€44M",
+              "Vs 5th/6th-gen fighters, cruise missiles"
+            ],
+            [
+              "Long-range drone-based affordable munitions",
+              "Development",
+              "€44M",
+              "Up to €8.8M per proposal"
+            ],
+            [
+              "Very high-power laser effector (>100 kW)",
+              "Development (disruptive)",
+              "€40M",
+              "Ground and maritime use"
+            ],
+            [
+              "Drone swarms in contested areas (challenge)",
+              "Research",
+              "€28M",
+              "€21M teams, €7M organizer"
+            ],
+            [
+              "Electromagnetic railgun demonstrator",
+              "Research (disruptive)",
+              "€24M",
+              "Full-scale demonstrator"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Commission (DG DEFIS): Commission adopted EDF Work Programme 2027 (Dec. 16, 2026)",
+        "url": "https://defence-industry-space.ec.europa.eu/commission-adopted-edf-work-programme-2027-2026-12-16_en"
+      },
+      {
+        "label": "European Commission: EDF Work Programme 2027, financing decision and call topics (PDF)",
+        "url": "https://defence-industry-space.ec.europa.eu/document/download/494864c5-bbef-4d9a-8372-a73973bae584_en?filename=EDF%20Work%20Programme%202027.pdf"
+      },
+      {
+        "label": "European Commission: The European Defence Fund in detail (eligibility rules)",
+        "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/european-defence-fund-edf-official-webpage-european-commission_en"
+      },
+      {
+        "label": "MBDA: MBDA celebrates the success of the HYDIS2dp consortium (Dec. 17, 2026)",
+        "url": "https://newsroom.mbda-systems.com/mbda-celebrates-the-success-of-the-hydis2dp-consortium/?lang=en"
+      },
+      {
+        "label": "C4ISRNET / Defense News: EU defense R&D fund to cover railgun, lasers and drone swarms in 2027 (Dec. 17, 2026)",
+        "url": "https://www.c4isrnet.com/battlefield-tech/directed-energy/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/"
+      }
+    ],
+    "imagePrompt": "A long horizontal rail-gun barrel test rig mounted on a concrete pad at a remote coastal proving ground under an overcast grey morning sky, thick power cables running to a row of plain capacitor containers, wet asphalt reflecting the light, distant flat sea horizon, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: an electromagnetic railgun test rig on a concrete pad at a coastal proving ground, cabled to rows of capacitor containers",
+    "image": "/images/eu-defence-fund-sets-1-02b-euros-for-2027-railguns-lasers-and-drone-swarms-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "spacex-expects-first-starbase-louisiana-permits-in-february-starship-in-2029",
+    "title": "SpaceX Expects Louisiana Spaceport Permits in February, Starship by 2029",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T19:40:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Gwynne Shotwell told a Kaplan town hall on Dec. 16 that the first permits, for waterway access, should come in February 2027. Pads and an FAA license come later; first Starship launch targeted 2029.",
+    "keyTakeaways": [
+      "SpaceX President Gwynne Shotwell said at a December 16 town hall in Kaplan, Louisiana, that she expects the first Starbase Louisiana permits, covering waterway access, in February 2027, Acadiana News First (KATC) reported.",
+      "SpaceX plans to file the next permitting phase, for launch pads and other facilities, by the end of 2027 and still needs an FAA launch license; Shotwell estimated about a year for approval and a year for construction.",
+      "The state's August plan calls for five launch complexes with two pads each and 3,000 direct jobs over 10 years; the first Starship launch is targeted for 2029, and Gov. Jeff Landry said SpaceX has pledged at least $100 million for coastal protection."
+    ],
+    "body": [
+      "SpaceX expects its first permits for Starbase Louisiana, its planned spaceport in coastal Vermilion Parish, in February 2027, company President Gwynne Shotwell said at a town hall in Kaplan, Louisiana, on Wednesday, December 16, 2026, Acadiana News First (KATC) reported. Those first-phase permits cover waterway access. Shotwell held the invitation-only event at The Rustic Barn with Gov. Jeff Landry.",
+      "According to KATC, Shotwell said the project needs permits for waterway access, separate permits for launch pads and other facilities, and a Federal Aviation Administration launch license. SpaceX plans to submit the next phase of permitting by the end of 2027. She estimated that approval could take about a year, with about another year of construction after that. Construction is expected to begin in 2027, and the first Starship launch is targeted for 2029, though the timeline depends on permits and construction. The report does not say which agencies will issue the waterway or facility permits.",
+      "SpaceX has access to about 125,000 acres, and Shotwell said the industrial footprint should take up less than 5% of that land. People will still be able to fish and hunt, though access near a rocket will be restricted during launches, she said. She added that SpaceX must follow wildlife laws and plans to restore marshland as part of the project. Landry said SpaceX has pledged at least $100 million toward coastal protection. \"The amount we'd have to tax our citizens to pay to protect the coast today would be such that it would be unbearable,\" he said.",
+      "Shotwell said SpaceX plans to refurbish reusable rockets in Louisiana and expects to add more facilities as the site develops. Neither KATC's report nor the state's announcement mentions building Starship vehicles at the site.",
+      "When the project was announced on August 25, 2026, Louisiana Economic Development described a $100 billion campus on the former Exxon property at Pecan Island. At full buildout it would have five launch complexes, each with two launch pads and a propellant farm, plus a propellant production facility, power generation, vehicle processing and housing for employees. The state expects 3,000 direct jobs over 10 years, paying an average of $92,600 a year, and more than 8,100 indirect jobs. Under a local payment-in-lieu-of-taxes agreement, SpaceX would pay $25 million a year for 25 years with an escalator, plus $20 million upfront.",
+      "Local reaction has been mixed. At SpaceX's first public meeting with Vermilion Parish residents, held in Abbeville on September 24, some worried the spaceport would substantially change the rural parish while others welcomed it as economic development, WAFB reported.",
+      "Starship's specifications and flight history are on AerospaceQuant's Starship / Super Heavy vehicle page, and launches scheduled from existing pads are in the Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "You don't spend $100 billion and walk away from that. We wanna stay and be here.",
+          "attribution": "Gwynne Shotwell",
+          "role": "President and COO, SpaceX (as reported by Acadiana News First)"
+        }
+      },
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Starbase Louisiana timeline as described by SpaceX and the state",
+          "items": [
+            {
+              "date": "Aug 25, 2026",
+              "title": "Project announced",
+              "detail": "$100 billion campus at Pecan Island, Vermilion Parish (Louisiana Economic Development)."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "Kaplan town hall",
+              "detail": "Shotwell and Gov. Landry outline the permits and timeline."
+            },
+            {
+              "date": "Feb 2027",
+              "title": "First permits expected",
+              "detail": "Phase 1, waterway access (SpaceX estimate)."
+            },
+            {
+              "date": "2027",
+              "title": "Construction expected to begin",
+              "detail": "Depends on permits."
+            },
+            {
+              "date": "By end of 2027",
+              "title": "Next permit phase filed",
+              "detail": "Launch pads and other facilities; about a year to approve, per Shotwell. FAA launch license also needed."
+            },
+            {
+              "date": "2029",
+              "title": "First Starship launch targeted",
+              "detail": "Depends on permits and construction."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Acadiana News First (KATC): SpaceX president, Gov. Landry discuss permits, coastal access at Kaplan town hall (Dec. 16, 2026)",
+        "url": "https://www.acadiananewsfirst.com/2026/12/16/spacex-president-gov-landry-discuss-permits-coastal-access-kaplan-town-hall/"
+      },
+      {
+        "label": "Louisiana Economic Development: SpaceX Launches New Era of Commercial Spaceflight with $100 Billion Louisiana Campus (Aug. 25, 2026)",
+        "url": "https://www.opportunitylouisiana.gov/news/spacex-launches-new-era-of-commercial-spaceflight-with-100-billion-louisiana-campus"
+      },
+      {
+        "label": "WBRZ: SpaceX president visits Louisiana to talk Starbase Louisiana permits and timeline (Dec. 17, 2026)",
+        "url": "https://www.wbrz.com/news/spacex-president-visits-louisiana-to-talk-starbase-louisiana-permits-and-timeline"
+      },
+      {
+        "label": "WAFB: SpaceX faces mixed reaction at Vermilion Parish community meeting (Sept. 25, 2026)",
+        "url": "https://www.wafb.com/2026/09/25/spacex-faces-mixed-reaction-vermilion-parish-community-meeting/"
+      }
+    ],
+    "imagePrompt": "Flat green coastal marshland at golden hour with winding brackish channels and tall cordgrass, a small aluminum survey boat moored at a wooden stake line, a cluster of white egrets lifting off, and far on the horizon a faint row of construction cranes and a low steel tower silhouette under a hazy orange sky, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: Gulf Coast marshland at sunset with egrets and channels, construction cranes and a steel tower faint on the horizon",
+    "image": "/images/spacex-expects-first-starbase-louisiana-permits-in-february-starship-in-2029-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "lockheed-wins-up-to-135m-army-deal-for-guam-defense-battle-manager",
     "title": "Lockheed Wins Up to $135M Army Deal for Guam Defense Battle Manager",
     "category": "Defense Programs & Contracts",
