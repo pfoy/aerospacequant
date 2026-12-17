@@ -1,5 +1,315 @@
 [
   {
+    "slug": "spire-global-guides-to-30-growth-in-2027-after-75m-in-weather-awards",
+    "title": "Spire Global Guides to 30% Growth in 2027 After $75M in Weather Awards",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T12:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "excerpt": "Spire Global's year-end update on Dec. 17 points to 30% revenue growth and positive adjusted EBITDA in 2027, backed by about $75M in third-quarter weather awards.",
+    "keyTakeaways": [
+      "Spire Global (NYSE: SPIR) said on December 17, 2026 that it expects 30% revenue growth and positive adjusted EBITDA for full-year 2027, after winning about $75 million in weather awards in the third quarter.",
+      "The largest award is a $33.2 million NOAA radio occultation task order whose two-year base period began December 1, or $16.6 million a year, which Spire says is nearly 50% more per year than the prior contract.",
+      "Spire says its Boulder, Munich and Glasgow sites can together build about 300 to 400 satellites a year; Munich opened in May and Boulder's first three satellites launched in October."
+    ],
+    "body": [
+      "Spire Global expects revenue to grow 30% in 2027 and adjusted EBITDA to turn positive for the full year, the satellite data company said in a year-end update released on Thursday, December 17, 2026. The update, published on Spire's investor relations site, ties the outlook to about $75 million in weather contract awards the company booked in the third quarter.",
+      "The biggest piece is a NOAA task order for radio occultation (RO) data worth $33.2 million over a two-year base period that started December 1. That works out to $16.6 million a year, which Spire says is nearly 50% higher per year than its previous NOAA contract. Unfunded surge options could raise the total. Spire says its constellation produces about 15,000 RO profiles a day and delivers 5,300 of them to NOAA under the base award.",
+      "Two other weather deals round out the year. EUMETSAT expanded its European RO agreement to more than 4 million euros a year, about 33% more than before. NOAA also awarded Spire a separate two-year, $28 million contract to build and qualify a satellite and sounder for flight, the next step for its Hyperspectral Microwave Sounder (HyMS), after the demonstrator returned its first observations from orbit in March.",
+      "The update does not announce a new facility this week. It recaps a manufacturing network Spire built out during 2026: a Munich, Germany site that opened in May for German and European sovereign missions, a Boulder, Colorado line whose first three satellites launched in October under a $14 million Air Force Research Laboratory contract, and Glasgow, UK. Spire puts combined capacity across the three sites at about 300 to 400 satellites a year. It launched 32 satellites on four missions in 2026, and in July two of them held a laser link for more than five minutes across roughly 5,000 km.",
+      "The 2027 target is in line with the preliminary guidance Spire gave with its third-quarter results on November 10: 2026 revenue of $75 million to $80 million and 2027 revenue of $96 million to $106 million. By AerospaceQuant's calculation, 30% growth on the 2026 range implies about $97.5 million to $104 million, inside that band. Third-quarter revenue was $18.0 million, up 42% from a year earlier, with an adjusted EBITDA loss of $8.6 million and remaining performance obligations of $175.4 million at September 30.",
+      "Spire ended the third quarter with $78 million in cash, cash equivalents and marketable securities and no debt, according to the December 17 release. Cash used in operations fell to about $5 million in the quarter from $23.4 million in the second quarter. \"The story now is execution,\" chief executive Theresa Condor said.",
+      "The 2027 figures are company guidance, not results. Spire's 2026 adjusted EBITDA outlook, given in November, is still a loss of $27.4 million to $32.4 million, so reaching positive adjusted EBITDA next year depends on the revenue ramp and the timing of government awards, which the release lists among its risks."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Spire weather awards cited in its Dec. 17, 2026 update (per Spire)",
+          "headers": [
+            "Customer",
+            "Award",
+            "Value",
+            "Term"
+          ],
+          "rows": [
+            [
+              "NOAA",
+              "Radio occultation data task order",
+              "$33.2M base",
+              "2 years from Dec 1, 2026"
+            ],
+            [
+              "NOAA",
+              "HyMS satellite and sounder for flight",
+              "$28M",
+              "2 years"
+            ],
+            [
+              "EUMETSAT",
+              "Radio occultation data, expanded",
+              "More than 4M euros a year",
+              "Annual agreement"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "We enter 2027 with more work under contract and manufacturing in the U.S., U.K. and Germany.",
+          "attribution": "Theresa Condor",
+          "role": "CEO, Spire Global"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Spire Global: Spire Global Closes 2026 With Multi-Year Contract Wins and Expanded Satellite Manufacturing (Dec. 17, 2026)",
+        "url": "https://ir.spire.com/news-events/press-releases/detail/317/spire-global-closes-2026-with-multi-year-contract-wins-and"
+      },
+      {
+        "label": "Spire Global: Third Quarter 2026 Results (Nov. 10, 2026)",
+        "url": "https://ir.spire.com/news-events/press-releases/detail/316/spire-global-announces-third-quarter-2026-results"
+      }
+    ],
+    "imagePrompt": "Three small shoebox-sized satellites with folded dark solar panels resting on padded stands on a long white workbench inside a bright cleanroom, an empty anti-static floor, wall-mounted test cabinets with blank dark screens, soft even white light, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no readable screens, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: three small satellites with folded solar panels on stands in a bright cleanroom",
+    "image": "/images/spire-global-guides-to-30-growth-in-2027-after-75m-in-weather-awards-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "anduril-says-fury-is-ready-for-scaled-production-at-arsenal-1-in-2027",
+    "title": "Anduril Says Fury Is Ready for Scaled Production at Arsenal-1 in 2027",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T12:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Anduril said on Dec. 16 it is ready to support a scaled manufacturing pace of FQ-44 Fury at Arsenal-1 in Ohio in 2027, after a test year that ended with a live kill at Emerald Flag.",
+    "keyTakeaways": [
+      "Anduril said in a December 16, 2026 post that after opening its production line in 2026 it is ready to support a scaled manufacturing pace of combat-ready FQ-44 Fury drones at its Arsenal-1 factory in Ohio in 2027.",
+      "The company did not give a production rate, a delivery count or a contract value; it says the June 2026 Air Force contract covers an initial set of production aircraft with a path to buy more over time.",
+      "Anduril says Fury performed live weapons employment and a live kill of a flying target at Emerald Flag 26-3 at Eglin Air Force Base in December, just over 400 days after its first flight."
+    ],
+    "body": [
+      "Anduril Industries says its FQ-44 Fury Collaborative Combat Aircraft (CCA) is ready to move to a scaled production pace at its Arsenal-1 factory in Ohio in 2027. \"After opening our production line in 2026, we're ready to support a scaled manufacturing pace of mature, combat-ready Fury at Arsenal-1 in 2027,\" the company wrote in a post titled \"Fury: First Flight to Combat Capability in 406 Days,\" published on Wednesday, December 16, 2026.",
+      "The post does not put a number on that pace. Anduril gives no production rate, no count of aircraft to be delivered in 2027 and no contract value. It says the Air Force contract awarded in June, less than eight months after the YFQ-44A first flew, includes options covering an initial set of production aircraft and establishes a path for the service to buy more over time. Anduril says the program went from prototype award to production contract in just over two years, which it calls the fastest such path for a fighter aircraft in more than 50 years.",
+      "Arsenal-1 has been building Fury since March, when prototype work started there. The first Ohio-built Fury rolled off the line in July, 557 days after Anduril announced the site, according to the post. Building prototypes on the line, Anduril says, let it put its tooling and production processes to work ahead of the planned ramp. \"In 2027, we'll ramp FQ-44 production at Arsenal-1 and continue testing with the Air Force,\" the company wrote.",
+      "The post also gives Anduril's account of the test year. In February Fury switched between two mission autonomy software suites mid-flight. In April airmen from the Air Force Experimental Operations Unit launched, recovered and maintained the aircraft using Anduril's laptop-sized Menace-T controller. The program's first live-fire test came in July, against a simulated target. In November pilots in an F-16 and an F-15EX each directed two Fury aircraft through a simulated offensive mission.",
+      "The year closed at Emerald Flag 26-3, an Air Force test event at Eglin Air Force Base, Florida, in December. Anduril says Fury flew there nonstop and unescorted across 1,700 nautical miles, and that during multi-ship missions airborne fighters directed it to perform combat-representative tasks \"including live weapons employment and live kill of a flying target.\" That goes further than the Air Force account AerospaceQuant covered in \"F-15EX Directs Anduril YFQ-44A Fury to Fire AIM-120 at a Live Target,\" where the service's release did not say whether the missile hit. The Air Force has not separately confirmed the kill in any source we reviewed.",
+      "The company quoted Air Force Chief of Staff Gen. Ken Wilsbach, who flew the F-15EX at Emerald Flag: \"We're pushing the envelope faster than ever before to deliver new capabilities to our warfighters.\" Anduril's 2027 ramp is a company plan; how many Fury the Air Force buys depends on which production options it exercises."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Fury's 2026, per Anduril's Dec. 16 post",
+          "items": [
+            {
+              "date": "Feb",
+              "title": "Two autonomy suites in one flight",
+              "detail": "Fury alternated mid-flight between Lattice for Mission Autonomy and a second suite."
+            },
+            {
+              "date": "Mar",
+              "title": "Prototype building starts at Arsenal-1",
+              "detail": "Ohio factory begins work on Fury."
+            },
+            {
+              "date": "Jun",
+              "title": "Production contract",
+              "detail": "Air Force award with options for an initial set of production aircraft."
+            },
+            {
+              "date": "Jul",
+              "title": "First Ohio-built Fury; first CCA live fire",
+              "detail": "Rollout 557 days after the site was announced; live fire against a simulated target."
+            },
+            {
+              "date": "Dec",
+              "title": "Emerald Flag 26-3 at Eglin",
+              "detail": "Anduril reports live weapons employment and a live kill of a flying target."
+            }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Having the first opportunity to quarterback a CCA from the F-15EX was the result of a lot of hard work between the test community and industry.",
+          "attribution": "Gen. Ken Wilsbach",
+          "role": "Chief of Staff, U.S. Air Force (as quoted by Anduril)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anduril: Fury: First Flight to Combat Capability in 406 Days (Dec. 16, 2026)",
+        "url": "https://www.anduril.com/news/fury-first-flight-to-combat-capability-in-406-days"
+      }
+    ],
+    "imagePrompt": "A long, high-ceilinged factory hall with a row of unmarked matte-gray jet-powered drone airframes without wings sitting on wheeled yellow assembly fixtures, overhead gantry cranes, polished concrete floor, cool daylight through high clerestory windows, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no readable screens, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: a row of unmarked gray drone airframes on wheeled assembly fixtures in a large factory hall",
+    "image": "/images/anduril-says-fury-is-ready-for-scaled-production-at-arsenal-1-in-2027-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "damen-sues-germany-for-2-3-billion-euros-over-canceled-f126-frigates",
+    "title": "Damen Sues Germany for €2.3 Billion Over Canceled F126 Frigate Program",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T12:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic view of an idle naval shipyard on a gray northern European winter afternoon, a large unfinished steel warship hull section resting on blocks in an open construction hall, idle gantry cranes overhead, puddles on the concrete slipway, no people, no text, no logos, no flags, no insignia, no named landmarks",
+    "imageAlt": "Illustration: an unfinished steel warship hull section on blocks in an idle shipyard hall on a gray winter afternoon.",
+    "excerpt": "Damen filed suit in Koblenz on Dec. 4 over Berlin's cancellation of the F126 frigates. Its claims total about €2.3 billion, with a provisional amount in dispute just under €1.9 billion.",
+    "keyTakeaways": [
+      "Dutch shipbuilder Damen has sued the German government at the Koblenz Regional Court over the canceled F126 frigate program, the Süddeutsche Zeitung first reported on December 16, 2026; dpa confirmed it and the court said the case is pending.",
+      "Payment and indemnity claims total about €2.3 billion: roughly €385 million in open invoices plus interest, and a ruling that Berlin must indemnify Damen against about €1.9 billion in subcontractor claims, the court's provisional amount in dispute.",
+      "The suit has not yet been served and the defense ministry said it had received none. The ministry ended the program in June, saying costs would have risen above €18 billion from about €10 billion for six ships."
+    ],
+    "body": [
+      "Dutch shipbuilder Damen has sued the German federal government at the Regional Court (Landgericht) in Koblenz over Berlin's cancellation of the F126 frigate program, the Süddeutsche Zeitung first reported on December 16, 2026. The German news agency dpa confirmed the filing through a lawyer, and the court confirmed that the civil case is pending there. According to the reports, Damen's payment and indemnity claims add up to about €2.3 billion, and the court set the provisional amount in dispute at just under €1.9 billion.",
+      "The suit has three parts, dpa reported: a payment claim of about €385 million plus interest for open invoices; a ruling that the federal government must indemnify Damen against claims from subcontractors of about €1.9 billion; and a ruling that Berlin must cover additional costs and damages incurred since August 1, 2026. If the suit succeeds, most of the money would go to German subcontractors, according to dpa. The Süddeutsche Zeitung reported that further suits over consequential damages may follow.",
+      "Damen's lawyer in Germany, former CSU politician Peter Gauweiler, filed the suit on December 4, according to the Süddeutsche Zeitung as cited by t-online. Gauweiler had announced claims of about €4.7 billion in October. The case sits in Koblenz because the Bundeswehr procurement office is based there. As of December 16, the suit had not been served on the government, and a defense ministry spokesperson said no suit had been received.",
+      "Damen calls the termination arbitrary and legally unfounded. According to the t-online summary of the Süddeutsche Zeitung report, the shipbuilder argues that Defense Minister Boris Pistorius ordered two more frigates in 2024, on top of the four already contracted, despite known problems, and that new Bundeswehr requirements contributed to the delays.",
+      "The ministry's account is different. Pistorius decided in June to end the program, with the ministry saying general contractor Damen Schelde Naval Shipbuilding could not meet the schedule and financial terms. The first frigate was due with initial capability around mid-2028 and the rest by 2033. Six ships were originally expected to cost about €10 billion; the ministry said continuing would have pushed total financing needs above €18 billion. t-online reported that the government wants to recover from Damen the roughly €2.3 billion already invested. Berlin is instead buying smaller MEKO A-200 frigates from Thyssenkrupp Marine Systems, a switch the Bundestag budget committee has approved.",
+      "The cancellation also hits German yards. Construction of the first F126 began at the end of 2023 at the Peene shipyard in Wolgast, now owned by Rheinmetall, which was to build the aft sections; Kiel was to build the forward sections and Hamburg was to fit out the ships, dpa reported. The Wolgast yard has warned of underutilization from mid-2027, and in September Pistorius said the Navy would get a fourth Class 424 reconnaissance ship, in part to keep work flowing there. No hearing date has been reported, and Damen had not issued its own statement on the filing in the reports AerospaceQuant reviewed."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Damen's claims in the F126 suit at the Koblenz Regional Court, as reported by dpa (via Handelsblatt) on Dec. 16, 2026. Total reported as about €2.3 billion; the court's provisional amount in dispute is just under €1.9 billion.",
+          "headers": [
+            "Claim",
+            "Type",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Open invoices",
+              "Payment, plus interest",
+              "About €385 million"
+            ],
+            [
+              "Indemnity against subcontractor claims",
+              "Declaratory ruling",
+              "About €1.9 billion"
+            ],
+            [
+              "Extra costs and damages since Aug. 1, 2026",
+              "Declaratory ruling",
+              "Not quantified"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handelsblatt (dpa): Damen-Werft klagt gegen Bund im Streit um Fregatte F126 (Dec. 16, 2026)",
+        "url": "https://handelsblatt.com/politik/deutschland/ruestungsprojekte-damen-werft-klagt-gegen-bund-im-streit-um-fregatte-f126/100278290.html"
+      },
+      {
+        "label": "t-online: F126: Damen-Werft klagt wegen Fregatten-Stopp von Pistorius auf Milliarden (Dec. 16, 2026)",
+        "url": "https://www.t-online.de/nachrichten/deutschland/militaer-verteidigung/id_101579972/f126-damen-werft-klagt-wegen-fregatten-stopp-von-pistorius-auf-milliarden.html"
+      },
+      {
+        "label": "dpa-AFX via Investing.com: ROUNDUP: Damen-Werft klagt gegen Bund im Streit um Fregatte F126 (Dec. 16, 2026)",
+        "url": "https://de.investing.com/news/economy-news/roundup-damenwerft-klagt-gegen-bund-im-streit-um-fregatte-f126-3814642"
+      },
+      {
+        "label": "lokalo.de: Milliarden-Klage in Koblenz: Werft verklagt Bund im Streit um Fregatte (Dec. 16, 2026)",
+        "url": "https://lokalo.de/artikel/441450/milliarden-klage-in-koblenz-werft-verklagt-bund-im-streit-um-fregatte/"
+      }
+    ],
+    "image": "/images/damen-sues-germany-for-2-3-billion-euros-over-canceled-f126-frigates-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "renk-america-wins-257-6m-army-diesel-engine-contract-through-2031",
+    "title": "Renk America Wins $257.6M Army Diesel Engine Contract Through 2031",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T12:41:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic interior of a heavy engine assembly plant, a large V-configuration military diesel engine block on a yellow assembly stand under bright overhead lights, hoists and torque tools nearby, crated engines in the background, no people, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: a large military diesel engine block on an assembly stand in a brightly lit engine plant.",
+    "excerpt": "The Defense Logistics Agency awarded Renk America a sole-source, five-year diesel engine IDIQ for the Army with a $257,616,834 ceiling, per the Pentagon's Dec. 15 contract list.",
+    "keyTakeaways": [
+      "Renk America LLC of Muskegon, Michigan, won a maximum $257,616,834 firm-fixed-price IDIQ contract for Army diesel engines in the Pentagon's contract announcement for December 15, 2026.",
+      "Defense Logistics Agency Weapons Support in Warren, Michigan, awarded it sole-source; it runs five years with no options to December 15, 2031, funded with fiscal 2027-2031 Army working capital funds.",
+      "The figure is a ceiling, not booked revenue. The listing does not name the engine model; Renk said in March that a $57 million DLA award for AVDS-1790 engines was expected to lead to a long-term contract."
+    ],
+    "body": [
+      "Renk America LLC, the Muskegon, Michigan, subsidiary of German drivetrain maker Renk Group, has won a maximum $257,616,834 firm-fixed-price, indefinite-delivery/indefinite-quantity contract for diesel engines, according to the Pentagon's contract announcement for December 15, 2026, as reproduced by ClearanceJobs. Sweden's Börsvärlden, via the Finwire news service, also reported the award on December 17, citing the Pentagon's daily contract update.",
+      "The contract runs five years with no option periods and a performance completion date of December 15, 2031. The Army is the military service, and the work is funded with fiscal 2027 through 2031 Army working capital funds. Defense Logistics Agency Weapons Support in Warren, Michigan, is the contracting activity (SPRDL1-27-D-A010). It was a sole-source award under 10 U.S. Code 3204(a)(1).",
+      "The $257.6 million is a ceiling. Under an IDIQ contract the government places delivery orders over the term, so the figure does not say how many engines will be bought or when the money will flow.",
+      "The announcement does not name the engine model, and AerospaceQuant did not find a Renk release on the award as of publication. The company's last disclosed DLA engine award came in March: on March 6, 2026, Renk America said Defense Logistics Agency Weapons Support had awarded it a $57 million Army contract for AVDS-1790 engines, with deliveries starting in mid-2027, and that the award was expected to be followed by a long-term contract for AVDS-1790 engines. That earlier deal (SPRDL1-26-C-0071, maximum $57,607,840) had a one-year base and one option year, running to December 24, 2027. Whether the December contract is that long-term follow-on is not confirmed.",
+      "The engine award adds to Renk America's Army transmission work. In June 2026, the company received a five-year follow-on IDIQ from Army Contracting Command, Detroit Arsenal, worth up to $691 million for HMPT 800 transmissions used in the Bradley Fighting Vehicle and the Armored Multi-Purpose Vehicle, Defence Industry Europe reported."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Renk America diesel engine awards from Defense Logistics Agency Weapons Support, Warren, Mich., for the Army, as published in Pentagon contract announcements (reproduced by ClearanceJobs, Dec. 16, 2026, and Aerotech News, Mar. 4, 2026).",
+          "headers": [
+            "Contract",
+            "Maximum value",
+            "Type",
+            "Work through",
+            "Contracting office"
+          ],
+          "rows": [
+            [
+              "SPRDL1-27-D-A010",
+              "$257,616,834",
+              "Firm-fixed-price IDIQ, 5 years, no options",
+              "Dec. 15, 2031",
+              "DLA Weapons Support, Warren"
+            ],
+            [
+              "SPRDL1-26-C-0071",
+              "$57,607,840",
+              "Firm-fixed-price, 1-year base plus 1 option",
+              "Dec. 24, 2027",
+              "DLA Weapons Support, Warren"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 15, 2026 (original announcement)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4678308/contracts-for-dec-15-2026/"
+      },
+      {
+        "label": "ClearanceJobs: Defense Contracts Top $8.6 Billion, Led by Army Integration Award (Enid Burns, Dec. 16, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/16/defense-contracts-top-8-6-billion-led-by-army-integration-award/"
+      },
+      {
+        "label": "Börsvärlden (Finwire): Renk får amerikanskt försvarskontrakt värt upp till 258 miljoner dollar (Dec. 17, 2026)",
+        "url": "https://borsvarlden.com/artiklar/renk-far-amerikanskt-forsvarskontrakt-vart-upp-till-258-miljoner-dollar"
+      },
+      {
+        "label": "RENK America release: $57 Million U.S. Army Contract for AVDS-1790 Engines (Mar. 6, 2026)",
+        "url": "https://www.presseportal.de/en/pm/171595/6230593"
+      },
+      {
+        "label": "Aerotech News: Contract Briefs (Mar. 4, 2026)",
+        "url": "https://www.aerotechnews.com/blog/2026/03/04/contract-briefs-706/"
+      },
+      {
+        "label": "Defence Industry Europe: RENK America receives up to $691 million U.S. Army contract (June 26, 2026)",
+        "url": "https://defence-industry.eu/renk-america-receives-up-to-691-million-u-s-army-contract-to-sustain-hmpt-transmissions-for-medium-tracked-vehicles/"
+      }
+    ],
+    "image": "/images/renk-america-wins-257-6m-army-diesel-engine-contract-through-2031-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite",
     "title": "Ariane 6 Targets Dec. 18 Launch of Europe's Metop-SG B1 Weather Satellite",
     "category": "Launch & Exploration",
@@ -4792,14 +5102,19 @@
       "The Fury flew with Shield AI's Hivemind autonomy software, while Air Force Secretary Troy Meink flew an F-16 alongside a Vengeance running Collins Aerospace autonomy software."
     ],
     "body": [
+      "Update (Dec 17): Anduril now says the shot was a kill. In a December 16 post on its website, the company said crewed fighters at Emerald Flag 26-3 directed Fury to perform tasks \"including live weapons employment and live kill of a flying target.\" The Air Force has not separately confirmed a kill in any source AerospaceQuant reviewed. Anduril also said Fury is ready for scaled production at its Arsenal-1 plant in Ohio in 2027 (see our story \"Anduril Says Fury Is Ready for Scaled Production at Arsenal-1 in 2027\").",
       "An Anduril-built Collaborative Combat Aircraft (CCA) has fired an air-to-air missile at a live target for the first time, on orders from a crewed fighter. Air Force Chief of Staff Gen. Ken Wilsbach flew an F-15EX Eagle II that tasked a YFQ-44 Fury to launch an AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM), DefenseScoop and Air & Space Forces Magazine reported on December 14, citing a Department of the Air Force announcement on December 11. The Aviationist reported the same account on December 12.",
       "The shot was part of Emerald Flag, a test event hosted by the 96th Test Wing at Eglin Air Force Base, Florida, during the week of December 7. Air & Space Forces Magazine describes it as the first large-force engagement exercise for CCAs, with two YFQ-42A Vengeance and two YFQ-44 Fury drones taking part from Eglin and nearby Tyndall Air Force Base. Four of the drones flew from Creech Air Force Base, Nevada, to Eglin on December 3 without refueling or crewed escorts, the magazine reported.",
-      "The Air Force release does not say whether the missile destroyed the target, DefenseScoop noted, and none of the three outlets describes the target itself. Anduril referred questions to the Air Force. The Fury was flying with Shield AI's Hivemind mission autonomy software, according to DefenseScoop and Air & Space Forces Magazine.",
+      "The Air Force release does not say whether the missile destroyed the target, DefenseScoop noted (Anduril later said it did; see the Dec. 17 update above), and none of the three outlets describes the target itself. Anduril referred questions to the Air Force. The Fury was flying with Shield AI's Hivemind mission autonomy software, according to DefenseScoop and Air & Space Forces Magazine.",
       "The live target is what sets this shot apart. Fury fired the program's first AIM-120 in July, at a digital target over the Mojave Desert. In November, General Atomics' YFQ-42A released an AMRAAM from its internal weapons bay over the China Lake range, also at a digital target, as AerospaceQuant reported in \"YFQ-42A Vengeance Fires Live Missile From Internal Bay in First CCA Shot.\" DefenseScoop notes Fury carries its missile on an external wing mount, while Vengeance carries it internally.",
       "Vengeance also flew at Emerald Flag. Air Force Secretary Troy Meink flew an F-16 alongside a YFQ-42A running Collins Aerospace's mission autonomy software, Air & Space Forces Magazine reported. DefenseScoop said the release does not state whether Vengeance fired a weapon during the event, and General Atomics did not respond in time for its story.",
       "\"Teaming with these semi-autonomous systems provides our aircrew with unparalleled tactical options in contested airspace,\" Meink said in the Air Force release, as quoted by both outlets. Anduril and General Atomics both hold Increment 1 production contracts, DefenseScoop reported. Days before Emerald Flag, on December 7, Anduril said two Fury aircraft had flown autonomous tests in which airmen in an F-16 and an F-15E directed the drones through tactical maneuvers, according to DefenseScoop."
     ],
     "sources": [
+      {
+        "label": "Anduril: Fury, first flight to combat capability in 406 days (Dec 16, 2026)",
+        "url": "https://www.anduril.com/news/fury-first-flight-to-combat-capability-in-406-days"
+      },
       {
         "label": "DefenseScoop: F-15 tasks Anduril CCA drone with missile live fire in program first (Dec. 14, 2026)",
         "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/"
@@ -4826,7 +5141,8 @@
           "role": "Chief of Staff, U.S. Air Force (Air Force release, as quoted by DefenseScoop and Air & Space Forces Magazine)"
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-17T13:00:00Z"
   },
   {
     "slug": "oshkosh-defense-wins-152m-marine-corps-deal-as-second-jltv-supplier",
