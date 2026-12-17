@@ -1,5 +1,99 @@
 [
   {
+    "slug": "relativity-mates-13-engine-terran-r-first-stage-readies-barge-trip-to-stennis",
+    "title": "Relativity Mates 13-Engine Terran R Booster, Readies Barge Trip to Stennis",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T20:39:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic view at dawn of a very long white rocket first stage lying horizontally under protective covers, strapped to transport cradles on a flat ocean barge being pushed by a small tugboat along a wide calm river lined with marsh grass and pine trees, soft mist on the water, no text, no logos, no markings, no people visible",
+    "imageAlt": "Illustration: a long white rocket first stage under protective covers on a barge pushed by a tugboat along a misty river at dawn",
+    "excerpt": "Relativity Space has mated the 190-foot first stage of its first Terran R and set a 1.2 million-pound launch mount at Cape Canaveral's LC-16 ahead of stage testing at NASA Stennis.",
+    "keyTakeaways": [
+      "Relativity Space said the first stage for Terran R's first flight is mated in Long Beach: 190 feet (58 m) tall with 13 Aeon R engines rated at more than 3.4 million pounds-force at liftoff. It will travel by barge to NASA's Stennis Space Center for testing.",
+      "At Launch Complex 16 in Florida, a 1.2 million-pound (about 544-metric-ton) launch mount sits over the flame diverter pit and the deluge ring is installed. The company says the pad is nearing completion.",
+      "Relativity targets a 2027 first flight but has not set a date. Hardware for flights two through four is in production, and its backlog of launch agreements tops $7 billion."
+    ],
+    "body": [
+      "Relativity Space's next step toward the first Terran R launch is a barge trip. In a company update posted December 15, 2026, Relativity said the first stage for the debut flight is now physically mated in Long Beach, California. Teams are finishing raceway integration and final closeouts before the stage ships to NASA's Stennis Space Center in Mississippi, and the barge that will carry it is already on its way to Long Beach. Relativity targets a 2027 first flight from Launch Complex 16 at Cape Canaveral Space Force Station but has not announced a date.",
+      "The stage measures 190 feet (58 meters) from the engine nozzles to the top of the interstage, according to the update. Its thrust structure carries 13 Aeon R engines, which Relativity says will produce more than 3.4 million pounds-force (about 15.1 meganewtons) at liftoff; the Terran R product page lists 3,497,000 lbf. The liquid oxygen and liquid natural gas tank is built from eight friction stir welded barrels, with two more barrels forming the interstage. The stage's livery is complete.",
+      "At Stennis, the A2 stand is being prepared for the first stage: adapter and hold-down work has started, and a tower access platform has passed proof testing and arrived at the site. Relativity has not said how many Aeon R engine tests it has run, and the update does not mention a full-stage hotfire date. The company also did not say how many of the 13 engines will fire together at Stennis.",
+      "The second stage has already finished its test campaign on the same stand. Relativity said on December 3 that the stage completed a 420-second mission duty cycle test at Stennis, a full-duration burn followed by a coast and an igniter hotfire that simulates the in-flight restart, on the first attempt and with no aborts. That came less than a month after its first 10-second hotfire. The campaign included two cryogenic proof tests, two wet dress rehearsals and two hotfires, and it was the first stage testing on A2 since a Saturn V stage on October 30, 1970, the company said.",
+      "In Florida, Relativity installed a launch mount weighing 1.2 million pounds (about 544 metric tons) over the diverter pit at LC-16. The mount will hold the first stage, feed it commodities and serve as its base during launch operations. The deluge ring for acoustic suppression is installed, both lift cylinders for the transporter erector are ready to go into the horizontal integration facility, and the company described the pad as nearing completion. On December 11 Relativity said Space Launch Delta 45 had granted it a right of entry to expand LC-16 for a second Terran R pad.",
+      "Production for later flights is under way. For flight two, the thrust structure is complete and is undergoing load testing in Relativity's structural test stand in Long Beach, nearly every first-stage barrel is finished, and all of its engines are built, while the R stand at Stennis continues their acceptance testing. Almost half the barrels for flight three's two stages are welded, and panel fabrication has started for flight four's first stage.",
+      "The rocket already has work lined up. Relativity reported more than $7 billion in launch service agreements on December 11, a day after Amazon ordered 28 Terran R launches for its Leo broadband constellation, with Leo missions expected from 2028. Impulse Space said on November 7 that it will be prime contractor on a NASA Moon Base task order that launches its Helios kick stage and a lander on Terran R; those missions are scheduled to begin in 2028. Launch Library 2 lists Terran R missions only with year-level placeholder dates as of December 17, 2026.",
+      "Scheduled orbital launches from Cape Canaveral and other spaceports are listed in AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Relativity Space: November 2026 Company Update (Dec. 15, 2026)",
+        "url": "https://www.relativityspace.com/press-release/2026/12/14/november-2026-company-update"
+      },
+      {
+        "label": "Relativity Space: Terran R Stage 2 Completes Mission Duty Cycle Testing (Dec. 3, 2026)",
+        "url": "https://www.relativityspace.com/press-release/s2mdc"
+      },
+      {
+        "label": "Relativity Space: Expanding Terran R Infrastructure in Florida for All Customers (Dec. 11, 2026)",
+        "url": "https://www.relativityspace.com/press-release/infrastructure-expansion"
+      },
+      {
+        "label": "Relativity Space: Terran R vehicle page",
+        "url": "https://www.relativityspace.com/terran-r"
+      },
+      {
+        "label": "Impulse Space: Impulse Space Awarded Two Task Orders for NASA's Moon Base (Nov. 7, 2026)",
+        "url": "https://www.impulsespace.com/updates/impulse-space-nasa-moon-base"
+      },
+      {
+        "label": "Amazon: Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches (Dec. 10, 2026)",
+        "url": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Terran R road to first flight",
+          "items": [
+            {
+              "date": "Dec 3, 2026",
+              "title": "Stage 2 test campaign complete",
+              "detail": "420-second mission duty cycle at NASA Stennis A2, first attempt, no aborts."
+            },
+            {
+              "date": "Dec 11, 2026",
+              "title": "Second LC-16 pad approved for entry",
+              "detail": "Space Launch Delta 45 right of entry to expand Launch Complex 16."
+            },
+            {
+              "date": "Dec 15, 2026",
+              "title": "Flight-one first stage mated",
+              "detail": "13 Aeon R engines; 1.2 million-lb launch mount installed at LC-16."
+            },
+            {
+              "date": "Next",
+              "title": "Stage 1 ships by barge to Stennis",
+              "detail": "Testing on the A2 stand; no date announced."
+            },
+            {
+              "date": "2027",
+              "title": "First Terran R launch (target)",
+              "detail": "From LC-16, Cape Canaveral Space Force Station. No date set."
+            },
+            {
+              "date": "2028",
+              "title": "Amazon Leo and Impulse Moon Base missions",
+              "detail": "First customer missions expected to begin."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/relativity-mates-13-engine-terran-r-first-stage-readies-barge-trip-to-stennis-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules",
     "title": "FCC Votes 3-0 to Reopen Its 1997 Foreign Satellite Market-Access Rules",
     "category": "Satellites & Orbital Ops",
