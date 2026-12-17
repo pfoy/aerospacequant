@@ -1,5 +1,88 @@
 [
   {
+    "slug": "bae-wins-eight-bofors-naval-guns-for-swedens-lulea-class-frigates",
+    "title": "BAE Systems Wins Eight Bofors Naval Guns for Sweden's Luleå Frigates",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T13:49:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/bae-wins-eight-bofors-naval-guns-for-swedens-lulea-class-frigates.jpg",
+    "imageAlt": "A Bofors 57 mm Mk3 naval gun turret on the foredeck of a Finnish Navy Hamina-class missile boat moored on calm water.",
+    "imageCredit": "Photo: MKFI via Wikimedia Commons (public domain). A Bofors 57 Mk3 on the Finnish missile boat Hanko, 2013, not a Luleå-class ship.",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Hanko_57_mm_Bofors_Mk3_Lippujuhlan_p%C3%A4iv%C3%A4_2013.JPG",
+    "excerpt": "BAE Systems Bofors said on Dec. 17 it won a Naval Group contract for four 57Mk3 and four 40Mk4 guns for Sweden's four FDI-based Luleå-class frigates. No value was given.",
+    "keyTakeaways": [
+      "BAE Systems said on December 17, 2026 that it was awarded a contract for eight naval gun systems, four Bofors 57Mk3 and four Bofors 40Mk4, for Sweden's new Luleå-class frigates.",
+      "The contracting party is Naval Group, the builder of the FDI design the Luleå class is based on; BAE did not disclose the contract value or a delivery schedule.",
+      "Sweden selected the FDI design in May 2026 for four frigates, with one ship a year expected from 2030, TWZ reported; the Bofors guns replace the French baseline's 76 mm gun and RAM launcher."
+    ],
+    "body": [
+      "BAE Systems said on Thursday, December 17, 2026 that it has been awarded a contract for eight naval gun systems for Sweden's new Luleå-class frigates: four Bofors 57Mk3 and four Bofors 40Mk4. The contracting party is Naval Group, which designed the FDI (Frégate de Défense et d'Intervention) frigate the Luleå class is based on. BAE Systems Bofors, the company's Swedish unit, did not disclose the contract value or a delivery schedule.",
+      "Four ships and eight guns works out to one 57Mk3 and one 40Mk4 per frigate, the split Calibre Defence also reported. BAE describes the 57Mk3 as a multi-role gun for air defence, anti-surface warfare and naval fire support, and the compact 40Mk4 as its partner for rapid engagement of targets ranging from drones and missiles to fast attack craft and larger vessels.",
+      "Sweden picked the FDI design in May 2026. Prime Minister Ulf Kristersson and Defence Minister Pål Jonsson announced the choice aboard the Visby-class corvette Härnösand, TWZ reported, with four ships planned and one delivery a year expected from 2030. The Swedish version is about 4,390 tons and just over 400 feet long. It swaps the French baseline's OTO 76 mm main gun for the Bofors 57 mm and its RAM close-in launcher for the Bofors 40 Mk4, and carries MBDA Aster 30 and CAMM-ER air defence missiles, RBS 15 anti-ship missiles and Torped 47 torpedoes, according to TWZ.",
+      "The award is separate from an order the Swedish Defence Materiel Administration (FMV) placed on October 21, 2026 for four Bofors 57Mk3 systems plus 57 mm 3P (pre-fragmented, programmable, proximity-fused) ammunition. BAE's October release did not name the ships those guns are for, and its value was also undisclosed.",
+      "BAE framed the frigate order as a NATO contribution as well as a national one, saying the ships will strengthen Swedish air defence and feed NATO's integrated air and missile defence. Its release does not say when the guns will be delivered.",
+      "BAE Systems is not one of the 12 US-listed companies on AerospaceQuant's SEC Defense Primes Scoreboard; compare the US naval and missile defense primes there, including Huntington Ingalls and General Dynamics, by audited revenue, margins and backlog."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This contract contributes directly to strengthening both national and NATO maritime defence capabilities.",
+          "attribution": "Stefan Löfström",
+          "role": "Marketing & Sales Director, BAE Systems Bofors"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Recent Bofors naval gun orders for Sweden (per BAE Systems releases)",
+          "headers": [
+            "Announced",
+            "Customer",
+            "Guns",
+            "Platform",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Oct 21, 2026",
+              "FMV",
+              "4 x 57Mk3 plus 57 mm 3P ammunition",
+              "Swedish Navy (ships not named)",
+              "Not disclosed"
+            ],
+            [
+              "Dec 17, 2026",
+              "Naval Group",
+              "4 x 57Mk3 and 4 x 40Mk4",
+              "Luleå-class frigates (4 ships)",
+              "Not disclosed"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "BAE Systems: BAE Systems secures naval gun systems contract for Sweden's new Luleå-class frigates (Dec. 17, 2026)",
+        "url": "https://www.baesystems.com/en/article/bae-systems-secures-naval-gun-systems-contract-for-swedens-new-lulea-class-frigates"
+      },
+      {
+        "label": "BAE Systems: BAE Systems awarded 57Mk3 naval gun and 3P ammunition contract by Sweden (Oct. 21, 2026)",
+        "url": "https://www.baesystems.com/en/article/bae-systems-awarded-57mk3-naval-gun-and-3p-ammunition-contract-by-sweden"
+      },
+      {
+        "label": "Calibre Defence: BAE wins Bofors gun contract for Sweden's Luleå frigates (Dec. 17, 2026)",
+        "url": "https://www.calibredefence.co.uk/bae-bofors-naval-guns-lulea-class-frigates/"
+      },
+      {
+        "label": "TWZ: Sweden chooses unusual French design for its new frigates (May 19, 2026)",
+        "url": "https://www.twz.com/sea/sweden-chooses-unusual-french-design-for-its-new-frigates"
+      }
+    ]
+  },
+  {
     "slug": "spire-global-guides-to-30-growth-in-2027-after-75m-in-weather-awards",
     "title": "Spire Global Guides to 30% Growth in 2027 After $75M in Weather Awards",
     "category": "Space Business & Policy",
@@ -3688,6 +3771,7 @@
       "The resolution does not approve the full program: development and qualification flights go to ministers at the 2028 Council (CM28), and European Spaceflight reports ESA puts the full capability at about €9 billion."
     ],
     "body": [
+      "Update (Dec 17): ESA's Council, meeting in Frascati on December 16 and 17, confirmed that the crew-vehicle work goes ahead only as initial preparatory activity within existing funding, with major programme and financial decisions left to the next ministerial-level Council in 2028 (CM28). The Council also adopted ESA's 2027 budgets of €7.9 billion: €5.4 billion from member and other contributing states, €1.8 billion from the European Union and €0.7 billion from other sources, according to ESA.",
       "Ministers from the European Space Agency's member states, meeting in Rome on December 15, 2026, adopted a Resolution on Boosting European Space Exploration that starts work on a European spacecraft able to carry astronauts to and from low Earth orbit. The resolution reallocates 260 million euros (at 2025 economic conditions) within funds already subscribed to ESA's E3P exploration program, so it adds no new money. ESA Director General Josef Aschbacher called it \"a historic decision.\"",
       "The resolution splits the money three ways: 100 million euros to prepare a crew transportation capability; 100 million euros for robotic Moon missions by 2030, namely Luna Bridge leading to a twin mission with Japan, plus reorienting the already built Gateway habitation element toward low Earth orbit or lunar surface infrastructure; and 60 million euros on top of planned industrial work on European Service Modules 7 and 8 for NASA's Orion, as part of an overall agreement with NASA on Artemis. ESA said Ariane 6 is the reference launch system for crew transport, while preserving competition and compatibility with other European launchers.",
       "For the crew vehicle, member states agreed to issue an invitation to tender for the first phase of a European \"end-to-end human space transportation capability\" immediately after the resolution's adoption, considering different procurement models. The text asks the Director General to weigh demand- and service-oriented, institutional or hybrid procurement with open competition as the guiding principle, \"considering also progress and lessons learned of the LEO Cargo Return Service,\" the cargo vehicle program the same resolution backs toward operational service. It also asks for options for future heavy-lift launch capacity, participation in commercial and partner-led stations after the International Space Station retires, and studies of a European-led human-tended outpost in orbit.",
@@ -3697,6 +3781,10 @@
       "Ariane 6, the reference launcher named in the resolution, is profiled on AerospaceQuant's Ariane 6 vehicle page, and upcoming flights are tracked in the Launch Tracker."
     ],
     "sources": [
+      {
+        "label": "ESA: Key outcomes of the 353rd ESA Council meeting (Dec 17, 2026)",
+        "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting"
+      },
       {
         "label": "ESA: Resolution on Boosting European Space Exploration (adopted Dec. 15, 2026), PDF",
         "url": "https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf"
@@ -3720,7 +3808,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "chart": {
           "type": "bar",
           "title": "How ESA reallocated €260 million at the Rome ministerial (€ millions)",
@@ -3744,7 +3832,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "quote": {
           "text": "Ministers have given ESA a mandate to develop autonomous European capabilities in space exploration.",
           "attribution": "Josef Aschbacher",
@@ -3755,7 +3843,8 @@
     "imagePrompt": "A sleek white conical crew capsule with a dark heat shield sits atop a tall white rocket on a coastal launch pad at dawn, tropical forest and calm sea in the background, soft pink and orange sky, service tower beside the rocket, photorealistic, 16:9 landscape. No text, no letters, no logos, no readable insignia, no flags, no real people, no named landmarks.",
     "imageAlt": "Illustration: a white conical crew capsule atop a rocket on a coastal launch pad at dawn",
     "image": "/images/esa-ministers-back-260m-euro-shift-to-start-europes-own-crew-spacecraft-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-17T14:05:00Z"
   },
   {
     "slug": "blue-origin-renames-blue-ring-spacecraft-raven-ahead-of-early-2027-launch",
@@ -7513,19 +7602,20 @@
     "title": "FCC Approves 1 Million SpaceX Starmind Satellites With a 2040 Deadline",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-13T13:52:00Z",
-    "readTime": "5 min read",
+    "readTime": "6 min read",
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline.jpg",
     "imageAlt": "A SpaceX Starlink v1.5 satellite bus, shown without its solar array, on display at the California Science Center",
     "imageCredit": "Blervis (CC0, via Wikimedia Commons)",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Starlink_v1.5_satellite_California_Science_Center.jpg",
-    "excerpt": "FCC order DA 26-1273 lets SpaceX fly up to 1,000,000 Starmind data center satellites at 500 to 1,002 km, with 10% due by 2035 and all by 2040, but defers its plan for disposal above 600 km.",
+    "excerpt": "A watchdog asked the FCC on Dec. 16 to revoke DA 26-1273, which lets SpaceX fly up to 1,000,000 Starmind data center satellites, 10% by 2035 and all by 2040.",
     "keyTakeaways": [
+      "Update (Dec 17): FCC watchdog group Frequency Forward wrote to Chairman Brendan Carr on December 16 urging the FCC to revoke the Starmind grant and asking for congressional oversight, Payload reported; SpaceNews reported that public interest groups want the incoming Congress to overturn it.",
       "The FCC Space Bureau granted SpaceX's Starmind orbital data center application in part on November 25, 2026 (DA 26-1273), for up to 1,000,000 satellites in six nominal shells between 550 and 1,002 km, and denied petitions to deny from Amazon's Kuiper Systems, Viasat and the American Astronomical Society.",
-      "The license covers only backup and emergency Ka-band TT&C (18.8-19.3 GHz down, 28.6-29.1 GHz up) on an unprotected, non-interference basis; SpaceX must deploy one satellite by November 25, 2033, 10% by 2035, 50% by 2038 and the rest by November 25, 2040, or the grant becomes null and void.",
       "The Bureau found SpaceX's debris plan compliant only for satellites below 600 km and deferred its request to dispose of higher satellites into disposal or heliocentric orbits instead of re-entry; SpaceX must file a modification with a final debris plan before deploying any Starmind satellite above 600 km."
     ],
     "body": [
+      "Update (Dec 17): The fight over the approval has moved toward Congress. SpaceNews reported on December 16 that public interest groups are calling on the incoming Congress, which Democrats will control from January, to overturn SpaceX's approval to deploy one million orbital data centers. Payload reported on December 17 that Frequency Forward, an FCC watchdog group, sent a letter on Wednesday, December 16, to FCC Chairman Brendan Carr urging the Commission to revoke the Starmind grant, saying it was \"alarmed\" that the project won approval before Congress could provide oversight. According to Payload, the letter says Congress \"should demand a comprehensive, transparent assessment\" of the proposal's environmental, economic, technical and national-security effects, and argues that \"moving a project beyond Earth's atmosphere should not place it beyond the reach of responsible oversight.\" Frequency Forward describes itself as a 501(c)(3) consumer advocacy watchdog focused on transparency and accountability at the FCC. On December 1 it joined the Ukrainian Congress Committee of America and the Ukrainian American Bar Association in a petition asking the FCC to hold SpaceX's $8 billion purchase of 800 MHz spectrum from Grain Management until Congress finishes its investigations of Starlink service restrictions in Ukraine. As of December 17 the Starmind letter itself was not posted on the group's website, and Payload reported no response from the FCC. DA 26-1273 remains the grant of record.",
       "The Federal Communications Commission's Space Bureau on November 25, 2026 authorized SpaceX to deploy and operate Starmind, a constellation of up to 1,000,000 non-geostationary satellites designed to work as orbital data centers. The Memorandum Opinion and Order and Authorization, DA 26-1273, was adopted and released the same day and signed by Space Bureau Chief Courtney Reinhard under delegated authority. It grants the application of Space Exploration Holdings, LLC in part and defers it in part, with conditions, and denies the petitions to deny filed by Kuiper Systems LLC (Amazon Leo), Viasat and the American Astronomical Society. FCC Chairman Brendan Carr announced the approval on X, calling the satellites orbital compute modules that would create \"data centers in space,\" SpacePolicyOnline.com reported.",
       "The grant places the satellites in orbital shells each spanning 50 km at altitudes from 500 to 1,002 km, in 30-degree and sun-synchronous inclinations, with six nominal operating shells that SpaceX listed in a May 29, 2026 letter. That ceiling is lower than SpaceX's January 30 application, which the Bureau's February 4 public notice (DA 26-113) described as covering altitudes from 500 to 2,000 km. The radio license itself is narrow: Starmind will rely on optical links to SpaceX's Starlink satellites, and the order authorizes Ka-band frequencies, 18.8-19.3 GHz space-to-Earth and 28.6-29.1 GHz Earth-to-space, only for backup and emergency telemetry, tracking and command on an unprotected, non-interference basis. The Bureau waived the U.S. Table of Frequency Allocations on its own motion for that use, requires SpaceX to coordinate with federal systems in both bands, and says SpaceX must immediately cease any operation that draws a documented report of harmful interference.",
       "SpaceX first asked to be exempted from deployment milestones altogether, then withdrew that request on October 19 in favor of the new milestone schedule the Commission adopted in its July 2026 Space Modernization order. The authorization becomes null and void unless SpaceX deploys and operates one satellite by November 25, 2033, 10% of the authorized maximum by November 25, 2035, 50% by November 25, 2038 and the remainder by November 25, 2040. At the full 1,000,000 count, those steps are 100,000 and 500,000 satellites, by AerospaceQuant's calculation. The Bureau also waived the surety bond requirement and the NGSO processing-round rules, so SpaceX gets no priority in the Ka-band and must protect and coordinate with existing and future users. The 15-year license term starts when SpaceX certifies that its first Starmind satellite is in orbit.",
@@ -7534,6 +7624,18 @@
       "Via Satellite reported that SpaceX President Gwynne Shotwell told investors in October the company plans to begin launching Starmind satellites in 2027, and that other orbital data center filings, including Starcloud's 88,000-satellite system and Blue Origin's 51,600-satellite Project Sunrise, remain pending. As of December 13, 2026, DA 26-1273 is the grant of record; under its terms SpaceX had 30 days from release, to December 25, to decline the conditioned grant, after which silence counts as acceptance. Orbit data for the stations and constellations already in low Earth orbit are on AerospaceQuant's Satellites tracker."
     ],
     "sources": [
+      {
+        "label": "Payload: FCC Watchdog Urges Congressional Oversight of ODC Approvals (Dec. 17, 2026)",
+        "url": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/"
+      },
+      {
+        "label": "SpaceNews: Public interest groups call on incoming Congress to overturn SpaceX orbital data center approval (Dec. 16, 2026)",
+        "url": "https://spacenews.com/public-interest-groups-call-on-incoming-congress-to-overturn-spacex-orbital-data-center-approval/"
+      },
+      {
+        "label": "Frequency Forward: Petition to deny SpaceX's $8 billion spectrum deal (Dec. 1, 2026)",
+        "url": "https://frequencyfwd.com/spacex-petition/"
+      },
       {
         "label": "FCC Space Bureau: SpaceX Orbital Data Center System (Starmind), Memorandum Opinion and Order and Authorization, DA 26-1273 (Nov. 25, 2026)",
         "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf"
@@ -7553,7 +7655,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "embed": {
           "type": "x",
           "url": "https://x.com/BrendanCarrFCC/status/2125623026918002860",
@@ -7561,7 +7663,7 @@
         }
       },
       {
-        "after": 1,
+        "after": 2,
         "table": {
           "caption": "Starmind nominal operational shells authorized in DA 26-1273 (FCC Space Bureau, Nov. 25, 2026)",
           "headers": [
@@ -7597,7 +7699,7 @@
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "agenda": {
           "title": "Starmind deployment milestones (DA 26-1273, condition 10)",
           "items": [
@@ -7624,7 +7726,8 @@
           ]
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-17T13:55:00Z"
   },
   {
     "slug": "shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor",
