@@ -1,5 +1,463 @@
 [
   {
+    "slug": "goldman-waives-musks-spacex-lock-up-so-he-can-gift-a-share-per-child",
+    "title": "Goldman Waives Musk's SpaceX Lock-Up So He Can Gift a Share Per Child",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T07:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic close-up of a child's hands holding a small wooden toy rocket on a kitchen table beside a closed paper envelope, soft winter morning light through a window, shallow depth of field, no text, no logos, no faces, no people visible beyond the hands",
+    "imageAlt": "Illustration: a child's hands holding a wooden toy rocket next to an envelope on a kitchen table",
+    "excerpt": "SpaceX says Goldman Sachs will let Musk contribute locked-up Class A shares from Dec. 18: one per eligible child born by Dec. 31, 2026 with a claimed Trump Account.",
+    "keyTakeaways": [
+      "Goldman Sachs, lock-up release agent for SpaceX's offering of 555,555,555 Class A shares, is waiving a condition of Elon Musk's lock-up agreement solely so he can contribute shares to children's Trump Accounts, SpaceX said late on December 16.",
+      "The waiver takes effect December 18, 2026. It covers one share for each eligible child born on or before December 31, 2026 with a claimed Trump Account; Musk has committed to fund one share per eligible account claimed on or before December 31, 2028.",
+      "The release gives no total share count, no distribution date and no value. Musk's own share had not been expected before his 366-day IPO lock-up ended in June 2027, Fortune reported."
+    ],
+    "body": [
+      "Elon Musk can start giving his own SpaceX shares to children's Trump Accounts on Friday, December 18, months before his post-IPO lock-up ends. SpaceX said in a release issued from Starbase, Texas, at 11:22 p.m. ET on Wednesday, December 16 (04:22 UTC on December 17), that Goldman Sachs & Co. LLC is waiving a condition of Musk's lock-up agreement \"solely to permit him to contribute,\" directly or indirectly, shares of SpaceX Class A common stock to the accounts.",
+      "Goldman acts as the lock-up release agent for SpaceX's recent public offering of 555,555,555 Class A shares, according to the release. The waiver covers one share for each eligible child born on or before December 31, 2026 who has a claimed Trump Account. Musk has committed to fund one share for each eligible account claimed on or before December 31, 2028, SpaceX said. The release describes the waiver as limited to these contributions and does not mention any sales.",
+      "The release does not say how many shares Musk will give, what they are worth or when they will land in accounts. It also does not mention SpaceX's own contribution. On November 25 SpaceX pledged one newly issued Class A share to each currently active Trump Account, with Musk matching it with one share of his own, Fortune reported on December 8. At that day's closing price of $127.44, two shares came to about $255 per child, and if all of the roughly 70 million accounts qualified the gift would approach $18 billion, Fortune estimated.",
+      "Until now Musk's half was not expected soon. He agreed to a 366-day lock-up after SpaceX's June IPO, so his matching share was not expected until June 2027, Fortune reported. In a December 6 post on X, Musk said he was hoping to distribute the first SpaceX shares \"within a week or so\" and urged parents: \"Be sure to claim your child's account!\" Neither SpaceX nor Musk has given a new date, and SpaceX has not said whether accounts that were created automatically but never claimed will receive the company's share.",
+      "The claim requirement matters for the size of Musk's gift. Treasury automatically enrolled more than 60 million children on October 1, and nearly 70 million accounts have been created in all, according to White House figures cited by Fortune; parents must claim an account through the official Trump Accounts app to manage it. As of a December 1 White House announcement, more than 27 million accounts held over $9 billion in assets. Separately, SpaceX President Gwynne Shotwell and her husband Robert have pledged more than 2 million SpaceX shares, with a first distribution set for December aimed at children ages 11 to 17 in lower-income areas, Fortune reported.",
+      "SpaceX did not file a Form 8-K on the waiver as of early December 17; its most recent filings on SEC EDGAR are a December 11 Form 4 and a December 7 Form 8-K on the end of merger talks with Tesla. AerospaceQuant covered those talks ending on December 14. SpaceX's upcoming flights are listed in the Launch Tracker."
+    ],
+    "sources": [
+      {
+        "label": "SpaceX release: SpaceX Announces Lock-Up Waiver for Elon Musk's Contribution of Class A Shares to Trump Accounts (Dec. 16, 2026), PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html"
+      },
+      {
+        "label": "Fortune report on Musk, SpaceX shares and Trump Accounts (Dec. 8, 2026)",
+        "url": "https://fortune.com/2026/12/08/musk-spacex-shares-trump-accounts-within-week/"
+      },
+      {
+        "label": "Space Exploration Technologies Corp. filing index, SEC EDGAR",
+        "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1181412&type=&dateb=&owner=include&count=20"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "SpaceX share gifts to Trump Accounts: key dates",
+          "items": [
+            {
+              "date": "Nov 25, 2026",
+              "title": "SpaceX pledge",
+              "detail": "One newly issued Class A share per active Trump Account, matched by Musk (Fortune)."
+            },
+            {
+              "date": "Dec 6, 2026",
+              "title": "Musk post on X",
+              "detail": "Hopes to distribute the first shares \"within a week or so\" (Fortune)."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "Waiver announced",
+              "detail": "Goldman Sachs waives a lock-up condition for Musk's contributions (SpaceX)."
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "Waiver takes effect",
+              "detail": "Musk may contribute Class A shares to claimed accounts (SpaceX)."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Birth cutoff",
+              "detail": "Children born on or before this date are eligible (SpaceX)."
+            },
+            {
+              "date": "Dec 31, 2028",
+              "title": "Claim deadline",
+              "detail": "Musk funds one share per eligible account claimed by this date (SpaceX)."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/goldman-waives-musks-spacex-lock-up-so-he-can-gift-a-share-per-child-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "house-rejects-1-15-trillion-ndaa-205-216-third-failure-this-month",
+    "title": "House Rejects $1.15 Trillion NDAA 205-216, Third Failure This Month",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T07:15:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic night view of a long, empty marble government corridor lit by brass wall sconces, a stack of thick bound documents on a wooden bench in the foreground, polished floor reflecting warm light, no people, no text, no flags, no seals, no recognizable landmark",
+    "imageAlt": "Illustration: an empty marble government corridor at night with a stack of thick bound documents on a wooden bench.",
+    "excerpt": "The House voted 205-216 late Dec. 16 against passing the FY2027 NDAA under suspension, its third failed try this month. Hopes now rest on a Senate told to stay through the weekend.",
+    "keyTakeaways": [
+      "The House failed to pass H.R. 11244, the FY2027 NDAA, 205 to 216 under suspension of the rules late on December 16, according to House Clerk roll call 366. Fifteen Republicans voted no and four Democrats voted yes.",
+      "It was the third failed House vote this month, after rule votes on December 10 (197-224) and December 15 (212-216). Democrats want limits on funding for the Iran war, Stars and Stripes and Roll Call reported.",
+      "Senators were told to prepare to stay in Washington through the weekend to work on the bill, Military Times reported, while Senate Majority Leader John Thune said it would take significant changes."
+    ],
+    "body": [
+      "The House on the night of Wednesday, December 16, voted down the fiscal 2027 National Defense Authorization Act itself, the third time this month the chamber has failed to move the bill. Roll call 366, on the motion to suspend the rules and pass H.R. 11244, the Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, failed 205 to 216 at 10:38 p.m. Eastern, according to the House Clerk. A suspension vote bars amendments and needs a two-thirds majority; this one did not reach a simple majority. Stars and Stripes and Roll Call both reported the result and put the bill at $1.15 trillion.",
+      "The Clerk's record shows Republicans voted 200 to 15 in favor and Democrats 4 to 201 against, with independent Kevin Kiley of California voting yes and 11 members not voting. The 15 Republican no votes were Biggs, Boebert, Brecheen, Burchett, Burlison, Crane, Davidson, Gosar, Griffith, Luna, Massie, Perry, Roy, Spartz and Steube. Democrats Cuellar, Gonzalez and Veasey of Texas and Davis of North Carolina voted yes. Leaders tried suspension, which needs no rule, after two rule votes failed: on December 10 the combined NDAA and FISA rule fell 197 to 224 (roll call 351), and on December 15 the separate NDAA rule fell 212 to 216 (roll call 359), as covered in our story \"House Rejects $1.14 Trillion NDAA Rule 212-216, Second Failure in a Week.\"",
+      "Iran remains the dividing line. House Democrats said they would not vote for the bill without limits on the Iran war, which began February 28, Stars and Stripes reported. Rep. Adam Smith (D-Wash.), the top Democrat on the Armed Services Committee, also cited lethal strikes on alleged drug boats, the firing of top officers and the Pentagon's failure to give Congress information it needs for oversight, according to Roll Call. On the right, Rep. Tim Burchett (R-Tenn.) objected to the bill's length in a video posted Tuesday: \"The 4,110-page bill you give us 12 hours to read it, that thing will bite you in the tail,\" Stars and Stripes reported. President Trump has said he may veto the bill if it restricts military action against Iran, as covered in our story \"Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits.\"",
+      "House Armed Services Chairman Mike Rogers (R-Ala.) blamed both parties. \"Democrats and several members of my own party have now blocked a pay raise for the troops 3 times,\" he said, according to Roll Call. Before the vote he urged Democrats to \"not take it out on this bill,\" saying, \"We have a year's worth of bipartisan good policy in this legislation that needs to be passed,\" Stars and Stripes reported.",
+      "Hopes now rest with the Senate. Senators were told to prepare to stay in Washington through the weekend to pass the NDAA, Military Times reported on December 16, and Sen. Tillis said he had been told he would remain at least through the weekend. Unnamed Hill staffers told the outlet that passage hinged on language limiting funding for the Iran war and that the White House had signaled openness to adding restrictions. Thune said the NDAA \"would take some significant changes to the underlying bill,\" Roll Call reported, and Sen. Jack Reed (D-R.I.) said, \"If the House goes out, then the pressure builds over here.\" Speaker Mike Johnson told reporters members are on 72 hours' notice to return before January 3 if a major vote is needed, per Roll Call.",
+      "Government funding is not tied to the outcome. The Senate passed a stopgap 82 to 14 on December 11 that keeps many programs funded at current levels through March 19, without the NDAA, farm bill or FISA riders the Senate had first tried to attach, Government Executive reported. The NDAA sets authorizations and policy; the money comes from appropriations. Congress has passed an NDAA every year for 65 years, a streak Stars and Stripes said will likely end. If it does, the bill passes to the next Congress, which Democrats will control.",
+      "On the dollar figure: Stars and Stripes and Roll Call describe the bill as $1.15 trillion, while Breaking Defense reported a $1.14 trillion national defense topline in the House and Senate texts released December 8, which is the figure our earlier headlines used. Both describe the same bill. Its space provisions, including repeal of the Space Development Agency and Space RCO charters covered in \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO,\" take effect only if an NDAA is enacted. Compare audited financials for the primes that build those systems on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "FY2027 NDAA, December 2026",
+          "items": [
+            {
+              "date": "Dec 10",
+              "title": "Combined NDAA and FISA rule fails 197-224",
+              "detail": "H.Res. 1691 (House Clerk roll call 351)."
+            },
+            {
+              "date": "Dec 11",
+              "title": "Senate passes stopgap 82-14",
+              "detail": "Funds many programs through March 19, without the NDAA (Government Executive)."
+            },
+            {
+              "date": "Dec 15",
+              "title": "Separate NDAA rule fails 212-216",
+              "detail": "H.Res. 1699 (House Clerk roll call 359)."
+            },
+            {
+              "date": "Dec 16",
+              "title": "NDAA fails under suspension 205-216",
+              "detail": "H.R. 11244; two-thirds needed (House Clerk roll call 366)."
+            },
+            {
+              "date": "Weekend of Dec 19",
+              "title": "Senators told to stay in Washington",
+              "detail": "To work on the NDAA, per Military Times."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "House Clerk roll call 366: H.R. 11244, On Motion to Suspend the Rules and Pass, failed 205-216 (Dec. 16, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll366.xml"
+      },
+      {
+        "label": "House Clerk roll call 359: H.Res. 1699, On Agreeing to the Resolution, failed 212-216 (Dec. 15, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll359.xml"
+      },
+      {
+        "label": "House Clerk roll call 351: H.Res. 1691, On Agreeing to the Resolution, failed 197-224 (Dec. 10, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll351.xml"
+      },
+      {
+        "label": "Stars and Stripes: House sinks defense spending bill for the 3rd time (Dec. 17, 2026)",
+        "url": "https://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html"
+      },
+      {
+        "label": "Roll Call: NDAA is knocked down again in the House (Dec. 17, 2026)",
+        "url": "https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house"
+      },
+      {
+        "label": "Military Times via Federal Times: Senators prepared to work through weekend as NDAA remains unresolved (Dec. 16, 2026)",
+        "url": "https://www.federaltimes.com/news/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved/"
+      },
+      {
+        "label": "Government Executive: Government shutdown averted after Senate passes stopgap funding bill (Dec. 11, 2026)",
+        "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+      },
+      {
+        "label": "Breaking Defense: In $1.1T defense policy bill, no defense department renaming or Iran restrictions (Dec. 8, 2026)",
+        "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+      }
+    ],
+    "image": "/images/house-rejects-1-15-trillion-ndaa-205-216-third-failure-this-month-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "rolls-royce-wins-600m-uk-deal-to-expand-derby-submarine-reactor-site",
+    "title": "Rolls-Royce Wins £600M UK Deal to Expand Derby Submarine Reactor Site",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T07:15:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide view of a large new industrial construction site at an engineering works on an overcast English winter morning, steel frames of a factory hall rising beside older brick sheds, tower cranes and wet gravel, no people, no text, no logos, no signage",
+    "imageAlt": "Illustration: steel frames of a new factory hall rising beside older brick sheds at an industrial site on a grey winter morning.",
+    "excerpt": "The UK MOD signed a three-year £600 million contract on Dec. 14 to finish designing new reactor core facilities at Rolls-Royce's Raynesway site in Derby, home of SSN-AUKUS reactors.",
+    "keyTakeaways": [
+      "The UK Ministry of Defence awarded Rolls-Royce Submarines a three-year £600 million contract to complete development and design of new facilities at its Raynesway site in Derby, the MOD and Rolls-Royce said on December 14.",
+      "The contract is for facilities, not reactors: it covers the design of the fissile production area where nuclear cores are made, Rolls-Royce said. Once built, the site will deliver a reactor every 12 months, the MOD said.",
+      "The work supports about 650 existing jobs and is part of an expansion creating 1,170 skilled roles. Raynesway will build reactors for the UK and Australian SSN-AUKUS attack submarines."
+    ],
+    "body": [
+      "The UK Ministry of Defence has awarded Rolls-Royce Submarines a £600 million, three-year contract to complete the development and design of new facilities at its Raynesway site in Derby, where the company designs and makes the nuclear reactors for every Royal Navy submarine. Defence Readiness and Industry Minister Luke Pollard announced the award on Monday, December 14, alongside Australia's High Commissioner to the UK, Jay Weatherill, according to the MOD.",
+      "This is a site contract rather than an order for reactors. Rolls-Royce said the investment covers the design of the fissile production area, where nuclear cores are manufactured. The MOD said four major new manufacturing facilities have completed detailed design, within regeneration work spanning an area the size of 14 football pitches, and that Raynesway will deliver a nuclear reactor every 12 months once the facilities are running. Rolls-Royce broke ground earlier this year on a new component manufacturing facility at the site; the wider plan, first set out in June 2023, doubles the size of Raynesway.",
+      "The AUKUS link is direct. Rolls-Royce will supply reactors for Australia's future SSN-AUKUS attack submarines as well as the UK boats, and currently delivers reactor plant and components for the Astute and Dreadnought build programmes, the company said. The MOD said steel is planned to be cut on the first UK SSN-AUKUS submarine in 2027, with Royal Navy service in the late 2030s. Australia is contributing £2.4 billion to the UK, which includes funding to expand reactor production capacity, the MOD said. \"This is AUKUS delivery in action,\" Weatherill said. U.S. Ambassador to the UK Warren Stephens said, \"AUKUS is vital to our shared prosperity and security.\"",
+      "On jobs, the contract supports about 650 roles directly involved in nuclear core production, and the full expansion creates 1,170 skilled roles in manufacturing, engineering and other disciplines, according to Rolls-Royce and the MOD. Rolls-Royce Submarines employs more than 5,500 people across Derby, Barrow-in-Furness, Devonport and Faslane, with specialists in Glasgow, Cardiff and Thurso.",
+      "The award sits inside larger UK commitments. The MOD said £6 billion is committed in the current Spending Review period to continuous submarine build and AUKUS, around £4 billion of SSN-AUKUS contracts have already been placed, and £63 billion is planned over the next four years to recapitalise the Defence Nuclear Enterprise. UK Defence Journal reported that the contract runs three years and that Balfour Beatty was appointed last year as the fissile construction partner.",
+      "Rolls-Royce plc is not one of the U.S.-listed companies on AerospaceQuant's SEC Defense Primes Scoreboard; compare the American submarine and missile defense primes there by audited revenue, margins and backlog."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This investment is a clear statement of our commitment to Britain's sovereign defence capability",
+          "attribution": "Luke Pollard",
+          "role": "Minister for Defence Readiness and Industry, UK Ministry of Defence"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "UK Ministry of Defence: 'Made in Derby' nuclear reactors get £600 million boost (Dec. 14, 2026)",
+        "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2"
+      },
+      {
+        "label": "Rolls-Royce: Rolls-Royce awarded site expansion contract to support UK and Australia submarines programmes (Dec. 14, 2026)",
+        "url": "https://www.rolls-royce.com/media/press-releases/2026/14-12-2026-rr-awarded-site-expansion-contract-to-support-uk-and-australia-submarines-programmes.aspx"
+      },
+      {
+        "label": "UK Defence Journal: Rolls-Royce wins £600 million Derby reactor contract (Dec. 14, 2026)",
+        "url": "https://ukdefencejournal.org.uk/rolls-royce-wins-six-hundred-million-derby-reactor-contract/"
+      }
+    ],
+    "image": "/images/rolls-royce-wins-600m-uk-deal-to-expand-derby-submarine-reactor-site-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "1au-raises-325m-at-1-6b-valuation-to-build-chip-based-laser-weapons",
+    "title": "1AU Raises $325M at $1.6B Valuation to Build Chip-Based Laser Weapons",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T07:15:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic macro view of a semiconductor wafer under clean-room yellow light, rows of tiny square laser chips catching a thin beam of light, a gloved hand holding tweezers at the edge of frame, shallow depth of field, no text, no logos, no faces",
+    "imageAlt": "Illustration: a semiconductor wafer of small square chips under yellow clean-room light, with tweezers at the edge.",
+    "excerpt": "Austin's 1AU Technologies came out of stealth Dec. 16 with $325M in seed and Series A money and unnamed U.S. government prime contracts for laser and microwave weapons built on its own chips.",
+    "keyTakeaways": [
+      "1AU Technologies emerged from stealth on December 16 with $325 million: a $105 million seed in July 2026 co-led by Roelof Botha and Bessemer Venture Partners, and a Series A in November led by B Capital at a $1.6 billion post-money valuation.",
+      "The Austin company builds two weapons on its own chips: APEX, a high-energy laser on a PCSEL laser chip, and ARC, a high-power microwave system on a diamond PCSS switch.",
+      "1AU says it holds multiple U.S. government prime contracts tied to missile defense and Space Force objectives, but it has not named the contracts or their values."
+    ],
+    "body": [
+      "1AU Technologies, an Austin, Texas, startup building directed energy weapons on its own semiconductor chips, emerged from stealth on Wednesday, December 16, with $325 million in seed and Series A funding and what it described as multiple U.S. government prime contracts, the company said in a release. Defense Daily also reported the $325 million raise and the company's laser and microwave weapons for air defense.",
+      "The company closed a $105 million seed round in July 2026, co-led by Roelof Botha and Bessemer Venture Partners, with Lightspeed Venture Partners, Texas Venture Partners, B Capital, Pershing Square, Wing Venture Capital and Clutch VC participating. Its Series A closed in November 2026 at a $1.6 billion post-money valuation, led by B Capital with follow-on money from Bessemer, Lightspeed and Texas Venture Partners and new investment from Intel Capital and other strategic investors, according to the release. The release does not break out the Series A amount; the $325 million total less the $105 million seed implies about $220 million, which is AerospaceQuant's calculation.",
+      "The pitch rests on two chips. The PCSEL, or photonic crystal surface-emitting laser, powers APEX, a high-energy laser platform for long-range, precise engagements. The diamond PCSS, a photoconductive semiconductor switch, powers ARC, a high-power microwave system that produces software-defined waveforms aimed at a target's electronics. 1AU says the chips need significantly less cooling and power than fiber-laser and existing microwave-source approaches, giving a cost per engagement \"measured in dollars rather than millions of dollars.\" Those are company claims; it has published no test results.",
+      "On customers, the release says only that the company's contracts with the U.S. government are designed to \"advance national missile defense priorities and U.S. Space Force objectives.\" It names no agency, contract value or delivery schedule.",
+      "1AU was founded in 2025 and has facilities in Pleasanton and Goleta, California. Co-founder and CEO Andrew Puryear was previously chief technology officer and vice president of engineering at L3Harris and served 15 years in the U.S. Navy, according to the release. Its board includes Botha, Jason Whitmire, Lorne Abony of Texas Venture Partners and Alex Ferrara of Bessemer.",
+      "1AU enters a directed energy field where the established U.S. primes report audited revenue, margins and backlog; compare them on AerospaceQuant's SEC Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "headers": [
+            "Round",
+            "Closed",
+            "Amount",
+            "Lead(s)",
+            "Valuation"
+          ],
+          "rows": [
+            [
+              "Seed",
+              "July 2026",
+              "$105 million",
+              "Roelof Botha, Bessemer Venture Partners",
+              "Not disclosed"
+            ],
+            [
+              "Series A",
+              "November 2026",
+              "About $220 million (implied)",
+              "B Capital",
+              "$1.6 billion post-money"
+            ]
+          ],
+          "caption": "1AU Technologies funding, per the company's Dec. 16, 2026 release. Series A amount is AerospaceQuant's calculation: $325 million total minus the $105 million seed."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "1AU Technologies: 1AU Emerges from Stealth with $325 Million to Deliver Directed Energy Systems for U.S. Defense (Dec. 16, 2026)",
+        "url": "https://www.1autechnologies.com/news"
+      },
+      {
+        "label": "Defense Daily: Directed Energy Weapons Developer 1AU Emerges From Stealth (Dec. 16, 2026)",
+        "url": "https://www.defensedaily.com/directed-energy-weapons-developer-1au-emerges-from-stealth/advanced-transformational-technology/"
+      }
+    ],
+    "image": "/images/1au-raises-325m-at-1-6b-valuation-to-build-chip-based-laser-weapons-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "starlink-tops-spectranet-as-nigerias-biggest-isp-with-108072-users",
+    "title": "Starlink Tops Spectranet as Nigeria's Biggest ISP With 108,072 Users",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-17T07:13:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "Photorealistic view of a flat white satellite internet dish mounted on the corrugated metal roof of a small two-storey shop building in a busy West African town at golden hour, water tanks and other rooftops behind, warm hazy sky. No text, no letters, no logos, no readable signs, no real people, no named landmarks.",
+    "imageAlt": "Illustration: a satellite internet dish on a shop rooftop in a West African town at golden hour",
+    "excerpt": "NCC data for Q3 2026 show Starlink with 108,072 active internet subscribers in Nigeria, ahead of Spectranet's 83,615 after the regulator cut Spectranet's Q2 count.",
+    "keyTakeaways": [
+      "The Nigerian Communications Commission's Q3 2026 ISP table lists Starlink Internet Services Nigeria with 108,072 active subscribers, the most of any internet service provider, ahead of Spectranet (83,615) and FiberOne Broadband (60,161).",
+      "The NCC also revised Spectranet's Q2 2026 count to 86,855 from 111,384; with Starlink at 98,642 in Q2, BusinessDay reports that Starlink was already ahead before adding 9,430 subscribers in Q3.",
+      "Starlink holds about 25.8% of Nigeria's 418,358 active ISP subscriptions, by AerospaceQuant's calculation from NCC data; the top three ISPs hold 60.2%."
+    ],
+    "body": [
+      "SpaceX's Starlink is now Nigeria's largest internet service provider by active subscribers, according to data from the Nigerian Communications Commission (NCC). The regulator's ISP table, which it labels Quarter 3 2026, lists Starlink Internet Services Nigeria Ltd with 108,072 active subscribers, all on wireless broadband, ahead of Spectranet Ltd at 83,615 and FiberOne Broadband Ltd at 60,161. BusinessDay reported the change on December 16.",
+      "The lead change rests partly on a correction. In a note on the table, the NCC says it made a \"regularisation of the reportage of Spectranet Ltd from 111,384 to 86,855 in Q2 2026.\" BusinessDay reports that Starlink ended Q2 with 98,642 active users, so on the revised figures Starlink was already ahead in the second quarter, and it added 9,430 subscribers in Q3. Spectranet's Q3 count is 3,240 below its revised Q2 figure and 27,769 below the figure it originally reported, by AerospaceQuant's calculation.",
+      "The NCC table counts 418,358 active ISP subscribers in Nigeria in Q3 2026, which BusinessDay says is slightly down from 420,980 in Q2 because of Spectranet's revision. By AerospaceQuant's calculation, Starlink holds about 25.8% of that total, and the top three providers together hold 251,848 subscriptions, or 60.2%. Fieldbase Services (15,431), ipNX Nigeria (15,284) and Swift Networks (12,157) round out the top six.",
+      "BusinessDay, in a report by Royal Ibeh, notes that Spectranet recently gave six months' notice that it will stop serving Ibadan and Port Harcourt to concentrate on Lagos and Abuja. Spectranet has not commented on the NCC revision in any source we found, and SpaceX has not commented on the figures.",
+      "The NCC's ISP table covers licensed internet service providers. Mobile network operators such as MTN and Airtel do not appear in it, so the ranking measures subscriptions sold by ISPs rather than overall internet use in Nigeria.",
+      "The Nigerian figures add a subscriber count to the traffic picture in AerospaceQuant's story on Cloudflare data showing Starlink as the largest internet provider in 14 places. Starlink's constellation is tracked on our Satellites page, and upcoming Starlink launches are on the Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Nigeria's largest internet service providers, Q3 2026 (active subscribers)",
+          "categories": [
+            "Starlink",
+            "Spectranet",
+            "FiberOne Broadband",
+            "Fieldbase Services",
+            "ipNX Nigeria",
+            "Swift Networks"
+          ],
+          "series": [
+            {
+              "name": "Active subscribers",
+              "data": [
+                108072,
+                83615,
+                60161,
+                15431,
+                15284,
+                12157
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Total active internet subscribers per ISP, Nigerian Communications Commission ISP subscriber data, Quarter 3 2026 (retrieved Dec. 17, 2026). Excludes mobile network operators. Total across all ISPs: 418,358."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "headers": [
+            "Provider",
+            "Q2 2026 (as first reported)",
+            "Q2 2026 (revised)",
+            "Q3 2026"
+          ],
+          "rows": [
+            [
+              "Starlink",
+              "98,642",
+              "98,642",
+              "108,072"
+            ],
+            [
+              "Spectranet",
+              "111,384",
+              "86,855",
+              "83,615"
+            ]
+          ],
+          "caption": "Starlink and Spectranet active subscribers in Nigeria. Q3 figures and Spectranet's Q2 revision from the NCC ISP data page; Starlink's Q2 figure as reported by BusinessDay."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nigerian Communications Commission: Internet Service Provider Data (Quarter 3, 2026)",
+        "url": "https://ncc.gov.ng/market-data-reports/internet-service-provider-data"
+      },
+      {
+        "label": "BusinessDay: Starlink unseats Spectranet as Nigeria's top ISP following NCC data audit (Royal Ibeh, Dec. 16, 2026)",
+        "url": "https://businessday.ng/technology/article/starlink-unseats-spectranet-as-nigerias-top-isp-following-ncc-data-audit/"
+      }
+    ],
+    "image": "/images/starlink-tops-spectranet-as-nigerias-biggest-isp-with-108072-users-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "space-force-faces-two-to-three-year-launch-crunch-as-falcon-9-winds-down",
+    "title": "Space Force Faces a Two-to-Three-Year Launch Crunch as Falcon 9 Winds Down",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T07:13:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide view of an empty coastal rocket launch pad at first light, a tall steel service tower with no rocket on it, a quiet flame trench and lightning masts, low marine fog drifting across scrub-covered dunes, overcast sky. No text, no letters, no logos, no readable insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: an empty coastal rocket launch pad and service tower in early morning fog",
+    "excerpt": "The Space Force's acquisition chief warned of a major launch crunch over the next two to three years as Falcon 9 winds down and rivals slip, Air & Space Forces Magazine reported.",
+    "keyTakeaways": [
+      "Erich Hernandez-Baquero, the Air Force's assistant secretary for space acquisition and integration, said on Dec. 9 that over the next two to three years \"we're really facing a major crunch\" in launch, according to Air & Space Forces Magazine.",
+      "The magazine cites SpaceX's plan to wind down Falcon 9, which the Space Force can still order under its NSSL contract through 2029 for launches in 2031 or 2032, plus setbacks at Blue Origin, ULA, Rocket Lab, Stoke Space and Relativity Space.",
+      "Hernandez-Baquero said a new launch accelerator initiative, including closer support and capital for emerging providers, will start in the coming months, with modest steps in 2027 and benefits aimed at the 2028 timeframe."
+    ],
+    "body": [
+      "The U.S. Space Force expects a squeeze on launch capacity for the next two to three years even as its long-term options multiply, Air & Space Forces Magazine reported on December 17 in a piece by Greg Hadley based on remarks at the annual Spacepower Conference in Orlando, Florida, earlier this month. In the near term, over the next two to three years, \"we're really facing a major crunch,\" Erich Hernandez-Baquero, Assistant Secretary of the Air Force for Space Acquisition and Integration, said on December 9, calling launch \"one particular bottleneck that's high on my mind.\"",
+      "The magazine lays out the causes. SpaceX intends to wind down Falcon 9 in favor of its larger Starship. Under the National Security Space Launch (NSSL) contract, officials told reporters, the Space Force can keep ordering Falcon 9 launches through 2029, with those launches flying in 2031 or 2032. SpaceX has not said when, or whether, it will seek to certify Starship for high-end national security missions. Chief of Space Operations Gen. Douglas A. Schiess said the service is talking with SpaceX about both rockets, including \"what's the right timing for them\" to retire Falcon 9.",
+      "The alternatives are behind schedule. According to the magazine, Blue Origin's New Glenn exploded on the pad in May and the company is targeting January to fly again; United Launch Alliance's Vulcan Centaur failed to reach orbit in November, destroying 40 Amazon Leo satellites, as covered in AerospaceQuant's story on the Vulcan failure; Rocket Lab has delayed Neutron's first launch to 2027; and Stoke Space and Relativity Space, also selected for NSSL, both aim to fly in 2027. Seven vendors have now been accepted into NSSL Lane 1 for more risk-tolerant missions. \"Rockets are very, very hard,\" Air Force Secretary Troy E. Meink said.",
+      "Demand is rising at the same time. The magazine says the Space Force has launched hundreds of satellites in the past few months, mostly into low Earth orbit for proliferated constellations, and that the Pentagon plans to support up to 1,000 launches a year by 2030. Since 2024 the service has moved several missions planned for Vulcan Centaur to SpaceX, promising to trade them back later. \"There's still trade space,\" Hernandez-Baquero told the magazine, suggesting more swaps may come.",
+      "His answer is a \"launch accelerator initiative\" due to start in the coming months. Instead of assessing a new provider's certification plan and then stepping back, the service \"will stick with them until we actually have them launching and operating the system,\" he said. Capital will also be offered to help vendors deliver short-term fixes, though he said the process is still being worked out: \"In the next couple of months, we'll have more to share.\" The magazine notes the Pentagon's Office of Strategic Capital has already provided a $150 million loan to Rocket Lab to raise Neutron's launch cadence. A separate idea is rideshares that pair commercial payloads with government satellites, paid back with services in kind.",
+      "Hernandez-Baquero expects \"modest steps\" in 2027 and said he hopes to have done enough by the end of next year \"to start showing benefits into the 2028 timeframe.\" Meink and Schiess played down the risk, describing a transition; Schiess said he is not \"overly\" concerned. The magazine says a second part of its series, on long-term launch infrastructure, publishes December 17. The Space Force has not published a document describing the initiative or its budget.",
+      "Falcon 9's weight in the U.S. market shows in the numbers: SpaceX flew 135 of the world's 295 orbital launch attempts in 2026 through December 16, per AerospaceQuant's year-to-date launch count. Track upcoming national security missions on AerospaceQuant's Global Launch Manifest and compare vehicles in the Launch Vehicles database."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Launch supply milestones cited by Air & Space Forces Magazine",
+          "items": [
+            {
+              "date": "Jan 2027",
+              "title": "New Glenn return to flight targeted",
+              "detail": "Blue Origin's target after the May pad explosion."
+            },
+            {
+              "date": "2027",
+              "title": "First launches planned for Neutron, Stoke and Relativity",
+              "detail": "Rocket Lab delayed Neutron to 2027; Stoke Space and Relativity Space both aim for first flights."
+            },
+            {
+              "date": "2028",
+              "title": "Launch accelerator benefits targeted",
+              "detail": "Hernandez-Baquero hopes the initiative starts showing benefits in the 2028 timeframe."
+            },
+            {
+              "date": "2029",
+              "title": "Last year to order Falcon 9 under NSSL",
+              "detail": "Launches ordered then would fly in 2031 or 2032, officials said."
+            }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Within two, three years, four years at most, we're going to have the best, most diverse set of launch suppliers ever.",
+          "attribution": "Troy E. Meink",
+          "role": "Secretary of the Air Force (via Air & Space Forces Magazine)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air & Space Forces Magazine: Space Force, Aiming to Maximize Launch, Faces Near Term 'Crunch' (Greg Hadley, Dec. 17, 2026)",
+        "url": "https://www.airandspaceforces.com/space-force-launch-near-term-crunch/"
+      }
+    ],
+    "image": "/images/space-force-faces-two-to-three-year-launch-crunch-as-falcon-9-winds-down-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "spacex-flies-135-of-2026s-295-orbital-launches-down-from-165-in-2025",
     "title": "SpaceX Flies 135 of 2026's 295 Orbital Launches, Down From 165 in 2025",
     "category": "Launch & Exploration",
@@ -7224,18 +7682,20 @@
     "title": "ICEYE's €2.05B Bid for Avio Tests Italy as Leonardo Eyes 29.9% Stake",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-13T12:54:00Z",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake-ai.jpg",
     "imageAlt": "Illustration: a slender rocket on a tropical launch pad",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "excerpt": "Leonardo's board approved lifting its Avio stake from 18.04% to as much as 29.9% while Italy runs a golden power review of ICEYE's €41-a-share cash offer for the Vega maker.",
+    "excerpt": "CONSOB paused its review of ICEYE's €41-a-share Avio offer document on Dec. 16 for up to 15 days to get more information, as Leonardo weighs lifting its stake to 29.9%.",
     "keyTakeaways": [
       "Leonardo's board approved raising its stake in Avio from 18.04% to a maximum of 29.9% through market purchases or derivatives, said it will not launch a tender offer, and called ICEYE's interest in Avio a positive signal.",
       "ICEYE, through its Italian vehicle Iris 2 S.p.A., offered €41.00 a share in cash for all of Avio, up to €2,052,657,251 in total and a 21.3% premium, conditional on a 66.67% acceptance threshold and Italian golden power, French, UK, EU and CFIUS approvals.",
-      "Prime Minister Giorgia Meloni said she does not agree with selling off strategic Italian companies, and the government's golden power committee is reviewing the bid, Defense News reported."
+      "CONSOB suspended its review of the offer document on December 16 for up to 15 calendar days to obtain supplemental information, ICEYE said; separately, the government's golden power committee is reviewing the bid and Prime Minister Giorgia Meloni has said she does not agree with selling off strategic Italian companies."
     ],
     "body": [
+      "Update (Dec 17): Italy's market regulator CONSOB has paused its review of ICEYE's offer document for Avio. In a notice dated Milan, December 16, ICEYE said CONSOB notified the suspension of the review period that day, for no more than 15 calendar days, \"in order to acquire certain supplemental information pursuant to Article 102, paragraph 4\" of Italy's consolidated finance law. ICEYE did not say what information was requested and called the pause \"a procedural step, in line with numerous public tender offers carried out in Italy,\" adding that the resumption of the review will be disclosed to the market. ICEYE's Italian vehicle Iris 2 S.p.A. filed the offer document with CONSOB on December 7. European Spaceflight reported on December 17 that CONSOB normally has 15 days to rule on an offer document and that the pause could push approval and publication of the offer into early 2027; only after approval can ICEYE publish full terms and open the acceptance period for Avio shareholders.",
+      "The CONSOB review is separate from the government's golden power screening, which remains under way. Italy's industry ministry said industry minister Adolfo Urso discussed the ICEYE operation with French space minister Philippe Baptiste on December 14, citing the industrial interdependencies between the Vega and Ariane programs, and that the two agreed to keep a close dialogue on its strategic implications. Urso called Avio \"an essential industrial and technological capability for Italian and European space access,\" in the ministry's words. European Spaceflight also reported that ESA Director General Josef Aschbacher told a December 15 press conference that the agency has a right to be involved in discussions about Avio's ownership, pointing to the agreement under which Avio provides institutional Vega C launches.",
       "Leonardo's board of directors has approved increasing the Italian defense group's stake in rocket maker Avio from 18.04% of share capital to a maximum of 29.9%, through market purchases and/or derivative instruments, the company said in a statement issued in Rome on the evening of December 10, 2026. Leonardo said it does not intend to launch a public tender offer for Avio shares, that it views ICEYE's interest in Avio as a positive signal, and that it will assess the terms of ICEYE's offer over the coming weeks. It described Avio as an essential industrial asset, particularly in missile propulsion and access to space.",
       "The move follows a takeover bid that ICEYE, the Finnish synthetic aperture radar satellite operator, launched on November 17. Through Iris 2 S.p.A., an indirectly wholly owned Italian subsidiary, ICEYE offered €41.00 per share in cash for all Avio ordinary shares, with the aim of delisting the company from Euronext Milan. The offer notice puts the maximum outlay at €2,052,657,251 and the premium at 21.3% over Avio's official price of €33.79 on the last trading day before the notice.",
       "The offer only completes if ICEYE ends up with at least 66.67% of Avio's share capital and wins clearance from Italy's foreign direct investment authority under the so-called golden power law, from foreign investment regulators in France and the United Kingdom, from the European Commission under the EU foreign subsidies regulation, and from the Committee on Foreign Investment in the United States. If Leonardo reaches 29.9% and does not tender, ICEYE would need about 95% of the remaining 70.1% of shares to clear the 66.67% threshold, by AerospaceQuant's calculation. Defense News reported, citing a company source, that staying below 30% keeps Leonardo under the level that would trigger a mandatory takeover offer.",
@@ -7244,6 +7704,22 @@
       "Scheduled Vega, Vega-C and other European launches appear in AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
+      {
+        "label": "ICEYE / Iris 2 S.p.A.: Suspension of the review period, press release in Italian (Milan, Dec. 16, 2026)",
+        "url": "https://www.iceye.com/hubfs/Comunicato%20Stampa%20Sospensione%20dei%20Termini%20Istruttori%20(16.12.2026)%20%5BITA%5D.pdf"
+      },
+      {
+        "label": "European Spaceflight: Italian Regulator Suspends Review of ICEYE's €2 Billion Avio Takeover Bid (Dec. 17, 2026)",
+        "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/"
+      },
+      {
+        "label": "Italian Ministry of Enterprises and Made in Italy (MIMIT): Urso meets Baptiste on European space autonomy (Dec. 14, 2026, in Italian)",
+        "url": "https://www.mimit.gov.it/it/notizie-stampa/italia-francia-urso-incontra-baptiste-insieme-per-rafforzare-lautonomia-strategica-europea-nello-spazio"
+      },
+      {
+        "label": "ICEYE: Avio tender offer page with dated updates (Nov. 17, Dec. 7, Dec. 16, 2026)",
+        "url": "https://www.iceye.com/iceye-announces-an-all-cash-public-tender-offer-in-respect-of-all-ordinary-shares-of-avio-to-create-a-european-sovereign-space-and-defense-champion"
+      },
       {
         "label": "Leonardo: Board of Directors approves increase in stake in Avio to up to 29.9% (Dec. 10, 2026)",
         "url": "https://www.leonardo.com/en/press-release-detail/-/detail/10-12-2026-leonardo-board-of-directors-approves-increase-in-stake-in-avio-to-up-to-29.9"
@@ -7263,7 +7739,40 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 0,
+        "agenda": {
+          "title": "ICEYE's Avio offer: regulatory steps so far",
+          "items": [
+            {
+              "date": "Nov 17",
+              "title": "Offer announced",
+              "detail": "€41.00 a share in cash via Iris 2 S.p.A.; Article 102 notice filed."
+            },
+            {
+              "date": "Dec 7",
+              "title": "Offer document filed with CONSOB",
+              "detail": "Starts the regulator's review period."
+            },
+            {
+              "date": "Dec 10",
+              "title": "Leonardo board clears stake of up to 29.9%",
+              "detail": "From 18.04%; no tender offer planned."
+            },
+            {
+              "date": "Dec 14",
+              "title": "Urso and Baptiste discuss the bid",
+              "detail": "Italy and France agree to keep close dialogue, per MIMIT."
+            },
+            {
+              "date": "Dec 16",
+              "title": "CONSOB suspends review",
+              "detail": "For up to 15 calendar days to obtain supplemental information, per ICEYE."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
         "table": {
           "caption": "ICEYE's offer for Avio and Leonardo's position (ICEYE Article 102 notice; Leonardo release)",
           "headers": [
@@ -7299,14 +7808,15 @@
         }
       },
       {
-        "after": 3,
+        "after": 5,
         "quote": {
           "text": "I do not agree with selling off strategic Italian companies.",
           "attribution": "Giorgia Meloni",
           "role": "Prime Minister of Italy (as reported by Defense News)"
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-17T07:20:00Z"
   },
   {
     "slug": "28-firm-terran-r-launches-for-amazon-leo-as-relativity-plans-second-cape-pad",
