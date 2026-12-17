@@ -1,5 +1,210 @@
 [
   {
+    "slug": "spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg",
+    "title": "SpaceX Readies USSF-491, Eighth Space Data Network Launch, at Vandenberg",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T01:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic night scene of a recovery droneship floating on a calm dark Pacific Ocean far offshore, its flat deck lit by floodlights, faint glow on the horizon, light sea mist, no text, no logos, no people",
+    "imageAlt": "Illustration: a floodlit rocket recovery droneship waiting on a dark, calm ocean at night",
+    "excerpt": "Falcon 9 is set to launch the classified USSF-491 mission from Vandenberg no earlier than 04:16 UTC on Dec. 17, the eighth flight for the Space Force's SDN Backbone network.",
+    "keyTakeaways": [
+      "SpaceX is targeting the classified USSF-491 mission from Space Launch Complex 4E at Vandenberg Space Force Base, with a four-hour window opening at 8:16 p.m. PT on December 16 (04:16 UTC on December 17); Launch Library 2 lists it Go for Launch.",
+      "Launch Library 2 and Spaceflight Now say the payload is a batch of satellites for the Space Force's Space Data Network (SDN) Backbone; Spaceflight Now counts seven earlier SDN launches since August 16.",
+      "Booster B1093 is flying for the 19th time and is planned to land on the Of Course I Still Love You droneship in the Pacific, according to SpaceX."
+    ],
+    "body": [
+      "SpaceX is preparing to launch the classified USSF-491 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California. SpaceX's mission page says the four-hour launch window opens at 8:16 p.m. PT on Wednesday, December 16, which is 04:16 UTC on December 17, with a backup opportunity at 6:07 p.m. PT on December 17 (02:07 UTC on December 18). As of its 22:22 UTC update on December 16, Launch Library 2 lists liftoff no earlier than 04:16:56 UTC on December 17, with status Go for Launch. Spaceflight Now noted at 19:26 UTC on December 16 that SpaceX had pushed back the launch time; Launch Library 2 had earlier listed a 02:21 UTC opening.",
+      "SpaceX does not describe the payload. Launch Library 2 lists the flight as a Government/Top Secret mission to low Earth orbit carrying a batch of Starshield satellites for the Space Data Network (SDN) Backbone, and Spaceflight Now reports that the launch carries satellites for that constellation, which it describes as a proliferated low Earth orbit network moving data over laser links for tactical and broadband military communications. Neither SpaceX nor the Space Force has said how many satellites are aboard.",
+      "Spaceflight Now counts seven earlier SDN Backbone launches, all from Vandenberg: USSF-366 on August 16, USSF-153 on September 10, USSF-385 on September 26, USSF-432 on November 7, USSF-627 on November 12, USSF-317 on November 21 and USSF-380 on November 30, which would make USSF-491 the eighth. It quotes Dr. Erich Hernandez-Baquero, Assistant Secretary of the Air Force for Space Acquisition, saying that \"these first satellites are built on the Starshield satellite bus,\" and Air Force Secretary Troy Meink telling the Space Force Association's SpacePower Conference on December 9 that the service is expanding the network \"really at a blistering pace.\"",
+      "The satellites come from a $2.29 billion award that the Portfolio Acquisition Executive for Space-Based Sensing and Targeting made to SpaceX on May 26, with prototype capability expected to be established by the end of 2027, according to Spaceflight Now. No public source we found says which National Security Space Launch lane or task order covers the USSF-491 launch itself, or what it is worth.",
+      "SpaceX says this is the 19th flight for the first-stage booster, B1093 according to Launch Library 2, which previously launched SDA-T1TL-B, SDA-T1TL-C, Transporter-16 and 15 Starlink missions. After stage separation it is planned to land on the Of Course I Still Love You droneship in the Pacific about eight and a half minutes after liftoff, per SpaceX's timeline. SpaceX warns that residents of Santa Barbara, San Luis Obispo and Ventura counties may hear one or more sonic booms.",
+      "USSF-491 follows the classified USSF-321 launch from the same pad on December 14, covered in AerospaceQuant's story on SpaceX's USSF-321 launch and $93 million SDA-5 award, and comes days after the nominee to lead U.S. Space Command told senators that U.S. commanders, not SpaceX, will run Starshield.",
+      "Follow USSF-491 and other scheduled national security launches on AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "SpaceX: USSF-491 mission page",
+        "url": "https://www.spacex.com/launches/ussf491"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | USSF-491 launch record",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
+      },
+      {
+        "label": "Spaceflight Now: Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force (Dec. 16, 2026)",
+        "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "USSF-491 launch windows (UTC)",
+          "items": [
+            {
+              "date": "Dec 17",
+              "title": "Primary window opens 04:16 UTC",
+              "detail": "Four-hour window from SLC-4E, Vandenberg (8:16 p.m. PT Dec. 16), per SpaceX; Launch Library 2 NET 04:16:56 UTC."
+            },
+            {
+              "date": "Dec 18",
+              "title": "Backup opportunity 02:07 UTC",
+              "detail": "6:07 p.m. PT on Dec. 17, per SpaceX."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "These first satellites are built on the Starshield satellite bus.",
+          "attribution": "Dr. Erich Hernandez-Baquero",
+          "role": "Assistant Secretary of the Air Force for Space Acquisition (via Spaceflight Now)"
+        }
+      }
+    ],
+    "image": "/images/spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "nasas-x-59-completes-50th-flight-moves-toward-sonic-thump-measurements",
+    "title": "NASA's X-59 Completes 50th Flight, Moves Toward Sonic Thump Measurements",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T01:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasas-x-59-completes-50th-flight-moves-toward-sonic-thump-measurements.jpg",
+    "imagePrompt": "A sleek single-seat experimental supersonic jet with a very long pointed nose and slender white fuselage taking off from a dry desert lakebed runway at sunrise, landing gear just leaving the ground, heat shimmer over the flat tan desert and low distant mountains, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no insignia, no flags, no people, no named landmarks.",
+    "imageAlt": "NASA's X-59 quiet supersonic research jet lifts off from Armstrong Flight Research Center in Edwards, California, for its 50th flight on Dec. 15, 2026",
+    "excerpt": "NASA's quiet supersonic X-plane flew its 50th flight Dec. 15 at Armstrong. Next: more envelope expansion, then acoustic validation and, later, flights over U.S. communities.",
+    "keyTakeaways": [
+      "NASA's X-59 flew its 50th flight on Dec. 15, 2026, from Armstrong Flight Research Center in Edwards, California, NASA said Dec. 16.",
+      "In 2026 the aircraft went supersonic for the first time, hit Mach 1.4 at 55,000 feet, reached a top speed of Mach 1.53 and flew a record six flights in one week.",
+      "NASA took ownership from Lockheed Martin Skunk Works on Nov. 18 and flew its first NASA-led flight Dec. 10; acoustic validation comes next, then community overflights."
+    ],
+    "body": [
+      "NASA's X-59 quiet supersonic research aircraft flew its 50th flight on Tuesday, Dec. 15, 2026, from the agency's Armstrong Flight Research Center in Edwards, California, NASA said in a Dec. 16 update. The agency said the milestone brings the team closer to measuring the aircraft's sound in the coming year.",
+      "The X-59 is the centerpiece of NASA's Quesst mission. It is designed to fly faster than sound while turning the loud sonic boom into a quieter \"sonic thump.\" It first flew on Oct. 28, 2025, from Lockheed Martin Skunk Works' facility in Palmdale, California, to Armstrong, which has been its home base since.",
+      "The 2026 flights were envelope expansion: tests across a range of speeds and altitudes. In June the aircraft went supersonic for the first time, and soon after it reached its performance targets of Mach 1.4 (about 924 mph) at 55,000 feet. During the week of Sept. 22 it flew six times, two more than its previous single-week record, bringing it to 38 flights, and on one of those flights hit a top speed of Mach 1.53 (about 1,010 mph), NASA said in an Oct. 2 update. From flight 38 to flight 50 the X-59 added 12 flights in about 12 weeks, including a scheduled maintenance period of roughly three weeks (AerospaceQuant's count from NASA's updates).",
+      "Ownership has also changed hands. NASA formally took ownership of the aircraft from contractor Lockheed Martin Skunk Works on Nov. 18, after an aircraft acceptance review that is a key step in contract closeout, and Lockheed now provides support as needed. On Dec. 10 the X-59 made its first flight led by NASA's own test team.",
+      "Next, the team will spend the coming months on further envelope expansion and then acoustic validation. In that phase NASA will use airborne and ground-based tools to measure the aircraft's shock waves and the sound that reaches the ground at supersonic speeds. NASA has not given dates for either phase.",
+      "Those measurements set up the mission's final stage, in which the X-59 will fly over a set of U.S. communities and NASA will survey residents about what they hear. NASA says the data could help make commercial supersonic flight over land possible.",
+      "Lockheed Martin, the X-59's builder, has been busy on the defense side this week too, as covered in AerospaceQuant's story on Lockheed's first ramjet PrSM Increment 4 flight test from HIMARS. Lockheed's 10-K revenue, margins and backlog are on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "figure": {
+          "alt": "NASA's X-59 quiet supersonic research aircraft taking off from Armstrong Flight Research Center for its 50th flight",
+          "caption": "The X-59 takes off from NASA's Armstrong Flight Research Center in Edwards, California, for its 50th flight on Dec. 15, 2026. Photo: NASA/Jim Ross.",
+          "source": "NASA/Jim Ross (afrc2026-0268-05)",
+          "sourceUrl": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/",
+          "src": "/images/news/fig/nasas-x-59-completes-50th-flight-moves-toward-sonic-thump-measurements-1.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "To someone outside the flight test, this might seem like a subtle change. But for NASA, this is another big moment for the X-59 showing how far we have come, how much our hard work has paid off, and how much closer we are to providing the data to hopefully make commercial supersonic flight over land a reality.",
+          "attribution": "Cathy Bahm",
+          "role": "Low Boom Flight Demonstrator project manager, NASA"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "X-59 milestones",
+          "items": [
+            {
+              "date": "Oct 28, 2025",
+              "title": "First flight",
+              "detail": "Palmdale to NASA Armstrong, Edwards, California."
+            },
+            {
+              "date": "Jun 2026",
+              "title": "First supersonic flight",
+              "detail": "Then Mach 1.4 at 55,000 feet."
+            },
+            {
+              "date": "Sep 22-25, 2026",
+              "title": "Six flights in one week",
+              "detail": "Top speed Mach 1.53; 38 flights total."
+            },
+            {
+              "date": "Nov 18, 2026",
+              "title": "NASA takes ownership",
+              "detail": "Transfer from Lockheed Martin Skunk Works."
+            },
+            {
+              "date": "Dec 10, 2026",
+              "title": "First NASA-led flight",
+              "detail": "NASA test team leads."
+            },
+            {
+              "date": "Dec 15, 2026",
+              "title": "50th flight",
+              "detail": "Next: envelope expansion, then acoustic validation (no date given)."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Quesst blog: NASA's X-59 Completes 50th Flight (Dec. 16, 2026)",
+        "url": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/"
+      },
+      {
+        "label": "NASA Quesst blog: NASA Officially Takes Ownership of X-59 Supersonic Aircraft (Nov. 23, 2026)",
+        "url": "https://www.nasa.gov/blogs/quesst/2026/11/23/nasa-officially-takes-ownership-of-x-59-supersonic-aircraft/"
+      },
+      {
+        "label": "NASA Quesst blog: NASA's X-59 Completes Record Six Flights in One Week (Oct. 2, 2026)",
+        "url": "https://www.nasa.gov/blogs/quesst/2026/10/02/nasas-x-59-completes-record-six-flights-in-one-week/"
+      }
+    ],
+    "imageCredit": "NASA/Jim Ross",
+    "imageCreditUrl": "https://www.nasa.gov/blogs/quesst/2026/12/16/nasas-x-59-completes-50th-flight/"
+  },
+  {
+    "slug": "starlink-seeks-two-year-spectrum-to-test-made-in-india-user-terminals",
+    "title": "Starlink Seeks Two-Year Spectrum to Test Made-in-India User Terminals",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-17T01:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/starlink-seeks-two-year-spectrum-to-test-made-in-india-user-terminals-ai.jpg",
+    "imagePrompt": "A modern electronics assembly line in a bright factory, rows of flat white rectangular satellite internet dishes moving along a conveyor while technicians in blue antistatic smocks seen from behind inspect circuit boards at workbenches, soft overhead lighting, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no readable screens, no flags, no people's faces, no named landmarks.",
+    "imageAlt": "Illustration: flat white satellite internet dishes moving along a factory conveyor as technicians inspect circuit boards at nearby workbenches",
+    "excerpt": "PTI reports Starlink applied for two years of experimental spectrum to test terminals it plans to build in India. Commercial service still awaits spectrum, and neither DoT nor Starlink commented.",
+    "keyTakeaways": [
+      "Starlink has applied for experimental spectrum for two years to test user terminals it plans to design, develop and manufacture in India, PTI reported Dec. 16, citing people aware of the matter.",
+      "The request covers equipment testing only; PTI said Starlink has not applied for trial spectrum to run satcom services, and DoT and Starlink did not respond to queries.",
+      "Starlink holds its Indian satcom licences (June 2025) and IN-SPACe authorisation (July 2025), but spectrum for commercial service is on hold for security reasons, PTI reported."
+    ],
+    "body": [
+      "SpaceX's Starlink has applied to India's Department of Telecommunications (DoT) for experimental spectrum to test satellite internet user terminals it plans to make in the country, the Press Trust of India (PTI) reported on Dec. 16, 2026, citing sources aware of the development who spoke on condition of anonymity. Neither DoT nor Starlink responded to PTI's queries, and there is no public statement from either.",
+      "According to PTI, Starlink plans to design, develop and manufacture satcom user terminals in India and has applied for experimental spectrum for a period of two years to test that equipment. The terminals are the dishes and electronics customers use to connect to the constellation. The report did not say which frequency band Starlink asked for or how many terminals it plans to build.",
+      "The application is for equipment testing, not service. PTI said Starlink has not yet applied for trial spectrum for satcom services. Inc42, summarising the reporting on Dec. 17, noted that The Times of India had described the request as a step toward limited operations and that PTI's account contradicted that; AerospaceQuant has not read the Times of India report and relies on PTI here.",
+      "Starlink has cleared most of India's licensing steps. It applied in October 2022 for GMPCS, VSAT and ISP licences, which were granted in June 2025 after security compliance, PTI reported. The space regulator IN-SPACe authorised its low Earth orbit constellation in July 2025. Starlink received provisional spectrum in August 2025 to demonstrate security compliance and completed an initial India network and security audit in October 2025.",
+      "Commercial service has still not started. PTI reported that spectrum for the commercial services of Starlink, Eutelsat OneWeb and Jio Satellite Communications is on hold for security reasons. Inc42 reported that Elon Musk said in October that Starlink was being blocked by certain Indian oligarchs and named Reliance chairman Mukesh Ambani, and that the communications ministry denied it, saying satcom rules are non-discriminatory and the three operators are at broadly the same stage of security assessment. Reliance said it welcomes competition but that every player must follow Indian law, according to PTI.",
+      "Local manufacturing would give Starlink a domestic supply of hardware in one of the largest markets it does not yet serve. In a separate story, AerospaceQuant reported that Cloudflare data shows Starlink is already the largest internet provider in 14 places. Track Starlink and other constellations on the AerospaceQuant Orbit Tracker."
+    ],
+    "sources": [
+      {
+        "label": "PTI via OrissaPOST: Starlink seeks spectrum to test Made-in-India equipment (Dec. 16, 2026)",
+        "url": "https://www.orissapost.com/starlink-seeks-spectrum-to-test-made-in-india-equipment/"
+      },
+      {
+        "label": "Inc42: Starlink seeks spectrum to test India-made equipment (Dec. 17, 2026)",
+        "url": "https://inc42.com/buzz/starlink-seeks-spectrum-to-test-india-made-equipment-report/"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "denali-jv-wins-5-38b-army-prototype-integration-contract-at-redstone",
     "title": "Denali JV Wins $5.38B Army Prototype Integration Contract at Redstone",
     "category": "Defense Programs & Contracts",
