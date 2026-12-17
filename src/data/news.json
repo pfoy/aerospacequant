@@ -1,5 +1,335 @@
 [
   {
+    "slug": "rocket-lab-closes-8b-iridium-deal-paying-27-cash-plus-0-4-shares-each",
+    "title": "Rocket Lab Closes $8B Iridium Deal, Paying $27 Cash Plus 0.4 Shares Each",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T14:50:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "excerpt": "Rocket Lab completed its Iridium acquisition on Dec. 17. Iridium is off Nasdaq, its board and top officers are out, and $1.775B of Iridium term loans stay in place with a Rocket Lab guaranty.",
+    "keyTakeaways": [
+      "Rocket Lab completed its acquisition of Iridium on December 17, 2026. Each Iridium share was converted into $27.00 in cash plus 0.4000 Rocket Lab shares, a deal Rocket Lab valued at about $8.0 billion in enterprise value when it was signed in June.",
+      "Iridium's existing $1.775 billion term loan (due 2030) and $100 million revolver (ending 2028) stay outstanding, now backed by an unsecured guaranty from Rocket Lab USA; the cash portion was paid from cash on hand, including at-the-market stock sales.",
+      "Iridium asked Nasdaq to delist its stock, all 11 directors and 8 officers of the surviving company stepped down at closing, and CEO Matt Desch is expected to stay several months to support integration."
+    ],
+    "body": [
+      "Rocket Lab completed its acquisition of Iridium Communications on December 17, 2026, according to Form 8-K filings by both companies that day. Under the June 28 merger agreement, each Iridium share was converted into the right to receive $27.00 in cash and 0.4000 shares of Rocket Lab common stock, with cash paid in place of fractional shares. When it signed the deal, Rocket Lab put the price at $54 per Iridium share and the enterprise value at about $8.0 billion. Iridium will operate as \"Iridium, a Rocket Lab Company.\"",
+      "The deal was done in two steps: a Rocket Lab subsidiary merged into Iridium, and Iridium then merged into a second Rocket Lab subsidiary, Ion Merger Sub II, which survives as an indirect wholly owned subsidiary. The companies say the transaction is generally intended to qualify as a tax-free reorganization. Iridium restricted stock units, including performance units counted at target, were converted into Rocket Lab units and vest in full if the holder is terminated without cause within 12 months. Iridium options and cash-settled stock appreciation rights were fully vested and paid out in merger consideration, net of their exercise price.",
+      "Rocket Lab said it paid the cash portion from cash on hand, including net proceeds from its at-the-market stock offering program, which ended in September 2026. It did not take on a new acquisition loan. Instead, Iridium's existing secured credit facility stays in place: a $1.775 billion term loan maturing September 20, 2030, and $100 million of revolving commitments ending September 20, 2028. At closing, Rocket Lab USA, Rocket Lab's main operating subsidiary, signed an unsecured guaranty of that debt with Deutsche Bank's New York branch as administrative agent. The term loan pays SOFR plus 2.50% to 3.00%, depending on its S&P and Moody's ratings. If any of it is still outstanding after the first anniversary of closing, later repayments carry a 1% exit fee.",
+      "Iridium's stock is leaving the market. Iridium said it asked Nasdaq to suspend trading and file a Form 25 to delist its common stock, and that it intends to file a Form 15 to deregister the shares and stop its SEC reporting. Iridium's 8-K also reports a change in control: all 11 directors of the surviving corporation, including Robert Niehaus and CEO Matt Desch, left the board, and eight officers, among them Desch, Vincent O'Neill and chief legal officer Kathleen Morgan, ceased to be officers. The filing says the departures were required by the merger agreement and not the result of any disagreement. Rocket Lab's release says Desch is expected to stay with the combined company for several months to oversee the integration.",
+      "What Rocket Lab is getting is a 66-satellite, cross-linked low Earth orbit network with more than 2.62 million active subscribers, according to its closing release. Citing Iridium's reported 2025 results, the release puts Iridium's 2025 revenue at $871.7 million and its operational EBITDA at $495 million, a 57% margin. Rocket Lab says it will add payloads and spacecraft to improve Iridium's positioning, navigation and timing service and speed up work on a next-generation constellation, built and launched in-house, with up to 20 times more beams per satellite. It also says future constellation deployment will not depend on outside launch providers once its Neutron rocket is flying. These are company plans, not contracted programs.",
+      "Next come the numbers. Rocket Lab says it will file Iridium's financial statements and pro forma combined figures by amending its 8-K within 71 days. The deal closed two days after the FCC approved the license transfers on December 15; under the FCC's order, petitions for reconsideration can be filed within 30 days of public notice of the action. Our earlier coverage of that approval is in \"Rocket Lab Wins FCC Approval for $8B Iridium Deal, Targets Dec. 17 Close.\"",
+      "Model L-band link margins for constellations like Iridium's in AerospaceQuant's Satellite Link Budget Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Rocket Lab-Iridium deal terms at closing (Rocket Lab and Iridium Forms 8-K, Dec 17, 2026)",
+          "headers": [
+            "Term",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Closed",
+              "December 17, 2026"
+            ],
+            [
+              "Per Iridium share",
+              "$27.00 cash + 0.4000 Rocket Lab shares"
+            ],
+            [
+              "Headline value at signing",
+              "$54 per share; about $8.0B enterprise value (Rocket Lab 10-Q)"
+            ],
+            [
+              "Cash funded by",
+              "Cash on hand, incl. at-the-market stock sales (ended Sep 2026)"
+            ],
+            [
+              "Debt kept in place",
+              "$1.775B term loan (due Sep 2030) + $100M revolver (ends Sep 2028)"
+            ],
+            [
+              "Rate on term loan",
+              "SOFR + 2.50% to 3.00%, by credit rating"
+            ],
+            [
+              "New credit support",
+              "Unsecured guaranty by Rocket Lab USA"
+            ],
+            [
+              "Listing",
+              "Iridium delisting from Nasdaq; Form 15 to follow"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "We now design, build, launch, own, and operate constellations end to end.",
+          "attribution": "Peter Beck",
+          "role": "Founder and CEO, Rocket Lab"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rocket Lab Form 8-K, Items 1.01, 2.01, 2.03, 7.01: Iridium acquisition completed (SEC EDGAR, Dec 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
+      },
+      {
+        "label": "Iridium Form 8-K, Items 2.01, 3.01, 3.03, 5.01, 5.02: merger completed, Nasdaq delisting, director and officer departures (SEC EDGAR, Dec 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+      },
+      {
+        "label": "Rocket Lab press release: Rocket Lab Completes Iridium Acquisition, Exhibit 99.1 (SEC EDGAR, Dec 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm"
+      },
+      {
+        "label": "Rocket Lab Form 10-Q for the quarter ended Sep 30, 2026: $54 per share, about $8.0B enterprise value (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+      },
+      {
+        "label": "FCC order DA 26-1346: RL Space acquisition of Iridium approved (Dec 15, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1346A1.pdf"
+      }
+    ],
+    "image": "/images/rocket-lab-closes-8b-iridium-deal-paying-27-cash-plus-0-4-shares-each.jpg",
+    "imageCredit": "NASA/Bill Ingalls",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ201805220018",
+    "imageAlt": "A Falcon 9 lifts off from Vandenberg on May 22, 2018, carrying five Iridium NEXT satellites with NASA's GRACE-FO mission"
+  },
+  {
+    "slug": "germany-clears-20-7b-euro-arms-package-with-taurus-neo-and-75-leopards",
+    "title": "Germany Clears €20.7B Arms Package With Taurus Neo and 75 Leopard 2 A8s",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T14:45:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/germany-clears-20-7b-euro-arms-package-with-taurus-neo-and-75-leopards.jpg",
+    "imageAlt": "A Leopard 2 A8 demonstrator tank on display at the Eurosatory defense exhibition in 2022.",
+    "imageCredit": "Photo: Meumeu03 via Wikimedia Commons (CC BY 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:LEOPARD_2A8.jpg",
+    "excerpt": "The Bundestag budget committee approved 15 projects on Dec. 16, from Taurus Neo and 75 Leopard 2 A8s to Patriot upgrades. Raytheon and Elbit announced related deals Dec. 17.",
+    "keyTakeaways": [
+      "Germany's budget committee approved 15 procurement proposals worth about 20.7 billion euros on December 16, 2026, taking 2026 approvals to 93 proposals worth about 60.5 billion euros, the defense ministry said.",
+      "Big items include EuroPULS rockets and a German production line (about 7.4 billion euros combined, per Defense News), two missile-warning satellites (2.7 billion), Taurus Neo (2.2 billion+) and 75 Leopard 2 A8 tanks (just under 2 billion, per hartpunkt).",
+      "Raytheon announced a $1.9 billion contract for new truck-mounted Patriot fire units for Germany and Elbit about $4.9 billion in EXTRA missile contracts on December 17; two truck buys worth about 1.2 billion euros were held back."
+    ],
+    "body": [
+      "The Bundestag's budget committee approved 15 procurement proposals worth about 20.7 billion euros ($22.2 billion) for the Bundeswehr on Wednesday, December 16, 2026, Germany's Federal Ministry of Defence said, bringing the year's total to 93 approved proposals worth about 60.5 billion euros. Every German defense contract of 25 million euros or more needs the committee's sign-off. The list runs from a first lot of Taurus Neo cruise missiles and 75 more Leopard 2 A8 tanks to Patriot modernization, counter-drone systems and two missile early-warning satellites.",
+      "Two contractors announced deals tied to the package the next day. Raytheon, an RTX business, said from Berlin on December 17 that it had been awarded a $1.9 billion contract to produce new truck-mounted Patriot fire units for Germany, with next-generation power technology for launchers, radars and engagement control systems, and European industry handling system design, major subassemblies and final integration. Elbit Systems announced about $4.915 billion in German contracts for EXTRA missiles and training rockets for EuroPULS, which updates our story Elbit Signs $4.9B German EXTRA Missile Deal After Bundestag Approval.",
+      "Rocket artillery is the largest block. Defense News reported that lawmakers approved just under 6.4 billion euros for a domestic EuroPULS production line and follow-on combat and training rockets, plus 1 billion euros for an initial buy from Israel. German site hartpunkt, which reported the committee results on December 16, put the three artillery ammunition proposals, including SMArt 155 mm sensor-fuzed rounds, at more than 8 billion euros combined.",
+      "Taurus Neo, the successor to the Taurus air-launched cruise missile, gets more than 2.2 billion euros, hartpunkt reported, covering missiles and a study of an ITAR-free European engine. The committee approved a memorandum of understanding with Spain and Sweden, and the ministry said OCCAR, the European armaments agency, will be tasked with buying a first lot for Germany. The ministry did not give a missile count. The 75 Leopard 2 A8 tanks from KNDS Deutschland cost just under 2 billion euros with accessories, hartpunkt reported, and that contract can only be signed once the federal government completes its planned stake in the company.",
+      "For Patriot, the ministry said launchers, fire control stations, carrier vehicles and power supply units will be replaced with current-configuration equipment so the system stays ready well into the 2040s. Defense News put the approval at 1.9 billion euros. hartpunkt reported about 1.6 billion euros for development and qualification work, with Raytheon as prime contractor, Rheinmetall MAN Military Vehicles building the vehicles and Vincorion supplying hybrid generators. Raytheon's $1.9 billion is in dollars, and neither the ministry nor Raytheon tied the contract to a specific euro line, so the figures should not be read as identical. It is separate from the 2.42 billion euro NATO order for GEM-T interceptors covered in Raytheon-MBDA Venture COMLOG Wins €2.42B NATO Order for Patriot GEM-T.",
+      "Space got less than planned. The committee approved about 2.7 billion euros for two geostationary missile-warning satellites from Airbus Defence and Space with OHB, detailed in Germany Clears €2.7B for Two Airbus-Built Missile Early-Warning Satellites, but released only about 400 million euros for launch services under the DLR's Rapid and Resilient Space Transport project out of a 6.7 billion euro package. Four other DLR projects, including an inspector satellite and ground-based counter-space capabilities, are on hold, hartpunkt said.",
+      "Two truck proposals were pulled. An Iveco request of about 700 million euros for more than 600 protected 15-tonne trucks came off the agenda at short notice, and a Rheinmetall MAN swap-body truck call-off of almost 500 million euros stalled after lawmakers objected to price increases of more than 40 percent on flatbeds, hartpunkt reported. Defense News said lawmakers asked for an explanation of the price rise.",
+      "Several of the winners are listed companies. Compare RTX and the other U.S. primes by audited revenue, margins and backlog on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Main items approved by the Bundestag budget committee on Dec. 16, 2026 (values as reported; DN = Defense News)",
+          "headers": [
+            "Item",
+            "Supplier",
+            "Value as reported",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "EuroPULS production line and follow-on rockets",
+              "Diehl Defence with Elbit (framework)",
+              "Just under €6.4B (DN); Elbit's first Diehl order ~$3.96B",
+              "Includes German missile production line"
+            ],
+            [
+              "Initial EuroPULS combat and training rockets",
+              "Elbit Systems (Israel G2G)",
+              "€1B (DN); Elbit contract ~$955M",
+              "Four-year contract, per Elbit"
+            ],
+            [
+              "Satellite-based missile early warning (2 sats)",
+              "Airbus Defence and Space, OHB",
+              "~€2.7B",
+              "Launch not included"
+            ],
+            [
+              "Taurus Neo cruise missile, first lot",
+              "Via OCCAR (MoU with Spain, Sweden)",
+              "€2.2B+ (hartpunkt)",
+              "Includes European engine study"
+            ],
+            [
+              "75 Leopard 2 A8 tanks",
+              "KNDS Deutschland",
+              "Just under €2B (hartpunkt)",
+              "Signing waits on state stake in KNDS"
+            ],
+            [
+              "Patriot modernization",
+              "Raytheon (prime), RMMV, Vincorion",
+              "€1.9B (DN); ~€1.6B (hartpunkt)",
+              "Raytheon announced $1.9B contract Dec 17"
+            ],
+            [
+              "Anti-tank scatterable mine 3",
+              "Dynamit Nobel Defence",
+              "~€1.4B",
+              "Deliveries from 2028"
+            ],
+            [
+              "Counter-drone systems framework",
+              "Securiton",
+              "~€1B ceiling; ~€100M first call-off",
+              "Up to almost 2,000 systems"
+            ],
+            [
+              "Six Global 8000 VIP jets",
+              "Lufthansa Technik",
+              "~€596M",
+              "Replaces Global 5000 fleet"
+            ],
+            [
+              "Space launch services (R2ST)",
+              "DLR to select providers",
+              "~€400M",
+              "Rest of €6.7B space package deferred"
+            ],
+            [
+              "Hardened IT, sonobuoys, NH90 navigation, GBU-53/B",
+              "Various (sonobuoys via NSPA; GBU-53/B from U.S.)",
+              "~€350M, ~€260M, ~€150M, €150M+",
+              "Values per hartpunkt"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "We are evolving faster than the threat.",
+          "attribution": "Pete Bata",
+          "role": "Senior Vice President, Global Patriot, Raytheon"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bundesministerium der Verteidigung: Erneut hohe Investitionen in den materiellen Aufwuchs der Streitkräfte (Dec. 16, 2026)",
+        "url": "https://www.bmvg.de/de/presse/investitionen-materieller-aufwuchs-streitkraefte-6184386"
+      },
+      {
+        "label": "Bundesministerium der Verteidigung: Beschaffung: Weltraumsicherheit, Kampfpanzer und Raketenartillerie (Dec. 16, 2026)",
+        "url": "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/ruestung-weltraumsicherheit-kampfpanzer-raketenartillerie-6181118"
+      },
+      {
+        "label": "Raytheon: RTX's Raytheon awarded $1.9 billion contract to produce truck-mounted Patriot interceptor configuration for Germany (Dec. 17, 2026)",
+        "url": "https://raytheon.mediaroom.com/2026-12-17-RTXs-Raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-Patriot-interceptor-configuration-for-Germany"
+      },
+      {
+        "label": "Elbit Systems (SEC Form 6-K, Exhibit 1): contracts totaling approximately $5 billion for German surface-to-surface missiles (Dec. 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm"
+      },
+      {
+        "label": "hartpunkt: Haushaltsausschuss gibt mehr als 20 Milliarden Euro für 15 Rüstungsvorhaben der Bundeswehr frei (Dec. 16, 2026)",
+        "url": "https://www.hartpunkt.de/haushaltsausschuss-gibt-mehr-als-20-milliarden-euro-fuer-15-ruestungsvorhaben-frei/"
+      },
+      {
+        "label": "Defense News: Germany goes on year-end 20 billion euro military shopping spree: new Taurus missile and more Leopard tanks (Dec. 17, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/"
+      }
+    ]
+  },
+  {
+    "slug": "lockheed-pac-3-edge-passes-seeker-compatibility-test-at-white-sands",
+    "title": "Lockheed PAC-3 Edge Clears Seeker Test Weeks After $1.08B Army Deal",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T14:41:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/lockheed-pac-3-edge-passes-seeker-compatibility-test-at-white-sands.jpg",
+    "imageAlt": "A cutaway PAC-3 MSE interceptor missile displayed on stands at a Lockheed Martin trade show booth, its seeker and guidance sections exposed near the nose.",
+    "imageCredit": "Photo: Krzysztof Popławski via Wikimedia Commons (CC BY 4.0). A PAC-3 MSE exhibit at MSPO 2026 in Kielce, Poland, not the PAC-3 Edge test article.",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:PAC-3_MSE_interceptor_missile_-_MSPO_2026,_Poland,_Kielce.jpg",
+    "excerpt": "Lockheed Martin said on Dec. 17 its PAC-3 Edge team finished seeker compatibility testing at White Sands with an in-house Strigo seeker, weeks after a $1.08B Army OTA.",
+    "keyTakeaways": [
+      "Lockheed Martin said on December 17, 2026 that its PAC-3 Edge team completed seeker compatibility testing at White Sands Missile Range, N.M., with a new seeker built in-house by its Strigo Product Center.",
+      "The test checked the seeker's response to anticipated environmental conditions; Lockheed did not release performance figures, and PAC-3 Edge itself has not yet been flight tested.",
+      "The milestone follows the Army's October 29 Other Transaction Agreement for the Future Interceptor, worth about $1.08 billion with roughly $660 million from the government and $423 million from Lockheed."
+    ],
+    "body": [
+      "Lockheed Martin said on Thursday, December 17, 2026 that its PAC-3 Edge team successfully completed seeker compatibility testing at White Sands Missile Range, New Mexico. The test used a new seeker developed internally by the company's Strigo Product Center, which Lockheed backed with a $250 million investment in seeker technology when it unveiled PAC-3 Edge in October.",
+      "According to the release, the test demonstrated the seeker's response to anticipated environmental conditions and gives Lockheed data to assess its performance in new operating environments and inform the design. The company says that work lays the foundation for PAC-3 Edge operations at higher altitudes and extended ranges. Lockheed did not publish test parameters or performance results, and this was a seeker test rather than a flight of the interceptor.",
+      "PAC-3 Edge is Lockheed's entry in the US Army's Future Interceptor competition. The company debuted it on October 9, 2026 as a development of the PAC-3 MSE that Patriot batteries fire today, with a Northrop Grumman multi-pulse solid rocket motor, and said it will fly higher, faster and farther than current PAC-3 variants to counter air, missile and hypersonic threats.",
+      "On October 29 the Army announced an Other Transaction Agreement with Lockheed for the program. Lockheed puts its value at $1.08 billion; DefenseScoop, citing the Army's announcement, reported that the government will provide about $660 million and Lockheed will contribute $423 million through cost sharing. The agreement covers prototype development, testing and evaluation, and DefenseScoop reported that future production decisions will depend on how the prototypes perform.",
+      "Lockheed has said it plans to begin testing PAC-3 Edge in 2027 and is preparing for deployment by 2031. The December release frames the seeker test, completed a few weeks after the OTA award, as evidence the team is keeping to the Army's schedule. It does not give a date for the first flight test.",
+      "Lockheed Martin is one of the 12 primes on AerospaceQuant's SEC Defense Primes Scoreboard, which compares its audited revenue, margins and backlog with RTX, Northrop Grumman and the other listed contractors."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Our successful seeker testing of the PAC-3 Edge missile demonstrates our technical excellence and commitment to innovation.",
+          "attribution": "Carolyn Orzechowski",
+          "role": "Vice President of Next-Generation Integrated Air and Missile Defense, Lockheed Martin"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "PAC-3 Edge milestones (per Lockheed Martin and the Army)",
+          "items": [
+            {
+              "date": "Oct 9, 2026",
+              "title": "PAC-3 Edge unveiled",
+              "detail": "Lockheed's offering for the Army Future Interceptor competition, with a Strigo-built seeker."
+            },
+            {
+              "date": "Oct 29, 2026",
+              "title": "Army OTA award",
+              "detail": "About $1.08B: roughly $660M government, $423M Lockheed cost share, for prototyping and test."
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "Seeker compatibility test complete",
+              "detail": "Conducted at White Sands Missile Range, N.M."
+            },
+            {
+              "date": "2027",
+              "title": "PAC-3 Edge testing to begin",
+              "detail": "Lockheed's stated plan; no flight test date given."
+            },
+            {
+              "date": "By 2031",
+              "title": "Target deployment",
+              "detail": "Lockheed says it is preparing for rapid deployment by 2031."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lockheed Martin: PAC-3 Edge Team Completes Seeker Compatibility Test, Advancing Future Interceptor Development (Dec. 17, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-12-17-PAC-3-Edge-TM-Team-Completes-Seeker-Compatibility-Test,-Advancing-Future-Interceptor-Development"
+      },
+      {
+        "label": "Lockheed Martin: Lockheed Martin Debuts PAC-3 Edge for the U.S. Army's Innovative Future Interceptor Program (Oct. 9, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-10-09-Lockheed-Martin-Debuts-PAC-3-Edge-TM-for-the-U-S-Armys-Innovative-Future-Interceptor-Program"
+      },
+      {
+        "label": "DefenseScoop: Army selects Lockheed Martin for Future Interceptor program (Oct. 29, 2026)",
+        "url": "https://defensescoop.com/2026/10/29/army-selects-lockheed-martin-future-interceptor-program/"
+      }
+    ]
+  },
+  {
     "slug": "bae-wins-eight-bofors-naval-guns-for-swedens-lulea-class-frigates",
     "title": "BAE Systems Wins Eight Bofors Naval Guns for Sweden's Luleå Frigates",
     "category": "Defense Programs & Contracts",
@@ -815,22 +1145,23 @@
   },
   {
     "slug": "bundestag-panels-clear-elbit-extra-missile-buy-and-german-production-line",
-    "title": "Bundestag Panels Clear Elbit EXTRA Missile Buy and German Production Line",
+    "title": "Elbit Signs $4.9B German EXTRA Missile Deal After Bundestag Approval",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-17T09:15:00Z",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "author": "AerospaceQuant Defense Desk",
     "imagePrompt": "Photorealistic view of olive-green rectangular rocket pods being lowered by a small crane onto a parked unmarked military truck inside a snowy pine forest depot on a grey winter morning, no people, no text, no logos, no insignia",
     "imageAlt": "Illustration: olive-green rocket pods lowered by a crane onto an unmarked military truck in a snowy pine forest depot.",
-    "excerpt": "Elbit says two Bundestag committees approved funds for its EXTRA guided missiles, training rockets and a German missile production line for EuroPULS. Contracts are still pending.",
+    "excerpt": "Elbit won about $4.915B in German contracts for EXTRA missiles and training rockets: $955M government-to-government and $3.96B from Diehl Defence, plus a German production line.",
     "keyTakeaways": [
-      "Elbit Systems said on December 17, 2026 that the Bundestag's Defense and Budget committees approved a budget to buy its Joint Training rockets and EXTRA precision-guided missiles for the German Armed Forces and to set up a missile production line in Germany.",
-      "Elbit did not give a value; it said it expects contracts in an amount material to the company, still subject to further government approvals. German outlet hartpunkt, as reported by The Defense Post, put the rocket artillery buy at more than 7 billion euros.",
+      "Elbit Systems said on December 17, 2026 that the Bundestag's Defense and Budget committees approved its Joint Training rockets and EXTRA precision-guided missiles for the German Armed Forces and a missile production line in Germany, then announced the signed contracts the same day.",
+      "Elbit announced contracts totaling about $4.915 billion on December 17: about $955 million under an Israel-Germany government-to-government deal over four years and about $3.96 billion from Diehl Defence as the first order under its German framework, over ten years.",
       "The missiles are for EuroPULS, the launcher Germany picked over the Lockheed Martin and Rheinmetall GMARS offer in early 2025, a choice Defense News said left Berlin unable to fire Lockheed's missiles from PULS."
     ],
     "body": [
-      "Elbit Systems said on Thursday, December 17, 2026 that it had been notified that the Bundestag's Defense Committee and Budget Committee approved a budget to procure Joint Training rockets and EXTRA precision-guided missiles from the company for the German Armed Forces, and to establish a missile production line in Germany. The Israeli company said it anticipates receiving contracts in an amount that is material to it, and that any contracts remain subject to further governmental approvals and contractual processes.",
-      "Elbit did not put a number on the order. Reporting before the vote gives a sense of scale. The Defense Post, citing a report by German defense site hartpunkt, wrote on December 13 that Germany's rocket artillery purchase would be worth more than 7 billion euros ($7.6 billion). That includes a government-to-government deal with Israel of about 1 billion euros for both rocket types, delivered from 2027 to 2030 to bridge the gap until German production starts, and a framework agreement of more than 6 billion euros with Diehl Defence for series production in Germany, with a firm order for German-built rockets expected from 2029 or 2030 and significant work shares for Elbit Systems Deutschland. i24NEWS, reporting the approval, put the deal at 6 to 7 billion euros and said it would run as a government-to-government agreement with Elbit as a subcontractor. Neither figure has been confirmed by Elbit or the German government.",
+      "Update (Dec 17): Elbit Systems said later on Thursday, December 17, 2026 that it has been awarded contracts totaling about $4.915 billion (about 4.49 billion euros) to supply artillery surface-to-surface missiles to the Bundeswehr and set up a missile production line in Germany, in a release filed with the SEC on Form 6-K. The first contract, about $955 million, comes under a government-to-government agreement between the Israel Ministry of Defense and the German Federal Ministry of Defence for training rockets and EXTRA precision-guided missiles with a range of up to 150 km, and runs four years. The second, about $3.96 billion, is an inaugural order from Diehl Defence under its framework agreement with the German defence ministry, for Joint-Training rockets and EXTRA missiles built with Elbit and Elbit Systems Deutschland, and runs ten years. CEO Bezhalel (Butzi) Machlis called the awards the largest contract package in Elbit's history.",
+      "Earlier on Thursday, Elbit Systems said it had been notified that the Bundestag's Defense Committee and Budget Committee approved a budget to procure Joint Training rockets and EXTRA precision-guided missiles from the company for the German Armed Forces, and to establish a missile production line in Germany. At that point the Israeli company said it anticipated contracts in an amount material to it, subject to further governmental approvals.",
+      "The signed contracts sit inside a larger approved budget. Defense News reported that lawmakers approved just under 6.4 billion euros for a domestic EuroPULS production line and follow-on rocket purchases, plus 1 billion euros for an initial buy of combat and training rockets from Israel. Reporting before the vote pointed the same way. The Defense Post, citing a report by German defense site hartpunkt, wrote on December 13 that Germany's rocket artillery purchase would be worth more than 7 billion euros ($7.6 billion). That includes a government-to-government deal with Israel of about 1 billion euros for both rocket types, delivered from 2027 to 2030 to bridge the gap until German production starts, and a framework agreement of more than 6 billion euros with Diehl Defence for series production in Germany, with a firm order for German-built rockets expected from 2029 or 2030 and significant work shares for Elbit Systems Deutschland. i24NEWS, reporting the approval, put the deal at 6 to 7 billion euros and said it would run as a government-to-government agreement with Elbit as a subcontractor. Neither total has been confirmed by Elbit or the German government; Elbit's signed figure covers the government-to-government deal and the first Diehl order.",
       "The weapons are for EuroPULS, the European version of Elbit's Precise and Universal Launching System, which fires a family of rockets and surface-to-surface missiles from one launcher, Elbit said. According to The Defense Post, the EXTRA has a range of 30 to 150 km, a 120 kg warhead and about 10-meter accuracy, while the training rocket is a Diehl Defence version of Elbit's 122 mm Accular with a 15 km range.",
       "The approval follows Germany's choice of the launcher itself. In February 2025 Elbit announced a contract worth about $57 million, through agreements between the Dutch, Israeli and German governments, to supply PULS rocket artillery systems to the Bundeswehr together with KNDS Deutschland. Elbit said that deal would lay the foundation for the Bundeswehr's future long-range indirect fire system and pave the way for future EuroPULS orders. Defense News reported at the time that lawmakers had approved an initial five systems.",
       "There is a U.S. industry angle. PULS was chosen over the GMARS launcher offered by Lockheed Martin and Rheinmetall. Defense News reported in February 2025 that Washington had narrowed the scope of interface documents for the U.S. M270 fire control system, which sources said effectively meant Berlin would not have permission to launch Lockheed's missiles from PULS, and that Lockheed executives said no product other than GMARS would do if Germany wanted to use its GMLRS stock. The Bundeswehr still has 35 to 40 MARS launchers for its remaining GMLRS inventory, Defense News said. Because EXTRA is an Israeli-designed missile to be built partly in Germany, the main munition for the new PULS fleet would not hinge on that U.S. permission, AerospaceQuant notes.",
@@ -838,7 +1169,15 @@
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 1,
+        "quote": {
+          "text": "Taken together, these awards represent the largest contract package in Elbit Systems' history to date and underscore our growing role in supporting Germany, Europe and NATO with advanced long-range precision fires capabilities.",
+          "attribution": "Bezhalel (Butzi) Machlis",
+          "role": "President and CEO, Elbit Systems"
+        }
+      },
+      {
+        "after": 4,
         "agenda": {
           "title": "Germany's PULS and EXTRA timeline",
           "items": [
@@ -858,6 +1197,11 @@
               "detail": "Bundestag Defense and Budget committees approve EXTRA missiles, training rockets and a German production line (Elbit)."
             },
             {
+              "date": "Dec 17, 2026",
+              "title": "Contracts signed",
+              "detail": "Elbit announces about $4.915 billion in contracts: about $955 million government-to-government and about $3.96 billion from Diehl Defence (Elbit 6-K)."
+            },
+            {
               "date": "2027-2030",
               "title": "Bridge deliveries",
               "detail": "About 1 billion euros of Elbit rockets under a government-to-government deal (reported, The Defense Post)."
@@ -872,6 +1216,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "Elbit Systems (SEC Form 6-K, Exhibit 1): Elbit Systems Awarded Contracts Totaling Approximately $5 Billion to Supply Surface-to-Surface Missiles to the German Armed Forces (Dec. 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1027664/000117891326005760/exhibit_1.htm"
+      },
       {
         "label": "Elbit Systems: Elbit Systems' Surface-to-Surface Missiles Selected for the German Armed Forces Modernization Program (Dec. 17, 2026)",
         "url": "https://www.elbitsystems.com/news/elbit-systems-surface-surface-missiles-selected-german-armed-forces-modernization-program"
@@ -891,10 +1239,15 @@
       {
         "label": "Defense News: German rocket artillery pick tests the waters on US arms dependence (Feb. 11, 2025)",
         "url": "https://www.defensenews.com/global/europe/2025/02/11/german-rocket-artillery-pick-tests-the-waters-on-us-arms-dependence/"
+      },
+      {
+        "label": "Defense News: Germany goes on year-end 20 billion euro military shopping spree (Dec. 17, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/"
       }
     ],
     "image": "/images/bundestag-panels-clear-elbit-extra-missile-buy-and-german-production-line-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-17T14:45:00Z"
   },
   {
     "slug": "leidos-wins-95m-army-contract-to-prototype-mobile-alps-air-surveillance",
@@ -9400,23 +9753,28 @@
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites-ai.jpg",
     "imageAlt": "Illustration: a satellite projecting a honeycomb of spot beams onto Earth",
-    "excerpt": "Rocket Lab says all regulatory approvals for its roughly $8 billion Iridium acquisition are in after the FCC signed off, and expects the deal to close on or about Dec. 17.",
+    "excerpt": "The FCC approved Rocket Lab's roughly $8 billion Iridium acquisition on Dec. 15, and the deal closed on Dec. 17 at $27 in cash plus 0.4 Rocket Lab shares per Iridium share.",
     "keyTakeaways": [
       "The FCC approved Rocket Lab's (RL Space's) acquisition of Iridium on December 15, 2026, covering 8 MHz of L-band spectrum for direct-to-device service, 66 satellites and ground facilities; the FCC said this concludes its review.",
-      "Rocket Lab's 10-Q puts the deal at $54 per Iridium share in cash and stock, an enterprise value of about $8.0 billion; certain foreign approvals remain and closing is expected in 2027.",
+      "Rocket Lab's 10-Q put the deal at $54 per Iridium share in cash and stock, an enterprise value of about $8.0 billion; the deal closed on December 17, 2026, with each Iridium share converted into $27.00 in cash and 0.4000 Rocket Lab shares, per both companies' Forms 8-K.",
       "Before the approval, Rocket Lab told the FCC in a December 9 letter that next-generation Iridium satellites would go from 48 beams to more than 1,000, per reports on the filing; those are company projections."
     ],
     "body": [
-      "Update (Dec 17): AerospaceQuant has now read the FCC's December 15 order (DA 26-1346). It was signed by the chiefs of the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, and it explicitly denies requests from SpaceX, Ligado and Globalstar to withhold approval, defer action or attach conditions. The grant is conditioned on continued compliance with Iridium's 2001 and 2011 Letters of Agreement with the Justice Department, the FBI and the Department of Homeland Security. Petitions for reconsideration can be filed within 30 days. Rocket Lab had said the deal would close on or about December 17; it had not confirmed closing in a source we could read at publication.",
-      "Update (Dec 16): The deal is now set to close this week. In a Form 8-K filed with the SEC on December 15, Rocket Lab said that with the FCC's approval, \"all required regulatory approvals to complete the Transaction have now been received,\" and that the acquisition is expected to close on or about December 17, 2026, subject to the remaining customary closing conditions. That is earlier than the 2027 closing Rocket Lab had pointed to in its third-quarter report.",
+      "Update (Dec 17, closing): The deal has closed. Rocket Lab and Iridium both reported in Forms 8-K filed December 17 that the acquisition was completed that day, with each Iridium share converted into $27.00 in cash and 0.4000 Rocket Lab shares. Iridium has asked Nasdaq to delist its stock, its directors and top officers stepped down at closing, and $1.775 billion of Iridium term loans remain outstanding with a new unsecured guaranty from Rocket Lab USA. Full details are in our story \"Rocket Lab Closes $8B Iridium Deal, Paying $27 Cash Plus 0.4 Shares Each.\"",
+      "Update (Dec 17): AerospaceQuant has now read the FCC's December 15 order (DA 26-1346). It was signed by the chiefs of the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, and it explicitly denies requests from SpaceX, Ligado and Globalstar to withhold approval, defer action or attach conditions. The grant is conditioned on continued compliance with Iridium's 2001 and 2011 Letters of Agreement with the Justice Department, the FBI and the Department of Homeland Security. Petitions for reconsideration can be filed within 30 days. Rocket Lab had said the deal would close on or about December 17, and it did (see the closing update above).",
+      "Update (Dec 16): The deal was then set to close this week. In a Form 8-K filed with the SEC on December 15, Rocket Lab said that with the FCC's approval, \"all required regulatory approvals to complete the Transaction have now been received,\" and that the acquisition is expected to close on or about December 17, 2026, subject to the remaining customary closing conditions. That is earlier than the 2027 closing Rocket Lab had pointed to in its third-quarter report.",
       "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions; the order itself does (see the Dec. 17 update above). In its quarterly report for the period ended September 30, Rocket Lab had said the transaction also required certain foreign regulatory approvals and was expected to close in 2027; that timetable has since moved up (see the Dec. 16 update above).",
       "Rocket Lab had asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contained no opposition and no transaction-specific harm. SpaceX and Globalstar both filed in the docket.",
       "The two companies signed the merger agreement on June 28, 2026. Rocket Lab's quarterly report for the period ended September 30 says it agreed to buy all outstanding Iridium shares for $54 per share in a cash and stock transaction, an enterprise value of about $8.0 billion, requiring more than $3.0 billion in cash. Iridium runs a 66-satellite low Earth orbit constellation providing mobile-satellite service in the 1617.775-1626.5 MHz band to more than 2.55 million subscribers, according to the FCC's public notice.",
-      "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
-      "The deal would pair Iridium's L-band spectrum and subscriber base with Rocket Lab's spacecraft manufacturing and launch business. Rocket Lab reported remaining backlog of about $3.57 billion as of September 30, 2026, and said in November that it had fully funded the acquisition. Iridium stockholders approved the merger on September 24, and the Hart-Scott-Rodino waiting period expired on August 12, according to the 10-Q.",
+      "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab said it would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
+      "The deal pairs Iridium's L-band spectrum and subscriber base with Rocket Lab's spacecraft manufacturing and launch business. Rocket Lab reported remaining backlog of about $3.57 billion as of September 30, 2026, and said in November that it had fully funded the acquisition. Iridium stockholders approved the merger on September 24, and the Hart-Scott-Rodino waiting period expired on August 12, according to the 10-Q.",
       "Model L-band, S-band and Ku-band link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
+      {
+        "label": "Rocket Lab Form 8-K, Items 1.01, 2.01, 2.03, 7.01: Iridium acquisition completed (SEC EDGAR, Dec 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm"
+      },
       {
         "label": "FCC order DA 26-1346: RL Space acquisition of Iridium approved, SpaceX/Ligado/Globalstar requests denied (Dec 15, 2026)",
         "url": "https://docs.fcc.gov/public/attachments/DA-26-1346A1.pdf"
@@ -9455,10 +9813,10 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-17T11:45:00Z",
+    "updatedAt": "2026-12-17T14:50:00Z",
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "quote": {
           "text": "More critically, our decision will create a strong competitor that has committed to putting its spectrum to a higher, better, and more productive use, consistent with the policies articulated by this FCC.",
           "attribution": "Brendan Carr",
