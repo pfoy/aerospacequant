@@ -1,5 +1,148 @@
 [
   {
+    "slug": "spacex-flies-135-of-2026s-295-orbital-launches-down-from-165-in-2025",
+    "title": "SpaceX Flies 135 of 2026's 295 Orbital Launches, Down From 165 in 2025",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T04:10:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Launch Library 2 counts 295 orbital launch attempts in 2026 as of Dec. 17, with 8 failures. SpaceX flew 45.8%, China 93, and the year trails 2025's 324 with about 11 launches left.",
+    "keyTakeaways": [
+      "Launch Library 2 lists 295 orbital launch attempts worldwide in 2026 as of December 17, with 287 successes and 8 failures, a 97.3% success rate.",
+      "SpaceX flew 135 of them (45.8%) without a failure: 130 Falcon 9, 3 Falcon Heavy and 2 orbital Starship flights. In 2025 it flew 165 orbital launches, all Falcon 9, out of 324 worldwide.",
+      "US providers flew 167 orbital attempts and Chinese providers 93, of which 30 were by companies Launch Library 2 classes as commercial. About 11 launches remain on the 2026 manifest, too few to pass 2025's total."
+    ],
+    "body": [
+      "The world made 295 orbital launch attempts in 2026 through December 16, according to Launch Library 2, the open launch database that feeds AerospaceQuant's manifest. As of December 17, 287 succeeded and 8 failed, a 97.3% success rate. The database also logs seven suborbital flights this year, including three Rocket Lab HASTE missions and Starship Flights 12 and 13, which are not counted here.",
+      "The total trails 2025. Launch Library 2 counts 324 orbital launch attempts last year, the last on December 30. About 11 more orbital launches are on its manifest through December 31, including USSF-491 on a Falcon 9 (no earlier than 06:19 UTC on December 17), Ariane 6's Metop-SG B1 (NET 00:36 UTC December 18), Amazon Leo LF-04 (NET 08:53 UTC December 19) and Starship Flight 16 (NET 21:00 UTC December 20). Even if all fly, 2026 would end near 306, by AerospaceQuant's calculation.",
+      "SpaceX accounts for most of the gap. It flew 135 orbital launches in 2026, 45.8% of the world total, with no failures: 130 Falcon 9, 3 Falcon Heavy and 2 Starship flights that Launch Library 2 counts as orbital, Flights 14 and 15, which carried Starlink satellites. In 2025 the database credits SpaceX with 165 orbital launches, all on Falcon 9, or 50.9% of the year's 324. Starship Flight 16, which AerospaceQuant reported on December 12 is set to attempt catches of both stages, is the last Starship launch on the 2026 manifest.",
+      "Grouped by the provider's home country (AerospaceQuant's grouping of Launch Library 2 providers), US companies and NASA flew 167 orbital attempts with 2 failures: ULA's Vulcan on the Amazon Leo LV-01 mission on November 15 and Blue Origin's New Glenn on April 19, which Launch Library 2 records as a failure because AST SpaceMobile's BlueBird 7 reached an unusable lower orbit. China flew 93 with 4 failures, Russia 18, Europe 8, Japan 4, India 4 and South Korea 1.",
+      "China Aerospace Science and Technology Corporation flew 63 of China's 93, down from 69 in 2025 by Launch Library 2's per-agency count. Providers the database classes as commercial flew the other 30: CAS Space 9, Galactic Energy 5, LandSpace 5, ExPace 4, China Rocket Co. 4, Orienspace 2 and Space Pioneer 1. Two of their flights failed, the debut launches of Galactic Energy's Ceres-2 in January and Space Pioneer's Tianlong-3 in April. CAS Space's Kinetica-1 flew seven times, the latest from the Yellow Sea on December 16, as AerospaceQuant reported.",
+      "Rocket Lab was the third-busiest provider with 21 orbital attempts, all successful: 20 Electron launches from New Zealand plus one HASTE flight from Virginia in June that the database counts as orbital. Including three suborbital HASTE missions, the latest on December 16, Electron has flown 24 times this year.",
+      "Year-to-date counts by vehicle and provider are tracked in AerospaceQuant's 2026 launch page and Global Launch Manifest, which update from Launch Library 2."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "2026 orbital launch attempts by provider's country",
+          "categories": [
+            "United States",
+            "China",
+            "Russia",
+            "Europe",
+            "Japan",
+            "India",
+            "South Korea"
+          ],
+          "series": [
+            {
+              "name": "Orbital launch attempts",
+              "data": [
+                167,
+                93,
+                18,
+                8,
+                4,
+                4,
+                1
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Launch Library 2 orbital launch attempts from Jan. 1 through Dec. 16, 2026, as of Dec. 17 (295 total; suborbital flights excluded). Grouped by launch provider's home country by AerospaceQuant; Rocket Lab's New Zealand launches count as US, Soyuz flights from Baikonur as Russia, Isar Aerospace's Norway launch as Europe."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Top 2026 orbital launch providers in Launch Library 2, Jan. 1 to Dec. 16, 2026 (as of Dec. 17). Share of 295 worldwide attempts is AerospaceQuant's calculation.",
+          "headers": [
+            "Provider",
+            "Country",
+            "Orbital attempts",
+            "Failures",
+            "Share of world"
+          ],
+          "rows": [
+            [
+              "SpaceX",
+              "US",
+              "135",
+              "0",
+              "45.8%"
+            ],
+            [
+              "CASC",
+              "China",
+              "63",
+              "2",
+              "21.4%"
+            ],
+            [
+              "Rocket Lab",
+              "US",
+              "21",
+              "0",
+              "7.1%"
+            ],
+            [
+              "CAS Space",
+              "China",
+              "9",
+              "0",
+              "3.1%"
+            ],
+            [
+              "Roscosmos",
+              "Russia",
+              "9",
+              "0",
+              "3.1%"
+            ],
+            [
+              "Russian Space Forces",
+              "Russia",
+              "8",
+              "0",
+              "2.7%"
+            ],
+            [
+              "United Launch Alliance",
+              "US",
+              "6",
+              "1",
+              "2.0%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Launch Library 2: 2026 launches, previous (orbital and suborbital, 302 records as of Dec. 17, 2026)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?net__gte=2026-01-01T00:00:00Z&limit=100&mode=normal"
+      },
+      {
+        "label": "Launch Library 2: final 2025 launches with year-to-date orbital attempt count (324)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?net__lt=2026-01-01T00:00:00Z&net__gte=2025-12-20T00:00:00Z&limit=10&mode=normal&ordering=-net"
+      },
+      {
+        "label": "Launch Library 2: SpaceX launches in 2025",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?lsp__id=121&net__gte=2025-01-01T00:00:00Z&net__lt=2026-01-01T00:00:00Z&limit=100&mode=normal"
+      },
+      {
+        "label": "Launch Library 2: upcoming launches",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?limit=12"
+      }
+    ],
+    "imagePrompt": "Photorealistic open-air rocket processing yard at dawn, three large white rocket first stages of different sizes lying horizontally on steel transport cradles in a row, scaffolding and a tall gantry crane behind them, long low shadows across wet concrete, pale orange sky, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: three white rocket stages lying on transport cradles in a processing yard at dawn",
+    "image": "/images/spacex-flies-135-of-2026s-295-orbital-launches-down-from-165-in-2025-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg",
     "title": "SpaceX Readies USSF-491, Eighth Space Data Network Launch, at Vandenberg",
     "category": "Launch & Exploration",
@@ -15,7 +158,8 @@
       "Booster B1093 is flying for the 19th time and is planned to land on the Of Course I Still Love You droneship in the Pacific, according to SpaceX."
     ],
     "body": [
-      "SpaceX is preparing to launch the classified USSF-491 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California. SpaceX's mission page says the four-hour launch window opens at 8:16 p.m. PT on Wednesday, December 16, which is 04:16 UTC on December 17, with a backup opportunity at 6:07 p.m. PT on December 17 (02:07 UTC on December 18). As of its 22:22 UTC update on December 16, Launch Library 2 lists liftoff no earlier than 04:16:56 UTC on December 17, with status Go for Launch. Spaceflight Now noted at 19:26 UTC on December 16 that SpaceX had pushed back the launch time; Launch Library 2 had earlier listed a 02:21 UTC opening.",
+      "Update (Dec 17): Launch Library 2 moved the target liftoff time to 06:19:16 UTC on December 17 (10:19 p.m. PT on December 16), about two hours into the four-hour window that SpaceX lists as opening at 04:16 UTC. The mission is still listed Go for Launch.",
+      "SpaceX is preparing to launch the classified USSF-491 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California. SpaceX's mission page says the four-hour launch window opens at 8:16 p.m. PT on Wednesday, December 16, which is 04:16 UTC on December 17, with a backup opportunity at 6:07 p.m. PT on December 17 (02:07 UTC on December 18). As of its 03:50 UTC update on December 17, Launch Library 2 lists liftoff no earlier than 06:19:16 UTC on December 17, later in the same window (it had shown 04:16:56 UTC), with status Go for Launch. Spaceflight Now noted at 19:26 UTC on December 16 that SpaceX had pushed back the launch time; Launch Library 2 had earlier listed a 02:21 UTC opening.",
       "SpaceX does not describe the payload. Launch Library 2 lists the flight as a Government/Top Secret mission to low Earth orbit carrying a batch of Starshield satellites for the Space Data Network (SDN) Backbone, and Spaceflight Now reports that the launch carries satellites for that constellation, which it describes as a proliferated low Earth orbit network moving data over laser links for tactical and broadband military communications. Neither SpaceX nor the Space Force has said how many satellites are aboard.",
       "Spaceflight Now counts seven earlier SDN Backbone launches, all from Vandenberg: USSF-366 on August 16, USSF-153 on September 10, USSF-385 on September 26, USSF-432 on November 7, USSF-627 on November 12, USSF-317 on November 21 and USSF-380 on November 30, which would make USSF-491 the eighth. It quotes Dr. Erich Hernandez-Baquero, Assistant Secretary of the Air Force for Space Acquisition, saying that \"these first satellites are built on the Starshield satellite bus,\" and Air Force Secretary Troy Meink telling the Space Force Association's SpacePower Conference on December 9 that the service is expanding the network \"really at a blistering pace.\"",
       "The satellites come from a $2.29 billion award that the Portfolio Acquisition Executive for Space-Based Sensing and Targeting made to SpaceX on May 26, with prototype capability expected to be established by the end of 2027, according to Spaceflight Now. No public source we found says which National Security Space Launch lane or task order covers the USSF-491 launch itself, or what it is worth.",
@@ -25,12 +169,12 @@
     ],
     "sources": [
       {
-        "label": "SpaceX: USSF-491 mission page",
-        "url": "https://www.spacex.com/launches/ussf491"
+        "label": "Launch Library 2: USSF-491 launch record (updated 03:50 UTC Dec. 17)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
       },
       {
-        "label": "Launch Library 2: Falcon 9 Block 5 | USSF-491 launch record",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
+        "label": "SpaceX: USSF-491 mission page",
+        "url": "https://www.spacex.com/launches/ussf491"
       },
       {
         "label": "Spaceflight Now: Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force (Dec. 16, 2026)",
@@ -66,7 +210,8 @@
       }
     ],
     "image": "/images/spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-17T04:15:00Z"
   },
   {
     "slug": "nasas-x-59-completes-50th-flight-moves-toward-sonic-thump-measurements",
