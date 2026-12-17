@@ -1,5 +1,77 @@
 [
   {
+    "slug": "lockheed-wins-up-to-135m-army-deal-for-guam-defense-battle-manager",
+    "title": "Lockheed Wins Up to $135M Army Deal for Guam Defense Battle Manager",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T18:45:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "A $34 million first-year Army OTA, worth up to $135 million over five years, has Lockheed prototype the battle manager that links 22 weapon systems defending Guam.",
+    "keyTakeaways": [
+      "Lockheed Martin said on December 17, 2026 that the Army's Portfolio Acquisition Executive Fires awarded it an Other Transaction Agreement worth $34 million for one year and up to $135 million over five years.",
+      "The prototype Battle Manager Suite, built for the Guam Defense System Joint Program Office, is meant to tie together 22 weapon systems including Aegis Guam, THAAD, IBCS, C2BMC and ABADS MD.",
+      "The AI weapon-selection pitch comes from Lockheed's August demonstration at Fort Bliss, Texas; the award release itself does not mention AI, a work location or a completion date."
+    ],
+    "body": [
+      "Lockheed Martin has won an Army Other Transaction Agreement (OTA) worth $34 million over one year, with a total potential value of $135 million over five years, to build the prototype Battle Manager Suite for the Guam Defense System, the company announced on December 17, 2026. The agreement comes from the Army's Portfolio Acquisition Executive Fires, acting for the Guam Defense System Joint Program Office (GDS JPO). It is a prototype agreement, not a production contract.",
+      "The battle manager is the command-and-control layer meant to make Guam's air and missile defenses work as one system. Lockheed says it will create an integration backbone for 22 weapon systems run by the Army, Navy, Air Force, Space Force and the Missile Defense Agency, among them the Command, Control, Battle Management, and Communications system (C2BMC), the Aegis Guam System, Terminal High Altitude Area Defense (THAAD), the Integrated Battle Command System (IBCS) and the Air Base Air Defense System Missile Defense (ABADS MD). The software runs on CommandIQ, Lockheed's command and control integration platform.",
+      "Two partners are on the team. Raft's data platform provides what Lockheed calls the federated, vendor-agnostic data foundation, and AV will be the primary developer of the GDS Planner, the suite's joint air and missile defense planning component. Over the next year Lockheed says it will work with the GDS JPO, U.S. Army Pacific and its 94th Army Air and Missile Defense Command, and Pacific Air Forces to mature and deliver the capability. The release does not say where the work will be performed or give a completion date.",
+      "The AI claims trace to an earlier, self-funded demonstration. After the Army asked for Battle Manager Suite proposals in June 2026, Lockheed showed a prototype at the Army's Tactical Systems Integration Laboratory at Fort Bliss, Texas. Its August 26 release said the system replaced manual steps with \"AI driven, algorithmic shot selection informed by thousands of simulations,\" was integrated into the lab within 24 hours of arrival, examined hundreds of tracks and met all demonstration criteria. Tiffany Marr, Lockheed's director for CommandIQ and Golden Dome for America C2, said then that the aim is to \"automatically recommend the optimal weapon for each incoming threat.\" Lockheed had also shown the integration approach at the Valiant Shield 2026 exercise.",
+      "Joe DePietro, vice president and general manager of Mission Integration Command and Control at Lockheed, said in the award release that Guam \"is one of the most strategically important locations in the Indo-Pacific.\" The award release does not link the suite to the Golden Dome missile defense effort; Golden Dome appears only in Marr's job title in the August release.",
+      "Lockheed Martin's latest 10-K revenue, margins and backlog are on the AerospaceQuant Defense Primes tracker at /defense/lmt/."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Guam Defense System Battle Manager Suite award, as announced by Lockheed Martin on Dec. 17, 2026",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Vehicle",
+            "Period",
+            "Awarding office"
+          ],
+          "rows": [
+            [
+              "Lockheed Martin",
+              "$34 million initial; up to $135 million total potential",
+              "Other Transaction Agreement (prototype)",
+              "One year initial; five years total potential",
+              "Army Portfolio Acquisition Executive Fires, for the GDS Joint Program Office"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Guam is one of the most strategically important locations in the Indo-Pacific, and what we build here can define how integrated air and missile defense is delivered at scale, at home and around the world.",
+          "attribution": "Joe DePietro",
+          "role": "Vice President and General Manager, Mission Integration Command and Control, Lockheed Martin"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lockheed Martin: Lockheed Martin Awarded Contract for Guam Defense System Battle Management Suite Prototype (Dec. 17, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-12-17-Lockheed-Martin-Awarded-Contract-for-Guam-Defense-System-Battle-Management-Suite-Prototype"
+      },
+      {
+        "label": "Lockheed Martin: Lockheed Martin Showcases AI-Driven IAMD Battle Management Prototype for Guam Defense System (Aug. 26, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-08-26-Lockheed-Martin-Showcases-AI-Driven-IAMD-Battle-Management-Prototype-for-Guam-Defense-System"
+      },
+      {
+        "label": "Defence Industry Europe: Lockheed Martin says new Guam battle manager will use AI to pick the best weapon for each threat (Dec. 17, 2026)",
+        "url": "https://defence-industry.eu/lockheed-martin-says-new-guam-battle-manager-will-use-ai-to-pick-the-best-weapon-for-each-threat/"
+      }
+    ],
+    "imagePrompt": "A row of radar and missile launcher trailers parked on a tropical island airfield at dusk, palm trees and green jungle hills behind, a dark operations shelter with glowing screens visible through an open door, warm orange sky over a calm ocean horizon, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: radar and missile launcher trailers on a tropical island airfield at dusk, with an operations shelter showing lit screens",
+    "image": "/images/lockheed-wins-up-to-135m-army-deal-for-guam-defense-battle-manager-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "moog-to-build-8-cruise-stage-thrusters-for-nasas-skyfall-mars-helicopters",
     "title": "Moog to Build 8 Cruise-Stage Thrusters for NASA's SkyFall Mars Helicopters",
     "category": "Launch & Exploration",
@@ -7138,23 +7210,32 @@
     "publishedAt": "2026-12-14T13:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "Booster 24 reached Kennedy Space Center by barge and rolled to SpaceX's Gigabay; the FAA's LC-39A decision covers up to 44 Starship launches a year.",
+    "excerpt": "Booster 24 rolled to Kennedy's LC-39A on Dec 17 for its first fueling test, without engines; a static fire comes next, and Flight 17 still has no date.",
     "keyTakeaways": [
       "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
       "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review.",
-      "No Florida launch date is set: the Starship upper stage is due at Kennedy in January, and Launch Library 2 lists Flight 17 from LC-39A only as a January 2027 placeholder; Texas Flight 16 with Booster 23 targets no earlier than December 20 at 21:00 UTC."
+      "On December 17 Booster 24 rolled to the LC-39A Starship pad for a first propellant loading test without engines; a 33-engine static fire follows. Flight 17 has no announced date (LL2 placeholder Jan 31, 2027, TBD); Texas Flight 16 targets NET Dec 20 at 21:00 UTC."
     ],
     "body": [
+      "Update (Dec 17): Booster 24 is now on the launch pad. It began a 7-mile trip from the Gigabay to SpaceX's new Starship pad at Launch Complex 39A at 12:36 a.m. EST (05:36 UTC) on Thursday, December 17, and the pad tower's mechanical arms then lifted it onto the launch mount, CBS News reported; Spectrum News 13 also reported that the rollout began early Thursday. This is a fueling test, not a static fire, because the booster still has no engines. Spectrum News 13 says teams will run integrated vehicle and pad system tests, then load the booster with liquid oxygen and liquid methane for the first time, and CBS News says SpaceX engineers plan to load about 8 million pounds of supercold propellant. SpaceX has not announced when tanking will start. After that, the booster goes back to the Gigabay to have its 33 Raptor 3 engines installed, then returns to 39A for a 33-engine static fire. Flight 17, the first Florida launch, still has no announced date. CBS News says it is expected in early February, Spectrum News 13 says January 2027, and as of December 17 Launch Library 2 lists a January 31, 2027 placeholder with status To Be Determined.",
       "Update (Dec 14): The Super Heavy that SpaceX test-fired this week is not the Florida booster. SpaceX posted on X on December 12 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16, and Space.com reports the test took place on December 11 at Starbase, Texas. Booster 23 is for the Texas flight; the booster now at Kennedy, Booster 24 per Spaceflight Now, remains the one slated for the first Florida launch, which Space.com reports is targeted for January 2027. SpaceX's Flight 16 mission page, posted December 14, sets that launch for no earlier than Sunday, December 20, pending regulatory approval, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), backup attempts on December 21 and 22, and a stand-down until January 4 if needed.",
       "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
       "Self-propelled modular transporters then carried the booster about 4 miles to the Gigabay, SpaceX's Starship processing and integration hangar at Kennedy, where it will be prepared for testing at Launch Complex 39A, Spaceflight Now reported. The booster arrived without its 33 Raptor engines. Only one stage can be shipped at a time, so the Starship upper stage is expected at Kennedy in January.",
-      "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 2027 placeholder date as of December 14, and NASA Administrator Jared Isaacman welcomed the booster on X.",
-      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" SpaceX now targets no earlier than December 20 at 21:00 UTC from Starbase, and as of December 14 Launch Library 2 lists the same time from Orbital Launch Pad 2 with status To Be Confirmed. SpaceX says Flight 16 will try to catch both Super Heavy and Starship at the tower, which would be the first full recovery of an orbital launch system.",
+      "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 31, 2027 placeholder date (status To Be Determined) as of December 17, and NASA Administrator Jared Isaacman welcomed the booster on X.",
+      "That Texas flight is Flight 16, covered in our story \"Starship Flight 16: SpaceX Completes Booster 23 and Ship 43 Static Fires.\" SpaceX now targets no earlier than December 20 at 21:00 UTC from Starbase, and as of December 17 Launch Library 2 lists the same time from Orbital Launch Pad 2 with status Go. SpaceX says Flight 16 will try to catch both Super Heavy and Starship at the tower, which would be the first full recovery of an orbital launch system.",
       "Two Florida pads have federal environmental decisions behind them. The FAA's Final Environmental Impact Statement and Record of Decision for LC-39A, noticed in the Federal Register on February 3, 2026, cover up to 44 Starship-Super Heavy launches a year, up to 44 Super Heavy landings and up to 44 Starship landings, at the pad, on Atlantic droneships or in the ocean.",
       "At Cape Canaveral Space Force Station, the Department of the Air Force signed a Record of Decision on November 20, 2025 allowing SpaceX to redevelop Space Launch Complex 37 and conduct up to 76 launches and 152 landings a year, once the FAA completes a supplemental analysis of airspace impacts; the Air Force says it will finalize a revised decision before any Starship launch or landing there. The FAA opened that Supplemental EIS in September 2026, and SpaceX needs an FAA license modification before flying from SLC-37. Combined, the two decisions cover up to 120 Starship launches a year from the Space Coast (AerospaceQuant's sum of 44 and 76).",
       "Follow Starship Flight 16 and Flight 17 on AerospaceQuant's Global Launch Manifest, which tracks Launch Library 2 NETs for every scheduled orbital launch."
     ],
     "sources": [
+      {
+        "label": "CBS News: SpaceX gears up for first Florida launch of giant Starship-Super Heavy rocket (Dec. 17, 2026)",
+        "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/"
+      },
+      {
+        "label": "Spectrum News 13: Starship Super Heavy booster rollout to Kennedy's pad 39A (Dec. 16, 2026, updated Dec. 17)",
+        "url": "https://mynews13.com/fl/orlando/space/2026/12/16/spacex-starship-first-rollout"
+      },
       {
         "label": "SpaceX on X: Super Heavy has arrived at NASA's Kennedy Space Center (Dec. 13, 2026)",
         "url": "https://x.com/SpaceX/status/2132196745656356975"
@@ -7194,7 +7275,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2131794819584491979",
@@ -7202,7 +7283,7 @@
         }
       },
       {
-        "after": 1,
+        "after": 2,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2132196745656356975",
@@ -7210,7 +7291,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "agenda": {
           "title": "Starship's road to Florida",
           "items": [
@@ -7225,6 +7306,11 @@
               "detail": "About 4 miles by self-propelled transporters."
             },
             {
+              "date": "Dec 17",
+              "title": "Booster 24 rolls to LC-39A",
+              "detail": "Lifted onto the launch mount for a first propellant loading test; no engines yet (CBS News)."
+            },
+            {
               "date": "NET Dec 20",
               "title": "Flight 16 from Starbase",
               "detail": "21:00 UTC, 75-minute window; backups Dec 21-22, then Jan 4 (SpaceX)."
@@ -7235,9 +7321,9 @@
               "detail": "Shipped separately; one stage per barge trip."
             },
             {
-              "date": "Jan 2027 (TBD)",
+              "date": "Early 2027 (TBD)",
               "title": "Flight 17 from LC-39A",
-              "detail": "Launch Library 2 placeholder; SpaceX has announced no date."
+              "detail": "LL2 placeholder Jan 31; CBS News says early February. SpaceX has announced no date."
             }
           ]
         }
@@ -7246,7 +7332,7 @@
     "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "imageAlt": "Illustration: a giant stainless steel booster on a transporter on a Florida road",
-    "updatedAt": "2026-12-14T22:40:00Z"
+    "updatedAt": "2026-12-17T18:40:00Z"
   },
   {
     "slug": "nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit",
