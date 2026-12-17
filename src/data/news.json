@@ -1,5 +1,274 @@
 [
   {
+    "slug": "lore-space-raises-10m-pre-seed-to-fly-mars-1-orbiter-and-relay-in-2028",
+    "title": "Lore Space Raises $10M Pre-Seed to Fly Mars-1 Orbiter and Relay in 2028",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T15:54:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A small boxy spacecraft with two long solar array wings and a dish antenna orbiting high above the rust-red surface of Mars, thin atmosphere glowing at the limb, black starry sky, photorealistic",
+    "imageAlt": "Illustration of a small solar-powered spacecraft orbiting above the red surface of Mars.",
+    "excerpt": "Lore Space emerged from stealth with a $10M pre-seed led by Kindred Ventures, Payload reported. Its Mars-1 rideshare craft targets a 2028 launch and leaves a data relay node in orbit.",
+    "keyTakeaways": [
+      "Lore Space Technologies has raised a $10 million pre-seed round led by Kindred Ventures, with Precursor Ventures and Possible Ventures participating, Payload reported on December 17, 2026. It plans to raise again early next year.",
+      "Its first mission, Mars-1, targets a 2028 launch and 2029-2030 arrival, with preliminary specs of 75 kg payload capacity, solar electric propulsion and a 10 Mbps peak downlink, according to the company's website.",
+      "Mars-1 will carry a science instrument from a research institution plus commercial payloads from Scanway and AdvaSpace, and leave behind a relay node meant to seed a Mars data constellation."
+    ],
+    "body": [
+      "Lore Space Technologies, a startup with operations in the US and France, has emerged from stealth with a $10 million pre-seed round to fly a commercial spacecraft to Mars in 2028, Payload reported on Wednesday, December 17, 2026. Kindred Ventures led the round, joined by Precursor Ventures, Possible Ventures and a group of institutional and angel investors, according to Payload's Victoria Woodburn. The company plans to raise again early next year.",
+      "Founder and CEO Lauren Lyons is building platforms for deep space transport, space science and high-bandwidth data relay for agencies, researchers and companies working at Mars and beyond. The company's website lists 12 investors, including Kindred, Precursor, Possible, Kima Ventures, NP Hard Ventures and Karman Ventures.",
+      "The first mission, Mars-1, is meant to validate Lore's technology and build flight heritage. It is small enough to ride share on any launch vehicle, Payload reported, and will carry a science instrument from a tier 1 research institution plus commercial instruments from Scanway and AdvaSpace. Lore's website gives preliminary specs: 75 kg of payload capacity, solar electric propulsion, a UHF proximity relay, 10 Mbps peak downlink, and a circular Mars orbit between 400 and 1,000 km at 25 degrees inclination, with a target life of one Mars year. The company says those figures may change, and it has not named a launch provider or a mission cost.",
+      "Mars-1 will also leave behind a relay node, the first piece of a planned Mars constellation. The pitch rests on an aging relay fleet: NASA lost MAVEN in 2025 and ended Mars Odyssey's mission last week, leaving three relay orbiters, two of them more than 20 years old, Payload noted. Lyons told Payload that NASA alone is not a large enough market, so Lore is designing its platform to avoid US ITAR export rules and will pursue space agencies worldwide.",
+      "Lyons wants to launch every 26 months, when Earth and Mars align. Lore's website lists Venus-1 for 2029-2030, Mars-2, 3 and 4 for 2031, and Venus-2 for 2031. \"There's demand, there's government money, and there are investors,\" Lyons told Payload. For background on Odyssey's retirement, see our story 2001 Mars Odyssey Ends 25-Year Mission After Wheel Failure and Low Fuel."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Lore Space Mars-1 preliminary specs (Lore Space website, Dec 17, 2026; subject to change)",
+          "headers": [
+            "Parameter",
+            "Mars-1 target"
+          ],
+          "rows": [
+            [
+              "Launch / arrival",
+              "2028 / 2029-2030"
+            ],
+            [
+              "Payload capacity",
+              "75 kg"
+            ],
+            [
+              "Propulsion",
+              "Solar electric"
+            ],
+            [
+              "Peak downlink / relay",
+              "10 Mbps / UHF proximity relay"
+            ],
+            [
+              "Orbit",
+              "Circular, 400-1,000 km, 25 deg inclination"
+            ],
+            [
+              "Design life",
+              "1 Mars year"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Lore Space planned missions (company website)",
+          "items": [
+            {
+              "date": "2028",
+              "title": "Mars-1",
+              "detail": "Technology validation orbiter; leaves first relay node."
+            },
+            {
+              "date": "2029-2030",
+              "title": "Venus-1"
+            },
+            {
+              "date": "2031",
+              "title": "Mars-2, 3 and 4"
+            },
+            {
+              "date": "2031",
+              "title": "Venus-2"
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Payload: Lore Space Raises $10M Pre-Seed for 2028 Mars Mission (Victoria Woodburn, Dec 17, 2026)",
+        "url": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/"
+      },
+      {
+        "label": "Lore Space Technologies website: Mars-1 specs, mission roadmap and investors",
+        "url": "https://lorespace.io/"
+      }
+    ],
+    "image": "/images/lore-space-raises-10m-pre-seed-to-fly-mars-1-orbiter-and-relay-in-2028-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "boeing-completes-toowoomba-mq-28-ghost-bat-factory-with-production-in-2027",
+    "title": "Boeing Completes Toowoomba MQ-28 Ghost Bat Factory, Production in 2027",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T15:52:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/boeing-completes-toowoomba-mq-28-ghost-bat-factory-with-production-in-2027.jpg",
+    "imageAlt": "Royal Australian Air Force MQ-28 Ghost Bat aircraft ATS-002 on static display at the ILA Berlin air show in June 2026.",
+    "imageCredit": "Photo: André Gerwing via Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Boeing_MQ-28_Ghost_Bat_(ATS-002)_2026-06-11_Andre_Gerwing_Collection_ID_029743.jpg",
+    "excerpt": "Construction is complete on Boeing's 10,000 m2 MQ-28 plant at Wellcamp, its first final assembly site outside North America. Fit-out is under way and aircraft production starts in early 2027.",
+    "keyTakeaways": [
+      "Boeing Australia said on December 17, 2026 that construction of its MQ-28 Ghost Bat production facility at the Wellcamp Aerospace and Defence Precinct in Toowoomba, Queensland, is complete and internal fit-out has begun.",
+      "The 10,000-square-metre plant, built with the Queensland government and Wagner Corporation, is Boeing's first final assembly factory outside North America; first aircraft production is expected to start in early 2027.",
+      "More than 45 people have been hired for the stand-up so far, with more than 100 skilled jobs expected over the next decade. The Australian Government has invested about $2.3 billion in the Ghost Bat program, Boeing said."
+    ],
+    "body": [
+      "Boeing has finished building its MQ-28 Ghost Bat production facility in Toowoomba, Queensland, Boeing Australia said on Thursday, December 17, 2026, and is now fitting out the interior ahead of first aircraft production, which it expects to begin in early 2027. The plant sits in the Wellcamp Aerospace and Defence Precinct and was handed over by builder Wagner Corporation at a key ceremony attended by Queensland Deputy Premier Jarrod Bleijie and Boeing Australia president Steve Roberton.",
+      "The 10,000-square-metre building, larger than the 9,000 square metres the Queensland government cited when it announced the project in March 2024, is Boeing's first final assembly factory outside North America. It will handle carbon fibre composite manufacture, robotic assembly of major components, and final assembly and test of the uncrewed aircraft. Boeing did not give an annual production rate. \"The production system is designed to be scalable, with capacity to ramp up significantly to meet expected demand,\" Roberton said.",
+      "The workforce is being built ahead of the tooling. Boeing said more than 45 people have been employed to stand up the facility, including six assembly operators who have finished initial skills training, and a second cohort of assembly operators and quality inspectors joined in mid-October. It expects more than 100 skilled jobs at the site over the next decade, and says the program has been developed with more than 80 Australian suppliers.",
+      "The Australian Government has invested about $2.3 billion in the MQ-28 program, according to the release, and Minister for Defence Industry Pat Conroy said more than 70 per cent of that will stay in Australia. Boeing's release did not say when the first Toowoomba-built aircraft will be delivered to the Royal Australian Air Force, or which production block it will build first.",
+      "The factory milestone follows a run of program news this month. On December 1, Boeing Australia said an MQ-28 had carried out its first air-to-ground strike, and Conroy said on December 17 that the Ghost Bat is \"already transitioning from development to becoming a fully operational war fighting asset.\" Germany's Rheinmetall partnered with Boeing in March on a German version of the aircraft."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The Ghost Bat is already transitioning from development to becoming a fully operational war fighting asset",
+          "attribution": "Pat Conroy",
+          "role": "Minister for Defence Industry, Australia"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "MQ-28 Toowoomba factory milestones",
+          "items": [
+            {
+              "date": "Mar 26, 2024",
+              "title": "Construction start announced",
+              "detail": "Queensland government and Boeing announce the Wellcamp production and final assembly facility."
+            },
+            {
+              "date": "Mid-Oct 2026",
+              "title": "Second workforce cohort",
+              "detail": "Assembly operators and quality inspectors onboarded."
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "Construction complete",
+              "detail": "Key hand-over from Wagner Corporation; internal fit-out begins."
+            },
+            {
+              "date": "Early 2027",
+              "title": "First aircraft production",
+              "detail": "Boeing's anticipated start; delivery dates not disclosed."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boeing Australia: Boeing's Australian MQ-28 production facility set to open in 2027 (Dec 17, 2026)",
+        "url": "https://www.boeing.com.au/news/2026/boeings-australian-mq-28-production-facility-set-to-open-in"
+      },
+      {
+        "label": "Queensland Government ministerial statement: Boeing facility in Toowoomba set to take-off (Mar 26, 2024)",
+        "url": "https://statements.qld.gov.au/statements/99978"
+      },
+      {
+        "label": "Boeing Australia: New Boeing MQ-28 Production Facility begins construction in Queensland (2024)",
+        "url": "https://www.boeing.com.au/news/2024/new-boeing-mq-28-production-facility-begins-construction-in-quee"
+      },
+      {
+        "label": "Boeing Australia: MQ-28 successfully executes first air-to-ground strike (Dec 1, 2026)",
+        "url": "https://www.boeing.com.au/news/2026/mq-28-successfully-executes-first-air-to-ground-strike"
+      },
+      {
+        "label": "Boeing Australia: Rheinmetall and Boeing partner on German MQ-28 Ghost Bat (Mar 30, 2026)",
+        "url": "https://www.boeing.com.au/news/2026/rheinmetall-boeing-partner-on-german-mq-28-ghost-bat"
+      }
+    ]
+  },
+  {
+    "slug": "ups-orders-20-boeing-777-freighters-including-12-next-generation-777-8fs",
+    "title": "UPS Orders 20 Boeing 777 Freighters, Including 12 Next-Generation 777-8Fs",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-17T15:50:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/ups-orders-20-boeing-777-freighters-including-12-next-generation-777-8fs.jpg",
+    "imageAlt": "The first Boeing 777 Freighter, in Boeing house colors, landing after a test flight in 2008.",
+    "imageCredit": "Photo: Boeing Dreamscape via Wikimedia Commons (CC BY 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:First_Boeing_777F_Lands_after_B-1_Flight.jpg",
+    "excerpt": "UPS becomes a new 777 customer with 8 777Fs and 12 777-8Fs plus 8 options, Boeing said Dec. 17. No price was given, and the 777-8F still waits on 777X certification.",
+    "keyTakeaways": [
+      "Boeing and UPS announced on December 17, 2026 that UPS is buying 20 Boeing freighters: 12 next-generation 777-8 Freighters with options for eight more, and eight current 777 Freighters.",
+      "Neither company disclosed a price. STAT Times reported UPS expects its first 777F in 2028 and all eight by 2029, with the 777-8Fs to follow; the Boeing release gave no delivery dates.",
+      "Boeing says it now has more than 100 firm 777-8F orders from more than 10 operators, and that each of the world's three largest cargo carriers has ordered the type. The 777-8F belongs to the 777X family, whose first model is still awaiting certification."
+    ],
+    "body": [
+      "UPS is buying 20 Boeing widebody freighters, Boeing and UPS announced from Seattle on Thursday, December 17, 2026, making the package carrier a 777 customer for the first time. The order is for 12 new 777-8 Freighters, with options for eight more, and eight current-generation 777 Freighters. Neither company gave a value for the deal.",
+      "The two models serve different timelines. The 777F is in production today and, per Boeing, flies 5,000 nautical miles (9,260 km) with a 107-tonne payload. The 777-8F is a future aircraft and a member of the 777X family; Boeing quotes a 118-tonne structural payload and says it cuts fuel use and emissions per tonne by 30% versus the airplanes it replaces. A folding wingtip keeps its 235-foot span compatible with 777F taxiways and ramps, and the two share containers, loading equipment and ground-support gear.",
+      "The release did not include delivery dates. STAT Times reported the same day that UPS expects to receive its first 777F in 2028, with all eight delivered by 2029, and that the 12 777-8Fs will follow; it did not give dates for those. AerospaceQuant could not confirm the 777-8F delivery schedule from a primary source.",
+      "\"These aircraft add long-range capacity that keeps our service resilient,\" said Nando Cesarone, UPS executive vice president and chief global operations officer. Boeing said it now has more than 100 firm 777-8F orders from more than 10 operators, and that with UPS, each of the world's three largest cargo carriers by cargo-tonne-kilometers has ordered the type. FedEx ordered eight 777-8Fs and eight 777Fs on December 1.",
+      "The 777-8F's timing depends on the wider 777X program. Its passenger sibling, the 777-9, still needs FAA certification, and GE Aerospace is now working on a second fix for the GE9X mid-seal after its redesign failed validation tests, as we reported in Boeing 777X Faces New Delay Risk as GE9X Mid-Seal Fix Fails Tests. Boeing has not said whether that affects 777-8F deliveries.",
+      "UPS was the launch customer for the 767 Freighter, which entered its service in 1995, and also flies Boeing 757 and 747 aircraft. Aviacionline reported that UPS retired its MD-11 trijets in the fourth quarter of 2025 after the November 2025 crash of UPS flight 2976 in Louisville. Boeing's annual revenue and backlog from its 10-K filings are on our Boeing (BA) page in the Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "UPS Boeing freighter order, announced Dec 17, 2026 (Boeing release; delivery timing per STAT Times)",
+          "headers": [
+            "Model",
+            "Firm",
+            "Options",
+            "Payload (Boeing)",
+            "Deliveries"
+          ],
+          "rows": [
+            [
+              "777 Freighter (777F)",
+              "8",
+              "0",
+              "107 t at 5,000 nmi",
+              "First in 2028, all by 2029 (STAT Times)"
+            ],
+            [
+              "777-8 Freighter (777-8F)",
+              "12",
+              "8",
+              "118 t structural",
+              "After the 777Fs; not disclosed"
+            ],
+            [
+              "Total",
+              "20",
+              "8",
+              "",
+              "Value not disclosed"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boeing press release: UPS Orders 20 Boeing 777 and 777-8 Freighters (Dec 17, 2026)",
+        "url": "https://investors.boeing.com/investors/news/press-release-details/2026/UPS-Orders-20-Boeing-777-and-777-8-Freighters/default.aspx"
+      },
+      {
+        "label": "PR Newswire: UPS Orders 20 Boeing 777 and 777-8 Freighters (Dec 17, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/ups-orders-20-boeing-777-and-777-8-freighters-302970891.html"
+      },
+      {
+        "label": "STAT Times: UPS orders 20 Boeing freighters to expand global air fleet (Dec 17, 2026)",
+        "url": "https://stattimes.com/air-cargo/ups-orders-20-boeing-freighters-to-expand-global-air-fleet-12919389"
+      },
+      {
+        "label": "Aviacionline: UPS becomes a 777 family customer with order for 20 Boeing freighters (Dec 17, 2026)",
+        "url": "https://www.aviacionline.com/english/cargo/ups-becomes-a-777-family-customer-with-order-for-20-boeing-freighters_a6b23fb03498b8fb200e29211"
+      },
+      {
+        "label": "Boeing press release: Boeing Announces New Orders for Eight 777 and Eight 777-8 Freighters (FedEx, Dec 1, 2026)",
+        "url": "https://boeing.mediaroom.com/2026-12-01-Boeing-Announces-New-Orders-for-Eight-777-and-Eight-777-8-Freighters"
+      }
+    ]
+  },
+  {
     "slug": "rocket-lab-closes-8b-iridium-deal-paying-27-cash-plus-0-4-shares-each",
     "title": "Rocket Lab Closes $8B Iridium Deal, Paying $27 Cash Plus 0.4 Shares Each",
     "category": "Space Business & Policy",
@@ -7429,30 +7698,38 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal-ai.jpg",
     "imageAlt": "Illustration: a lunar surface base near the south pole",
-    "excerpt": "The House put the agreed NASA Authorization Act, H.R. 7273, on its suspension calendar Dec 16: $26.07B for FY2027, a Moon base by 2030, LEO presence through 2032. No vote yet.",
+    "excerpt": "The House passed H.R. 7273, the NASA Authorization Act of 2026, 413-10 late on Dec 16: $26.07B for FY2027, a Moon base by 2030, LEO presence through 2032. The Senate is next.",
     "keyTakeaways": [
-      "House Science and Senate Commerce leaders released agreed text of H.R. 7273, the NASA Authorization Act of 2026, on December 8, 2026, authorizing $26,072,336,000 for NASA in fiscal 2027; on December 16 the House added it to this week's suspension calendar, which needs a two-thirds vote.",
+      "The House passed H.R. 7273, the NASA Authorization Act of 2026, at 11:18 p.m. Eastern on December 16 by a recorded vote of 413-10 (Roll Call 377) under suspension of the rules; the bill authorizes $26,072,336,000 for NASA in fiscal 2027 and now goes to the Senate, which must pass identical text before the 119th Congress ends January 3.",
       "The bill directs NASA to prioritize initial elements of a lunar surface outpost by December 31, 2030, keeps SLS and Orion for a 2028 crewed landing per the committees, and requires a U.S. human presence in low Earth orbit through September 30, 2032.",
       "Mars Sample Return gets a statutory program, but no implementation funds can be obligated until Congress approves an independent life-cycle cost estimate."
     ],
     "body": [
-      "Update (Dec 16): H.R. 7273, the NASA Authorization Act of 2026, is now on the House floor schedule. The House's official Bills This Week list for the week of December 14 added it on December 16 as a bill to be considered under suspension of the rules, \"as amended,\" linking the same H7273_SUS2 text described below. Suspension limits debate to 40 minutes, bars floor amendments and requires a two-thirds vote. No day was listed. As of about 6 p.m. Eastern on December 16, the Clerk's floor proceedings showed the House still working through other suspension bills and no action yet on H.R. 7273, and the Clerk had recorded no roll call vote on it. If the House passes it, the Senate would still need to pass the identical text before the 119th Congress ends on January 3.",
+      "Update (Dec 17): The House passed H.R. 7273, the NASA Authorization Act of 2026, late on December 16 by a recorded vote of 413 to 10, well above the two-thirds needed under suspension of the rules. According to the Clerk's floor record, House Science Chairman Brian Babin moved to suspend the rules and pass the bill, as amended, at 7:34 p.m. Eastern; after 40 minutes of debate the yeas and nays were ordered and the vote was postponed, then taken at 11:18 p.m. as Roll Call 377. Republicans voted 205 to 10, Democrats 207 to 0 and the one independent voted yes; nine members did not vote. The text the House listed for the vote is the same H7273_SUS2 agreement described below. The committee's December 17 release says the bill \"now heads to the Senate for consideration,\" and Babin said he looks forward to \"the bill's swift passage in the Senate.\" The Senate must pass the identical text, and the President sign it, before the 119th Congress ends on January 3; no Senate vote had been scheduled as of this update.",
       "The leaders of the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee released a bipartisan, bicameral agreement on the NASA Authorization Act of 2026 on December 8, 2026. The text, H.R. 7273, comes from House Science Chairman Brian Babin (R-TX) and Ranking Member Zoe Lofgren (D-CA) and Senate Commerce Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA). It is drafted as an amendment for the House to pass under suspension of the rules, replacing the version the House committee approved in February.",
       "Section 101 authorizes $26,072,336,000 for NASA in fiscal 2027, led by $8.93 billion for Exploration, $7.43 billion for Science and $4.40 billion for Space Operations. An authorization sets policy and spending ceilings; appropriators decide actual funding. SpacePolicyOnline reported that the administration requested $18.8 billion, while House and Senate appropriators approved $24.4 billion and $24.9 billion.",
       "On the Moon, the committees say the bill keeps the Space Launch System and Orion available to return astronauts to the lunar surface in 2028 and authorizes use of Commercial Lunar Payload Services and Lunar Terrain Vehicle capabilities. Section 208, titled Moon Base, directs NASA to establish a lunar outpost and to prioritize its initial elements on the surface no later than December 31, 2030, with an architecture report followed by an implementation plan and cost estimate. Section 209 requires lunar terrain vehicles from at least two U.S. commercial providers, Section 204 tells NASA to buy human-rated landing and ascent capabilities from U.S. companies, and Section 206 asks only for a briefing on Gateway plans and hardware.",
       "For Mars, Section 201 reaffirms that each Artemis mission must demonstrate or advance a technology or operational concept for human missions to Mars and orders a coordination process across NASA's mission directorates. Section 607 directs NASA to establish a Mars Sample Return program and submit a plan and timeline, but bars obligating implementation funds until Congress approves an independent life-cycle cost estimate.",
       "In low Earth orbit, Section 304 requires NASA to sustain a continuous U.S. human presence through September 30, 2032, with a waiver if the International Space Station cannot be operated safely, and Section 306 moves the ISS date in 42 U.S.C. 18351(a) from 2030 to 2032. Section 311 bars NASA from deprioritizing ISS activities to pay for deorbit capabilities and requires an independent cost estimate of the deorbit vehicle.",
       "Science provisions include a steady cadence of large, medium and small missions (Section 601), a goal of at least 10 percent of Planetary Science funding for research and analysis (602), a plan to launch the VIPER rover by the end of 2027 (606), a statutory Planetary Defense Coordination Office (609), and a report on launching the Geospace Dynamics Constellation by the end of 2030 (624). Section 404 directs a fission surface power system ready for launch by the end of the decade.",
-      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3 and that the House would need a two-thirds vote under suspension. At that point the bill had not been listed for floor consideration; it was added to the House suspension list on December 16.",
+      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3 and that the House would need a two-thirds vote under suspension. The House added the bill to its suspension list on December 16 and passed it 413-10 that night, leaving the Senate as the last step before the President.",
       "Artemis launch dates and SLS rollouts are tracked on AerospaceQuant's launch tracker."
     ],
     "sources": [
+      {
+        "label": "Office of the Clerk: Roll Call 377, H.R. 7273, On Motion to Suspend the Rules and Pass, as Amended, 413-10 (Dec. 16, 2026)",
+        "url": "https://clerk.house.gov/Votes/2026377"
+      },
+      {
+        "label": "House Science Committee Democrats: Chairman Babin, Ranking Member Lofgren Commend House Passage of Bipartisan, Bicameral NASA Authorization Act of 2026 (Dec. 17, 2026)",
+        "url": "https://democrats-science.house.gov/news/press-releases/chairman-babin-ranking-member-lofgren-commend-house-passage-of-bipartisan-bicameral-nasa-authorization-act-of-2026"
+      },
       {
         "label": "House Bills This Week, week of Dec. 14, 2026: H.R. 7273 added under suspension of the rules (Dec. 16, 2026)",
         "url": "https://docs.house.gov/floor/Default.aspx?date=2026-12-14"
       },
       {
-        "label": "Office of the Clerk: House floor proceedings, December 16, 2026",
+        "label": "Office of the Clerk: House floor proceedings, December 16, 2026 (H.R. 7273 debate and passage)",
         "url": "https://clerk.house.gov/FloorSummary?date=20261216"
       },
       {
@@ -7485,6 +7762,44 @@
       }
     ],
     "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "House vote on H.R. 7273, Roll Call 377, Dec. 16, 2026 (Office of the Clerk)",
+          "headers": [
+            "Party",
+            "Yea",
+            "Nay",
+            "Not voting"
+          ],
+          "rows": [
+            [
+              "Republican",
+              "205",
+              "10",
+              "3"
+            ],
+            [
+              "Democratic",
+              "207",
+              "0",
+              "6"
+            ],
+            [
+              "Independent",
+              "1",
+              "0",
+              "0"
+            ],
+            [
+              "Total",
+              "413",
+              "10",
+              "9"
+            ]
+          ]
+        }
+      },
       {
         "after": 1,
         "quote": {
@@ -7531,7 +7846,7 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-16T23:15:00Z"
+    "updatedAt": "2026-12-17T15:50:00Z"
   },
   {
     "slug": "air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design",
@@ -8194,7 +8509,7 @@
   },
   {
     "slug": "650-satellite-airbus-u-s-space-unit-to-be-acquired-by-cerberus-capital",
-    "title": "Cerberus to Buy Airbus U.S. Satellite Unit That Has Built 650+ Satellites",
+    "title": "Cerberus Closes Airbus U.S. Satellite Unit Deal, Renames It Republic Space",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-13T13:52:00Z",
     "readTime": "4 min read",
@@ -8202,21 +8517,26 @@
     "image": "/images/650-satellite-airbus-u-s-space-unit-to-be-acquired-by-cerberus-capital-ai.jpg",
     "imageAlt": "Illustration: a satellite manufacturing hall with partly built satellites",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "excerpt": "Cerberus funds agreed to buy the Merritt Island, Florida satellite business of Airbus U.S. Space & Defense, which has built over 650 satellites. No price was disclosed; closing is due by year-end.",
+    "excerpt": "Cerberus closed its purchase of Airbus U.S. Space & Defense's Florida satellite business on Dec 17 and renamed it Republic Space, with ex-L3Harris executive Paul Wloszek as CEO. No price disclosed.",
     "keyTakeaways": [
-      "Cerberus Capital Management said on November 24, 2026 that funds it manages signed an agreement to acquire the U.S. Space Systems business of Airbus U.S. Space & Defense, with closing expected by the end of 2026 subject to customary conditions; no price was disclosed.",
-      "The Merritt Island, Florida business has an approximately 200,000-square-foot plant next to Kennedy Space Center and has produced and launched over 650 satellites; it began as the OneWeb Satellites joint venture and builds the Arrow satellite bus.",
-      "Cerberus plans to invest in engineering, products and U.S. supply chain to create an independent, U.S.-owned satellite maker, while Airbus U.S. says it is refocusing on aviation, drones, military helicopters and fixed-wing aircraft."
+      "Cerberus Capital Management said on December 17, 2026 that its funds completed the acquisition of the U.S. Space Systems business of Airbus U.S. Space & Defense, which will operate as Republic Space, an independent, U.S.-owned satellite maker; no price was disclosed.",
+      "Republic Space named Dr. Mark Sirangelo, former head of Sierra Nevada Space Systems, executive chairman, Paul Wloszek, who led L3Harris's Spectral Solutions division, CEO, and Craig Collins, former Elbit Systems of America CFO, CFO.",
+      "The Merritt Island, Florida business has an approximately 200,000-square-foot plant next to Kennedy Space Center; it began as the OneWeb Satellites joint venture, builds the Arrow satellite bus, and the closing release says it has produced and supported the launch of over 700 satellites."
     ],
     "body": [
-      "Cerberus Capital Management said on November 24, 2026 that certain of its funds and accounts have signed an agreement to acquire the U.S. Space Systems business of Airbus U.S. Space & Defense, the satellite manufacturing unit headquartered in Merritt Island, Florida. The transaction is expected to close by the end of 2026, subject to customary closing conditions. Neither Cerberus nor Airbus disclosed a price, and Airbus does not report the U.S. arm's annual revenue, Breaking Defense reported.",
+      "Update (Dec 17): Cerberus Capital Management said on December 17 that certain of its funds and accounts have completed the acquisition of the U.S. Space Systems business of Airbus U.S. Space & Defense, closing the deal it announced on November 24 inside its end-of-2026 target. The business will operate under a new name, Republic Space, as \"an independent, U.S.-owned mission-critical satellite platform serving national security and commercial missions.\" Dr. Mark Sirangelo, the founding executive and former head of Sierra Nevada Space Systems, joins as executive chairman; Paul Wloszek, who most recently led the Spectral Solutions division at L3Harris Technologies, becomes chief executive; and Craig Collins, previously chief financial officer of Elbit Systems of America, becomes CFO. The existing management team stays on. The closing release says the company has produced and supported the launch of over 700 satellites, up from the over 650 Cerberus cited in November. The price still was not disclosed.",
+      "Cerberus Capital Management said on November 24, 2026 that certain of its funds and accounts have signed an agreement to acquire the U.S. Space Systems business of Airbus U.S. Space & Defense, the satellite manufacturing unit headquartered in Merritt Island, Florida. At the time, Cerberus expected the transaction to close by the end of 2026, subject to customary closing conditions. Neither Cerberus nor Airbus disclosed a price, and Airbus does not report the U.S. arm's annual revenue, Breaking Defense reported.",
       "According to Cerberus, the business has an approximately 200,000-square-foot production facility adjacent to Kennedy Space Center and has produced and launched over 650 satellites. It started in 2016 as OneWeb Satellites, a joint venture between Airbus Defence and Space and OneWeb, opened the Florida factory in 2019 and built the first-generation OneWeb constellation, Via Satellite reported. Eutelsat, which acquired OneWeb in 2023, sold its 50% stake in the venture to Airbus U.S. Space & Defense in early 2024. The Florida plant is not building the second-generation OneWeb satellites; Airbus is building 669 of those in Toulouse, France.",
       "The unit builds the Arrow satellite bus in two sizes, the roughly 100 kg Arrow150 used for OneWeb and the larger Arrow450, according to Via Satellite. It supplied 42 satellite platforms as a subcontractor on Northrop Grumman's Space Development Agency Tranche 1 Transport Layer award, and Loft Orbital has ordered more than 30 buses from it.",
       "Cerberus said it intends to invest in the business's engineering organization, product portfolio and U.S. supply chain \"to build a leading independent, U.S.-owned satellite platform,\" citing customer demand for proliferated space architectures and U.S. spacecraft production capacity. The deal sits in Cerberus Supply Chain, a platform that has made more than two dozen investments since its first dedicated fund in 2022. Its senior managing director is retired Gen. John W. \"Jay\" Raymond, the first Chief of Space Operations of the U.S. Space Force. Danil Subkhankulov, a managing director of the platform, said the business is positioned \"as a trusted, independent merchant supplier of spacecraft.\"",
       "On the seller's side, an Airbus U.S. spokesperson told Breaking Defense the company \"is doubling down on its core aviation business and expanding its autonomous aircraft capabilities.\" In a statement to Via Satellite, Airbus said it remains committed to its investments in unmanned aerial systems, military helicopters and fixed-wing aircraft. The sale covers only the space systems business, not all of Airbus U.S. Space & Defense.",
-      "As of December 13, 2026, AerospaceQuant found no announcement that the transaction had closed; Cerberus's release still sets the expected closing for the end of 2026. Audited revenue, margins and backlog for the listed defense primes that compete for the same national security satellite work are on AerospaceQuant's Defense Primes Scoreboard."
+      "The deal closed on December 17, 2026, when the business took the Republic Space name. Audited revenue, margins and backlog for the listed defense primes that compete for the same national security satellite work are on AerospaceQuant's Defense Primes Scoreboard."
     ],
     "sources": [
+      {
+        "label": "PR Newswire: Cerberus Completes Acquisition of Airbus' U.S. Space Systems Business and Becomes Republic Space (Dec. 17, 2026, 09:30 ET)",
+        "url": "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html"
+      },
       {
         "label": "Cerberus Capital Management: Cerberus to Acquire the U.S. Space Systems Business of Airbus (Nov. 24, 2026)",
         "url": "https://www.cerberus.com/media/cerberus-to-acquire-the-u-s-space-systems-business-of-airbus/"
@@ -8238,7 +8558,35 @@
       {
         "after": 0,
         "table": {
-          "caption": "Deal terms as disclosed (Cerberus release, Nov. 24, 2026)",
+          "caption": "Republic Space leadership named at closing (Cerberus release, Dec. 17, 2026)",
+          "headers": [
+            "Name",
+            "Role",
+            "Previously"
+          ],
+          "rows": [
+            [
+              "Dr. Mark Sirangelo",
+              "Executive Chairman",
+              "Founding executive and former Head, Sierra Nevada Space Systems"
+            ],
+            [
+              "Paul Wloszek",
+              "Chief Executive Officer",
+              "Led Spectral Solutions division, L3Harris Technologies"
+            ],
+            [
+              "Craig Collins",
+              "Chief Financial Officer",
+              "CFO, Elbit Systems of America"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Deal terms as disclosed (Cerberus releases, Nov. 24 and Dec. 17, 2026)",
           "headers": [
             "Item",
             "Detail"
@@ -8253,33 +8601,38 @@
               "U.S. Space Systems business of Airbus U.S. Space & Defense"
             ],
             [
+              "New name",
+              "Republic Space"
+            ],
+            [
               "Site",
               "Merritt Island, Fla.; about 200,000 sq ft, adjacent to Kennedy Space Center"
             ],
             [
               "Track record",
-              "Over 650 satellites produced and launched"
+              "Over 700 satellites produced and supported for launch (Dec. 17 release; 650+ in Nov. 24 release)"
             ],
             [
               "Price",
               "Not disclosed"
             ],
             [
-              "Expected close",
-              "By end of 2026, subject to customary conditions"
+              "Closed",
+              "December 17, 2026"
             ]
           ]
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "quote": {
           "text": "Space is a contested warfighting domain, vital to our national security and that of our allies. Delivering reliable, resilient space capabilities is an imperative. With dedicated U.S. ownership and continued investment, we believe the Business can innovate and scale to meet growing mission requirements, strengthen our nation's space industrial base, and secure our interests in, through, and from space.",
           "attribution": "Gen. (Ret.) John W. \"Jay\" Raymond",
           "role": "Senior Managing Director, Cerberus Supply Chain"
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-17T15:50:00Z"
   },
   {
     "slug": "air-force-orders-15-more-boeing-kc-46a-tankers-in-2-82b-lot-13-award",
