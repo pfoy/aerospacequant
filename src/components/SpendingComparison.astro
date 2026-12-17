@@ -1,0 +1,101 @@
+---
+import '../styles/comparison.css'
+import report from '../data/prime-months.json'
+import {selection,spendingChart,spendingCSV} from '../lib/contract-share.mjs'
+const initial=selection(report,'')
+---
+<section id="spending-comparison">
+  <h2>Compare monthly shares</h2>
+  <p>Each share divides the signed amount by the full month’s net obligations. A negative share means reductions exceeded new commitments. Changes in share use percentage points (pp).</p>
+  <form hidden id="spending-filters">
+    <label>Compare by<select name="basis">
+      <option value="uei">Prime recipient</option>
+      <option value="agency">Awarding subagency</option>
+    </select></label>
+    <label>Find a name or UEI<input type="search" name="find" autocomplete="off" /></label>
+    <label class="picker">Choose a result<select name="entity" aria-describedby="match-count"></select></label>
+    <button type="reset">Reset</button>
+    <small role="status" id="match-count"></small>
+  </form>
+  <div id="spending-output" set:html={spendingChart(initial)} />
+  <div class="actions">
+    <a id="share-csv" download="monthly-share.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(spendingCSV(initial))}>Download selected figures</a>
+    <a id="share-url" hidden href={initial.view.path}>Link to this comparison</a>
+    <a href="#sources">Check source files</a>
+  </div>
+  <script type="application/json" id="spending-view">null</script>
+</section>
+<script>
+  import report from '../data/prime-months.json'
+  import {selection,spendingChart,spendingCSV} from '../lib/contract-share.mjs'
+  const form=document.querySelector<HTMLFormElement>('#spending-filters')!
+  const basis=form.querySelector<HTMLSelectElement>('[name=basis]')!
+  const picker=form.querySelector<HTMLSelectElement>('[name=entity]')!
+  const search=form.querySelector<HTMLInputElement>('input')!
+  const count=document.getElementById('match-count')!
+  const output=document.getElementById('spending-output')!
+  const snapshot=document.getElementById('spending-view')!
+  const link=document.querySelector<HTMLAnchorElement>('#share-url')!
+  const download=document.querySelector<HTMLAnchorElement>('#share-csv')!
+  const entries={
+    uei:report.primes.map(([id,name])=>[String(id),String(name)+' · '+id]),
+    agency:report.services.map(([name])=>[String(name),String(name)])
+  }
+  function options(selected=''){
+    const term=search.value.trim().toLowerCase()
+    const matches=entries[basis.value as keyof typeof entries].filter(([,label])=>label.toLowerCase().includes(term))
+    const shown=matches.slice(0,50)
+    const active=matches.find(([key])=>key===selected)
+    if(active&&!shown.includes(active))shown.push(active)
+    picker.replaceChildren(new Option(matches.length?'Choose a result':'No matches',''),
+      ...shown.map(([id,label])=>new Option(label,id)))
+    picker.value=active?selected:''
+    picker.disabled=!matches.length
+    count.textContent=shown.length+' of '+matches.length.toLocaleString('en-US')+' matches. Choose a result to update the chart.'
+  }
+  function render(){
+    const model=selection(report,location.search)
+    search.value=''
+    basis.value=model?.key||'uei'
+    options(model?.id)
+    link.hidden=download.hidden=!model
+    snapshot.textContent=JSON.stringify(model?.view??null)
+    if(model){
+      const mode=output.querySelector<HTMLInputElement>('input:checked')?.value
+      output.innerHTML=spendingChart(model)
+      for(const radio of output.querySelectorAll<HTMLInputElement>('input'))if(radio.value===mode)radio.checked=true
+      link.href=model.view.path
+      download.href='data:text/csv;charset=utf-8,'+encodeURIComponent(spendingCSV(model))
+    }else{
+      output.innerHTML='<p role="alert">This selection is unavailable. Choose a result or reset.</p>'
+      link.removeAttribute('href')
+      download.removeAttribute('href')
+    }
+    window.dispatchEvent(new Event('viewchange'))
+  }
+  function navigate(query:string){
+    history.pushState(null,'',location.pathname+query)
+    render()
+  }
+  search.oninput=()=>options()
+  basis.onchange=()=>{search.value='';options()}
+  picker.onchange=()=>{if(picker.value)navigate('?'+new URLSearchParams({[basis.value]:picker.value}))}
+  form.onsubmit=e=>e.preventDefault()
+  form.onreset=e=>{e.preventDefault();navigate('')}
+  window.addEventListener('popstate',render)
+  form.hidden=false
+  render()
+</script>
+<style>
+#spending-comparison{min-width:0;scroll-margin-top:80px;margin:26px 0}
+form:not([hidden]){display:grid;grid-template-columns:1fr 1.6fr;gap:12px;padding:16px;background:white;border:1px solid var(--border);border-radius:8px;align-items:end}
+label{min-width:0;font-weight:600;font-size:14px}
+input,select,button{display:block;width:100%;margin-top:5px;border:1px solid var(--border-strong);background:white;color:var(--ink);border-radius:4px;padding:10px;font:inherit;min-height:44px}
+button{color:white;background:var(--ink);cursor:pointer;width:auto;justify-self:start}
+form small{grid-column:1/-1}
+.actions{display:flex;flex-wrap:wrap;gap:12px 20px}
+#spending-output :global(td){padding:12px;text-align:right;font-variant-numeric:tabular-nums}
+#spending-output :global(small){display:block;font-variant-numeric:tabular-nums;margin-top:6px}
+#spending-output :global(.comparison){margin-top:18px}
+@media(max-width:700px){form:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+</style>

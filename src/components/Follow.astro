@@ -14,6 +14,7 @@ const {view=null}=Astro.props
 </aside>
 <script>
   import {read,save,difference,scopedView} from '../lib/saved.mjs'
+  import {fiscalSelection,fiscalPair} from '../lib/fiscal.mjs'
   import {compare,cohortParams} from '../lib/annual.mjs'
   const panel=document.getElementById('follow')!
   const keep=document.getElementById('keep')!
@@ -24,11 +25,27 @@ const {view=null}=Astro.props
   const data=JSON.parse(document.getElementById('snapshot')!.textContent!)
   const annual=document.getElementById('ledger')
   const book=annual && JSON.parse(annual.textContent!)
+  const fiscal=document.getElementById('fiscal-input')
+  const rows=fiscal && JSON.parse(fiscal.textContent!)
   function current(){
+    const spending=document.getElementById('spending-view')
+    if(spending){
+      const params=new URLSearchParams(location.search)
+      if(params.has('uei')||params.has('agency'))return JSON.parse(spending.textContent!)
+    }
+    if(rows&&!location.hash){
+      // Preserve whole-ledger bookmarks created before pair comparisons existed.
+      if(!location.search&&read(localStorage).some((entry:any)=>entry.path===location.pathname))
+        return scopedView(data,location)
+      const selection=fiscalSelection(rows,location.search)
+      if(!selection)return null
+      return fiscalPair(rows,selection).view
+    }
     if(!book)return scopedView(data,location)
     const params=cohortParams(location.search)
     const path=location.pathname+(params.size?'?'+params:'')
-    const {sample}=compare(book,params)
+    const {sample,months}=compare(book,params)
+    if(!months.length)return null
     return {path,vintage:book.observed,stop:book.stop,records:Object.fromEntries(sample.map((r:any)=>[r.id,
       [r.net.slice(0,10),r.provider,r.country,r.vehicle,r.site,r.status].join(' · ')]))}
   }
@@ -36,6 +53,7 @@ const {view=null}=Astro.props
     panel.hidden=false
     try{
       const view=current()
+      if(!view){panel.hidden=true;return}
       if(action)save(localStorage,{...view,evidence:undefined,transitions:undefined},action==='forget')
       const previous=read(localStorage).find((s:any)=>s.path===view.path)
       const focus='focus' in view && view.focus
@@ -49,7 +67,7 @@ const {view=null}=Astro.props
       const start=document.getElementById('follow-origin')!
       if(!target && start.nextElementSibling!==panel)start.after(panel)
       forget.hidden=!previous
-      keep.textContent=previous?'Update saved baseline':focus?'Save selected comparison':'Save this view'
+      keep.textContent=previous?(rows&&view.path===location.pathname?'Update whole ledger':'Update saved baseline'):rows&&!focus?'Save comparison':focus?'Save selected comparison':'Save this view'
       list.replaceChildren()
       const scopeChanged=previous && previous.scope!==view.scope
       const changes=previous && !scopeChanged?difference(previous,view):[]

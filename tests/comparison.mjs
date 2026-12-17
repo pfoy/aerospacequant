@@ -8,7 +8,7 @@ for(const by of Object.keys(dimensions)){
  const r=compare(data,p)
  assert.deepEqual(r.counts,[prior,total])
  for(const rows of [r.months,r.groups])assert.equal(rows.reduce((n,[v,x,y])=>n+y-x,0),total-prior)
- assert.equal(csv(data,p).split('\r\n').length,6+r.months.length+r.groups.length)
+ assert.equal(csv(data,p).split('\r\n').length,6+r.months.length+r.groups.length+r.byMonth.reduce((n,m)=>n+m.groups.length,0))
  assert(draw(data,p).includes(total+' attempts'))
  p.set('exclude','1')
  assert.deepEqual(compare(data,p).counts,counts(true))

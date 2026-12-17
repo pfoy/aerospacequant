@@ -1,0 +1,101 @@
+---
+import '../styles/comparison.css'
+import ledger from '../data/quarters.json'
+import companies from '../data/issuers.json'
+import {fiscalRows,fiscalSelection,fiscalPair,fiscalCSV,fiscalChart,metrics} from '../lib/fiscal.mjs'
+const rows=fiscalRows(ledger)
+const initial=fiscalPair(rows,fiscalSelection(rows,''))
+const tickers=Object.entries(companies.companies).sort(([a],[b])=>a.localeCompare(b))
+---
+<section id="compare-issuers" aria-labelledby="pair-heading">
+  <h2 id="pair-heading">Compare two issuers</h2>
+  <p>Match fiscal quarter numbers and check the end dates. The gap is the second value minus the first. Percentage gaps use percentage points (pp).</p>
+  <form id="pair-filters" hidden>
+    {['left','right'].map((key,i)=><div>
+      <label>{i?'Second issuer':'First issuer'}<select name={key}>
+        {tickers.map(([symbol,item])=><option value={symbol}>{symbol} · {item.name}</option>)}
+      </select></label>
+      <label>Fiscal year<select aria-label={i?'Second fiscal year':'First fiscal year'} name={i?'fyB':'fyA'}></select></label>
+    </div>)}
+    <label>Metric<select name="metric">{Object.entries(metrics).map(([key,title])=><option value={key}>{title}</option>)}</select></label>
+    <div><button type="button" id="pair-swap">Swap issuers</button><button type="reset">Reset</button></div>
+  </form>
+  <div id="pair-output" set:html={fiscalChart(initial)} />
+  <div class="actions">
+    <a download="issuer-comparison.csv" id="pair-export" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(fiscalCSV(initial))}>Download comparison CSV</a>
+    <a id="pair-link" href={initial.view.path} hidden>Link to this comparison</a>
+  </div>
+  <p>Dates open the source cells. SEC links include any earlier filing used for subtraction or growth. No data means the figure is unavailable. The export keeps those cells blank.</p>
+  <script type="application/json" id="fiscal-input" set:html={JSON.stringify(rows).replaceAll('<','\\u003c')}/>
+</section>
+<script>
+  import {fiscalSelection,fiscalPair,fiscalCSV,fiscalChart,yearsFor} from '../lib/fiscal.mjs'
+  const rows=JSON.parse(document.getElementById('fiscal-input')!.textContent!)
+  const form=document.querySelector<HTMLFormElement>('#pair-filters')!
+  const output=document.getElementById('pair-output')!
+  const link=document.querySelector<HTMLAnchorElement>('#pair-link')!
+  const download=document.querySelector<HTMLAnchorElement>('#pair-export')!
+  const field=(key:string)=>form.elements.namedItem(key) as HTMLSelectElement
+  function render(){
+    const selection=fiscalSelection(rows,location.search)
+    const shown=selection||fiscalSelection(rows,'')!
+    for(const [ticker,year] of [[shown.left,'fyA'],[shown.right,'fyB']]){
+      field(year).replaceChildren(...yearsFor(rows,ticker).map(y=>new Option(String(y),String(y))))
+    }
+    for(const [name,value] of Object.entries(shown))field(name).value=String(value)
+    for(const [name,other] of [['left','right'],['right','left']]){
+      for(const option of field(name).options)option.disabled=option.value===field(other).value
+    }
+    download.hidden=link.hidden=!selection
+    if(selection){
+      const mode=output.querySelector<HTMLInputElement>('input:checked')?.value
+      const pair=fiscalPair(rows,selection)
+      output.innerHTML=fiscalChart(pair)
+      for(const radio of output.querySelectorAll<HTMLInputElement>('input'))if(radio.value===mode)radio.checked=true
+      link.href=pair.view.path
+      download.href='data:text/csv;charset=utf-8,'+encodeURIComponent(fiscalCSV(pair))
+    }else{
+      output.innerHTML='<p role="alert">This combination is unavailable. Choose two different issuers and available fiscal years, or reset the comparison.</p>'
+      download.removeAttribute('href')
+      link.removeAttribute('href')
+    }
+    window.dispatchEvent(new Event('viewchange'))
+  }
+  function navigate(query:string){
+    history.pushState(null,'',location.pathname+(query?'?'+query:''))
+    render()
+  }
+  form.onchange=event=>{
+    const params=new URLSearchParams()
+    for(const [name,value] of new FormData(form))params.set(name,String(value))
+    const changed=(event.target as HTMLSelectElement).name
+    if(changed==='left'||changed==='right')params.delete(changed==='left'?'fyA':'fyB')
+    const next=fiscalSelection(rows,params)
+    navigate(next?new URLSearchParams(next).toString():params.toString())
+  }
+  form.onsubmit=e=>e.preventDefault()
+  form.onreset=e=>{e.preventDefault();navigate('')}
+  document.getElementById('pair-swap')!.onclick=()=>{
+    const [left,right,fyA,fyB,metric]=['right','left','fyB','fyA','metric'].map(k=>field(k).value)
+    navigate(new URLSearchParams({left,right,fyA,fyB,metric}).toString())
+  }
+  addEventListener('popstate',render)
+  form.hidden=false
+  render()
+</script>
+<style>
+#compare-issuers{min-width:0;margin:28px 0 16px}
+#pair-filters:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px;border:1px solid var(--border);border-radius:8px;background:white;align-items:end}
+#pair-filters div{display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:12px}
+#pair-filters label{min-width:0;font-size:14px;font-weight:600}
+#pair-filters select,button{display:block;width:100%;margin-top:5px;border:1px solid var(--border-strong);background:white;color:var(--ink);font:inherit;padding:10px 6px;border-radius:4px;min-height:44px}
+button{cursor:pointer;font-size:14px}
+#pair-swap{background:var(--ink);color:white}
+.actions{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:12px}
+#pair-output :global(.offset){padding:10px 14px;border-left:4px solid #92400e;background:#fffbeb}
+#pair-output :global(.pair-summary){font-weight:600;font-variant-numeric:tabular-nums}
+#pair-output :global(.comparison small){display:block;font-size:12px;margin-top:4px}
+#pair-output :global(.comparison th:first-child){width:10%}
+#pair-output :global(.comparison td){text-align:right;font-variant-numeric:tabular-nums;padding:12px 9px}
+@media(max-width:800px){#pair-filters:not([hidden]){grid-template-columns:minmax(0,1fr);padding:12px}}
+</style>

@@ -1,4 +1,6 @@
 ---
+import FiscalPair from '../../components/FiscalPair.astro'
+import {margin,growth as annualGrowth} from '../../lib/fiscal.mjs'
 import Follow from '../../components/Follow.astro'
 import {outlookRecord} from '../../lib/outlooks.mjs'
 import outlooks from '../../data/outlooks.json'
@@ -8,11 +10,7 @@ import ledger from '../../data/quarters.json'
 import issuers from '../../data/issuers.json'
 const companies=Object.keys(issuers.companies).sort() as (keyof typeof issuers.companies)[]
 const money=(n:number|null)=>n==null?'Missing':(n/1e6).toLocaleString('en-US',{maximumFractionDigits:3})
-const margin=(r:any)=>r.income!=null&&r.revenue?100*r.income/r.revenue:null
-const growth=(r:any)=>{
-  const prior=ledger.find(p=>p.ticker===r.ticker&&p.year===r.year-1&&p.quarter===r.quarter)
-  return prior?.revenue&&r.revenue!=null?100*(r.revenue/prior.revenue-1):null
-}
+const growth=(r:any)=>annualGrowth(ledger,r)
 const pct=(n:number|null)=>n==null?'N/A':n.toFixed(1)+'%'
 const latest=companies.map(t=>ledger.filter(r=>r.ticker===t).at(-1)!)
 const comparable=latest.filter(r=>growth(r)!=null && r.operatingCash!=null)
@@ -45,6 +43,7 @@ const financialView={
     <p class="lead">Compare revenue growth with cash from operations. Amounts in USD millions. Each company uses its own fiscal calendar.</p>
     <p>{companies.map(t=><a href={'#'+t}>{t} · </a>)}<a download="financials.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download exact dollars</a></p>
   </div>
+  <FiscalPair />
   <Follow view={financialView}/>
   <p>Outlook histories · {companies.filter(t=>outlooks.some(r=>r.issuer===t)).map(t=><a href={'#outlook-'+t}>{t} · </a>)}<a href="/outlooks.csv" download>Download the disclosure history</a></p>
   <p>Backlog definitions differ across issuers. Each history uses the company’s own basis. A change in the forecast year, scope or measure starts a new comparison.</p>
