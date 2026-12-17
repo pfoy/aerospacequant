@@ -1,5 +1,426 @@
 [
   {
+    "slug": "ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite",
+    "title": "Ariane 6 Targets Dec. 18 Launch of Europe's Metop-SG B1 Weather Satellite",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T11:20:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic night scene of a tall white two-booster rocket standing on a tropical coastal launch pad, lit by floodlights, low clouds and humid air, dense green jungle around the pad, calm and still before launch, no people, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: a floodlit rocket on a jungle launch pad at night before liftoff",
+    "excerpt": "Arianespace targets 00:36 UTC on Dec. 18 for Ariane 6 flight VA272 carrying EUMETSAT's Metop-SG B1, the second Metop-SG satellite and a partner to NOAA's polar weather fleet.",
+    "keyTakeaways": [
+      "Ariane 6 flight VA272, in the two-booster Ariane 62 configuration, is set to launch Metop-SG B1 from Kourou no earlier than 00:36 UTC on December 18, 2026, Arianespace says; it is the eleventh Ariane 6 flight.",
+      "Airbus says the roughly four-ton satellite carries a scatterometer, radio occultation sounder, microwave imager, ice cloud imager and Argos-4, and will join Metop-SG A1 in a sun-synchronous orbit around 800 km up.",
+      "Metop-SG covers the mid-morning orbit of the NOAA-EUMETSAT Joint Polar System, with NOAA's JPSS satellites in the afternoon orbit, according to NOAA."
+    ],
+    "body": [
+      "Arianespace is targeting the launch of EUMETSAT's Metop-SG B1 weather satellite on an Ariane 6 from Europe's Spaceport in Kourou, French Guiana, no earlier than 00:36 UTC on December 18, 2026 (21:36 local time on December 17). Designated VA272, it is the eleventh flight of Ariane 6 and uses the two-booster Ariane 62 configuration, according to Arianespace. As of December 17, Launch Library 2 lists the same NET with status Go for Launch.",
+      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff. ESA's launch programme lists separation at 02:41 CET, which is 01:41 UTC, and ESA will stream the launch on YouTube from 00:10 UTC.",
+      "The satellite was developed under ESA's lead for EUMETSAT, which will operate it. Airbus, which built it, says the B-series satellite has a launch mass of around four tons and carries five payloads: a scatterometer, a radio occultation sounder, a microwave imager, an ice cloud imager and the Argos-4 data collection system. Each Metop-SG satellite has a nominal life of 7.5 years, extendable to 9.5 years, according to Airbus. B1 pairs with Metop-SG A1, which launched on August 13, 2025; ESA says the two operate in tandem, separated by 90 degrees.",
+      "The launch matters for U.S. forecasting too. Under a 2015 agreement, NOAA and EUMETSAT set up a Joint Polar System in which the Metop-SG series covers the mid-morning orbit and NOAA's JPSS satellites cover the afternoon orbit, according to NOAA's satellite service, NESDIS. When the two agencies signed their long-term cooperation agreement in 2013, NOAA said the shared polar satellite data form the backbone of all medium-range weather forecasts in the United States and Europe.",
+      "The flight comes two days after ArianeGroup named Caroline Arnoux interim Arianespace CEO, covered in AerospaceQuant's story on David Cavaillolès moving to Maiaspace, and follows a Commission official's statement that the EU signed a letter of agreement for 22 Ariane 6 launches to deploy IRIS².",
+      "Follow the VA272 countdown and other scheduled launches on AerospaceQuant's Global Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Arianespace: Arianespace to launch Europe's Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026 (Nov. 25, 2026)",
+        "url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
+      },
+      {
+        "label": "ESA: Watch live: MetOp-SG-B1 launch on Ariane 6 (Dec. 14, 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+      },
+      {
+        "label": "Airbus: Europe's new era of weather forecasting to continue with the launch of MetOp-SG B1 (Dec. 15, 2026)",
+        "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-europes-new-era-of-weather-forecasting-to-continue-with-the-launch-of-metop-sg-b1"
+      },
+      {
+        "label": "NOAA NESDIS: Metop Second Generation",
+        "url": "https://www.nesdis.noaa.gov/about/our-offices/office-of-space-weather-observations/metop-second-generation"
+      },
+      {
+        "label": "NOAA: NOAA, EUMETSAT sign long-term agreement for weather, climate monitoring (Aug. 28, 2013)",
+        "url": "https://www.noaa.gov/media-release/noaa-eumetsat-sign-long-term-agreement-for-weather-climate-monitoring"
+      },
+      {
+        "label": "Launch Library 2: Ariane 62 | Metop-SG B1 launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "VA272 launch timeline (UTC, per ESA and Arianespace)",
+          "items": [
+            {
+              "date": "Dec 18",
+              "title": "ESA webcast begins 00:10 UTC",
+              "detail": "ESA YouTube and ESA Web TV (01:10 CET)."
+            },
+            {
+              "date": "Dec 18",
+              "title": "Liftoff NET 00:36 UTC",
+              "detail": "21:36 local time on Dec. 17 from Kourou, Ariane 62 flight VA272."
+            },
+            {
+              "date": "Dec 18",
+              "title": "Metop-SG B1 separation about 01:41 UTC",
+              "detail": "About one hour and five minutes after liftoff, into a roughly 800 km sun-synchronous orbit."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "...the addition of B1 will complete the instrument suite for this second generation of low-Earth orbit weather satellites.",
+          "attribution": "Marc Steckling",
+          "role": "Head of Earth Observation, Science and Exploration, and Head of Space Germany, Airbus Defence and Space"
+        }
+      }
+    ],
+    "image": "/images/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg",
+    "title": "NASA's MUSE Solar Mission Targets Late 2027 Falcon 9 Launch From Vandenberg",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T11:14:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic view of a compact science spacecraft with a long rectangular telescope housing and folded solar panels on a test stand inside a bright white clean room, gold foil insulation on the sides, a large cylindrical thermal vacuum chamber with its round door open in the background, no people, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: a compact solar observatory spacecraft on a clean-room test stand beside an open thermal vacuum chamber",
+    "excerpt": "NASA says its $192 million MUSE heliophysics mission will launch on a SpaceX Falcon 9 from Vandenberg no earlier than late 2027, after the team assembled its two instruments.",
+    "keyTakeaways": [
+      "NASA said on December 15, 2026 that MUSE (Multi-slit Solar Explorer) will launch on a SpaceX Falcon 9 from Space Launch Complex 4 East at Vandenberg Space Force Base no earlier than late 2027.",
+      "The team has assembled the instruments and focused the 35-slit extreme ultraviolet spectrograph; thermal vacuum testing comes next, then integration onto the spacecraft.",
+      "NASA's update gives no launch contract value or award date. When NASA selected MUSE in February 2022, it put the mission's cost at $192 million."
+    ],
+    "body": [
+      "NASA's Multi-slit Solar Explorer, or MUSE, will launch on a SpaceX Falcon 9 from Space Launch Complex 4 East at Vandenberg Space Force Base in California, no earlier than late 2027, NASA said in a mission update posted on December 15, 2026. The team has finished assembling the spacecraft's instruments and has focused its spectrograph. The next step is thermal vacuum testing of the instruments, after which they will be integrated onto the spacecraft body.",
+      "NASA's update does not give a contract value or say when the launch was assigned to SpaceX, and AerospaceQuant did not find a separate NASA launch services award announcement for MUSE. Launch Library 2 lists the mission on a Falcon 9 Block 5 from SLC-4E with a placeholder date in the fourth quarter of 2027, marked To Be Determined, as of December 17, 2026.",
+      "MUSE carries two instruments. Its spectrograph splits extreme ultraviolet light from the Sun into its component wavelengths through 35 slits, where earlier solar spectrographs used a single slit, so it can measure conditions in the solar atmosphere and study flares and coronal mass ejections. An extreme ultraviolet imager takes high-resolution images of the corona to give context to the spectrograph's measurements. To focus the spectrograph, the team used a Penning ion source to produce extreme ultraviolet light and a photon sieve to focus it, according to NASA.",
+      "The Lockheed Martin Solar and Astrophysics Laboratory leads the mission, and the Lockheed Martin Advanced Technology Center is building the instruments and spacecraft with partner institutions. The University of California, Berkeley, is providing the mission operations center. The Explorers Program Office at NASA's Goddard Space Flight Center manages MUSE for the Heliophysics Division of NASA's Science Mission Directorate. The Norwegian Space Agency, the Italian Space Agency, the German Space Agency and the Max Planck Institute for Solar System Research are contributing.",
+      "NASA selected MUSE and HelioSwarm as Medium-Class Explorer missions on February 10, 2022, and put MUSE's cost at $192 million at the time. The principal investigator is Bart DePontieu of the Lockheed Martin Advanced Technology Center in Palo Alto, California. The mission is built to study what heats the Sun's corona and what drives the eruptions behind space weather.",
+      "MUSE joins a busy heliophysics queue. NASA also recently picked Rocket Lab and Impulse Space for its Geospace Dynamics Constellation space weather mission. Follow MUSE and the rest of the Vandenberg manifest on the AerospaceQuant launch tracker, and compare Falcon 9 with other vehicles on its vehicle page."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "MUSE milestones",
+          "items": [
+            {
+              "date": "Feb 10, 2022",
+              "title": "NASA selects MUSE",
+              "detail": "Picked with HelioSwarm as heliophysics Medium-Class Explorers; MUSE cost put at $192 million."
+            },
+            {
+              "date": "Dec 15, 2026",
+              "title": "Instruments assembled",
+              "detail": "Spectrograph focused; NASA confirms Falcon 9 from Vandenberg SLC-4E."
+            },
+            {
+              "date": "Next",
+              "title": "Thermal vacuum testing",
+              "detail": "Instrument tests, then integration onto the spacecraft body."
+            },
+            {
+              "date": "NET late 2027",
+              "title": "Launch",
+              "detail": "SpaceX Falcon 9, Space Launch Complex 4 East, Vandenberg Space Force Base."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "MUSE will help us fill crucial gaps in knowledge pertaining to the Sun-Earth connection",
+          "attribution": "Nicola Fox",
+          "role": "Then director, Heliophysics Division, NASA (February 2022)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA's MUSE Targets Late 2027 Launch, Assembles Key Instruments (Dec. 15, 2026)",
+        "url": "https://science.nasa.gov/blogs/muse/2026/12/15/nasas-muse-targets-late-2027-launch-assembles-key-instruments/"
+      },
+      {
+        "label": "NASA: New Sun Missions to Help NASA Better Understand Earth-Sun Environment (Feb. 10, 2022)",
+        "url": "https://www.nasa.gov/press-release/new-sun-missions-to-help-nasa-better-understand-earth-sun-environment"
+      },
+      {
+        "label": "NASA Science: MUSE mission page",
+        "url": "https://science.nasa.gov/mission/muse/"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5, MUSE (Multi-slit Solar Explorer)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/388a2d4d-7779-4967-a825-56e751cc5ced/"
+      }
+    ],
+    "image": "/images/nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "iata-says-rocket-launches-close-airspace-2-hours-each-wants-earlier-warning",
+    "title": "IATA Says Rocket Launches Close Airspace 2+ Hours, Wants Earlier Warning",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-17T11:14:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic view from a high hill at dusk over a busy coastal airport, several airliners parked at gates and one on the taxiway, while far out over the ocean a thin bright rocket exhaust trail climbs into the orange sky, no people, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: airliners at a coastal airport at dusk as a distant rocket trail climbs over the ocean",
+    "excerpt": "IATA's safety chief says US launch and reentry operations rose from 33 in 2020 to 204 in 2025, each closing airspace for just over two hours on average, and asks for earlier data.",
+    "keyTakeaways": [
+      "IATA's Nick Careen told the airline group's Global Media Days in Geneva on December 8 that the FAA licensed 204 commercial launch and reentry operations in 2025, up from 33 in 2020, and that its high-growth forecast tops 500 a year.",
+      "IATA says the FAA has cut the average launch airspace closure from more than four hours in 2018 to just over two hours, and cites ground stops at three Jamaican airports planned for a November 2026 Starship flight.",
+      "IATA asks for earlier launch and reentry data, closures released as soon as safe, and common international standards; its presentation does not single out SpaceX, though press coverage of the remarks did."
+    ],
+    "body": [
+      "With SpaceX's Starship Flight 16 set for no earlier than December 20 at 21:00 UTC from Starbase, Texas, according to Launch Library 2, the airline industry's main trade group wants governments to warn carriers about launch closures earlier and to reopen the airspace faster. Nick Careen, senior vice president for operations, safety and security at the International Air Transport Association (IATA), set out those demands in a presentation for IATA's Global Media Days in Geneva on December 8, 2026. In his speaker notes, which IATA published, he says commercial space launches \"are introducing another rapidly growing user of shared airspace.\"",
+      "Careen's figures are drawn from the FAA. He says the FAA licensed 204 commercial launch and reentry operations in the United States in 2025, up from 33 in 2020, and that under the FAA's high-growth forecast commercial space activity could exceed 500 operations a year over the coming decade. Each launch or reentry has to be fitted around normal air traffic, which can mean temporarily closing parts of the airspace and rerouting aircraft. IATA credits the FAA with cutting the average closure tied to a launch from more than four hours in 2018 to just over two hours.",
+      "The closures do not stay near the launch site, IATA says. For the November 2026 Starship launch, Jamaican authorities planned temporary ground stops at three international airports, with restrictions reaching across parts of the Caribbean because of the potential debris hazard. That flight was Starship Flight 15, which lifted off from Starbase on November 13 and ended with SpaceX catching the ship at the launch tower. Careen calls such steps necessary safety precautions that can still delay flights and break connections across airline networks.",
+      "IATA wants space traffic handled the way it says military airspace should be shared, with three priorities: launch and reentry information reaching airlines and air traffic control early enough to plan around it, airspace protected only where and for as long as needed and released as soon as it is safe, and common international procedures, data requirements and safety criteria, since launches increasingly affect more than one country. \"This is ultimately about integration, not restriction,\" the notes say.",
+      "The presentation does not name SpaceX. Coverage that followed was blunter: a December 14 report carried by Malaysia's Bernama news agency, citing The Telegraph, said SpaceX launches could cause chaos at airports worldwide and attributed to IATA the figure that each launch closes airspace for at least two hours. Secondary reports also say SpaceX pointed to a free launch notification service it offers airlines; AerospaceQuant could not check that statement against an original source.",
+      "The issue grows with cadence. SpaceX has a second Starship flight listed for no earlier than January 2027 in Launch Library 2, and is preparing its first Starship launch from Florida. Follow upcoming launch windows, in UTC, on the AerospaceQuant launch tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "FAA-licensed US commercial launch and reentry operations",
+          "categories": [
+            "2020",
+            "2025"
+          ],
+          "series": [
+            {
+              "name": "Operations",
+              "data": [
+                33,
+                204
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Commercial launch and reentry operations licensed by the FAA, as cited by IATA's Nick Careen in his Global Media Days presentation, Geneva, Dec. 8, 2026. IATA says the FAA's high-growth forecast exceeds 500 a year over the coming decade."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This is not aviation versus space. Both need access to the skies. The challenge is making sure one can grow without unnecessarily disrupting the other.",
+          "attribution": "Nick Careen",
+          "role": "SVP Operations, Safety and Security, IATA (Global Media Days speaker notes, Dec. 8, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "IATA: Safe Flight Operations in a more fragmented and conflicted world, Nick Careen, Global Media Days 2026 (PDF, Dec. 8, 2026)",
+        "url": "https://www.iata.org/en/iata-repository/pressroom/presentations/safe-flight-operations-gmd-2026/"
+      },
+      {
+        "label": "IATA pressroom (Global Media Days held in Geneva on Dec. 8, 2026)",
+        "url": "https://www.iata.org/en/pressroom/"
+      },
+      {
+        "label": "Bernama: SpaceX Rocket Launches Could Cause Chaos At Airports Worldwide - Reports (Dec. 14, 2026)",
+        "url": "https://www.bernama.com/en/world/news.php?id=2647913"
+      },
+      {
+        "label": "Launch Library 2: upcoming Starship launches",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Starship"
+      }
+    ],
+    "image": "/images/iata-says-rocket-launches-close-airspace-2-hours-each-wants-earlier-warning-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "army-puts-5-huntsville-firms-on-967m-d3i-ii-domain-2-vehicle",
+    "title": "Army Puts 5 Huntsville Firms on $967M D3I II Missile Defense R&D Vehicle",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T11:12:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic interior of a dim military research lab at night, rows of server racks and large wall displays showing abstract radar tracks and data plots, an empty swivel chair at a cluttered engineering desk with circuit boards and a missile seeker model under a lamp, cool blue light, no people, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: a dim research lab with server racks, wall displays of abstract radar tracks and an engineering desk holding circuit boards.",
+    "excerpt": "Photon Aflux, Intrepid, Signature Data Solutions, Koda and PeopleTec won spots on the SMDC D3I II Domain 2 vehicle, listed at $967.29M with a $2.05B cumulative face value.",
+    "keyTakeaways": [
+      "Five Huntsville, Alabama companies won spots on the Army's Design, Development, Demonstration and Integration II (D3I II) Domain 2 contract for Space and Missile Defense Command, in the Pentagon contract announcement of December 16, 2026.",
+      "The listing gives a contract value of $967,289,051 and a total cumulative face value of $2,052,430,943, the figure behind the \"$2.1B\" headlines; the five firms compete for each order through December 31, 2034.",
+      "The Army received 18 bids; Domain 2 covers information integration and data exploitation and replaces a 2016 vehicle that went to six small businesses with a $504 million ceiling."
+    ],
+    "body": [
+      "The Army has picked five Huntsville, Alabama companies for the second-generation Design, Development, Demonstration and Integration (D3I II) Domain 2 contract, which buys research and engineering work for the U.S. Army Space and Missile Defense Command (SMDC). The awards appeared in the Pentagon's contract announcement of December 16, 2026, as reproduced by ClearanceJobs and The Defense Watch. The winners are Photon Aflux LLC, Intrepid LLC, Signature Data Solutions LLC, Koda Technologies Inc. and PeopleTec Inc.",
+      "The announcement lists a contract value of $967,289,051 across cost-no-fee, cost-plus-fixed-fee and firm-fixed-price line items, and a total cumulative face value of $2,052,430,943. That second number is the one trade headlines rounded to $2.1 billion. Neither is money paid out: the five companies will compete for each order, and work locations and funding will be set order by order, so there is no guaranteed equal share. Bids were solicited online and 18 were received. The estimated completion date is December 31, 2034, and Army Contracting Command at Redstone Arsenal is the contracting activity.",
+      "In the listing as reproduced by ClearanceJobs, Photon Aflux, Signature Data Solutions, Koda Technologies and PeopleTec are marked as small businesses; Intrepid is not marked. The contract numbers run from W9113M-27-D-A001 for Photon Aflux to W9113M-27-D-A005 for PeopleTec.",
+      "Domain 2 covers information integration and data exploitation. Under it, the awardees will design, develop, demonstrate and integrate products for SMDC and, according to The Defense Watch, for U.S. Strategic Command, other combatant commands, the military services and other government agencies.",
+      "The vehicle is a recompete. When the Army released the solicitation in January 2024, Washington Technology reported that D3I II Domain 2 would be a small-business set-aside with a $2.05 billion ceiling shared among all awardees over a five-year base and a five-year option, combining Domains 2 and 3 of the 2016 contract. Its unrestricted sibling, Domain 1, was pegged at about $2.57 billion. Incumbents on the old domains included Colsa, CybEx, Decisive Analytics, MEI Technologies and Team SdA. The original D3I Domain 2, awarded in February 2016, went to six small businesses with a total potential ceiling of $504 million, according to the Army.",
+      "None of the incumbents Washington Technology named in 2024 appear on the new Domain 2 list, which is made up entirely of Huntsville firms. Values and contract details above are as reported from the Pentagon listing; AerospaceQuant could not retrieve the original announcement directly. For the large primes that hold most missile defense production work, see the Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "D3I II Domain 2 awardees in the Pentagon contract announcement of Dec. 16, 2026, as reproduced by ClearanceJobs. The listing gives one contract value of $967,289,051 (cumulative face value $2,052,430,943); orders are competed among the five.",
+          "headers": [
+            "Contractor",
+            "Location",
+            "Contract number",
+            "Small business in listing",
+            "Work through"
+          ],
+          "rows": [
+            [
+              "Photon Aflux LLC",
+              "Huntsville, Ala.",
+              "W9113M-27-D-A001",
+              "Yes",
+              "Dec. 31, 2034 (est.)"
+            ],
+            [
+              "Intrepid LLC",
+              "Huntsville, Ala.",
+              "W9113M-27-D-A002",
+              "Not marked",
+              "Dec. 31, 2034 (est.)"
+            ],
+            [
+              "Signature Data Solutions LLC",
+              "Huntsville, Ala.",
+              "W9113M-27-D-A003",
+              "Yes",
+              "Dec. 31, 2034 (est.)"
+            ],
+            [
+              "Koda Technologies Inc.",
+              "Huntsville, Ala.",
+              "W9113M-27-D-A004",
+              "Yes",
+              "Dec. 31, 2034 (est.)"
+            ],
+            [
+              "PeopleTec Inc.",
+              "Huntsville, Ala.",
+              "W9113M-27-D-A005",
+              "Yes",
+              "Dec. 31, 2034 (est.)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ClearanceJobs: Army awards $967 million missile-defense integration contract to five Alabama firms (Dec. 16, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/16/army-awards-967-million-missile-defense-integration-contract-to-five-alabama-firms/"
+      },
+      {
+        "label": "The Defense Watch: U.S. Army Awards $967 Million Contract for Space and Missile Defense Development",
+        "url": "https://thedefensewatch.com/cyber-space-defense/us-army-967-million-space-defense-contract/"
+      },
+      {
+        "label": "Washington Technology: Army reveals first solicitation for $4B in R&D services recompetes (Jan. 9, 2024)",
+        "url": "https://washingtontechnology.com/contracts/2024/01/army-reveals-first-solicitation-4b-rd-services-recompetes/393187/"
+      },
+      {
+        "label": "U.S. Army: D3I Domain 2 contract awarded (Feb. 19, 2016)",
+        "url": "https://www.army.mil/article/162671/D3I_Domain_2_contract_awarded/"
+      }
+    ],
+    "image": "/images/army-puts-5-huntsville-firms-on-967m-d3i-ii-domain-2-vehicle-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "germany-clears-2-7b-euro-buy-of-two-missile-early-warning-satellites",
+    "title": "Germany Clears €2.7B for Two Airbus-Built Missile Early-Warning Satellites",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-17T11:12:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic view of a large boxy satellite with folded solar arrays and a cylindrical infrared telescope payload standing on a test stand inside a bright white clean room, foil-wrapped panels, cranes overhead, no people, no text, no logos, no insignia, no flags",
+    "imageAlt": "Illustration: a boxy satellite with folded solar arrays and a cylindrical infrared telescope on a test stand in a white clean room.",
+    "excerpt": "The Bundestag budget committee approved Satellite Based Missile Detection on Dec. 16, hartpunkt reports: two geostationary infrared satellites from Airbus and OHB for about €2.7B.",
+    "keyTakeaways": [
+      "The Bundestag budget committee on December 16, 2026 approved the €25 million submission for Satellite Based Missile Detection (SBMD), a roughly €2.7 billion program for two geostationary infrared early-warning satellites, German defense outlet hartpunkt reported.",
+      "Airbus Defence and Space is the prime contractor and supplies the sensors, with OHB as subcontractor for the satellite bus; the money also covers ground infrastructure and flight operations.",
+      "Today the U.S. is the only NATO member with full space-based ballistic missile warning and gives the Bundeswehr only data unsuitable for directly cueing interceptors, hartpunkt reported; initial capability is planned for 2031."
+    ],
+    "body": [
+      "Germany is buying its own satellites to spot ballistic missile launches. The Bundestag's budget committee on Wednesday, December 16, 2026 approved the government's submission for Satellite Based Missile Detection (SBMD), German defense news site hartpunkt reported the same day. The program, worth about 2.7 billion euros, covers two geostationary surveillance satellites plus the ground infrastructure and support for flight operations. Airbus Defence and Space is the prime contractor and responsible for the sensors, with OHB as subcontractor supplying the satellite bus, according to hartpunkt.",
+      "The item, listed as \"Entwicklung und Beschaffung des satellitengestützten Frühwarnsystems Satellite Based Missile Detection (SBMD)\" (development and procurement of the satellite-based early-warning system SBMD), also appears as BMF submission No. 281/2026 on the agenda of the Bundestag defense committee's 45th session that morning. Neither Airbus, OHB nor the Defense Ministry had issued a statement on the approval when AerospaceQuant checked, and no contract signing has been reported.",
+      "The satellites carry infrared sensors meant to detect a missile in its boost phase, track it until burnout and classify it, hartpunkt reported. That is the job U.S. early-warning satellites do for NATO today. According to hartpunkt, the United States is the only NATO country with comprehensive space-based ballistic missile reconnaissance, and it supplies the Bundeswehr only with data that is not suitable for directly cueing air defense systems. The Defense Ministry's reasoning, as quoted by hartpunkt, is that missile defense is not achievable without satellite-based early warning and target cueing. Euronews, reporting before the vote, linked the satellite data to air defense systems such as Arrow 3 and IRIS-T.",
+      "Timing is later than first hoped. In November, hartpunkt reported that negotiations were largely concluded and that, given three to four years to build geostationary satellites, a first detection capability might come in 2029 or 2030. Its December report, citing Der Spiegel, puts initial operational capability in 2031 and full operational capability two years later. Germany is not alone: under the French-German JEWEL cooperation, France plans its own geostationary infrared detection satellite before 2035 and mobile UHF early-warning radars, hartpunkt reported in November. hartpunkt also reported that the ministry is exploring a separate low Earth orbit constellation that might also see hypersonic weapons.",
+      "The approval came in the committee's last regular session of 2026, which released more than 20 billion euros across 15 procurement submissions, according to a second hartpunkt report. Lawmakers were less generous with the rest of the space portfolio: of a 6.7 billion euro package of five projects managed by the German Aerospace Center (DLR), they approved only about 400 million euros for the R2ST launch services project, holding back APOLLO, SIMON, GISMO and CoSpaCa for further committee review. The same session cleared 75 Leopard 2 A8 tanks, Taurus Neo missile funding and more than 8 billion euros for artillery and rocket artillery ammunition. Elbit said on December 17 that the defense and budget committees had approved its EXTRA missiles; see AerospaceQuant's story on the Bundestag EXTRA vote.",
+      "The decision lands as Washington debates the cost of its own missile defense architecture; see AerospaceQuant's report on the Congressional Budget Office's Golden Dome space interceptor estimates. For listed U.S. contractors in missile warning and defense, see the Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Germany's SBMD early-warning satellite timeline",
+          "items": [
+            {
+              "date": "Nov 17, 2026",
+              "title": "Talks largely concluded",
+              "detail": "hartpunkt reports Airbus as prime, OHB as subcontractor, and a first capability possibly in 2029 or 2030."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "Budget committee approval",
+              "detail": "Bundestag budget committee approves the SBMD submission, about 2.7 billion euros (hartpunkt)."
+            },
+            {
+              "date": "2031",
+              "title": "Initial operational capability",
+              "detail": "Planned, per Der Spiegel as cited by hartpunkt."
+            },
+            {
+              "date": "2033",
+              "title": "Full operational capability",
+              "detail": "Two years after initial capability (hartpunkt, citing Der Spiegel)."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "hartpunkt: Bundeswehr erhält zwei Frühwarnsatelliten für die Raketenabwehr (Dec. 16, 2026)",
+        "url": "https://www.hartpunkt.de/bundeswehr-erhaelt-zwei-fruehwarnsatelliten-fuer-die-raketenabwehr/"
+      },
+      {
+        "label": "Deutscher Bundestag, Verteidigungsausschuss: agenda of the 45th session, Dec. 16, 2026 (item BMF-Vorlage Nr. 281/2026, SBMD)",
+        "url": "https://www.bundestag.de/resource/blob/1244554/to_45-sitzung_16-12-2026.pdf"
+      },
+      {
+        "label": "hartpunkt: Haushaltsausschuss gibt mehr als 20 Milliarden Euro für 15 Rüstungsvorhaben frei (Dec. 16, 2026)",
+        "url": "https://www.hartpunkt.de/haushaltsausschuss-gibt-mehr-als-20-milliarden-euro-fuer-15-ruestungsvorhaben-frei/"
+      },
+      {
+        "label": "DefenceMatters: German MPs Clear €2.7 Billion for Missile-Warning Satellites (Dec. 17, 2026)",
+        "url": "https://defencematters.eu/germany-2-7-billion-missile-warning-satellites/"
+      },
+      {
+        "label": "hartpunkt: Bundeswehr: Beschaffung von Frühwarnsatelliten zur Erkennung ballistischer Raketen auf gutem Weg (Nov. 17, 2026)",
+        "url": "https://www.hartpunkt.de/bundeswehr-beschaffung-von-fruehwarnsatelliten-zur-erkennung-ballistischer-raketen-auf-gutem-weg/"
+      },
+      {
+        "label": "Euronews: Satelliten sollen schützen: Bundeswehr plant Frühwarnsystem aus dem All (Dec. 16, 2026)",
+        "url": "https://de.euronews.com/2026/12/16/satelliten-bundeswehr-plant-fruhwarnsystem-weltraum"
+      }
+    ],
+    "image": "/images/germany-clears-2-7b-euro-buy-of-two-missile-early-warning-satellites-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "bundestag-panels-clear-elbit-extra-missile-buy-and-german-production-line",
     "title": "Bundestag Panels Clear Elbit EXTRA Missile Buy and German Production Line",
     "category": "Defense Programs & Contracts",
@@ -730,37 +1151,37 @@
   },
   {
     "slug": "spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg",
-    "title": "SpaceX Readies USSF-491, Eighth Space Data Network Launch, at Vandenberg",
+    "title": "SpaceX Launches USSF-491, Eighth Space Data Network Flight, at Vandenberg",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-17T01:45:00Z",
     "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "Photorealistic night scene of a recovery droneship floating on a calm dark Pacific Ocean far offshore, its flat deck lit by floodlights, faint glow on the horizon, light sea mist, no text, no logos, no people",
     "imageAlt": "Illustration: a floodlit rocket recovery droneship waiting on a dark, calm ocean at night",
-    "excerpt": "Falcon 9 is set to launch the classified USSF-491 mission from Vandenberg no earlier than 04:16 UTC on Dec. 17, the eighth flight for the Space Force's SDN Backbone network.",
+    "excerpt": "Falcon 9 launched the classified USSF-491 mission from Vandenberg at 06:19 UTC on Dec. 17, the eighth flight for the Space Force's SDN Backbone network, and its booster landed at sea.",
     "keyTakeaways": [
-      "SpaceX is targeting the classified USSF-491 mission from Space Launch Complex 4E at Vandenberg Space Force Base, with a four-hour window opening at 8:16 p.m. PT on December 16 (04:16 UTC on December 17); Launch Library 2 lists it Go for Launch.",
-      "Launch Library 2 and Spaceflight Now say the payload is a batch of satellites for the Space Force's Space Data Network (SDN) Backbone; Spaceflight Now counts seven earlier SDN launches since August 16.",
-      "Booster B1093 is flying for the 19th time and is planned to land on the Of Course I Still Love You droneship in the Pacific, according to SpaceX."
+      "Falcon 9 launched the classified USSF-491 mission from Space Launch Complex 4E at Vandenberg Space Force Base at 10:19 p.m. PT on December 16 (06:19 UTC on December 17), SpaceX said; Launch Library 2 lists it as Launch Successful.",
+      "Launch Library 2 and Spaceflight Now say the payload is a batch of satellites for the Space Force's Space Data Network (SDN) Backbone; Spaceflight Now counts seven earlier SDN launches since August 16, making this the eighth.",
+      "Booster B1093 flew for the 19th time and landed on the Of Course I Still Love You droneship in the Pacific, according to SpaceX."
     ],
     "body": [
-      "Update (Dec 17): Launch Library 2 moved the target liftoff time to 06:19:16 UTC on December 17 (10:19 p.m. PT on December 16), about two hours into the four-hour window that SpaceX lists as opening at 04:16 UTC. The mission is still listed Go for Launch.",
-      "SpaceX is preparing to launch the classified USSF-491 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California. SpaceX's mission page says the four-hour launch window opens at 8:16 p.m. PT on Wednesday, December 16, which is 04:16 UTC on December 17, with a backup opportunity at 6:07 p.m. PT on December 17 (02:07 UTC on December 18). As of its 03:50 UTC update on December 17, Launch Library 2 lists liftoff no earlier than 06:19:16 UTC on December 17, later in the same window (it had shown 04:16:56 UTC), with status Go for Launch. Spaceflight Now noted at 19:26 UTC on December 16 that SpaceX had pushed back the launch time; Launch Library 2 had earlier listed a 02:21 UTC opening.",
+      "Update (Dec 17): Falcon 9 launched USSF-491 from Space Launch Complex 4E at Vandenberg Space Force Base at 10:19 p.m. PT on Wednesday, December 16 (06:19 UTC on December 17), SpaceX said on its mission page, and the first stage, on its 19th flight, landed on the Of Course I Still Love You droneship in the Pacific Ocean. SpaceX's post-launch timeline puts the landing about 8 minutes 22 seconds after liftoff. Launch Library 2 records the flight as Launch Successful at 06:19:16 UTC. Neither SpaceX nor the Space Force has said anything about the payload or its deployment; SpaceX's timeline lists all times as approximate.",
+      "SpaceX launched the classified USSF-491 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California. Before launch, SpaceX's mission page listed a four-hour window opening at 8:16 p.m. PT on Wednesday, December 16, which is 04:16 UTC on December 17, with a backup opportunity at 6:07 p.m. PT on December 17. Launch Library 2 moved its target to 06:19:16 UTC, about two hours into that window, and liftoff came at that time. Spaceflight Now noted at 19:26 UTC on December 16 that SpaceX had pushed back the launch time; Launch Library 2 had earlier listed a 02:21 UTC opening.",
       "SpaceX does not describe the payload. Launch Library 2 lists the flight as a Government/Top Secret mission to low Earth orbit carrying a batch of Starshield satellites for the Space Data Network (SDN) Backbone, and Spaceflight Now reports that the launch carries satellites for that constellation, which it describes as a proliferated low Earth orbit network moving data over laser links for tactical and broadband military communications. Neither SpaceX nor the Space Force has said how many satellites are aboard.",
-      "Spaceflight Now counts seven earlier SDN Backbone launches, all from Vandenberg: USSF-366 on August 16, USSF-153 on September 10, USSF-385 on September 26, USSF-432 on November 7, USSF-627 on November 12, USSF-317 on November 21 and USSF-380 on November 30, which would make USSF-491 the eighth. It quotes Dr. Erich Hernandez-Baquero, Assistant Secretary of the Air Force for Space Acquisition, saying that \"these first satellites are built on the Starshield satellite bus,\" and Air Force Secretary Troy Meink telling the Space Force Association's SpacePower Conference on December 9 that the service is expanding the network \"really at a blistering pace.\"",
+      "Spaceflight Now counts seven earlier SDN Backbone launches, all from Vandenberg: USSF-366 on August 16, USSF-153 on September 10, USSF-385 on September 26, USSF-432 on November 7, USSF-627 on November 12, USSF-317 on November 21 and USSF-380 on November 30, which makes USSF-491 the eighth. It quotes Dr. Erich Hernandez-Baquero, Assistant Secretary of the Air Force for Space Acquisition, saying that \"these first satellites are built on the Starshield satellite bus,\" and Air Force Secretary Troy Meink telling the Space Force Association's SpacePower Conference on December 9 that the service is expanding the network \"really at a blistering pace.\"",
       "The satellites come from a $2.29 billion award that the Portfolio Acquisition Executive for Space-Based Sensing and Targeting made to SpaceX on May 26, with prototype capability expected to be established by the end of 2027, according to Spaceflight Now. No public source we found says which National Security Space Launch lane or task order covers the USSF-491 launch itself, or what it is worth.",
-      "SpaceX says this is the 19th flight for the first-stage booster, B1093 according to Launch Library 2, which previously launched SDA-T1TL-B, SDA-T1TL-C, Transporter-16 and 15 Starlink missions. After stage separation it is planned to land on the Of Course I Still Love You droneship in the Pacific about eight and a half minutes after liftoff, per SpaceX's timeline. SpaceX warns that residents of Santa Barbara, San Luis Obispo and Ventura counties may hear one or more sonic booms.",
-      "USSF-491 follows the classified USSF-321 launch from the same pad on December 14, covered in AerospaceQuant's story on SpaceX's USSF-321 launch and $93 million SDA-5 award, and comes days after the nominee to lead U.S. Space Command told senators that U.S. commanders, not SpaceX, will run Starshield.",
-      "Follow USSF-491 and other scheduled national security launches on AerospaceQuant's Global Launch Manifest."
+      "SpaceX says this was the 19th flight for the first-stage booster, B1093 according to Launch Library 2, which previously launched SDA-T1TL-B, SDA-T1TL-C, Transporter-16 and 15 Starlink missions. Before launch, SpaceX had warned that residents of Santa Barbara, San Luis Obispo and Ventura counties might hear one or more sonic booms.",
+      "USSF-491 followed the classified USSF-321 launch from the same pad on December 14, covered in AerospaceQuant's story on SpaceX's USSF-321 launch and $93 million SDA-5 award, and came days after the nominee to lead U.S. Space Command told senators that U.S. commanders, not SpaceX, will run Starshield.",
+      "Follow upcoming national security launches on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
       {
-        "label": "Launch Library 2: USSF-491 launch record (updated 03:50 UTC Dec. 17)",
-        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
+        "label": "SpaceX: USSF-491 mission page (post-launch update, Dec. 16 PT)",
+        "url": "https://www.spacex.com/launches/ussf491"
       },
       {
-        "label": "SpaceX: USSF-491 mission page",
-        "url": "https://www.spacex.com/launches/ussf491"
+        "label": "Launch Library 2: USSF-491 launch record (Launch Successful, updated 07:56 UTC Dec. 17)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/05ffd064-8ad7-417e-a36c-905f046c602f/"
       },
       {
         "label": "Spaceflight Now: Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force (Dec. 16, 2026)",
@@ -771,17 +1192,22 @@
       {
         "after": 0,
         "agenda": {
-          "title": "USSF-491 launch windows (UTC)",
+          "title": "USSF-491 launch timeline (UTC)",
           "items": [
             {
               "date": "Dec 17",
-              "title": "Primary window opens 04:16 UTC",
-              "detail": "Four-hour window from SLC-4E, Vandenberg (8:16 p.m. PT Dec. 16), per SpaceX; Launch Library 2 NET 04:16:56 UTC."
+              "title": "Window opens 04:16 UTC",
+              "detail": "Four-hour window from SLC-4E, Vandenberg (8:16 p.m. PT Dec. 16), per SpaceX."
             },
             {
-              "date": "Dec 18",
-              "title": "Backup opportunity 02:07 UTC",
-              "detail": "6:07 p.m. PT on Dec. 17, per SpaceX."
+              "date": "Dec 17",
+              "title": "Liftoff 06:19 UTC",
+              "detail": "10:19 p.m. PT Dec. 16, per SpaceX; Launch Library 2 lists 06:19:16 UTC, Launch Successful."
+            },
+            {
+              "date": "Dec 17",
+              "title": "Booster lands about 06:27 UTC",
+              "detail": "B1093 on Of Course I Still Love You, about T+8:22 per SpaceX's approximate timeline."
             }
           ]
         }
@@ -797,7 +1223,7 @@
     ],
     "image": "/images/spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-17T04:15:00Z"
+    "updatedAt": "2026-12-17T11:15:00Z"
   },
   {
     "slug": "nasas-x-59-completes-50th-flight-moves-toward-sonic-thump-measurements",
@@ -8562,8 +8988,9 @@
       "Before the approval, Rocket Lab told the FCC in a December 9 letter that next-generation Iridium satellites would go from 48 beams to more than 1,000, per reports on the filing; those are company projections."
     ],
     "body": [
+      "Update (Dec 17): AerospaceQuant has now read the FCC's December 15 order (DA 26-1346). It was signed by the chiefs of the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, and it explicitly denies requests from SpaceX, Ligado and Globalstar to withhold approval, defer action or attach conditions. The grant is conditioned on continued compliance with Iridium's 2001 and 2011 Letters of Agreement with the Justice Department, the FBI and the Department of Homeland Security. Petitions for reconsideration can be filed within 30 days. Rocket Lab had said the deal would close on or about December 17; it had not confirmed closing in a source we could read at publication.",
       "Update (Dec 16): The deal is now set to close this week. In a Form 8-K filed with the SEC on December 15, Rocket Lab said that with the FCC's approval, \"all required regulatory approvals to complete the Transaction have now been received,\" and that the acquisition is expected to close on or about December 17, 2026, subject to the remaining customary closing conditions. That is earlier than the 2027 closing Rocket Lab had pointed to in its third-quarter report.",
-      "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions, and AerospaceQuant has not reviewed the order itself. In its quarterly report for the period ended September 30, Rocket Lab had said the transaction also required certain foreign regulatory approvals and was expected to close in 2027; that timetable has since moved up (see the Dec. 16 update above).",
+      "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions; the order itself does (see the Dec. 17 update above). In its quarterly report for the period ended September 30, Rocket Lab had said the transaction also required certain foreign regulatory approvals and was expected to close in 2027; that timetable has since moved up (see the Dec. 16 update above).",
       "Rocket Lab had asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contained no opposition and no transaction-specific harm. SpaceX and Globalstar both filed in the docket.",
       "The two companies signed the merger agreement on June 28, 2026. Rocket Lab's quarterly report for the period ended September 30 says it agreed to buy all outstanding Iridium shares for $54 per share in a cash and stock transaction, an enterprise value of about $8.0 billion, requiring more than $3.0 billion in cash. Iridium runs a 66-satellite low Earth orbit constellation providing mobile-satellite service in the 1617.775-1626.5 MHz band to more than 2.55 million subscribers, according to the FCC's public notice.",
       "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
@@ -8571,6 +8998,10 @@
       "Model L-band, S-band and Ku-band link margins and path loss in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "sources": [
+      {
+        "label": "FCC order DA 26-1346: RL Space acquisition of Iridium approved, SpaceX/Ligado/Globalstar requests denied (Dec 15, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1346A1.pdf"
+      },
       {
         "label": "Rocket Lab Form 8-K, Item 8.01: FCC approval received, closing expected on or about Dec. 17, 2026 (SEC EDGAR, filed Dec 15, 2026)",
         "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm"
@@ -8605,7 +9036,7 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-16T01:45:00Z",
+    "updatedAt": "2026-12-17T11:45:00Z",
     "exhibits": [
       {
         "after": 0,
