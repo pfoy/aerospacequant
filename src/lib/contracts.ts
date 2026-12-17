@@ -1,13 +1,8 @@
 import full from '../data/prime-months.json'
 import orders from '../data/obligations.json'
-export const money=(c:number)=>(c/100).toLocaleString('en-US',{style:'currency',currency:'USD'})
+import {change,quote} from './contract-share.mjs'
+export {money,change,pp,share} from './contract-share.mjs'
 export const codes={A:'Blanket purchase agreement calls',B:'Purchase orders',C:'Delivery orders',D:'Definitive contracts'}
-export const share=(value:number,total:number)=>total?100*value/total:null
-export function change(values:number[],totals:number[]){
-  const [a,b]=values.map((v,i)=>share(v,totals[i]))
-  return a===null||b===null?null:b-a
-}
-export const pp=(value:number|null)=>value===null?'N/A':(value>0?'+':'')+value.toFixed(3)
 type Prime=[string,string,number[]]
 type Agency=[string,number[]]
 export function summary(onlyOrders:boolean){
@@ -20,9 +15,6 @@ export function summary(onlyOrders:boolean){
   return {services,primes,table,totals:report.total}
 }
 
-function quote(v:string){
-  return '"'+(/^[=+@-]/.test(v)?"'":'')+v.replaceAll('"','""')+'"'
-}
 export function csv(onlyOrders:boolean){
   const {services,primes,totals}=summary(onlyOrders)
   const files=onlyOrders?orders.file:full.sources.map(s=>s.file).join(' ')

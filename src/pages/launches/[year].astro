@@ -1,13 +1,14 @@
 ---
+import '../../styles/comparison.css'
 import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import {latestYear,releases} from '../../lib/releases'
-import {dimensions,options,draw,compare,familyOptions} from '../../lib/annual.mjs'
+import {dimensions,options,draw,closedMonths,familyOptions} from '../../lib/annual.mjs'
 export function getStaticPaths(){
   return releases.map(data=>({params:{year:String(data.year)},props:{data}}))
 }
 const {data}=Astro.props
-const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
+const last=closedMonths(data).at(-1)
 ---
 <BaseLayout title={data.year+' orbital launches by provider, vehicle and site'} description="Compare orbital attempts across matched UTC months and inspect the underlying launch reports.">
   <article class="ledger">
@@ -22,15 +23,17 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
     <form id="filters" hidden>
       {Object.entries(dimensions).map(([k,label])=><label>{label}<select name={k}><option value="">All</option>{options(data.rows,k).map(v=><option>{v}</option>)}</select></label>)}
       <label>LL2 family<select name="family"><option value="">All</option>{familyOptions(data.rows).map(v=><option>{v}</option>)}</select></label>
+      <label>UTC month<select name="month"><option value="">All closed months</option>{closedMonths(data).map((label,i)=><option value={String(i+1).padStart(2,'0')}>{label}</option>)}</select></label>
       <label>Group by<select name="by">{Object.entries(dimensions).map(([k,v])=><option value={k}>{v}</option>)}</select></label>
       <label><input name="exclude" type="checkbox" value="1"/> Exclude SpaceX</label>
       <button type="reset">Reset filters</button><a id="export" download={data.year+'-attempts.csv'}>Download CSV</a>
     </form>
     <Follow />
     <div class="report-status" role="status" aria-atomic="true"></div>
-    <div id="report" set:html={draw(data,new URLSearchParams())}/>
+    <div id="report" tabindex="-1" set:html={draw(data,new URLSearchParams(),false)}/>
     <h2>How to read this comparison</h2>
     <p>Each distinct orbital attempt in the LL2 previous feed counts once by UTC NET date. Geography and site refer to the launch location. Both years use identical filters. Change is the later count minus the earlier count. A provider absent in one window contributes zero there.</p>
+    <p>Choose a month to compare its attempts in both years. Increases and decreases sum the signed changes for the selected grouping. The CSV includes a separate monthly breakdown for that grouping. Each breakdown counts the same attempts, so use one at a time.</p>
     <p>A vehicle can belong to several LL2 families. Choose one family to count each matching attempt once. Adding overlapping families would count some attempts twice. Unmapped means LL2 supplied no family. Expand the attempt lists to check names and IDs against each source.</p>
     <p>Contributions describe volume. They cannot establish causes, payload mass or future performance. The source may revise older records. <a href={data.batches[0].pages[0]}>Prior refresh query</a> · <a href={data.batches[1].pages[0]}>Current refresh query</a></p>
     <script type="application/json" id="ledger" set:html={JSON.stringify({...data,rows:data.rows.map(({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal}:any)=>({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal}))}).replaceAll('<','\\u003c')}/>
@@ -61,13 +64,29 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
       }
     }
     window.dispatchEvent(new Event('viewchange'))
+    const views=Array.from(output.querySelectorAll<HTMLInputElement>('input:checked'),el=>[el.name,el.value])
     output.innerHTML=draw(data,params)
+    for(const input of output.querySelectorAll<HTMLInputElement>('input[type=radio]')){
+      if(views.some(([key,value])=>input.name===key && input.value===value))input.checked=true
+    }
     document.querySelector('.report-status')!.textContent=output.querySelector('.score')?.textContent||''
-    link.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv(data,params))
+    link.hidden=!output.querySelector('.compare')
+    if(link.hidden)link.removeAttribute('href')
+    else link.href='data:text/csv;charset=utf-8,'+encodeURIComponent(csv(data,params))
   }
+  output.addEventListener('click',event=>{
+    const anchor=(event.target as Element).closest<HTMLAnchorElement>('a[data-period]')
+    if(!anchor||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return
+    event.preventDefault()
+    history.pushState(null,'',anchor.pathname+anchor.search)
+    render()
+    output.focus({preventScroll:true})
+    output.scrollIntoView?.({block:'start'})
+  })
   form.onsubmit=e=>e.preventDefault()
   form.onchange=()=>{
     const url=new URL(location.href)
+    url.hash=''
     url.search=''
     for(const [key,v] of new FormData(form))if(v)url.searchParams.set(key,String(v))
     url.search=cohortParams(url.search).toString()
@@ -90,12 +109,23 @@ const last=compare(data,new URLSearchParams()).months.at(-1)?.[0]
 .ledger select,.ledger button {display:block;width:100%;padding:11px;background:white;border:1px solid var(--border-strong);font:inherit;border-radius:5px}
 .ledger button {background:var(--ink);color:white;cursor:pointer}
 .ledger .score {background:#0d3042;color:white;padding:20px;margin:20px 0 12px;font-variant-numeric:tabular-nums}
+.ledger #report {scroll-margin-top:80px}
+.ledger .score a {color:white;text-decoration:underline}
+.ledger .score>div {margin-top:8px;font-size:14px}
+.ledger .split {font-variant-numeric:tabular-nums;font-weight:600}
+.ledger .drivers {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:16px 0}
+.ledger .drivers div {border-top:2px solid var(--teal);padding-top:8px}
+.ledger .drivers div+div {border-color:#a34518}
+.ledger .drivers dt {font-size:14px;color:var(--ink-secondary)}
+.ledger .drivers dd {margin:0;font-variant-numeric:tabular-nums}
+.ledger .drivers dd span {display:block;font-size:14px;overflow-wrap:anywhere}
+.ledger .drivers strong {font-size:22px}
+.ledger .comparison a[data-period] {display:block;text-decoration:underline}
 .ledger .score strong {font-size:clamp(24px,4vw,36px);display:block}
 .ledger h2 {margin:24px 0 12px}
 .ledger th,.ledger td {white-space:normal;overflow-wrap:anywhere;padding:10px 7px;text-transform:none;letter-spacing:normal}
 .ledger td {text-align:right;font-variant-numeric:tabular-nums}
-.ledger .meter {display:block;padding:4px;background:linear-gradient(to right,var(--paint) var(--width),transparent var(--width))}
 .ledger .table-wrap {max-height:590px;overflow:auto}
 .ledger thead {position:sticky;top:0;background:var(--surface-alt)}
-@media(max-width:760px){.ledger form:not([hidden]),.ledger .compare {grid-template-columns:minmax(0,1fr)}.ledger table{min-width:0}.ledger .compare th:first-child{width:37%}.ledger .compare section:first-child th:first-child{width:19%}.ledger #report> .table-wrap table{min-width:470px}}
+@media(max-width:760px){.ledger form:not([hidden]),.ledger .compare {grid-template-columns:minmax(0,1fr)}.ledger table{min-width:0}.ledger #report> .table-wrap table{min-width:470px}}
 </style>

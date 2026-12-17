@@ -1,0 +1,51 @@
+.comparison {min-width:0;container-type:inline-size}
+.comparison fieldset {border:0;display:flex;margin:0 0 12px;padding:0;min-width:0;flex-wrap:wrap}
+.comparison legend,.comparison caption,.comparison input {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.comparison label span {display:block;padding:9px 14px;border:1px solid var(--border-strong);font-size:14px;font-weight:600;cursor:pointer;background:white}
+.comparison label:first-of-type span {border-radius:6px 0 0 6px}
+.comparison label:last-of-type span {border-radius:0 6px 6px 0}
+.comparison label+label span {margin-left:-1px}
+.comparison input:checked+span {background:var(--ink);color:white;border-color:var(--ink)}
+.comparison input:focus-visible+span {outline:3px solid var(--teal);outline-offset:3px;position:relative;z-index:2}
+.comparison .table-wrap table {min-width:0}
+.comparison .table-wrap thead {z-index:1}
+.comparison .table-wrap th {font-size:12px;color:var(--ink-secondary);line-height:1.35}
+.comparison .table-wrap tbody th {font:inherit;text-align:left;overflow-wrap:anywhere;background:transparent}
+.comparison .table-wrap tr:hover {background:var(--surface-alt)}
+.comparison .table-wrap td {vertical-align:middle}
+.comparison .table-wrap thead th:not(:first-child) {text-align:right}
+.comparison .table-wrap th:first-child {width:27%}
+.comparison .plot {width:32%}
+.comparison .track {display:block;position:relative;height:9px;background:#f1f5f9}
+.comparison .track+ .after {margin-top:4px}
+.comparison .track:not(.missing)::after {content:"";position:absolute;inset:0 auto 0 var(--origin);border-left:1px solid #475569}
+.comparison .track i {position:absolute;top:0;bottom:0;background:#08776c}
+.comparison .before i,.comparison:has([value=values]:checked) thead th:nth-child(3) span {background:repeating-linear-gradient(120deg,#425770 0 3px,#8091a6 3px 5px)}
+.comparison .loss i {background:#a34518}
+.comparison .missing {background:none;border-bottom:1px dashed #64748b}
+.comparison:has([value=values]:checked) .delta,
+.comparison:has([value=delta]:checked) .track:not(.delta),
+.comparison:has([value=numbers]:checked) .plot {display:none}
+.comparison:has([value=values]:checked) thead th:nth-child(3) span,
+.comparison:has([value=values]:checked) thead th:nth-child(4) span {border-top:5px solid transparent;padding-top:2px;background-size:100% 5px;background-repeat:no-repeat;background-origin:border-box}
+.comparison:has([value=values]:checked) thead th:nth-child(4) span {background-image:linear-gradient(#08776c,#08776c)}
+@container (max-width:420px) {
+  .comparison .table-wrap :is(td,th) {font-size:12px;padding:10px 4px}
+  .comparison .plot {width:22%}
+  .comparison label span {padding:10px}
+}
+@media (forced-colors:active){
+  .comparison input:checked+span {outline:2px solid Highlight;outline-offset:-4px}
+  .comparison .track i {background:CanvasText;forced-color-adjust:none}
+}
+.comparison .scale-values,.comparison .scale-delta {font-size:13px;margin:0 0 10px;color:var(--ink-secondary)}
+.comparison:not(:has([value=values]:checked)) .scale-values,
+.comparison:not(:has([value=delta]:checked)) .scale-delta {display:none}
+.comparison .table-wrap thead th:not(:first-child),.comparison .table-wrap td {white-space:nowrap;overflow-wrap:normal}
+.comparison .table-wrap th:first-child {min-width:5ch}
+.comparison .table-wrap .plot {min-width:64px}
+.comparison .table-wrap tbody tr:last-child th {border-bottom:0}
+@media print {
+  .comparison fieldset,.comparison .plot,.comparison .scale-values,.comparison .scale-delta {display:none}
+  .comparison .table-wrap[role=region] {max-height:none;overflow:visible}
+}

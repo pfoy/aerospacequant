@@ -1,4 +1,5 @@
 ---
+import SpendingComparison from '../../components/SpendingComparison.astro'
 import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import report from '../../data/prime-months.json'
@@ -26,13 +27,14 @@ const view={vintage,scope:'DoD-ABCD-2026-06-07',
     <p class="lead">Net obligations went from {money(totals[0])} in June to {money(totals[1])} in July 2026. The comparison covers {report.count.toLocaleString('en-US')} prime transactions under the Department of Defense awarding agency filter.</p>
     <p>Downloaded {vintage?.slice(0,10)} · <a href="#sources">Federal extracts</a> · <a href="/obligations.csv" download>All recipients, services and award types (CSV)</a></p>
   </div>
+  <SpendingComparison />
   <Follow view={view}/>
   <h2 id="recipients">Which recipients gained share?</h2>
   <p>The largest 30 recipients by combined net amount are sorted by change in share. Each share uses that month’s net total. We keep Unique Entity Identifiers (UEIs) separate even when names match. One parent may have several entities. Each ID uses the latest reported name in these files.</p>
   <div class="table-wrap" tabindex="0"><table>
     <thead><tr><th>Prime recipient</th><th>June</th><th>July</th><th>Change (pp)</th></tr></thead>
     <tbody>{table.map(([id,name,v])=><tr>
-      <th scope="row">{name}<br/>{id}</th>
+      <th scope="row">{id?<a href={'?uei='+encodeURIComponent(id)+'#spending-comparison'}>{name}</a>:name}<br/>{id}</th>
       {v.map((amount,i)=><td>{money(amount)}<br/><small>{share(amount,totals[i])?.toFixed(3)}%</small></td>)}
       <td>{pp(change(v,totals))}</td>
     </tr>)}</tbody>
@@ -40,7 +42,7 @@ const view={vintage,scope:'DoD-ABCD-2026-06-07',
   <h2 id="services">Services and other awarding agencies</h2>
   <div class="table-wrap" tabindex="0"><table>
     <thead><tr><th>Awarding subagency</th><th>June</th><th>July</th></tr></thead>
-    <tbody>{services.map(([name,v])=><tr><th scope="row">{name}</th><td>{money(v[0])}</td><td>{money(v[1])}</td></tr>)}</tbody>
+    <tbody>{services.map(([name,v])=><tr><th scope="row"><a href={'?agency='+encodeURIComponent(name)+'#spending-comparison'}>{name}</a></th><td>{money(v[0])}</td><td>{money(v[1])}</td></tr>)}</tbody>
     <tfoot><tr><th>Total</th>{totals.map(v=><td>{money(v)}</td>)}</tr></tfoot>
   </table></div>
   <h2 id="types">What the totals include</h2>
