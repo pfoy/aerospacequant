@@ -1,5 +1,191 @@
 [
   {
+    "slug": "moog-to-build-8-cruise-stage-thrusters-for-nasas-skyfall-mars-helicopters",
+    "title": "Moog to Build 8 Cruise-Stage Thrusters for NASA's SkyFall Mars Helicopters",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T17:21:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/moog-to-build-8-cruise-stage-thrusters-for-nasas-skyfall-mars-helicopters.jpg",
+    "imageAlt": "A SkyFall rotor test article with four black carbon-fiber blades mounted on a mast inside NASA Langley's Transonic Dynamics Tunnel",
+    "imageCredit": "NASA/Mark Knopp",
+    "imageCreditUrl": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/",
+    "excerpt": "JPL picked Moog to build eight hydrazine thrusters for SkyFall's cruise stage, which steers the Mars helicopter payload after it separates from the SR-1 Freedom nuclear spacecraft.",
+    "keyTakeaways": [
+      "Moog said on December 17, 2026 that NASA's Jet Propulsion Laboratory selected it to design, build, test and deliver eight reaction control thrusters for the cruise stage of the SkyFall Mars helicopter mission.",
+      "The hydrazine monopropellant thrusters handle the final attitude and trajectory corrections after SkyFall separates from the Space Reactor-1 Freedom spacecraft that carries it to Mars.",
+      "Moog gave no contract value or delivery date. NASA lists a late 2028 launch, a Mars flyby in 2029 and a landing in fall 2030."
+    ],
+    "body": [
+      "Moog Inc. will build the thrusters that steer NASA's SkyFall Mars helicopter mission on its final approach to the planet. NASA's Jet Propulsion Laboratory selected the East Aurora, New York, company to design, manufacture, test and deliver eight integrated chemical propulsion thrusters for SkyFall's cruise stage reaction control system, Moog said in a release on December 17, 2026.",
+      "Each thruster pairs a dual-solenoid, normally closed flow control valve with a catalytic hydrazine chamber that uses a dual-element heated catalyst bed, plus externally mounted temperature sensors, according to Moog. The thrusters will make the final attitude and trajectory corrections after the cruise stage separates from the Space Reactor-1 Freedom spacecraft, so the helicopters reach their target at Mars. Moog said the design draws on monopropellant thrusters it supplied for NASA's Soil Moisture Active Passive and Mars 2020 missions. The company did not disclose the contract value or a delivery schedule.",
+      "The detail on separation reflects SkyFall's unusual delivery chain. NASA's mission page says Space Reactor-1 Freedom, which the agency calls the first fission-powered interplanetary spacecraft, will demonstrate nuclear electric propulsion by carrying SkyFall to Mars and releasing it there. SkyFall then enters the atmosphere, slows under a parachute and braking rockets, and drops three helicopters in mid-air so each can fly itself to the surface without a lander. NASA lists a late 2028 launch, an initial Mars flyby in 2029 and a landing after a second approach in fall 2030. The landing site has not been chosen.",
+      "The helicopters are evolved from Ingenuity and are being co-designed and co-built by JPL and AeroVironment of Arlington, Virginia. Each carries visible and near-infrared cameras, a ground-penetrating radar that NASA says will scan the top 10 feet (3 meters) of the crust for ice, and temperature and wind sensors. NASA says a single flight of about 2.5 minutes should cover 1 to 2 km. NASA said on December 16 that SkyFall finished its first rotor tests in the Transonic Dynamics Tunnel at Langley Research Center in October and November, with a second series planned for 2027.",
+      "SkyFall and SR-1 Freedom are also among the first Mars elements NASA wrote into its human exploration architecture this week, as covered in \"NASA's New Moon-to-Mars Architecture Drops Gateway, Adds 4 Mars Elements.\" Upcoming planetary launches are listed in AerospaceQuant's Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Our decades of propulsion system experience and expertise, combined with vertically integrated manufacturing and testing capabilities, uniquely position us to deliver the performance, reliability, and schedule certainty NASA requires for mission success.",
+          "attribution": "Chris Alongi",
+          "role": "SkyFall Program Manager, Moog"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "SkyFall milestones",
+          "items": [
+            {
+              "date": "Mar 24, 2026",
+              "title": "Mission announced",
+              "detail": "NASA unveiled SkyFall at its Ignition event."
+            },
+            {
+              "date": "Oct-Nov 2026",
+              "title": "Rotor wind tunnel tests",
+              "detail": "Phase 1 tests in Langley's Transonic Dynamics Tunnel."
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "Moog thruster selection",
+              "detail": "Eight hydrazine RCS thrusters for the cruise stage."
+            },
+            {
+              "date": "2027",
+              "title": "Second wind tunnel series",
+              "detail": "Refines aerodynamic models and autonomous-flight algorithms."
+            },
+            {
+              "date": "NET late 2028",
+              "title": "Launch",
+              "detail": "Aboard Space Reactor-1 Freedom; Mars flyby in 2029, landing in fall 2030."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moog press release via SpaceNews: Moog to Provide Cruise Stage Thrusters for NASA's SkyFall Mars Mission (Dec. 17, 2026)",
+        "url": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/"
+      },
+      {
+        "label": "NASA Science: SkyFall mission page",
+        "url": "https://science.nasa.gov/mission/skyfall/"
+      },
+      {
+        "label": "NASA Science: NASA's SkyFall Mission Completes Initial Wind Tunnel Rotor Testing (Dec. 16, 2026)",
+        "url": "https://science.nasa.gov/blogs/mars/2026/12/16/nasas-skyfall-mission-completes-initial-wind-tunnel-rotor-testing/"
+      },
+      {
+        "label": "NASA: Human Exploration Architecture Volume 03, Mars (PDF, Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-03-mars.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "nasas-new-moon-to-mars-architecture-drops-gateway-adds-4-mars-elements",
+    "title": "NASA's New Moon-to-Mars Architecture Drops Gateway, Adds 4 Mars Elements",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-17T17:20:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "NASA's 2026 architecture rewrite no longer mentions Gateway or SLS Block 1B, names SkyFall and SR-1 Freedom as its first Mars elements, and sets numbered Moon Base phase goals.",
+    "keyTakeaways": [
+      "NASA released a four-volume rewrite of its human exploration architecture on December 17, 2026. The Artemis, Moon Base and Mars volumes contain no mention of Gateway, near-rectilinear halo orbit or SLS Block 1B, all of which the December 2025 Revision C described.",
+      "The Mars volume formally adds the first four Mars elements: the Mars Telecommunications Network, the SkyFall helicopters, the Space Reactor-1 Freedom nuclear electric propulsion demonstrator and NASA's communications networks.",
+      "Moon Base goals now carry numbers: at least three dissimilar lander vendors landing twice each in Phase 1, 3-5 kW of continuous power at three or more sites in Phase 2, and four crew living on the surface continuously by the end of Phase 3."
+    ],
+    "body": [
+      "NASA's rewritten human exploration architecture, released on December 17, 2026, no longer includes Gateway. The agency's new Artemis, Moon Base and Mars volumes contain no reference to the lunar-orbiting station, to the near-rectilinear halo orbit it was built for, or to the Space Launch System Block 1B and its Exploration Upper Stage. The December 2025 edition, Revision C of the Moon to Mars Architecture Definition Document, described Gateway as \"a habitable outpost located in near-rectilinear halo orbit\" and listed Block 1 and Block 1B as the SLS variants for the lunar return. The new Artemis volume lists only SLS, Orion, the Human Landing System and the Human-class Delivery Lander as its transportation elements, and says the crew will meet the lander in lunar orbit.",
+      "NASA's release says the documents \"refine and replace\" the previous Moon to Mars architecture documents and align them with National Space Policy priorities. The one long document is now four volumes: 00 Foundations, 01 Artemis, 02 Moon Base and 03 Mars, with the detailed decomposition moved into supplemental spreadsheets. The Artemis volume also reflects the new mission sequence: Artemis III will launch NASA astronauts Randy Bresnik, Andre Douglas and Frank Rubio with ESA's Luca Parmitano to low Earth orbit in 2027 to rehearse lander rendezvous, and the return to the surface moves to Artemis IV. The volume sets a target of at least one crewed landing a year at the lunar South Pole once all Artemis elements have finished flight testing.",
+      "The Mars volume is the biggest addition. It formally documents the first elements dedicated to human Mars exploration: the Mars Telecommunications Network, the SkyFall Mars helicopters, Space Reactor-1 Freedom, which NASA describes as a pathfinder for nuclear electric propulsion, and the Space Communications and Navigation networks. It also records two 2026 decisions: a loss-of-mission risk methodology, and a rule that the architecture must keep two-way crew communication with Earth even when Mars passes behind the Sun.",
+      "The Moon Base volume turns the three-phase plan into numbered goals. In Phase 1, at least three dissimilar vendors must land payloads on the Moon, each at least twice, and NASA must run at least two power systems of more than 1 kW that survive nights longer than 120 hours. Phase 2 calls for power generation, storage and distribution nodes at three or more sites, each offering at least 3 to 5 kW of continuous power through shadow periods of 120 to 354 hours, crewed rovers with more than 10 km of range per charge, and 2-ton palletized logistics. Phase 3 supports two crew in a stationary habitat for up to 28 days, then four crew for 28 days, then four crew continuously, supplied by 4-ton modular pressurized cargo.",
+      "The new element list includes CAPSTONE 02, the MoonFall drones (four highly mobile drones to survey the South Pole), the Mini-Communications and Solar Tower, new Lunar Terrain Vehicles, orbital transfer vehicles, the nuclear-powered PROMISE rover, VIPER and Lunar Reactor 1. The habitat that earlier editions called the Initial Surface Habitat is now the Italian Space Agency's Multi-Purpose Habitation module, as AerospaceQuant covered in \"Italy to Design 30-Day Moon Base Habitat as NASA Plans 2 ASI Astronaut Flights.\" NASA also named 13 priority data gaps for Moon Base Phase 1 and is asking for missions, payloads or existing data sets to close them.",
+      "The documents give no new dates for the Moon Base phases, and NASA's release does not explain why Gateway is absent. The change follows the stopgap spending law covered in \"Stopgap Through March 19, 2027 Adds $22B for Navy Ships and $2B for AI,\" which lets NASA spend money set aside for Gateway on lunar surface systems, and the authorization deal covered in \"NASA Authorization Deal Sets $26.07B FY2027 Topline and 2030 Moon Base Goal,\" which asks only for a briefing on Gateway plans. Separately, NASA's plan to put Orion in low lunar orbit with a Northrop Grumman kick stage is covered in \"NASA Taps Northrop CASTOR 30B Kick Stage to Put Orion in Low Lunar Orbit.\" Upcoming Artemis flights are listed in AerospaceQuant's Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What changed between NASA's December 2025 architecture (Revision C) and the December 2026 update",
+          "headers": [
+            "Item",
+            "Revision C (Dec 2025)",
+            "2026 update (Dec 17, 2026)"
+          ],
+          "rows": [
+            [
+              "Gateway",
+              "Habitable outpost in near-rectilinear halo orbit",
+              "Not mentioned in any volume"
+            ],
+            [
+              "SLS variants",
+              "Block 1 and Block 1B (Exploration Upper Stage)",
+              "SLS listed; no Block 1B or upper stage mentioned"
+            ],
+            [
+              "Artemis III",
+              "Crewed lunar landing",
+              "Crew to low Earth orbit in 2027; landing on Artemis IV"
+            ],
+            [
+              "Mars elements",
+              "None formally documented",
+              "Mars Telecom Network, SkyFall, SR-1 Freedom, SCaN networks"
+            ],
+            [
+              "Initial habitat",
+              "Initial Surface Habitat",
+              "ASI Multi-Purpose Habitation module"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The updated architecture is the roadmap for turning short visits to the Moon into a lasting foothold; what we learn on the lunar surface will prepare humanity for the next giant leap to Mars.",
+          "attribution": "Nujoud Merancy",
+          "role": "Moon Base Chief Architect, NASA"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA Updates Exploration Architecture to Align with Space Policy (Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+      },
+      {
+        "label": "NASA: Human Exploration Architecture 2026 Update overview (PDF)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/10/2026-architecture-update.pdf"
+      },
+      {
+        "label": "NASA: Human Exploration Architecture Volume 01, Artemis (PDF, Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-01-artemis.pdf"
+      },
+      {
+        "label": "NASA: Human Exploration Architecture Volume 02, Moon Base (PDF, Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-02-moon-base.pdf"
+      },
+      {
+        "label": "NASA: Human Exploration Architecture Volume 03, Mars (PDF, Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2026/10/hsmd-400-12172026-volume-03-mars.pdf"
+      },
+      {
+        "label": "NASA: Moon to Mars Architecture Definition Document, Revision C (PDF, Dec. 2025)",
+        "url": "https://www.nasa.gov/wp-content/uploads/2025/12/add-revision-c-20251211.pdf"
+      }
+    ],
+    "image": "/images/nasas-new-moon-to-mars-architecture-drops-gateway-adds-4-mars-elements.jpg",
+    "imageCredit": "NASA/Robert Markowitz",
+    "imageCreditUrl": "https://images.nasa.gov/details/jsc2026e418559",
+    "imageAlt": "Two suited test subjects sit in Lunar Outpost's Pegasus lunar terrain vehicle prototype during crewed testing at NASA's Johnson Space Center"
+  },
+  {
     "slug": "lore-space-raises-10m-pre-seed-to-fly-mars-1-orbiter-and-relay-in-2028",
     "title": "Lore Space Raises $10M Pre-Seed to Fly Mars-1 Orbiter and Relay in 2028",
     "category": "Space Business & Policy",
@@ -9815,28 +10001,32 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2-ai.jpg",
     "imageAlt": "Illustration: a giant booster firing its engines in a static fire test",
-    "excerpt": "Starship Flight 16 is set for no earlier than 21:00 UTC Dec. 20, aiming to catch Booster 23 and Ship 43, after reports that the FAA updated SpaceX's Starship launch license.",
+    "excerpt": "SpaceX targets NET 21:00 UTC Dec. 20 from Starbase to catch Booster 23 and Ship 43 at the tower, with more booster propellant in reserve after Flight 15's booster was lost.",
     "keyTakeaways": [
-      "Launch Library 2 lists Starship Flight 16 as Go for Launch no earlier than 21:00 UTC (3 p.m. CT) on December 20, 2026, and on December 15 logged that FAA regulatory approval had been received.",
-      "Drive Tesla reported on December 15, citing a copy of the license, that the FAA issued Starship license VOL 23-129 Rev. 11.0, effective Monday, December 14, authorizing launch and return of Starship-Super Heavy; AerospaceQuant could not read the FAA document itself.",
-      "SpaceX plans to catch both Super Heavy Booster 23 and Ship 43 at Starbase, which would be the first full recovery of an orbital launch system; both stages completed static fires in December, and Ship 43 carries 24 Starlink V3 satellites."
+      "SpaceX targets Starship Flight 16 for no earlier than 21:00 UTC (3 p.m. CT) on Sunday, December 20, from Pad 2 at Starbase, Texas, with backups December 21 and 22 and a stand-down to January 4 if needed; Launch Library 2 lists it as Go as of December 17.",
+      "SpaceX plans to catch both Super Heavy Booster 23 (about T+6:29) and Ship 43 (about T+22:32) at the tower, which would be the first full recovery of an orbital launch system; Flight 15 caught only the ship.",
+      "Launch Library 2 logged FAA approval on December 15 and Drive Tesla reported a revised license, VOL 23-129 Rev. 11.0; SpaceX's mission page still says pending regulatory approval, and AerospaceQuant could not read the FAA document."
     ],
     "body": [
-      "Update (Dec 16): SpaceX reported a small fire at its Massey's test site at Starbase on the evening of Tuesday, December 15, Reuters reported. The company said the fire had no connection to the Starship vehicle or the testing under way, that no one was injured, that it posed no danger to the public, and that it had been put out. SpaceX did not say whether the fire affects the December 20 target for Flight 16, and as of early December 16 Launch Library 2 still listed the flight as Go for that date.",
+      "Update (Dec 17): SpaceX still plans to catch both Super Heavy Booster 23 and Ship 43 at the tower on Flight 16, its first attempt to recover both stages of an orbital rocket, with launch from Pad 2 at Starbase, Texas, no earlier than (NET) Sunday, December 20. SpaceX's mission page gives a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), attempts on December 20, 21 and 22, and a stand-down until January 4 if needed. The page still says the date is pending regulatory approval, while Launch Library 2, last updated at 00:17 UTC on December 17, lists the flight as Go for Launch, with FAA approval logged on December 15. The flight is from Texas, not Florida: some earlier reports had named Flight 16 as the first Starship launch from Launch Complex 39A at Kennedy Space Center, but Launch Library 2 now lists Flight 17 for that pad, with January 31, 2027 as a to-be-confirmed placeholder date. SpaceX's flight timeline puts the booster catch about 6 minutes 29 seconds after liftoff and the ship catch at about T+22:32:09, which for an on-time launch would be about 21:06 UTC on December 20 and 19:32 UTC on December 21, by AerospaceQuant's calculation.",
       "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
-      "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval, according to Launch Library 2's record, which cites SpaceX's Flight 16 mission page. Drive Tesla and Starlust, which quoted SpaceX's announcement, report a 75-minute window opening at 3 p.m. CT, with backup opportunities on December 21 and 22. Launch Library 2's mission description says both the booster and the ship are planned to return to Pad 2 at Starbase to be caught by the tower. \"If successful, this will mark the first full recovery of an orbital launch system,\" SpaceX said, as quoted by Starlust.",
+      "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval. \"Building off of the first ever successful return and catch of Starship, the upcoming flight will attempt to return and catch both Starship and the Super Heavy booster at the launch site,\" SpaceX writes on its Flight 16 mission page. \"If successful, this will mark the first full recovery of an orbital launch system.\" The company notes that three first-generation (V1) Super Heavy boosters were caught on earlier flight tests, two of which flew again. The booster's goals this time are launch, ascent, stage separation, boostback and a return to the launch site for the catch; the ship will only try to come back to Starbase if flight controllers confirm the systems needed for reentry, the final landing burn and the tower approach are healthy.",
       "Before the date was set, SpaceX finished static fire testing on both stages at Starbase, Texas. In a December 12 post on X, the company said Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16. The upper stage, Ship 43, had already completed a single-engine static fire demonstrating a deorbit burn, posted December 5, and a full-duration six-engine static fire, posted December 6.",
-      "Flight 16 follows Flight 15, which lifted off from Pad 2 on November 13. According to SpaceX's mission summary, Starship reached orbit, deployed 26 Starlink V3 satellites, performed a deorbit burn after more than 20 hours in space and returned to Starbase 22.5 hours after launch, where the tower's arms closed to catch the ship for the first time. The Flight 15 booster did not come back to the tower: its boostback burn ended early due to low fuel mass, with the root cause under investigation, and it diverted itself to an offshore landing burn over the Gulf. Drive Tesla reports SpaceX says Super Heavy will keep more propellant in reserve for its boostback and landing burns on Flight 16.",
-      "Launch Library 2's record describes Flight 16 as the 16th Starship test flight, the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites (Starlink Group 31-3). The ship is to carry 24 Starlink V3 satellites, three of them fitted with cameras to image Starship's heat shield, and to fly at about 275 km for roughly 14 orbits and more than 22 hours before attempting to return to Starbase for a catch, according to that record.",
-      "Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
+      "Flight 16 follows Flight 15, which lifted off from Pad 2 on November 13. According to SpaceX's mission summary, Starship reached orbit, deployed 26 Starlink V3 satellites, performed a deorbit burn after more than 20 hours in space and returned to Starbase 22.5 hours after launch, where the tower's arms closed to catch the ship for the first time. The Flight 15 booster did not come back to the tower: its boostback burn ended early due to low fuel mass, with the root cause under investigation, and it diverted itself to an offshore landing burn over the Gulf. For Flight 16, SpaceX says it will apply several operational fixes, using data from recent flights to refine its mission design tools and holding more propellant in reserve for the boostback and landing burns.",
+      "Launch Library 2's record describes Flight 16 as the 16th Starship test flight, the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites (Starlink Group 31-3). The ship is to carry 24 Starlink V3 satellites, three of them fitted with cameras to image Starship's heat shield, and to fly at about 275 km for roughly 14 orbits and more than 22 hours before attempting to return to Starbase for a catch, according to that record. SpaceX says the ship's heat shield adds more tile retention mechanisms and wider coverage with a curved tile design that has reduced heating in the gaps between tiles, plus several experiments in non-critical areas aimed at a fully reusable heat shield.",
+      "Flight 15's debris hazard areas reached airports across the Caribbean, which the airline trade group raised this week in our story \"IATA Says Rocket Launches Close Airspace 2+ Hours, Wants Earlier Warning.\" For the Florida side of the program, see \"SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch.\" Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
       {
-        "label": "Reuters: SpaceX reports small fire at Starbase test site in Texas, none injured (Dec 15, 2026), via StreetInsider",
-        "url": "https://www.streetinsider.com/Reuters/SpaceX+reports+small+fire+at+Starbase+test+site+in+Texas,+none+injured/27480677.html"
+        "label": "SpaceX: Starship Flight 16 mission page and flight timeline (as of Dec. 17, 2026)",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
       },
       {
-        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, NET and FAA approval updates (as of Dec. 15, 2026)",
+        "label": "Launch Library 2: Starship | Starlink Group 30-1 (Starship Flight 17), LC-39A placeholder (as of Dec. 17, 2026)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Starship"
+      },
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, NET, Go status and FAA approval update (as of Dec. 17, 2026)",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
       },
       {
@@ -9846,10 +10036,6 @@
       {
         "label": "Starlust: SpaceX sets December 20 launch window for Starship Flight 16 (Dec. 14, 2026)",
         "url": "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/"
-      },
-      {
-        "label": "SpaceX: Starship Flight 16 mission page",
-        "url": "https://www.spacex.com/launches/starship-flight-16"
       },
       {
         "label": "SpaceX on X: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 (Dec. 12, 2026)",
@@ -9868,14 +10054,52 @@
         "url": "https://www.spacex.com/launches/starship-flight-15"
       },
       {
-        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+        "label": "Launch Library 2: Starship | Starlink Group 31-2 (Starship Flight 15) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/0f867f0c-5422-4d44-93b8-d7faaae7019b/"
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "exhibits": [
       {
         "after": 0,
+        "table": {
+          "caption": "Starship Flight 15 result vs Flight 16 plan (SpaceX mission pages; Launch Library 2, as of Dec. 17, 2026)",
+          "headers": [
+            "",
+            "Flight 15 (Nov. 13)",
+            "Flight 16 plan (NET Dec. 20)"
+          ],
+          "rows": [
+            [
+              "Vehicles",
+              "Booster 22, Ship 42",
+              "Booster 23, Ship 43"
+            ],
+            [
+              "Launch site",
+              "Pad 2, Starbase, Texas",
+              "Pad 2, Starbase, Texas"
+            ],
+            [
+              "Starlink V3 satellites",
+              "26 deployed",
+              "24, three with heat shield cameras"
+            ],
+            [
+              "Booster",
+              "Boostback ended early (low fuel mass); diverted to the Gulf, flight termination after landing burn",
+              "Tower catch at about T+6:29; more propellant held in reserve"
+            ],
+            [
+              "Ship",
+              "Caught by the tower about 22.5 hours after launch",
+              "Tower catch at about T+22:32"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2131794819584491979",
@@ -9883,7 +10107,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-16T04:20:00Z"
+    "updatedAt": "2026-12-17T17:18:00Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
