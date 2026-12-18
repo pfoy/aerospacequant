@@ -1,5 +1,265 @@
 [
   {
+    "slug": "senate-democrats-challenge-ntia-over-42-5b-bead-rules-for-spacex",
+    "title": "Senate Democrats Challenge NTIA Over $42.5B BEAD Rules for SpaceX",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-18T13:09:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/senate-democrats-challenge-ntia-over-42-5b-bead-rules-for-spacex.jpg",
+    "imageAlt": "White residential satellite broadband antenna mounted on a rural barn roof overlooking winter farmland",
+    "excerpt": "Thirteen Senate Democrats led by Maria Cantwell and Chuck Schumer demanded written answers by Jan. 4 on a revised NTIA BEAD framework letting SpaceX forgo $738M in grants.",
+    "keyTakeaways": [
+      "Thirteen Senate Democrats, led by Commerce Ranking Member Maria Cantwell and Senate Democratic Leader Chuck Schumer, sent an oversight letter to Commerce Secretary Howard Lutnick and NTIA Administrator Arielle Roth.",
+      "Under NTIA's revised model agreement, SpaceX agreed to forgo $738 million in federal BEAD subsidies while serving assigned rural locations with free hardware and low-cost monthly plans.",
+      "Senators contend the agreement waives financial reporting and non-performance penalties required of other providers and requested a formal written response by January 4, 2027."
+    ],
+    "body": [
+      "Thirteen Senate Democrats challenged the Commerce Department's handling of the $42.5 billion Broadband Equity, Access, and Deployment (BEAD) program in a December oversight letter to Secretary Howard Lutnick and National Telecommunications and Information Administration (NTIA) Administrator Arielle Roth. Led by Senate Commerce Committee Ranking Member Maria Cantwell, Senate Democratic Leader Chuck Schumer, and Subcommittee Ranking Member Ben Ray Lujan, the lawmakers accused regulators of altering BEAD contracting rules to favor SpaceX's Starlink over competing broadband providers.",
+      "At the center of the dispute is an NTIA model agreement under which SpaceX agreed to forgo $738 million in direct federal grant subsidies while committing to serve its BEAD-allocated rural locations using free user terminals and discounted monthly plans. The senators wrote that NTIA moved the goalposts by excusing SpaceX from financial reporting rules, strict buildout obligations, and non-performance penalties that still bind traditional fiber and fixed-wireless grantees.",
+      "The lawmakers also argued that the agency is pressing state broadband offices to sign take-it-or-leave-it model agreements with little enforcement recourse if service speeds or reliability fall short. They set a January 4, 2027 deadline for the Commerce Department to provide written answers explaining the policy changes and oversight mechanisms.",
+      "NTIA defended the framework as a way to simplify state contracting, speed up rural broadband deployment, and save taxpayers hundreds of millions of dollars in grant outlays while still holding SpaceX to core network performance testing. The clash highlights how low-Earth-orbit satellite constellations are reshaping federal telecom subsidy policy as states finalize BEAD subgrants.",
+      "Compare low-Earth-orbit and geostationary satellite broadband link physics in AerospaceQuant's Satellite Link Budget Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key figures in the Senate BEAD oversight dispute (Dec. 2026).",
+          "headers": [
+            "Item",
+            "Figure / Detail"
+          ],
+          "rows": [
+            [
+              "Federal BEAD program total",
+              "$42.5 billion"
+            ],
+            [
+              "SpaceX forgone BEAD subsidies",
+              "$738 million"
+            ],
+            [
+              "Senate letter signatories",
+              "13 Senate Democrats"
+            ],
+            [
+              "Written response deadline",
+              "January 4, 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Senate Commerce Committee Democrats Press Release",
+        "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-schumer-commerce-democrats-demand-answers-from-lutnick-on-unacceptable-bead-program-delays-and-spacex-favoritism/"
+      },
+      {
+        "label": "Broadband Breakfast BEAD Guidance Coverage (Dec. 16, 2026)",
+        "url": "https://broadbandbreakfast.com/broadband-breakfast-on-december-16-2026-new-bead-guidance/"
+      }
+    ]
+  },
+  {
+    "slug": "army-awards-ondas-unit-dzyne-500m-counter-drone-idiq-through-2029",
+    "title": "Army Awards Ondas Unit DZYNE $500M Counter-Drone IDIQ Through 2029",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-18T13:08:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/army-awards-ondas-unit-dzyne-500m-counter-drone-idiq-through-2029.jpg",
+    "imageAlt": "Portable counter-drone electronic jammer and compact radar sensor on a desert proving ground at dusk",
+    "excerpt": "Selected from 76 bids by Army Contracting Command at Detroit Arsenal, Ondas subsidiary DZYNE Technologies won a $500M firm-fixed-price IDIQ for commercial counter-UAS gear.",
+    "keyTakeaways": [
+      "U.S. Army Contracting Command at Detroit Arsenal awarded DZYNE Technologies, an Ondas Inc. subsidiary, a firm-fixed-price counter-UAS IDIQ carrying a $500 million ceiling.",
+      "DZYNE was selected out of 76 competing bids, with an estimated contract completion date of December 16, 2029 and per-order funding allocations.",
+      "The vehicle covers commercial counter-small-UAS systems including handheld Dronebuster RF jammers and IonStrike interceptors, starting with an initial order for U.S. Army Western Hemisphere Command."
+    ],
+    "body": [
+      "The U.S. Army has awarded DZYNE Technologies, a subsidiary of Ondas Inc., a firm-fixed-price indefinite-delivery, indefinite-quantity contract with a $500 million ceiling to supply commercial counter-unmanned aircraft systems. Announced in December 2026 through Joint Interagency Task Force 401 and Army Contracting Command at Detroit Arsenal, the award runs through an estimated completion date of December 16, 2029.",
+      "DZYNE won the multi-year vehicle out of 76 bids submitted during the competitive solicitation. Individual delivery orders will set specific work locations and obligated funding as military commands draw from the marketplace to counter small commercial and tactical drones.",
+      "The contract establishes a direct procurement channel for DZYNE's portable counter-drone portfolio, including its widely fielded Dronebuster handheld radio-frequency jammers and IonStrike kinetic interceptors. An initial delivery order covers Dronebuster units supporting U.S. Army Western Hemisphere Command under broader homeland counter-UAS initiatives.",
+      "For Ondas, which acquired DZYNE earlier in 2026 to expand its autonomous defense and counter-drone lineup, the $500 million ceiling creates a multi-year federal contracting backbone alongside larger prime air-defense awards. Across the Pentagon, rapid IDIQ marketplaces have become the preferred mechanism to field counter-small-UAS hardware faster than traditional multi-year acquisition cycles.",
+      "Model line-of-sight detection ranges against low-altitude drones in AerospaceQuant's Radar Horizon Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Army C-UAS IDIQ award terms for DZYNE Technologies.",
+          "headers": [
+            "Field",
+            "Award Detail"
+          ],
+          "rows": [
+            [
+              "Contractor",
+              "DZYNE Technologies (Ondas Inc.)"
+            ],
+            [
+              "Contract ceiling",
+              "$500,000,000"
+            ],
+            [
+              "Contract type",
+              "Firm-fixed-price IDIQ"
+            ],
+            [
+              "Competing bids",
+              "76 bids received"
+            ],
+            [
+              "Completion date",
+              "December 16, 2029"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DVIDS JIATF 401 $500M C-UAS IDIQ Release",
+        "url": "https://www.dvidshub.net/news/581419/jiatf-401-sustains-c-uas-marketplace-momentum-awards-500m-idiq-contract-dzyne-technologies"
+      },
+      {
+        "label": "Defence Blog Report on DZYNE $500M Army Award",
+        "url": "https://defence-blog.com/u-s-army-hands-dronebuster-maker-dzyne-500m-counter-drone-deal/"
+      }
+    ]
+  },
+  {
+    "slug": "fincantieri-wins-1-2b-us-navy-contract-to-build-four-lsm-vessels",
+    "title": "Fincantieri Wins $1.2B U.S. Navy Contract to Build Four LSM Vessels",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-18T13:07:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/fincantieri-wins-1-2b-us-navy-contract-to-build-four-lsm-vessels.jpg",
+    "imageAlt": "Gray naval amphibious landing ship hull under construction on a Great Lakes drydock slipway with gantry cranes",
+    "excerpt": "TOTE Services selected Fincantieri Marine Group as lead shipyard for four McClung-class Landing Ship Medium vessels in Wisconsin, with options for three more pushing value past $2B.",
+    "keyTakeaways": [
+      "Fincantieri announced on December 18, 2026 that its U.S. subsidiary Fincantieri Marine Group won a $1.2 billion contract from TOTE Services to build four McClung-class Landing Ship Medium (LSM) vessels.",
+      "The award names Fincantieri lead shipyard and includes options for up to three additional vessels that could raise total contract value past $2 billion, within a broader Navy program of up to 35 ships.",
+      "Construction is scheduled to begin in spring 2027 across Fincantieri's Wisconsin shipyards, led by Marinette Marine with support from Bay Shipbuilding and ACE Marine."
+    ],
+    "body": [
+      "Fincantieri Marine Group has been selected as lead shipyard for the U.S. Navy's McClung-class Landing Ship Medium (LSM) program under a $1.2 billion contract announced on December 18, 2026. Signed with TOTE Services, which acts as the Navy's Vessel Construction Manager, the base agreement covers construction of four amphibious vessels built to support distributed U.S. Marine Corps littoral operations.",
+      "The contract includes options for up to three additional LSM hulls that would lift total award value above $2 billion if exercised. Over the longer term, the Navy's broader Landing Ship Medium requirement could scale to as many as 35 vessels as the service expands smaller, beachable sealift capacity in the Indo-Pacific.",
+      "Production is scheduled to begin in spring 2027 once detailed production designs are finalized. Work will be distributed across Fincantieri's Wisconsin shipyard network, with Fincantieri Marinette Marine serving as primary builder alongside Fincantieri Bay Shipbuilding in Sturgeon Bay and Fincantieri ACE Marine in Green Bay.",
+      "Using a commercial Vessel Construction Manager model through TOTE Services is intended to shorten design-to-keel timelines and control cost growth compared with traditional naval shipbuilding programs. The award adds a fresh multi-year backlog to Great Lakes defense shipbuilding as U.S. naval yards manage heavy workload across submarines, destroyers, and amphibious ships.",
+      "Compare audited annual revenue and margins across major U.S. defense shipbuilders and primes on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "McClung-class Landing Ship Medium (LSM) lead shipyard award summary.",
+          "headers": [
+            "Parameter",
+            "Contract Detail"
+          ],
+          "rows": [
+            [
+              "Lead shipbuilder",
+              "Fincantieri Marine Group (Wisconsin)"
+            ],
+            [
+              "Vessel manager",
+              "TOTE Services (U.S. Navy VCM)"
+            ],
+            [
+              "Base contract",
+              "$1.2B for 4 LSM vessels"
+            ],
+            [
+              "Contract options",
+              "Up to 3 additional vessels (>$2B total)"
+            ],
+            [
+              "Construction start",
+              "Spring 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fincantieri Business Wire Contract Announcement (Dec. 17, 2026)",
+        "url": "https://www.businesswire.com/news/home/20261217245497/en/Fincantieri-Selected-as-Lead-Shipyard-for-U.S.-Navy-Landing-Ship-Program-Awarded-%241.2-Billion-Contract-for-Four-Vessels"
+      },
+      {
+        "label": "MarineLink Report on Fincantieri $1.2B U.S. Navy LSM Deal",
+        "url": "https://www.marinelink.com/news/fincantieri-bags-b-deal-four-us-navy-545210"
+      }
+    ]
+  },
+  {
+    "slug": "falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40",
+    "title": "Falcon 9 Targets Dec. 19 Liftoff for 24 Amazon Leo Satellites at Pad 40",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-18T13:06:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40.jpg",
+    "imageAlt": "White two-stage orbital rocket standing vertical on a Florida coastal launch pad under pre-dawn floodlights",
+    "excerpt": "SpaceX is Go on Launch Library 2 for the Amazon Leo LF-04 mission from Cape Canaveral SLC-40 no earlier than 08:53 UTC on Dec. 19, deploying 24 broadband satellites.",
+    "keyTakeaways": [
+      "SpaceX is cleared as Go on Launch Library 2 to launch 24 Amazon Leo broadband satellites aboard Falcon 9 Block 5 on mission LF-04 no earlier than 08:53 UTC (3:53 a.m. ET) on December 19, 2026.",
+      "The launch window from Space Launch Complex 40 at Cape Canaveral runs until 11:18 UTC, with a backup window opening at 08:32 UTC on December 20.",
+      "Following stage separation, the Falcon 9 first-stage booster is slated to land on the A Shortfall of Gravitas droneship in the Atlantic Ocean as Amazon keeps constellation deployments moving after Vulcan's November failure."
+    ],
+    "body": [
+      "SpaceX is targeting no earlier than 08:53 UTC (3:53 a.m. ET) on Saturday, December 19, 2026 for the Falcon 9 Block 5 launch of Amazon Leo mission LF-04 from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida. According to SpaceX's mission page and Launch Library 2 manifest telemetry as of December 18, the launch window extends to 11:18 UTC, with a backup opportunity opening at 08:32 UTC on December 20.",
+      "The flight will deploy 24 broadband internet satellites for Amazon Leo, the low-Earth-orbit constellation formerly known as Project Kuiper. After stage separation, the Falcon 9 first-stage booster will target an autonomous landing aboard the A Shortfall of Gravitas droneship stationed in the Atlantic Ocean.",
+      "Maintaining cadence on Falcon 9 has grown more urgent for Amazon after United Launch Alliance's Vulcan Centaur suffered a launch failure in November carrying 40 Amazon Leo spacecraft, grounding Vulcan while investigators review a fuel-supply anomaly. Amazon has since broadened its launch manifest, booking 120 additional New Glenn missions with Blue Origin starting in 2029 and signing firm Terran R flights with Relativity Space.",
+      "LF-04 anchors a packed weekend across Florida and Texas launch pads. On December 20, Launch Library 2 lists SpaceX as Go for both a Vandenberg Starlink batch at 20:45 UTC and Starship Flight 16 from Starbase Pad 2 at 21:00 UTC.",
+      "Track live launch windows for LF-04 and 475 scheduled global missions on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Amazon Leo LF-04 Launch & Recovery Schedule",
+          "items": [
+            {
+              "date": "Dec 19, 08:53 UTC",
+              "title": "Primary launch window opens",
+              "detail": "Falcon 9 Block 5 liftoff from Cape Canaveral SLC-40 (3:53 a.m. ET)."
+            },
+            {
+              "date": "Dec 19, ~T+8 min",
+              "title": "First-stage droneship landing",
+              "detail": "Booster recovery aboard A Shortfall of Gravitas in the Atlantic."
+            },
+            {
+              "date": "Dec 19, 11:18 UTC",
+              "title": "Primary window closes",
+              "detail": "24 Amazon Leo satellites targeted for Low Earth Orbit deployment."
+            },
+            {
+              "date": "Dec 20, 08:32 UTC",
+              "title": "Backup launch opportunity",
+              "detail": "Secondary window opens at 3:32 a.m. ET if weather or technical holds scrub."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceX Amazon Leo LF-04 Mission Page",
+        "url": "https://www.spacex.com/launches/lf-04"
+      },
+      {
+        "label": "The Space Devs Launch Library 2 Upcoming Manifest",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      }
+    ]
+  },
+  {
     "slug": "relativity-mates-13-engine-terran-r-first-stage-readies-barge-trip-to-stennis",
     "title": "Relativity Mates 13-Engine Terran R Booster, Readies Barge Trip to Stennis",
     "category": "Launch & Exploration",
