@@ -1,5 +1,70 @@
 [
   {
+    "slug": "planet-labs-ships-15-satellites-to-vandenberg-for-spacex-transporter-19",
+    "title": "Planet Labs Ships 15 Satellites to Vandenberg for SpaceX Transporter-19",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-18T23:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/planet-labs-ships-15-satellites-to-vandenberg-for-spacex-transporter-19.jpg",
+    "imageAlt": "Three small Earth-observation satellites deploying into Low Earth Orbit above Earth's cloud cover",
+    "excerpt": "Planet Labs shipped Pelican-13, Pelican-14, Tanager-3, and 12 Flock 4K SuperDoves to Vandenberg on Dec. 18 ahead of SpaceX's Transporter-19 rideshare mission.",
+    "keyTakeaways": [
+      "Planet Labs PBC announced on December 18, 2026 that it shipped 15 Earth-observation satellites to Vandenberg Space Force Base in California for launch aboard SpaceX's Transporter-19 rideshare flight.",
+      "The manifest includes two second-generation 30 cm-class Pelican satellites (Pelican-13 and Pelican-14), with one allocated to SKY Perfect JSAT Group as the first Gen 2 Pelican dedicated-capacity delivery.",
+      "Rounding out the shipment are the Tanager-3 hyperspectral methane-and-CO2 tracker developed with Carbon Mapper and 12 SuperDoves forming Flock 4K."
+    ],
+    "body": [
+      "Planet Labs PBC announced on December 18, 2026 that it has shipped 15 Earth-observation satellites to Vandenberg Space Force Base in California ahead of SpaceX's upcoming Transporter-19 rideshare mission. The multi-bus shipment spans three distinct spacecraft classes covering high-resolution tasking, hyperspectral greenhouse-gas monitoring, and daily global optical imaging.",
+      "Leading the high-resolution payload are Pelican-13 and Pelican-14, two second-generation (Gen 2) Pelican satellites engineered for 30-centimeter-class imagery. Planet noted that one of the two Gen 2 spacecraft is allocated to Japan's SKY Perfect JSAT Group, marking the first Gen 2 Pelican delivery for a dedicated-capacity satellite services customer.",
+      "Also heading to Vandenberg is Tanager-3, a hyperspectral imaging spacecraft built in partnership with nonprofit Carbon Mapper to pinpoint methane and carbon dioxide point-source plumes from Low Earth Orbit. Twelve SuperDoves forming Flock 4K complete the 15-satellite batch, refreshing Planet's daily global PlanetScope monitoring fleet.",
+      "Shipping all three satellite families together on a single SpaceX Transporter rideshare flight illustrates how commercial Earth-observation operators use standardized Sun-Synchronous Orbit slots to replenish medium-resolution fleets while layering in higher-margin dedicated-capacity and hyperspectral sensors.",
+      "Compare Falcon 9 Transporter rideshare cost per kilogram against dedicated small-satellite launches in AerospaceQuant's Launch Cost $/kg Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Planet Labs 15-satellite manifest shipped for SpaceX Transporter-19 (Dec. 18, 2026).",
+          "headers": [
+            "Spacecraft",
+            "Count",
+            "Mission / Customer"
+          ],
+          "rows": [
+            [
+              "Pelican-13 & Pelican-14 (Gen 2)",
+              "2",
+              "30 cm-class imagery; one dedicated to SKY Perfect JSAT Group"
+            ],
+            [
+              "Tanager-3",
+              "1",
+              "Hyperspectral methane & CO2 tracking with Carbon Mapper"
+            ],
+            [
+              "SuperDoves (Flock 4K)",
+              "12",
+              "Daily global PlanetScope Earth-monitoring refresh"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Planet Labs Business Wire Release (Dec. 18, 2026)",
+        "url": "https://www.businesswire.com/news/home/20261218376601/en/Planet-Ships-Pelican-13-Pelican-14-Tanager-3-and-Flock-4K-to-Launch-Site"
+      },
+      {
+        "label": "StreetInsider: Planet Labs Ships 15 Satellites to Vandenberg (Dec. 18, 2026)",
+        "url": "https://www.streetinsider.com/Corporate+News/Planet+Labs+ships+15+satellites+to+Vandenberg+ahead+of+SpaceX+launch/27496321.html"
+      }
+    ],
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss074e0301612"
+  },
+  {
     "slug": "amazon-taps-zipline-for-first-external-drone-delivery-deal-starting-2027",
     "title": "Amazon Taps Zipline for First External Drone Delivery Deal Starting 2027",
     "category": "Space Business & Policy",
