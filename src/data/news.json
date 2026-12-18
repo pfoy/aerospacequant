@@ -1,5 +1,139 @@
 [
   {
+    "slug": "amazon-taps-zipline-for-first-external-drone-delivery-deal-starting-2027",
+    "title": "Amazon Taps Zipline for First External Drone Delivery Deal Starting 2027",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-18T20:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/amazon-taps-zipline-for-first-external-drone-delivery-deal-starting-2027.jpg",
+    "imageAlt": "Zipline autonomous electric delivery drone launching into flight",
+    "imageCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Zipline_Drone_Launch.jpg",
+    "excerpt": "Amazon and Zipline announced a non-exclusive partnership on Dec. 18 to launch autonomous drone deliveries from compact Amazon Now sites in select U.S. markets starting in 2027.",
+    "keyTakeaways": [
+      "Amazon and Zipline announced on December 18, 2026 a non-exclusive agreement marking Amazon's first drone delivery partnership with an outside aviation operator.",
+      "Scheduled to start in select U.S. locations in 2027, Zipline will support Amazon Now 30-minute delivery hubs and select Same-Day facilities alongside Amazon's in-house Prime Air fleet.",
+      "Zipline's electric autonomous aircraft hover more than 300 feet above customer properties and lower packages to the ground using a tethered, weather-resistant cargo pod."
+    ],
+    "body": [
+      "Amazon and autonomous aviation operator Zipline announced on December 18, 2026 a commercial drone delivery partnership, marking the first time Amazon has turned to an external drone provider after more than a decade of relying exclusively on its in-house Prime Air program. Service under the non-exclusive agreement is scheduled to begin in 2027 across select U.S. locations before expanding to additional markets.",
+      "The rollout will focus primarily on Amazon Now, Amazon's quick-commerce service designed to deliver thousands of everyday items in 30 minutes or less. Zipline's compact launch and charging infrastructure will be integrated into smaller-footprint Amazon Now hubs and select Same-Day Delivery sites, complementing Prime Air operations that run out of larger regional fulfillment centers.",
+      "Rather than descending into residential yards, Zipline's electric autonomous delivery aircraft hover more than 300 feet overhead and lower orders to the ground inside a tethered, weather-resistant cargo pod. That architecture reduces ground-level rotor noise and allows precise dropoffs in tight suburban footprints.",
+      "Partnering with Zipline, which already operates commercial drone delivery networks for major retailers including Walmart, lets Amazon accelerate ultrafast aerial delivery coverage without waiting solely on Prime Air aircraft production and site buildouts. The agreement underscores growing commercial maturity across FAA-certified Beyond Visual Line of Sight (BVLOS) unmanned aviation.",
+      "Explore low-altitude airspeed and atmospheric density calculations for unmanned aircraft in AerospaceQuant's Mach Speed Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Amazon and Zipline U.S. drone delivery partnership terms (Dec. 18, 2026).",
+          "headers": [
+            "Parameter",
+            "Agreement Detail"
+          ],
+          "rows": [
+            [
+              "Partners",
+              "Amazon and Zipline (non-exclusive)"
+            ],
+            [
+              "Service start",
+              "2027 in select U.S. locations"
+            ],
+            [
+              "Primary use case",
+              "Amazon Now (30-minute delivery) and select Same-Day hubs"
+            ],
+            [
+              "Delivery method",
+              "Autonomous electric drone hovering >300 ft with tethered pod"
+            ],
+            [
+              "Relation to Prime Air",
+              "Complements Amazon's in-house Prime Air fulfillment fleet"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amazon Official Announcement: Amazon and Zipline Drone Delivery Agreement (Dec. 18, 2026)",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+      },
+      {
+        "label": "Zipline Newsroom: Zipline and Amazon Sign U.S. Drone Delivery Agreement (Dec. 18, 2026)",
+        "url": "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+      }
+    ]
+  },
+  {
+    "slug": "dragonfly-integrates-dragns-spectrometer-at-apl-for-2028-titan-launch",
+    "title": "Dragonfly Integrates DraGNS Spectrometer at APL for 2028 Titan Launch",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-18T20:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/dragonfly-integrates-dragns-spectrometer-at-apl-for-2028-titan-launch.jpg",
+    "imageAlt": "Saturn's moon Titan showing its glowing atmospheric haze halo photographed by NASA's Cassini spacecraft",
+    "excerpt": "Engineers at Johns Hopkins APL integrated the DraGNS gamma-ray and neutron spectrometer onto NASA's nuclear-powered Dragonfly rotorcraft ahead of its July 2028 launch to Titan.",
+    "keyTakeaways": [
+      "NASA announced on December 18, 2026 that engineers at the Johns Hopkins Applied Physics Laboratory integrated the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) onto the Dragonfly rotorcraft.",
+      "DraGNS will measure elemental surface composition and near-surface water-ice layers across multiple landing sites after Dragonfly's scheduled July 2028 launch and late 2034 arrival at Titan.",
+      "The hardware milestone coincides with ALMA radio-telescope confirmation of methanimine (CH2NH), a key prebiotic organic precursor, in Titan's upper atmosphere."
+    ],
+    "body": [
+      "NASA reported on December 18, 2026 that engineers at the Johns Hopkins Applied Physics Laboratory (APL) have integrated the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) onto the nuclear-powered Dragonfly rotorcraft. The instrument integration marks a major assembly milestone as the octocopter lander moves toward its scheduled July 2028 launch to Saturn's largest moon, Titan.",
+      "Once Dragonfly arrives at Titan in late 2034, DraGNS will bombard the moon's frigid surface with pulses of neutrons and measure returning gamma rays and neutrons to map elemental composition and near-surface water-ice layers at each site the rotorcraft visits. Unlike stationary landers, Dragonfly's eight rotors will allow it to fly kilometers between dunes and impact craters inside Titan's dense, nitrogen-rich atmosphere.",
+      "The assembly update lands alongside new astrobiology findings from the Atacama Large Millimeter/submillimeter Array (ALMA), where astronomers confirmed the first gas-phase detection of methanimine (CH2NH) in the solar system beyond Earth inside Titan's upper atmosphere. Methanimine is a reactive organic precursor capable of forming amino acids such as glycine and nucleobases such as adenine.",
+      "Although Titan's surface temperatures hover near minus 179 degrees Celsius (minus 290 degrees Fahrenheit), planetary scientists treat its organic-rich haze and icy crust as a natural analog for prebiotic chemistry on early Earth roughly four billion years ago, raising the scientific stakes for Dragonfly's in-situ measurements.",
+      "Compute outer-planet transfer delta-v requirements from Low Earth Orbit to Saturn in AerospaceQuant's Hohmann Transfer Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "NASA Dragonfly Mission & Titan Science Milestones",
+          "items": [
+            {
+              "date": "Dec 18, 2026",
+              "title": "DraGNS spectrometer integrated at APL",
+              "detail": "Gamma-ray and neutron spectrometer installed onto the Dragonfly rotorcraft."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "ALMA detects methanimine on Titan",
+              "detail": "First gas-phase detection of CH2NH beyond Earth in Titan's upper atmosphere."
+            },
+            {
+              "date": "July 2028",
+              "title": "Scheduled Dragonfly launch",
+              "detail": "Nuclear-powered octocopter departs Earth bound for the Saturnian system."
+            },
+            {
+              "date": "Late 2034",
+              "title": "Titan landing and surface flights",
+              "detail": "DraGNS begins elemental and water-ice surveys across multiple landing sites."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science: Dragonfly Gears Up to Probe Titan, Element by Element (Dec. 18, 2026)",
+        "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+      },
+      {
+        "label": "ALMA Observatory Press Release: Prebiotic Molecule Detected in Titan's Atmosphere",
+        "url": "https://www.almaobservatory.org/en/press-releases/alma-detects-a-molecule-linked-to-prebiotic-chemistry-in-titans-atmosphere/"
+      }
+    ],
+    "imageCredit": "NASA/JPL-Caltech/Space Science Institute",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA17180"
+  },
+  {
     "slug": "nasa-awards-up-to-750k-each-to-11-niac-phase-ii-aerospace-concepts",
     "title": "NASA Awards Up to $750K Each to 11 NIAC Phase II Aerospace Concepts",
     "category": "Launch & Exploration",
