@@ -1,5 +1,74 @@
 [
   {
+    "slug": "l3harris-breaks-ground-on-1-27b-virginia-solid-rocket-motor-campus",
+    "title": "L3Harris Breaks Ground on $1.27B Virginia Solid Rocket Motor Campus",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T02:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/l3harris-breaks-ground-on-1-27b-virginia-solid-rocket-motor-campus.jpg",
+    "imageAlt": "U.S. Army FGM-148 Javelin anti-tank missile launching with a solid rocket motor exhaust plume",
+    "imageCredit": "U.S. Army (Public domain via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:FGM-148_Javelin_-_ID_061024-A-0497K-004.JPEG",
+    "excerpt": "L3Harris broke ground on Dec. 18 on its $1.27B Virginia Advanced Propulsion Facilities, adding 800,000 square feet across 60 buildings while opening a new Javelin motor line.",
+    "keyTakeaways": [
+      "L3Harris Technologies broke ground on December 18, 2026 on a $1.27 billion expansion of its solid rocket motor campus in Orange County, Virginia.",
+      "The Virginia Advanced Propulsion Facilities (VAPF) will add roughly 800,000 square feet across about 60 new production buildings, tripling the campus footprint and creating more than 350 jobs.",
+      "Alongside the groundbreaking, L3Harris opened its new Javelin propulsion facility, designed to produce one Javelin anti-tank missile motor every 14 minutes once fully operational in the first half of 2027."
+    ],
+    "body": [
+      "L3Harris Technologies broke ground on December 18, 2026 on a $1.27 billion expansion of its solid rocket motor campus in Orange County, Virginia. Known as the Virginia Advanced Propulsion Facilities (VAPF), the buildout will add approximately 800,000 square feet of manufacturing space across roughly 60 new production buildings, tripling the size of the existing site and creating more than 350 high-skilled jobs.",
+      "The expansion is designed to triple production capacity for tactical solid rocket motors across multiple U.S. military munitions programs. Pentagon officials and Virginia lawmakers attended the groundbreaking ceremony, which marks the largest single economic development expansion in Orange County history.",
+      "In parallel with the groundbreaking, L3Harris opened its new Javelin propulsion facility on the campus. Once fully operational in the first half of 2027, the automated line is slated to turn out one Javelin anti-tank missile motor every 14 minutes to help replenish allied stockpiles and meet sustained Army and export orders.",
+      "Solid rocket motor casting and energetics have been among the tightest bottlenecks in the U.S. defense industrial base since 2022. According to audited SEC Form 10-K filings tracked on AerospaceQuant, L3Harris generated $21.86 billion in annual revenue and $1.61 billion in net income in fiscal 2026, making its Aerojet Rocketdyne propulsion segment a core growth pillar even as Congress debates FY2027 defense authorization timing.",
+      "Compare L3Harris's audited revenue, operating margins, and quarterly filings against RTX, Lockheed Martin, and Northrop Grumman on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "L3Harris Virginia Advanced Propulsion Facilities (VAPF) expansion overview (Dec. 18, 2026).",
+          "headers": [
+            "Metric",
+            "Expansion Detail"
+          ],
+          "rows": [
+            [
+              "Capital investment",
+              "~$1.27 billion (Orange County, Virginia)"
+            ],
+            [
+              "New manufacturing space",
+              "~800,000 sq ft across ~60 new buildings"
+            ],
+            [
+              "Capacity impact",
+              "Triples campus footprint and rocket motor output"
+            ],
+            [
+              "New workforce",
+              "350+ high-skilled jobs"
+            ],
+            [
+              "Javelin motor line",
+              "1 motor every 14 minutes (fully operational H1 2027)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News: L3Harris Breaks Ground on $1B Rocket Motor Campus (Dec. 18, 2026)",
+        "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/"
+      },
+      {
+        "label": "StreetInsider: L3Harris Breaks Ground on $1.27B Virginia Rocket Motor Campus (Dec. 18, 2026)",
+        "url": "https://www.streetinsider.com/Corporate+News/L3Harris+breaks+ground+on+%241.27B+rocket+motor+campus+in+Virginia/27496183.html"
+      }
+    ]
+  },
+  {
     "slug": "europe-races-to-add-tnt-plants-after-serbian-blast-killed-14-at-prva-iskra",
     "title": "Europe Races to Add TNT Plants After Serbian Blast Killed 14 at Prva Iskra",
     "category": "Defense Programs & Contracts",
