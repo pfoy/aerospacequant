@@ -1535,51 +1535,46 @@
   },
   {
     "slug": "falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40",
-    "title": "Falcon 9 Targets Dec. 19 Liftoff for 24 Amazon Leo Satellites at Pad 40",
+    "title": "Falcon 9 Launches 24 Amazon Leo Satellites on Booster B1080 30th Flight",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-18T13:06:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40.jpg",
     "imageAlt": "White two-stage orbital rocket standing vertical on a Florida coastal launch pad under pre-dawn floodlights",
-    "excerpt": "SpaceX is Go on Launch Library 2 for the Amazon Leo LF-04 mission from Cape Canaveral SLC-40 no earlier than 08:53 UTC on Dec. 19, deploying 24 broadband satellites.",
+    "excerpt": "SpaceX's Falcon 9 lifted off at 11:18 UTC on Dec. 19 from Cape Canaveral SLC-40 with 24 Amazon Leo satellites as booster B1080 landed on its 30th flight.",
     "keyTakeaways": [
-      "SpaceX is cleared as Go on Launch Library 2 to launch 24 Amazon Leo broadband satellites aboard Falcon 9 Block 5 on mission LF-04 no earlier than 08:53 UTC (3:53 a.m. ET) on December 19, 2026.",
-      "The launch window from Space Launch Complex 40 at Cape Canaveral runs until 11:18 UTC, with a backup window opening at 08:32 UTC on December 20.",
-      "Following stage separation, the Falcon 9 first-stage booster is slated to land on the A Shortfall of Gravitas droneship in the Atlantic Ocean as Amazon keeps constellation deployments moving after Vulcan's November failure."
+      "SpaceX Falcon 9 Block 5 lifted off at 11:18 UTC (6:18 a.m. EST) on December 19, 2026 from Cape Canaveral SLC-40 carrying 24 Amazon Leo broadband satellites on mission LF-04.",
+      "First-stage booster B1080 completed its 30th flight and landed on the A Shortfall of Gravitas droneship in the Atlantic Ocean.",
+      "The mission keeps Amazon Leo constellation deployments moving while United Launch Alliance's Vulcan Centaur remains grounded following its November failure."
     ],
     "body": [
-      "SpaceX is targeting no earlier than 08:53 UTC (3:53 a.m. ET) on Saturday, December 19, 2026 for the Falcon 9 Block 5 launch of Amazon Leo mission LF-04 from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida. According to SpaceX's mission page and Launch Library 2 manifest telemetry as of December 18, the launch window extends to 11:18 UTC, with a backup opportunity opening at 08:32 UTC on December 20.",
-      "The flight will deploy 24 broadband internet satellites for Amazon Leo, the low-Earth-orbit constellation formerly known as Project Kuiper. After stage separation, the Falcon 9 first-stage booster will target an autonomous landing aboard the A Shortfall of Gravitas droneship stationed in the Atlantic Ocean.",
+      "Update (Dec. 19): SpaceX's Falcon 9 Block 5 lifted off from Space Launch Complex 40 at Cape Canaveral Space Force Station at 11:18 UTC (6:18 a.m. EST) on Saturday, December 19, 2026, at the close of the morning's weather-delayed launch window, carrying 24 Amazon Leo broadband satellites on mission LF-04. First-stage booster B1080 completed its 30th orbital flight and landed on the autonomous droneship A Shortfall of Gravitas in the Atlantic Ocean. SpaceX and Launch Library 2 tracked the upper stage in flight following liftoff and booster recovery.",
+      "The LF-04 flight adds 24 first-generation broadband internet satellites to Amazon Leo, the low-Earth-orbit constellation formerly known as Project Kuiper. Booster B1080 previously supported missions including Ax-2, Euclid, Ax-3, CRS-30, and multiple Starlink batches before reaching its 30-flight milestone.",
       "Maintaining cadence on Falcon 9 has grown more urgent for Amazon after United Launch Alliance's Vulcan Centaur suffered a launch failure in November carrying 40 Amazon Leo spacecraft, grounding Vulcan while investigators review a fuel-supply anomaly. Amazon has since broadened its launch manifest, booking 120 additional New Glenn missions with Blue Origin starting in 2029 and signing firm Terran R flights with Relativity Space.",
-      "LF-04 anchors a packed weekend across Florida and Texas launch pads. On December 20, Launch Library 2 lists SpaceX as Go for both a Vandenberg Starlink batch at 20:45 UTC and Starship Flight 16 from Starbase Pad 2 at 21:00 UTC.",
-      "Track live launch windows for LF-04 and 475 scheduled global missions on AerospaceQuant's Global Launch Manifest."
+      "LF-04 kicks off a busy weekend across SpaceX pads. On December 20, Launch Library 2 lists SpaceX as Go for both a Vandenberg Starlink batch at 20:45 UTC and Starship Flight 16 from Starbase Pad 2 at 21:00 UTC.",
+      "Track live launch results and 475 scheduled global missions on AerospaceQuant's Global Launch Manifest."
     ],
     "exhibits": [
       {
         "after": 1,
         "agenda": {
-          "title": "Amazon Leo LF-04 Launch & Recovery Schedule",
+          "title": "Amazon Leo LF-04 Flight Timeline (Dec. 19, 2026)",
           "items": [
             {
               "date": "Dec 19, 08:53 UTC",
-              "title": "Primary launch window opens",
-              "detail": "Falcon 9 Block 5 liftoff from Cape Canaveral SLC-40 (3:53 a.m. ET)."
-            },
-            {
-              "date": "Dec 19, ~T+8 min",
-              "title": "First-stage droneship landing",
-              "detail": "Booster recovery aboard A Shortfall of Gravitas in the Atlantic."
+              "title": "Original window opening",
+              "detail": "Launch delayed within the morning window due to Cape Canaveral weather."
             },
             {
               "date": "Dec 19, 11:18 UTC",
-              "title": "Primary window closes",
-              "detail": "24 Amazon Leo satellites targeted for Low Earth Orbit deployment."
+              "title": "Falcon 9 liftoff from SLC-40",
+              "detail": "Booster B1080 launched 24 Amazon Leo satellites at 6:18 a.m. EST."
             },
             {
-              "date": "Dec 20, 08:32 UTC",
-              "title": "Backup launch opportunity",
-              "detail": "Secondary window opens at 3:32 a.m. ET if weather or technical holds scrub."
+              "date": "Dec 19, ~11:26 UTC",
+              "title": "Booster B1080 30th landing",
+              "detail": "First stage recovered aboard A Shortfall of Gravitas in the Atlantic Ocean."
             }
           ]
         }
@@ -1593,8 +1588,13 @@
       {
         "label": "The Space Devs Launch Library 2 Upcoming Manifest",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      },
+      {
+        "label": "Launch Library 2 Record: Falcon 9 Block 5 | Amazon Leo (LF-04)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-19T14:43:00Z"
   },
   {
     "slug": "relativity-mates-13-engine-terran-r-first-stage-readies-barge-trip-to-stennis",
