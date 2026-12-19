@@ -9039,18 +9039,19 @@
   },
   {
     "slug": "spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch",
-    "title": "SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch",
+    "title": "SpaceX Booster 24 Completes First Starship Tanking Test at KSC Pad 39A",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-14T13:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "Booster 24 rolled to Kennedy's LC-39A on Dec 17 for its first fueling test, without engines; a static fire comes next, and Flight 17 still has no date.",
+    "excerpt": "Super Heavy Booster 24 completed its first cryogenic liquid-oxygen and liquid-methane tanking test at Kennedy Space Center LC-39A without engines installed ahead of Raptor 3 integration.",
     "keyTakeaways": [
+      "Super Heavy Booster 24 completed the first-ever Starship cryogenic liquid-oxygen and liquid-methane tanking test at Kennedy Space Center LC-39A on Dec. 18-19, 2026.",
       "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
-      "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review.",
-      "On December 17 Booster 24 rolled to the LC-39A Starship pad for a first propellant loading test without engines; a 33-engine static fire follows. Flight 17 has no announced date (LL2 placeholder Jan 31, 2027, TBD); Texas Flight 16 targets NET Dec 20 at 21:00 UTC."
+      "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review."
     ],
     "body": [
+      "Update (Dec. 19): Super Heavy Booster 24 completed its first cryogenic tanking test on the new Starship orbital launch mount at NASA Kennedy Space Center Launch Complex 39A, flowing liquid oxygen and liquid methane to verify Florida ground plumbing and pad systems. Mounted without its 33 Raptor 3 engines to isolate pad infrastructure checks, Booster 24 is slated to return to the Roberts Road Gigabay for engine installation ahead of a full 33-engine static fire and Florida's inaugural Starship launch targeted for early 2027.",
       "Update (Dec 17): Booster 24 is now on the launch pad. It began a 7-mile trip from the Gigabay to SpaceX's new Starship pad at Launch Complex 39A at 12:36 a.m. EST (05:36 UTC) on Thursday, December 17, and the pad tower's mechanical arms then lifted it onto the launch mount, CBS News reported; Spectrum News 13 also reported that the rollout began early Thursday. This is a fueling test, not a static fire, because the booster still has no engines. Spectrum News 13 says teams will run integrated vehicle and pad system tests, then load the booster with liquid oxygen and liquid methane for the first time, and CBS News says SpaceX engineers plan to load about 8 million pounds of supercold propellant. SpaceX has not announced when tanking will start. After that, the booster goes back to the Gigabay to have its 33 Raptor 3 engines installed, then returns to 39A for a 33-engine static fire. Flight 17, the first Florida launch, still has no announced date. CBS News says it is expected in early February, Spectrum News 13 says January 2027, and as of December 17 Launch Library 2 lists a January 31, 2027 placeholder with status To Be Determined.",
       "Update (Dec 14): The Super Heavy that SpaceX test-fired this week is not the Florida booster. SpaceX posted on X on December 12 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16, and Space.com reports the test took place on December 11 at Starbase, Texas. Booster 23 is for the Texas flight; the booster now at Kennedy, Booster 24 per Spaceflight Now, remains the one slated for the first Florida launch, which Space.com reports is targeted for January 2027. SpaceX's Flight 16 mission page, posted December 14, sets that launch for no earlier than Sunday, December 20, pending regulatory approval, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), backup attempts on December 21 and 22, and a stand-down until January 4 if needed.",
       "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
@@ -9062,6 +9063,10 @@
       "Follow Starship Flight 16 and Flight 17 on AerospaceQuant's Global Launch Manifest, which tracks Launch Library 2 NETs for every scheduled orbital launch."
     ],
     "sources": [
+      {
+        "label": "NASASpaceflight: Booster 24 Completes First Tanking Test at 39A (Dec. 19, 2026)",
+        "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+      },
       {
         "label": "CBS News: SpaceX gears up for first Florida launch of giant Starship-Super Heavy rocket (Dec. 17, 2026)",
         "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/"
@@ -9105,6 +9110,10 @@
       {
         "label": "Space.com: SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (Dec. 14, 2026)",
         "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
+      },
+      {
+        "label": "Teslarati: SpaceX Booster 24 Florida LC-39A Tanking Milestone (Dec. 2026)",
+        "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/"
       }
     ],
     "exhibits": [
@@ -9166,7 +9175,7 @@
     "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "imageAlt": "Illustration: a giant stainless steel booster on a transporter on a Florida road",
-    "updatedAt": "2026-12-17T18:40:00Z"
+    "updatedAt": "2026-12-19T08:44:00Z"
   },
   {
     "slug": "nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit",
