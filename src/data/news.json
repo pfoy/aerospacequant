@@ -1,5 +1,353 @@
 [
   {
+    "slug": "sda-has-awarded-15-4-billion-for-554-satellites-across-four-tranches",
+    "title": "SDA Has Awarded $15.4 Billion for 554 Satellites Across Four Tranches",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T23:22:51Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "SDA's Transport and Tracking awards for Tranches 0-3 total about $15.4B for 554 satellites; 84 Tranche 1 satellites are on orbit after two 2026 launches.",
+    "keyTakeaways": [
+      "SDA has announced about $15.4 billion in awards for 554 Transport and Tracking Layer satellites across Tranches 0 through 3, by AerospaceQuant's tally of 11 award rounds from August 2020 to July 2026.",
+      "Lockheed Martin ($3.69 billion), L3Harris ($3.61 billion) and Northrop Grumman ($3.54 billion) hold the largest shares; Tranche 3 awards so far cover only the Tracking Layer.",
+      "Two 2026 Falcon 9 launches (July 16 and October 10) brought on-orbit Tranche 1 satellites to 84; no Tranche 1 Tracking satellite has launched, and Launch Library 2 lists the next SDA missions no earlier than January 2027."
+    ],
+    "body": [
+      "The Space Development Agency (SDA) has announced about $15.4 billion in awards to build 554 satellites for the Transport and Tracking Layers of its Proliferated Warfighter Space Architecture (PWSA), across Tranches 0 through 3, according to AerospaceQuant's tally of the agency's own award releases from August 2020 through July 2026. Eight companies hold those awards. The year closes with 84 Tranche 1 satellites on orbit after two SDA launches in 2026, and with no Tranche 1 Tracking Layer satellite launched yet.",
+      "The tally adds up the total or potential value SDA stated for each award when it was announced. These are not amounts obligated or paid, and they leave out later modifications, launch task orders, and separate ground, integration and demonstration contracts. Tranche 0 values are exact contract figures; from Tranche 1 on, the awards are firm-fixed-price Other Transaction Authority prototype agreements, which SDA reports in rounded figures and which in several cases also cover ground systems, operations and sustainment, or launch preparation.",
+      "Tranche 0 was the demonstration. In August and October 2020 SDA paid York Space Systems $94.0 million and Lockheed Martin $187.5 million for 10 Transport satellites each, and L3Harris $193.6 million and SpaceX $149.2 million for four Tracking satellites each. SDA put the Transport satellites at about $15 million apiece. One Transport satellite stayed on the ground as a software testbed; the other 27 flew on three Falcon 9 launches between April 2023 and February 2024. Tranche 1 followed in 2022: York (about $382 million), Lockheed (about $700 million) and Northrop Grumman (about $692 million) each got 42 Transport satellites, and L3Harris (about $700 million) and Northrop (about $617 million) each got 14 Tracking satellites.",
+      "Tranche 2 is the largest buy so far: 264 satellites for about $6.4 billion across five awards, AerospaceQuant calculates. It split the Transport Layer into variants: 72 Beta satellites from Northrop ($733 million) and Lockheed ($816 million) in August 2023, 100 Alpha satellites from York (62 for $617 million) and Northrop (38 for $732 million) that October, 18 more Beta satellites from Rocket Lab for $515 million in January 2024, and 20 Gamma satellites from York ($170 million) and Terran Orbital's Tyvak ($254 million) in August 2024. The 54-satellite Tranche 2 Tracking Layer went to L3Harris ($919 million), Lockheed ($890 million) and Sierra Space ($740 million), 18 each, including two missile defense satellites per vendor.",
+      "Tranche 3 so far is all Tracking Layer. On December 19, 2025, SDA awarded about $3.5 billion for 72 satellites: Lockheed ($1.1 billion) and Rocket Lab ($805 million) for 18 missile warning, tracking and defense satellites each, and Northrop ($764 million) and L3Harris ($843 million) for 18 missile warning and tracking satellites each, launching in fiscal 2029. On July 13, 2026, it added 36 Accelerated Missile Defense Tranche 3 satellites for about $1.75 billion, from L3Harris ($955 million) and Sierra Space ($798 million), in support of Golden Dome and due to be ready for launch by the end of 2028. SDA's news page lists no Tranche 3 Transport Layer award; Defense Daily reported in August 2025 that the Space Force planned to halt fiscal 2026 funding for it.",
+      "By vendor, Lockheed Martin leads on announced value at $3.69 billion for 124 satellites, followed by L3Harris at $3.61 billion for 72 and Northrop Grumman at $3.54 billion for 148, the most satellites of any vendor. York's 124 satellites come to $1.26 billion, about $10.2 million each, against about $50.1 million per satellite for L3Harris, which builds only Tracking satellites (AerospaceQuant's calculation; scopes differ by award).",
+      "Launches are running behind the dates in the award releases, which called for the first Tranche 1 Transport plane by September 2024 and Tranche 1 Tracking launches from April 2025. The Tranche 1 campaign began on September 10, 2025, with 21 York satellites, and Launch Library 2 records a second launch of 21 Lockheed satellites on October 15, 2025. In 2026 a Falcon 9 carried 21 more York satellites on July 16, bringing the on-orbit count to 63, and 21 Northrop satellites on October 10, bringing it to 84, SDA said. As of December 20, Launch Library 2 lists the next SDA missions, Tranche 2 Transport Layer C and F, no earlier than January 2027 with no firm date, and the first Tranche 1 Tracking Layer launch no earlier than the first half of 2027. SDA says Tranche 1 will provide initial warfighting capability beginning in 2027.",
+      "Follow SDA's next launches on AerospaceQuant's Global Launch Manifest, and compare the primes' audited results on the SEC Defense Primes Scoreboard."
+    ],
+    "imagePrompt": "Photorealistic photograph inside a bright satellite clean room: a row of identical boxy small satellites with folded dark solar panels and gold foil insulation standing on gray test stands, white overhead light, epoxy floor, no people, no text, no logos, no readable markings",
+    "imageAlt": "Illustration: a row of small boxy satellites with folded solar panels on test stands in a brightly lit clean room",
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SDA Transport and Tracking Layer satellite awards, Tranches 0 to 3, by award round (values as announced by SDA; AerospaceQuant totals)",
+          "headers": [
+            "Award round (announced)",
+            "Vendor: satellites, value",
+            "Satellites",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Tranche 0 Transport (Aug. 31, 2020)",
+              "York: 10 sats, $94.0M; Lockheed Martin: 10 sats, $187.5M",
+              "20",
+              "$281.6M"
+            ],
+            [
+              "Tranche 0 Tracking (Oct. 5, 2020)",
+              "L3Harris: 4 sats, $193.6M; SpaceX: 4 sats, $149.2M",
+              "8",
+              "$342.8M"
+            ],
+            [
+              "Tranche 1 Transport (Feb. 28, 2022)",
+              "Lockheed Martin: 42 sats, $700M; Northrop Grumman: 42 sats, $692M; York: 42 sats, $382M",
+              "126",
+              "$1.77B"
+            ],
+            [
+              "Tranche 1 Tracking (July 18, 2022)",
+              "L3Harris: 14 sats, $700M; Northrop Grumman: 14 sats, $617M",
+              "28",
+              "$1.32B"
+            ],
+            [
+              "Tranche 2 Transport Beta (Aug. 21, 2023)",
+              "Lockheed Martin: 36 sats, $816M; Northrop Grumman: 36 sats, $733M",
+              "72",
+              "$1.55B"
+            ],
+            [
+              "Tranche 2 Transport Alpha (Oct. 30, 2023)",
+              "Northrop Grumman: 38 sats, $732M; York: 62 sats, $617M",
+              "100",
+              "$1.35B"
+            ],
+            [
+              "Tranche 2 Transport Beta, third award (Jan. 8, 2024)",
+              "Rocket Lab: 18 sats, $515M",
+              "18",
+              "$515.0M"
+            ],
+            [
+              "Tranche 2 Tracking (Jan. 16, 2024)",
+              "L3Harris: 18 sats, $919M; Lockheed Martin: 18 sats, $890M; Sierra Space: 18 sats, $740M",
+              "54",
+              "$2.55B"
+            ],
+            [
+              "Tranche 2 Transport Gamma (Aug. 16, 2024)",
+              "Tyvak (Terran Orbital): 10 sats, $254M; York: 10 sats, $170M",
+              "20",
+              "$424.0M"
+            ],
+            [
+              "Tranche 3 Tracking (Dec. 19, 2025)",
+              "Lockheed Martin: 18 sats, $1,100M; L3Harris: 18 sats, $843M; Rocket Lab: 18 sats, $805M; Northrop Grumman: 18 sats, $764M",
+              "72",
+              "$3.51B"
+            ],
+            [
+              "Tranche 3 Tracking, accelerated (AMDT3) (July 13, 2026)",
+              "L3Harris: 18 sats, $955M; Sierra Space: 18 sats, $798M",
+              "36",
+              "$1.75B"
+            ],
+            [
+              "Total, 11 award rounds",
+              "8 prime vendors",
+              "554",
+              "$15.37B"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "chart": {
+          "type": "hbar",
+          "title": "Announced SDA Transport and Tracking satellite awards by vendor ($ millions)",
+          "categories": [
+            "Lockheed Martin",
+            "L3Harris",
+            "Northrop Grumman",
+            "Sierra Space",
+            "Rocket Lab",
+            "York",
+            "Tyvak (Terran Orbital)",
+            "SpaceX"
+          ],
+          "series": [
+            {
+              "name": "Announced award value ($ millions)",
+              "data": [
+                3693.5,
+                3610.6,
+                3538,
+                1538,
+                1320,
+                1263.0,
+                254,
+                149.2
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Sum of the total or potential values SDA announced for each Transport and Tracking Layer satellite award, Tranches 0 to 3 (11 award rounds, Aug. 2020 to July 2026), per sda.mil releases. Excludes modifications, launch, ground and integration contracts. AerospaceQuant calculation as of Dec. 20, 2026."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SDA: Tranche 0 Transport award release (Aug. 31, 2020)",
+        "url": "https://www.sda.mil/sda-awards-contracts-for-the-first-generation-of-the-transport-layer/"
+      },
+      {
+        "label": "SDA: Tranche 0 Tracking award release (Oct. 5, 2020)",
+        "url": "https://www.sda.mil/sda-awards-contracts-for-the-first-generation-of-the-tracking-layer/"
+      },
+      {
+        "label": "SDA: Tranche 1 Transport award release (Feb. 28, 2022)",
+        "url": "https://www.sda.mil/space-development-agency-makes-awards-for-tranche-1-transport-layer/"
+      },
+      {
+        "label": "SDA: Tranche 1 Tracking award release (July 18, 2022)",
+        "url": "https://www.sda.mil/space-development-agency-makes-awards-for-28-satellites-to-build-tranche-1-tracking-layer/"
+      },
+      {
+        "label": "SDA: Tranche 2 Transport Beta award release (Aug. 21, 2023)",
+        "url": "https://www.sda.mil/space-development-agency-makes-awards-to-build-72-beta-variant-satellites-for-tranche-2-transport-layer/"
+      },
+      {
+        "label": "SDA: Tranche 2 Transport Alpha award release (Oct. 30, 2023)",
+        "url": "https://www.sda.mil/space-development-agency-makes-awards-to-build-100-alpha-variant-satellites-for-tranche-2-transport-layer/"
+      },
+      {
+        "label": "SDA: Tranche 2 Transport Beta, third award award release (Jan. 8, 2024)",
+        "url": "https://www.sda.mil/space-development-agency-makes-third-award-to-build-18-additional-beta-variant-satellites-for-tranche-2-transport-layer/"
+      },
+      {
+        "label": "SDA: Tranche 2 Tracking award release (Jan. 16, 2024)",
+        "url": "https://www.sda.mil/space-development-agency-makes-awards-to-build-54-tranche-2-tracking-layer-satellites/"
+      },
+      {
+        "label": "SDA: Tranche 2 Transport Gamma award release (Aug. 16, 2024)",
+        "url": "https://www.sda.mil/sda-makes-awards-to-build-20-gamma-variant-satellites-for-tranche-2-transport-layer/"
+      },
+      {
+        "label": "SDA: Tranche 3 Tracking award release (Dec. 19, 2025)",
+        "url": "https://www.sda.mil/space-development-agency-makes-awards-to-build-72-tracking-layer-satellites-for-tranche-3/"
+      },
+      {
+        "label": "SDA: Tranche 3 Tracking, accelerated (AMDT3) award release (July 13, 2026)",
+        "url": "https://www.sda.mil/space-development-agency-issues-awards-to-build-36-accelerated-missile-defense-tracking-layer-satellites-for-tranche-3-in-support-of-golden-dome-for-america/"
+      },
+      {
+        "label": "SDA: Space Development Agency Successfully Launches Tranche 0 Satellites (Apr. 2, 2023)",
+        "url": "https://www.sda.mil/space-development-agency-successfully-launches-tranche-0-satellites/"
+      },
+      {
+        "label": "SDA: Second successful launch of Tranche 0 satellites (Sept. 2, 2023)",
+        "url": "https://www.sda.mil/space-development-agency-completes-second-successful-launch-of-tranche-0-satellites/"
+      },
+      {
+        "label": "SDA and MDA confirm launch of final Tranche 0 Tracking satellites (Feb. 15, 2024)",
+        "url": "https://www.sda.mil/sda-mda-confirm-successful-launch-of-tranche-0-tracking-and-the-hypersonic-and-ballistic-tracking-space-sensor-satellites/"
+      },
+      {
+        "label": "SDA: First Tranche 1 launch (Sept. 10, 2025)",
+        "url": "https://www.sda.mil/space-development-agency-completes-successful-launch-of-first-tranche-1-satellites/"
+      },
+      {
+        "label": "SDA: Third launch of Tranche 1 satellites, 63 on orbit (July 16, 2026)",
+        "url": "https://www.sda.mil/space-development-agency-successfully-completes-third-launch-of-tranche-1-satellites/"
+      },
+      {
+        "label": "SDA: Fourth orbital plane of Tranche 1 delivered, 84 on orbit (Oct. 10, 2026)",
+        "url": "https://www.sda.mil/pae-for-missile-warning-and-tracking-and-space-development-agency-successfully-deliver-fourth-orbital-plane-of-tranche-1-satellites-to-orbit/"
+      },
+      {
+        "label": "Launch Library 2: SDA Tranche 1 Transport Layer C launch record (Oct. 15, 2025, Lockheed Martin satellites)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/4b42add0-3da7-4ae7-b830-f8a1aa8dda85/"
+      },
+      {
+        "label": "Launch Library 2: SDA Tranche 2 Transport Layer C (NET January 2027)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/542a51bb-2351-48b9-98c5-9db130fb4c29/"
+      },
+      {
+        "label": "Launch Library 2: SDA Tranche 2 Transport Layer F (NET January 2027)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/"
+      },
+      {
+        "label": "Launch Library 2: SDA Tranche 1 Tracking Layer A (NET first half 2027)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/2d0472b9-463d-49c8-afb1-7925e49a3368/"
+      },
+      {
+        "label": "Defense Daily: Space Force plans zeroing of fiscal 2026 funds for Tranche 3 Transport Layer (Aug. 19, 2025)",
+        "url": "https://www.defensedaily.com/as-space-force-plans-zeroing-of-fiscal-2026-funds-for-tranche-3-transport-layer-service-plans-sole-source-award-to-gd-for-ground-segment-of-tracking-layer/space/"
+      }
+    ],
+    "image": "/images/sda-has-awarded-15-4-billion-for-554-satellites-across-four-tranches-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "air-force-sets-feb-9-industry-day-to-speed-1000-nm-aflrw-missile",
+    "title": "Air Force Sets Feb. 9 Industry Day to Speed 1,000-nm AFLRW Missile",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T23:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "Illustration: a gray air-launched missile on a weapons loading cart beside a fighter jet in a hangar at night",
+    "imagePrompt": "Photorealistic night photograph inside a dimly lit military aircraft hangar: a long gray air-launched missile with small tail fins resting on a yellow weapons loading cart beside the underside of a gray fighter jet, cool overhead lights reflecting on a polished concrete floor, no people, no text, no logos, no readable markings",
+    "excerpt": "A Dec. 14 SAM.gov notice says the AFLRW office will hold an unclassified Industry Teaming Day on Feb. 9, 2027 to meet an \"aggressive\" SecAF timeline for the 1,000-nm missile.",
+    "keyTakeaways": [
+      "The Air Force Long Range Weapon (AFLRW) Program Office will host an unclassified Industry Teaming Day on February 9, 2027, per a SAM.gov special notice posted December 14, 2026; pitch requests are due January 4, 2027.",
+      "The notice says the goal is to bring in non-traditional contractors and component suppliers and to shorten delivery time to meet the \"aggressive SecAF acquisition timeline goal.\"",
+      "AFLRW's only public requirement is a minimum range of 1,000 nautical miles, against more than 250 nautical miles for the Navy's AIM-424, according to The War Zone and Air & Space Forces Magazine."
+    ],
+    "body": [
+      "The U.S. Air Force will hold an unclassified Industry Teaming Day on February 9, 2027 for its Air Force Long Range Weapon (AFLRW), a missile meant to reach at least 1,000 nautical miles, according to a special notice the AFLRW Program Office posted on SAM.gov on December 14, 2026. The event is meant \"to lower barriers to entry for non-traditional contractors and subsystem/component suppliers, to shorten time of delivery as much as possible to meet the aggressive SecAF acquisition timeline goal,\" the notice says. The War Zone first reported the notice the same day.",
+      "The notice (FA8682-AFLRW-Industry-Teaming) lists the Air Force Life Cycle Management Center's AFLCMC/EBJ office as the contact and Niceville, Florida, next to Eglin Air Force Base, as the place of performance. Companies seeking a pitch slot must register by 2:30 p.m. Central on January 4, 2027, with one submission per company, and selected presenters will be told in January. The program office says it \"is not matching relationships or dictating partnerships\"; all teaming, NDAs and business deals stay between companies.",
+      "An attached priorities document ranks who gets pitch slots. Prime integrators come first and must outline roadmaps and supply chain demand signals for \"Increment 2.\" Subsystem suppliers come next, led by propulsion (air-breathing engines, solid rocket motors and propellants), then communications and processing, then warheads and actuation. Component suppliers for GPS-denied navigation and inertial units, high-temperature structures and signature-reduction coatings, and conformal antennas and passive RF sit in the third tier. The government briefing on the day will cover Increment 2 delivery timelines; the notice does not describe an Increment 1 or give a schedule.",
+      "The program surfaced in June 2026, when an Air Force notice announced a classified two-day industry event on August 25-26 at Eglin. Air & Space Forces Magazine reported at the time that the service wanted a minimum range of about 1,150 statute miles (1,000 nautical miles) and variants that could hit both air and surface targets. The War Zone reports the initial focus is air-to-air, and that a November AFLRW notice carried requirements marked Controlled Unclassified Information that were not released.",
+      "That range would far outstrip today's air-to-air missiles. The AIM-120D AMRAAM reaches \"more than 100 miles,\" per Air & Space Forces Magazine, and the joint Air Force-Navy AIM-260A JATM successor will extend that but remain \"nowhere near\" 1,000 nautical miles, The War Zone wrote. The Navy's AIM-424 long-range air-to-air missile, disclosed in August, has a range \"in excess\" of 250 nautical miles according to a Navy fact sheet cited by The War Zone. The Air Force has not disclosed AFLRW's cost, schedule or whether it will be carried by crewed fighters, bombers or Collaborative Combat Aircraft.",
+      "The notice is for market research only and does not announce a solicitation or commit funding. For the companies most likely to pitch as prime integrators, see the defense primes tracker on AerospaceQuant's Defense page."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "AFLRW Industry Teaming milestones",
+          "items": [
+            {
+              "date": "Dec 14, 2026",
+              "title": "SAM.gov special notice posted",
+              "detail": "AFLRW Program Office announces unclassified Industry Teaming Day"
+            },
+            {
+              "date": "Jan 4, 2027",
+              "title": "Pitch requests due",
+              "detail": "2:30 p.m. Central; one submission per company"
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Presenters notified",
+              "detail": "Selected pitchers receive briefing templates and time slots"
+            },
+            {
+              "date": "Feb 9, 2027",
+              "title": "Industry Teaming Day",
+              "detail": "Program briefing on Increment 2, prime demand signals, supplier pitches and breakouts"
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "AFLRW against other U.S. air-to-air missiles (publicly stated ranges)",
+          "headers": [
+            "Program",
+            "Service",
+            "Stated range",
+            "Status"
+          ],
+          "rows": [
+            [
+              "AFLRW",
+              "Air Force",
+              "At least 1,000 nautical miles (threshold)",
+              "Pre-solicitation; teaming day Feb. 9, 2027"
+            ],
+            [
+              "AIM-424",
+              "Navy",
+              "More than 250 nautical miles (Navy fact sheet, via The War Zone)",
+              "Disclosed August 2026"
+            ],
+            [
+              "AIM-260A JATM",
+              "Air Force and Navy",
+              "Not public; extended over AMRAAM",
+              "In development as AMRAAM successor"
+            ],
+            [
+              "AIM-120D AMRAAM",
+              "Air Force and Navy",
+              "More than 100 miles (Air & Space Forces Magazine)",
+              "In service"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SAM.gov: AFLRW Industry Teaming Announcement, FA8682-AFLRW-Industry-Teaming (posted Dec. 14, 2026), with attachments 'Teaming Event Priorities and Purpose' and 'Pitch Consideration and Submission Rules'",
+        "url": "https://sam.gov/opp/84e5626fc16b447e883867403732ab3a/view"
+      },
+      {
+        "label": "The War Zone: USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program (Joseph Trevithick, Dec. 14, 2026)",
+        "url": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Air Force Eyes New Stand-Off Missile with 1,000-Nautical Mile Range (Todd South, June 25, 2026)",
+        "url": "https://www.airandspaceforces.com/air-force-eyes-new-stand-off-missile-1000-mile-range/"
+      }
+    ],
+    "image": "/images/air-force-sets-feb-9-industry-day-to-speed-1000-nm-aflrw-missile-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "hii-delivers-virginia-class-submarine-arkansas-ssn-800-to-us-navy",
     "title": "HII Delivers Virginia-Class Submarine Arkansas (SSN 800) to U.S. Navy",
     "category": "Defense Programs & Contracts",
@@ -3627,29 +3975,35 @@
   },
   {
     "slug": "ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite",
-    "title": "Ariane 6 Resets Metop-SG B1 Weather Satellite Launch to Dec. 20 After Scrub",
+    "title": "Ariane 6 Slips Metop-SG B1 Weather Satellite Launch to Dec. 22 on Winds",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-17T11:20:00Z",
     "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "Photorealistic night scene of a tall white two-booster rocket standing on a tropical coastal launch pad, lit by floodlights, low clouds and humid air, dense green jungle around the pad, calm and still before launch, no people, no text, no logos, no insignia, no flags",
     "imageAlt": "Illustration: a floodlit rocket on a jungle launch pad at night before liftoff",
-    "excerpt": "Arianespace halted the Dec. 18 Ariane 6 countdown after a technical event and now targets 00:36 UTC on Dec. 20 (21:36 Dec. 19 in Kourou) for EUMETSAT's Metop-SG B1.",
+    "excerpt": "Ariane 6 flight VA272 with EUMETSAT's Metop-SG B1 now targets 00:36 UTC on Dec. 22 after high-altitude winds, following the Dec. 18 scrub for a technical event.",
     "keyTakeaways": [
+      "Update (Dec 20): Launch Library 2, citing Arianespace, moved VA272 to no earlier than 00:36 UTC on December 22, 2026, citing high-altitude winds.",
       "Update (Dec 18): Arianespace stopped the Ariane 6 VA272 synchronous sequence after a \"technical event\" and rescheduled the launch for no earlier than 00:36 UTC on December 20, 2026 (21:36 on December 19 in Kourou); rocket and satellite are safe.",
       "Airbus says the roughly four-ton satellite carries a scatterometer, radio occultation sounder, microwave imager, ice cloud imager and Argos-4, and will join Metop-SG A1 in a sun-synchronous orbit around 800 km up.",
       "Metop-SG covers the mid-morning orbit of the NOAA-EUMETSAT Joint Polar System, with NOAA's JPSS satellites in the afternoon orbit, according to NOAA."
     ],
     "body": [
-      "Update (Dec 18): The first attempt did not fly. Arianespace said in a December 18 launch update that \"due to a technical event, the synchronous sequence has to be stopped,\" and that Ariane 6 and Metop-SG B1 were \"in stable and safe conditions.\" ESA also said the launch had been postponed. Arianespace has not described the technical event beyond saying it occurred on December 17 local time during the launch chronology. After analyses and checks, Arianespace rescheduled flight VA272 for 21:36 Kourou time on December 19, which is 00:36 UTC on Sunday, December 20 (01:36 in Paris). As of December 18, Launch Library 2 lists the same time, no earlier than 00:36 UTC on December 20, with status Go for Launch.",
+      "Update (Dec 20): The December 20 attempt is off. The Launch Library 2 record for flight VA272, updated at 23:08 UTC on December 19 and citing an Arianespace post on X, now lists the launch for no earlier than 00:36 UTC on Tuesday, December 22 (21:36 on December 21 in Kourou), and gives high-altitude winds as the reason. Arianespace had not posted a newsroom release on the new date when we published. This is the second delay after the December 18 attempt was stopped by a technical event, described below.",
+      "Earlier update (Dec 18): The first attempt did not fly. Arianespace said in a December 18 launch update that \"due to a technical event, the synchronous sequence has to be stopped,\" and that Ariane 6 and Metop-SG B1 were \"in stable and safe conditions.\" ESA also said the launch had been postponed. Arianespace has not described the technical event beyond saying it occurred on December 17 local time during the launch chronology. After analyses and checks, Arianespace rescheduled flight VA272 for 21:36 Kourou time on December 19, which is 00:36 UTC on Sunday, December 20 (01:36 in Paris). As of December 18, Launch Library 2 lists the same time, no earlier than 00:36 UTC on December 20, with status Go for Launch.",
       "Arianespace had targeted the launch of EUMETSAT's Metop-SG B1 weather satellite on an Ariane 6 from Europe's Spaceport in Kourou, French Guiana, at 00:36 UTC on December 18, 2026 (21:36 local time on December 17). Designated VA272, it is the eleventh flight of Ariane 6 and uses the two-booster Ariane 62 configuration, according to Arianespace.",
-      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff. For the new 00:36 UTC liftoff on December 20, that puts separation at about 01:41 UTC (AerospaceQuant's calculation from Arianespace's timeline).",
+      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff. For the new 00:36 UTC liftoff on December 22, that puts separation at about 01:41 UTC (AerospaceQuant's calculation from Arianespace's timeline).",
       "The satellite was developed under ESA's lead for EUMETSAT, which will operate it. Airbus, which built it, says the B-series satellite has a launch mass of around four tons and carries five payloads: a scatterometer, a radio occultation sounder, a microwave imager, an ice cloud imager and the Argos-4 data collection system. Each Metop-SG satellite has a nominal life of 7.5 years, extendable to 9.5 years, according to Airbus. B1 pairs with Metop-SG A1, which launched on August 13, 2025; ESA says the two operate in tandem, separated by 90 degrees.",
       "The launch matters for U.S. forecasting too. Under a 2015 agreement, NOAA and EUMETSAT set up a Joint Polar System in which the Metop-SG series covers the mid-morning orbit and NOAA's JPSS satellites cover the afternoon orbit, according to NOAA's satellite service, NESDIS. When the two agencies signed their long-term cooperation agreement in 2013, NOAA said the shared polar satellite data form the backbone of all medium-range weather forecasts in the United States and Europe.",
       "The flight follows ArianeGroup's appointment of Caroline Arnoux as interim Arianespace CEO, covered in AerospaceQuant's story on David Cavaillolès moving to Maiaspace, and a Commission official's statement that the EU signed a letter of agreement for 22 Ariane 6 launches to deploy IRIS².",
       "Follow the VA272 countdown and other scheduled launches on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
+      {
+        "label": "Launch Library 2: Ariane 62 | Metop-SG B1 launch record (updated Dec. 19, 2026)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Metop-SG%20B1"
+      },
       {
         "label": "Arianespace: Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 (Dec. 18, 2026)",
         "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
@@ -3685,9 +4039,9 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "agenda": {
-          "title": "VA272 launch timeline (UTC, per Arianespace)",
+          "title": "VA272 launch timeline (UTC, per Arianespace and Launch Library 2)",
           "items": [
             {
               "date": "Dec 18",
@@ -3696,11 +4050,16 @@
             },
             {
               "date": "Dec 20",
-              "title": "Liftoff NET 00:36 UTC",
-              "detail": "21:36 Kourou time on Dec. 19, Ariane 62 flight VA272."
+              "title": "Second attempt called off",
+              "detail": "Launch Library 2, citing Arianespace, moved the launch off Dec. 20 for high-altitude winds."
             },
             {
-              "date": "Dec 20",
+              "date": "Dec 22",
+              "title": "Liftoff NET 00:36 UTC",
+              "detail": "21:36 Kourou time on Dec. 21, Ariane 62 flight VA272."
+            },
+            {
+              "date": "Dec 22",
               "title": "Metop-SG B1 separation about 01:41 UTC",
               "detail": "About one hour and five minutes after liftoff, into a roughly 800 km sun-synchronous orbit (AerospaceQuant's calculation)."
             }
@@ -3708,7 +4067,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "quote": {
           "text": "...the addition of B1 will complete the instrument suite for this second generation of low-Earth orbit weather satellites.",
           "attribution": "Marc Steckling",
@@ -3718,7 +4077,7 @@
     ],
     "image": "/images/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-19T01:10:00Z"
+    "updatedAt": "2026-12-19T23:40:00Z"
   },
   {
     "slug": "nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg",
