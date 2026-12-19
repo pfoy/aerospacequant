@@ -5,7 +5,7 @@ Use after the hits scan, official scans and desk research are done, when a slot 
 ## Year-end data pieces (Dec 2026; LL2, USAspending, SEC, agency releases)
 - 2026 orbital launches by country and provider: count, success rate, SpaceX share (LL2 previous launches); hook: record year [done spacex-flies-135-of-2026s-295-orbital-launches-down-from-165-in-2025]
 - Every Starship flight so far: date, outcome, catch attempts, what Flight 16 tries next (LL2, SpaceX updates); hook: Flight 16 NET Dec 20 [done starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16]
-- Rocket Lab's 2026: Electron launch count, HASTE flights, Neutron status, backlog (LL2, 10-Q); hook: record Electron year
+- Rocket Lab's 2026: Electron launch count, HASTE flights, Neutron status, backlog (LL2, 10-Q); hook: record Electron year [done rocket-lab-flies-record-24-launches-in-2026-as-neutron-slips-to-2027]
 - Biggest Pentagon contracts of 2026 with a table (service/company releases, USAspending); hook: year end
 - Golden Dome money so far: awards, vendors, budget lines (DoD/MDA releases, budget docs)
 - SDA Tranche awards to date: vendor, satellites, value (SDA releases)

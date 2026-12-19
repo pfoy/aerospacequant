@@ -1,5 +1,148 @@
 [
   {
+    "slug": "rocket-lab-flies-record-24-launches-in-2026-as-neutron-slips-to-2027",
+    "title": "Rocket Lab Flies Record 24 Launches in 2026 as Neutron Waits for 2027",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-19T12:45:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imageAlt": "Illustration: rows of black carbon-composite small rocket stages on assembly stands in a bright factory hall",
+    "imagePrompt": "Photorealistic wide shot of a bright, clean rocket factory hall with several slender black carbon-composite small rocket stages lying horizontally on white assembly stands in neat rows, technicians' tool carts and cable trays nearby, soft overhead LED lighting, polished gray floor, no people, no text, no logos, no flags, no readable markings.",
+    "excerpt": "Launch Library 2 counts 20 Electron and 4 HASTE flights in 2026, all successful, up from 21 launches in 2025. Backlog hit $3.57B at Sept. 30; Neutron's first flight is now expected in 2027.",
+    "keyTakeaways": [
+      "As of December 19, Launch Library 2 records 24 Rocket Lab launches in 2026, all successful: 20 orbital Electron missions from New Zealand and 4 suborbital HASTE flights from Wallops Island, Virginia, up from 21 launches (18 Electron, 3 HASTE) in 2025 and the most in any year in the database.",
+      "Rocket Lab's third-quarter Form 10-Q reports nine-month revenue of $702.2 million, up from $422.1 million a year earlier, and backlog of $3,573.0 million at September 30, 2026, up from $1,847.3 million at the end of 2025.",
+      "The same filing says a January tank rupture and an October composite dome defect pushed Neutron's inaugural launch into 2027, with no more specific date until first-stage tank testing is complete."
+    ],
+    "body": [
+      "Rocket Lab has launched 24 times in 2026, all successfully, as of December 19, according to Launch Library 2: 20 orbital Electron missions and 4 suborbital flights of HASTE, the Electron variant it flies for hypersonic and missile defense tests. That is three more than in 2025, when the database records 21 launches (18 Electron, 3 HASTE), and the most Rocket Lab has flown in any calendar year in Launch Library 2's record, which shows 16 in 2024 and no more than 10 in any earlier year. Rocket Lab counts HASTE flights as Electron launches: its third-quarter Form 10-Q reports 21 Electron launches in 2025 and 16 in 2024, matching the database. The December 14 Electron mission for BlackSky was the 23rd of the year in the database, and the HASTE Blizzard flight two days later, also listed as a success, made it 24.",
+      "The cadence was unusually even: Launch Library 2 shows six launches in each quarter of the year. Every orbital Electron flew from Rocket Lab Launch Complex 1 on New Zealand's Mahia Peninsula, 12 from Pad A and 8 from Pad B, and none flew to orbit from Launch Complex 2 in Virginia, which hosted one orbital Electron mission (STP-S30) in December 2025. The 10-Q says Rocket Lab built about 17 Electron vehicles in the first nine months of 2026, after building about 24 in 2025.",
+      "Three Earth-imaging constellation customers took most of the orbital flights. Synspective's StriX radar satellites flew seven times (StriX Launch 8 through 14), iQPS four times, including the 100th Electron on November 14, and BlackSky's Gen-3 satellites three times, so by AerospaceQuant's count 14 of the 20 orbital missions went to those three operators. The other six carried Open Cosmos's first constellation launch, NeonSat-1A, the LEO-PNT Pathfinder A navigation demonstrator, a JAXA rideshare, the VICTUS HAZE Puma mission and three HawkEye 360 satellites.",
+      "HASTE flew four times, up from three in 2025, all from Launch Complex 2 at Wallops: That's Not A Knife (DART AE) on February 28, Bubbles on April 22, Curveball on June 11 and Blizzard on December 16. Launch Library 2 lists all four as Government/Top Secret missions and names no customer for the last three. The next announced HASTE customer is Lockheed Martin, which said on December 10 that its exo-atmospheric kill vehicle had shipped to Wallops for a February 2027 test flight, as AerospaceQuant reported in its story on that award.",
+      "The money grew faster than the launch count. Rocket Lab's 10-Q reports revenue of $702.2 million for the nine months to September 30, 2026, up from $422.1 million a year earlier, an increase of about 66% by AerospaceQuant's calculation, with a net loss of $174.0 million against $145.3 million. Launch services brought in $161.3 million of that and space systems $540.9 million, so launch was about 23% of revenue. Revenue per launch averaged $8.7 million over the nine months, up from $8.2 million, while cost per launch fell to $4.9 million from $5.5 million, which the company attributes to efficiencies of scale. Backlog nearly doubled to $3,573.0 million at September 30 from $1,847.3 million at the end of 2025, split $1,848.3 million launch services and $1,724.7 million space systems, with about 33% expected to be recognized within 12 months.",
+      "The biggest deal of the year closed after those figures. On December 17 Rocket Lab completed its acquisition of Iridium, paying $27.00 in cash plus 0.4000 Rocket Lab shares per Iridium share, with Iridium now operating as a Rocket Lab company; the 10-Q had said the deal was expected to close in 2027. AerospaceQuant covered the closing, and the FCC approval before it, in separate stories.",
+      "Neutron, the medium-lift reusable rocket Rocket Lab says will carry about 13,000 kg to low Earth orbit in its reusable configuration, did not fly in 2026. The 10-Q says a Neutron Stage 1 tank ruptured during a hydrostatic pressure qualification test on January 21, 2026, and that in October the company found voids in a composite propellant tank dome caused by a manufacturing process issue. \"We now expect Neutron's inaugural launch to occur in 2027,\" the filing says. Remaining work includes building and inspecting a replacement forward dome, assembling the first-stage tank structure and completing hydrostatic and cryogenic test campaigns, after which Rocket Lab says it will give a more specific launch date.",
+      "The 2026 count may still rise. NASA says Eta Space's LOXSAT cryogenic demonstration is scheduled to launch on Electron from Launch Complex 1 in late December, and as of December 19 Launch Library 2 lists both LOXSAT 1 and BlackSky Gen-3 7 with placeholder end-of-December dates and status To Be Determined. Follow both on AerospaceQuant's Global Launch Manifest, and see the Electron and Neutron vehicle pages for specifications."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Rocket Lab launches by quarter, 2026 to Dec. 19 vs. 2025. Source: Launch Library 2 (UTC dates), fetched Dec. 19, 2026. All 45 flights were successful. LC-1A/1B: Mahia, New Zealand; LC-2: Wallops Island, Virginia.",
+          "headers": [
+            "Period",
+            "Electron (orbital)",
+            "HASTE (suborbital)",
+            "Total",
+            "Pads used"
+          ],
+          "rows": [
+            [
+              "Q1 2026",
+              "5",
+              "1",
+              "6",
+              "LC-1A 4, LC-1B 1, LC-2 1"
+            ],
+            [
+              "Q2 2026",
+              "4",
+              "2",
+              "6",
+              "LC-1A 2, LC-1B 2, LC-2 2"
+            ],
+            [
+              "Q3 2026",
+              "6",
+              "0",
+              "6",
+              "LC-1A 2, LC-1B 4"
+            ],
+            [
+              "Q4 2026 (to Dec. 19)",
+              "5",
+              "1",
+              "6",
+              "LC-1A 4, LC-1B 1, LC-2 1"
+            ],
+            [
+              "2026 to date",
+              "20",
+              "4",
+              "24",
+              "LC-1A 12, LC-1B 8, LC-2 4"
+            ],
+            [
+              "2025 full year",
+              "18",
+              "3",
+              "21",
+              "LC-1A 8, LC-1B 9, LC-2 4"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "bar",
+          "title": "Rocket Lab backlog, end of 2025 vs. Sept. 30, 2026",
+          "categories": [
+            "Dec. 31, 2025",
+            "Sept. 30, 2026"
+          ],
+          "series": [
+            {
+              "name": "Total backlog ($ millions)",
+              "data": [
+                1847.3,
+                3573.0
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Remaining backlog from Rocket Lab's Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR). Sept. 30 split: $1,848.3M launch services, $1,724.7M space systems. Predates the Iridium acquisition closed Dec. 17."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Launch Library 2: Rocket Lab launches since Jan. 1, 2026 (24 results, fetched Dec. 19, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/previous/?lsp__name=Rocket%20Lab&net__gte=2026-01-01&limit=100&ordering=net"
+      },
+      {
+        "label": "Launch Library 2: Rocket Lab launches in 2025 (21 results)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/previous/?lsp__name=Rocket%20Lab&net__gte=2025-01-01&net__lt=2026-01-01&limit=100&mode=list&ordering=net"
+      },
+      {
+        "label": "Launch Library 2: Rocket Lab launches before 2025 (58 results)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/previous/?lsp__name=Rocket%20Lab&net__lt=2025-01-01&limit=100&mode=list&ordering=net"
+      },
+      {
+        "label": "Rocket Lab Form 10-Q for the quarter ended Sept. 30, 2026 (SEC EDGAR)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+      },
+      {
+        "label": "Rocket Lab press release: Rocket Lab Completes Iridium Acquisition, Form 8-K Exhibit 99.1 (SEC EDGAR, Dec. 17, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm"
+      },
+      {
+        "label": "Lockheed Martin: Lockheed Martin Announces Upcoming Flight Test of New Kill Vehicle (Dec. 10, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Announces-Upcoming-Flight-Test-of-New-Kill-Vehicle"
+      },
+      {
+        "label": "NASA: NASA-Supported Mission to Test Cryogenic Propellant Technologies (Dec. 18, 2026)",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+      },
+      {
+        "label": "Launch Library 2: upcoming Rocket Lab launches (LOXSAT 1, BlackSky Gen-3 7)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?lsp__name=Rocket%20Lab&limit=8&mode=list"
+      }
+    ],
+    "image": "/images/rocket-lab-flies-record-24-launches-in-2026-as-neutron-slips-to-2027-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "avic-details-plfr-1-reusable-jet-interceptor-to-counter-drone-swarms",
     "title": "AVIC Details PLFR-1 Reusable Jet Interceptor to Counter Drone Swarms",
     "category": "Defense Programs & Contracts",
