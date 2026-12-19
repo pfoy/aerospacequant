@@ -1,5 +1,124 @@
 [
   {
+    "slug": "fcc-opens-comment-on-expanding-direct-to-device-spectrum-to-11-bands",
+    "title": "FCC Opens Comment on Expanding Direct-to-Device Spectrum to 11 Bands",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-19T23:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/fcc-opens-comment-on-expanding-direct-to-device-spectrum-to-11-bands.jpg",
+    "imageAlt": "NASA Tracking and Data Relay Satellite TDRS-M communications spacecraft inside a processing facility at Kennedy Space Center",
+    "imageCredit": "NASA/Kim Shiflett",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20170623-PH_KLS01_0267",
+    "excerpt": "FCC proposed rule 26-71 publishes in the Federal Register on Dec. 21, starting comment clocks through Feb. 19, 2027 on expanding direct-to-device SCS rules from 5 to 11 spectrum bands.",
+    "keyTakeaways": [
+      "Federal Register publication of FCC 26-71 (Doc. 2026-25973, GN Docket Nos. 26-281 and 23-65) on December 21, 2026 sets comment deadlines of February 19, 2027 and reply comments on March 22, 2027.",
+      "The Commission proposes expanding Supplemental Coverage from Space (SCS) from five bands to 11 by adding 800 MHz ESMR, 900 MHz, 1.4 GHz, 1670-1675 MHz, AWS-1, and AWS-3, while seeking comment on 2.5 GHz and 3.45 GHz.",
+      "The overhaul would scrap the Geographically Independent Area (GIA) restriction, replace mandatory spectrum-leasing rules with flexible coexistence agreements, and align SCS and MSS direct-to-device performance standards."
+    ],
+    "body": [
+      "The Federal Communications Commission is formally opening the statutory public comment clock on a sweeping expansion of direct-to-device (D2D) satellite-to-smartphone spectrum rules, with Notice of Proposed Rulemaking FCC 26-71 scheduled for Federal Register publication on December 21, 2026.",
+      "Filed under GN Docket Nos. 26-281 and 23-65 (Federal Register Document No. 2026-25973), the proposed rulemaking sets initial public comments due February 19, 2027 and reply comments due March 22, 2027, with separate Initial Regulatory Flexibility Analysis (IRFA) comments due January 20, 2027. The Commission originally adopted the item on October 29, 2026 and released the text on October 30.",
+      "At the center of the proposal is a major revision to footnote NG33A of the U.S. Table of Frequency Allocations. The FCC proposes expanding Supplemental Coverage from Space (SCS) from the five terrestrial wireless bands authorized under its 2024 Single Network Future order to 11 bands, adding six bands widely supported in commercial handsets: 800 MHz ESMR, 900 MHz, 1.4 GHz, 1670-1675 MHz, AWS-1, and AWS-3. Regulators are also asking whether to open two higher-capacity mid-band blocks in the 2.5 GHz (2500-2690 MHz) and 3.45 GHz (3450-3550 MHz) ranges.",
+      "Alongside new spectrum, the FCC proposes removing two structural constraints from its initial 2024 SCS framework. First, regulators plan to eliminate the Geographically Independent Area (GIA) requirement so satellite applicants can define custom-sized license areas rather than securing nationwide or contiguous geographic blocks. Second, the Commission would replace strict mandatory leasing rules between satellite and cellular carriers with flexible coexistence agreements.",
+      "The NPRM also seeks comment on letting SCS operators lease, assign, and transfer control of SCS licenses, updating interim 911 access rules based on early commercial D2D deployments, and establishing harmonized D2D performance benchmarks across both SCS and Mobile-Satellite Service (MSS) licenses. Existing SCS authorizations would transition into the modernized framework once finalized.",
+      "For direct-to-device constellations including SpaceX's Starlink Direct-to-Cell, AST SpaceMobile (NASDAQ: ASTS), Globalstar, and emerging MSS partnerships such as Viasat's Equatys venture, adding AWS-1, AWS-3, and potentially 2.5 GHz or 3.45 GHz would significantly expand usable downlink capacity to unmodified smartphones. Terrestrial wireless incumbents and federal spectrum users now have until February 19 to press the FCC on interference limits and out-of-band emission rules."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Spectrum Bands Proposed for Supplemental Coverage from Space (SCS) Expansion (FR Doc. 2026-25973)",
+          "headers": [
+            "Spectrum Band",
+            "Frequency Range",
+            "FCC 26-71 Status"
+          ],
+          "rows": [
+            [
+              "800 MHz ESMR",
+              "817-824 MHz (UL) / 862-869 MHz (DL)",
+              "Proposed secondary MSS allocation for SCS"
+            ],
+            [
+              "900 MHz",
+              "896-901 MHz (UL) / 935-940 MHz (DL)",
+              "Proposed secondary MSS allocation for SCS"
+            ],
+            [
+              "1.4 GHz",
+              "1390-1395 MHz and 1432-1435 MHz",
+              "Proposed secondary MSS allocation for SCS"
+            ],
+            [
+              "1670-1675 MHz",
+              "1670-1675 MHz",
+              "Proposed secondary MSS allocation for SCS"
+            ],
+            [
+              "AWS-1",
+              "1710-1755 MHz (UL) / 2110-2155 MHz (DL)",
+              "Proposed secondary MSS allocation for SCS"
+            ],
+            [
+              "AWS-3",
+              "1695-1710 MHz, 1755-1780 MHz, 2155-2180 MHz",
+              "Proposed secondary MSS allocation for SCS"
+            ],
+            [
+              "2.5 GHz & 3.45 GHz",
+              "2500-2690 MHz and 3450-3550 MHz",
+              "Seeking comment on adding secondary MSS allocation"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "FCC 26-71 Direct-to-Device Rulemaking Deadlines",
+          "items": [
+            {
+              "date": "Oct. 29, 2026",
+              "title": "FCC adopts NPRM 26-71",
+              "detail": "Commission approves proposed modernization of SCS and MSS direct-to-device rules."
+            },
+            {
+              "date": "Dec. 21, 2026",
+              "title": "Federal Register publication",
+              "detail": "Document 2026-25973 publishes, formally triggering statutory comment clocks."
+            },
+            {
+              "date": "Jan. 20, 2027",
+              "title": "IRFA comment deadline",
+              "detail": "Written comments on the Initial Regulatory Flexibility Analysis due under GN Dockets 26-281 and 23-65."
+            },
+            {
+              "date": "Feb. 19, 2027",
+              "title": "Initial public comments due",
+              "detail": "Satellite operators, wireless carriers, and interference stakeholders submit formal filings."
+            },
+            {
+              "date": "March 22, 2027",
+              "title": "Reply comments due",
+              "detail": "Final round of public replies closes ahead of FCC Report and Order drafting."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register (FCC): Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space, Doc. 2026-25973 (Dec. 21, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from"
+      },
+      {
+        "label": "FCC: Notice of Proposed Rulemaking FCC 26-71, GN Docket Nos. 26-281 and 23-65 (full text PDF)",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-26-71A1.pdf"
+      }
+    ]
+  },
+  {
     "slug": "sda-has-awarded-15-4-billion-for-554-satellites-across-four-tranches",
     "title": "SDA Has Awarded $15.4 Billion for 554 Satellites Across Four Tranches",
     "category": "Defense Programs & Contracts",
