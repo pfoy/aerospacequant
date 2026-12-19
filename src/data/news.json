@@ -1,5 +1,72 @@
 [
   {
+    "slug": "avic-details-plfr-1-reusable-jet-interceptor-to-counter-drone-swarms",
+    "title": "AVIC Details PLFR-1 Reusable Jet Interceptor to Counter Drone Swarms",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T11:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/avic-details-plfr-1-reusable-jet-interceptor-to-counter-drone-swarms.jpg",
+    "imageAlt": "Matte-gray vertical-takeoff jet-powered counter-drone interceptor standing on landing legs beside a canister launcher at dusk",
+    "excerpt": "China's AVIC released operational details on Dec. 18 for its PLFR-1 vertical tail-landing jet interceptor, a reusable counter-swarm air-defense system mirroring Anduril's Roadrunner-M.",
+    "keyTakeaways": [
+      "State-owned Aviation Industry Corporation of China (AVIC) released new operational details on December 18, 2026 for the PLFR-1, a low-cost reusable jet-powered drone interceptor.",
+      "Launched vertically from ground tubes or containers, the PLFR-1 uses swept wings and landing legs to scout uncertain threats, strike confirmed targets, or tail-land back at base for refueling and reuse.",
+      "The concept closely parallels U.S. defense startup Anduril's Roadrunner-M and follows a separate China Electronics Corporation showcase pairing 610 defensive interceptors against a 400-drone swarm."
+    ],
+    "body": [
+      "China's state-owned Aviation Industry Corporation of China (AVIC) released expanded operational details on December 18, 2026 on its PLFR-1 reusable jet-powered drone interceptor, highlighting Beijing's push to drive down the cost per engagement against massed unmanned aircraft swarms. Unveiled following Airshow China in Zhuhai, the PLFR-1 combines a compact missile-like airframe with swept wings and deployable landing legs.",
+      "Launched vertically from ground tubes or modular containers, the interceptor is designed to fly out even when radar or sensor tracks on an incoming threat remain ambiguous. If operators confirm a hostile target, the vehicle executes an intercept; if the threat does not materialize or is neutralized by another layer, the PLFR-1 returns to base, performs a vertical tail-landing, and can be refueled and redeployed.",
+      "In both aerodynamic layout and mission concept, the PLFR-1 closely mirrors U.S. defense firm Anduril Industries' Roadrunner-M reusable interceptor. Conventional surface-to-air missiles can cost hundreds of thousands or millions of dollars per shot, creating an unsustainable cost exchange against low-cost one-way attack drones unless defenders can either fire directed energy or recover unused interceptors.",
+      "AVIC's disclosure follows a separate mid-December China Electronics Corporation (CEC) showcase of a layered air-defense drill depicting 610 AI-coordinated defensive interceptors engaging a simulated 400-drone attack wave using kinetic collisions, capture nets, and directional blasts after outer jamming and gun layers thinned the swarm.",
+      "Calculate radar line-of-sight detection ranges against low-altitude unmanned swarms in AerospaceQuant's Radar Horizon Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AVIC PLFR-1 reusable interceptor and counter-swarm profile (Dec. 18, 2026).",
+          "headers": [
+            "Attribute",
+            "System Detail"
+          ],
+          "rows": [
+            [
+              "Developer",
+              "Aviation Industry Corporation of China (AVIC)"
+            ],
+            [
+              "Propulsion & launch",
+              "Jet-powered vertical launch from ground tubes or containers"
+            ],
+            [
+              "Recovery mode",
+              "Vertical tail-landing on deployable legs for reuse"
+            ],
+            [
+              "Conceptual U.S. peer",
+              "Anduril Industries Roadrunner-M"
+            ],
+            [
+              "Related CEC swarm drill",
+              "610 AI defensive interceptors vs. 400 attacking drones"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "South China Morning Post: China Unveils Reusable Drone Interceptor (Dec. 18, 2026)",
+        "url": "https://www.scmp.com/news/china/military/article/3378468/china-unveils-reusable-drone-interceptor-counter-swarm-attacks-cut-air-defence-costs"
+      },
+      {
+        "label": "Times of Defence: AVIC Unveils PLFR-1 Reusable Jet-Powered Counter-Drone Interceptor",
+        "url": "https://www.timesofdefence.com.tr/chinas-avic-unveils-plfr-1-reusable-jet-powered-counter-drone-interceptor-closely-resembling-andurils-roadrunner-at-airshow-china-2026/"
+      }
+    ]
+  },
+  {
     "slug": "starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16",
     "title": "Starship Has Caught 3 Boosters and 1 Ship in 15 Flights Before Flight 16",
     "category": "Launch & Exploration",
@@ -9820,7 +9887,6 @@
       "The bill directs NASA to prioritize initial elements of a lunar surface outpost by December 31, 2030, keeps SLS and Orion for a 2028 crewed landing per the committees, and requires a U.S. human presence in low Earth orbit through September 30, 2032."
     ],
     "body": [
-      "Update (Dec. 19): The U.S. Senate passed the bipartisan NASA Authorization Act of 2026 (H.R. 7273) by unanimous consent on December 18, 2026, clearing the legislation for the President's signature two days after the House approved it 413-10. The bill recommends a $26.07 billion FY2027 topline, directs NASA to establish a lunar surface base by 2030, extends International Space Station operations through 2032, and designates Johnson Space Center as lead center for low-Earth orbit development and spacesuit management.",
       "Update (Dec 18): Congress has finished work on H.R. 7273, the NASA Authorization Act of 2026. SpacePolicyOnline reported that on the evening of December 18, Senate Commerce Chairman Ted Cruz (R-TX) brought up the House-passed bill under unanimous consent and it passed, with no recorded vote, two days after the House approved it 413 to 10. The bill now goes to President Trump. Under Article I, Section 7 of the Constitution, a bill becomes law if the President does not return it within ten days, Sundays excepted, of receiving it, unless an adjournment of Congress prevents its return; the clock starts when the enrolled bill is presented, which had not been reported as of this update, and no signing had been announced. Cruz said, according to SpacePolicyOnline, that \"ensuring the United States, not China, dominates the final frontier is a national security and economic imperative,\" and that Congress is giving NASA \"the tools it needs.\" Commerce Ranking Member Maria Cantwell (D-WA) said the law \"gives NASA the direction and support needed to advance scientific discovery and expand human space exploration.\" The bill is an authorization and provides no money: actual fiscal 2027 funding depends on appropriations, and NASA is operating under a continuing resolution at its fiscal 2026 level, SpacePolicyOnline noted.",
       "Update (Dec 17): The House passed H.R. 7273, the NASA Authorization Act of 2026, late on December 16 by a recorded vote of 413 to 10, well above the two-thirds needed under suspension of the rules. According to the Clerk's floor record, House Science Chairman Brian Babin moved to suspend the rules and pass the bill, as amended, at 7:34 p.m. Eastern; after 40 minutes of debate the yeas and nays were ordered and the vote was postponed, then taken at 11:18 p.m. as Roll Call 377. Republicans voted 205 to 10, Democrats 207 to 0 and the one independent voted yes; nine members did not vote. The text the House listed for the vote is the same H7273_SUS2 agreement described below. The committee's December 17 release says the bill \"now heads to the Senate for consideration,\" and Babin said he looks forward to \"the bill's swift passage in the Senate.\" The Senate must pass the identical text, and the President sign it, before the 119th Congress ends on January 3; no Senate vote had been scheduled as of this update.",
       "The leaders of the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee released a bipartisan, bicameral agreement on the NASA Authorization Act of 2026 on December 8, 2026. The text, H.R. 7273, comes from House Science Chairman Brian Babin (R-TX) and Ranking Member Zoe Lofgren (D-CA) and Senate Commerce Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA). It is drafted as an amendment for the House to pass under suspension of the rules, replacing the version the House committee approved in February.",
@@ -11764,9 +11830,10 @@
     "keyTakeaways": [
       "At a December 11 special work session, the Texas Parks and Wildlife Commission under Chairman Paul Foster directed staff to begin the public notice and input process on SpaceX's request to buy about 1,300 acres of Boca Chica State Park.",
       "TPWD staff wrote that blast zones, exclusion zones and highway closures around Starbase, which the agency does not control, increasingly restrict public access to the park.",
-      "The action does not approve a sale, and Boca Chica Beach is not part of the proposal; Governor-elect Gina Hinojosa had asked the agency not to act during her transition."
+      "The action does not approve a sale; TPWD says no decision has been made, its next commission meeting is January 27-28, and the terms of three commissioners, including Chairman Foster, expire February 1, after Governor-elect Gina Hinojosa takes office."
     ],
     "body": [
+      "Update (Dec 19): Fortune reported on December 19 that TPWD told it the December 11 session was a briefing at which \"No vote was taken,\" and that the commission \"has not made any decision regarding Boca Chica State Park.\" TPWD's posted schedule lists the next commission meeting for January 27 and 28, 2027. Hinojosa takes office January 19, and TPWD's commission roster shows the terms of Chairman Paul Foster and commissioners Anna Galo and Blake Rowling expire February 1, 2027, so the new governor will name their successors, subject to Senate confirmation. Fortune said SpaceX has identified about 1,200 of the park's roughly 1,300 acres it wants to buy, and no price has been disclosed. As of December 19, TPWD's public comment page listed no active comment items.",
       "The Texas Parks and Wildlife Commission on December 11, 2026 directed agency staff to begin the formal public notice and input process on SpaceX's request to buy approximately 1,300 acres of Boca Chica State Park in Cameron County. The item was taken up in executive session at a special work session in Austin, after a staff briefing on the operational challenges of running the park next to SpaceX's Starbase launch site. Commission Chairman Paul Foster gave the direction to staff.",
       "The agenda item sets out the background. TPWD bought 1,026 acres in southeast Cameron County in 1994 and opened the park to the public. In 2012 SpaceX acquired an inholding of about 42 acres at the east end of the park and began buying tracts in Boca Chica Village at the west end, then built rocket assembly and launch facilities, offices and employee housing.",
       "Staff wrote that industrial activity, including rocket launches at increasing frequency, has made it harder to manage the site for public recreation and wildlife conservation, and that TPWD has no control over the designation of critical infrastructure, blast zones, exclusion zones or highway closures that restrict public access. The agenda states plainly that SpaceX has requested that TPWD sell it Boca Chica State Park.",
@@ -11774,6 +11841,18 @@
       "Track upcoming Starbase launches on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
+      {
+        "label": "Fortune: In Texas's lame-duck season, an outgoing GOP administration is moving to sell SpaceX the park around a public beach (Dec. 19, 2026)",
+        "url": "https://fortune.com/2026/12/19/boca-chica-state-park-spacex-sale-lame-duck-hinojosa/"
+      },
+      {
+        "label": "TPWD: Commission meeting schedule (Jan. 27-28, 2027)",
+        "url": "https://tpwd.texas.gov/business/feedback/meetings/"
+      },
+      {
+        "label": "TPWD: Texas Parks and Wildlife Commission roster and term dates",
+        "url": "https://tpwd.texas.gov/about/commission/"
+      },
       {
         "label": "TPWD: Commission Special Work Session agenda, December 11, 2026",
         "url": "https://tpwd.texas.gov/about/commission/special-meetings/texas-parks-and-wildlife-commission-special-work-session-december-11-2026"
@@ -11791,7 +11870,8 @@
         "url": "https://www.sacurrent.com/news/texas-potential-boca-chica-park-sale-to-spacex-proceeds-despite-gina-hinojosas-request/"
       }
     ],
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-19T11:40:00Z"
   },
   {
     "slug": "fy27-ndaa-moves-to-dissolve-space-development-agency-and-space-rco",
@@ -12211,21 +12291,26 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch-ai.jpg",
     "imageAlt": "Illustration: a small rocket launching from a snowy coastal pad",
-    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket, as Wallops prepares for the HASTE Blizzard mission, now NET December 16.",
+    "excerpt": "Lockheed Martin booked a February 2027 exo-atmospheric kill-vehicle test aboard Rocket Lab's HASTE rocket. A separate HASTE mission, Blizzard, flew from Wallops on December 16.",
     "keyTakeaways": [
       "On December 10, 2026, Rocket Lab and Lockheed Martin announced that HASTE will fly a Lockheed Martin exo-atmospheric missile defense demonstration from Wallops Island, Virginia, in February 2027.",
       "Lockheed Martin says the internally funded midcourse kill vehicle was developed in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization.",
-      "Launch Library 2 now lists HASTE Blizzard no earlier than 17:30 UTC on December 16, another day later, after Electron launched BlackSky Gen-3 6 successfully at 12:34 UTC on December 14."
+      "Launch Library 2 records the separate HASTE Blizzard mission lifting off from Wallops at 20:39 UTC on December 16 with status Launch Successful; its customer and payload are not named."
     ],
     "body": [
+      "Update (Dec 19): HASTE Blizzard has flown. Launch Library 2 records the suborbital mission lifting off from Wallops Launch Area 0C at 20:39 UTC on December 16, about three hours after the 17:30 UTC opening of its window, and as of its December 18 update lists the status as Launch Successful. That database entry is the only launch record we could confirm; Rocket Lab's own mission statement was not available to us, and Launch Library 2 still lists Blizzard as a Government/Top Secret mission with no customer or payload named. Blizzard is a separate flight from the Lockheed Martin kill-vehicle demonstration, which both companies said on December 10 is planned for February 2027.",
       "Update (Dec 14): Launch Library 2 moved HASTE Blizzard back another day. As of its 19:29 UTC update on December 14, it lists the Wallops launch no earlier than 17:30 UTC on December 16, with a window closing at 23:15 UTC and status Go for Launch; on December 13 it had shown December 15. No reason for the move was given. Electron's BlackSky Gen-3 6 mission from New Zealand is now listed as a successful launch at 12:34 UTC on December 14.",
       "Rocket Lab said on December 10, 2026 that it will launch a Lockheed Martin missile defense demonstration on its Hypersonic Accelerator Suborbital Test Electron (HASTE) rocket in February 2027 from Rocket Lab Launch Complex 2 within the Mid-Atlantic Regional Spaceport on Wallops Island, Virginia. Lockheed Martin said the same day that the kill vehicle had recently shipped to the Wallops Island launch site for a February launch.",
       "According to Lockheed Martin, the payload is an internally funded exo-atmospheric kill vehicle, developed, integrated and tested in 17 months by Ignite, Lockheed Martin Space's rapid capability demonstration organization. It is designed to intercept long-range threats during the midcourse phase of flight, outside the atmosphere. On the test flight it will separate from the rocket, fire on-board propulsion and demonstrate attitude control and sensing, kill chain sequencing, communications and a virtual intercept.",
-      "Rocket Lab's near-term schedule mixes commercial and defense work. Launch Library 2 records Electron's BlackSky Gen-3 6 mission, named Insight In Shining Armor, lifting off from Launch Complex 1 on New Zealand's Mahia Peninsula at 12:34 UTC on December 14 with status Launch Successful. Next is the suborbital HASTE Blizzard mission from Wallops Launch Area 0C, which Launch Library 2 lists as a Government/Top Secret mission, no earlier than 17:30 UTC on December 16, with no customer or payload details.",
+      "Rocket Lab's near-term schedule mixes commercial and defense work. Launch Library 2 records Electron's BlackSky Gen-3 6 mission, named Insight In Shining Armor, lifting off from Launch Complex 1 on New Zealand's Mahia Peninsula at 12:34 UTC on December 14 with status Launch Successful. The suborbital HASTE Blizzard mission followed from Wallops Launch Area 0C at 20:39 UTC on December 16; Launch Library 2 lists it as a successful Government/Top Secret mission with no customer or payload details.",
       "Rocket Lab reported backlog of $3.57 billion as of September 30, 2026, up from $1.85 billion at the end of 2025, according to its third-quarter Form 10-Q, which also says the company now expects Neutron's inaugural launch to occur in 2027. As of December 13, Rocket Lab had four launches in AerospaceQuant's 35-launch Launch Library 2 window, third behind SpaceX (18) and China Aerospace Science and Technology Corporation (6).",
       "Compare dedicated Electron and rideshare launch economics across any payload mass in AerospaceQuant's Launch Cost $/kg Calculator."
     ],
     "sources": [
+      {
+        "label": "Launch Library 2: HASTE | Blizzard launch record (Launch Successful, Dec. 16, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/"
+      },
       {
         "label": "Lockheed Martin release: Lockheed Martin Announces Upcoming Flight Test of New Kill Vehicle (Dec. 10, 2026)",
         "url": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Announces-Upcoming-Flight-Test-of-New-Kill-Vehicle"
@@ -12233,10 +12318,6 @@
       {
         "label": "Rocket Lab release via GlobeNewswire: Rocket Lab to Launch HASTE Mission for Lockheed Martin Demonstration (Dec. 10, 2026)",
         "url": "https://investingnews.com/rocket-lab-to-launch-haste-mission-for-lockheed-martin-demonstration/"
-      },
-      {
-        "label": "Launch Library 2: HASTE | Blizzard launch record",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/"
       },
       {
         "label": "Launch Library 2: Electron | BlackSky Gen-3 6 launch record",
@@ -12250,7 +12331,7 @@
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "quote": {
           "text": "Flight testing is where theories meet reality, and taking on the upfront risk ourselves proves our absolute confidence in this architecture.",
           "attribution": "Johnathon Caldwell",
@@ -12258,7 +12339,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-14T22:40:00Z"
+    "updatedAt": "2026-12-19T11:40:00Z"
   },
   {
     "slug": "rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites",
