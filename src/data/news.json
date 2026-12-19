@@ -1,5 +1,163 @@
 [
   {
+    "slug": "europe-races-to-add-tnt-plants-after-serbian-blast-killed-14-at-prva-iskra",
+    "title": "Europe Races to Add TNT Plants After Serbian Blast Killed 14 at Prva Iskra",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T01:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide view of a remote explosives production plant in a snowy pine forest, low concrete process buildings spaced far apart behind earthen blast berms, steel pipe racks between them, overcast winter afternoon light, no people, no text, no logos, no flags",
+    "imageAlt": "Illustration: low concrete explosives plant buildings behind earth berms in a snowy pine forest.",
+    "excerpt": "Defense News reports the Dec. 12 Prva Iskra blast left Poland's Nitro-Chem as Europe's only major TNT maker outside Russia, as Sweden's Swebal plans 4,000+ tons a year from 2028.",
+    "keyTakeaways": [
+      "Detonations at Serbia's Prva Iskra explosives plant in Barič on Dec. 12 killed 14 people, and more than 1,700 were injured or sought medical help, Defense News reported, citing Serbian government data.",
+      "That leaves Poland's Nitro-Chem in Bydgoszcz as Europe's only major TNT plant outside Russia; it also sells to export markets including the United States, per Defense News.",
+      "New capacity is years out: Swebal plans more than 4,000 metric tons of TNT a year in Sweden from 2028, Forcit is building a plant in Finland, and the U.S. Army is funding a Kentucky TNT plant under a $435 million ceiling."
+    ],
+    "body": [
+      "Europe's TNT supply has narrowed to a single major producer outside Russia after the Dec. 12 explosions at Serbia's Prva Iskra plant, and governments and companies are trying to bring new plants online, Defense News reported on Dec. 18. Swebal chief executive Joakim Sjöblom told the outlet: \"We already had too few producers and now we have one less.\"",
+      "Detonations at Prva Iskra, an explosives plant in Barič built in 1938, killed 14 people, and more than 1,700 were injured or sought medical help, according to Serbian government data cited by Defense News. Serbia's defense minister, Bratislav Gašić, has said investigators are not ruling out human error, technical malfunction or sabotage. Defense News said the plant supplied companies that deliver ammunition, including 155 mm artillery rounds, to Ukraine.",
+      "The remaining major plant is run by Nitro-Chem, a subsidiary of Polish state group PGZ, in Bydgoszcz. Polish authorities are tightening security there, Defense News reported, and Nitro-Chem takes orders from export markets including the United States. In March 2026 the company signed a deal to develop a second TNT production unit at the site. Polish State Assets Minister Wojciech Balczun said he \"truly\" hoped it \"was not an act of sabotage\" but that, for now, it cannot be ruled out.",
+      "New European capacity will not arrive quickly. Swebal began groundwork for a Swedish plant in October 2026, plans to start construction next year and production in 2028, and targets more than 4,000 metric tons of TNT a year, according to Defense News; its permitting, begun in late 2024, is still not fully finished. Swebal signed a long-term supply deal with ABX Dynamics last month. Forcit Group is building a TNT plant in Finland, and CSG is working with Hellenic Defence Systems to restore TNT manufacturing in Greece.",
+      "Sjöblom said talks in Brussels at both the EU and NATO level now center on the supply chain, and that \"there needs to be more focus on the feedstock material and the supply chain.\"",
+      "The United States is rebuilding its own source. In November 2024 the U.S. Army awarded REPKON USA a contract action with a ceiling of $435 million to build a TNT production facility in Graham, Kentucky, which the Army said would reestablish TNT production at scale on U.S. soil for the first time in decades. Defense News did not say how much of Nitro-Chem's output goes to U.S. buyers.",
+      "Recent Pentagon munitions and production awards are tracked on the AerospaceQuant defense contracts page."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "We can't guarantee we don't suffer an accident, but we can guarantee that we limit the consequences.",
+          "attribution": "Joakim Sjöblom",
+          "role": "CEO, Swebal (to Defense News)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News: After Serbian explosives plant blast, Europe rushes to expand TNT production (Jaroslaw Adamowski, Dec. 18, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/"
+      },
+      {
+        "label": "U.S. Army: U.S. Army awards contract for domestic TNT production (Nov. 8, 2024)",
+        "url": "https://www.army.mil/article/281247/u_s_army_awards_contract_for_domestic_tnt_production"
+      }
+    ],
+    "image": "/images/europe-races-to-add-tnt-plants-after-serbian-blast-killed-14-at-prva-iskra-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "eta-space-loxsat-to-test-liquid-oxygen-transfer-in-orbit-on-electron",
+    "title": "Eta Space LOXSAT to Test 3 Ways to Move Liquid Oxygen in Orbit on Electron",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-19T01:07:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A small boxy satellite with a cylindrical insulated propellant tank wrapped in silver multilayer blankets, sitting on a payload adapter in a bright clean room, photorealistic, soft overhead lighting, no text, no logos",
+    "imageAlt": "Illustration: a small satellite with a silver-insulated cryogenic tank on a payload adapter in a clean room",
+    "excerpt": "NASA says Eta Space's LOXSAT, built on a Rocket Lab Photon bus, will launch on Electron from New Zealand in late December to test storing and moving liquid oxygen in orbit for nine months.",
+    "keyTakeaways": [
+      "NASA said on December 18 that Eta Space's LOXSAT cryogenic demonstration will launch on a Rocket Lab Electron from Launch Complex 1 in New Zealand no earlier than late December 2026.",
+      "The payload rides a Rocket Lab Photon bus and will spend nine months in low Earth orbit testing boiloff control and three ways to move liquid oxygen between two tanks.",
+      "LOXSAT is a NASA Tipping Point project; NASA's release gives no dollar value for the award."
+    ],
+    "body": [
+      "A NASA-backed demonstration of how to store and move liquid oxygen in orbit is set to fly this month. NASA said on December 18, 2026 that the Liquid Oxygen Flight Demonstration (LOXSAT), developed by Eta Space with NASA, will launch on Rocket Lab's Electron rocket from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than late December. NASA did not give a specific date.",
+      "LOXSAT is integrated with a Rocket Lab Photon satellite bus and is planned to operate for nine months in low Earth orbit. It will test several cryogenic fluid management technologies meant to keep liquid oxygen cold and limit boiloff, including a cryocooler and multilayer reflective insulation.",
+      "The core experiment is transfer. The spacecraft will move propellant between two internal tanks in microgravity using three different methods: a mechanical pump, helium pressurization, and heating a tank to raise its pressure. An internal camera will record how the liquid behaves, and NASA said the data will be used to validate design and analysis models.",
+      "The work is funded through NASA's Tipping Point program, which backs commercially promising space technologies close to maturity, with companies paying a minimum share of project costs based on their size. NASA's release does not state the value of the Eta Space award. NASA said the results are meant to support in-space propellant depots that could refuel spacecraft bound for the Moon, Mars and beyond.",
+      "Sean Kenny, acting manager of NASA's Cryogenic Fluid Management Portfolio Project at Marshall Space Flight Center, said in the release that demonstrating cryogenic fluid management in orbit is a pivotal step. Travis Belcher, NASA's LOXSAT project manager at Marshall, said handling super-cold propellants in space is fundamentally different from doing it on the ground.",
+      "As of December 19, 2026, the Launch Library 2 manifest lists Electron | LOXSAT 1 with a month-level target of December 2026 and status To Be Determined. Track the flight on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "quote": {
+          "text": "Demonstrating cryogenic fluid management in orbit is a pivotal step enabling the next steps in space exploration.",
+          "attribution": "Sean Kenny",
+          "role": "Acting Manager, Cryogenic Fluid Management Portfolio Project, NASA Marshall Space Flight Center"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA-Supported Mission to Test Cryogenic Propellant Technologies (Dec 18, 2026)",
+        "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+      },
+      {
+        "label": "Launch Library 2: Electron | LOXSAT 1 upcoming launch entry",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=LOXSAT"
+      }
+    ],
+    "image": "/images/eta-space-loxsat-to-test-liquid-oxygen-transfer-in-orbit-on-electron-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "nasa-sends-single-photons-between-pc-12-and-ground-in-us-quantum-first",
+    "title": "NASA Sends Single Photons Between a PC-12 and the Ground in a US First",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-19T01:07:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A single-engine turboprop research aircraft flying low over flat Midwestern farmland at dusk, a thin green laser beam linking it to a rooftop telescope dome on a low research building, photorealistic, no text, no logos, no readable markings",
+    "imageAlt": "Illustration: a turboprop research aircraft at dusk linked by a thin laser beam to a rooftop telescope on a research building",
+    "excerpt": "NASA Glenn says its QUARC team sent individual photons between a Pilatus PC-12 and a rooftop ground station in Cleveland, a first for US researchers and step one of three flight campaigns.",
+    "keyTakeaways": [
+      "NASA researchers sent individual photons between a Pilatus PC-12 aircraft and a ground station at Glenn Research Center in Cleveland, which NASA calls a first for U.S. researchers; NASA's photos of the campaign are dated October 2026.",
+      "A rooftop telescope at Glenn's Aerospace Communications Facility tracked the plane in real time to hold the laser link; NASA gave no distance or data-rate figures.",
+      "The QUARC team plans two more flight campaigns: distributing entanglement between distant sites, then entanglement swapping to join separate networks."
+    ],
+    "body": [
+      "NASA researchers have sent individual particles of light between an aircraft in flight and a ground station, which the agency calls a first for U.S. researchers. In a December 18, 2026 article, NASA's Glenn Research Center said the work was recently conducted at Glenn in Cleveland. NASA's photos of the flight tests are dated October 2026, and NASA said this first flight campaign concluded in December.",
+      "A NASA Pilatus PC-12, supplied by Armstrong Flight Research Center in Edwards, California, carried laser communication equipment. A rooftop telescope system at Glenn's Aerospace Communications Facility tracked the aircraft in real time to keep the laser link aligned, while teams in the air and on the ground monitored the quantum signal and adjusted equipment as conditions changed. NASA did not publish link distances, photon rates or other performance numbers.",
+      "John Lekki, lead engineer at NASA Glenn, said the test worked beautifully, performing close to expectations and delivering valuable data.",
+      "The test is the first of three flight campaigns planned by the Quantum Aerospace Communications (QUARC) team. NASA said the first campaign, which concluded in December, showed a quantum signal could travel between an aircraft and the ground. The team next plans to distribute entanglement between distant locations, then to explore entanglement swapping, which joins separate networks. NASA gave no dates for the later campaigns.",
+      "The reasoning is range. Today's quantum networks mostly run over fiber-optic cable and work best over short distances, because quantum information degrades over long ones. NASA said aircraft could help bridge those gaps, cross difficult terrain, or link moving platforms such as aircraft and spacecraft.",
+      "Glenn leads hardware development and flight-ready engineering, Ames Research Center provides quantum computing and data analysis through its Quantum Applications and Information Laboratory, and NASA's Aeronautics Flight Accelerator supports the flight tests. The work is funded through the Integrated Methods and Research project in NASA's Aeronautics Division under the Research and Technology Mission Directorate."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The test worked beautifully, performing close to expectations and delivering valuable data,",
+          "attribution": "John Lekki",
+          "role": "Lead Engineer, NASA Glenn Research Center"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "QUARC flight campaigns (NASA)",
+          "items": [
+            {
+              "date": "Oct to Dec 2026",
+              "title": "Aircraft-to-ground photon test",
+              "detail": "PC-12 to Glenn rooftop ground station, Cleveland; NASA photos dated October, campaign concluded in December."
+            },
+            {
+              "date": "Next",
+              "title": "Entanglement distribution",
+              "detail": "Distribute entanglement between distant locations. No date given."
+            },
+            {
+              "date": "Later",
+              "title": "Entanglement swapping",
+              "detail": "Join separate quantum networks. No date given."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Glenn: NASA Takes Quantum Communications to Skies (Dec 18, 2026)",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+      }
+    ],
+    "image": "/images/nasa-sends-single-photons-between-pc-12-and-ground-in-us-quantum-first-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "planet-labs-ships-15-satellites-to-vandenberg-for-spacex-transporter-19",
     "title": "Planet Labs Ships 15 Satellites to Vandenberg for SpaceX Transporter-19",
     "category": "Satellites & Orbital Ops",
@@ -2579,28 +2737,37 @@
   },
   {
     "slug": "ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite",
-    "title": "Ariane 6 Targets Dec. 18 Launch of Europe's Metop-SG B1 Weather Satellite",
+    "title": "Ariane 6 Resets Metop-SG B1 Weather Satellite Launch to Dec. 20 After Scrub",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-17T11:20:00Z",
-    "readTime": "2 min read",
+    "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "Photorealistic night scene of a tall white two-booster rocket standing on a tropical coastal launch pad, lit by floodlights, low clouds and humid air, dense green jungle around the pad, calm and still before launch, no people, no text, no logos, no insignia, no flags",
     "imageAlt": "Illustration: a floodlit rocket on a jungle launch pad at night before liftoff",
-    "excerpt": "Arianespace targets 00:36 UTC on Dec. 18 for Ariane 6 flight VA272 carrying EUMETSAT's Metop-SG B1, the second Metop-SG satellite and a partner to NOAA's polar weather fleet.",
+    "excerpt": "Arianespace halted the Dec. 18 Ariane 6 countdown after a technical event and now targets 00:36 UTC on Dec. 20 (21:36 Dec. 19 in Kourou) for EUMETSAT's Metop-SG B1.",
     "keyTakeaways": [
-      "Ariane 6 flight VA272, in the two-booster Ariane 62 configuration, is set to launch Metop-SG B1 from Kourou no earlier than 00:36 UTC on December 18, 2026, Arianespace says; it is the eleventh Ariane 6 flight.",
+      "Update (Dec 18): Arianespace stopped the Ariane 6 VA272 synchronous sequence after a \"technical event\" and rescheduled the launch for no earlier than 00:36 UTC on December 20, 2026 (21:36 on December 19 in Kourou); rocket and satellite are safe.",
       "Airbus says the roughly four-ton satellite carries a scatterometer, radio occultation sounder, microwave imager, ice cloud imager and Argos-4, and will join Metop-SG A1 in a sun-synchronous orbit around 800 km up.",
       "Metop-SG covers the mid-morning orbit of the NOAA-EUMETSAT Joint Polar System, with NOAA's JPSS satellites in the afternoon orbit, according to NOAA."
     ],
     "body": [
-      "Arianespace is targeting the launch of EUMETSAT's Metop-SG B1 weather satellite on an Ariane 6 from Europe's Spaceport in Kourou, French Guiana, no earlier than 00:36 UTC on December 18, 2026 (21:36 local time on December 17). Designated VA272, it is the eleventh flight of Ariane 6 and uses the two-booster Ariane 62 configuration, according to Arianespace. As of December 17, Launch Library 2 lists the same NET with status Go for Launch.",
-      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff. ESA's launch programme lists separation at 02:41 CET, which is 01:41 UTC, and ESA will stream the launch on YouTube from 00:10 UTC.",
+      "Update (Dec 18): The first attempt did not fly. Arianespace said in a December 18 launch update that \"due to a technical event, the synchronous sequence has to be stopped,\" and that Ariane 6 and Metop-SG B1 were \"in stable and safe conditions.\" ESA also said the launch had been postponed. Arianespace has not described the technical event beyond saying it occurred on December 17 local time during the launch chronology. After analyses and checks, Arianespace rescheduled flight VA272 for 21:36 Kourou time on December 19, which is 00:36 UTC on Sunday, December 20 (01:36 in Paris). As of December 18, Launch Library 2 lists the same time, no earlier than 00:36 UTC on December 20, with status Go for Launch.",
+      "Arianespace had targeted the launch of EUMETSAT's Metop-SG B1 weather satellite on an Ariane 6 from Europe's Spaceport in Kourou, French Guiana, at 00:36 UTC on December 18, 2026 (21:36 local time on December 17). Designated VA272, it is the eleventh flight of Ariane 6 and uses the two-booster Ariane 62 configuration, according to Arianespace.",
+      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff. For the new 00:36 UTC liftoff on December 20, that puts separation at about 01:41 UTC (AerospaceQuant's calculation from Arianespace's timeline).",
       "The satellite was developed under ESA's lead for EUMETSAT, which will operate it. Airbus, which built it, says the B-series satellite has a launch mass of around four tons and carries five payloads: a scatterometer, a radio occultation sounder, a microwave imager, an ice cloud imager and the Argos-4 data collection system. Each Metop-SG satellite has a nominal life of 7.5 years, extendable to 9.5 years, according to Airbus. B1 pairs with Metop-SG A1, which launched on August 13, 2025; ESA says the two operate in tandem, separated by 90 degrees.",
       "The launch matters for U.S. forecasting too. Under a 2015 agreement, NOAA and EUMETSAT set up a Joint Polar System in which the Metop-SG series covers the mid-morning orbit and NOAA's JPSS satellites cover the afternoon orbit, according to NOAA's satellite service, NESDIS. When the two agencies signed their long-term cooperation agreement in 2013, NOAA said the shared polar satellite data form the backbone of all medium-range weather forecasts in the United States and Europe.",
-      "The flight comes two days after ArianeGroup named Caroline Arnoux interim Arianespace CEO, covered in AerospaceQuant's story on David Cavaillolès moving to Maiaspace, and follows a Commission official's statement that the EU signed a letter of agreement for 22 Ariane 6 launches to deploy IRIS².",
+      "The flight follows ArianeGroup's appointment of Caroline Arnoux as interim Arianespace CEO, covered in AerospaceQuant's story on David Cavaillolès moving to Maiaspace, and a Commission official's statement that the EU signed a letter of agreement for 22 Ariane 6 launches to deploy IRIS².",
       "Follow the VA272 countdown and other scheduled launches on AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
+      {
+        "label": "Arianespace: Mission VA272: Ariane 6 Launch Rescheduled for December 19, 2026 (Dec. 18, 2026)",
+        "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/"
+      },
+      {
+        "label": "Arianespace: Flight VA272: Launch update (Dec. 18, 2026)",
+        "url": "https://newsroom.arianespace.com/flight-va272-launch-update/"
+      },
       {
         "label": "Arianespace: Arianespace to launch Europe's Metop-SGB1 weather satellite aboard Ariane 6 on 17 December 2026 (Nov. 25, 2026)",
         "url": "https://newsroom.arianespace.com/arianespace-to-launch-europes-metop-sgb1-weather-satellite-aboard-ariane-6-on-17-december-2026/"
@@ -2628,30 +2795,30 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "agenda": {
-          "title": "VA272 launch timeline (UTC, per ESA and Arianespace)",
+          "title": "VA272 launch timeline (UTC, per Arianespace)",
           "items": [
             {
               "date": "Dec 18",
-              "title": "ESA webcast begins 00:10 UTC",
-              "detail": "ESA YouTube and ESA Web TV (01:10 CET)."
+              "title": "First attempt halted, 00:36 UTC target",
+              "detail": "Arianespace stopped the synchronous sequence after a technical event; rocket and satellite safe."
             },
             {
-              "date": "Dec 18",
+              "date": "Dec 20",
               "title": "Liftoff NET 00:36 UTC",
-              "detail": "21:36 local time on Dec. 17 from Kourou, Ariane 62 flight VA272."
+              "detail": "21:36 Kourou time on Dec. 19, Ariane 62 flight VA272."
             },
             {
-              "date": "Dec 18",
+              "date": "Dec 20",
               "title": "Metop-SG B1 separation about 01:41 UTC",
-              "detail": "About one hour and five minutes after liftoff, into a roughly 800 km sun-synchronous orbit."
+              "detail": "About one hour and five minutes after liftoff, into a roughly 800 km sun-synchronous orbit (AerospaceQuant's calculation)."
             }
           ]
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "quote": {
           "text": "...the addition of B1 will complete the instrument suite for this second generation of low-Earth orbit weather satellites.",
           "attribution": "Marc Steckling",
@@ -2660,7 +2827,8 @@
       }
     ],
     "image": "/images/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-19T01:10:00Z"
   },
   {
     "slug": "nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg",
@@ -7567,22 +7735,23 @@
   },
   {
     "slug": "boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v",
-    "title": "Boeing's Uncrewed Starliner-1 Targets January 2027 Launch on Atlas V",
+    "title": "Boeing's Uncrewed Starliner-1 Now Targets Jan. 19 Launch on Atlas V",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-14T22:40:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "NASA's Administrator account called the 2024 flight \"life-threatening\" and said Starliner flies uncrewed in about a month; ULA began stacking the Atlas V on Dec. 12.",
+    "excerpt": "NASA now targets no earlier than 19:35 UTC on Jan. 19, 2027 for the uncrewed Starliner-1 on Atlas V, after the first part of a two-part readiness review began Dec. 16.",
     "keyTakeaways": [
-      "Update (Dec 15): NASA's @NASAAdmin account said the 2024 Crew Flight Test put Wilmore and Williams \"in a life-threatening situation\" and that Starliner should fly again uncrewed \"in about a month\"; ULA began stacking the Atlas V on December 12.",
-      "NASA said on December 14 that Boeing's uncrewed Starliner-1 could fly to the International Space Station as early as January 2027 on a ULA Atlas V from Space Launch Complex 41; an official target date has not been set.",
-      "Starliner-1 is an engineering mission that also carries some cargo; it will test thermal fixes to the service module after the 2024 Crew Flight Test, which NASA later declared a Type A mishap."
+      "Update (Dec 17): NASA said Starliner-1 targets no earlier than 2:35 p.m. EST (19:35 UTC) on January 19, 2027, from Space Launch Complex 41; a two-part readiness review began December 16 and ends in an agency-level Flight Readiness Review.",
+      "NASA's @NASAAdmin account said on December 15 that the 2024 Crew Flight Test put Wilmore and Williams \"in a life-threatening situation\"; ULA began stacking the Atlas V for Starliner-1 on December 12.",
+      "Starliner-1 is an uncrewed engineering mission that also carries some cargo; it will stress-test propulsion and check thermal and helium seal fixes made after the 2024 Crew Flight Test, which NASA declared a Type A mishap."
     ],
     "body": [
+      "Update (Dec 17): Starliner-1 now has a launch date. NASA said in a December 17 Commercial Crew blog post that the uncrewed mission is targeting no earlier than 2:35 p.m. EST (19:35 UTC) on Tuesday, January 19, 2027, on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. In the same post, NASA said its Low Earth Orbit Program and Boeing began the first part of a two-part program flight readiness review on December 16, covering Starliner's current readiness, changes since the 2024 Crew Flight Test and the closure of corrective actions from NASA's Program Investigation Team. The second part, planned in a few weeks, will cover ULA's Atlas V readiness, the remaining readiness work and open technical items, and leads to an agency-level Flight Readiness Review at which NASA leadership makes a final assessment before authorizing the mission to proceed toward launch. On the way to and from the station, Starliner will run propulsion tests that stress the system beyond a normal flight profile to gather certification data, including on propulsion thermal improvements and helium system seal modifications, and will land in the western United States, NASA said. As of December 18, Launch Library 2 lists the same time, January 19 at 19:35 UTC, with status To Be Confirmed.",
       "Update (Dec 15, later): NASA's leadership addressed the 2024 flight again on Tuesday. In a December 15 post on the NASA Administrator's official X account, @NASAAdmin, embedded by NASA Watch, the agency said the Crew Flight Test mishap put astronauts Butch Wilmore and Suni Williams \"in a life-threatening situation as they approached the International Space Station.\" The post said the pair regained control and docked, that Starliner suffered another thruster failure on its uncrewed descent before landing at White Sands, and that the crew came home on SpaceX's Crew-9 Dragon. It said one of the Administrator's first priorities was to \"address NASA's responsibility for the decisions leading up to the mishap and how we handled the investigation after the crew came home,\" and that the goal of maintaining two independent crew pathways to low Earth orbit had been allowed to \"override sound judgment and decision-making.\" On timing, it said: \"In about a month, we plan to fly Starliner again on an uncrewed test mission.\" The post gave no launch date, and it restates the findings NASA published in February rather than adding new technical detail. As of December 15, Launch Library 2 still lists Starliner-1 no earlier than January 14, 2027, status To Be Determined.",
-      "Update (Dec 15): United Launch Alliance has started building the rocket. NASA said in a December 14 Commercial Crew blog post that ULA began stacking the Atlas V for Starliner-1 on Saturday, December 12, moving the first-stage booster from its Advanced Spaceflight Operations Center to the Vertical Integration Facility at Space Launch Complex 41. Over the next month, teams plan to add the Centaur upper stage and two solid rocket boosters and run a series of tests before Boeing's Starliner is installed on top. NASA repeated that no official launch target date has been set. Separately, SpaceX CEO Elon Musk replied on X on December 14 to a clip of former Crew Flight Test commander Butch Wilmore recounting the 2024 thruster failures, writing, \"This is why SpaceX had to rescue the astronauts,\" as reported by Yahoo Finance and TipRanks. NASA and Boeing have not publicly responded to the post, and it does not change the Starliner-1 plan.",
+      "Update (Dec 15): United Launch Alliance has started building the rocket. NASA said in a December 14 Commercial Crew blog post that ULA began stacking the Atlas V for Starliner-1 on Saturday, December 12, moving the first-stage booster from its Advanced Spaceflight Operations Center to the Vertical Integration Facility at Space Launch Complex 41. Over the next month, teams plan to add the Centaur upper stage and two solid rocket boosters and run a series of tests before Boeing's Starliner is installed on top. At that point NASA said no official launch target date had been set. Separately, SpaceX CEO Elon Musk replied on X on December 14 to a clip of former Crew Flight Test commander Butch Wilmore recounting the 2024 thruster failures, writing, \"This is why SpaceX had to rescue the astronauts,\" as reported by Yahoo Finance and TipRanks. NASA and Boeing have not publicly responded to the post, and it does not change the Starliner-1 plan.",
       "Boeing's Starliner is heading back to the launch pad, without a crew. NASA opened media accreditation on December 14 for Starliner-1, saying NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner to the International Space Station as early as January 2027. The agency calls it an engineering mission that will evaluate the system's technical performance and inform spacecraft redesigns needed for crew rotation flights as early as 2028. The capsule will also carry some cargo and supplies to the station.",
-      "Starliner-1 will launch on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. NASA said mission teams are completing readiness assessments and that an official launch target date has not been set. Media must apply for credentials by 11:59 p.m. on Friday, December 18, a deadline NASA said protects launch opportunities throughout January. As of December 14, Launch Library 2 lists Atlas V N22 | Starliner-1 with a no-earlier-than date of January 14, 2027, at day precision and status To Be Determined.",
+      "Starliner-1 will launch on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. NASA said at the time that mission teams were completing readiness assessments and that an official launch target date had not been set; it has since set January 19. Media must apply for credentials by 11:59 p.m. on Friday, December 18, a deadline NASA said protects launch opportunities throughout January. As of December 14, Launch Library 2 lists Atlas V N22 | Starliner-1 with a no-earlier-than date of January 14, 2027, at day precision and status To Be Determined.",
       "The flight will be Starliner's first since its Crew Flight Test. That mission launched NASA astronauts Butch Wilmore and Suni Williams on June 5, 2024, the spacecraft's third orbital flight. On June 6, as Starliner approached the station, NASA and Boeing found helium leaks and problems with its reaction control thrusters. A mission planned for eight to 14 days stretched to 93, and NASA brought the capsule home empty, landing at White Sands Space Harbor, New Mexico, at 10:01 p.m. MDT on September 6, 2024. Wilmore and Williams returned on SpaceX's Crew-9 in March 2025.",
       "On February 19, 2026, NASA released its Program Investigation Team's report and declared the Crew Flight Test a Type A mishap, its highest classification, citing the loss of maneuverability as the crew approached the station. NASA later said the investigation produced 61 recommendations and traced the service module thruster problems to a combination of factors, including the thermal environment and features of the design. Administrator Jared Isaacman said NASA had let the goal of having two crew providers \"influence engineering and operational decisions\" and pledged to return Starliner to flight \"only when ready.\"",
       "The return has slipped since then. In a September 28 update, NASA said Starliner-1 could fly in December 2026 or January 2027 and would verify thermal modifications Boeing made to the service module. After the flight, NASA and Boeing plan a thruster valve redesign aimed at poppet seal extrusion, plus new crew module thrusters, new batteries and minor parachute changes. Isaacman said the current plan is to return astronauts on Starliner-2 by 2028, and NASA intends to exercise options for a fifth and sixth Starliner flight to and from the station.",
@@ -7590,6 +7759,10 @@
       "Track the Starliner-1 date on AerospaceQuant's Global Launch Manifest, which follows Launch Library 2 NETs for every scheduled orbital launch, and see the rocket NASA plans to certify next on our Vulcan Centaur vehicle page."
     ],
     "sources": [
+      {
+        "label": "NASA Commercial Crew blog: NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1 (Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/"
+      },
       {
         "label": "NASA Watch: NASA: A \"Life-threatening Situation\" On Boeing Starliner, embedding @NASAAdmin's post (Dec. 15, 2026)",
         "url": "https://nasawatch.com/2026/12/15/nasa-a-life-threatening-situation-on-boeing-starliner/"
@@ -7633,7 +7806,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "embed": {
           "type": "x",
           "url": "https://x.com/NASAAdmin/status/2132884904115687882",
@@ -7641,7 +7814,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "agenda": {
           "title": "Starliner's road back to the station",
           "items": [
@@ -7671,15 +7844,20 @@
               "detail": "ULA starts stacking the Starliner-1 rocket in the Vertical Integration Facility at SLC-41."
             },
             {
-              "date": "NET Jan 2027",
+              "date": "Dec 16, 2026",
+              "title": "Program readiness review, part one",
+              "detail": "NASA and Boeing begin a two-part review; part two follows in a few weeks."
+            },
+            {
+              "date": "NET Jan 19, 2027",
               "title": "Starliner-1 launch",
-              "detail": "Atlas V from SLC-41; no official target date yet. Launch Library 2: NET Jan 14 (TBD)."
+              "detail": "Atlas V from SLC-41 at 19:35 UTC (2:35 p.m. EST), pending the agency Flight Readiness Review."
             }
           ]
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "figure": {
           "src": "/images/news/fig/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-1.jpg",
           "alt": "iss071e182982",
@@ -7689,7 +7867,7 @@
         }
       },
       {
-        "after": 6,
+        "after": 7,
         "quote": {
           "text": "Starliner's next flight is a critical step on the path to achieving full system certification and ensuring a sustained human presence in low Earth orbit.",
           "attribution": "Dana Weigel",
@@ -7700,7 +7878,7 @@
     "image": "/images/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "imageAlt": "Illustration: a capsule atop a rocket on a coastal launch pad at blue hour",
-    "updatedAt": "2026-12-15T20:50:00Z"
+    "updatedAt": "2026-12-19T01:10:00Z"
   },
   {
     "slug": "space-command-nominee-says-us-commanders-not-spacex-will-run-starshield",
