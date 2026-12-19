@@ -1,5 +1,210 @@
 [
   {
+    "slug": "hii-delivers-virginia-class-submarine-arkansas-ssn-800-to-us-navy",
+    "title": "HII Delivers Virginia-Class Submarine Arkansas (SSN 800) to U.S. Navy",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T20:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/hii-delivers-virginia-class-submarine-arkansas-ssn-800-to-us-navy.jpg",
+    "imageAlt": "Matte-black Virginia-class nuclear fast-attack submarine moored beside a shipyard pier at dusk",
+    "imagePrompt": "Editorial dusk photograph of a matte-black U.S. Navy Virginia-class nuclear fast-attack submarine moored alongside a modern shipyard pier with calm dark harbor water and softly lit shipyard cranes in the background, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "HII's Newport News Shipbuilding delivered Virginia-class attack submarine Arkansas (SSN 800) to the U.S. Navy on Dec. 18, closing out its Block IV line before Blocks V and VI.",
+    "keyTakeaways": [
+      "HII's Newport News Shipbuilding (NNS) delivered USS Arkansas (SSN 800) to the U.S. Navy on December 18, 2026 following initial builder's sea trials earlier in the month.",
+      "Arkansas is the 27th Virginia-class fast-attack submarine overall, the 13th delivered by NNS, and the final Block IV hull from the Virginia shipyard as production shifts to Blocks V and VI.",
+      "The handover marks NNS's second Virginia-class delivery in 13 months after USS Massachusetts (SSN 798) in November 2025, with commissioning expected in spring 2027."
+    ],
+    "body": [
+      "HII's Newport News Shipbuilding division delivered the Virginia-class nuclear-powered fast-attack submarine Arkansas (SSN 800) to the U.S. Navy on December 18, 2026, meeting its year-end delivery commitment following initial builder's sea trials earlier this month.",
+      "Arkansas is the 27th Virginia-class submarine delivered to the fleet overall and the 13th handed over by Newport News Shipbuilding (NNS). Crucially for the shipyard's production line, SSN 800 is the last Block IV submarine built by NNS, allowing the workforce and nationwide supplier base to concentrate fully on Block V and Block VI hulls.",
+      "The delivery represents the second Virginia-class handover from Newport News in 13 months, following the November 2025 delivery of USS Massachusetts (SSN 798). Christened at NNS in December 2024, Arkansas will now undergo routine post-delivery fleet preparations ahead of formal commissioning expected in spring 2027.",
+      "Sustaining a faster Virginia-class delivery cadence is a central priority for both the Navy and HII (NYSE: HII), which reported $12.48 billion in FY2025 revenue and $0.60 billion in net income in its latest SEC Form 10-K filing. Alongside the SSN 800 handover, NNS also shipped its final construction modules for the Block V submarine Arizona (SSGN 803) during 2026.",
+      "Block V Virginia-class submarines introduce the Virginia Payload Module, an 84-foot hull insert housing four large-diameter payload tubes capable of carrying 28 additional Tomahawk cruise missiles or future undersea payloads. Transitioning NNS cleanly out of Block IV frees up drydock capacity and skilled nuclear trades for those larger hulls as well as Columbia-class ballistic missile submarine module work.",
+      "With the Pentagon pushing the industrial base toward a sustained two-per-year Virginia-class delivery rate while supporting AUKUS submarine commitments, investors and Navy acquisition leaders will track whether HII's 13-month twin-delivery pace carries into 2027 across Newport News and teaming partner General Dynamics Electric Boat."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "USS Arkansas (SSN 800) Delivery and HII Submarine Program Snapshot",
+          "headers": [
+            "Metric",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Shipbuilder & Hull",
+              "HII Newport News Shipbuilding / Virginia-class SSN 800 (Block IV)"
+            ],
+            [
+              "Delivery Date",
+              "December 18, 2026 (following Dec. 2026 sea trials)"
+            ],
+            [
+              "Program Milestones",
+              "27th Virginia-class overall; 13th from NNS; final NNS Block IV hull"
+            ],
+            [
+              "Recent Delivery Cadence",
+              "2nd NNS Virginia-class delivery in 13 months (after SSN 798 in Nov. 2025)"
+            ],
+            [
+              "Christening / Commissioning",
+              "Christened Dec. 2024; commissioning expected spring 2027"
+            ],
+            [
+              "2026 Block V Progress",
+              "Final NNS modules shipped for Arizona (SSGN 803)"
+            ],
+            [
+              "HII FY2025 Scale (SEC 10-K)",
+              "$12.48B revenue / $0.60B net income; ~46,000 employees"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We told the Navy we would deliver Arkansas before the end of the year and our shipbuilders met that commitment. Seeing Arkansas prepare to join the fleet is a testament to the importance of the work of the entire submarine enterprise. This is the second Virginia-class submarine to deliver from NNS in 13 months and we'll continue to act with urgency to ensure we meet the needs of our nation.",
+          "attribution": "Bryan Caccavale",
+          "role": "Vice President of Program Management, Newport News Shipbuilding"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HII Newsroom: HII's Newport News Shipbuilding Delivers Arkansas (SSN 800) to the U.S. Navy (Dec. 18, 2026)",
+        "url": "https://hii.com/news/hiis-newport-news-shipbuilding-delivers-arkansas-ssn-800-to-the-us-navy"
+      },
+      {
+        "label": "HII Newsroom: Newport News Shipbuilding Completes Initial Sea Trials for Virginia-Class Submarine Arkansas (SSN 800)",
+        "url": "https://hii.com/news/hiis-newport-news-shipbuilding-completes-initial-sea-trials-for-virginia-class-submarine-arkansas-ssn-800"
+      }
+    ]
+  },
+  {
+    "slug": "commerce-overhauls-space-export-controls-with-june-2027-itar-to-ear-shift",
+    "title": "Commerce Overhauls Space Export Controls With June 2027 ITAR Shift",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-19T20:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/commerce-overhauls-space-export-controls-with-june-2027-itar-to-ear-shift.jpg",
+    "imageAlt": "NASA Artemis III Orion spacecraft inside a cleanroom at Kennedy Space Center, Florida",
+    "imageCredit": "NASA/Cory S Huston",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20261203-PH-CSH01-0008",
+    "excerpt": "Commerce BIS and the State Department issued companion interim final rules shifting less-sensitive space hardware from ITAR to EAR on June 1, 2027 and creating License Exception CSA.",
+    "keyTakeaways": [
+      "Commerce's Bureau of Industry and Security (FR Doc. 2026-25903, RIN 0694-AJ87) and the State Department (FR Doc. 2026-25902, RIN 1400-AE73) filed companion interim final rules scheduled for Federal Register publication on December 21, 2026.",
+      "Both rules take effect June 1, 2027, with a 60-day public comment window closing February 19, 2027, moving less-sensitive space hardware out of USML Categories IV and XV into Commerce's Export Administration Regulations.",
+      "The Commerce rule creates License Exception Commercial Space Activities (CSA) covering most NASA Artemis programs plus qualifying space tourism and research flights, while explicitly excluding the Human Landing System at this time."
+    ],
+    "body": [
+      "The U.S. Department of Commerce's Bureau of Industry and Security (BIS) and the Department of State have issued companion interim final rules that overhaul U.S. export controls for commercial space hardware, moving less-sensitive satellite and orbital technologies off the strict U.S. Munitions List (USML) and into Commerce jurisdiction starting June 1, 2027.",
+      "Scheduled for formal Federal Register publication on December 21, 2026, the BIS rule titled Export Administration Regulations: Combined Space Reform (CSR) (Document No. 2026-25903, RIN 0694-AJ87) pairs with the State Department's International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV rule (Document No. 2026-25902, RIN 1400-AE73). Public comments on the BIS interim final rule close February 19, 2027.",
+      "According to the Federal Register filings, the twin actions implement directives from the August 20, 2026 National Space Transportation Policy alongside Executive Order 14335 (Enabling Competition in the Commercial Space Industry, August 13, 2025) and Executive Order 14369 (Ensuring America's Space Superiority, December 18, 2025). State's companion filing also addresses public comments submitted after its October 23, 2024 proposed rule.",
+      "Beyond transferring items removed from USML Categories IV and XV into the Export Administration Regulations (EAR), BIS is creating a new License Exception Commercial Space Activities (CSA). License Exception CSA authorizes exports, reexports, and in-country transfers of covered items for eligible government-led programs as well as qualifying space tourism and research missions.",
+      "In its Federal Register abstract, BIS notes that License Exception CSA will cover most NASA Artemis programs and several other NASA initiatives, but will not include the Human Landing System (HLS) at this time. The agency added that the list of authorized programs is not static and will be updated as administration space policy priorities evolve while safeguarding national security.",
+      "The BIS rule also expands the existing License Exception Aircraft, Vessels and Spacecraft (AVS) to explicitly authorize the retrieval of spacecraft after splashdown, easing cross-border recovery logistics for commercial capsule and reentry operators. For U.S. satellite manufacturers, propulsion suppliers, and in-space servicing firms, the five-month transition window before June 1, 2027 gives compliance teams time to reclassify controlled hardware and re-map international partner agreements."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Companion December 2026 U.S. Space Export Control Interim Final Rules (Federal Register)",
+          "headers": [
+            "Rulemaking Parameter",
+            "Commerce BIS (EAR)",
+            "State Department (ITAR)"
+          ],
+          "rows": [
+            [
+              "Federal Register Doc.",
+              "2026-25903 (RIN 0694-AJ87)",
+              "2026-25902 (RIN 1400-AE73)"
+            ],
+            [
+              "Docket / Scope",
+              "Docket 261113-0013; Combined Space Reform (CSR)",
+              "USML Categories IV and XV revisions"
+            ],
+            [
+              "Publication Date",
+              "December 21, 2026",
+              "December 21, 2026"
+            ],
+            [
+              "Effective Date",
+              "June 1, 2027",
+              "June 1, 2027"
+            ],
+            [
+              "Comment Deadline",
+              "February 19, 2027 (60 days)",
+              "Addresses Oct. 23, 2024 proposed rule comments"
+            ],
+            [
+              "Key Authorizations",
+              "New License Exception CSA (Artemis excl. HLS) & expanded AVS splashdown recovery",
+              "Removes less-sensitive items from USML; adds space-related exemptions"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Combined Space Reform Policy and Compliance Timeline",
+          "items": [
+            {
+              "date": "Aug. 13, 2025",
+              "title": "Executive Order 14335 signed",
+              "detail": "Mandates reduced licensing friction across the commercial space sector."
+            },
+            {
+              "date": "Dec. 18, 2025",
+              "title": "Executive Order 14369 signed",
+              "detail": "Directs agencies to expand U.S. commercial participation in lunar, Mars, and national security space."
+            },
+            {
+              "date": "Aug. 20, 2026",
+              "title": "National Space Transportation Policy issued",
+              "detail": "Directs Commerce and State to modernize space export rules for global competitiveness."
+            },
+            {
+              "date": "Dec. 21, 2026",
+              "title": "Federal Register publication",
+              "detail": "BIS IFR 2026-25903 and State IFR 2026-25902 publish formally."
+            },
+            {
+              "date": "Feb. 19, 2027",
+              "title": "BIS public comment window closes",
+              "detail": "60-day industry feedback period ends for Docket No. 261113-0013."
+            },
+            {
+              "date": "June 1, 2027",
+              "title": "Effective date for both rules",
+              "detail": "ITAR-to-EAR jurisdiction transfers, License Exception CSA, and expanded AVS recovery take effect."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register (BIS): Export Administration Regulations: Combined Space Reform (CSR), Doc. 2026-25903 (Dec. 21, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+      },
+      {
+        "label": "Federal Register (State Dept.): International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV, Doc. 2026-25902 (Dec. 21, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25902/international-traffic-in-arms-regulations-us-munitions-list-categories-iv-and-xv"
+      }
+    ]
+  },
+  {
     "slug": "army-awards-boeing-255m-for-six-remanufactured-ah-64e-apaches-in-mesa",
     "title": "Army Awards Boeing $255M for Six Remanufactured AH-64E Apaches in Mesa",
     "category": "Defense Programs & Contracts",
@@ -12321,20 +12526,21 @@
   },
   {
     "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
-    "title": "SpaceX Targets Dec. 20 for Starship Flight 16, First Catch of Both Stages",
+    "title": "SpaceX Stacks Starship Flight 16 at Pad 2 for Dec. 20 Double-Catch Try",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:57:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2-ai.jpg",
     "imageAlt": "Illustration: a giant booster firing its engines in a static fire test",
-    "excerpt": "SpaceX targets NET 21:00 UTC Dec. 20 from Starbase to catch Booster 23 and Ship 43 at the tower, with more booster propellant in reserve after Flight 15's booster was lost.",
+    "excerpt": "SpaceX stacked Ship 43 atop Super Heavy Booster 23 at Starbase Pad 2 on Dec. 19 ahead of Sunday's 21:00 UTC Flight 16 window and first dual-stage tower catch attempt.",
     "keyTakeaways": [
-      "SpaceX targets Starship Flight 16 for no earlier than 21:00 UTC (3 p.m. CT) on Sunday, December 20, from Pad 2 at Starbase, Texas, with backups December 21 and 22 and a stand-down to January 4 if needed; Launch Library 2 lists it as Go as of December 17.",
+      "SpaceX fully stacked the 408-foot (124-meter) Ship 43 atop Super Heavy Booster 23 at Starbase Pad 2 on Saturday, December 19, 2026 ahead of a 75-minute Sunday launch window opening at 21:00 UTC (3:00 p.m. CT).",
       "SpaceX plans to catch both Super Heavy Booster 23 (about T+6:29) and Ship 43 (about T+22:32) at the tower, which would be the first full recovery of an orbital launch system; Flight 15 caught only the ship.",
       "Launch Library 2 logged FAA approval on December 15 and Drive Tesla reported a revised license, VOL 23-129 Rev. 11.0; SpaceX's mission page still says pending regulatory approval, and AerospaceQuant could not read the FAA document."
     ],
     "body": [
+      "Update (Dec. 19): SpaceX fully stacked Starship Flight 16 at Pad 2 in Starbase, Texas on Saturday, December 19, using the launch tower's mechanical chopstick arms to lift the Ship 43 upper stage atop Super Heavy Booster 23. Standing 408 feet (124 meters) tall on the pad, the integrated vehicle is cleared for a 75-minute launch window opening Sunday, December 20 at 21:00 UTC (3:00 p.m. CT / 4:00 p.m. ET), with backup windows on December 21 and 22. Launch Library 2 continues to list Flight 16 as Go for Launch ahead of SpaceX's first attempt to catch both the booster (about T+6:29) and the upper stage (about T+22:32) on the same mission.",
       "Update (Dec 17): SpaceX still plans to catch both Super Heavy Booster 23 and Ship 43 at the tower on Flight 16, its first attempt to recover both stages of an orbital rocket, with launch from Pad 2 at Starbase, Texas, no earlier than (NET) Sunday, December 20. SpaceX's mission page gives a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), attempts on December 20, 21 and 22, and a stand-down until January 4 if needed. The page still says the date is pending regulatory approval, while Launch Library 2, last updated at 00:17 UTC on December 17, lists the flight as Go for Launch, with FAA approval logged on December 15. The flight is from Texas, not Florida: some earlier reports had named Flight 16 as the first Starship launch from Launch Complex 39A at Kennedy Space Center, but Launch Library 2 now lists Flight 17 for that pad, with January 31, 2027 as a to-be-confirmed placeholder date. SpaceX's flight timeline puts the booster catch about 6 minutes 29 seconds after liftoff and the ship catch at about T+22:32:09, which for an on-time launch would be about 21:06 UTC on December 20 and 19:32 UTC on December 21, by AerospaceQuant's calculation.",
       "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
       "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval. \"Building off of the first ever successful return and catch of Starship, the upcoming flight will attempt to return and catch both Starship and the Super Heavy booster at the launch site,\" SpaceX writes on its Flight 16 mission page. \"If successful, this will mark the first full recovery of an orbital launch system.\" The company notes that three first-generation (V1) Super Heavy boosters were caught on earlier flight tests, two of which flew again. The booster's goals this time are launch, ascent, stage separation, boostback and a return to the launch site for the catch; the ship will only try to come back to Starbase if flight controllers confirm the systems needed for reentry, the final landing burn and the tower approach are healthy.",
@@ -12344,6 +12550,10 @@
       "Flight 15's debris hazard areas reached airports across the Caribbean, which the airline trade group raised this week in our story \"IATA Says Rocket Launches Close Airspace 2+ Hours, Wants Earlier Warning.\" For the Florida side of the program, see \"SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch.\" Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
+      {
+        "label": "Space.com: SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (Dec. 19, 2026)",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
+      },
       {
         "label": "SpaceX: Starship Flight 16 mission page and flight timeline (as of Dec. 17, 2026)",
         "url": "https://www.spacex.com/launches/starship-flight-16"
@@ -12388,7 +12598,7 @@
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "table": {
           "caption": "Starship Flight 15 result vs Flight 16 plan (SpaceX mission pages; Launch Library 2, as of Dec. 17, 2026)",
           "headers": [
@@ -12426,7 +12636,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2131794819584491979",
@@ -12434,7 +12644,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-17T17:18:00Z"
+    "updatedAt": "2026-12-19T20:46:00Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
