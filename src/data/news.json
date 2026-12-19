@@ -1,5 +1,88 @@
 [
   {
+    "slug": "state-notifies-congress-of-7-75b-in-arms-sales-about-6b-for-israel",
+    "title": "State Notifies Congress of $7.75B in Arms Sales, About $6B for Israel",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T17:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide view of an open-air munitions storage yard on a hot desert airbase at dusk, long rows of unmarked olive-drab bomb bodies resting on wooden pallets and steel cradles, a forklift parked beside them, low earth-covered bunkers in the background, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
+    "imageAlt": "Illustration: rows of unmarked bomb bodies on pallets in a desert munitions storage yard at dusk",
+    "excerpt": "The State Department told Congress of 13 arms sales cases to four countries worth $7.75B, overriding Democratic holds on about $6B in bombs and other weapons for Israel.",
+    "keyTakeaways": [
+      "A State Department spokesperson told AFP the administration notified Congress of 13 arms sales cases to four countries totaling $7.75 billion, without naming buyers or amounts.",
+      "Sen. Jeanne Shaheen said about $6 billion of it is for Israel; Rep. Gregory Meeks said it includes large-warhead bombs for Israel and small-arms cases for the UAE.",
+      "Both Democrats had held the sales; Meeks, chairman-elect of House Foreign Affairs, said his committee will act in the new year."
+    ],
+    "body": [
+      "The State Department has notified Congress of 13 arms sales cases to four countries totaling $7.75 billion, a department spokesperson told AFP on December 19, 2026, without naming the buyers or the amounts for each. Sen. Jeanne Shaheen of New Hampshire, the top Democrat on the Senate Foreign Relations Committee, said about $6 billion of the weapons are for Israel and that the move overrides holds she had placed on the sales.",
+      "Rep. Gregory Meeks of New York, the top Democrat and chairman-elect of the House Foreign Affairs Committee, said in a December 18 statement that the cases include \"billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE.\" Shaheen said delivering \"tens of thousands of pounds of offensive bombs is premature.\" Neither lawmaker named the contractors, and AerospaceQuant could not open the Defense Security Cooperation Agency notices, so the systems, quantities and prime contractors for each case are not confirmed here.",
+      "The State Department said the weapons would help Israel replenish stockpiles spent in \"years of defending itself against Hamas, Hizballah and other Iran-backed threats,\" and called the US commitment to Israel's security \"ironclad and unwavering.\" The notification came days before Israeli Prime Minister Gadi Eisenkot is due to visit President Trump at Mar-a-Lago.",
+      "Shaheen criticized the decision to wait until the end of the congressional session \"to blow through the longstanding holds that I have placed on these sales.\" Meeks said the administration was \"using the holiday season to slip deadly bombs out the door,\" said he had also placed a hold on major offensive arms sales to countries fueling the war in Sudan, citing evidence the UAE is arming the Rapid Support Forces, and said his committee \"will take action in the new year.\" Meeks takes over the committee when Democrats assume the House majority in January.",
+      "Under the Arms Export Control Act, a notified sale is not yet a contract: Congress can try to block it by joint resolution during the review period, and orders flow to US manufacturers only after a sale is finalized. Large bomb bodies and guidance kits for Israel have in past cases gone to Boeing, General Dynamics and RTX. Their latest revenue and backlog figures are on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "What is confirmed about the Dec. 18-19, 2026 arms sales notifications",
+          "headers": [
+            "Item",
+            "Detail",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Cases notified",
+              "13 cases to 4 countries",
+              "State Department spokesperson to AFP"
+            ],
+            [
+              "Total value",
+              "$7.75 billion",
+              "State Department spokesperson to AFP"
+            ],
+            [
+              "Israel share",
+              "About $6 billion",
+              "Sen. Jeanne Shaheen"
+            ],
+            [
+              "Israel items",
+              "Large-warhead bombs",
+              "Rep. Gregory Meeks"
+            ],
+            [
+              "UAE items",
+              "Several small-arms cases",
+              "Rep. Gregory Meeks"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "I'm outraged that the Trump administration is again bypassing Congressional review to push through billions of dollars in large-warhead bombs for Israel and several small-arms cases for the UAE.",
+          "attribution": "Gregory Meeks",
+          "role": "Chairman-elect, House Foreign Affairs Committee"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Gulf News (AFP): US approves $6 billion arms sale to Israel, bypasses Congress (Dec. 19, 2026)",
+        "url": "https://gulfnews.com/world/americas/us-approves-6b-arms-sale-to-israel-bypasses-congress-1.500789356"
+      },
+      {
+        "label": "House Foreign Affairs Committee Democrats: Meeks statement on Israel and UAE arms sales (Dec. 18, 2026)",
+        "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-trump-and-rubio-are-using-the-holiday-season-to-slip-deadly-bombs-out-the-door/"
+      }
+    ],
+    "image": "/images/state-notifies-congress-of-7-75b-in-arms-sales-about-6b-for-israel-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "rocket-lab-flies-record-24-launches-in-2026-as-neutron-slips-to-2027",
     "title": "Rocket Lab Flies Record 24 Launches in 2026 as Neutron Waits for 2027",
     "category": "Space Business & Policy",
@@ -1542,14 +1625,14 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40.jpg",
     "imageAlt": "White two-stage orbital rocket standing vertical on a Florida coastal launch pad under pre-dawn floodlights",
-    "excerpt": "SpaceX's Falcon 9 lifted off at 11:18 UTC on Dec. 19 from Cape Canaveral SLC-40 with 24 Amazon Leo satellites as booster B1080 landed on its 30th flight.",
+    "excerpt": "Falcon 9 launched 24 Amazon Leo satellites at 11:18 UTC Dec. 19 from SLC-40; Amazon confirmed deployment at about 465 km, and booster B1080 landed on its 30th flight.",
     "keyTakeaways": [
-      "SpaceX Falcon 9 Block 5 lifted off at 11:18 UTC (6:18 a.m. EST) on December 19, 2026 from Cape Canaveral SLC-40 carrying 24 Amazon Leo broadband satellites on mission LF-04.",
+      "SpaceX Falcon 9 Block 5 lifted off at 11:18 UTC (6:18 a.m. EST) on December 19, 2026 from Cape Canaveral SLC-40, and Amazon confirmed all 24 Amazon Leo satellites of mission LF-04 were deployed at about 465 km.",
       "First-stage booster B1080 completed its 30th flight and landed on the A Shortfall of Gravitas droneship in the Atlantic Ocean.",
       "The mission keeps Amazon Leo constellation deployments moving while United Launch Alliance's Vulcan Centaur remains grounded following its November failure."
     ],
     "body": [
-      "Update (Dec. 19): SpaceX's Falcon 9 Block 5 lifted off from Space Launch Complex 40 at Cape Canaveral Space Force Station at 11:18 UTC (6:18 a.m. EST) on Saturday, December 19, 2026, at the close of the morning's weather-delayed launch window, carrying 24 Amazon Leo broadband satellites on mission LF-04. First-stage booster B1080 completed its 30th orbital flight and landed on the autonomous droneship A Shortfall of Gravitas in the Atlantic Ocean. SpaceX and Launch Library 2 tracked the upper stage in flight following liftoff and booster recovery.",
+      "Update (Dec. 19): SpaceX's Falcon 9 Block 5 lifted off from Space Launch Complex 40 at Cape Canaveral Space Force Station at 11:18 UTC (6:18 a.m. EST) on Saturday, December 19, 2026, after a weather delay, carrying 24 Amazon Leo broadband satellites on mission LF-04. First-stage booster B1080 completed its 30th orbital flight and landed on the autonomous droneship A Shortfall of Gravitas in the Atlantic Ocean. Amazon confirmed in its Amazon Leo mission updates that all 24 satellites were deployed at about 465 km (289 miles), where its mission operations center in Redmond, Washington, took control. After initial contact and health checks, Amazon says the team will raise them to about 630 km (392 miles) and commission them for service. Amazon says LF-04, its fourth of 13 Leo missions on Falcon 9, brings the constellation to more than 450 satellites deployed.",
       "The LF-04 flight adds 24 first-generation broadband internet satellites to Amazon Leo, the low-Earth-orbit constellation formerly known as Project Kuiper. Booster B1080 previously supported missions including Ax-2, Euclid, Ax-3, CRS-30, and multiple Starlink batches before reaching its 30-flight milestone.",
       "Maintaining cadence on Falcon 9 has grown more urgent for Amazon after United Launch Alliance's Vulcan Centaur suffered a launch failure in November carrying 40 Amazon Leo spacecraft, grounding Vulcan while investigators review a fuel-supply anomaly. Amazon has since broadened its launch manifest, booking 120 additional New Glenn missions with Blue Origin starting in 2029 and signing firm Terran R flights with Relativity Space.",
       "LF-04 kicks off a busy weekend across SpaceX pads. On December 20, Launch Library 2 lists SpaceX as Go for both a Vandenberg Starlink batch at 20:45 UTC and Starship Flight 16 from Starbase Pad 2 at 21:00 UTC.",
@@ -1562,11 +1645,6 @@
           "title": "Amazon Leo LF-04 Flight Timeline (Dec. 19, 2026)",
           "items": [
             {
-              "date": "Dec 19, 08:53 UTC",
-              "title": "Original window opening",
-              "detail": "Launch delayed within the morning window due to Cape Canaveral weather."
-            },
-            {
               "date": "Dec 19, 11:18 UTC",
               "title": "Falcon 9 liftoff from SLC-40",
               "detail": "Booster B1080 launched 24 Amazon Leo satellites at 6:18 a.m. EST."
@@ -1575,12 +1653,21 @@
               "date": "Dec 19, ~11:26 UTC",
               "title": "Booster B1080 30th landing",
               "detail": "First stage recovered aboard A Shortfall of Gravitas in the Atlantic Ocean."
+            },
+            {
+              "date": "Dec 19",
+              "title": "24 satellites deployed",
+              "detail": "Amazon confirmed deployment at about 465 km; orbit raising to about 630 km follows health checks."
             }
           ]
         }
       }
     ],
     "sources": [
+      {
+        "label": "Amazon: Amazon Leo mission updates, LF-04 (Dec. 19, 2026)",
+        "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+      },
       {
         "label": "SpaceX Amazon Leo LF-04 Mission Page",
         "url": "https://www.spacex.com/launches/lf-04"
@@ -1594,7 +1681,7 @@
         "url": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/"
       }
     ],
-    "updatedAt": "2026-12-19T14:43:00Z"
+    "updatedAt": "2026-12-19T17:30:00Z"
   },
   {
     "slug": "relativity-mates-13-engine-terran-r-first-stage-readies-barge-trip-to-stennis",
