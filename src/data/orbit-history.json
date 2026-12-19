@@ -55,85 +55,85 @@
       "olderThan48h": 1
     },
     "2026-12-15T21:50:42.152658+00:00_starlink": {
-      "group": "starlink",
       "checked": "2026-12-15T21:50:42.152658+00:00",
       "count": 11149,
-      "olderThan48h": 44,
+      "digest": "b958555832e8f546c233102c093003d1b8f5cf7a52c5db2b1cd6902aa64ab66a",
       "earliest": "2026-11-19T14:27:04.000896+00:00",
+      "group": "starlink",
       "latest": "2026-12-15T19:14:17.116800+00:00",
-      "digest": "b958555832e8f546c233102c093003d1b8f5cf7a52c5db2b1cd6902aa64ab66a"
+      "olderThan48h": 44
     },
     "2026-12-15T21:50:49.384190+00:00_oneweb": {
-      "group": "oneweb",
       "checked": "2026-12-15T21:50:49.384190+00:00",
       "count": 683,
-      "olderThan48h": 0,
+      "digest": "7b2ee22c94005c63f9b960ce8a6db81e875b279177eeb7b59e865f755ccb0dc8",
       "earliest": "2026-12-14T04:27:34.711488+00:00",
+      "group": "oneweb",
       "latest": "2026-12-15T15:34:01.252704+00:00",
-      "digest": "7b2ee22c94005c63f9b960ce8a6db81e875b279177eeb7b59e865f755ccb0dc8"
+      "olderThan48h": 0
     },
     "2026-12-15T21:50:54.969325+00:00_kuiper": {
-      "group": "kuiper",
       "checked": "2026-12-15T21:50:54.969325+00:00",
       "count": 427,
-      "olderThan48h": 0,
+      "digest": "1228267736657d5f99224b26ee7fabe44066664af9c51f8397e878c7888c7294",
       "earliest": "2026-12-14T02:49:36.141024+00:00",
+      "group": "kuiper",
       "latest": "2026-12-15T15:52:09.918624+00:00",
-      "digest": "1228267736657d5f99224b26ee7fabe44066664af9c51f8397e878c7888c7294"
+      "olderThan48h": 0
     },
     "2026-12-16T21:59:02.786546+00:00_starlink": {
-      "group": "starlink",
       "checked": "2026-12-16T21:59:02.786546+00:00",
       "count": 11145,
-      "olderThan48h": 21,
+      "digest": "48f2b3f12fb7577412f48447afdc08e7b890933d4072531310e38a56ea4f1887",
       "earliest": "2026-12-13T12:25:54.784416+00:00",
+      "group": "starlink",
       "latest": "2026-12-16T18:12:28.958400+00:00",
-      "digest": "48f2b3f12fb7577412f48447afdc08e7b890933d4072531310e38a56ea4f1887"
+      "olderThan48h": 21
     },
     "2026-12-16T21:59:23.191409+00:00_oneweb": {
-      "group": "oneweb",
       "checked": "2026-12-16T21:59:23.191409+00:00",
       "count": 683,
-      "olderThan48h": 0,
+      "digest": "7b2ee22c94005c63f9b960ce8a6db81e875b279177eeb7b59e865f755ccb0dc8",
       "earliest": "2026-12-15T19:53:29.065632+00:00",
+      "group": "oneweb",
       "latest": "2026-12-16T12:20:50.294400+00:00",
-      "digest": "7b2ee22c94005c63f9b960ce8a6db81e875b279177eeb7b59e865f755ccb0dc8"
+      "olderThan48h": 0
     },
     "2026-12-16T21:59:40.482211+00:00_kuiper": {
-      "group": "kuiper",
       "checked": "2026-12-16T21:59:40.482211+00:00",
       "count": 427,
-      "olderThan48h": 0,
+      "digest": "1228267736657d5f99224b26ee7fabe44066664af9c51f8397e878c7888c7294",
       "earliest": "2026-12-15T04:33:30.377088+00:00",
+      "group": "kuiper",
       "latest": "2026-12-16T12:44:50.215200+00:00",
-      "digest": "1228267736657d5f99224b26ee7fabe44066664af9c51f8397e878c7888c7294"
+      "olderThan48h": 0
     },
     "2026-12-17T22:18:45.187447+00:00_starlink": {
-      "group": "starlink",
       "checked": "2026-12-17T22:18:45.187447+00:00",
       "count": 11145,
-      "olderThan48h": 1,
+      "digest": "48f2b3f12fb7577412f48447afdc08e7b890933d4072531310e38a56ea4f1887",
       "earliest": "2026-12-14T12:51:04.654656+00:00",
+      "group": "starlink",
       "latest": "2026-12-17T16:31:03.441792+00:00",
-      "digest": "48f2b3f12fb7577412f48447afdc08e7b890933d4072531310e38a56ea4f1887"
+      "olderThan48h": 1
     },
     "2026-12-17T22:18:48.842576+00:00_oneweb": {
-      "group": "oneweb",
       "checked": "2026-12-17T22:18:48.842576+00:00",
       "count": 683,
-      "olderThan48h": 0,
+      "digest": "7b2ee22c94005c63f9b960ce8a6db81e875b279177eeb7b59e865f755ccb0dc8",
       "earliest": "2026-12-16T16:39:51.827904+00:00",
+      "group": "oneweb",
       "latest": "2026-12-17T15:12:11.342304+00:00",
-      "digest": "7b2ee22c94005c63f9b960ce8a6db81e875b279177eeb7b59e865f755ccb0dc8"
+      "olderThan48h": 0
     },
     "2026-12-17T22:18:50.445909+00:00_kuiper": {
-      "group": "kuiper",
       "checked": "2026-12-17T22:18:50.445909+00:00",
       "count": 427,
-      "olderThan48h": 0,
+      "digest": "1228267736657d5f99224b26ee7fabe44066664af9c51f8397e878c7888c7294",
       "earliest": "2026-12-16T03:51:13.131360+00:00",
+      "group": "kuiper",
       "latest": "2026-12-17T15:11:38.022144+00:00",
-      "digest": "1228267736657d5f99224b26ee7fabe44066664af9c51f8397e878c7888c7294"
+      "olderThan48h": 0
     }
   },
   "stations": {
@@ -211,38 +211,50 @@
     },
     "2026-12-15T21:50:31.898954+00:00": {
       "25544": {
+        "apogeeKm": 421.9,
         "epoch": "2026-12-15T12:22:07",
-        "perigeeKm": 412.3,
-        "apogeeKm": 421.9
+        "perigeeKm": 412.3
       },
       "48274": {
+        "apogeeKm": 393.9,
         "epoch": "2026-12-15T08:30:58",
-        "perigeeKm": 385.8,
-        "apogeeKm": 393.9
+        "perigeeKm": 385.8
       }
     },
     "2026-12-16T21:58:24.627979+00:00": {
       "25544": {
+        "apogeeKm": 421.8,
         "epoch": "2026-12-16T08:29:09",
-        "perigeeKm": 412.3,
-        "apogeeKm": 421.8
+        "perigeeKm": 412.3
       },
       "48274": {
+        "apogeeKm": 393.7,
         "epoch": "2026-12-16T07:34:27",
-        "perigeeKm": 385.9,
-        "apogeeKm": 393.7
+        "perigeeKm": 385.9
       }
     },
     "2026-12-17T22:18:40.063567+00:00": {
       "25544": {
+        "apogeeKm": 421.7,
         "epoch": "2026-12-17T12:20:24",
-        "perigeeKm": 412.3,
-        "apogeeKm": 421.7
+        "perigeeKm": 412.3
       },
       "48274": {
+        "apogeeKm": 393.5,
         "epoch": "2026-12-17T06:37:54",
-        "perigeeKm": 386.0,
-        "apogeeKm": 393.5
+        "perigeeKm": 386.0
+      }
+    },
+    "2026-12-18T23:39:35.911202+00:00": {
+      "25544": {
+        "apogeeKm": 421.7,
+        "epoch": "2026-12-18T13:05:57",
+        "perigeeKm": 412.3
+      },
+      "48274": {
+        "apogeeKm": 393.3,
+        "epoch": "2026-12-18T16:26:56",
+        "perigeeKm": 386.0
       }
     }
   }

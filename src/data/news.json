@@ -1,5 +1,83 @@
 [
   {
+    "slug": "army-awards-boeing-255m-for-six-remanufactured-ah-64e-apaches-in-mesa",
+    "title": "Army Awards Boeing $255M for Six Remanufactured AH-64E Apaches in Mesa",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-19T17:42:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/army-awards-boeing-255m-for-six-remanufactured-ah-64e-apaches-in-mesa.jpg",
+    "imageAlt": "AH-64E Apache attack helicopter hovering low over an Arizona desert flightline beside a modern aerospace assembly hangar",
+    "imagePrompt": "Editorial photograph of a Boeing AH-64E Apache attack helicopter with Longbow radar hovering low over an arid Arizona desert flightline beside a modern aerospace hangar at golden hour, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "The U.S. Army awarded Boeing a $255 million modification under contract W58RGZ-26-C-0002 for six remanufactured AH-64E Apache helicopters built in Mesa, Arizona through 2031.",
+    "keyTakeaways": [
+      "U.S. Army Contracting Command at Redstone Arsenal issued modification P00003 worth $255 million under contract W58RGZ-26-C-0002.",
+      "The award funds six remanufactured AH-64E Apache attack helicopters, bringing the underlying contract's cumulative face value to about $4.69 billion.",
+      "The Army obligated $51 million in FY2026 aircraft procurement funds at award, with work at Boeing's Mesa, Arizona plant scheduled through December 31, 2031."
+    ],
+    "body": [
+      "The U.S. Army has awarded Boeing a $255 million contract modification to deliver six remanufactured AH-64E Apache attack helicopters, extending rotorcraft production at the company's Mesa, Arizona facility through December 31, 2031.",
+      "U.S. Army Contracting Command at Redstone Arsenal, Alabama issued modification P00003 under existing contract W58RGZ-26-C-0002. At the time of award, the service obligated $51 million in fiscal year 2026 aircraft procurement funds, representing 20 percent of the modification's face value, with the remainder expected to fund production over the multiyear delivery window.",
+      "The latest increment brings the cumulative face value of contract W58RGZ-26-C-0002 to approximately $4.69 billion. Across the six aircraft covered by P00003, the implied unit value works out to roughly $42.5 million per remanufactured helicopter, consistent with recent AH-64E Version 6 recapitalization lots that combine airframe refurbishment with upgraded avionics, mission processors, and sensor integration.",
+      "Remanufacturing allows the Army to convert older AH-64D airframes to the latest AH-64E configuration rather than purchasing entirely new fuselages. The approach preserves the service's attack helicopter fleet while sustaining tooling, supplier flow, and skilled assembly labor in Mesa as the Pentagon balances rotary-wing modernization against unmanned aircraft investments.",
+      "For Boeing Defense, Space & Security (NYSE: BA), steady Apache recapitalization orders provide predictable, lower-risk revenue relative to fixed-price development programs that have weighed on segment margins in recent quarters. International demand from allied operators has also kept the Mesa line running alongside domestic Army lots.",
+      "With performance extending to the end of 2031, the contract reinforces the AH-64E's position as the Army's primary heavy attack helicopter into the next decade. Watch future FY2027 and FY2028 defense appropriations for follow-on lot quantities and funding for Manned-Unmanned Teaming (MUM-T) upgrades that pair Apaches with launched effects and tactical drones."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Boeing AH-64E Apache Contract Modification P00003 Key Terms",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Contracting Activity",
+              "U.S. Army Contracting Command, Redstone Arsenal, AL"
+            ],
+            [
+              "Contract / Modification",
+              "W58RGZ-26-C-0002 / Mod P00003"
+            ],
+            [
+              "Modification Value",
+              "$255,000,000 (6 remanufactured AH-64E Apaches)"
+            ],
+            [
+              "Implied Unit Value",
+              "~$42.5M per remanufactured aircraft"
+            ],
+            [
+              "Obligated at Award",
+              "$51,000,000 (FY2026 Aircraft Procurement, Army)"
+            ],
+            [
+              "Cumulative Contract Value",
+              "~$4.69 billion"
+            ],
+            [
+              "Work Location & Completion",
+              "Mesa, Arizona through December 31, 2031"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: US Army awards Boeing $255M for six remanufactured Apache helicopters (Dec. 19, 2026)",
+        "url": "https://thedefensepost.com/2026/12/19/us-army-awards-boeing-255m-for-six-remanufactured-apache-helicopters/"
+      },
+      {
+        "label": "Defense War Room: U.S. Army awards Boeing $255M contract for six remanufactured AH-64E Apaches (Dec. 19, 2026)",
+        "url": "https://defensewarroom.com/2026/12/19/army-boeing-remanufactured-apache-helicopters/"
+      }
+    ]
+  },
+  {
     "slug": "state-notifies-congress-of-7-75b-in-arms-sales-about-6b-for-israel",
     "title": "State Notifies Congress of $7.75B in Arms Sales, About $6B for Israel",
     "category": "Defense Programs & Contracts",
