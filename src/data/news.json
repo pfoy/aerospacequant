@@ -1,5 +1,232 @@
 [
   {
+    "slug": "starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16",
+    "title": "Starship Has Caught 3 Boosters and 1 Ship in 15 Flights Before Flight 16",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-19T05:24:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imageAlt": "Illustration: a stainless steel rocket booster descending on engine flames toward the open mechanical arms of a tall launch tower over flat coastal wetlands at dusk",
+    "imagePrompt": "Photorealistic view at dusk across flat coastal tidal wetlands of a tall steel lattice launch tower with two huge mechanical catch arms swung open, a tall stainless steel rocket booster descending tail first on bright engine flames toward the arms, steam and orange glow at the base, purple and orange sky, no text, no logos, no people",
+    "excerpt": "In 15 flights since April 2023, Starship's tower has caught 3 of 5 boosters it tried for and its only returning ship. Flight 16, NET Dec. 20 at 21:00 UTC, tries to catch both.",
+    "keyTakeaways": [
+      "Across 15 integrated Starship flights since April 20, 2023, SpaceX planned a tower catch of the Super Heavy booster on five (Flights 5, 6, 7, 8 and 15) and caught three: Boosters 12, 14 and 15; Flights 6 and 15 aborted to the Gulf, according to Launch Library 2.",
+      "Nine of 15 Starship upper stages came through reentry to a controlled end (Flights 4 to 6 and 10 to 15), including the first ship catch, Ship 42 on November 14; the other six were lost on ascent, in the coast phase or during reentry.",
+      "Flight 16, with Booster 23 and Ship 43, is Go for launch no earlier than December 20 at 21:00 UTC from Pad 2 at Starbase and plans to catch both stages, which Launch Library 2 says would be the first full recovery of an orbital launch vehicle."
+    ],
+    "body": [
+      "SpaceX has flown its Starship rocket 15 times as a two-stage vehicle since April 2023, and its launch tower has caught a returning Super Heavy booster three times and a Starship upper stage once. Flight 16, set for no earlier than (NET) Sunday, December 20, at 21:00 UTC from Pad 2 at Starbase, Texas, is planned to try both catches on the same flight for the first time. The record below comes from Launch Library 2's entries for each flight, as of December 19, checked against CBS News and CNBC reports for the 2025 and 2026 flights. Flights 1 to 11 flew from Starbase's first orbital pad and Flights 12 to 15 from Pad 2, the four so far with the third-generation (V3) vehicles.",
+      "Booster catches have been tried on five flights, according to Launch Library 2, which lists the tower as the planned landing site for Flights 5, 6, 7, 8 and 15. Booster 12 was caught on Flight 5 on October 13, 2024, Booster 14 on Flight 7 in January 2025 and Booster 15 on Flight 8 in March 2025. On Flight 6, hardware problems on the tower triggered an abort and Booster 13 splashed down in the Gulf instead. On Flight 15 the boostback burn of Booster 22 ended early on low fuel mass, SpaceX said, and the booster's guidance system aborted the catch and sent it offshore; CBS News and CNBC reported that it exploded just before reaching the water. Two of the caught boosters flew again: Booster 14 broke up as its landing burn started on Flight 9, and Booster 15 made a planned Gulf splashdown on Flight 11. SpaceX's Flight 16 page, as quoted in our December 17 update, likewise counts three first-generation boosters caught, two of them reflown.",
+      "The ship record is more mixed than the booster's. Nine of the 15 ships came through reentry to a controlled end: soft landings or splashdowns in the Indian Ocean on Flights 4, 5, 6, 10, 11, 12 and 13, a Pacific splashdown on Flight 14 and the tower catch on Flight 15. The six others were lost: Flight 1's ship never separated from its booster, Flight 2's was destroyed by its flight termination system about eight minutes after launch, Flight 3's broke up during reentry, Flights 7 and 8 were lost during ascent, and Flight 9's ship lost attitude control in the coast phase and could not make a controlled reentry. Flight 12's Ship 39 reached its Indian Ocean target and then, CBS News reported, broke apart and exploded as leftover propellant ignited, an outcome CBS News has described as expected with a water landing.",
+      "The V3 boosters have not yet come home. Booster 19 on Flight 12, in May 2026, was lost after a boostback burn with fewer engines than planned, and CBS News reported it fell into the Gulf well short of its target. Booster 20 on Flight 13 in July hit the water harder than planned when not all of its landing engines lit, as Launch Library 2 records and CNBC reported. Booster 21 on Flight 14 made a soft splashdown at an offshore point in the Gulf, which was that flight's plan. Flight 14, on September 28, was also the first Starship flight to reach orbit and deploy satellites, 26 Starlink V3 units; CNBC reported that SpaceX brought the ship down earlier than planned, at about 10:58 a.m. local time, roughly three hours after liftoff by AerospaceQuant's calculation, rather than after the nearly 10 hours Launch Library 2 had listed.",
+      "Flight 15 then put a ship back on the tower. Ship 42 lifted off on November 13 at 22:47 UTC, deployed 26 Starlink V3 satellites, flew 14 orbits and was caught by the tower arms at Starbase on November 14, the first time SpaceX has caught a Starship upper stage, which CNBC called a historic first. Our Flight 15 story has SpaceX's account of the catch and of the booster abort.",
+      "For Flight 16, Launch Library 2, last updated at 00:17 UTC on December 17 and checked again on December 19, lists Booster 23 and Ship 43 as Go for launch no earlier than December 20 at 21:00 UTC, with the window closing at 22:15 UTC, and logs FAA approval on December 15. Both stages are planned to return to Pad 2 for a catch, which the record says could make Starship the first orbital launch vehicle to recover all of its stages. The ship is to deploy 24 Starlink V3 satellites, three with cameras to image its heat shield, and fly about 14 orbits at about 275 km for more than 22 hours before coming back. SpaceX's timeline, as reported in our Flight 16 story, puts the booster catch about 6 minutes 29 seconds after liftoff and the ship catch at about T+22:32:09, which for an on-time launch is about 21:06 UTC on December 20 and 19:32 UTC on December 21 by AerospaceQuant's calculation. SpaceX has listed backup days of December 21 and 22 and a stand-down until January 4 if needed, and says it will hold more propellant in reserve for the booster's boostback and landing burns after Flight 15.",
+      "For the run-up, read \"SpaceX Targets Dec. 20 for Starship Flight 16, First Catch of Both Stages\" and \"Starship Flight 15: SpaceX Catches Ship 42 at the Tower for the First Time.\" Launch Library 2 lists Flight 17 as the first Starship launch from Launch Complex 39A in Florida, with a placeholder date of January 31, 2027; see \"SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch.\" Track Flight 16 on AerospaceQuant's Global Launch Manifest and compare Starship with other heavy-lift rockets on our Starship vehicle page."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Every integrated Starship flight, launch time in UTC. B = Super Heavy booster. Outcomes from Launch Library 2 flight records as of Dec. 19, 2026, cross-checked with CBS News and CNBC for Flights 10 to 15.",
+          "headers": [
+            "Flight",
+            "Launch (UTC)",
+            "Booster / ship",
+            "Booster fate",
+            "Ship fate"
+          ],
+          "rows": [
+            [
+              "1 (Pad 1)",
+              "Apr 20, 2023, 13:33",
+              "B7 / Ship 24",
+              "Lost in ascent failure; stages never separated",
+              "Lost with the booster"
+            ],
+            [
+              "2",
+              "Nov 18, 2023, 13:02",
+              "B9 / Ship 25",
+              "Lost after stage separation",
+              "Destroyed by its flight termination system about T+8 min, before engine cutoff"
+            ],
+            [
+              "3",
+              "Mar 14, 2024, 13:25",
+              "B10 / Ship 28",
+              "Landing burn failed",
+              "Lost during reentry over the Indian Ocean"
+            ],
+            [
+              "4",
+              "Jun 6, 2024, 12:50",
+              "B11 / Ship 29",
+              "Soft splashdown, Gulf",
+              "Reentry and soft landing, Indian Ocean"
+            ],
+            [
+              "5",
+              "Oct 13, 2024, 12:25",
+              "B12 / Ship 30",
+              "Caught at the tower (first catch)",
+              "Reentry and soft landing, Indian Ocean"
+            ],
+            [
+              "6",
+              "Nov 19, 2024, 22:00",
+              "B13 / Ship 31",
+              "Catch aborted (tower hardware); Gulf splashdown",
+              "Reentry and soft landing, Indian Ocean"
+            ],
+            [
+              "7",
+              "Jan 16, 2025, 22:37",
+              "B14 / Ship 33",
+              "Caught at the tower",
+              "Lost during ascent"
+            ],
+            [
+              "8",
+              "Mar 6, 2025, 23:30",
+              "B15 / Ship 34",
+              "Caught at the tower",
+              "Lost during ascent"
+            ],
+            [
+              "9",
+              "May 27, 2025, 23:36",
+              "B14 (2nd flight) / Ship 35",
+              "Planned splashdown; broke up at landing burn start",
+              "Lost attitude control in coast; no controlled reentry"
+            ],
+            [
+              "10",
+              "Aug 26, 2025, 23:30",
+              "B16 / Ship 37",
+              "Planned splashdown, Gulf",
+              "Controlled reentry, Indian Ocean splashdown"
+            ],
+            [
+              "11",
+              "Oct 13, 2025, 23:23",
+              "B15 (2nd flight) / Ship 38",
+              "Planned splashdown, Gulf",
+              "Controlled reentry, Indian Ocean splashdown"
+            ],
+            [
+              "12 (Pad 2, V3)",
+              "May 22, 2026, 22:30",
+              "B19 / Ship 39",
+              "Lost after off-nominal boostback",
+              "Indian Ocean splashdown, then exploded"
+            ],
+            [
+              "13",
+              "Jul 24, 2026, 22:51",
+              "B20 / Ship 40",
+              "Hard splashdown; not all landing engines lit",
+              "Soft splashdown, Indian Ocean"
+            ],
+            [
+              "14",
+              "Sep 28, 2026, 12:48",
+              "B21 / Ship 41",
+              "Soft splashdown, Gulf",
+              "Orbit, 26 Starlink V3 deployed; Pacific splashdown, earlier than planned per CNBC"
+            ],
+            [
+              "15",
+              "Nov 13, 2026, 22:47",
+              "B22 / Ship 42",
+              "Catch aborted after short boostback; diverted to the Gulf",
+              "Orbit, 26 Starlink V3 deployed; caught at the tower Nov 14"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Starship Flight 16 plan (if it launches on time)",
+          "items": [
+            {
+              "date": "Dec 20, 21:00 UTC",
+              "title": "Liftoff from Pad 2, Starbase (NET)",
+              "detail": "75-minute window closes 22:15 UTC; Booster 23 and Ship 43."
+            },
+            {
+              "date": "Dec 20, ~21:06 UTC",
+              "title": "Booster 23 catch attempt",
+              "detail": "About T+6:29 in SpaceX's timeline."
+            },
+            {
+              "date": "Dec 21, ~19:32 UTC",
+              "title": "Ship 43 catch attempt",
+              "detail": "About T+22:32:09, after about 14 orbits and the deployment of 24 Starlink V3 satellites."
+            },
+            {
+              "date": "Dec 21-22",
+              "title": "Backup launch days",
+              "detail": "Stand-down until January 4 if the flight slips past them."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Launch Library 2: previous Starship launches, flight-by-flight booster and ship outcomes (as of Dec. 19, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/previous/?search=Starship&mode=detailed"
+      },
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, NET, window and Go status (as of Dec. 19, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+      },
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-2 (Starship Flight 15) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/0f867f0c-5422-4d44-93b8-d7faaae7019b/"
+      },
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 30-1 (Starship Flight 17), LC-39A placeholder",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/edede59d-b2c5-4596-8f5a-78230d7aca4b/"
+      },
+      {
+        "label": "CBS News: SpaceX launches giant Super Heavy-Starship rocket on critical test flight (Flight 10, Aug. 26, 2025)",
+        "url": "https://www.cbsnews.com/news/spacex-launches-super-heavy-starship-critical-10th-test-flight/"
+      },
+      {
+        "label": "CBS News: SpaceX launches more powerful Super Heavy-Starship rocket on test flight (Flight 12, May 22, 2026)",
+        "url": "https://www.cbsnews.com/news/spacex-launches-super-heavy-starship-rocket-version-3-test-flight/"
+      },
+      {
+        "label": "CNBC: SpaceX launches massive Starship rocket in first test flight since IPO (Flight 13, July 24, 2026)",
+        "url": "https://www.cnbc.com/2026/07/24/spacex-launches-massive-starship-rocket-in-first-test-flight-since-ipo.html"
+      },
+      {
+        "label": "CNBC: SpaceX launches its massive Starship rocket into orbit for the first time (Flight 14, Sept. 28, 2026)",
+        "url": "https://www.cnbc.com/2026/09/28/spacex-prepares-to-send-starship-rocket-to-orbit-for-first-time.html"
+      },
+      {
+        "label": "CBS News: SpaceX launches milestone Starship flight (Flight 15, Nov. 13, 2026)",
+        "url": "https://www.cbsnews.com/news/spacex-launches-starship-flight-rocket/"
+      },
+      {
+        "label": "CNBC: SpaceX catches upper stage of Starship rocket in historic first (Nov. 14, 2026)",
+        "url": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html"
+      },
+      {
+        "label": "SpaceX: Starship Flight 16 mission page and flight timeline (as cited in AerospaceQuant's Dec. 17 update)",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      {
+        "label": "SpaceX: Starship Flight 15 mission summary (as cited in AerospaceQuant's Flight 15 story)",
+        "url": "https://www.spacex.com/launches/starship-flight-15"
+      }
+    ],
+    "image": "/images/starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "l3harris-breaks-ground-on-1-27b-virginia-solid-rocket-motor-campus",
     "title": "L3Harris Breaks Ground on $1.27B Virginia Solid Rocket Motor Campus",
     "category": "Defense Programs & Contracts",
@@ -5146,24 +5373,33 @@
     "publishedAt": "2026-12-16T20:45:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "excerpt": "A Pentagon review set a new $185 billion baseline for Northrop Grumman's Sentinel ICBM, Breaking Defense reported, while officials let the program continue and aim to cut $30 billion.",
+    "excerpt": "Update: incoming House Armed Services chair Adam Smith says he has \"long opposed\" Sentinel after a Pentagon review set a $185 billion baseline for the Northrop Grumman ICBM.",
     "keyTakeaways": [
-      "A Pentagon review set a new Sentinel ICBM baseline cost estimate of $185 billion in calendar year 2020 dollars, officials said at a Pentagon briefing on December 16, 2026, Breaking Defense reported.",
-      "Officials also set a lower-bound \"achievable cost\" target of $155 billion, about $30 billion below the baseline, through steps such as faster software delivery and more efficient construction.",
-      "The program was formally cleared to continue, with the LGM-35A expected to be operational in the early to mid-2030s; the Pentagon's previous figure, from July 2024, was $140.9 billion."
+      "A Pentagon review set a new Sentinel ICBM baseline cost estimate of $185 billion in calendar year 2020 dollars, officials said at a Pentagon briefing on December 16, 2026, Breaking Defense reported, with a lower-bound \"achievable cost\" target of $155 billion.",
+      "The program was formally cleared to continue, with the LGM-35A expected to be operational in the early to mid-2030s; the Pentagon's previous figure, from July 2024, was $140.9 billion.",
+      "Update (Dec 18): Rep. Adam Smith, the incoming House Armed Services chair, said he has \"long opposed\" Sentinel and called for ways to keep deterrence without ICBMs; the program is cleared to continue."
     ],
     "body": [
+      "Update (Dec 18): Rep. Adam Smith (D-Wash.), the House Armed Services Committee's ranking member and its incoming chair when Democrats take the House majority in January, as Inside Defense reported, said in a December 18 statement that he has \"long opposed\" Sentinel and \"strongly believe[s] it is not what our country needs for nuclear deterrence.\" Responding to the Air Force's announcement that the program received authorization for its restructuring and development after its Nunn-McCurdy breach, Smith called the ICBM leg \"the least survivable and most easily targeted part of our triad\" and said the cost, \"in the most optimistic case, over $150 billion,\" reaffirms his view that the U.S. should consider ways to maintain strategic deterrence without ICBMs. He also said the Air Force had made its criteria for initial operating capability \"much less than what was envisioned when the program began,\" and urged Pentagon leaders to weigh what future budgets would have to cut. The statement does not propose specific legislation, and Smith gave no timeline for any move against the program.",
       "The Air Force's Sentinel intercontinental ballistic missile now carries a baseline cost estimate of $185 billion, Breaking Defense reported on December 16, 2026, from a Pentagon briefing in which officials announced that a review of the program found costs had once again surpassed earlier estimates. The figure is measured in calendar year 2020 dollars, to stay consistent with the program's original forecast, according to the report.",
       "Officials paired the new baseline with a lower target. They set a lower-bound \"achievable cost\" of $155 billion, Breaking Defense reported: leaders will plan around $185 billion but try to cut about $30 billion, citing examples such as accelerating software delivery and making construction more efficient. AerospaceQuant found no Air Force or Pentagon written release with the new figures as of 20:45 UTC on December 16.",
       "The new number sits well above the last public estimate. The Pentagon said in July 2024 that Sentinel could cost $140.9 billion under a revamped acquisition approach, Defense News reported in February 2026. Breaking Defense did not say whether the 2024 figure used the same calendar year 2020 dollar basis, so the two numbers may not compare one to one.",
       "Despite the increase, officials formally cleared the program to continue and said the LGM-35A Sentinel should be operational by the early to mid-2030s. \"It's not where we want to be,\" Gen. Dale White, the Air Force officer who oversees Sentinel as direct reporting portfolio manager, told reporters, while adding that he had never been more confident in both the estimate and the plan. Air Force Secretary Troy Meink said the decision \"confirms Sentinel is moving forward with purpose and momentum.\"",
       "Prime contractor Northrop Grumman said in a statement to Breaking Defense that it and its industry partners are committed to the way forward outlined by the Air Force. Sentinel had already triggered a critical Nunn-McCurdy breach, which occurs when projected costs exceed early estimates by at least 25 percent, and the overruns stemmed mainly from the decision to build new silos instead of adapting the decades-old Minuteman III sites, Air & Space Forces Magazine reported on December 15. Air & Space Forces Magazine described the program as emerging from that breach ready for a fresh Milestone B decision, a process that typically includes an independent cost estimate from the Pentagon's Office of Cost Assessment and Program Evaluation, a U.S. official told Defense News in February.",
       "The scale explains the price. The Air Force plans to build 450 silos, 24 launch centers and three missile wing command centers across 32,000 square miles in five states, linked by about 5,000 miles of fiber optic cable, and to field at least 400 missiles with a life cycle running to about 2075, according to Air & Space Forces Magazine. The first Sentinel test launch is planned for 2027.",
-      "Politics is the next test. Democrats take control of both chambers of Congress in January, and lawmakers opposed to the program are likely to try again to cut or delay it, Air & Space Forces Magazine reported. Readers can follow Northrop Grumman's reported revenue, margins and backlog on AerospaceQuant's defense primes tracker."
+      "Politics is the next test. Democrats take control of both chambers of Congress in January, and lawmakers opposed to the program are likely to try again to cut or delay it, Air & Space Forces Magazine reported; Smith's December 18 statement shows the incoming House Armed Services chair is among them. Readers can follow Northrop Grumman's reported revenue, margins and backlog on AerospaceQuant's defense primes tracker."
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 0,
+        "quote": {
+          "text": "I have long opposed the Sentinel intercontinental ballistic missile program and strongly believe it is not what our country needs for nuclear deterrence.",
+          "attribution": "Rep. Adam Smith (D-Wash.)",
+          "role": "Ranking Member, House Armed Services Committee (statement, Dec. 18, 2026)"
+        }
+      },
+      {
+        "after": 4,
         "quote": {
           "text": "I've never been more confident on both the estimate and the plan that we have in place.",
           "attribution": "Gen. Dale White",
@@ -5172,6 +5408,14 @@
       }
     ],
     "sources": [
+      {
+        "label": "House Armed Services Committee Democrats: Smith Statement on Sentinel ICBM Program Authorization (Dec. 18, 2026)",
+        "url": "https://democrats-armedservices.house.gov/news/press-releases/smith-statement-on-sentinel-icbm-program-authorization"
+      },
+      {
+        "label": "Inside Defense: Smith wants to scrap $155 billion Sentinel nuclear missile program (Shelley K. Mesch, Dec. 18, 2026)",
+        "url": "https://insidedefense.com/daily-news/smith-wants-scrap-155-billion-sentinel-nuclear-missile-program"
+      },
       {
         "label": "Breaking Defense: New Sentinel ICBM costs rise again in newest estimate, up to $185 billion (Michael Marrow, Dec. 16, 2026)",
         "url": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/"
@@ -5188,7 +5432,8 @@
     "imagePrompt": "A row of three empty concrete missile silo closure doors set flush into frozen prairie grassland under a low winter overcast sky, a chain-link security fence and a plain gravel access road in the foreground, distant snow-covered rolling plains, a few construction cranes and orange earthmoving equipment far in the background, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no insignia, no people, no named landmarks.",
     "imageAlt": "Illustration: concrete missile silo doors in frozen prairie grassland behind a security fence, with construction equipment in the distance",
     "image": "/images/sentinel-icbm-cost-estimate-climbs-to-185-billion-air-force-targets-155b-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-19T05:21:00Z"
   },
   {
     "slug": "boeing-delivers-first-737-max-7-to-southwest-seven-years-behind-schedule",
@@ -9538,20 +9783,21 @@
   },
   {
     "slug": "nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal",
-    "title": "NASA Authorization Deal Sets $26.07B FY2027 Topline and 2030 Moon Base Goal",
+    "title": "Congress Sends NASA Authorization With $26.07B FY2027 Topline to Trump",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-13T13:52:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal-ai.jpg",
     "imageAlt": "Illustration: a lunar surface base near the south pole",
-    "excerpt": "The House passed H.R. 7273, the NASA Authorization Act of 2026, 413-10 late on Dec 16: $26.07B for FY2027, a Moon base by 2030, LEO presence through 2032. The Senate is next.",
+    "excerpt": "The Senate cleared H.R. 7273, the NASA Authorization Act of 2026, by unanimous consent Dec 18 after a 413-10 House vote. Now to Trump: $26.07B for FY2027, a Moon base by 2030.",
     "keyTakeaways": [
-      "The House passed H.R. 7273, the NASA Authorization Act of 2026, at 11:18 p.m. Eastern on December 16 by a recorded vote of 413-10 (Roll Call 377) under suspension of the rules; the bill authorizes $26,072,336,000 for NASA in fiscal 2027 and now goes to the Senate, which must pass identical text before the 119th Congress ends January 3.",
+      "The Senate passed H.R. 7273, the NASA Authorization Act of 2026, by unanimous consent on the evening of December 18, SpacePolicyOnline reported, after the House approved it 413-10 (Roll Call 377) on December 16; the bill, which authorizes $26,072,336,000 for NASA in fiscal 2027, now goes to President Trump.",
       "The bill directs NASA to prioritize initial elements of a lunar surface outpost by December 31, 2030, keeps SLS and Orion for a 2028 crewed landing per the committees, and requires a U.S. human presence in low Earth orbit through September 30, 2032.",
       "Mars Sample Return gets a statutory program, but no implementation funds can be obligated until Congress approves an independent life-cycle cost estimate."
     ],
     "body": [
+      "Update (Dec 18): Congress has finished work on H.R. 7273, the NASA Authorization Act of 2026. SpacePolicyOnline reported that on the evening of December 18, Senate Commerce Chairman Ted Cruz (R-TX) brought up the House-passed bill under unanimous consent and it passed, with no recorded vote, two days after the House approved it 413 to 10. The bill now goes to President Trump. Under Article I, Section 7 of the Constitution, a bill becomes law if the President does not return it within ten days, Sundays excepted, of receiving it, unless an adjournment of Congress prevents its return; the clock starts when the enrolled bill is presented, which had not been reported as of this update, and no signing had been announced. Cruz said, according to SpacePolicyOnline, that \"ensuring the United States, not China, dominates the final frontier is a national security and economic imperative,\" and that Congress is giving NASA \"the tools it needs.\" Commerce Ranking Member Maria Cantwell (D-WA) said the law \"gives NASA the direction and support needed to advance scientific discovery and expand human space exploration.\" The bill is an authorization and provides no money: actual fiscal 2027 funding depends on appropriations, and NASA is operating under a continuing resolution at its fiscal 2026 level, SpacePolicyOnline noted.",
       "Update (Dec 17): The House passed H.R. 7273, the NASA Authorization Act of 2026, late on December 16 by a recorded vote of 413 to 10, well above the two-thirds needed under suspension of the rules. According to the Clerk's floor record, House Science Chairman Brian Babin moved to suspend the rules and pass the bill, as amended, at 7:34 p.m. Eastern; after 40 minutes of debate the yeas and nays were ordered and the vote was postponed, then taken at 11:18 p.m. as Roll Call 377. Republicans voted 205 to 10, Democrats 207 to 0 and the one independent voted yes; nine members did not vote. The text the House listed for the vote is the same H7273_SUS2 agreement described below. The committee's December 17 release says the bill \"now heads to the Senate for consideration,\" and Babin said he looks forward to \"the bill's swift passage in the Senate.\" The Senate must pass the identical text, and the President sign it, before the 119th Congress ends on January 3; no Senate vote had been scheduled as of this update.",
       "The leaders of the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee released a bipartisan, bicameral agreement on the NASA Authorization Act of 2026 on December 8, 2026. The text, H.R. 7273, comes from House Science Chairman Brian Babin (R-TX) and Ranking Member Zoe Lofgren (D-CA) and Senate Commerce Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA). It is drafted as an amendment for the House to pass under suspension of the rules, replacing the version the House committee approved in February.",
       "Section 101 authorizes $26,072,336,000 for NASA in fiscal 2027, led by $8.93 billion for Exploration, $7.43 billion for Science and $4.40 billion for Space Operations. An authorization sets policy and spending ceilings; appropriators decide actual funding. SpacePolicyOnline reported that the administration requested $18.8 billion, while House and Senate appropriators approved $24.4 billion and $24.9 billion.",
@@ -9559,10 +9805,18 @@
       "For Mars, Section 201 reaffirms that each Artemis mission must demonstrate or advance a technology or operational concept for human missions to Mars and orders a coordination process across NASA's mission directorates. Section 607 directs NASA to establish a Mars Sample Return program and submit a plan and timeline, but bars obligating implementation funds until Congress approves an independent life-cycle cost estimate.",
       "In low Earth orbit, Section 304 requires NASA to sustain a continuous U.S. human presence through September 30, 2032, with a waiver if the International Space Station cannot be operated safely, and Section 306 moves the ISS date in 42 U.S.C. 18351(a) from 2030 to 2032. Section 311 bars NASA from deprioritizing ISS activities to pay for deorbit capabilities and requires an independent cost estimate of the deorbit vehicle.",
       "Science provisions include a steady cadence of large, medium and small missions (Section 601), a goal of at least 10 percent of Planetary Science funding for research and analysis (602), a plan to launch the VIPER rover by the end of 2027 (606), a statutory Planetary Defense Coordination Office (609), and a report on launching the Geospace Dynamics Constellation by the end of 2030 (624). Section 404 directs a fission surface power system ready for launch by the end of the decade.",
-      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3 and that the House would need a two-thirds vote under suspension. The House added the bill to its suspension list on December 16 and passed it 413-10 that night, leaving the Senate as the last step before the President.",
+      "The clock is short. The Planetary Society, which endorsed the text, wrote on December 10 that H.R. 7273 must pass both chambers in identical form before the 119th Congress ends on January 3 and that the House would need a two-thirds vote under suspension. The House added the bill to its suspension list on December 16 and passed it 413-10 that night, and the Senate cleared it by unanimous consent on December 18, sending it to the President.",
       "Artemis launch dates and SLS rollouts are tracked on AerospaceQuant's launch tracker."
     ],
     "sources": [
+      {
+        "label": "SpacePolicyOnline: Senate Clears NASA Authorization, Now to the President (Dec. 18, 2026)",
+        "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+      },
+      {
+        "label": "National Archives: The Constitution of the United States, transcript (Article I, Section 7)",
+        "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+      },
       {
         "label": "Office of the Clerk: Roll Call 377, H.R. 7273, On Motion to Suspend the Rules and Pass, as Amended, 413-10 (Dec. 16, 2026)",
         "url": "https://clerk.house.gov/Votes/2026377"
@@ -9610,7 +9864,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "table": {
           "caption": "House vote on H.R. 7273, Roll Call 377, Dec. 16, 2026 (Office of the Clerk)",
           "headers": [
@@ -9648,7 +9902,7 @@
         }
       },
       {
-        "after": 1,
+        "after": 2,
         "quote": {
           "text": "America cannot afford to lose ground to China in the race for space superiority.",
           "attribution": "Brian Babin",
@@ -9656,7 +9910,7 @@
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "chart": {
           "type": "hbar",
           "title": "FY2027 NASA authorization by account ($B)",
@@ -9693,7 +9947,7 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-17T15:50:00Z"
+    "updatedAt": "2026-12-19T05:20:00Z"
   },
   {
     "slug": "air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design",
