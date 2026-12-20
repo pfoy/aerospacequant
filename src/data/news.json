@@ -1,5 +1,100 @@
 [
   {
+    "slug": "nasa-obligates-27-8m-to-astrobotic-and-max-space-for-lunar-surface-work",
+    "title": "NASA Obligates $27.8M to Astrobotic and Max Space for Lunar Surface Work",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-20T08:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/nasa-obligates-27-8m-to-astrobotic-and-max-space-for-lunar-surface-work.jpg",
+    "imageAlt": "NASA concept artwork illustrating lunar surface base infrastructure and commercial landers on the Moon",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/High-Res-Moon-Base-June-30-Update-Image",
+    "excerpt": "USAspending records show NASA obligated $21.53M to Astrobotic for CLPS Task Order CX-3 on Dec. 16 and $6.28M to Max Space for NextSTEP-3 lunar surface mating systems on Dec. 18.",
+    "keyTakeaways": [
+      "NASA Johnson Space Center obligated $21,532,500 on December 16, 2026 to Astrobotic Technology Inc. under Commercial Lunar Payload Services (CLPS) Task Order CX-3 (award 80JSC027FA030), running through September 30, 2028.",
+      "NASA Marshall Space Flight Center obligated $6,277,355.20 on December 18, 2026 to Florida-based Max Space, Inc. under NextSTEP-3 Appendix B Directed-Topic Call 2 (award 80MSFC27F0014) for lunar surface mating systems.",
+      "Together, the $27.81 million in mid-December obligations fund both commercial lunar cargo delivery under the master CLPS contract (80HQTR19D0005) and physical ground demonstrations of surface docking hardware by September 2027."
+    ],
+    "body": [
+      "NASA obligated $27.81 million across two commercial lunar surface awards between December 16 and December 18, 2026, funding a new Commercial Lunar Payload Services (CLPS) task order with Astrobotic Technology and a lunar surface mating hardware demonstration with Max Space, according to federal contracting records published on USAspending.gov.",
+      "The larger action, Award ID 80JSC027FA030, was signed December 16 by NASA Johnson Space Center under the agency's master CLPS indefinite-delivery contract (80HQTR19D0005). The record logs $21,532,500 in initial obligations to Pennsylvania-based Astrobotic Technology Inc. for Commercial Lunar Payload Services Task Order CX-3, with a period of performance extending through September 30, 2028.",
+      "Two days later, on December 18, NASA Marshall Space Flight Center obligated $6,277,355.20 to Florida-based Max Space, Inc. under Award ID 80MSFC27F0014 (parent contract 80MSFC27D0007). Issued under NextSTEP-3 Appendix B, Directed-Topic Call 2 for Surface Mating Systems, the task order directs Max Space to develop a system concept, conduct a physical ground demonstration, and deliver supporting engineering studies by September 30, 2027.",
+      "Together, the pair of obligations highlight how NASA is channeling early fiscal 2027 funds into both commercial cargo transport and modular surface-interface hardware needed to link landers, habitats, power units, and rovers at a future lunar outpost. Surface mating systems are a prerequisite for connecting expandable or rigid habitat modules and transferring power or fluids between elements delivered on separate flights.",
+      "For Astrobotic, Task Order CX-3 adds near-term funded work through late 2028 alongside its broader CLPS lunar lander portfolio. For Max Space, which develops expandable space habitats and surface structures, a funded NextSTEP-3 ground demonstration provides a formal path to qualify hardware interfaces against NASA's Artemis surface architecture standards.",
+      "Neither NASA nor the contractors had posted standalone press releases detailing the CX-3 payload manifest as of December 20, so watch for formal mission manifest announcements and follow-on incremental obligations in early 2027 as FY2027 appropriations clear."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "NASA Mid-December 2026 Commercial Lunar Surface Obligations (USAspending.gov)",
+          "headers": [
+            "Contractor",
+            "Award / Parent ID",
+            "Signed",
+            "Obligated",
+            "End Date & Scope"
+          ],
+          "rows": [
+            [
+              "Astrobotic Technology Inc. (PA)",
+              "80JSC027FA030 / 80HQTR19D0005",
+              "Dec. 16, 2026",
+              "$21,532,500",
+              "Sept. 30, 2028; CLPS Task Order CX-3 (JSC)"
+            ],
+            [
+              "Max Space, Inc. (FL)",
+              "80MSFC27F0014 / 80MSFC27D0007",
+              "Dec. 18, 2026",
+              "$6,277,355",
+              "Sept. 30, 2027; NextSTEP-3 Surface Mating Systems ground demo (MSFC)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Contract Execution Milestones for Astrobotic CX-3 and Max Space NextSTEP-3",
+          "items": [
+            {
+              "date": "Dec. 16, 2026",
+              "title": "Astrobotic CLPS Task Order CX-3 signed",
+              "detail": "NASA JSC obligates $21.53M under master CLPS IDIQ 80HQTR19D0005."
+            },
+            {
+              "date": "Dec. 18, 2026",
+              "title": "Max Space NextSTEP-3 task order signed",
+              "detail": "NASA MSFC obligates $6.28M under Directed-Topic Call 2 for Surface Mating Systems."
+            },
+            {
+              "date": "Sept. 30, 2027",
+              "title": "Max Space ground demonstration deadline",
+              "detail": "Concept design, physical ground demo, and supporting studies due to NASA MSFC."
+            },
+            {
+              "date": "Sept. 30, 2028",
+              "title": "Astrobotic CLPS CX-3 performance end date",
+              "detail": "Scheduled period-of-performance completion for Task Order CX-3."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "USAspending.gov: NASA JSC Award 80JSC027FA030 to Astrobotic Technology Inc. for CLPS Task Order CX-3 (signed Dec. 16, 2026)",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_80JSC027FA030_8000_80HQTR19D0005_8000/"
+      },
+      {
+        "label": "USAspending.gov: NASA MSFC Award 80MSFC27F0014 to Max Space, Inc. for NextSTEP-3 Surface Mating Systems (signed Dec. 18, 2026)",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_80MSFC27F0014_8000_80MSFC27D0007_8000/"
+      }
+    ]
+  },
+  {
     "slug": "epirus-wins-18m-army-expansion-to-shift-leonidas-microwave-units-mobile",
     "title": "Epirus Wins $18M Army Expansion to Shift Leonidas Microwave Units Mobile",
     "category": "Defense Programs & Contracts",
