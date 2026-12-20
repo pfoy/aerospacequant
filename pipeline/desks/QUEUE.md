@@ -9,7 +9,7 @@ Use after the hits scan, official scans and desk research are done, when a slot 
 - Biggest Pentagon contracts of 2026 with a table (service/company releases, USAspending); hook: year end
 - Golden Dome money so far: awards, vendors, budget lines (DoD/MDA releases, budget docs)
 - SDA Tranche awards to date: vendor, satellites, value (SDA releases) [done sda-has-awarded-15-4-billion-for-554-satellites-across-four-tranches]
-- Defense prime backlogs at Q3 2026, ranked (10-Qs via src/data/defense_primes.json)
+- Defense prime backlogs at Q3 2026, ranked (10-Qs via src/data/defense_primes.json) [done general-dynamics-backlog-doubles-to-220b-as-prime-backlogs-jump-36]
 - Space SPAC/IPO class of 2026: who listed, how they trade vs listing price, filings due (SEC; no buy/sell advice)
 
 ## Explainers with a news hook
