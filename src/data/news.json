@@ -1,5 +1,83 @@
 [
   {
+    "slug": "germany-signs-4-9b-europuls-missile-deals-with-elbit-and-diehl-defence",
+    "title": "Germany Signs $4.9B EuroPULS Missile Deals With Elbit and Diehl Defence",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T11:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/germany-signs-4-9b-europuls-missile-deals-with-elbit-and-diehl-defence.jpg",
+    "imageAlt": "Wheeled 8x8 military truck-mounted multiple rocket launcher with elevated twin missile pods at a misty German proving ground",
+    "imagePrompt": "Editorial photograph of a modern 8x8 wheeled military truck-mounted multiple rocket launcher system parked on a damp misty German military proving ground at dawn, olive-green NATO camouflage, twin armored missile pods elevated at a firing angle, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "Germany signed $4.9 billion in EuroPULS rocket artillery contracts with Elbit Systems and Diehl Defence in Koblenz, funding 150-km EXTRA missiles and domestic German production.",
+    "keyTakeaways": [
+      "Germany, Israel's Ministry of Defense, Elbit Systems, and Diehl Defence signed two contracts totaling about $4.9 billion in Koblenz, marking the largest contract package in Elbit Systems' history.",
+      "A $955 million four-year government-to-government agreement covers immediate deliveries of 150-km EXTRA precision-guided missiles and training rockets from Israel so the Bundeswehr can declare operational capability.",
+      "A $3.96 billion ten-year industrial order through Diehl Defence and Elbit Systems Deutschland funds German-spec EXTRA missiles, Joint-Training rockets, and a new domestic missile manufacturing line in Germany."
+    ],
+    "body": [
+      "Germany has signed two contracts totaling approximately $4.9 billion with Elbit Systems and Diehl Defence to supply precision-guided missiles and establish domestic rocket ammunition manufacturing for the Bundeswehr's EuroPULS artillery force.",
+      "Signed at a ceremony in Koblenz by Germany's Federal Ministry of Defence, Israel's Ministry of Defense (IMOD), Elbit Systems, and Diehl Defence following approval by the Bundestag's Defense and Budget committees, the dual package represents the largest contract award in Elbit Systems' history.",
+      "The first contract is a four-year, $955 million government-to-government agreement between the German and Israeli defense ministries. Under that deal, Elbit will supply training rockets and EXTRA surface-to-surface precision-guided missiles capable of hitting targets up to 150 kilometers (93 miles) away, allowing German artillery units to declare initial operational capability while domestic lines are built.",
+      "The second and larger tranche is a ten-year, $3.96 billion order placed under a framework agreement between Germany's defense ministry and Diehl Defence, with Diehl subcontracting Elbit. Over the decade, Diehl, Elbit, and Elbit Systems Deutschland will build and deliver German-configured EXTRA missiles and Joint-Training rockets while standing up local missile production facilities in Germany through a joint venture and full manufacturing technology transfer.",
+      "The munitions will arm EuroPULS, designated MARS 3 in German service, which adapts Elbit's Precise and Universal Launching System to replace legacy MARS II launchers transferred to Ukraine. Diehl Defence and Elbit Systems Land previously demonstrated a 122mm training rocket from a MARS 3 launcher in March 2026.",
+      "For European defense-industrial policy, localizing guided rocket production in Germany reduces reliance on external munitions supply chains and expands NATO's non-U.S. long-range indirect fires base. Watch for site-selection announcements for the Elbit-Diehl German missile plant in 2027 alongside follow-on EuroPULS munition orders from other European operators."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Germany's $4.9 Billion EuroPULS Ammunition Package Structure (Signed in Koblenz)",
+          "headers": [
+            "Contract Tranche",
+            "Value & Duration",
+            "Contracting Parties",
+            "Deliverables & Industrial Scope"
+          ],
+          "rows": [
+            [
+              "Part 1: Government-to-Government",
+              "~$955 million (4 years)",
+              "German MoD & Israel MoD (IMOD) / Elbit Systems",
+              "Immediate Israel-built 150-km EXTRA precision missiles and training rockets for Bundeswehr IOC"
+            ],
+            [
+              "Part 2: Industrial Framework Order",
+              "~$3.96 billion (10 years)",
+              "German MoD / Diehl Defence / Elbit Systems & Elbit Systems Deutschland",
+              "German-spec EXTRA missiles, Joint-Training rockets, and local German missile plant via JV"
+            ],
+            [
+              "Combined Package Total",
+              "~$4.92 billion (4-10 years)",
+              "Germany, Israel, Elbit, Diehl Defence",
+              "Largest contract package in Elbit Systems' history; arms Bundeswehr MARS 3 / EuroPULS"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We are proud to mark this significant milestone in our long-term partnership with Germany, the Bundeswehr and Diehl Defence. Taken together, these awards represent the largest contract package in Elbit Systems' history to date and underscore our growing role in supporting Germany, Europe and NATO with advanced long-range precision fires capabilities.",
+          "attribution": "Bezhalel (Butzi) Machlis",
+          "role": "President and CEO, Elbit Systems"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Industry Europe: Israel's Elbit Systems wins largest deal in its history with $4.9 billion missile contracts from Germany (Dec. 17, 2026)",
+        "url": "https://defence-industry.eu/israels-elbit-systems-wins-largest-deal-in-its-history-with-4-9-billion-missile-contracts-from-germany/"
+      },
+      {
+        "label": "The Defense Post: Germany Approves EuroPULS Rockets and Missiles Funding From Elbit (Dec. 18, 2026)",
+        "url": "https://thedefensepost.com/2026/12/18/germany-elbit-europuls-rockets-missiles/"
+      }
+    ]
+  },
+  {
     "slug": "senate-democrats-block-1-15-trillion-ndaa-breaking-65-year-streak",
     "title": "Senate Democrats Block $1.15 Trillion NDAA, Breaking 65-Year Streak",
     "category": "Space Business & Policy",
