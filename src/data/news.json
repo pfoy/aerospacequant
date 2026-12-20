@@ -1,5 +1,191 @@
 [
   {
+    "slug": "eu-allocates-remaining-12-7b-euros-in-safe-defence-loans-to-10-countries",
+    "title": "EU Allocates Remaining €12.7B in SAFE Defence Loans to 10 Countries",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T05:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Ten EU states have until Feb. 15, 2027 to file plans for almost €12.7B in SAFE loans, with Council decisions due by June 30, 2027. Slovakia, Romania and Czechia take the most.",
+    "keyTakeaways": [
+      "The European Commission on Dec. 17, 2026 tentatively allocated almost €12.7 billion in SAFE defence loans to ten member states; national investment plans are due by Feb. 15, 2027.",
+      "Slovakia (€3 billion), Romania (€2.61 billion) and Czechia (€2.34 billion) received the largest shares; almost €3.2 billion is earmarked for defence cooperation with Ukraine.",
+      "Under the SAFE regulation, components from outside the EU, EEA-EFTA states and Ukraine may not exceed 35% of component costs, which limits how much US suppliers can contribute to SAFE-funded weapons."
+    ],
+    "body": [
+      "Ten EU member states now have until Feb. 15, 2027 to submit national investment plans for almost €12.7 billion in defence loans, after the European Commission adopted a tentative allocation of the remaining money in its Security Action for Europe (SAFE) instrument on Dec. 17, 2026. The Commission will assess the plans before sending proposals to the Council, and the SAFE regulation requires any Council implementing decision granting the money to be adopted by June 30, 2027.",
+      "Slovakia received the largest tentative share at €3 billion, followed by Romania at €2.608 billion and Czechia at €2.342 billion. Hungary was allocated €1.689 billion and Lithuania €1.442 billion, with smaller amounts for Greece, Ireland, Cyprus, Slovenia and Denmark, whose €6.6 million is the smallest. The Commission said member states intend to use almost €3.2 billion of the second-round money for defence cooperation with Ukraine.",
+      "The second call adds to a first round in which the Commission approved €128.7 billion for 19 member states. Across both, 21 member states have taken up over €141 billion of the €150 billion loan envelope, and the Commission has so far disbursed €18.3 billion across 13 of them. SAFE loans run for up to 45 years, and the Commission cites a 10-year grace period.",
+      "For American contractors, the money comes with European-content rules written into Council Regulation (EU) 2025/1106. Article 16 says the cost of components originating outside the EU, EEA-EFTA states and Ukraine shall not be higher than 35% of the estimated cost of the components of the end product. Prime contractors and subcontractors must be established, with executive management, in the EU, an EEA-EFTA state or Ukraine, and must not be controlled by another third country or a third-country entity, with a derogation for EU-established companies that pass screening or provide guarantees.",
+      "The regulation goes further for its second category of defence products: contractors must be able to decide on the design of the product without restrictions imposed by third countries, including the legal authority to swap out or remove restricted components. In AerospaceQuant's reading, that clause is aimed at parts covered by foreign re-export controls, such as US-origin items whose transfer Washington must approve. Single-country purchases qualify only where the contract was signed no later than May 30, 2026, so new orders largely have to run as common procurements. The EU can widen eligibility through agreements with candidate countries and Security and Defence Partnership states, which may set their own component-share rules.",
+      "AerospaceQuant's read: US suppliers can still sell into SAFE-funded programs as a minority content source or through qualifying European subsidiaries, but the 35% cap means they cannot supply most of a system's component value. Europe's other joint funding line, the European Defence Fund, is covered in our story on its €1.02 billion 2027 work programme, and listed US primes' figures are on the AerospaceQuant defense tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SAFE second call: tentative loan allocations adopted Dec. 17, 2026 (European Commission)",
+          "headers": [
+            "Member state",
+            "Tentative allocation"
+          ],
+          "rows": [
+            [
+              "Slovakia",
+              "€3,000,000,000"
+            ],
+            [
+              "Romania",
+              "€2,608,000,000"
+            ],
+            [
+              "Czechia",
+              "€2,342,453,000"
+            ],
+            [
+              "Hungary",
+              "€1,688,700,000"
+            ],
+            [
+              "Lithuania",
+              "€1,442,000,000"
+            ],
+            [
+              "Greece",
+              "€700,000,000"
+            ],
+            [
+              "Ireland",
+              "€600,000,000"
+            ],
+            [
+              "Cyprus",
+              "€200,000,000"
+            ],
+            [
+              "Slovenia",
+              "€100,000,000"
+            ],
+            [
+              "Denmark",
+              "€6,600,000"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "agenda": {
+          "title": "SAFE second call: what happens next",
+          "items": [
+            {
+              "date": "Dec 17, 2026",
+              "title": "Tentative allocation adopted",
+              "detail": "Almost €12.7 billion for ten member states (European Commission)."
+            },
+            {
+              "date": "Feb 15, 2027",
+              "title": "National investment plans due",
+              "detail": "Commission assesses plans, then submits proposals to the Council."
+            },
+            {
+              "date": "Jun 30, 2027",
+              "title": "Deadline for Council decisions",
+              "detail": "Article 8(8) of Regulation (EU) 2025/1106: implementing decisions must be adopted by this date."
+            }
+          ]
+        }
+      }
+    ],
+    "imagePrompt": "Photorealistic editorial photograph of a row of tracked self-propelled artillery vehicles parked on a wet military depot apron in Central Europe on an overcast winter morning, low fog, bare trees in the background, no people, no text, no logos, no insignia",
+    "imageAlt": "Illustration: row of tracked self-propelled artillery vehicles on a foggy Central European military depot apron in winter",
+    "sources": [
+      {
+        "label": "European Commission: Commission announces tentative allocation of remaining €12.7 billion under SAFE (Dec. 17, 2026)",
+        "url": "https://defence-industry-space.ec.europa.eu/commission-announces-tentative-allocation-remaining-eur127-billion-under-safe-2026-12-17_en"
+      },
+      {
+        "label": "Council Regulation (EU) 2025/1106 establishing the SAFE instrument (EUR-Lex)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32025R1106"
+      },
+      {
+        "label": "European Commission: SAFE | Security Action for Europe",
+        "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/safe-security-action-europe_en"
+      }
+    ],
+    "image": "/images/eu-allocates-remaining-12-7b-euros-in-safe-defence-loans-to-10-countries-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "singapore-rolls-out-first-of-12-f-35bs-pilot-training-to-start-in-2027",
+    "title": "Singapore Rolls Out First of 12 F-35Bs, Pilot Training to Start in 2027",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T05:19:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Singapore's air force rolled out its first F-35B at Lockheed Martin's Fort Worth plant on Dec. 19 (Singapore time). Pilot training starts in 2027 at Ebbing Air National Guard Base in Arkansas.",
+    "keyTakeaways": [
+      "The Republic of Singapore Air Force rolled out its first F-35B at Lockheed Martin's Fort Worth, Texas plant on December 19, 2026 (Singapore time), MINDEF and Lockheed Martin said.",
+      "RSAF F-35 aircrew training begins in 2027 at Ebbing Air National Guard Base, with U.S. Air Force instructors training the first batch of Singaporean pilots.",
+      "The jet is the first of 12 F-35Bs on order; Singapore is also buying eight F-35As due around 2030, and its F-16s are to be drawn down progressively from the mid-2030s."
+    ],
+    "body": [
+      "Singapore's first F-35B is headed for a U.S. training base next year. The Republic of Singapore Air Force (RSAF) rolled out the jet at Lockheed Martin's production facility in Fort Worth, Texas on December 19, 2026, Singapore time (December 18 in Texas), and the Ministry of Defence (MINDEF) said RSAF F-35 aircrew training will begin in 2027 at Ebbing Air National Guard Base in the United States. Chief of Air Force Major-General Kelvin Fan officiated at the ceremony.",
+      "According to MINDEF, qualified U.S. Air Force F-35 instructors will train the first batch of RSAF pilots at Ebbing, which sits in Fort Smith, Arkansas, and the base will also let Singaporean crews train alongside other F-35 operators. The Aviationist reported that the U.S. Air Force's 416th Fighter Squadron is expected to be reactivated for the mission and that the RSAF detachment will be named Peace Carvin VI. Neither MINDEF nor Lockheed Martin gave a date for the first jet's delivery or for the type's arrival in Singapore.",
+      "The aircraft is the first of 12 F-35Bs on order. Singapore picked the short takeoff and vertical landing variant in 2019 with four jets and an option for eight more, which it exercised in February 2023, The Aviationist reported. In February 2024 MINDEF said it would also buy eight F-35As, supplementing the 12 F-35Bs, Breaking Defense reported at the time, citing the ministry. Defence Minister Ng Eng Hen told parliament the F-35As would arrive in the 2030 timeframe.",
+      "The new jets are part of a fighter fleet reshuffle. MINDEF said the F-35B will join the F-15SG and the F-35A in the RSAF's future fighter fleet, citing the aircraft's stealth and sensor suite for operating in contested environments. The ministry said in 2024 that the RSAF's F-16s would be progressively drawn down from the mid-2030s onwards, according to Breaking Defense. The Aviationist noted the RSAF's first F-16 entered service in 1998 and that the oldest will be replaced first.",
+      "The rolled-out jet carries tail number 20-0853 and U.S. Air Force-style markings apart from Singapore's lion head roundel, The Aviationist reported. Representatives from the RSAF, MINDEF, Singapore's Defence Science and Technology Agency, Lockheed Martin, the U.S. Air Force and the U.S. government attended the ceremony.",
+      "Singapore's milestone lands a week after Lockheed Martin received a $3.95 billion Navy option to sustain the global F-35 fleet through 2027, and alongside Saudi Arabia's reported offer letter for 48 F-35As. Readers can follow the F-35 prime's filings on the AerospaceQuant Lockheed Martin page under Defense Primes."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Singapore's F-35 order (MINDEF; Breaking Defense, Feb. 28, 2024; The Aviationist, Dec. 19, 2026)",
+          "headers": [
+            "Variant",
+            "Count",
+            "Status"
+          ],
+          "rows": [
+            [
+              "F-35B (STOVL)",
+              "12 (4 in 2019 plus 8 option exercised Feb. 2023)",
+              "First jet rolled out Dec. 19, 2026 (Singapore time); training at Ebbing from 2027"
+            ],
+            [
+              "F-35A",
+              "8 (announced Feb. 2024)",
+              "Due in the 2030 timeframe, per Defence Minister Ng Eng Hen"
+            ]
+          ]
+        }
+      }
+    ],
+    "imagePrompt": "Photorealistic editorial photograph of a grey short-takeoff stealth fighter jet parked inside a bright modern aircraft assembly hangar, polished concrete floor, overhead lights reflecting off the canopy, no people, no text, no logos, no insignia",
+    "imageAlt": "Illustration: a grey stealth fighter jet parked inside a brightly lit aircraft assembly hangar",
+    "sources": [
+      {
+        "label": "MINDEF: RSAF Rolls Out First F-35B Fighter Aircraft (Dec. 19, 2026)",
+        "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/19dec26-nr/"
+      },
+      {
+        "label": "Lockheed Martin: RSAF Rolls Out First F-35B Fighter Aircraft",
+        "url": "https://www.f35.com/f35/news-and-features/RSAF_Rolls_Out_First_F-35B_Fighter_Aircraft.html"
+      },
+      {
+        "label": "The Aviationist: Singapore Rolls Out Its First F-35B Lightning II",
+        "url": "https://theaviationist.com/2026/12/19/singapore-rolls-out-its-first-f-35b-lightning-ii/"
+      },
+      {
+        "label": "Breaking Defense: Singapore to buy 8 F-35As, expanding JSF fleet to 20 (Feb. 28, 2024)",
+        "url": "https://breakingdefense.com/2024/02/singapore-to-buy-8-f-35as-expanding-jsf-fleet-to-20/"
+      }
+    ],
+    "image": "/images/singapore-rolls-out-first-of-12-f-35bs-pilot-training-to-start-in-2027-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "japan-eyes-record-80-5b-fy2027-defense-budget-under-410-5b-buildup",
     "title": "Japan Eyes Record $80.5B FY2027 Defense Budget Under $410.5B Buildup",
     "category": "Defense Programs & Contracts",
