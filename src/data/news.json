@@ -1,5 +1,218 @@
 [
   {
+    "slug": "golden-dome-got-24-4b-from-congress-only-398m-is-in-its-fy27-base",
+    "title": "Golden Dome Got $24.4B From Congress; Only $398M Is in Its FY27 Base",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T23:12:00Z",
+    "readTime": "6 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "The 2025 reconciliation law gave missile defense $24.4B, and Golden Dome says it is all obligated. Named awards with disclosed values reach about $5B, and FY27 money is stuck.",
+    "keyTakeaways": [
+      "Section 20003 of Public Law 119-21 appropriated $24.413 billion across 12 missile defense lines, available until September 30, 2029; the law never uses the name Golden Dome.",
+      "Golden Dome deputy director Marcia Holmes said on November 16, 2026, \"We have 100% of our funding obligated,\" DefenseScoop reported.",
+      "Named awards with disclosed values total about $4.95 billion, and $3.2 billion of that is a ceiling; the FY2027 request of about $17.5 billion holds only $398 million in base funds, with $17.1 billion tied to reconciliation Congress has not passed."
+    ],
+    "body": [
+      "Congress has handed the Golden Dome missile shield one big check so far, and the program says all of it is now obligated. Section 20003 of the 2025 reconciliation law, Public Law 119-21, appropriated $24.413 billion for integrated air and missile defense, according to the enacted text on govinfo.gov, and Golden Dome deputy director Marcia Holmes said on November 16, 2026, \"We have 100% of our funding obligated,\" DefenseScoop reported. What comes next is far smaller on paper: the fiscal 2027 request puts only $398 million for Golden Dome in the regular base budget, DefenseScoop reported, with $17.1 billion more depending on a new reconciliation bill that has not passed.",
+      "The 2025 money is spread across 12 lines that run until September 30, 2029, by AerospaceQuant's sum of the enacted text: $18.5 billion for next-generation missile defense technologies, led by $7.2 billion for military space-based sensors and $5.6 billion for space-based and boost-phase intercept, plus $5.913 billion for layered homeland defense, including $2.2 billion for hypersonic defense and $1.975 billion for ground-based radars. The law never names Golden Dome; a Congressional Research Service insight notes the label came from the armed services committees' summaries.",
+      "Obligations have run far ahead of public award announcements. Yet the named, dollar-valued Golden Dome awards AerospaceQuant could confirm add up to about $4.95 billion: Space Systems Command's 20 space-based interceptor agreements with 12 companies, worth up to $3.2 billion combined, and the Space Development Agency's $1.753 billion for 36 tracking satellites, the only SDA award whose release explicitly cites Golden Dome. That is about 20 percent of the $24.4 billion, and $3.2 billion of it is a ceiling rather than money spent. Most obligations have not been itemized publicly; appropriators complained in January that \"insufficient budgetary information\" kept them from assessing the program, Air & Space Forces Magazine reported.",
+      "The largest number attached to Golden Dome is not money at all. The Missile Defense Agency's SHIELD contract has a $151 billion ceiling over about 10 years, shared by roughly 2,100 companies: 1,014 named on December 2, 2025 and 1,086 more later that month, Breaking Defense and Washington Technology reported. The Pentagon's announcement said no funds would be obligated on the base contract, only on individual orders, so the $151 billion is the most MDA could ever order, not an amount committed to anyone.",
+      "Interceptor awards also hide their unit values. Air & Space Forces Magazine reported that Space Systems Command did not disclose individual values for the 12 companies (Anduril, Booz Allen Hamilton, General Dynamics Mission Systems, GITAI USA, Lockheed Martin, Northrop Grumman, Quindar, Raytheon, Sci-Tec, SpaceX, True Anomaly and Turion Space), and Guetlein's December 2025 disclosure of 18 earlier agreements came without values or names. SatNews reported on December 16 that the prize pool for companies completing an on-orbit test was capped at $340 million in a July 2025 Pentagon presentation, and the Space Force has not said whether that still applies. For what CBO thinks a full interceptor constellation costs, see our story \"CBO Puts Golden Dome Space Interceptors at $33M Each, Stands by $1.2T.\"",
+      "Fiscal 2027 is the open question. Breaking Defense reported a $17.5 billion request, and Air & Space Forces Magazine described it as $17 billion through a proposed reconciliation package plus $400 million in the base budget, so almost all of it requires a second reconciliation bill. Guetlein warned in August, \"if they don't figure it out, there is no Golden Dome because there is no funding.\" Senate defense appropriators have proposed adding $9.4 billion to the roughly $400 million base request and folding Golden Dome's lines into two existing ones, DefenseScoop reported. SatNews reported that the House twice failed procedural votes on the fiscal 2027 defense bill, 197-224 on December 10 and 212-216 on December 15, and that the stopgap now running to March 19, 2027 omits the Golden Dome spending exception the White House sought.",
+      "What to watch next: whether Congress funds fiscal 2027 by March 19, the first on-orbit interceptor tests, which Air Force Secretary Troy Meink said are targeted for next year \"as long as it's funded,\" according to SatNews, SDA tracking satellites due to be available for launch by the end of 2028, and the summer 2028 initial capability Golden Dome leaders have set. Contractor exposure across the listed primes is on the AerospaceQuant defense primes tracker, which lists 10-K revenue, backlog and margins for 12 companies."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Section 20003 of the 2025 reconciliation law: missile defense lines ($ billions)",
+          "categories": [
+            "Military space-based sensors",
+            "Space-based and boost-phase intercept",
+            "Military missile defense capabilities",
+            "Hypersonic defense acceleration",
+            "Air moving target indicator satellites",
+            "Ground-based missile defense radars",
+            "Next-gen ICBM defense systems",
+            "MDA range safety ship",
+            "National security space launch infrastructure",
+            "Army Pacific test range",
+            "Hypersonic test bed expansion",
+            "Directed energy"
+          ],
+          "series": [
+            {
+              "name": "$ billions",
+              "data": [
+                7.2,
+                5.6,
+                2.55,
+                2.2,
+                2.0,
+                1.975,
+                0.8,
+                0.53,
+                0.5,
+                0.408,
+                0.4,
+                0.25
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Amounts appropriated by Public Law 119-21, Sec. 20003(a) and (b), enacted July 4, 2025, available until Sept. 30, 2029; total $24.413 billion (AerospaceQuant sum). The law does not use the name Golden Dome. Source: govinfo.gov enacted text."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Named Golden Dome awards and vehicles (ceilings are maximums, not money obligated)",
+          "headers": [
+            "Date",
+            "Agency and program",
+            "Vendors",
+            "Value",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Dec. 2, 2025",
+              "MDA SHIELD IDIQ, first round",
+              "1,014 companies",
+              "$151B shared ceiling; $0 obligated at base award",
+              "Breaking Defense"
+            ],
+            [
+              "Dec. 2025",
+              "MDA SHIELD IDIQ, second round",
+              "1,086 more (about 2,100 total)",
+              "Same $151B shared ceiling",
+              "Washington Technology"
+            ],
+            [
+              "Dec. 2025",
+              "Space Force space-based interceptor OTAs (disclosed by Guetlein)",
+              "Not disclosed (18 agreements)",
+              "Not disclosed",
+              "Air & Space Forces Magazine"
+            ],
+            [
+              "Apr. 24, 2026",
+              "Space Systems Command space-based interceptor prototypes (20 OTAs)",
+              "12 companies incl. Anduril, Lockheed Martin, Northrop Grumman, Raytheon, SpaceX",
+              "Up to $3.2B combined (ceiling)",
+              "Air & Space Forces Magazine; SatNews"
+            ],
+            [
+              "Jul. 13, 2026",
+              "SDA Accelerated Missile Defense Tranche 3 tracking satellites",
+              "L3Harris (18 sats), Sierra Space (18 sats)",
+              "About $955M + $798M = $1.753B, firm-fixed-price OTAs",
+              "SDA release"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Golden Dome budget lines: enacted and requested",
+          "headers": [
+            "Line",
+            "Amount",
+            "Status",
+            "Source"
+          ],
+          "rows": [
+            [
+              "FY2025 reconciliation, Sec. 20003 (all 12 lines)",
+              "$24.413B",
+              "Enacted July 4, 2025; available to Sept. 30, 2029",
+              "govinfo.gov, P.L. 119-21"
+            ],
+            [
+              "FY2027 request, base (discretionary)",
+              "$398M",
+              "Pending; stopgap runs to March 19, 2027",
+              "DefenseScoop"
+            ],
+            [
+              "FY2027 request, reconciliation (mandatory)",
+              "$17.1B",
+              "Needs a new reconciliation law; not enacted",
+              "DefenseScoop; Air & Space Forces Magazine"
+            ],
+            [
+              "Senate appropriators' FY2027 proposal",
+              "+$9.4B over base request",
+              "Committee bill; not enacted",
+              "DefenseScoop"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "if they don't figure it out, there is no Golden Dome because there is no funding.",
+          "attribution": "Gen. Michael Guetlein",
+          "role": "Director, Golden Dome for America (Aug. 11, 2026, per Air & Space Forces Magazine)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "govinfo.gov: Public Law 119-21 enacted text, Sec. 20003",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm"
+      },
+      {
+        "label": "CRS Insight IN12576: Golden Dome funding in the 2025 reconciliation law",
+        "url": "https://www.everycrsreport.com/files/2025-07-10_IN12576_6a58995dd75b175e2592fa15d38036752ea931bb.html"
+      },
+      {
+        "label": "DefenseScoop: CR not slowing Golden Dome progress, deputy director argues (Nov. 19, 2026)",
+        "url": "https://defensescoop.com/2026/11/19/cr-not-slowing-golden-dome-progress-deputy-director-argues/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Budget instability puts Golden Dome at risk, Guetlein warns (Aug. 11, 2026)",
+        "url": "https://www.airandspaceforces.com/budget-instability-golden-dome-guetlein-warns/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Space Force reveals $3.2B in space-based interceptor awards (Apr. 24, 2026)",
+        "url": "https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/"
+      },
+      {
+        "label": "SDA: Awards to build 36 Accelerated Missile Defense Tracking Layer satellites in support of Golden Dome (July 13, 2026)",
+        "url": "https://www.sda.mil/space-development-agency-issues-awards-to-build-36-accelerated-missile-defense-tracking-layer-satellites-for-tranche-3-in-support-of-golden-dome-for-america/"
+      },
+      {
+        "label": "Breaking Defense: MDA picks over 1,000 initial winners for Golden Dome contracting vehicle (Dec. 2, 2025)",
+        "url": "https://breakingdefense.com/2025/12/mda-picks-over-1000-initial-winners-for-golden-dome-contracting-vehicle/"
+      },
+      {
+        "label": "Washington Technology: Another 1,000-plus companies chosen for $151B Golden Dome competition (Dec. 22, 2025)",
+        "url": "https://www.washingtontechnology.com/contracts/2025/12/another-1000-more-defense-companies-chosen-151-billion-golden-dome-competition/410338/"
+      },
+      {
+        "label": "Breaking Defense: Golden Dome, out-years and lots of missiles, FY27 budget details (Apr. 3, 2026)",
+        "url": "https://breakingdefense.com/2026/04/golden-dome-out-years-and-lots-of-missiles-details-of-trumps-1-5t-defense-budget-request/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Congress wants more insight into Golden Dome budget (Jan. 21, 2026)",
+        "url": "https://www.airandspaceforces.com/congress-more-insight-golden-dome-budget"
+      },
+      {
+        "label": "SatNews: Golden Dome's interceptor bidders could spend $2.4 billion chasing a $340 million prize (Dec. 16, 2026)",
+        "url": "https://satnews.com/2026/12/16/golden-domes-interceptor-bidders-could-spend-2-4-billion-chasing-a-340-million-prize/"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide view at blue-hour twilight of a large unmarked ground-based phased-array missile defense radar, a flat-faced angular concrete building, standing alone on a remote snowy tundra plain, faint aurora-tinted sky, a few service lights glowing at its base, no text, no logos, no people.",
+    "imageAlt": "Illustration: a large phased-array missile defense radar building on a snowy tundra plain at twilight.",
+    "image": "/images/golden-dome-got-24-4b-from-congress-only-398m-is-in-its-fy27-base-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "australia-selects-avalon-for-lockheed-martin-4000-a-year-missile-plant",
     "title": "Australia Selects Avalon for Lockheed Martin 4,000-a-Year Missile Plant",
     "category": "Defense Programs & Contracts",
@@ -14193,7 +14406,7 @@
   },
   {
     "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
-    "title": "SpaceX Stacks Starship Flight 16 at Pad 2 for Dec. 20 Double-Catch Try",
+    "title": "SpaceX Scrubs Starship Flight 16 Double-Catch Try, Resets for Dec. 21",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:57:00Z",
     "readTime": "4 min read",
@@ -14202,12 +14415,13 @@
     "imageAlt": "Illustration: a giant booster firing its engines in a static fire test",
     "excerpt": "SpaceX stacked Ship 43 atop Super Heavy Booster 23 at Starbase Pad 2 on Dec. 19 ahead of Sunday's 21:00 UTC Flight 16 window and first dual-stage tower catch attempt.",
     "keyTakeaways": [
+      "SpaceX scrubbed Flight 16 on December 20 after a T-20 minute hold for a ground equipment issue and is now targeting 21:00 UTC on Monday, December 21.",
       "SpaceX fully stacked the 408-foot (124-meter) Ship 43 atop Super Heavy Booster 23 at Starbase Pad 2 on Saturday, December 19, 2026 ahead of a 75-minute Sunday launch window opening at 21:00 UTC (3:00 p.m. CT).",
       "SpaceX plans to catch both Super Heavy Booster 23 (about T+6:29) and Ship 43 (about T+22:32) at the tower, which would be the first full recovery of an orbital launch system; Flight 15 caught only the ship.",
       "Launch Library 2 logged FAA approval on December 15 and Drive Tesla reported a revised license, VOL 23-129 Rev. 11.0; SpaceX's mission page still says pending regulatory approval, and AerospaceQuant could not read the FAA document."
     ],
     "body": [
-      "Update (Dec 20): Starship Flight 16 is Go for launch today, with liftoff now set for 21:01 UTC (3:01 p.m. CT), about a minute into the window that runs to 22:15 UTC, according to Launch Library 2, which logged the new time from SpaceX's mission page at 16:45 UTC. SpaceX streams the flight on its X account. If all goes to plan, Super Heavy Booster 23 returns to the Pad 2 tower about six and a half minutes after liftoff and Ship 43 about 22 and a half minutes after liftoff, which would be the first catch of both stages. Backup attempts are on December 21 and 22. AerospaceQuant will report the result.",
+      "Update (Dec 21): SpaceX scrubbed the first Starship Flight 16 attempt on Sunday, December 20, after a hold at T-20 minutes for a ground support equipment issue, according to Launch Library 2's log of the SpaceX webcast; the attempt had been moved to 21:10 UTC earlier in the afternoon. SpaceX then confirmed on X that it will try again on Monday, December 21, and Launch Library 2 lists the flight as Go for launch no earlier than 21:00 UTC (3:00 p.m. CT). The plan is unchanged: catch Super Heavy Booster 23 and Ship 43 at the Pad 2 tower, which would be the first recovery of both stages. A third attempt is available on December 22. AerospaceQuant will report the result.",
       "Update (Dec. 19): SpaceX fully stacked Starship Flight 16 at Pad 2 in Starbase, Texas on Saturday, December 19, using the launch tower's mechanical chopstick arms to lift the Ship 43 upper stage atop Super Heavy Booster 23. Standing 408 feet (124 meters) tall on the pad, the integrated vehicle is cleared for a 75-minute launch window opening Sunday, December 20 at 21:00 UTC (3:00 p.m. CT / 4:00 p.m. ET), with backup windows on December 21 and 22. Launch Library 2 continues to list Flight 16 as Go for Launch ahead of SpaceX's first attempt to catch both the booster (about T+6:29) and the upper stage (about T+22:32) on the same mission.",
       "Update (Dec 17): SpaceX still plans to catch both Super Heavy Booster 23 and Ship 43 at the tower on Flight 16, its first attempt to recover both stages of an orbital rocket, with launch from Pad 2 at Starbase, Texas, no earlier than (NET) Sunday, December 20. SpaceX's mission page gives a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), attempts on December 20, 21 and 22, and a stand-down until January 4 if needed. The page still says the date is pending regulatory approval, while Launch Library 2, last updated at 00:17 UTC on December 17, lists the flight as Go for Launch, with FAA approval logged on December 15. The flight is from Texas, not Florida: some earlier reports had named Flight 16 as the first Starship launch from Launch Complex 39A at Kennedy Space Center, but Launch Library 2 now lists Flight 17 for that pad, with January 31, 2027 as a to-be-confirmed placeholder date. SpaceX's flight timeline puts the booster catch about 6 minutes 29 seconds after liftoff and the ship catch at about T+22:32:09, which for an on-time launch would be about 21:06 UTC on December 20 and 19:32 UTC on December 21, by AerospaceQuant's calculation.",
       "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
@@ -14218,6 +14432,10 @@
       "Flight 15's debris hazard areas reached airports across the Caribbean, which the airline trade group raised this week in our story \"IATA Says Rocket Launches Close Airspace 2+ Hours, Wants Earlier Warning.\" For the Florida side of the program, see \"SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch.\" Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
+      {
+        "label": "SpaceX on X: Flight 16 rescheduled for December 21",
+        "url": "https://x.com/SpaceX/status/2134762953823904135"
+      },
       {
         "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
         "label": "Launch Library 2: Starship Flight 16 launch record"
@@ -14320,7 +14538,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-20T17:40:00Z"
+    "updatedAt": "2026-12-20T23:15:00Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
