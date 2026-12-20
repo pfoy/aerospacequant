@@ -1,5 +1,79 @@
 [
   {
+    "slug": "australia-selects-avalon-for-lockheed-martin-4000-a-year-missile-plant",
+    "title": "Australia Selects Avalon for Lockheed Martin 4,000-a-Year Missile Plant",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T20:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/australia-selects-avalon-for-lockheed-martin-4000-a-year-missile-plant.jpg",
+    "imageAlt": "Modern high-security aerospace and guided-missile manufacturing complex on flat plains beside an airfield in Victoria, Australia",
+    "imagePrompt": "Editorial photograph of a modern high-security aerospace and guided-missile assembly complex situated on flat golden Australian plains near an airport runway in Victoria at golden hour, sleek white-and-steel industrial hangars with perimeter roads and distant hills, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "Australia and Lockheed Martin selected Avalon, Victoria for a new weapons complex targeting 4,000 GMLRS missiles per year under Canberra's A$36 billion decade-long GWEO Plan.",
+    "keyTakeaways": [
+      "Australian Defence Industry Minister Pat Conroy named Avalon, Victoria as the preferred location for the Lockheed Martin-operated Australian Weapons Manufacturing Complex under Canberra's A$36 billion decade-long GWEO Plan.",
+      "Built by Fox Group Holdings adjacent to Avalon Airport and leased by Lockheed Martin, the complex is planned to produce up to 4,000 Guided Multiple Launch Rocket System (GMLRS) missiles annually plus future Precision Strike Missiles.",
+      "The 2026 GWEO Plan update confirms Avalon and Port Wakefield, South Australia as twin guided-missile hubs alongside a third Newcastle factory with Kongsberg for Joint Strike Missiles starting in 2027."
+    ],
+    "body": [
+      "Australia and Lockheed Martin have selected Avalon, Victoria as the preferred site for a new Australian Weapons Manufacturing Complex designed to produce up to 4,000 Guided Multiple Launch Rocket System (GMLRS) missiles a year under Canberra's A$36 billion Guided Weapons and Explosive Ordnance (GWEO) Plan.",
+      "Announced December 20, 2026 by Defence Industry Minister Pat Conroy ahead of the government's 2026 GWEO Plan update, the Victoria complex will join Port Wakefield in South Australia as one of two sovereign guided-missile production hubs, pending final site assessments and regulatory approvals.",
+      "The factory will be built by Fox Group Holdings on land adjacent to Avalon Airport near Geelong and leased and operated by Lockheed Martin (NYSE: LMT). Canberra selected Avalon over a competing Defence site near Bendigo after more than a year of negotiations, citing proximity to Geelong's skilled manufacturing workforce and an existing defense precinct that already hosts Hanwha's armored vehicle assembly facility opened in 2024.",
+      "Australia is currently the only country outside the United States manufacturing GMLRS rounds. Beyond GMLRS output of up to 4,000 rockets per year, Australian officials said the Avalon complex is being designed to build Lockheed Martin's Precision Strike Missile (PrSM), which reaches targets up to 500 kilometers away compared with the 40-kilometer maximum range of legacy Australian rocket munitions, as well as future long-range weapons.",
+      "The Avalon site anchors a broader three-hub domestic missile architecture backed by A$36 billion over the next decade. Alongside Avalon and Port Wakefield, a third missile plant near Newcastle is scheduled to begin producing Joint Strike Missiles in 2027 in partnership with Norway's Kongsberg Defence & Aerospace.",
+      "For Lockheed Martin, which logged $75.05 billion in FY2025 revenue in its SEC Form 10-K, a sovereign Australian GMLRS and PrSM manufacturing footprint adds high-volume allied capacity at a time when U.S., European, and Indo-Pacific militaries are competing for solid-rocket-motor and seeker supply. Watch Canberra's formal 2026 GWEO Plan publication on December 21 for construction timelines and initial Australian production lot schedules."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Australia's A$36 Billion GWEO Sovereign Missile Manufacturing Hubs",
+          "headers": [
+            "Site & State",
+            "Industry Partner",
+            "Planned Munitions & Role"
+          ],
+          "rows": [
+            [
+              "Avalon, Victoria (Preferred)",
+              "Lockheed Martin (operator) / Fox Group Holdings (builder)",
+              "Up to 4,000 GMLRS/year plus 500-km PrSM and future missiles"
+            ],
+            [
+              "Port Wakefield, South Australia",
+              "Australian Defence / GWEO Enterprise",
+              "Co-anchor sovereign guided-missile production and testing hub"
+            ],
+            [
+              "Newcastle, New South Wales",
+              "Kongsberg Defence & Aerospace",
+              "Joint Strike Missile (JSM) manufacturing starting in 2027"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The lessons from conflicts in Ukraine and the Middle East are clear: we need to make missiles in Australia to reduce our reliance on vulnerable global supply chains.",
+          "attribution": "Pat Conroy",
+          "role": "Australian Minister for Defence Industry"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ticker News: Avalon selected as site for major missile complex under $36b plan (Dec. 20, 2026)",
+        "url": "https://tickernews.co/avalon-selected-as-site-for-major-missile-complex-under-36b-plan/"
+      },
+      {
+        "label": "Australian Manufacturing: Lockheed Martin Australia secures Avalon site for guided weapons manufacturing push",
+        "url": "https://www.australianmanufacturing.com.au/lockheed-martin-australia-secures-avalon-site-for-guided-weapons-manufacturing-push/"
+      }
+    ]
+  },
+  {
     "slug": "general-dynamics-backlog-doubles-to-220b-as-prime-backlogs-jump-36",
     "title": "General Dynamics Backlog Doubles to $220.3B as Prime Backlogs Jump 36%",
     "category": "Defense Primes & Earnings",
