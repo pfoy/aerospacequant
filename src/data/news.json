@@ -1,5 +1,79 @@
 [
   {
+    "slug": "study-says-chinas-yaogan-50-02-kept-flying-after-75-piece-orbital-hit",
+    "title": "Study Says China's Yaogan-50 02 Kept Flying After 75-Piece Orbital Hit",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-20T14:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/study-says-chinas-yaogan-50-02-kept-flying-after-75-piece-orbital-hit.jpg",
+    "imageAlt": "Orbital illustration of a metallic reconnaissance satellite above Earth's curved horizon with sunlit thermal foil fragments drifting nearby",
+    "imagePrompt": "Photorealistic 3:2 orbital editorial illustration showing an unmarked metallic reconnaissance satellite with twin solar arrays above Earth's curved sunlit horizon with tiny sunlit gold and silver thermal foil fragments drifting away into deep black space",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "A Xi'an Jiaotong University arXiv study reported by SCMP concludes China's retrograde-orbit Yaogan-50 02 satellite survived a likely August impact and kept operating after shedding debris.",
+    "keyTakeaways": [
+      "Researchers at Xi'an Jiaotong University concluded in an arXiv preprint reported December 20 by the South China Morning Post that China's Yaogan-50 02 satellite kept operating normally after a likely August 2026 collision with a space object.",
+      "The U.S. Space Force cataloged 75 debris fragments from Yaogan-50 02 between 600 and 1,040 km altitude in September 2026, while the Chinese study analyzed 62 fragments shed largely from damaged outer coating during orbital thermal cycles.",
+      "Space-object tracker Jonathan McDowell estimated the spacecraft lost 5% to 10% of its mass (roughly 75 to 150 kg) in insulation rather than a third, while retrograde debris poses elevated collision energy for prograde satellites."
+    ],
+    "body": [
+      "China's Yaogan-50 02 reconnaissance satellite continued operating normally after surviving a likely collision with a space rock or orbital object in August 2026, according to a preprint study by researchers at Xi'an Jiaotong University reported December 20 by the South China Morning Post and UA.NEWS.",
+      "Launched on March 15, 2026 from China's Taiyuan Satellite Launch Center in Shanxi province, Yaogan-50 02 flies in a high-inclination retrograde orbit moving opposite to Earth's rotation. Because retrograde spacecraft travel head-on relative to most prograde low-Earth-orbit satellites, debris generated in that regime carries unusually high relative collision velocity.",
+      "The U.S. Space Force first publicly flagged the fragmentation event in September 2026, cataloging 75 trackable debris pieces distributed across altitudes from 600 to 1,040 kilometers. The Xi'an Jiaotong University paper, posted to arXiv and not yet peer-reviewed, analyzed 62 fragments and concluded the impact struck the satellite's exterior coating rather than causing a catastrophic internal breakup.",
+      "According to the researchers, repeated orbital heating and cooling cycles following the initial strike caused damaged skin panels and thermal covering to detach gradually over time, even as the main spacecraft bus remained intact and functional. Beijing has not issued an official statement on the debris event; Chinese officials describe Yaogan satellites as land-survey and disaster-prevention craft, while Western defense analysts widely assess the series as military reconnaissance payloads.",
+      "Independent orbital tracker Jonathan McDowell, formerly of the Harvard-Smithsonian Center for Astrophysics, told the South China Morning Post that the shed fragments were likely pieces of spacecraft insulation. McDowell questioned the study authors' upper-end estimate that Yaogan-50 02 lost up to a third of its mass, putting the probable loss closer to 5% to 10%, or roughly 75 to 150 kilograms.",
+      "For space-domain awareness operators and commercial constellation managers, the incident underscores how non-catastrophic impacts in the 600 to 1,040 km altitude band can still create long-lived debris hazards that persist for years. Watch for updated Space Force conjunction tracking and peer-reviewed orbital telemetry analysis in early 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Yaogan-50 02 Orbital Debris Event: Tracking and Study Comparison",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Launch Date & Site",
+              "March 15, 2026 from Taiyuan Satellite Launch Center, Shanxi"
+            ],
+            [
+              "Orbital Regime",
+              "Retrograde LEO (~950 km nominal; debris spread 600-1,040 km)"
+            ],
+            [
+              "Estimated Impact Window",
+              "August 2026 (~5 months post-launch; exact date unknown)"
+            ],
+            [
+              "U.S. Space Force Catalog",
+              "75 fragments reported in September 2026"
+            ],
+            [
+              "Xi'an Jiaotong Univ. Study",
+              "62 fragments analyzed (arXiv preprint); outer coating damaged, bus still operating"
+            ],
+            [
+              "Independent Mass-Loss Estimate",
+              "5%-10% (75-150 kg) insulation loss per Jonathan McDowell (vs. up to 33% in paper)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "South China Morning Post: Suspected Chinese spy satellite survived collision with space rock, study says (Dec. 2026)",
+        "url": "https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says"
+      },
+      {
+        "label": "UA.NEWS (citing SCMP): Study: Yaogan-50 02 satellite continued operating after possible collision (Dec. 20, 2026)",
+        "url": "https://ua.news/en/dovkolo-svitu/doslidzhennia-suputnik-yaogan-50-02-prodovzhiv-robotu-pislia-mozhlivogo-zitknennia-south-china-morning-post"
+      }
+    ]
+  },
+  {
     "slug": "germany-signs-4-9b-europuls-missile-deals-with-elbit-and-diehl-defence",
     "title": "Germany Signs $4.9B EuroPULS Missile Deals With Elbit and Diehl Defence",
     "category": "Defense Programs & Contracts",
