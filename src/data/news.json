@@ -1,5 +1,153 @@
 [
   {
+    "slug": "japan-eyes-record-80-5b-fy2027-defense-budget-under-410-5b-buildup",
+    "title": "Japan Eyes Record $80.5B FY2027 Defense Budget Under $410.5B Buildup",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T02:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/japan-eyes-record-80-5b-fy2027-defense-budget-under-410-5b-buildup.jpg",
+    "imageAlt": "Japan Maritime Self-Defense Force Aegis destroyer cruising in Pacific waters at dusk",
+    "imagePrompt": "Editorial photograph of a modern Japan Maritime Self-Defense Force Aegis destroyer cruising at dusk in calm blue Pacific waters with distant mountainous Japanese coastline under a twilight sky, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "Japan plans a record 13 trillion yen ($80.5B) FY2027 defense budget to launch its 66.3 trillion yen ($410.5B) five-year buildup, funding a naval drone unit and submarine hypersonic missiles.",
+    "keyTakeaways": [
+      "Japan's fiscal 2027 defense budget is projected to reach a record 13 trillion yen ($80.5 billion), including U.S. force hosting costs, according to Kyodo News as reported by The Defense Post.",
+      "FY2027 marks the opening year of Japan's 66.3 trillion yen ($410.5 billion) five-year defense buildup plan, with annual core defense spending projected to reach about 13.5 trillion yen ($83.6 billion) by fiscal 2031.",
+      "Key FY2027 priorities include a new Maritime Self-Defense Force drone unit, submarine-launched hypersonic missile development, a Kyushu supply depot branch in Okinawa, and opening a new air base on Mageshima island."
+    ],
+    "body": [
+      "Japan is preparing a record 13 trillion yen ($80.5 billion) defense budget for fiscal year 2027, including costs tied to hosting U.S. forces, according to Kyodo News as reported by The Defense Post on December 19, 2026.",
+      "The FY2027 proposal represents the opening installment of Japan's revised five-year, 66.3 trillion yen ($410.5 billion) Defense Buildup Program tied to Tokyo's overhauled national security strategy. Under the multiyear trajectory, Japanese officials project core annual defense spending will climb further to roughly 13.5 trillion yen ($83.6 billion) by fiscal 2031.",
+      "Maritime deterrence and undersea strike capabilities anchor the FY2027 spending plan. The Maritime Self-Defense Force plans to stand up a dedicated drone unit under its Fleet Surface Force, the main command for non-submarine surface vessels, while funding preparatory work toward submarines fitted with vertical launch systems (VLS) targeted for commissioning by fiscal 2035.",
+      "Kyodo's Japanese-language reporting added that the FY2027 budget will also finance development of a hypersonic missile designed to launch from submarines. Alongside VLS integration, Tokyo has designated fiscal 2027 as the target year to decide whether to pursue nuclear-powered submarines, which offer the endurance and hull volume suited to vertical missile tubes.",
+      "On the logistics and air-operations side, the Ground Self-Defense Force plans to open a branch of its Kyushu supply depot in Okinawa to sustain forces stationed across Japan's southwestern island chain and reinforce rapid-deployment contingencies. In Kagoshima Prefecture, the Air Self-Defense Force is scheduled to open its new base on Mageshima island in FY2027 and station a dedicated support unit for aviation training.",
+      "For U.S. and Japanese defense contractors, the 66.3 trillion yen five-year envelope expands procurement headroom across missile defense, unmanned maritime systems, hypersonic propulsion, and island logistics infrastructure. Watch Tokyo's formal Cabinet budget submission and Diet deliberations early in 2027 for exact program-by-program allocations and foreign military sales orders."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Japan FY2027 Defense Budget and FY2027-2031 Buildup Priorities",
+          "headers": [
+            "Program / Budget Line",
+            "Reported Scope & Target"
+          ],
+          "rows": [
+            [
+              "FY2027 Defense Budget",
+              "~13.0 trillion yen ($80.5B), including U.S. force hosting costs"
+            ],
+            [
+              "Five-Year Buildup (FY2027-2031)",
+              "66.3 trillion yen ($410.5B), rising to ~13.5 trillion yen ($83.6B) in FY2031"
+            ],
+            [
+              "MSDF Unmanned Systems",
+              "New drone unit established under the Fleet Surface Force"
+            ],
+            [
+              "Submarine Strike & Propulsion",
+              "Submarine-launched hypersonic missile R&D; VLS sub by FY2035; FY2027 nuclear sub review"
+            ],
+            [
+              "Southwestern Islands Logistics",
+              "GSDF Kyushu supply depot branch established in Okinawa"
+            ],
+            [
+              "Mageshima Air Base",
+              "ASDF opens Mageshima base (Kagoshima Prefecture) in FY2027 with new training support unit"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post (citing Kyodo News): Japan Plans Record $80 Billion Defense Budget for Fiscal 2027 (Dec. 19, 2026)",
+        "url": "https://thedefensepost.com/2026/12/19/japan-plans-record-80-billion-defense-budget-for-fiscal-2027-report/"
+      },
+      {
+        "label": "The Japan News (Yomiuri Shimbun): Japan VLS submarine and FY2027 nuclear propulsion review context",
+        "url": "https://japannews.yomiuri.co.jp/politics/defense-security/20261208-363107/"
+      }
+    ]
+  },
+  {
+    "slug": "uk-approves-190m-precision-strike-missile-buy-for-british-army-m270a2",
+    "title": "UK Approves £190M Precision Strike Missile Buy for British Army M270A2",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T02:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/uk-approves-190m-precision-strike-missile-buy-for-british-army-m270a2.jpg",
+    "imageAlt": "Tracked M270-style multiple launch rocket system firing a supersonic tactical ballistic missile during a live test",
+    "imagePrompt": "Editorial photograph of a tracked armored M270 multiple-launch rocket system firing a sleek supersonic tactical ballistic missile upward into an overcast British training range sky, matte olive-green armor, dramatic photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "UK Defence Minister Luke Pollard confirmed in Parliament that the Ministry of Defence has formally approved the £190M ($243M) Precision Strike Missile purchase for British Army M270A2 launchers.",
+    "keyTakeaways": [
+      "UK Minister for Defence Readiness and Industry Luke Pollard confirmed in a written parliamentary answer to MP Ben Obese-Jecty that the Defence Secretary has approved the Precision Strike Missile (PrSM) procurement program.",
+      "Backed by £190 million ($243 million) committed in July 2026, the Lockheed Martin supersonic ballistic missile reaches targets beyond 500 km (310 miles) and fires from upgraded British Army M270A2 MLRS launchers without vehicle modifications.",
+      "First British Army deliveries could begin in 2027 subject to agreement with the United States and Australia, alongside potential UK defense industry participation in production."
+    ],
+    "body": [
+      "The United Kingdom Ministry of Defence has formally approved the procurement program for the Lockheed Martin Precision Strike Missile (PrSM), clearing a £190 million ($243 million) acquisition that will give the British Army a 500-kilometer-class ballistic strike weapon.",
+      "Confirmation came in a written parliamentary exchange reported December 19, 2026, when Conservative MP Ben Obese-Jecty asked whether the Defence Secretary had signed off on the PrSM procurement program. Minister for Defence Readiness and Industry Luke Pollard answered with a single word: \"Yes.\"",
+      "London first announced in July 2026 that it would join the U.S.-led, Australia-partnered PrSM program and earmarked £190 million from its Defence Investment Plan. Subject to final agreement with Washington and Canberra, the British Army could receive its initial missiles in 2027, with UK officials also signaling potential opportunities for British industry to take a share of production.",
+      "Built by Lockheed Martin (NYSE: LMT) as the successor to the Army Tactical Missile System (ATACMS), PrSM is a supersonic surface-to-surface ballistic missile designed to hit stationary targets at ranges exceeding 500 kilometers (310 miles). Crucially for near-term fielding, the missile is fully compatible with the Royal Artillery's upgraded M270A2 Multiple Launch Rocket System (MLRS) launchers, requiring no additional vehicle modifications.",
+      "The Ministry of Defence said PrSM will complement the British Army's expanding portfolio of one-way attack drones and ground-launched cruise missiles, without replacing longer-term European deep precision strike initiatives being pursued with partners including Germany. For Lockheed Martin, which recently flew a ramjet-powered Increment 4 PrSM variant targeting ranges beyond 1,000 kilometers from a HIMARS launcher, adding the UK as a third partner deepens allied demand and multiyear backlog visibility.",
+      "Watch for a formal Foreign Military Sales (FMS) notification or trilateral production workshare announcement between the United States, the United Kingdom, and Australia in early 2027 as London moves from program approval to contract execution and initial missile deliveries."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UK Precision Strike Missile (PrSM) Program Approval Summary",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Approval Status",
+              "Approved by Defence Secretary (confirmed by Minister Luke Pollard in Parliament)"
+            ],
+            [
+              "Budget Commitment",
+              "£190 million (~$243 million) earmarked in July 2026"
+            ],
+            [
+              "Prime Contractor & Partners",
+              "Lockheed Martin (NYSE: LMT); U.S.-Australia collaborative program"
+            ],
+            [
+              "Baseline Range & Speed",
+              "500+ km (310+ miles), supersonic ballistic missile"
+            ],
+            [
+              "Launch Platform",
+              "British Army upgraded M270A2 MLRS (no launcher modifications needed)"
+            ],
+            [
+              "Target Initial Delivery",
+              "2027 (subject to trilateral agreement with U.S. and Australia)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: UK Approves Precision Strike Missile Purchase for British Army (Dec. 19, 2026)",
+        "url": "https://thedefensepost.com/2026/12/19/uk-approves-precision-strike-missile-purchase-for-british-army/"
+      },
+      {
+        "label": "UK Defence Journal: Precision Strike Missile buy approved by UK (Dec. 2026)",
+        "url": "https://ukdefencejournal.org.uk/precision-strike-missile-buy-approved-by-uk/"
+      }
+    ]
+  },
+  {
     "slug": "fcc-opens-comment-on-expanding-direct-to-device-spectrum-to-11-bands",
     "title": "FCC Opens Comment on Expanding Direct-to-Device Spectrum to 11 Bands",
     "category": "Satellites & Orbital Ops",
