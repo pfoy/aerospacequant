@@ -1,5 +1,165 @@
 [
   {
+    "slug": "epirus-wins-18m-army-expansion-to-shift-leonidas-microwave-units-mobile",
+    "title": "Epirus Wins $18M Army Expansion to Shift Leonidas Microwave Units Mobile",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T05:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/epirus-wins-18m-army-expansion-to-shift-leonidas-microwave-units-mobile.jpg",
+    "imageAlt": "Matte desert-tan tactical utility truck on a test range carrying a flatbed-mounted flat-panel high-power microwave array",
+    "imagePrompt": "Editorial photograph of an unmarked matte desert-tan 4x4 tactical utility truck parked on an arid desert test range at dusk with a flatbed-mounted flat-panel phased-array microwave emitter angled toward the twilight sky, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "U.S. Army PAE Fires awarded Epirus an $18 million contract expansion to pivot fixed-site Leonidas high-power microwave orders into mobile ground-vehicle units through 2027.",
+    "keyTakeaways": [
+      "U.S. Army Portfolio Acquisition Executive (PAE) Fires awarded Torrance, California-based Epirus an $18 million contract expansion to deliver mobile Leonidas high-power microwave (HPM) systems through the end of calendar year 2027.",
+      "The award restructures an original 2025 contract that covered two fixed-base Leonidas systems, shifting deliveries to an undisclosed mix of mobile Leonidas Ground Vehicle (GV) and Leonidas Medium form factors.",
+      "The mobile solid-state HPM units target one-to-many defeat of coordinated drone swarms and fiber-optic-controlled drones that resist traditional radio-frequency jamming."
+    ],
+    "body": [
+      "Epirus has won an $18 million U.S. Army contract expansion from Portfolio Acquisition Executive (PAE) Fires to restructure its existing high-power microwave (HPM) counter-drone program from fixed-site installations into fully mobile platforms.",
+      "Under the original 2025 agreement, Torrance, California-based Epirus was contracted to deliver two Leonidas HPM systems in fixed-base configurations along with testing, support equipment, and spares. The December 2026 modification pivots that effort toward an undisclosed mix of large mobile Leonidas Ground Vehicle (GV) configurations and smaller Leonidas Medium units, with support and deliveries running through the end of calendar year 2027.",
+      "The shift reflects U.S. Army lessons from contested battlefields where static air-defense emitters are quickly targeted and maneuvering formations require organic protection on the move. By moving Leonidas onto vehicle-mounted and expeditionary form factors, PAE Fires aims to expand how maneuver brigades deploy directed energy across varied terrain and mission profiles.",
+      "Unlike kinetic interceptors that expend a costly missile per target or radio-frequency jammers that fail against unjammable links, Epirus's solid-state, software-defined Leonidas array fires bursts of high-power microwave energy to disrupt drone electronics with one-to-many effects. That capability is explicitly aimed at massed drone swarms as well as fiber-optic-controlled unmanned aircraft that carry no radio control link to jam.",
+      "The mobile restructuring builds on recent live-fire demonstrations in which Leonidas downed 29 drones, including fiber-optic-guided quadcopters, in a single test event. Moving from fixed prototypes to vehicle-integrated systems also aligns directed energy with the Army's broader short-range air defense modernization alongside kinetic and laser effectors.",
+      "With deliveries extending through the end of 2027, Army test units will evaluate how Leonidas GV and Leonidas Medium integrate with existing air-defense sensors and command-and-control networks before deciding on larger production quantities in FY2028."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Army PAE Fires Leonidas High-Power Microwave Program Pivot",
+          "headers": [
+            "Parameter",
+            "Original 2025 Contract",
+            "Dec. 2026 $18M Expansion"
+          ],
+          "rows": [
+            [
+              "Customer Office",
+              "U.S. Army Fires / Counter-UAS",
+              "U.S. Army PAE Fires"
+            ],
+            [
+              "Configuration Focus",
+              "2 fixed-base Leonidas platforms",
+              "Mobile Leonidas GV and Leonidas Medium mix"
+            ],
+            [
+              "Primary Target Set",
+              "Fixed-site point defense against UAS",
+              "Maneuver-force defeat of swarms and fiber-optic UAS"
+            ],
+            [
+              "Delivery & Support Window",
+              "Baseline fixed-site fielding + spares",
+              "Deliveries and support through end of CY 2027"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "As we've learned in recent years, mobility is essential to protecting warfighters in contested environments. This award advances deployable, critical point-defense solutions designed to stop dark drones, swarms, and other autonomous threats before they reach the warfighter.",
+          "attribution": "Andy Lowery",
+          "role": "Chief Executive Officer, Epirus"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Epirus Press Release: Epirus Awarded $18 Million U.S. Army Contract Expansion for Mobile Leonidas Systems (Dec. 15, 2026)",
+        "url": "https://www.epirusinc.com/press-releases/epirus-awarded-usd18-million-u-s-army-contract-expansion-for-mobile-leonidas-systems"
+      },
+      {
+        "label": "The Defense Post: US Army Reworks Microwave Drone Defense Order to Go Mobile (Dec. 19, 2026)",
+        "url": "https://thedefensepost.com/2026/12/19/us-army-reworks-microwave-drone-defense-order-to-go-mobile/"
+      }
+    ]
+  },
+  {
+    "slug": "dmea-picks-six-domestic-foundries-under-500m-trusted-chip-idiq",
+    "title": "DMEA Picks Six Domestic Foundries Under $500M Trusted Chip IDIQ",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-20T05:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/dmea-picks-six-domestic-foundries-under-500m-trusted-chip-idiq.jpg",
+    "imageAlt": "Semiconductor silicon wafer held by a precision robotic arm inside a cleanroom fabrication facility",
+    "imagePrompt": "Editorial photograph of a pristine high-tech silicon wafer manufacturing cleanroom showing a glowing patterned semiconductor wafer held by a precision robotic arm under cool amber and blue cleanroom lighting, shallow depth of field, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "The Defense Microelectronics Activity selected six U.S. semiconductor foundries including Intel Federal and SkyWater under a $500M five-year Rapid Assured Access IDIQ.",
+    "keyTakeaways": [
+      "The Defense Microelectronics Activity (DMEA) in McClellan, California selected six domestic semiconductor foundries from nine offers under the $500 million Rapid Assured Access (R2A) vehicle.",
+      "Awardees are Intel Federal, SkyWater Technology Foundry, HRL Laboratories, Cactus Materials, Polar Semiconductor, and Anderon, each receiving a firm-fixed-price IDIQ over a five-year base ordering period.",
+      "Each contract carries an initial $5,000 minimum obligation ($30,000 total), with task orders and funding to be assigned as the Trusted Access Program Office (TAPO) orders specific chip technologies."
+    ],
+    "body": [
+      "The Pentagon's Defense Microelectronics Activity (DMEA) has selected six U.S. semiconductor foundries to compete for task orders under a $500 million five-year contract vehicle aimed at securing onshore military microelectronics supply.",
+      "Announced in the Defense Department's December 18, 2026 contract awards and reported by The Defense Post, the Rapid Assured Access (R2A) multiple-award vehicle grants separate firm-fixed-price, indefinite-delivery, indefinite-quantity contracts to HRL Laboratories, Cactus Materials, Intel Federal, Polar Semiconductor, SkyWater Technology Foundry, and Anderon. DMEA, headquartered in McClellan, California, received nine offers in the competition.",
+      "Each awardee received a $5,000 minimum obligation at award, totaling $30,000 across the six contracts. Specific work locations, semiconductor process nodes, and production funding will be determined as individual delivery orders are issued over the five-year base ordering period.",
+      "The contracts support the Trusted Access Program Office (TAPO) and the defense programs it serves, providing Pentagon program offices and prime contractors with rapid, assured access to domestic commercial foundry technologies, prototyping, engineering services, and low-to-medium-volume production runs.",
+      "Geographically, the six selected suppliers span major U.S. microelectronics corridors: HRL Laboratories in Malibu, California; Cactus Materials in Tempe, Arizona; Polar Semiconductor in Minneapolis and SkyWater Technology Foundry in Bloomington, Minnesota; Anderon in Albany, New York; and Intel Federal in Fairfax, Virginia. Spreading trusted access across specialty, analog, compound-semiconductor, and advanced logic fabs reduces single-plant bottleneck risk for radar, electronic warfare, missile guidance, and space payloads.",
+      "The $500 million R2A vehicle complements broader Department of Defense initiatives to onshore radiation-hardened and trusted defense chips, including the $25 billion microelectronics program Northrop Grumman joined earlier this year. Watch for initial TAPO prototyping task orders in early 2027 as defense primes qualify domestic foundry flows for next-generation sensors and seekers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "DMEA $500M Rapid Assured Access (R2A) Trusted Foundry Awardees (Dec. 18, 2026)",
+          "headers": [
+            "Awardee",
+            "Location",
+            "Contract Vehicle"
+          ],
+          "rows": [
+            [
+              "Intel Federal LLC",
+              "Fairfax, Virginia",
+              "FFP IDIQ ($500M shared 5-year ceiling)"
+            ],
+            [
+              "SkyWater Technology Foundry Inc.",
+              "Bloomington, Minnesota",
+              "FFP IDIQ ($500M shared 5-year ceiling)"
+            ],
+            [
+              "Polar Semiconductor, LLC",
+              "Minneapolis, Minnesota",
+              "FFP IDIQ ($500M shared 5-year ceiling)"
+            ],
+            [
+              "HRL Laboratories, LLC",
+              "Malibu, California",
+              "FFP IDIQ ($500M shared 5-year ceiling)"
+            ],
+            [
+              "Cactus Materials Inc.",
+              "Tempe, Arizona",
+              "FFP IDIQ ($500M shared 5-year ceiling)"
+            ],
+            [
+              "Anderon LLC",
+              "Albany, New York",
+              "FFP IDIQ ($500M shared 5-year ceiling)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: US Lines Up Six Domestic Foundries to Make Trusted Military Chips (Dec. 19, 2026)",
+        "url": "https://thedefensepost.com/2026/12/19/us-lines-up-six-domestic-foundries-to-make-trusted-military-chips/"
+      },
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 18, 2026 (DMEA Rapid Assured Access IDIQ)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4681998/contracts-for-dec-18-2026/"
+      }
+    ]
+  },
+  {
     "slug": "eu-allocates-remaining-12-7b-euros-in-safe-defence-loans-to-10-countries",
     "title": "EU Allocates Remaining €12.7B in SAFE Defence Loans to 10 Countries",
     "category": "Defense Programs & Contracts",
