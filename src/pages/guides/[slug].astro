@@ -57,6 +57,17 @@ const guideSchema = {
       ))}
     </div>
 
+    {guide.worksheet && <section aria-label="Worked comparison">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Calculation table">
+        <table>
+          <thead><tr>{guide.worksheet.columns.map(label=><th scope="col">{label}</th>)}</tr></thead>
+          <tbody>{guide.worksheet.rows.map(([label,...cells])=>
+            <tr><th scope="row">{label}</th>{cells.map(value=><td class="num">{value}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+      <h2>Reproduce the figures</h2>
+      <ul>{guide.worksheet.links.map(link=><li><a href={link.href}>{link.label}</a></li>)}</ul>
+    </section>}
     <div class="prose">
       {guide.sections.map((sec) => (
         <>

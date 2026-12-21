@@ -1,4 +1,5 @@
 ---
+import CalculatorCheck from '../../components/CalculatorCheck.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { PHYSICAL_FACTS } from '../../data/facts';
 
@@ -49,15 +50,16 @@ const isaReferenceRows = [
       </div>
       <div class="field">
         <label for="mach">Mach Number (M)</label>
-        <input id="mach" type="number" value="1.6" min="0.1" max="25" step="0.05" />
+        <input id="mach" type="number" value="1.6" min="0.1" max="25" step="any" />
       </div>
       <div class="field">
         <label for="altFt">Flight Altitude (Feet MSL, 0 to 85,000 ft)</label>
-        <input id="altFt" type="number" value="40000" min="0" max="85000" step="1000" />
+        <input id="altFt" type="number" value="40000" min="0" max="85000" step="any" />
       </div>
     </div>
 
     <div class="result-panel">
+      <CalculatorCheck />
       <div class="kpi-label">True Airspeed (TAS)</div>
       <div class="result-big" id="out-kt">918 kt</div>
       <div class="result-row">
@@ -70,11 +72,11 @@ const isaReferenceRows = [
       </div>
       <div class="result-row">
         <span>ISA Ambient Temperature (T)</span>
-        <span id="out-temp">-56.5 &deg;C (216.7 K)</span>
+        <span id="out-temp">-56.5 °C (216.7 K)</span>
       </div>
       <div class="result-row">
         <span>Adiabatic Stagnation Temp (T<sub>0</sub>)</span>
-        <span id="out-stag">54.4 &deg;C (327.6 K)</span>
+        <span id="out-stag">54.4 °C (327.6 K)</span>
       </div>
       <div class="result-row">
         <span>Aerodynamic Regime</span>
@@ -173,8 +175,9 @@ const isaReferenceRows = [
     const altEl = document.getElementById('altFt');
 
     function calcMach() {
-      const m = Math.max(0.05, parseFloat(machEl.value) || 1.6);
-      const altFt = Math.max(0, Math.min(85000, parseFloat(altEl.value) || 40000));
+      if (!validExample()) return;
+      const m = machEl.valueAsNumber;
+      const altFt = altEl.valueAsNumber;
       const altM = altFt * 0.3048;
 
       let T = T0;

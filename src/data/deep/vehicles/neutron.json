@@ -1,0 +1,147 @@
+{
+  "slug": "neutron",
+  "title": "Neutron: A cost model before routine flight service",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Neutron payload assumptions, orbital records and launch economics. Work through a 7,800 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "A cost model before routine flight service",
+      "paras": [
+        "Rocket Lab is developing Neutron for customers seeking to launch larger spacecraft and constellation batches than Electron can carry. A buyer evaluating a future service needs a way to compare capacity and price assumptions without mistaking an engineering target for a delivery record.",
+        "Start with Rocket Lab’s fiscal 2025 filing. Management described an anticipated capacity of approximately 13,000 kg for reusable operations. The product page gives the same figure for low Earth orbit. Agreement between these two disclosures helps identify the intended baseline. Both statements come from the same company and neither supplies an independently measured payload."
+      ]
+    },
+    {
+      "h": "Which destination gets 1,500 kilograms?",
+      "paras": [
+        "The Rocket Lab product page pairs 1,500 kg with missions toward Mars or Venus. Assigning that value to geostationary transfer orbit would move a number into a column with a different meaning. The transfer field stays open pending a comparable performance specification. A customer can still compare the low orbit target with competing proposals.",
+        "Rocket Lab describes a body diameter of seven meters and a fairing diameter of five meters. The smaller figure is the relevant starting point for packaging. Even that outside dimension exceeds the width available after accounting for structure and required clearance. Drawing a seven-meter payload simply because the booster is that wide would overstate available room.",
+        "The company describes a methane and liquid oxygen engine called Archimedes and plans a return of the first stage to a landing platform at sea. Recovery creates additional operational questions. How quickly can a returned stage be inspected? What happens to the customer schedule if the landing platform is unavailable? A modeled reuse discount cannot resolve either question."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "There are no matching orbital attempts in these two dated samples. A zero denominator leaves success rate unavailable. Do not copy Electron’s flight history into this row. Common ownership can provide organizational experience, but the vehicles use different hardware. First flight, first customer delivery and first reuse would each require a separately dated observation.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Neutron selection below contains 0 attempts in the earlier window and 0 in the later one. A development schedule cannot supply an observed success rate. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Neutron",
+            "Jan to Nov 2025",
+            "0",
+            "0",
+            "None recorded",
+            "No matching row"
+          ],
+          [
+            "Neutron",
+            "Jan to Nov 2026",
+            "0",
+            "0",
+            "None recorded",
+            "No matching row"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 7,800 kg example",
+      "paras": [
+        "Take a batch of twelve hypothetical 650 kg satellites. The total mass is 7,800 kg before the dispenser. At an assumed $55 million for one departure the allocation is about $4.58 million per spacecraft. If only ten are ready, the figure becomes $5.5 million each. That increase occurs without any change to the launch system.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Neutron flight budget at $55 million. Divide 55,000,000 dollars by the reference 13,000 kg to get $4,230.77 per kilogram. Substitute the example manifest of 7,800 kg. The same budget now works out to $7,051.28 per kilogram, or 1.67 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "13,000",
+            "100.00%",
+            "55,000,000 ÷ 13,000",
+            "4,230.77"
+          ],
+          [
+            "Three quarters of capacity",
+            "9,750",
+            "75.00%",
+            "55,000,000 ÷ 9,750",
+            "5,641.03"
+          ],
+          [
+            "Half of reference mass",
+            "6,500",
+            "50.00%",
+            "55,000,000 ÷ 6,500",
+            "8,461.54"
+          ],
+          [
+            "Example customer load",
+            "7,800",
+            "60.00%",
+            "55,000,000 ÷ 7,800",
+            "7,051.28"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "For a constellation team the largest uncertainty may be the cost of waiting for service. Ask for the deadline for moving the satellites to another vehicle and the cost of changing adapters. A second option has value when spacecraft are ready before the preferred launcher. Include that option fee explicitly when comparing bids.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 7,800 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/falcon-9/\">Falcon 9 Block 5</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Neutron mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Neutron supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that Rocket Lab USA will deliver 7,800 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a measured reuse interval?",
+      "a": "The selected launch records contain no such pair of flights. An interval needs two dated uses of one identified stage."
+    },
+    {
+      "q": "Does the $55 million assumption establish a list price?",
+      "a": "No. It is an input for comparing scenarios. Request the scope of an actual offer separately."
+    },
+    {
+      "q": "Can I use the Mars figure for a communications satellite?",
+      "a": "Only if the requested destination matches the stated case. A transfer to geostationary orbit needs a separate figure."
+    },
+    {
+      "q": "Why compare with Electron at all?",
+      "a": "The company filing describes both businesses. It helps distinguish existing launch sales from spending on the larger vehicle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Neutron design and destination figures",
+      "url": "https://rocketlabcorp.com/launch/neutron/",
+      "publisher": "Rocket Lab"
+    },
+    {
+      "title": "Rocket Lab FY2025 development discussion",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

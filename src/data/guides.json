@@ -1,5 +1,231 @@
 [
   {
+    "category": "Space Economics",
+    "image": "/images/orbital-launch-economics-rideshare-vs-dedicated-cost-per-kg.jpg",
+    "imageAlt": "NASA astronaut Frank Rubio installs a NanoRacks CubeSat deployer loaded with small satellites inside the station's Kibo module",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss069e004389",
+    "slug": "launch-growth-without-spacex",
+    "title": "Did orbital launches grow in 2026? Rebuild the comparison",
+    "excerpt": "The first eleven months show three fewer launches worldwide and nineteen more outside SpaceX. Trace both counts to the same set of orbital attempts.",
+    "readTime": "4 min read",
+    "updatedAt": "2026-12-21",
+    "keyFacts": [
+      {
+        "label": "World change",
+        "value": "−3 attempts"
+      },
+      {
+        "label": "SpaceX change",
+        "value": "−22 attempts"
+      },
+      {
+        "label": "All other providers",
+        "value": "+19 attempts"
+      }
+    ],
+    "worksheet": {
+      "columns": [
+        "Orbital attempts",
+        "Jan–Nov 2025",
+        "Jan–Nov 2026",
+        "Change",
+        "Growth"
+      ],
+      "rows": [
+        [
+          "SpaceX",
+          "152",
+          "130",
+          "−22",
+          "−14.5%"
+        ],
+        [
+          "Other providers",
+          "132",
+          "151",
+          "+19",
+          "+14.4%"
+        ],
+        [
+          "World",
+          "284",
+          "281",
+          "−3",
+          "−1.1%"
+        ]
+      ],
+      "links": [
+        {
+          "href": "/launches/2026/",
+          "label": "Inspect the matched launch windows"
+        },
+        {
+          "href": "/launches/2026/?exclude=1",
+          "label": "Repeat without SpaceX"
+        },
+        {
+          "href": "/vehicles/falcon-9/",
+          "label": "Check why vehicle counts differ"
+        },
+        {
+          "href": "https://thespacedevs.com/llapi",
+          "label": "Launch Library 2 source documentation"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "Choose what counts as a launch",
+        "paragraphs": [
+          "An operator asks whether the market for orbital launch services expanded. You open the annual comparison and see a decline. A colleague looking at everyone outside SpaceX sees double-digit growth. Both readings can come from exactly the same launch records. The disagreement begins with the universe of providers.",
+          "Use one orbital launch attempt as the counting unit. A rocket carrying dozens of satellites contributes one observation, just like a rocket carrying one observatory. A flight that fails still belongs in an activity count. To measure successful deliveries, start a separate worksheet with a different eligibility rule. Keep the two totals visibly labeled."
+        ]
+      },
+      {
+        "heading": "Freeze the clock before filtering",
+        "paragraphs": [
+          "This example uses the December 14, 2026 release of our Launch Library 2 comparison. The first window opens at midnight UTC on January 1, 2025 and ends just before December 1, 2025. Move both boundaries forward one year for the second window. December flights from either year stay outside. A later refresh can revise records, so retain the release date alongside an export.",
+          "Open the matched view above and clear any month, geography, site, family or vehicle selections. Group by provider. Save the underlying rows before making the exclusion. Check that the stable launch identifier appears once per attempt. Counting repeated schedule announcements or adding overlapping rocket families can inflate a total even when the dates look right."
+        ]
+      },
+      {
+        "heading": "Calculate the market movement",
+        "paragraphs": [
+          "Start with 284 attempts in the earlier window and 281 in the later one. Subtract the earlier figure from the later figure. The difference is negative three. Divide by the earlier 284 and multiply by 100. Rounding only at the end gives a decline of 1.1%.",
+          "The SpaceX row moves from 152 to 130. The difference of negative 22 amounts to a 14.5% decline relative to its own starting count. That fall exceeds the worldwide decline in magnitude. The rest of the table must therefore have offset some of it."
+        ]
+      },
+      {
+        "heading": "Remove one provider in both periods",
+        "paragraphs": [
+          "Subtract 152 from 284 to obtain 132. Then subtract 130 from 281 to obtain 151. The second count exceeds the first by 19. Using 132 as the denominator gives 14.4% growth. The exclusion link repeats this operation directly on the records. Excluding only Falcon 9 would leave other rockets from the same provider in the sample.",
+          "Add the two signed contributions back together. Negative 22 plus positive 19 equals negative three. This identity is a useful diagnostic whenever filters produce a surprise. Adding the two percentage changes would fail because each has a different starting population."
+        ]
+      },
+      {
+        "heading": "What can a procurement team conclude?",
+        "paragraphs": [
+          "The sample supports a statement about activity outside a large provider. It cannot show that nineteen additional launch slots became available to a particular customer. Some flights can serve internal programs. Vehicles differ in capacity, destination and eligibility. A prospective buyer should narrow the records to feasible providers and check whether the resulting sample still has enough observations for a useful comparison.",
+          "A second exercise is to repeat the calculation for one month. Write down the starting count first. If it is zero, report the change in attempts and leave the percentage blank. If it is small, show the counts beside any percentage. A single delayed flight can move across a month boundary without changing the annual picture."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "Defense Finance",
+    "image": "/images/how-to-analyze-defense-prime-sec-10k-filings.jpg",
+    "imageAlt": "Navy Secretary Ray Mabus tours the F-35 production line at Lockheed Martin's Fort Worth plant in December 2009, beside an F-35 landing gear assembly",
+    "imageCredit": "U.S. Navy/MC2 Kevin S. O'Brien (public domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_091218-N-5549O-103_Secretary_of_the_Navy_(SECNAV),_the_Honorable_Ray_Mabus,_receives_a_tour_of_the_production_line_of_the_U.S._Navy%27s_first-ever_stealth_fighter.jpg",
+    "slug": "reconcile-fiscal-year-sales",
+    "title": "How two $1 million filing differences cancel out",
+    "excerpt": "Reconcile four quarters with a Form 10-K, then see how an exact portfolio total can hide offsetting differences at GE Aerospace and TransDigm.",
+    "readTime": "4 min read",
+    "updatedAt": "2026-12-21",
+    "keyFacts": [
+      {
+        "label": "Common period",
+        "value": "FY2025"
+      },
+      {
+        "label": "Companies",
+        "value": "12"
+      },
+      {
+        "label": "Net sales difference",
+        "value": "$0"
+      }
+    ],
+    "worksheet": {
+      "columns": [
+        "USD millions",
+        "Quarterly sum",
+        "Annual filing",
+        "Annual less quarters"
+      ],
+      "rows": [
+        [
+          "GE Aerospace",
+          "45,856",
+          "45,855",
+          "−1"
+        ],
+        [
+          "TransDigm",
+          "8,830",
+          "8,831",
+          "+1"
+        ],
+        [
+          "All 12 issuers",
+          "443,077.045",
+          "443,077.045",
+          "0"
+        ]
+      ],
+      "links": [
+        {
+          "href": "/defense/#common",
+          "label": "Review the common fiscal year reconciliation"
+        },
+        {
+          "href": "/defense/financials/#GE",
+          "label": "Inspect GE quarterly sources"
+        },
+        {
+          "href": "/defense/financials/#TDG",
+          "label": "Inspect TransDigm quarterly sources"
+        },
+        {
+          "href": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+          "label": "GE Aerospace FY2025 Form 10-K"
+        },
+        {
+          "href": "https://www.sec.gov/Archives/edgar/data/1260221/000126022125000081/tdg-20250930.htm",
+          "label": "TransDigm FY2025 Form 10-K"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "heading": "An exact sum can hide an error",
+        "paragraphs": [
+          "Imagine importing quarterly sales into a spreadsheet for twelve aerospace and defense companies. The annual column comes from the same issuers’ Form 10-K filings. You total both columns and they match to the dollar. Is the reconciliation finished? Two rows in the fiscal 2025 sample show why it pays to check the individual differences first.",
+          "The comparison covers the twelve annual issuers on the scoreboard. Use the common fiscal year panel. A screen showing each company’s newest report can mix reporting years as soon as one company files ahead of its peers. That is a different question from the one answered here."
+        ]
+      },
+      {
+        "heading": "Match the dates and the identity",
+        "paragraphs": [
+          "Start with the SEC identifier, fiscal label and actual start and end dates. GE Aerospace’s fiscal 2025 ran from January 1 through December 31, 2025. TransDigm’s started on October 1, 2024 and ended on September 30, 2025. Both have the same fiscal label. They share only nine calendar months. That distinction matters when attributing growth to a particular event.",
+          "For each issuer select four consecutive fiscal quarters. Record the filing accession behind each value and the units of the original statement. Work in whole dollars where possible. Convert to millions only for display. A missing quarter should leave an open reconciliation even if the remaining three amounts are available."
+        ]
+      },
+      {
+        "heading": "Rebuild GE Aerospace",
+        "paragraphs": [
+          "Read GE’s quarterly revenue in millions of dollars. Add 9,935 and 11,023 to get 20,958 for the first half. Add 12,181 for the September period to reach 33,139. Finally include 12,717 for the December quarter. The four periods total 45,856.",
+          "The annual statement reports 45,855. Use annual less quarterly sum consistently across every row. GE therefore contributes negative one million dollars. If you rearrange the annual total and subtract the first three displayed quarters, you get 12,716. Keep that implied amount separate from the closing observation. A cumulative nine-month filing and three separately rounded amounts need not match exactly."
+        ]
+      },
+      {
+        "heading": "Repeat the exercise with a September close",
+        "paragraphs": [
+          "TransDigm reports 2,006, 2,150, 2,237 and 2,437 million dollars for its four fiscal periods in this worksheet. The first three sum to 6,393. Adding the closing period gives 8,830. The fiscal 2025 annual figure of 8,831 leaves positive one million under the same subtraction convention.",
+          "The two signed differences cancel. Their absolute magnitudes add to two million dollars. Keep both controls in the spreadsheet. The signed sum tells you the portfolio difference. Summing absolute values flags discrepancies that still require review. The observed precision is consistent with rounding, but the subtraction alone cannot identify its cause."
+        ]
+      },
+      {
+        "heading": "Check cash separately",
+        "paragraphs": [
+          "Across all twelve issuers the annual revenue total is $443,077,045,000. The separate operating cash reconciliation totals $46,869,852,000 with no residual for any issuer. Cash from operations is a flow. If a filing gives six or nine months of cumulative cash, subtract the prior cumulative amount to isolate the new period. A balance sheet cash figure is a point in time and should never be summed that way.",
+          "Before sharing the result, attach the fiscal dates, source links, unit convention and signed differences. A reader can then reproduce the reported totals and decide whether the two small residuals warrant further investigation. Preserve the observed values even when a spreadsheet could make both differences disappear by editing the last quarter."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "tsiolkovsky-rocket-equation-and-delta-v-budgets-explained",
     "title": "The Tsiolkovsky Rocket Equation & Delta-V Budgets Explained",
     "category": "Propulsion",

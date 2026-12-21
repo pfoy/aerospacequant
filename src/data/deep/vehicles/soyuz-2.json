@@ -1,0 +1,163 @@
+{
+  "slug": "soyuz-2",
+  "title": "Soyuz-2.1b: Separating Fregat flights from family totals",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Soyuz-2.1b / Fregat payload assumptions, orbital records and launch economics. Work through a 3,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Separating Fregat flights from family totals",
+      "paras": [
+        "Soyuz-2.1b can appear in launch records with an additional Fregat upper stage. The distinction matters for weather and navigation satellites because much of the work of reaching the requested orbit can occur after the lower rocket has completed its part of the flight. A family name alone does not identify the delivery service.",
+        "The ledger selection below includes the explicit Fregat and Fregat-M labels attached to Soyuz 2.1b. It excludes rows labeled only Soyuz 2.1b and those naming Volga. Those other launches may belong in a broader activity comparison. They cannot supply direct evidence about how often these two named upper stage configurations flew."
+      ]
+    },
+    {
+      "h": "What an upper stage contributes",
+      "paras": [
+        "ESA describes the MetOp launcher using four side boosters around a central core and an additional Fregat stage. For that specific weather mission the Fregat engine was to fire twice to reach a nominal altitude of 820 km. The example illustrates why an initial orbit and a delivered orbit can differ substantially on a single mission.",
+        "The same ESA description gives a 4.110 meter class fairing for the Soyuz/ST configuration. That historical reference should stay attached to the version described. The site’s rounded 4.1 meter assumption is useful for scale but cannot establish a modern clearance envelope for every vehicle with a Fregat stage.",
+        "The worksheet uses 8,200 kg as a generic low orbit reference. Reaching a high navigation orbit demands a different calculation. A buyer should obtain the mass available after the last planned burn, together with the injection tolerance, before comparing proposals."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "ESA reported that the fifth and sixth Galileo spacecraft reached an unintended elongated orbit on flight VS09 in August 2014. Engineers subsequently improved the orbit and obtained a navigation signal from the fifth satellite. Later spacecraft recovery and initial launch accuracy are distinct outcomes. That historical example sits outside both recent windows.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Soyuz-2.1b / Fregat selection below contains 4 attempts in the earlier window and 5 in the later one. The matched launch sites were Plesetsk Cosmodrome, Russian Federation, Vostochny Cosmodrome, Siberia, Russian Federation. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Soyuz 2.1b Fregat",
+            "Jan to Nov 2025",
+            "1",
+            "1",
+            "None recorded",
+            "2025-09-13"
+          ],
+          [
+            "Soyuz 2.1b Fregat-M",
+            "Jan to Nov 2025",
+            "3",
+            "3",
+            "None recorded",
+            "2025-03-02 to 2025-07-25"
+          ],
+          [
+            "Soyuz 2.1b Fregat",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-08-24"
+          ],
+          [
+            "Soyuz 2.1b Fregat-M",
+            "Jan to Nov 2026",
+            "4",
+            "4",
+            "None recorded",
+            "2026-02-05 to 2026-11-14"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 3,000 kg example",
+      "paras": [
+        "Take a hypothetical pair of 1,500 kg weather spacecraft. Together they weigh 3,000 kg. Splitting the modeled budget evenly assigns $24.25 million to each satellite before integration. This arithmetic says nothing about whether both satellites can reach the MetOp orbit together. A suitable dual adapter and mission-specific performance assessment would still be required.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Soyuz-2.1b / Fregat flight budget at $48.5 million. Divide 48,500,000 dollars by the reference 8,200 kg to get $5,914.63 per kilogram. Substitute the example manifest of 3,000 kg. The same budget now works out to $16,166.67 per kilogram, or 2.73 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "8,200",
+            "100.00%",
+            "48,500,000 ÷ 8,200",
+            "5,914.63"
+          ],
+          [
+            "Three quarters of capacity",
+            "6,150",
+            "75.00%",
+            "48,500,000 ÷ 6,150",
+            "7,886.18"
+          ],
+          [
+            "Half of reference mass",
+            "4,100",
+            "50.00%",
+            "48,500,000 ÷ 4,100",
+            "11,829.27"
+          ],
+          [
+            "Example customer load",
+            "3,000",
+            "36.59%",
+            "48,500,000 ÷ 3,000",
+            "16,166.67"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "An orbit correction can consume spacecraft propellant intended for later operations. A customer should compare the expected delivered orbit and the acceptable error range as well as payload mass. A low transport bill can lose its appeal if the satellite needs extra propulsion equipment or must spend months completing its own transfer.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 3,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/vega-c/\">Vega-C</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Soyuz-2.1b / Fregat mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Soyuz-2.1b / Fregat supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that Roscosmos / Progress RCC will deliver 3,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is every Soyuz-2 flight included here?",
+      "a": "No. The table requires an explicit 2.1b and Fregat family label. Other versions are excluded."
+    },
+    {
+      "q": "Did the Galileo example involve two launches?",
+      "a": "No. Two spacecraft shared the VS09 launch. Later recovery work occurred separately."
+    },
+    {
+      "q": "Does 820 km apply to all Fregat missions?",
+      "a": "No. ESA described that altitude for MetOp. The destination depends on customer requirements."
+    },
+    {
+      "q": "Can a satellite work after an inaccurate insertion?",
+      "a": "Sometimes. ESA documented a recovered Galileo signal. The answer depends on the orbit and spacecraft resources."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MetOp launcher and Fregat sequence",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/launcher",
+      "publisher": "ESA"
+    },
+    {
+      "title": "Recovery of the fifth Galileo satellite",
+      "url": "https://www.esa.int/Newsroom/Press_Releases/Galileo_satellite_recovered_and_transmitting_navigation_signals",
+      "publisher": "ESA"
+    }
+  ]
+}

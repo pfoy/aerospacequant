@@ -1,0 +1,171 @@
+{
+  "slug": "h3",
+  "title": "H3: Reading the configuration behind a Japanese launch",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare H3 (H3-24L) payload assumptions, orbital records and launch economics. Work through a 10,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Reading the configuration behind a Japanese launch",
+      "paras": [
+        "Japan’s H3 is a family of launch configurations developed by JAXA and Mitsubishi Heavy Industries. A customer looking at an Earth observation launch needs to distinguish the vehicle family from the assembly used on the day. The difference is visible in the short labels recorded beside each departure.",
+        "JAXA describes a choice of two or three LE-9 engines on the first stage, zero, two or four solid boosters and two fairing options. These choices allow a different balance between lift and the hardware required for each flight. A comparison that treats each H3 as physically identical misses the reason for offering the alternatives."
+      ]
+    },
+    {
+      "h": "What does the standard vehicle represent?",
+      "paras": [
+        "JAXA gives a length of 63 meters and a mass of 574 tons excluding payload for the standard H3-24L. The exclusion is important. Adding a 10 ton payload would give a simple combined mass of 584 tons under those assumptions. Dividing ten by 584 yields about 1.71% of the combined mass, slightly below the percentage obtained using the empty manifest as denominator.",
+        "The reference worksheet assumes a 16,500 kg low Earth orbit load. It is an economic scenario. The JAXA overview supplies configuration choices and a standard mass without guaranteeing this performance for an arbitrary altitude. For a mapping satellite ask for the target inclination and local crossing time along with the specified fairing.",
+        "A wider or taller instrument may force the choice of fairing before payload mass decides the propulsion configuration. For a first review, obtain dimensions with the antenna stowed. Reserve room for the adapter and the movement expected during ascent."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "JAXA’s flight record lists H3 flight three carrying the Advanced Land Observing Satellite 4 on July 1, 2024. That departure precedes the sample below. The newer ledger groups the shorter H3-24 designation separately from H3-22 and H3-30. It does not always specify the fairing. Avoid assigning the long version to a record whose suffix is missing.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The H3 (H3-24L) selection below contains 2 attempts in the earlier window and 3 in the later one. The matched launch sites were Tanegashima Space Center, Japan. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "H3-22",
+            "Jan to Nov 2025",
+            "1",
+            "1",
+            "None recorded",
+            "2025-02-02"
+          ],
+          [
+            "H3-24",
+            "Jan to Nov 2025",
+            "1",
+            "1",
+            "None recorded",
+            "2025-10-26"
+          ],
+          [
+            "H3-22",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-08-10"
+          ],
+          [
+            "H3-24",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-10-19"
+          ],
+          [
+            "H3-30",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-06-12"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 10,000 kg example",
+      "paras": [
+        "Imagine an agency assigning 10,000 kg to a combined pair of spacecraft. The hypothetical $55 million flight would allocate $27.5 million to each on an equal split. If one vehicle weighs 6,000 kg and the other 4,000 kg, a proportional allocation instead assigns $33 million and $22 million. The total stays unchanged.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed H3 (H3-24L) flight budget at $55 million. Divide 55,000,000 dollars by the reference 16,500 kg to get $3,333.33 per kilogram. Substitute the example manifest of 10,000 kg. The same budget now works out to $5,500.00 per kilogram, or 1.65 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "16,500",
+            "100.00%",
+            "55,000,000 ÷ 16,500",
+            "3,333.33"
+          ],
+          [
+            "Three quarters of capacity",
+            "12,375",
+            "75.00%",
+            "55,000,000 ÷ 12,375",
+            "4,444.44"
+          ],
+          [
+            "Half of reference mass",
+            "8,250",
+            "50.00%",
+            "55,000,000 ÷ 8,250",
+            "6,666.67"
+          ],
+          [
+            "Example customer load",
+            "10,000",
+            "60.61%",
+            "55,000,000 ÷ 10,000",
+            "5,500.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "An alternative launcher might share a departure with other Earth observation customers. Compare the dates on which both offers would begin producing useful images. A dedicated mission arriving before a short growing season could have more research value than a later shared departure. Quantify that timing benefit separately from the launch budget.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 10,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/ariane-6/\">Ariane 6 (A64)</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a H3 (H3-24L) mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for H3 (H3-24L) supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that JAXA / Mitsubishi Heavy Industries will deliver 10,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does every H3 have solid boosters?",
+      "a": "No. JAXA describes a configuration without them. The family also includes two and four booster options."
+    },
+    {
+      "q": "Is 574 tons an allowance for cargo?",
+      "a": "No. It is the mass of the standard vehicle excluding its payload. The satellite allowance is much smaller."
+    },
+    {
+      "q": "Was ALOS-4 launched in either sample window?",
+      "a": "No. JAXA records it in July 2024. The table covers later activity."
+    },
+    {
+      "q": "Does the ledger confirm the long fairing?",
+      "a": "Only an explicit configuration can support that conclusion. A shortened H3-24 label leaves the fairing unspecified."
+    }
+  ],
+  "sources": [
+    {
+      "title": "H3 configurations and standard vehicle",
+      "url": "https://global.jaxa.jp/projects/rockets/h3/",
+      "publisher": "JAXA"
+    },
+    {
+      "title": "Launch records including ALOS-4",
+      "url": "https://global.jaxa.jp/projects/result.html",
+      "publisher": "JAXA"
+    }
+  ]
+}

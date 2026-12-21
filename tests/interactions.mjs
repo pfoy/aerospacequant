@@ -453,3 +453,6 @@ assert.equal(stored.get(v2),exportText)
 await filePicker.onchange()
 assert.match(q('#empty').textContent,/Import failed/)
 assert.equal(stored.get(v2),exportText)
+
+import {checkCalculators} from './calculators.mjs'
+checkCalculators(process.argv[2])

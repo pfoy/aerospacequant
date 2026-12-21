@@ -1,0 +1,156 @@
+{
+  "slug": "hii",
+  "title": "Huntington Ingalls: Why shipyard funding shares differ",
+  "updated": "2026-12-21",
+  "metaDescription": "Check HII fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "Why shipyard funding shares differ",
+      "paras": [
+        "Huntington Ingalls builds and maintains naval ships for the US government. It also sells technical services through Mission Technologies. A ship under construction can absorb material, engineering and labor over many reporting periods before its delivery appears in a fleet announcement. Counting completed vessels would miss much of the activity generating revenue today.",
+        "The 2025 filing highlights execution challenges on carrier construction and the Virginia class submarine program at Newport News. The financial question is how much additional effort remains to reach acceptance. A change in that estimate can affect reported profitability while the customer still wants every ship under contract."
+      ]
+    },
+    {
+      "h": "Compare the two yards on the same basis",
+      "paras": [
+        "At Ingalls, $14,925 million of funded work and $2,856 million of unfunded work yield a funded share of about 84%. Newport News had slightly more funded dollars at $15,337 million but also carried $14,588 million unfunded. Its funded share was only about 51%. The larger yard by total order value had a much smaller fraction covered by funding.",
+        "Use the same method for Mission Technologies. Dividing $1,723 million by $5,433 million gives about 32%. The mix matters because the group percentage can fall simply when work shifts toward a business with a smaller funded fraction. Check changes inside each division before attributing a group movement to new budget decisions."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "The end of 2024 showed $48,713 million. Over the next year the balance grew by $4,426 million. Funded orders increased by $4,563 million while the unfunded component decreased by $137 million. Those signed changes reconcile to the total movement.",
+        "At 2025-12-31, HII reported $53,139 million in backlog. Scale that balance by the $12,484 million of sales earned over fiscal 2025. The calculation is 53,139 ÷ 12,484 = 4.26 times annual revenue. At half that historical sales pace the same balance would represent 8.51 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Newport News alone accounted for $29,925 million of the closing total. Dividing that figure by the group’s revenue would mix two different scopes. Use consolidated orders with consolidated sales for the comparison here."
+      ]
+    },
+    {
+      "h": "The HII cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $605 million. Keep its sign when dividing by $12,484 million in revenue. The result is a 4.85% net margin. Next, substitute operating cash flow of $1,196 million in the numerator. The cash margin comes to 9.58%.",
+        "Divide 1,196 by 605 to get 1.98 dollars of operating cash for each dollar of net profit. The gap of $591 million is operating cash less net income. Compare <a href=\"/defense/gd/\">General Dynamics</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "605 ÷ 12,484",
+            "4.85%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "1,196 ÷ 12,484",
+            "9.58%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "1,196 − (605)",
+            "$591 million"
+          ],
+          [
+            "Difference between the two margins",
+            "9.58% minus 4.85%",
+            "4.73 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did HII generate or use cash?",
+      "paras": [
+        "The June quarter more than reversed the first quarter outflow. Operations had generated $428 million cumulatively at midyear, before a comparatively small September inflow and stronger finish. The pattern illustrates why a single shipyard payment can matter when assessing quarterly cash conversion.",
+        "The largest spread within FY2025 runs from -$395 million in Q1 to $823 million in Q2, a difference of $1,218 million. Over the same pair of quarters sales moved from $2,734 million to $3,082 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "2,734",
+            "-395",
+            "-14.45%",
+            "-395"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "3,082",
+            "823",
+            "26.70%",
+            "428"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "3,192",
+            "118",
+            "3.70%",
+            "546"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "3,476",
+            "650",
+            "18.70%",
+            "1,196"
+          ],
+          [
+            "FY2025 filing",
+            "12,484",
+            "1,196",
+            "9.58%",
+            "1,196"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#HII\">HII quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives $546 million. Subtract that nine-month flow from $1,196 million in the annual statement. The implied closing quarter contributes $650 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four HII revenue amounts total $12,484 million. The closing quarter accounts for 27.84% of the year. Multiplying its sales by four instead would give $13,904 million, a difference of $1,420 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I count new awards as the increase in backlog?",
+      "a": "No. Work performed reduces the outstanding amount. Adjustments to prior orders can also move the balance."
+    },
+    {
+      "q": "Is Mission Technologies a third shipyard?",
+      "a": "No. HII presents it as a separate technology business. Keep its contracts separate when comparing the two builders."
+    },
+    {
+      "q": "Which dates belong to HII fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-02-05."
+    },
+    {
+      "q": "Can I use the HII cash figure as free cash flow?",
+      "a": "No. The $1,196 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Huntington Ingalls FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000006/hii-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "HII third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1501585/000150158525000112/0001501585-25-000112-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

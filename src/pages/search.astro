@@ -10,7 +10,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   </div>
 
   <div class="filter-bar">
-    <input id="site-search-input" type="search" placeholder="Search Falcon 9, Rocket Lab, ISS, Lockheed, Delta-V, Mach, FSPL..." autofocus />
+    <input aria-label="Search AerospaceQuant" id="site-search-input" type="search" placeholder="Search Falcon 9, Rocket Lab, ISS, Lockheed, Delta-V, Mach, FSPL..." autofocus />
   </div>
   <div id="site-search-results" class="grid-2"></div>
 
@@ -23,25 +23,34 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .then((r) => r.json())
       .then((data) => {
         docs = data;
-        render('');
-      });
+        render(input.value);
+      }).catch(() => { resultsEl.textContent = 'Search is unavailable. Reload to try again.'; });
 
     function render(q) {
       const term = (q || '').trim().toLowerCase();
-      const matches = !term
-        ? docs.slice(0, 12)
-        : docs.filter((d) => (d.title + ' ' + d.excerpt + ' ' + d.type).toLowerCase().includes(term));
-
-      if (!matches.length) {
-        resultsEl.innerHTML = '<div class="card"><p style="margin:0;">No matching pages found. Try another aerospace keyword.</p></div>';
-        return;
+      const exact = (doc) => doc.keywords?.some(k => k.toLowerCase() === term);
+      const matches = term
+        ? docs.filter(d => exact(d) || [d.title, d.excerpt, d.type].join(' ').toLowerCase().includes(term))
+            .sort((a,b) => Number(!!exact(b)) - Number(!!exact(a)))
+        : docs.slice(0, 12);
+      resultsEl.replaceChildren();
+      if (!matches.length) resultsEl.textContent = 'No matching pages found. Try another aerospace keyword.';
+      for (const match of matches) {
+        const card = document.createElement('div');
+        card.className = 'card';
+        const badge = document.createElement('span');
+        badge.className = 'badge badge-teal';
+        badge.textContent = match.type;
+        const heading = document.createElement('h3');
+        const link = document.createElement('a');
+        link.href = match.url;
+        link.textContent = match.title;
+        heading.append(link);
+        const description = document.createElement('p');
+        description.textContent = match.excerpt;
+        card.append(badge, heading, description);
+        resultsEl.append(card);
       }
-      resultsEl.innerHTML = matches
-        .map(
-          (m) =>
-            `<div class="card"><span class="badge badge-teal" style="margin-bottom:8px;">${m.type}</span><h3><a href="${m.url}" style="color:var(--ink);">${m.title}</a></h3><p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">${m.excerpt}</p></div>`
-        )
-        .join('');
     }
 
     input.addEventListener('input', (e) => render(e.target.value));

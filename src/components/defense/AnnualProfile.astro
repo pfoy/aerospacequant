@@ -90,7 +90,7 @@ const jsonLd = [
 const deep = getDeep('defense', company.ticker.toLowerCase());
 ---
 
-<BaseLayout title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={jsonLd}>
+<BaseLayout noindex={!deep} title={deep?.title ?? pageTitle} description={deep?.metaDescription ?? pageDesc} jsonLd={deep ? {...jsonLd, headline:deep.title, description:deep.metaDescription, dateModified:deep.updated} : jsonLd}>
   <div class="page-header">
     <p class="eyebrow">
       <a href="/defense/companies/">Company directory</a> / <a href="/defense/">Defense Primes 10-K</a> / {profile.exchange}: {company.ticker} &middot; CIK {company.cik}
@@ -104,7 +104,7 @@ const deep = getDeep('defense', company.ticker.toLowerCase());
     <a href="#quarters">Quarterly results and annual reconciliation</a>
     <h1>{company.name} ({company.ticker}) SEC 10-K Profile</h1>
     <p class="lead">{profile.summary}</p>
-    <p><a href={company.filingUrl}>FY{company.fiscalYear} filing</a> · {company.fiscalYearStart} through {company.fiscalYearEnd} · <a href={'/defense/financials/#'+company.ticker}>Quarterly results</a> · <a href="/defense/#common">Common fiscal year comparison</a></p>
+    <p><a href={company.filingUrl}>{company.ticker} FY{company.fiscalYear} filing</a> · {company.fiscalYearStart} through {company.fiscalYearEnd} · <a href={'/defense/financials/#'+company.ticker}>Quarterly results</a> · <a href="/defense/#common">Common fiscal year comparison</a></p>
     {company.ticker==='LHX' && company.accession==='0000202058-26-000015' && <p>The annual statement reports $21,865 million in revenue. We use its full fiscal year because the structured revenue entry carries a fourth-quarter start date.</p>}
   </div>
 

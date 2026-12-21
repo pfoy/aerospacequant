@@ -1,61 +1,54 @@
 ---
+import CalculatorCheck from '../../components/CalculatorCheck.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { PHYSICAL_FACTS } from '../../data/facts';
 
 const RE_EFF = PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.value;
 const RE_TRUE = PHYSICAL_FACTS.EARTH_MEAN_RADIUS_KM.value;
 
-const tacticalScenarios = [
-  { scenario: 'Destroyer Mast (25 m) vs. Sea-Skimmer (15 m)', hr: 25, ht: 15, rfKm: 36.6, rfNm: 19.8, optKm: 31.7, reactionM2: '54 sec' },
-  { scenario: 'Destroyer Mast (25 m) vs. Subsonic Cruise (100 m)', hr: 25, ht: 100, rfKm: 61.8, rfNm: 33.4, optKm: 53.5, reactionM2: '91 sec' },
-  { scenario: 'Patriot / LTAMDS Ground Radar (12 m) vs. Jet (3,000 m)', hr: 12, ht: 3000, rfKm: 240.1, rfNm: 129.6, optKm: 207.9, reactionM2: '353 sec' },
-  { scenario: 'E-2D / AWACS Airborne Radar (9,000 m) vs. Sea-Skimmer (15 m)', hr: 9000, ht: 15, rfKm: 407.1, rfNm: 219.8, optKm: 352.6, reactionM2: '599 sec' },
-  { scenario: 'Destroyer Mast (25 m) vs. High-Altitude Bomber (12,000 m)', hr: 25, ht: 12000, rfKm: 472.2, rfNm: 255.0, optKm: 409.0, reactionM2: '694 sec' },
-];
 ---
 
 <BaseLayout
   title="Radar Horizon Distance & RF Line-of-Sight Calculator"
-  description="Calculate ITU-R P.834 4/3-Earth atmospheric RF radar horizon, geometric optical horizon, and combined radar-to-target detection distance in km, nautical miles, and statute miles."
+  description="Calculate ITU-R P.834 4/3-Earth atmospheric RF radar horizon, geometric optical horizon, and combined line-of-sight distance in km, nautical miles, and statute miles."
 >
   <div class="page-header">
-    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Defense RF &amp; Sensors</p>
+    <p class="eyebrow"><a href="/calculators/">Calculators</a> / Radio propagation</p>
     <h1>Radar Horizon Distance &amp; Line-of-Sight Calculator</h1>
     <p class="lead">
-      Evaluates standard tropospheric RF refraction per ITU-R P.834 using the 4/3 effective Earth radius (<code>R<sub>eff</sub> = {RE_EFF} km</code>) to compute exact radar-to-target line-of-sight range: <code>d<sub>radar</sub> &approx; 4.124 &times; (&radic;h<sub>r</sub> + &radic;h<sub>t</sub>)</code> km.
+      Evaluates standard tropospheric RF refraction per ITU-R P.834 using the 4/3 effective Earth radius (<code>R<sub>eff</sub> = {RE_EFF} km</code>) to compute an approximate radio horizon using <code>d<sub>radar</sub> &approx; 4.124 &times; (&radic;h<sub>r</sub> + &radic;h<sub>t</sub>)</code> km.
     </p>
   </div>
 
   <div class="calc-grid" style="margin-bottom:28px;">
     <div class="card">
-      <h3 style="margin-bottom:14px;">Radar &amp; Target Geometry</h3>
+      <h3 style="margin-bottom:14px;">Antenna heights</h3>
       <div class="field">
-        <label for="preset">Tactical Scenario Preset</label>
+        <label for="preset">Observation scenario</label>
         <select id="preset">
           <option value="custom">Custom Heights</option>
-          <option value="25,15" selected>Aegis Destroyer Mast (25 m) vs. Sea-Skimming Missile (15 m)</option>
-          <option value="25,10000">Aegis Destroyer Mast (25 m) vs. High-Altitude Aircraft (10,000 m)</option>
-          <option value="9000,15">E-2D / AWACS Airborne Radar (9,000 m) vs. Low Target (15 m)</option>
-          <option value="12,3000">Ground Patriot / LTAMDS Radar (12 m) vs. Cruise Target (3,000 m)</option>
-          <option value="500,400000">Mountain Tracking Radar (500 m) vs. LEO Satellite (400 km)</option>
+          <option value="25,15" selected>Harbor tower and vessel (25 m, 15 m)</option>
+          <option value="12,3000">Airport and survey aircraft (12 m, 3,000 m)</option>
+          <option value="100,100">Two hilltop stations (100 m each)</option>
         </select>
       </div>
       <div class="field">
         <label for="hr">Radar Antenna Height h<sub>r</sub> (meters above MSL)</label>
-        <input id="hr" type="number" value="25" min="0" max="500000" step="1" />
+        <input id="hr" type="number" value="25" min="0" max="500000" step="any" />
       </div>
       <div class="field">
-        <label for="ht">Target Altitude h<sub>t</sub> (meters above MSL)</label>
-        <input id="ht" type="number" value="15" min="0" max="1000000" step="5" />
+        <label for="ht">Receiver height h<sub>t</sub> (meters above MSL)</label>
+        <input id="ht" type="number" value="15" min="0" max="1000000" step="any" />
       </div>
     </div>
 
     <div class="result-panel">
+      <CalculatorCheck />
       <div class="kpi-label">Total RF Radar Horizon (4/3 Earth Model)</div>
       <div class="result-big" id="out-rf-km">36.6 km</div>
       <div class="result-row">
         <span>Total RF Range (Nautical Miles)</span>
-        <span id="out-rf-nm">19.8 NM</span>
+        <span id="out-rf-nm">19.7 NM</span>
       </div>
       <div class="result-row">
         <span>Total RF Range (Statute Miles)</span>
@@ -70,84 +63,25 @@ const tacticalScenarios = [
         <span id="out-hr-only">20.6 km</span>
       </div>
       <div class="result-row">
-        <span>Target-Only Horizon to Surface</span>
+        <span>Receiver-only Horizon to Surface</span>
         <span id="out-ht-only">16.0 km</span>
       </div>
     </div>
   </div>
 
-  <div class="section-head">
-    <h2>Tactical Naval, Ground &amp; Airborne Radar Horizon Benchmarks</h2>
-    <a href="/defense/rtx/" class="section-link">RTX Radar &amp; Air Defense Profile &rarr;</a>
-  </div>
-  <div class="table-wrap" style="margin-bottom:28px;">
-    <table>
-      <thead>
-        <tr>
-          <th>Engagement Geometry</th>
-          <th class="num">h<sub>r</sub> (m)</th>
-          <th class="num">h<sub>t</sub> (m)</th>
-          <th class="num">RF Horizon (km)</th>
-          <th class="num">RF (NM)</th>
-          <th class="num">Optical (km)</th>
-          <th class="num">Time @ Mach 2</th>
-        </tr>
-      </thead>
-      <tbody>
-        {tacticalScenarios.map((s) => (
-          <tr>
-            <td style="font-weight:700;">{s.scenario}</td>
-            <td class="num">{s.hr.toLocaleString()}</td>
-            <td class="num">{s.ht.toLocaleString()}</td>
-            <td class="num" style="font-weight:700;color:var(--teal);">{s.rfKm.toFixed(1)}</td>
-            <td class="num">{s.rfNm.toFixed(1)}</td>
-            <td class="num">{s.optKm.toFixed(1)}</td>
-            <td class="num">{s.reactionM2}</td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
-
-  <div class="grid-2" style="margin-bottom:28px;">
-    <div class="card prose" style="max-width:none;">
-      <h2>4/3-Earth Refraction Physics &amp; Worked Naval Example</h2>
-      <p>
-        In a vacuum, electromagnetic waves travel in straight lines and are blocked by Earth's spherical curvature at the geometric optical horizon <code>d<sub>opt</sub> = &radic;(2 R<sub>E</sub> h<sub>r</sub> + h<sub>r</sub><sup>2</sup>) + &radic;(2 R<sub>E</sub> h<sub>t</sub> + h<sub>t</sub><sup>2</sup>)</code>, where <code>R<sub>E</sub> = {RE_TRUE} km</code>.
-      </p>
-      <p>
-        Inside Earth's standard troposphere, air density and water-vapor refractivity decrease with altitude, causing microwave radar rays to curve gently downward toward the surface. Under ITU-R Recommendation P.834, engineers model this downward bending by replacing Earth's physical radius with an effective radius <code>k &times; R<sub>E</sub></code> where <code>k = 4/3</code> (<code>R<sub>eff</sub> = {RE_EFF} km</code>), extending RF detection range by <code>&radic;(4/3) &approx; 1.155</code> (+15.5%) beyond optical line-of-sight.
-      </p>
-      <p style="margin-bottom:0;">
-        <strong>Worked Naval Example (Destroyer vs. Sea-Skimmer):</strong> An Arleigh Burke-class Aegis SPY-6 array mounted at <code>h<sub>r</sub> = 25 m</code> has a surface RF horizon of <code>4.124 &times; &radic;25 = 20.6 km</code>. A sea-skimming anti-ship missile flying at <code>h<sub>t</sub> = 15 m</code> adds <code>4.124 &times; &radic;15 = 16.0 km</code>, yielding a total detection horizon of <strong>36.6 km (19.8 NM)</strong>. Against a Mach 2.0 sea-skimmer (~680 m/s at sea level), the ship's own mast radar gets only <strong>54 seconds</strong> of warning from horizon break to impact.
-      </p>
-    </div>
-
-    <div class="card prose" style="max-width:none;">
-      <h2>Over-the-Horizon Solutions &amp; Propagation Anomalies</h2>
-      <p>
-        Because Earth's curvature caps surface radar range regardless of transmitter power, modern integrated air and missile defense (IAMD) architectures overcome the radar horizon through four operational methods:
-      </p>
-      <ul>
-        <li><strong>Airborne Early Warning (AEW) &amp; Cooperative Engagement (CEC):</strong> Elevating an AESA radar to 9,000 m on an E-2D Hawkeye pushes the RF horizon against a 15 m sea-skimmer from 36.6 km out to <strong>407.1 km (219.8 NM)</strong>, multiplying defense reaction time by more than 11x.</li>
-        <li><strong>LEO Missile-Tracking Satellites:</strong> Space-based infrared and radar constellations (such as the Space Development Agency Tracking Layer built by <a href="/defense/lhx/">L3Harris</a> and <a href="/defense/lmt/">Lockheed Martin</a>) look downward from 1,000 km altitude, eliminating terrestrial horizon masking against hypersonic glide vehicles.</li>
-        <li><strong>Marine Evaporation Ducting:</strong> Over warm oceans, sharp humidity inversions near the sea surface can trap X-band microwave energy in an atmospheric waveguide, temporarily extending low-altitude radar range well beyond the standard 4/3-Earth model.</li>
-        <li><strong>Radar Equation Power Limit:</strong> Horizon distance is strictly a geometric ceiling. Detecting a low-observable (stealth) target with a 0.001 m<sup>2</sup> Radar Cross Section (RCS) may still be limited by signal-to-noise ratio well inside the geometric radar horizon.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2 style="font-size:1.15rem;margin-bottom:10px;">Primary Standards &amp; Related AerospaceQuant Tools</h2>
-    <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
-      <li style="margin-bottom:6px;">
-        <strong>Tropospheric Refraction Standard:</strong> <a href={PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.sourceUrl} target="_blank" rel="noopener noreferrer">{PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.sourceName}</a> (4/3 effective Earth radius <code>{RE_EFF} km</code>).
-      </li>
-      <li style="margin-bottom:6px;">
-        <strong>Related Defense RF &amp; Prime Tools:</strong> Compute microwave path loss with our <a href="/calculators/satellite-link-budget/">Satellite RF Link Budget Calculator</a>, or inspect defense radar primes <a href="/defense/rtx/">RTX</a>, <a href="/defense/lmt/">Lockheed Martin</a>, <a href="/defense/noc/">Northrop Grumman</a>, and <a href="/defense/hii/">Huntington Ingalls</a>.
-      </li>
-    </ul>
-  </div>
+  <section class="prose">
+    <h2>Can two coastal stations see each other?</h2>
+    <p>A harbor tower has an antenna 25 meters above sea level. A vessel carries a receiver 15 meters above the same surface. Each end can see some distance to its own horizon. Adding those two distances gives the longest direct path under the selected model. A coastline, cranes or hills can shorten the useful path considerably.</p>
+    <h2>Reproduce the geometry</h2>
+    <p>Imagine a straight line from the tower just touching a spherical Earth. A radius to the point of contact makes a right angle with the line. The long side of the triangle is the radius plus the antenna height. By the Pythagorean theorem the tangent distance is the square root of (2Rh + h²). Convert heights to kilometers before multiplying by the radius in kilometers. Repeat for the receiver and add the two results.</p>
+    <p>With a mean Earth radius near 6,371 km, heights of 0.025 km and 0.015 km give about 17.85 km and 13.82 km. Their sum rounds to 31.7 km. That is the straight line result. For a standard radio approximation substitute an effective radius of {RE_EFF} km. The combined distance increases to about 36.6 km. Both readings use the same physical towers.</p>
+    <h2>What happens when one end moves?</h2>
+    <p>Enter zero for one antenna to isolate the contribution of the other. Swap the heights and the total stays the same. Near the surface the squared height term is small compared with twice the radius times the height. This makes distance approximately proportional to the square root of height. Doubling a tower’s contribution requires roughly four times the original height. The other end’s contribution stays fixed.</p>
+    <h2>Where the approximation breaks down</h2>
+    <p>Temperature and humidity gradients change how radio waves bend. The effective radius is a conventional near-surface approximation. A single uniform atmosphere is particularly unrealistic for a path extending to space. For high spacecraft use the geometric result only as a first screen and obtain the actual station elevation angle from orbital data.</p>
+    <p>Line of sight alone cannot establish reception. Check the antenna pattern, obstructions, wavelength and receiver sensitivity separately. The <a href="/calculators/satellite-link-budget/">free-space loss calculator</a> shows how distance affects ideal signal loss. Even a path shorter than the horizon can perform poorly when terrain intrudes into the space around the direct ray.</p>
+    <p>Read the <a href={PHYSICAL_FACTS.RADAR_EFFECTIVE_EARTH_RADIUS_KM.sourceUrl}>ITU guidance on tropospheric refraction</a> for the assumptions behind the effective Earth radius.</p>
+  </section>
 
   <script is:inline define:vars={{ RE_EFF, RE_TRUE }}>
     const presetEl = document.getElementById('preset');
@@ -155,8 +89,9 @@ const tacticalScenarios = [
     const htEl = document.getElementById('ht');
 
     function calcHorizon() {
-      const hr = Math.max(0, parseFloat(hrEl.value) || 0);
-      const ht = Math.max(0, parseFloat(htEl.value) || 0);
+      if (!validExample()) return;
+      const hr = hrEl.valueAsNumber;
+      const ht = htEl.valueAsNumber;
 
       const hrKm = hr / 1000;
       const htKm = ht / 1000;

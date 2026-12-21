@@ -1,0 +1,147 @@
+{
+  "slug": "new-glenn",
+  "title": "New Glenn: When fairing width matters more than mass",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare New Glenn payload assumptions, orbital records and launch economics. Work through a 24,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "When fairing width matters more than mass",
+      "paras": [
+        "Blue Origin flies New Glenn from Cape Canaveral. Its distinctive feature for a satellite manufacturer is the seven-meter fairing. A wide observatory or a rack of communications satellites can reach a packaging limit long before the launcher runs out of lifting capacity.",
+        "Imagine two circular cross sections with diameters of seven and five meters. The area ratio is the square of seven divided by five, or 1.96. This explains why a modest increase in diameter attracts attention. It does not establish that twice as many spacecraft fit. The curved nose, attachment points, clearance for motion and the central support all take space."
+      ]
+    },
+    {
+      "h": "Which New Glenn does the mass figure describe?",
+      "paras": [
+        "Blue Origin gives the original vehicle a low Earth orbit capacity of 45 metric tons and describes more than 13 metric tons to geostationary transfer orbit. The reference card uses 13,000 kg as a round comparison point. Neither number should be carried over to a different New Glenn configuration simply because it shares a family name.",
+        "For a broadband constellation the useful question is how many satellites can separate safely in the requested orbit. For a single large communications satellite, ask how much propulsion the satellite needs after separation. A higher energy delivery can preserve spacecraft propellant, so comparing only the number of kilograms launched can reverse the apparent advantage.",
+        "A second geometry check is to sketch the release sequence. A satellite that fits neatly beside another on the ground may lack a clear path off its support rail in space. Check each release with the neighboring spacecraft still attached."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "On January 16, 2025 the first New Glenn reached its intended orbit. Blue Origin reported two successful second-stage burns and reception of Blue Ring Pathfinder data. It also reported losing the booster during descent. These statements are consistent. The destination of the spacecraft and recovery of the first stage belong in separate columns. The later failure in the sample below is a different flight.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The New Glenn selection below contains 2 attempts in the earlier window and 1 in the later one. The matched launch sites were Cape Canaveral SFS, FL, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "New Glenn",
+            "Jan to Nov 2025",
+            "2",
+            "2",
+            "None recorded",
+            "2025-01-16 to 2025-11-13"
+          ],
+          [
+            "New Glenn",
+            "Jan to Nov 2026",
+            "1",
+            "0",
+            "Failure",
+            "2026-04-19"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 24,000 kg example",
+      "paras": [
+        "Take a hypothetical batch of thirty satellites weighing 800 kg each. Multiplication gives 24,000 kg before the dispenser. Keeping that support structure out of the denominator measures transport cost per useful spacecraft kilogram. Its physical mass still counts against performance.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed New Glenn flight budget at $110 million. Divide 110,000,000 dollars by the reference 45,000 kg to get $2,444.44 per kilogram. Substitute the example manifest of 24,000 kg. The same budget now works out to $4,583.33 per kilogram, or 1.88 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "45,000",
+            "100.00%",
+            "110,000,000 ÷ 45,000",
+            "2,444.44"
+          ],
+          [
+            "Three quarters of capacity",
+            "33,750",
+            "75.00%",
+            "110,000,000 ÷ 33,750",
+            "3,259.26"
+          ],
+          [
+            "Half of reference mass",
+            "22,500",
+            "50.00%",
+            "110,000,000 ÷ 22,500",
+            "4,888.89"
+          ],
+          [
+            "Example customer load",
+            "24,000",
+            "53.33%",
+            "110,000,000 ÷ 24,000",
+            "4,583.33"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "Suppose the wider fairing eliminates a second flight for the last group of satellites. Compare the total program bill including both dispensers in the competing case. Then ask how much longer the customer would wait to assemble one large batch. Delaying the first spacecraft may cost more than the saving on launch.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 24,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/falcon-heavy/\">Falcon Heavy</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a New Glenn mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for New Glenn supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that Blue Origin will deliver 24,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does seven meters describe usable width?",
+      "a": "It describes the fairing class. Use an approved payload envelope to determine actual clearance."
+    },
+    {
+      "q": "Did the first flight reach orbit?",
+      "a": "Yes. The upper stage achieved its objective even though the returning first stage was lost."
+    },
+    {
+      "q": "Is a 45 ton load available to a transfer orbit?",
+      "a": "No. The larger value describes low Earth orbit. Blue Origin quotes a separate transfer figure."
+    },
+    {
+      "q": "Can a single launch fill several orbital planes?",
+      "a": "That depends on the deployment plan. Extra maneuvers and drift time may be needed after separation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "New Glenn vehicle and fairing",
+      "url": "https://www.blueorigin.com/new-glenn",
+      "publisher": "Blue Origin"
+    },
+    {
+      "title": "NG-1 flight report",
+      "url": "https://www.blueorigin.com/news/new-glenn-ng-1-mission",
+      "publisher": "Blue Origin"
+    }
+  ]
+}

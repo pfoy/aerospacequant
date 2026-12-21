@@ -1,0 +1,155 @@
+{
+  "slug": "vulcan-centaur",
+  "title": "Vulcan Centaur: Reading the six-booster performance table",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Vulcan Centaur (VC6) payload assumptions, orbital records and launch economics. Work through a 22,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Reading the six-booster performance table",
+      "paras": [
+        "United Launch Alliance offers Vulcan Centaur with zero, two, four or six solid boosters. For a customer comparing flights, the performance table has two independent choices. Select a booster count and then select the orbit. A headline that says only Vulcan can describe very different missions.",
+        "The certification flight carrying Astrobotic’s Peregrine lunar lander used a VC2S. That designation points to a different row from the six-booster example here. A lunar transfer also requires a different column. Using the largest low orbit figure to infer what Peregrine could have weighed would combine two unrelated assumptions."
+      ]
+    },
+    {
+      "h": "Why two different transfer ratings appear",
+      "paras": [
+        "ULA lists 14,500 kg to geostationary transfer orbit for the standard six-solid arrangement. Its separate upgrade row lists 15,300 kg. Both rows show 27,200 kg for the reference low orbit. A comparison that checks only low orbit will miss the distinction entirely. The payload fairing has a nominal diameter of 5.4 meters.",
+        "The reference destination is a circular orbit at 200 km and 28.7 degrees. For the six-booster vehicle ULA also gives 25,800 kg at 407 km and 51.6 degrees and 23,900 kg at 200 km in a polar orbit. Moving from the reference to the polar column takes away 3,300 kg even though altitude stays the same.",
+        "Even the term transfer orbit deserves a closer look. ULA specifies a low point of 185 km, a high point of 35,786 km and an inclination of 27 degrees. Different target conditions would change the comparison."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "Look at the configuration names before interpreting the outcomes. A VC4S result tells us about a four-booster flight. Grouping it with VC6L increases the sample but changes the question to family experience. The ledger’s outcome refers to the launch. The later operation of an independently controlled lunar lander would require its own record.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Vulcan Centaur (VC6) selection below contains 1 attempts in the earlier window and 2 in the later one. The matched launch sites were Cape Canaveral SFS, FL, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Vulcan VC4S",
+            "Jan to Nov 2025",
+            "1",
+            "1",
+            "None recorded",
+            "2025-08-13"
+          ],
+          [
+            "Vulcan VC4S",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-02-12"
+          ],
+          [
+            "Vulcan VC6L",
+            "Jan to Nov 2026",
+            "1",
+            "0",
+            "Failure",
+            "2026-11-15"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 22,000 kg example",
+      "paras": [
+        "Consider a hypothetical 22,000 kg spacecraft stack. It falls below the six-booster limit in all three low orbit columns, with the smallest margin in the polar case. Subtracting the stack from 23,900 kg leaves 1,900 kg before any additional allowances.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Vulcan Centaur (VC6) flight budget at $110 million. Divide 110,000,000 dollars by the reference 27,200 kg to get $4,044.12 per kilogram. Substitute the example manifest of 22,000 kg. The same budget now works out to $5,000.00 per kilogram, or 1.24 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "27,200",
+            "100.00%",
+            "110,000,000 ÷ 27,200",
+            "4,044.12"
+          ],
+          [
+            "Three quarters of capacity",
+            "20,400",
+            "75.00%",
+            "110,000,000 ÷ 20,400",
+            "5,392.16"
+          ],
+          [
+            "Half of reference mass",
+            "13,600",
+            "50.00%",
+            "110,000,000 ÷ 13,600",
+            "8,088.24"
+          ],
+          [
+            "Example customer load",
+            "22,000",
+            "80.88%",
+            "110,000,000 ÷ 22,000",
+            "5,000.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "A four-booster Vulcan has a published reference capacity of 24,600 kg and a polar value of 20,000 kg. For the example customer that changes the initial screen from feasible by mass to too heavy. Request separate quotes for both variants only after establishing whether the intended orbit leaves enough margin for attachment hardware.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 22,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/ariane-6/\">Ariane 6 (A64)</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Vulcan Centaur (VC6) mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Vulcan Centaur (VC6) supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that United Launch Alliance (ULA) will deliver 22,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which row gives 15,300 kg?",
+      "a": "ULA puts it in the upgrade row for transfer orbit. The standard six-solid figure is lower."
+    },
+    {
+      "q": "Is a station-like orbit the reference orbit?",
+      "a": "No. ULA supplies a separate column at 407 km and 51.6 degrees."
+    },
+    {
+      "q": "Did the first Vulcan use six boosters?",
+      "a": "No. The first certification mission flew a VC2S with two."
+    },
+    {
+      "q": "Does a transfer launch place a satellite directly at geostationary altitude in a circular orbit?",
+      "a": "No. ULA lists direct delivery separately. Its transfer orbit has a low point near Earth."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vulcan configurations and reference orbits",
+      "url": "https://www.ulalaunch.com/rockets/vulcan-centaur",
+      "publisher": "ULA"
+    },
+    {
+      "title": "Vulcan certification flight one",
+      "url": "https://www.ulalaunch.com/missions/archived-launched/vulcan-cert-1",
+      "publisher": "ULA"
+    }
+  ]
+}

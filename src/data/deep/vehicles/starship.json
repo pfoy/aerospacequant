@@ -1,0 +1,152 @@
+{
+  "slug": "starship",
+  "title": "Starship: Separating a design target from delivered mass",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Starship / Super Heavy payload assumptions, orbital records and launch economics. Work through a 40,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Separating a design target from delivered mass",
+      "paras": [
+        "SpaceX is developing Starship and the Super Heavy booster as a transportation system intended for repeated use. The booster and upper vehicle perform different jobs. A successful return of one element provides evidence about that part of the system, while delivering cargo and making both elements ready for another departure require additional evidence.",
+        "Start a flight review by writing down the planned endpoint. A test may target atmospheric entry, a landing demonstration or a particular trajectory. The orbital ledger below covers a narrower set of events than the development campaign. A successful test outside the scope of the ledger has no reason to appear in it."
+      ]
+    },
+    {
+      "h": "Read the capacity as a target",
+      "paras": [
+        "The June 2026 SpaceX fleet comparison presents a low orbit figure of more than 100 metric tons for Starship. The model uses the round 100,000 kg boundary. A design figure alone provides no evidence that a customer has delivered that mass or paid the assumed price. Ask for the version, destination and recovery conditions behind any proposed manifest.",
+        "NASA’s Human Landing System work involves a specialized Starship spacecraft intended to move astronauts between lunar orbit and the surface. The starting point for that service is already near the Moon. Treating low Earth orbit capacity as landed lunar freight would omit the transportation needed between the two orbits and the landing itself.",
+        "The FAA’s Boca Chica material covers operations at a particular Texas site. An assessment of a proposed activity is useful for understanding the scope of the proposal. It cannot establish how often SpaceX actually flew or what mass an individual flight carried."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "The later window records a version designation. Keep that label when comparing with earlier development reporting. The absence of an earlier matching row does not establish that development stopped. A zero starting count also rules out a percentage growth calculation. State the difference in attempts instead.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Starship / Super Heavy selection below contains 0 attempts in the earlier window and 2 in the later one. The matched launch sites were SpaceX Starbase, TX, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Starship / Super Heavy",
+            "Jan to Nov 2025",
+            "0",
+            "0",
+            "None recorded",
+            "No matching row"
+          ],
+          [
+            "Starship V3",
+            "Jan to Nov 2026",
+            "2",
+            "2",
+            "None recorded",
+            "2026-09-28 to 2026-11-13"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 40,000 kg example",
+      "paras": [
+        "A hypothetical 40,000 kg shipment uses two fifths of the assumed target. The $100 million budget is a sensitivity input. Doubling that input doubles every rate in the table, even if the hardware and trajectory stay the same. A recovery claim by itself cannot determine which budget is appropriate.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Starship / Super Heavy flight budget at $100 million. Divide 100,000,000 dollars by the reference 100,000 kg to get $1,000.00 per kilogram. Substitute the example manifest of 40,000 kg. The same budget now works out to $2,500.00 per kilogram, or 2.50 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "100,000",
+            "100.00%",
+            "100,000,000 ÷ 100,000",
+            "1,000.00"
+          ],
+          [
+            "Three quarters of capacity",
+            "75,000",
+            "75.00%",
+            "100,000,000 ÷ 75,000",
+            "1,333.33"
+          ],
+          [
+            "Half of reference mass",
+            "50,000",
+            "50.00%",
+            "100,000,000 ÷ 50,000",
+            "2,000.00"
+          ],
+          [
+            "Example customer load",
+            "40,000",
+            "40.00%",
+            "100,000,000 ÷ 40,000",
+            "2,500.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "Imagine that preparing an additional batch takes six months. Waiting for the larger batch could lower the allocated dollars per kilogram while delaying service for every spacecraft already assembled. Estimate the value of those six months and compare it with the cost of splitting the delivery. Keep speculative reuse savings outside the calculation until a quote includes them.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 40,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/sls/\">Space Launch System (SLS Block 1)</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Starship / Super Heavy mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Starship / Super Heavy supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that SpaceX will deliver 40,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is 100 tons a measured customer delivery?",
+      "a": "It is a modeling boundary based on a published capability target. The flight rows do not contain payload weights."
+    },
+    {
+      "q": "Does every test enter the orbital comparison?",
+      "a": "No. The ledger has an orbital inclusion rule. Development reports can include other trajectories."
+    },
+    {
+      "q": "Is the lunar vehicle the booster?",
+      "a": "No. NASA describes a specialized Starship lander. Super Heavy performs the booster role."
+    },
+    {
+      "q": "Can a launch proposal establish annual cadence?",
+      "a": "No. Count dated departures in a defined period. A proposed operating level measures a different quantity."
+    }
+  ],
+  "sources": [
+    {
+      "title": "June 2026 fleet comparison",
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "publisher": "SpaceX"
+    },
+    {
+      "title": "Boca Chica Starship and Super Heavy project",
+      "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship",
+      "publisher": "FAA"
+    },
+    {
+      "title": "Human Landing Systems",
+      "url": "https://www.nasa.gov/reference/human-landing-systems/",
+      "publisher": "NASA"
+    }
+  ]
+}

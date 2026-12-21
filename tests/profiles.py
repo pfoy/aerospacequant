@@ -19,9 +19,10 @@ for ticker,item in json.loads(Path('src/data/issuers.json').read_text())['compan
     assert page.count('rel="canonical"')==1 and f'href="{origin}{route}"' in page
     assert cik in page and f'href="/defense/financials/#{ticker}"' in page
     assert 'href="/defense/companies/"' in page
-    assert sitemap.count(origin+route)==int(item['existing'])
-    assert ('noindex, follow' in page)==(not item['existing'])
-    assert (f'"{route}"' in search)==item['existing']
+    indexed=item['existing'] and Path('src/data/deep/defense',ticker.lower()+'.json').is_file()
+    assert sitemap.count(origin+route)==int(indexed)
+    assert ('noindex, follow' in page)==(not indexed)
+    assert (f'"{route}"' in search)==indexed
     if item['existing']:
         assert route==f'/defense/{ticker.lower()}/'
     else:

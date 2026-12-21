@@ -1,0 +1,156 @@
+{
+  "slug": "ge",
+  "title": "GE Aerospace: Engines sold versus service commitments",
+  "updated": "2026-12-21",
+  "metaDescription": "Check GE fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare remaining performance obligations with annual sales.",
+  "sections": [
+    {
+      "h": "Engines sold versus service commitments",
+      "paras": [
+        "GE Aerospace supplies propulsion equipment and maintenance to commercial operators, airframe manufacturers and government customers. An engine shipment starts a long relationship with a fleet operator. It can take years for spare parts and shop visits to account for much of the economic activity associated with that engine.",
+        "Commercial Engines & Services accounted for approximately 73% of 2025 company revenue. Services represented about 75% of that segment’s revenue. Multiplying the two rounded percentages gives roughly 55% of group revenue from services in that division alone. Applying 75% directly to the whole company would overstate this particular stream."
+      ]
+    },
+    {
+      "h": "How to read the LEAP count",
+      "paras": [
+        "The annual report lists 2,386 commercial engines sold in 2025 against 1,911 in 2024. LEAP engines accounted for 1,802 units in 2025 compared with 1,407 the year before. The LEAP increase of 395 represents about 83% of the overall increase of 475 engines.",
+        "Treat LEAP as part of the commercial count. Adding both rows together would double count those units. Dividing company revenue by the engine total would create a second error by assigning service receipts and defense activity to the newly shipped engines. For maintenance demand, look instead at the installed fleet, utilization, retirements and the capacity to complete shop visits."
+      ]
+    },
+    {
+      "h": "How large is remaining performance obligations relative to sales?",
+      "paras": [
+        "GE reported $163,029 million in services and $27,534 million in equipment commitments. Their sum is $1 million below the reported group total at displayed precision. Retaining the published denominator puts services near 86% of the outstanding balance.",
+        "At 2025-12-31, GE reported $190,564 million in remaining performance obligations. Scale that balance by the $45,855 million of sales earned over fiscal 2025. The calculation is 190,564 ÷ 45,855 = 4.16 times annual revenue. At half that historical sales pace the same balance would represent 8.31 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "The service share of commitments differs from the service share of current sales. A multiyear agreement can contribute several future periods of expected work to the first ratio. Only the portion recognized this year enters the second. Parts availability or slower repairs can change when that work becomes sales."
+      ]
+    },
+    {
+      "h": "The GE cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $8,704 million. Keep its sign when dividing by $45,855 million in revenue. The result is a 18.98% net margin. Next, substitute operating cash flow of $8,537 million in the numerator. The cash margin comes to 18.62%.",
+        "Divide 8,537 by 8,704 to get 0.98 dollars of operating cash for each dollar of net profit. The gap of -$167 million is operating cash less net income. Compare <a href=\"/defense/rtx/\">RTX Corporation</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "8,704 ÷ 45,855",
+            "18.98%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "8,537 ÷ 45,855",
+            "18.62%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "8,537 − (8,704)",
+            "-$167 million"
+          ],
+          [
+            "Difference between the two margins",
+            "18.62% minus 18.98%",
+            "-0.36 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did GE generate or use cash?",
+      "paras": [
+        "Quarterly operating cash rose through September and then eased in the closing period even as sales continued upward. The quarterly sales reconciliation below also shows why the annual statement should have its own place in a spreadsheet instead of being overwritten by a sum.",
+        "The largest spread within FY2025 runs from $1,509 million in Q1 to $2,501 million in Q3, a difference of $992 million. Over the same pair of quarters sales moved from $9,935 million to $12,181 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "9,935",
+            "1,509",
+            "15.19%",
+            "1,509"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "11,023",
+            "2,246",
+            "20.38%",
+            "3,755"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "12,181",
+            "2,501",
+            "20.53%",
+            "6,256"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "12,717",
+            "2,281",
+            "17.94%",
+            "8,537"
+          ],
+          [
+            "FY2025 filing",
+            "45,855",
+            "8,537",
+            "18.62%",
+            "8,537"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#GE\">GE quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives $6,256 million. Subtract that nine-month flow from $8,537 million in the annual statement. The implied closing quarter contributes $2,281 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "The four displayed GE sales figures add to $45,856 million. Annual less quarterly revenue is -$1 million. Keep that residual visible at the reported precision. The annual denominator here remains $45,855 million."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does GE here include the former energy businesses?",
+      "a": "This profile follows the GE Aerospace reporting entity for fiscal 2025. Comparisons with historical conglomerate figures require a continuing operations check."
+    },
+    {
+      "q": "Can shop visits be inferred from deliveries?",
+      "a": "No. Maintenance draws on many engine vintages. A newly delivered engine can operate for a long time before its first substantial visit."
+    },
+    {
+      "q": "Which dates belong to GE fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-01-29."
+    },
+    {
+      "q": "Can I use the GE cash figure as free cash flow?",
+      "a": "No. The $8,537 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GE Aerospace FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000008/ge-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "GE third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/40545/000004054525000132/0000040545-25-000132-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

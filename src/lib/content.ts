@@ -44,6 +44,7 @@ export interface GuideArticle {
   imageCredit?: string;
   imageCreditUrl?: string;
   excerpt: string;
+  worksheet?: {columns:string[]; rows:string[][]; links:{label:string;href:string}[]};
   keyFacts: { label: string; value: string }[];
   sections: { heading: string; paragraphs: string[] }[];
 }

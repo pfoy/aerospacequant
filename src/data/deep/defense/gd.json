@@ -1,0 +1,156 @@
+{
+  "slug": "gd",
+  "title": "General Dynamics: Ships, jets and the funding gap",
+  "updated": "2026-12-21",
+  "metaDescription": "Check GD fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "Ships, jets and the funding gap",
+      "paras": [
+        "General Dynamics builds Gulfstream business aircraft and ships for the US Navy, alongside combat vehicles and technology services. A buyer taking delivery of a business jet and a government financing several years of ship construction create very different payment patterns. The annual order table separates two issues that often get folded into one headline. What has the customer committed to, and how much has been funded?",
+        "For a civilian comparison begin with Aerospace. The segment had $20,804 million funded and $1,024 million unfunded on December 31, 2025. About 95% of its $21,828 million total was funded. That calculation describes the order balance at one date, without predicting when owners will take delivery."
+      ]
+    },
+    {
+      "h": "Follow the Marine Systems column",
+      "paras": [
+        "Marine Systems recorded $16,723 million of 2025 revenue versus $14,343 million in 2024. The increase of $2,380 million works out to roughly 16.6%. At the end of 2025 the segment had $36,808 million of funded work and $15,532 million of unfunded work. Its funded share was about 70%, substantially below the Aerospace figure.",
+        "At $52,340 million, the combined marine balance was equivalent to about 3.13 times the segment’s annual sales. Work on a ship spans procurement, construction, testing and acceptance. Delayed materials or a shortage of skilled labor can alter how quickly the yard reaches those milestones and how much it costs to finish."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "Add the group’s $93,541 million funded portion to $24,505 million unfunded. A separate $60,893 million of estimated potential contract value brings the broader opportunity figure to $178,939 million. The additional column is excluded from this calculation.",
+        "At 2025-12-31, GD reported $118,046 million in backlog. Scale that balance by the $52,550 million of sales earned over fiscal 2025. The calculation is 118,046 ÷ 52,550 = 2.25 times annual revenue. At half that historical sales pace the same balance would represent 4.49 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Technologies accounts for $33,280 million of that potential value, almost twice its $16,660 million backlog. Treating every possible extension as committed would change the apparent business mix as well as inflate the total."
+      ]
+    },
+    {
+      "h": "The GD cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $4,210 million. Keep its sign when dividing by $52,550 million in revenue. The result is a 8.01% net margin. Next, substitute operating cash flow of $5,120 million in the numerator. The cash margin comes to 9.74%.",
+        "Divide 5,120 by 4,210 to get 1.22 dollars of operating cash for each dollar of net profit. The gap of $910 million is operating cash less net income. Compare <a href=\"/defense/hii/\">Huntington Ingalls</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "4,210 ÷ 52,550",
+            "8.01%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "5,120 ÷ 52,550",
+            "9.74%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "5,120 − (4,210)",
+            "$910 million"
+          ],
+          [
+            "Difference between the two margins",
+            "9.74% minus 8.01%",
+            "1.73 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did GD generate or use cash?",
+      "paras": [
+        "Operations absorbed cash during the opening quarter. The next three quarters each generated more than $1.5 billion. The third period delivered the most cash even though the last period produced the highest sales. Timing matters for businesses with large acceptance payments.",
+        "The largest spread within FY2025 runs from -$148 million in Q1 to $2,109 million in Q3, a difference of $2,257 million. Over the same pair of quarters sales moved from $12,223 million to $12,907 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-30",
+            "12,223",
+            "-148",
+            "-1.21%",
+            "-148"
+          ],
+          [
+            "Q2 ended 2025-06-29",
+            "13,041",
+            "1,598",
+            "12.25%",
+            "1,450"
+          ],
+          [
+            "Q3 ended 2025-09-28",
+            "12,907",
+            "2,109",
+            "16.34%",
+            "3,559"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "14,379",
+            "1,561",
+            "10.86%",
+            "5,120"
+          ],
+          [
+            "FY2025 filing",
+            "52,550",
+            "5,120",
+            "9.74%",
+            "5,120"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#GD\">GD quarterly filings</a> and select the period ending 2025-09-28. Adding the first three cash observations gives $3,559 million. Subtract that nine-month flow from $5,120 million in the annual statement. The implied closing quarter contributes $1,561 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four GD revenue amounts total $52,550 million. The closing quarter accounts for 27.36% of the year. Multiplying its sales by four instead would give $57,516 million, a difference of $4,966 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do the December figures include later awards?",
+      "a": "No. This calculation freezes the year-end filing. A subsequent contract belongs to a later observation."
+    },
+    {
+      "q": "Which segment carried the most backlog?",
+      "a": "Marine Systems led at the 2025 close. Its $52,340 million exceeded the combined Aerospace and Combat Systems balances."
+    },
+    {
+      "q": "Which dates belong to GD fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-01-30."
+    },
+    {
+      "q": "Can I use the GD cash figure as free cash flow?",
+      "a": "No. The $5,120 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "General Dynamics FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/gd-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "GD third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053325000045/0000040533-25-000045-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

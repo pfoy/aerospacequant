@@ -79,6 +79,6 @@ export const CALCULATORS = [
     shortTitle: 'Radar Horizon',
     category: 'Defense RF',
     description:
-      'Evaluate 4/3-Earth atmospheric RF radar horizon and geometric optical line-of-sight range for naval, ground, and airborne sensor platforms.',
+      'Evaluate 4/3-Earth atmospheric RF radar horizon and geometric optical line-of-sight range for coastal stations, ships, and survey aircraft.',
   },
 ];

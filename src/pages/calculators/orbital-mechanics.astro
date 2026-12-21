@@ -1,4 +1,5 @@
 ---
+import CalculatorCheck from '../../components/CalculatorCheck.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { PHYSICAL_FACTS } from '../../data/facts';
 
@@ -33,11 +34,11 @@ const orbitBenchmarks = [
       <h3 style="margin-bottom:14px;">Orbit Altitude Input</h3>
       <div class="field">
         <label for="alt">Circular Orbital Altitude h (km)</label>
-        <input id="alt" type="number" value="418" min="150" max="42000" step="10" />
+        <input id="alt" type="number" value="418" min="150" max="42000" step="any" />
       </div>
       <div class="field">
         <label for="preset">Quick Regime Presets</label>
-        <select id="preset">
+        <select id="preset"><option value="custom">Custom altitude</option>
           <option value="418" selected>ISS Low Earth Orbit (418 km)</option>
           <option value="550">Starlink LEO Shell (550 km)</option>
           <option value="700">Sun-Synchronous Imaging SSO (700 km)</option>
@@ -48,11 +49,12 @@ const orbitBenchmarks = [
     </div>
 
     <div class="result-panel">
+      <CalculatorCheck />
       <div class="kpi-label">Circular Orbital Velocity</div>
       <div class="result-big" id="out-vel">7.66 km/s</div>
       <div class="result-row">
         <span>Velocity (mph / km/h)</span>
-        <span id="out-mph">17,135 mph / 27,576 km/h</span>
+        <span id="out-mph">17,131 mph / 27,570 km/h</span>
       </div>
       <div class="result-row">
         <span>Orbital Period (T)</span>
@@ -170,12 +172,13 @@ const orbitBenchmarks = [
     const altEl = document.getElementById('alt');
     const preEl = document.getElementById('preset');
     preEl.addEventListener('change', () => {
-      altEl.value = preEl.value;
+      if (preEl.value !== 'custom') altEl.value = preEl.value;
       calcOrbit();
     });
 
     function calcOrbit() {
-      const h = Math.max(120, parseFloat(altEl.value) || 418);
+      if (!validExample()) return;
+      const h = altEl.valueAsNumber;
       const r = RE + h;
       const v = Math.sqrt(MU / r);
       const periodSec = 2 * Math.PI * Math.sqrt(Math.pow(r, 3) / MU);
@@ -186,7 +189,7 @@ const orbitBenchmarks = [
       const horizonKm = Math.sqrt(r * r - RE * RE);
 
       let reg = 'Low Earth Orbit (LEO)';
-      if (Math.abs(h - 35786) <= 250) reg = 'Geostationary Orbit (GEO)';
+      if (Math.abs(h - 35786) <= 250) reg = 'Near geosynchronous altitude';
       else if (h > 35786) reg = 'High Earth / Graveyard Orbit';
       else if (h >= 2000) reg = 'Medium Earth Orbit (MEO)';
 
@@ -198,7 +201,7 @@ const orbitBenchmarks = [
       document.getElementById('out-reg').textContent = reg;
     }
 
-    altEl.addEventListener('input', calcOrbit);
+    altEl.addEventListener('input', () => { preEl.value='custom'; calcOrbit(); });
     calcOrbit();
   </script>
 </BaseLayout>

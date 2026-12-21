@@ -1,0 +1,152 @@
+{
+  "slug": "falcon-9",
+  "title": "Falcon 9: Maximum lift and the cost of a partly filled flight",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Falcon 9 Block 5 payload assumptions, orbital records and launch economics. Work through a 7,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Maximum lift and the cost of a partly filled flight",
+      "paras": [
+        "SpaceX operates Falcon 9 for satellite operators and for NASA missions carrying Dragon. These flights share a rocket family but differ in what sits above the second stage. The familiar satellite fairing describes a payload launch. It would be a poor starting point for estimating how much cargo travels inside a crew spacecraft.",
+        "For a commercial satellite, first decide whether the destination requires a dedicated flight. A shared departure can spread the launch bill among many owners. The common date, altitude and orbital plane may require a compromise. A customer needing an unusual orbit should include the time and expense of reaching it after the shared drop."
+      ]
+    },
+    {
+      "h": "Three numbers to keep separate",
+      "paras": [
+        "SpaceX’s June 2026 fleet comparison gives 22,800 kg to low Earth orbit and 8,300 kg to geostationary transfer orbit. This page models a lower 17,500 kg low orbit case with recovery. The 5,300 kg difference is a gap between assumptions. It is unsafe to infer that every landing consumes exactly that much performance. Trajectory, recovery location and mission reserves vary.",
+        "The standard fairing has an outside diameter of 5.2 meters. In the Falcon user guide the keep-in drawing marks the space available inside. A spacecraft whose widest feature measures five meters still needs a clearance review. Account for the adapter and the shape near the top before using the advertised diameter in a drawing.",
+        "A useful first screen is to ask the satellite provider for two drawings, one in the stowed launch configuration and another after deployment. Only the first belongs in the fairing review."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "NASA documented the Crew-10 first stage landing at Landing Zone 1 in Florida on March 14, 2025. That report establishes a particular recovery. The orbital table counts missions, so flying the same booster again produces another row. Calculating turnaround would require matching serial numbers and timestamps for consecutive flights of the same hardware.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Falcon 9 Block 5 selection below contains 152 attempts in the earlier window and 125 in the later one. The matched launch sites were Cape Canaveral SFS, FL, USA, Kennedy Space Center, FL, USA, Vandenberg SFB, CA, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Falcon 9 Block 5",
+            "Jan to Nov 2025",
+            "152",
+            "152",
+            "None recorded",
+            "2025-01-04 to 2025-11-28"
+          ],
+          [
+            "Falcon 9 Block 5",
+            "Jan to Nov 2026",
+            "125",
+            "125",
+            "None recorded",
+            "2026-01-03 to 2026-11-30"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 7,000 kg example",
+      "paras": [
+        "Imagine a 7,000 kg Earth observation stack buying the entire mission. At two fifths of the assumed capacity the customer pays for substantial unused lift. Using the larger fleet maximum would make the advertised rate appear even lower without changing the stack’s bill.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Falcon 9 Block 5 flight budget at $69.75 million. Divide 69,750,000 dollars by the reference 17,500 kg to get $3,985.71 per kilogram. Substitute the example manifest of 7,000 kg. The same budget now works out to $9,964.29 per kilogram, or 2.50 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "17,500",
+            "100.00%",
+            "69,750,000 ÷ 17,500",
+            "3,985.71"
+          ],
+          [
+            "Three quarters of capacity",
+            "13,125",
+            "75.00%",
+            "69,750,000 ÷ 13,125",
+            "5,314.29"
+          ],
+          [
+            "Half of reference mass",
+            "8,750",
+            "50.00%",
+            "69,750,000 ÷ 8,750",
+            "7,971.43"
+          ],
+          [
+            "Example customer load",
+            "7,000",
+            "40.00%",
+            "69,750,000 ÷ 7,000",
+            "9,964.29"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "For a shared flight compare the quoted slot cost, integration fees and any transfer service with the dedicated bill. Divide each total by the same spacecraft mass. A cheap slot can become expensive if waiting for the common departure delays revenue or if the spacecraft needs a larger propulsion system.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 7,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/electron/\">Electron</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Falcon 9 Block 5 mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Falcon 9 Block 5 supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that SpaceX will deliver 7,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is this the price of a rideshare slot?",
+      "a": "No. A rideshare customer pays under a separate offer. The example assumes one buyer covers the flight."
+    },
+    {
+      "q": "Does the mission count equal boosters built?",
+      "a": "No. A recovered booster can fly more than once. Vehicle serials are needed to count individual stages."
+    },
+    {
+      "q": "Can a satellite fill the full fairing diameter?",
+      "a": "Use the smaller allowable envelope. The outer shell surrounds structure and clearance space."
+    },
+    {
+      "q": "Does Dragon use this payload example?",
+      "a": "No. The example is a satellite stack. Dragon has separate spacecraft and mission constraints."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon user guide, payload interfaces",
+      "url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "publisher": "SpaceX"
+    },
+    {
+      "title": "June 2026 prospectus, fleet comparison",
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "publisher": "SpaceX"
+    },
+    {
+      "title": "Crew-10 booster landing",
+      "url": "https://www.nasa.gov/blogs/commercialcrew/2025/03/14/falcon-9-booster-lands-successfully/",
+      "publisher": "NASA"
+    }
+  ]
+}

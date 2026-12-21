@@ -1,0 +1,155 @@
+{
+  "slug": "long-march-5",
+  "title": "Long March 5: What the CZ-5 family rating covers",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Long March 5 (CZ-5) payload assumptions, orbital records and launch economics. Work through a 12,500 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "What the CZ-5 family rating covers",
+      "paras": [
+        "China’s Long March 5 family carries large spacecraft from Wenchang. The CZ-5 abbreviation and the English name refer to the same launcher family. A suffix matters when comparing missions. The historical ledger includes both the basic designation and entries that specify a different configuration and an additional stage.",
+        "For a first check, write down the complete vehicle label beside each payload. A lunar sample mission and a group of Earth satellites can share a family name without sharing a destination or the same upper hardware. Counting all departures is appropriate for a question about launch activity. It is a poor way to establish performance for a particular version."
+      ]
+    },
+    {
+      "h": "What the original figures establish",
+      "paras": [
+        "China’s 2016 space white paper describes a five-meter liquid rocket diameter and approximate capabilities of 25 tons to low Earth orbit and 14 tons to geostationary transfer orbit. The second figure is 56% of the first. These family references give a scale for the program at introduction. They do not specify a modern contract or all the details of an insertion trajectory.",
+        "The quoted five meters refers to the rocket body. A payload designer needs the usable space inside the fairing. Copying the core diameter into a payload clearance drawing would confuse two different structures. Use a configuration drawing with the correct adapter and separation hardware before deciding whether a wide spacecraft fits.",
+        "The May 2024 launch of Chang’e-6 provides another distinction. The spacecraft included an orbiter, lander, ascender and return component. Counting only the eventual sample mass would ignore almost all the hardware needed for transportation and recovery."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "Chang’e-6 left Wenchang on May 3, 2024 and therefore falls outside the two recent periods. Keep the 5B entries visible when examining the family. For a question limited to the exact Long March 5 label, use only that row from each window. A fall in total family departures can reflect the disappearance of a particular variant.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Long March 5 (CZ-5) selection below contains 3 attempts in the earlier window and 1 in the later one. The matched launch sites were Wenchang Space Launch Site, People's Republic of China. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Long March 5",
+            "Jan to Nov 2025",
+            "1",
+            "1",
+            "None recorded",
+            "2025-10-23"
+          ],
+          [
+            "Long March 5B/YZ-2",
+            "Jan to Nov 2025",
+            "2",
+            "2",
+            "None recorded",
+            "2025-04-28 to 2025-08-13"
+          ],
+          [
+            "Long March 5",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-06-11"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 12,500 kg example",
+      "paras": [
+        "Imagine 12,500 kg of low orbit spacecraft. The load uses exactly half of the 25 ton family reference and leaves a theoretical 12,500 kg. The same mass would consume about 89% of the transfer reference. Those percentages describe alternative destinations. They cannot be combined into one flight allocation.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Long March 5 (CZ-5) flight budget at $120 million. Divide 120,000,000 dollars by the reference 25,000 kg to get $4,800.00 per kilogram. Substitute the example manifest of 12,500 kg. The same budget now works out to $9,600.00 per kilogram, or 2.00 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "25,000",
+            "100.00%",
+            "120,000,000 ÷ 25,000",
+            "4,800.00"
+          ],
+          [
+            "Three quarters of capacity",
+            "18,750",
+            "75.00%",
+            "120,000,000 ÷ 18,750",
+            "6,400.00"
+          ],
+          [
+            "Half of reference mass",
+            "12,500",
+            "50.00%",
+            "120,000,000 ÷ 12,500",
+            "9,600.00"
+          ],
+          [
+            "Example customer load",
+            "12,500",
+            "50.00%",
+            "120,000,000 ÷ 12,500",
+            "9,600.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "A public commercial price comparable across countries is difficult to establish from mission announcements. Compare the scope of integration, insurance and site support wherever those costs can be identified. For a government science mission report the mass assumptions separately from the accounting treatment of development and shared infrastructure.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 12,500 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/new-glenn/\">New Glenn</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Long March 5 (CZ-5) mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Long March 5 (CZ-5) supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that CASC (CALT) will deliver 12,500 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does CZ-5 mean a separate provider?",
+      "a": "No. It is a designation for Long March 5. Retain the suffix to identify variants."
+    },
+    {
+      "q": "Did Chang’e-6 depart from Wenchang?",
+      "a": "Yes. The government launch report places the departure in Hainan in May 2024."
+    },
+    {
+      "q": "Is the example a quoted Chinese price?",
+      "a": "No. It is an assumption for sensitivity analysis. The official references concern capacity and a science mission."
+    },
+    {
+      "q": "Can the core diameter establish spacecraft width?",
+      "a": "No. Payload clearance depends on the fairing and interface envelope. Those dimensions need separate evidence."
+    }
+  ],
+  "sources": [
+    {
+      "title": "China’s Space Activities in 2016",
+      "url": "https://english.www.gov.cn/archive/white_paper/2016/12/28/content_281475527159496.htm",
+      "publisher": "State Council of China"
+    },
+    {
+      "title": "Chang’e-6 departure from Wenchang",
+      "url": "https://english.www.gov.cn/news/202405/03/content_WS6634b7efc6d0868f4e8e6ae2.html",
+      "publisher": "State Council of China"
+    }
+  ]
+}

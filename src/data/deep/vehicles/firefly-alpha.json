@@ -1,0 +1,148 @@
+{
+  "slug": "firefly-alpha",
+  "title": "Firefly Alpha: Why orbit choice changes a small manifest",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Firefly Alpha payload assumptions, orbital records and launch economics. Work through a 600 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Why orbit choice changes a small manifest",
+      "paras": [
+        "Firefly Aerospace offers Alpha for small satellite launches. NASA’s planning material for the ELaNa 43 mission describes MESAT-1 alongside seven other payloads. That example shows why counting customers, satellites and departures can yield three different answers for the same flight.",
+        "A university team might ask when its instrument will begin returning data. A launch integrator needs to know which deployer fits each spacecraft and what order the passengers should leave. A customer comparing prices needs to know whether the quotation covers the whole vehicle, a particular slot or the dispenser as well. Establish that scope before dividing a price by eight."
+      ]
+    },
+    {
+      "h": "Read the altitude beside each mass",
+      "paras": [
+        "Firefly lists 1,030 kg to a 300 km low Earth orbit and 630 kg to a 500 km Sun-synchronous orbit. The difference is 400 kg. Both altitude and orbital geometry change between these two cases. Attributing the entire difference to climbing another 200 km would incorrectly ignore the change in inclination.",
+        "The provider lists a fairing five meters tall and 2.2 meters in diameter. A cluster of CubeSats can still be difficult to arrange inside it. Each deployer needs a clear exit path. Cable routing, adapter structure and clearance for the neighboring hardware consume volume even when the satellites are small.",
+        "For a first estimate, ask for a mass statement separating the satellites from support equipment. If an integrator quotes the total stack including dispensers, make sure the team does not add those same structures a second time."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "NASA’s ELaNa planning article identifies Space Launch Complex 2 at Vandenberg in California. A planning article tells us about intended passengers and the planned departure site. The outcomes below come from dated launch records. One failure followed by one success in separate windows provides little evidence for a stable long-run probability. Show both observations individually.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Firefly Alpha selection below contains 1 attempts in the earlier window and 1 in the later one. The matched launch sites were Vandenberg SFB, CA, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard.",
+        "Even a modest change to a battery enclosure matters near a mass limit. Request the integrated weight after changes and preserve the original estimate alongside the measured value."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Firefly Alpha",
+            "Jan to Nov 2025",
+            "1",
+            "0",
+            "Failure",
+            "2025-04-29"
+          ],
+          [
+            "Firefly Alpha",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-03-12"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 600 kg example",
+      "paras": [
+        "Eight hypothetical 75 kg spacecraft would weigh 600 kg together. They are an arithmetic example unrelated to the actual ELaNa passenger weights. The smaller published rating leaves just 30 kg before any additional mass allowance. A 40 kg support structure counted against that limit would change the initial answer from feasible to overweight.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Firefly Alpha flight budget at $15 million. Divide 15,000,000 dollars by the reference 1,030 kg to get $14,563.11 per kilogram. Substitute the example manifest of 600 kg. The same budget now works out to $25,000.00 per kilogram, or 1.72 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "1,030",
+            "100.00%",
+            "15,000,000 ÷ 1,030",
+            "14,563.11"
+          ],
+          [
+            "Three quarters of capacity",
+            "772.5",
+            "75.00%",
+            "15,000,000 ÷ 772.5",
+            "19,417.48"
+          ],
+          [
+            "Half of reference mass",
+            "515",
+            "50.00%",
+            "15,000,000 ÷ 515",
+            "29,126.21"
+          ],
+          [
+            "Example customer load",
+            "600",
+            "58.25%",
+            "15,000,000 ÷ 600",
+            "25,000.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "Consider two groups that each need 300 kg of spacecraft delivered. Splitting the mission frees the groups to choose different dates and orbits. It also introduces another flight budget. Compare actual slot quotations with the cost of waiting for both groups to finish environmental tests before committing to a joint campaign.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 600 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/electron/\">Electron</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Firefly Alpha mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Firefly Alpha supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that Firefly Aerospace will deliver 600 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which figure applies at 500 km Sun-synchronous?",
+      "a": "Firefly lists 630 kg. The 1,030 kg figure describes its 300 km low orbit case."
+    },
+    {
+      "q": "Were the eight example masses published by NASA?",
+      "a": "No. NASA identified a group of payloads. The equal masses here are hypothetical."
+    },
+    {
+      "q": "Can one vehicle carry several small satellites?",
+      "a": "Yes. A deployment plan must account for each interface. The number of satellites alone cannot establish feasibility."
+    },
+    {
+      "q": "Is a booked launch a successful flight?",
+      "a": "No. A booking describes an intended service. Outcome data require a later observation."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Alpha performance and dimensions",
+      "url": "https://fireflyspace.com/alpha/",
+      "publisher": "Firefly Aerospace"
+    },
+    {
+      "title": "ELaNa 43 passenger and site planning",
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2024/06/20/nasas-elana-43-cubesats-to-launch-on-fireflys-alpha-rocket/",
+      "publisher": "NASA"
+    }
+  ]
+}
