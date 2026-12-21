@@ -1,5 +1,96 @@
 [
   {
+    "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
+    "title": "Air Force Shortlists Four Guard Bases for Next F-35A Fighter Squadrons",
+    "excerpt": "The Department of the Air Force narrowed nine Air National Guard F-16 bases to four finalists in Minnesota, Maryland, South Carolina, and Ohio competing for two future F-35A Lightning II basing slots.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T23:42:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/usaf-guard-f35a-bases.jpg",
+    "imageAlt": "Two dark matte gray F-35A Lightning II stealth fighters taxiing on a frosty northern air base tarmac at sunrise",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "U.S. Air Force",
+      "Air National Guard",
+      "F-35A",
+      "Lockheed Martin",
+      "Duluth",
+      "McEntire",
+      "Joint Base Andrews",
+      "Toledo"
+    ],
+    "keyTakeaways": [
+      "The Department of the Air Force shortlisted four Air National Guard F-16 bases from an initial pool of nine as candidates to become the 16th and 17th operational F-35A Lightning II locations.",
+      "The four finalists are Duluth Air National Guard Base (MN, 148th Fighter Wing), Joint Base Andrews (MD, D.C. ANG 113th Wing), McEntire Joint National Guard Base (SC, 169th Fighter Wing), and Toledo Air National Guard Base (OH, 180th Fighter Wing).",
+      "An Air Force spokesperson confirmed on December 21 that the service will conduct additional site evaluations before selecting two winning bases, with final basing decisions scheduled for 2030 and fielding in the 2030s.",
+      "Transitioning two additional Guard wings from legacy F-16 Fighting Falcons to fifth-generation F-35As anchors long-term domestic production demand for Lockheed Martin (NYSE: LMT)."
+    ],
+    "body": [
+      "The U.S. Air Force has narrowed its candidate list for two future Air National Guard F-35A Lightning II fighter squadrons from nine units down to four finalist bases in Minnesota, Maryland, South Carolina, and Ohio, an Air Force spokesperson confirmed to Air & Space Forces Magazine on December 21.",
+      "The four shortlisted installations, all of which currently fly legacy F-16 Fighting Falcons, are Duluth Air National Guard Base in Minnesota (148th Fighter Wing), Joint Base Andrews in Maryland (D.C. Air National Guard 113th Wing), McEntire Joint National Guard Base in South Carolina (169th Fighter Wing), and Toledo Air National Guard Base in Ohio (180th Fighter Wing).",
+      "Two of the four finalists will ultimately be selected to become the Air Force's 16th and 17th operational F-35A basing locations. The Department of the Air Force will conduct follow-on site surveys, infrastructure assessments, and environmental reviews before making a final selection in 2030 for aircraft deliveries in the 2030s.",
+      "State and wing leaders welcomed the December 18 notification. Col. Taylor Blevins, commander of South Carolina's 169th Fighter Wing, cited the unit's combat F-16 sorties during Operation Epic Fury as proof of its readiness to transition to fifth-generation stealth fighters, while outgoing Sen. Amy Klobuchar of Minnesota, who takes office as governor on January 4, called Duluth's inclusion a vital step toward modernizing the 148th Fighter Wing.",
+      "Expanding F-35A basing across the Air National Guard keeps reserve-component fighter wings aligned with active-duty stealth modernization as older F-16C/D airframes approach service-life limits, sustaining multi-year domestic sustainment and depot workload for prime contractor Lockheed Martin (NYSE: LMT)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Four Air National Guard bases shortlisted for the 16th and 17th operational F-35A locations",
+          "headers": [
+            "Candidate Installation",
+            "State / District",
+            "Host Wing",
+            "Current Aircraft"
+          ],
+          "rows": [
+            [
+              "Duluth Air National Guard Base",
+              "Minnesota",
+              "148th Fighter Wing",
+              "F-16 Fighting Falcon"
+            ],
+            [
+              "Joint Base Andrews",
+              "Maryland (D.C. ANG)",
+              "113th Wing",
+              "F-16 Fighting Falcon"
+            ],
+            [
+              "McEntire Joint National Guard Base",
+              "South Carolina",
+              "169th Fighter Wing",
+              "F-16 Fighting Falcon"
+            ],
+            [
+              "Toledo Air National Guard Base",
+              "Ohio",
+              "180th Fighter Wing",
+              "F-16 Fighting Falcon"
+            ]
+          ],
+          "source": "Department of the Air Force via Air & Space Forces Magazine (Dec. 21, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This announcement reflects the hard work and dedication of our Swamp Fox team. Our Airmen showed what that training and skill can deliver during our successful deployment in support of Operation Epic Fury. That same level of readiness will be critical if McEntire is selected for the F-35A.",
+          "attribution": "Col. Taylor Blevins, Commander, 169th Fighter Wing, South Carolina Air National Guard",
+          "source": "169th Fighter Wing statement via Air & Space Forces Magazine (Dec. 18, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air & Space Forces Magazine: Air Force Names Four Bases as Candidates for Next Guard F-35s",
+        "url": "https://www.airandspaceforces.com/air-force-narrows-candidate-list-f-35-guard-bases/"
+      }
+    ]
+  },
+  {
     "slug": "spacex-and-musk-put-2-shares-in-9-2m-trump-accounts-gift-could-top-20b",
     "title": "SpaceX and Musk Put 2 Shares in 9.2M Trump Accounts; Gift Could Top $20B",
     "category": "Space Business & Policy",
