@@ -1,5 +1,97 @@
 [
   {
+    "slug": "spacex-and-musk-put-2-shares-in-9-2m-trump-accounts-gift-could-top-20b",
+    "title": "SpaceX and Musk Put 2 Shares in 9.2M Trump Accounts; Gift Could Top $20B",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-21T23:10:18Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic close-up of a small stack of old-fashioned engraved paper stock certificates tied with red ribbon on a wooden desk, a brass rocket-shaped paperweight beside them, a softly blurred Christmas tree with warm lights in the background, evening lamplight, shallow depth of field, no people, no text, no logos",
+    "imageAlt": "Illustration: a ribbon-tied stack of paper stock certificates and a brass rocket paperweight on a desk, with a blurred Christmas tree behind",
+    "excerpt": "Treasury's Trump Accounts program says two SpaceX shares, one each from SpaceX and Musk, are now in more than 9 million children's accounts, about $300 per child, with more to come.",
+    "keyTakeaways": [
+      "Trump Accounts, the Treasury-run program, said on December 21 that two SpaceX shares donated by Elon Musk and SpaceX have been deposited into more than 9 million claimed children's accounts; TheWrap put the count at 9.2 million and the value at roughly $300 per child.",
+      "More deposits will follow: children born by December 31, 2026 can still get the shares if their accounts are claimed by December 2028, and SpaceX said it will distribute more as families claim accounts, TheWrap reported.",
+      "At about $300 per child, Monday's deposits are worth roughly $2.8 billion, and all 70 million created accounts would come to about $21 billion, AerospaceQuant calculates."
+    ],
+    "body": [
+      "More SpaceX shares are headed into children's Trump Accounts as parents claim them. Children born on or before December 31, 2026 can still receive the gift if their accounts are claimed by December 2028, and the shares must be deposited before the year the child turns 18, the Treasury's Trump Accounts program said on Monday, December 21. SpaceX said it will distribute additional shares as more families claim accounts, TheWrap reported.",
+      "The first round is done. Trump Accounts announced that two shares of SpaceX stock donated by Elon Musk and SpaceX have been deposited into more than 9 million claimed accounts. SpaceX said it deposited one share into each of 9.2 million accounts, with Musk personally matching it, and the two shares were worth roughly $300 per child as of Monday afternoon, TheWrap reported. Treasury said the gift lifts total deposits into Trump Accounts since July 4, 2026 to $13 billion.",
+      "At about $300 per child, the 9.2 million funded accounts hold roughly $2.8 billion of SpaceX stock, half from the company and half from Musk, AerospaceQuant calculates. Treasury said on December 14 that 70 million accounts have been created. If every one were claimed and funded at Monday's price, the gift would reach about $21 billion, AerospaceQuant calculates, in line with TheWrap's estimate of more than $20 billion. The shares generally cannot be sold for five years or until the child turns 18, TheWrap reported.",
+      "Musk's half was cleared last week. In a December 16 release, SpaceX said Goldman Sachs, lock-up release agent for its offering of 555,555,555 Class A shares, was waiving a condition of Musk's lock-up solely so he could contribute one share for each eligible child with a claimed account. AerospaceQuant covered that waiver on December 17.",
+      "SpaceX's gift follows one from its President and COO Gwynne Shotwell and her husband Robert, whose shares went to roughly two million children ages 11 to 17 in lower-income areas, Treasury said on December 14. President Trump thanked Musk at a Mar-a-Lago event on Monday, TheWrap reported.",
+      "For SpaceX's next flights, see the AerospaceQuant Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "SpaceX shares in Trump Accounts. Counts from Trump Accounts (Treasury) releases of Dec. 14 and Dec. 21, 2026 and TheWrap (Dec. 21); dollar values are AerospaceQuant's calculation at TheWrap's roughly $300 per child (about $150 a share) as of Monday afternoon, Dec. 21.",
+          "headers": [
+            "Measure",
+            "Figure",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Shares per child",
+              "2 (1 from SpaceX, 1 from Musk)",
+              "Trump Accounts; TheWrap"
+            ],
+            [
+              "Accounts funded Dec. 21",
+              "9.2 million (Treasury: more than 9 million)",
+              "TheWrap; Trump Accounts"
+            ],
+            [
+              "Value per child",
+              "About $300",
+              "TheWrap"
+            ],
+            [
+              "Value deposited so far",
+              "About $2.8 billion (9.2M x $300)",
+              "AerospaceQuant calculation"
+            ],
+            [
+              "If all 70M created accounts are funded",
+              "About $21 billion (70M x $300)",
+              "AerospaceQuant calculation"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "Elon Musk's powerful gift helps to fulfil the founding ambition of Trump Accounts: that every American can be a shareholder.",
+          "attribution": "Scott Bessent",
+          "role": "Secretary of the Treasury"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Trump Accounts (U.S. Treasury): Trump Accounts Receive SpaceX Shares Donated by Elon Musk and SpaceX (Dec. 21, 2026)",
+        "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
+      },
+      {
+        "label": "TheWrap: Elon Musk and SpaceX Begin $20 Billion Stock Giveaway to Kids (Dec. 21, 2026)",
+        "url": "https://www.thewrap.com/industry-news/tech/elon-musk-spacex-20-billion-stock-giveaway-trump-accounts/"
+      },
+      {
+        "label": "Trump Accounts (U.S. Treasury): Trump Accounts Receive First SpaceX Shares from Gwynne and Robert Shotwell (Dec. 14, 2026)",
+        "url": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/"
+      },
+      {
+        "label": "SpaceX release: SpaceX Announces Lock-Up Waiver for Elon Musk's Contribution of Class A Shares to Trump Accounts (Dec. 16, 2026), PR Newswire",
+        "url": "https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html"
+      }
+    ],
+    "image": "/images/spacex-and-musk-put-2-shares-in-9-2m-trump-accounts-gift-could-top-20b-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday",
     "title": "SpaceX Catches Starship Booster on Flight 16, Ship Catch Set for Tuesday",
     "category": "Launch & Exploration",
