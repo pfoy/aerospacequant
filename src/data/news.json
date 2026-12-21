@@ -1,5 +1,189 @@
 [
   {
+    "slug": "sky-perfect-jsat-ships-first-planet-built-penguin-satellite-to-vandenberg",
+    "title": "SKY Perfect JSAT Ships First Planet-Built Penguin Satellite to Vandenberg",
+    "excerpt": "SKY Perfect JSAT completed pre-shipment inspection for its first Planet Labs-built JSAT Penguin-1 optical Earth observation satellite and shipped the spacecraft to Vandenberg Space Force Base for SpaceX Transporter-19.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T08:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Satellites Desk",
+    "image": "/images/jsat-penguin-satellite.jpg",
+    "imageAlt": "Optical Earth observation small satellite with deployed solar arrays orbiting above the sunlit coastline of Japan and the Pacific Ocean",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "SKY Perfect JSAT",
+      "Planet Labs",
+      "JSAT Penguin",
+      "SpaceX",
+      "Transporter-19",
+      "Earth Observation",
+      "Vandenberg"
+    ],
+    "keyTakeaways": [
+      "SKY Perfect JSAT announced on December 21 that its inaugural Planet Labs-built optical Earth observation satellite, JSAT Penguin-1, cleared pre-shipment inspection and shipped to Vandenberg Space Force Base, California.",
+      "JSAT Penguin-1 is manifested on SpaceX's upcoming Transporter-19 smallsat rideshare mission, where it will join Planet's own Pelican-13, Pelican-14, and Tanager-3 spacecraft.",
+      "Owned by SKY Perfect JSAT Group subsidiary JSAT Beyond Innovation LLC (JBI), the spacecraft measures 1.3 m x 0.79 m x 1.15 m stowed at launch and expands to 1.3 m x 2.84 m x 0.89 m in orbit.",
+      "The deployment marks SKY Perfect JSAT's transition from satellite communications operator into a sovereign-owned optical Earth observation constellation serving disaster response, infrastructure monitoring, and defense."
+    ],
+    "body": [
+      "SKY Perfect JSAT Corporation announced on December 21 that its inaugural proprietary Earth observation spacecraft, named JSAT Penguin-1, has completed pre-shipment inspection and arrived at Vandenberg Space Force Base in California ahead of launch aboard SpaceX's upcoming Transporter-19 rideshare mission.",
+      "The satellite is being built by San Francisco-based Planet Labs PBC under a February 2025 procurement agreement and will be owned and operated by JSAT Beyond Innovation LLC (JBI), a SKY Perfect JSAT Group company. Clearing pre-shipment review confirms that manufacturing and factory acceptance testing on the lead spacecraft are complete.",
+      "According to technical specifications released by SKY Perfect JSAT, JSAT Penguin-1 measures 1.3 meters high by 0.79 meters wide by 1.15 meters long in its stowed launch configuration, expanding to 1.3 meters by 2.84 meters by 0.89 meters once its solar arrays deploy in low Earth orbit. The spacecraft shares the Vandenberg Transporter-19 launch campaign with Planet's own newly shipped Pelican-13, Pelican-14, and Tanager-3 satellites.",
+      "Following launch and orbital separation, JSAT Penguin-1 will undergo initial health, safety, and optical calibration checks before beginning operational data validation. SKY Perfect JSAT plans to follow the inaugural satellite with a second unit and subsequent spacecraft to build a multi-satellite high-resolution optical constellation capable of frequent global revisit and agile tasking.",
+      "The program extends Japan's largest commercial satellite communications operator into direct ownership of Earth observation infrastructure rather than acting solely as a reseller of third-party imagery. By controlling tasking, acquisition, and downstream analytics in-house, SKY Perfect JSAT is targeting Japanese and regional demand across disaster response, critical infrastructure monitoring, and national security.",
+      "For Planet Labs (NYSE: PL), delivering the lead JSAT Penguin spacecraft underscores the commercial traction of its dedicated-satellite build-and-operate model for international partners seeking sovereign orbital capacity without developing bespoke satellite buses from scratch."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "JSAT Penguin-1 mission and spacecraft profile",
+          "headers": [
+            "Mission Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Satellite & owner",
+              "JSAT Penguin-1; JSAT Beyond Innovation LLC (SKY Perfect JSAT Group)"
+            ],
+            [
+              "Satellite manufacturer",
+              "Planet Labs PBC (February 5, 2025 procurement agreement)"
+            ],
+            [
+              "Launch vehicle & mission",
+              "SpaceX Falcon 9 Transporter-19 rideshare from Vandenberg SFB, CA"
+            ],
+            [
+              "Current milestone",
+              "Pre-shipment inspection complete; shipped to Vandenberg (Dec. 21, 2026)"
+            ],
+            [
+              "Stowed dimensions",
+              "1.3 m (H) x 0.79 m (W) x 1.15 m (L)"
+            ],
+            [
+              "Deployed dimensions",
+              "1.3 m (H) x 2.84 m (W) x 0.89 m (L)"
+            ],
+            [
+              "Target applications",
+              "Disaster response, infrastructure monitoring, security and defense"
+            ]
+          ],
+          "source": "SKY Perfect JSAT Corporation press release (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SKY Perfect JSAT: Names Next-Generation Earth Observation Satellite JSAT Penguin",
+        "url": "https://www.skyperfectjsat.space/en/news/20261221"
+      },
+      {
+        "label": "BigGo Finance: SKY Perfect JSAT Launches JSAT Penguin Constellation",
+        "url": "https://finance.biggo.com/news/bcfcc800-a2fb-4214-8a33-940116262a7e"
+      }
+    ]
+  },
+  {
+    "slug": "hanwha-aerospace-wins-594m-south-korea-contract-for-cheonho-air-defense",
+    "title": "Hanwha Aerospace Wins $594M South Korea Contract for Cheonho Air Defense",
+    "excerpt": "South Korea's Defense Acquisition Program Administration awarded Hanwha Aerospace an 861.2 billion won ($594.2 million) third production contract for 30mm Cheonho counter-drone air-defense systems through December 2032.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T08:42:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/hanwha-cheonho-air-defense.jpg",
+    "imageAlt": "Wheeled 30mm anti-aircraft armored air-defense vehicle with electro-optical tracking turret on a mountainous proving ground at dawn",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "Hanwha Aerospace",
+      "South Korea",
+      "DAPA",
+      "Cheonho",
+      "Counter-UAS",
+      "Air Defense"
+    ],
+    "keyTakeaways": [
+      "Hanwha Aerospace disclosed an 861.2 billion won ($594.2 million) contract on December 21 with South Korea's Defense Acquisition Program Administration (DAPA) for the third mass-production lot of the 30mm Cheonho wheeled anti-aircraft gun.",
+      "The six-year contract runs from December 2026 through December 2032, with phased deliveries to frontline Republic of Korea Army and Air Force air-defense units starting in 2027.",
+      "Cheonho replaces aging 20mm Vulcan guns with more than 3 km of engagement range (1.6 times the Vulcan's reach) and an electro-optical tracking system built to intercept low-altitude aircraft and drones.",
+      "Hanwha Aerospace said it is also developing an intelligent 40mm unmanned air-defense system to expand its counter-drone portfolio."
+    ],
+    "body": [
+      "Hanwha Aerospace has won an 861.2 billion won ($594.2 million) contract from South Korea's Defense Acquisition Program Administration (DAPA) for the third mass-production run of the domestically developed Cheonho 30mm wheeled anti-aircraft gun, the company disclosed in a December 21 regulatory filing.",
+      "The six-year production contract runs from December 2026 through December 2032, extending Hanwha Aerospace's multi-lot manufacturing line for short-range mobile air defense. Phased deliveries from the third batch are scheduled to begin in 2027, equipping frontline Republic of Korea Army units and Republic of Korea Air Force air-defense squadrons.",
+      "Developed by Hanwha Aerospace over five years starting in 2015, Cheonho replaces the legacy 20mm Vulcan anti-aircraft guns long operated by the South Korean Army, Air Force, and Marine Corps. The system mounts dual 30mm guns on a wheeled armored vehicle chassis so air-defense batteries can maneuver directly alongside mechanized formations rather than relying on towed emplacements.",
+      "Compared with the 20mm Vulcan, Cheonho pushes effective firing range past 3 kilometers, roughly 1.6 times the older gun's reach, and pairs its turret with an electro-optical tracking system (EOTS) tailored for detecting and engaging low-flying aircraft and small uncrewed aerial vehicles. Hanwha previously signed its first and second Cheonho production contracts with DAPA in 2020 and 2022.",
+      "The third production award underscores Seoul's focus on dense, lower-cost kinetic air defenses against small drones and low-altitude penetrators, a layer of integrated air defense where gun-based systems preserve expensive surface-to-air missile interceptors for larger threats. Hanwha Aerospace noted in its statement that it is also advancing a next-generation intelligent 40mm unmanned air-defense system to address evolving battlefield drone threats."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Cheonho 30mm wheeled anti-aircraft gun third mass-production contract details",
+          "headers": [
+            "Program Parameter",
+            "Verified Specification"
+          ],
+          "rows": [
+            [
+              "Prime contractor",
+              "Hanwha Aerospace"
+            ],
+            [
+              "Contracting agency",
+              "Defense Acquisition Program Administration (DAPA), South Korea"
+            ],
+            [
+              "Lot 3 contract value",
+              "861.2 billion won ($594.2 million)"
+            ],
+            [
+              "Contract performance period",
+              "December 2026 to December 2032"
+            ],
+            [
+              "First deliveries & recipients",
+              "Phased from 2027; ROK Army frontline and Air Force air-defense units"
+            ],
+            [
+              "Weapon & sensor suite",
+              "30mm wheeled gun (>3 km range, 1.6x 20mm Vulcan) with EOTS targeting"
+            ],
+            [
+              "Prior production lots",
+              "R&D started 2015 (5 years); Lot 1 signed 2020; Lot 2 signed 2022"
+            ]
+          ],
+          "source": "Hanwha Aerospace regulatory filing (Dec. 21, 2026) via ChosunBiz and BusinessKorea"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Through rigorous quality control and stable production, we will ensure the timely deployment of air defense capabilities, including counter-drone systems, for the Republic of Korea military. We will also lead efforts to advance technologies that address the changing future battlefield, including an intelligent 40mm unmanned air defense system.",
+          "attribution": "Hanwha Aerospace official statement",
+          "source": "ChosunBiz (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ChosunBiz: Hanwha Aerospace Wins 861.2 Billion Won Contract for Cheonho Guns",
+        "url": "https://biz.chosun.com/en/en-industry/2026/12/21/QAK4LYJNRZEOLGWYUCXTDYY27E/"
+      },
+      {
+        "label": "BusinessKorea: Hanwha Aerospace Starts Cheonho Mass Production",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284281"
+      }
+    ]
+  },
+  {
     "slug": "electric-boat-74-9b-sub-deal-leads-2026s-biggest-pentagon-contracts",
     "title": "Electric Boat's $74.9B Sub Deal Leads 2026's Biggest Pentagon Contracts",
     "category": "Defense Programs & Contracts",
