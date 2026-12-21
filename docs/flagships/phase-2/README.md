@@ -2,7 +2,7 @@
 
 December 21, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
 
-**Start here.** Checkpoint E is live. 27 of 30 sprints implemented. Next is **28**, the privacy and measurement plan. The 360 px visual and physical keyboard checks remain open. Read the [measurement brief](BRIEFS.md#g-measurement-and-commercial-decisions) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
+**Start here.** Checkpoint F is live. 27 of 30 sprints implemented. Next is **28**, the privacy and measurement plan. The 360 px visual and physical keyboard checks remain open. Read the [measurement brief](BRIEFS.md#g-measurement-and-commercial-decisions) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
 
 The most useful return visit starts with a question. “I saved this comparison last week. Has the answer changed, and can I cite the reason?” Phase 2 gives the reader a dated answer, a chart they can reproduce and a way to follow the same question. The first release improves the evidence used by every later feature.
 
@@ -176,3 +176,5 @@ The number in each row is permanent. A completed item has a dated log entry with
 - 2026-12-21 · 26 · Local. [Batch reconciliation](BATCHES.md) closed the next 12 and then H3 and Neutron. All 26 original pages passed static route, citation presence, arithmetic and deep checks. Duplicate audit reported 0% in each section. The remaining 13 short pages are four indexes and nine noindex quarterly profiles. No deferrals. Next 27.
 
 - 2026-12-21 · 27 · Local. [Eight calculator reviews](CALCULATORS.md), [launch guide](../../../src/data/guides.json) and common-year fiscal worksheet passed built-script, source row and static fallback tests. All 274 pages built, 757 fragment checks passed and all 26 rewrites cleared. Thirteen short index or quarterly-only pages remain. Pending release. Next 28.
+
+- 2026-12-21 · Checkpoint F live · [Deployment 121da6e5](https://121da6e5.aerospacequant.pages.dev) from 03adc6a, product 357d15e. The 274-page newsroom and 165-page product builds passed. Production matched all 26 reviews, eight calculators, eight guides including [launch growth](https://aerospacequant.com/guides/launch-growth-without-spacex/) and [sales reconciliation](https://aerospacequant.com/guides/reconcile-fiscal-year-sales/), search, comparison feeds, profiles, sitemaps, three newest stories, exports and 14 scripts. SATS redirected once. Narrow-screen and keyboard review remains open.
