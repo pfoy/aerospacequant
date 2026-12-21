@@ -5804,25 +5804,24 @@
     "author": "AerospaceQuant Orbit Desk",
     "image": "/images/senate-democrats-challenge-ntia-over-42-5b-bead-rules-for-spacex.jpg",
     "imageAlt": "White residential satellite broadband antenna mounted on a rural barn roof overlooking winter farmland",
-    "excerpt": "In a Dec. 18 letter to Commerce and NTIA, SpaceX defended its zero-subsidy BEAD model to connect 400,000 rural locations with 100/20 Mbps service after Senate Democrats challenged the rules.",
+    "excerpt": "SpaceX answered 13 Senate Democrats in a Dec. 18 letter, rejecting claims of BEAD favoritism and saying it would serve roughly 400,000 locations without federal subsidies.",
     "keyTakeaways": [
-      "In a December 18, 2026 letter to Commerce and NTIA, SpaceX committed to connect roughly 400,000 BEAD-awarded rural locations for $0 in federal subsidies while still meeting 100 Mbps download and 20 Mbps upload performance tests.",
-      "Thirteen Senate Democrats, led by Commerce Ranking Member Maria Cantwell and Senate Democratic Leader Chuck Schumer, sent an oversight letter to Commerce Secretary Howard Lutnick and NTIA Administrator Arielle Roth.",
-      "Under NTIA's revised model agreement, SpaceX agreed to forgo $738 million in federal BEAD subsidies while serving assigned rural locations with free hardware and low-cost monthly plans."
+      "In a December 18, 2026 letter, SpaceX Vice President of Government Affairs Mat Dunn replied to 13 Senate Democrats, rejecting their claim that SpaceX received favoritism in the $42.45 billion BEAD program, Broadband Breakfast reported.",
+      "Sens. Maria Cantwell and Chuck Schumer led the 13 Democrats in questioning Commerce Secretary Howard Lutnick and NTIA Administrator Arielle Roth in a December 17 letter.",
+      "Under NTIA's November model agreement, SpaceX would serve its BEAD locations without accepting more than $700 million in grants; states can sign on or re-bid those locations."
     ],
     "body": [
-      "Update (Dec. 19): SpaceX formally defended its zero-subsidy BEAD arrangement in a December 18, 2026 letter to the Department of Commerce and NTIA, committing to connect roughly 400,000 awarded rural locations for $0 in federal grant outlays while supplying user equipment at no charge. SpaceX said walking away from $738 million in subsidies avoids inconsistent state audit burdens while keeping Starlink bound to core network testing of at least 100 Mbps download and 20 Mbps upload.",
-      "Thirteen Senate Democrats challenged the Commerce Department's handling of the $42.5 billion Broadband Equity, Access, and Deployment (BEAD) program in a December oversight letter to Secretary Howard Lutnick and National Telecommunications and Information Administration (NTIA) Administrator Arielle Roth. Led by Senate Commerce Committee Ranking Member Maria Cantwell, Senate Democratic Leader Chuck Schumer, and Subcommittee Ranking Member Ben Ray Lujan, the lawmakers accused regulators of altering BEAD contracting rules to favor SpaceX's Starlink over competing broadband providers.",
-      "At the center of the dispute is an NTIA model agreement under which SpaceX agreed to forgo $738 million in direct federal grant subsidies while committing to serve its BEAD-allocated rural locations using free user terminals and discounted monthly plans. The senators wrote that NTIA moved the goalposts by excusing SpaceX from financial reporting rules, strict buildout obligations, and non-performance penalties that still bind traditional fiber and fixed-wireless grantees.",
-      "The lawmakers also argued that the agency is pressing state broadband offices to sign take-it-or-leave-it model agreements with little enforcement recourse if service speeds or reliability fall short. They set a January 4, 2027 deadline for the Commerce Department to provide written answers explaining the policy changes and oversight mechanisms.",
-      "NTIA defended the framework as a way to simplify state contracting, speed up rural broadband deployment, and save taxpayers hundreds of millions of dollars in grant outlays while still holding SpaceX to core network performance testing. The clash highlights how low-Earth-orbit satellite constellations are reshaping federal telecom subsidy policy as states finalize BEAD subgrants.",
+      "Update (Dec. 19): SpaceX answered the Senate Democrats in a December 18, 2026 letter from Vice President of Government Affairs Mat Dunn, Broadband Breakfast reported, rejecting their allegation that the Trump administration favored Starlink. \"Your letter's characterization that SpaceX received 'favoritism' is bewildering since SpaceX has been put at a disadvantage relative to other providers throughout the Program,\" Dunn wrote. SpaceX said it would serve roughly 400,000 BEAD locations without federal subsidies, saving taxpayers more than $600 million, and went further, arguing that Starlink has made the program unnecessary: \"the existence of Starlink effectively has obviated the need for BEAD and the Program should be cancelled, with all of the federal funding returned to U.S. taxpayers in some manner.\"",
+      "Thirteen Senate Democrats, led by Sens. Maria Cantwell (D-Wash.) and Chuck Schumer (D-N.Y.), questioned Commerce Secretary Howard Lutnick and National Telecommunications and Information Administration (NTIA) Administrator Arielle Roth in a December 17 letter over SpaceX's place in the $42.45 billion Broadband Equity, Access, and Deployment (BEAD) program. The lawmakers alleged that the administration had favored SpaceX's Starlink, according to Broadband Breakfast.",
+      "At the center of the dispute is an NTIA model agreement, announced in November, under which SpaceX will serve the BEAD locations it won without accepting more than $700 million in grants. Under the deal, which states do not have to accept, SpaceX would be subject to fewer financial reporting requirements and noncompliance penalties, Broadband Breakfast reported.",
+      "NTIA told state broadband offices they could either sign on to that agreement or re-bid the locations SpaceX had won in their state. Some in the broadband world have criticized the deal, while others have defended it. The clash highlights how low-Earth-orbit satellite constellations are reshaping federal telecom subsidy policy as states decide on their BEAD contracts.",
       "Compare low-Earth-orbit and geostationary satellite broadband link physics in AerospaceQuant's Satellite Link Budget Calculator."
     ],
     "exhibits": [
       {
         "after": 1,
         "table": {
-          "caption": "Key figures in the Senate BEAD oversight dispute and SpaceX response (Dec. 2026).",
+          "caption": "Key figures in the Senate BEAD dispute and SpaceX's response (Broadband Breakfast, Dec. 2026).",
           "headers": [
             "Item",
             "Figure / Detail"
@@ -5830,23 +5829,23 @@
           "rows": [
             [
               "Federal BEAD program total",
-              "$42.5 billion"
+              "$42.45 billion"
             ],
             [
-              "SpaceX forgone BEAD subsidies",
-              "$738 million ($0 federal outlay)"
+              "BEAD grants SpaceX is forgoing",
+              "More than $700 million"
             ],
             [
-              "Locations covered by SpaceX letter",
-              "~400,000 rural locations (100/20 Mbps floor)"
+              "Locations SpaceX says it will serve without subsidies",
+              "About 400,000"
             ],
             [
               "Senate letter signatories",
-              "13 Senate Democrats"
+              "13 Senate Democrats (Dec. 17 letter)"
             ],
             [
-              "Written response deadline",
-              "January 4, 2027"
+              "SpaceX reply",
+              "Dec. 18, 2026 letter from Mat Dunn"
             ]
           ]
         }
@@ -5854,12 +5853,12 @@
     ],
     "sources": [
       {
-        "label": "PCMag: SpaceX Defends Zero-Subsidy Starlink BEAD Plan (Dec. 18, 2026)",
-        "url": "https://uk.pcmag.com/networking/168565/spacex-to-feds-well-offer-starlink-for-free-in-bead-areas-if-you-drop-oversight"
+        "label": "Broadband Breakfast: SpaceX Urges Congress to Cancel the BEAD Program Given Starlink's Vast Nationwide Footprint (Dec. 2026)",
+        "url": "https://broadbandbreakfast.com/spacex-urges-congress-to-cancel-the-bead-program-given-starlinks-vast-nationwide-footprint/"
       },
       {
-        "label": "Senate Commerce Committee Democrats Press Release",
-        "url": "https://www.commerce.senate.gov/press/dem/release/cantwell-schumer-commerce-democrats-demand-answers-from-lutnick-on-unacceptable-bead-program-delays-and-spacex-favoritism/"
+        "label": "Broadband Breakfast: Senate Dems Have Questions About SpaceX BEAD Deal (Dec. 18, 2026)",
+        "url": "https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/"
       },
       {
         "label": "Broadband Breakfast BEAD Guidance Coverage (Dec. 16, 2026)",
@@ -5870,7 +5869,7 @@
         "url": "https://broadbandbreakfast.com/spacex-declines-bead-winnings-wants-to-serve-locations-at-no-cost/"
       }
     ],
-    "updatedAt": "2026-12-19T05:43:00Z"
+    "updatedAt": "2026-12-21T20:50:00Z"
   },
   {
     "slug": "army-awards-ondas-unit-dzyne-500m-counter-drone-idiq-through-2029",
@@ -7757,7 +7756,7 @@
   },
   {
     "slug": "ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite",
-    "title": "Ariane 6 Slips Metop-SG B1 Weather Satellite Launch to Dec. 22 on Winds",
+    "title": "Ariane 6 Slips Metop-SG B1 Weather Satellite Launch to Dec. 23 on Winds",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-17T11:20:00Z",
     "readTime": "3 min read",
@@ -7766,12 +7765,13 @@
     "imageAlt": "Illustration: a floodlit rocket on a jungle launch pad at night before liftoff",
     "excerpt": "Ariane 6 flight VA272 with EUMETSAT's Metop-SG B1 now targets 00:36 UTC on Dec. 22 after high-altitude winds, following the Dec. 18 scrub for a technical event.",
     "keyTakeaways": [
-      "Update (Dec 20): Launch Library 2, citing Arianespace, moved VA272 to no earlier than 00:36 UTC on December 22, 2026, citing high-altitude winds.",
+      "Launch Library 2 now lists Ariane 6 VA272 with Metop-SG B1 for NET 00:36 UTC Dec. 23, 2026, after a second high-altitude-winds delay.",
       "Update (Dec 18): Arianespace stopped the Ariane 6 VA272 synchronous sequence after a \"technical event\" and rescheduled the launch for no earlier than 00:36 UTC on December 20, 2026 (21:36 on December 19 in Kourou); rocket and satellite are safe.",
       "Airbus says the roughly four-ton satellite carries a scatterometer, radio occultation sounder, microwave imager, ice cloud imager and Argos-4, and will join Metop-SG A1 in a sun-synchronous orbit around 800 km up.",
       "Metop-SG covers the mid-morning orbit of the NOAA-EUMETSAT Joint Polar System, with NOAA's JPSS satellites in the afternoon orbit, according to NOAA."
     ],
     "body": [
+      "Update (Dec 21): Ariane 6 has slipped again. The Launch Library 2 record for flight VA272, updated at 19:45 UTC on December 21, now lists Metop-SG B1 for no earlier than 00:36 UTC on Wednesday, December 23 (21:36 on December 22 in Kourou), again citing high-altitude winds. It is the third postponement since the December 18 attempt was stopped, and the second in a row for winds over the Guiana Space Centre.",
       "Update (Dec 20): The December 20 attempt is off. The Launch Library 2 record for flight VA272, updated at 23:08 UTC on December 19 and citing an Arianespace post on X, now lists the launch for no earlier than 00:36 UTC on Tuesday, December 22 (21:36 on December 21 in Kourou), and gives high-altitude winds as the reason. Arianespace had not posted a newsroom release on the new date when we published. This is the second delay after the December 18 attempt was stopped by a technical event, described below.",
       "Earlier update (Dec 18): The first attempt did not fly. Arianespace said in a December 18 launch update that \"due to a technical event, the synchronous sequence has to be stopped,\" and that Ariane 6 and Metop-SG B1 were \"in stable and safe conditions.\" ESA also said the launch had been postponed. Arianespace has not described the technical event beyond saying it occurred on December 17 local time during the launch chronology. After analyses and checks, Arianespace rescheduled flight VA272 for 21:36 Kourou time on December 19, which is 00:36 UTC on Sunday, December 20 (01:36 in Paris). As of December 18, Launch Library 2 lists the same time, no earlier than 00:36 UTC on December 20, with status Go for Launch.",
       "Arianespace had targeted the launch of EUMETSAT's Metop-SG B1 weather satellite on an Ariane 6 from Europe's Spaceport in Kourou, French Guiana, at 00:36 UTC on December 18, 2026 (21:36 local time on December 17). Designated VA272, it is the eleventh flight of Ariane 6 and uses the two-booster Ariane 62 configuration, according to Arianespace.",
@@ -7821,7 +7821,7 @@
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 4,
         "agenda": {
           "title": "VA272 launch timeline (UTC, per Arianespace and Launch Library 2)",
           "items": [
@@ -7849,7 +7849,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "quote": {
           "text": "...the addition of B1 will complete the instrument suite for this second generation of low-Earth orbit weather satellites.",
           "attribution": "Marc Steckling",
@@ -7859,7 +7859,7 @@
     ],
     "image": "/images/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-19T23:40:00Z"
+    "updatedAt": "2026-12-21T20:38:28Z"
   },
   {
     "slug": "nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg",
@@ -13691,24 +13691,20 @@
     "author": "AerospaceQuant Defense Desk",
     "excerpt": "Trump told reporters he may veto the FY2027 NDAA if it restricts military action against Iran, as Sen. Duckworth said a deal to bar offensive war funding can be made.",
     "keyTakeaways": [
-      "President Trump said on December 13 he may veto the FY2027 NDAA if it includes limits on military action against Iran, according to Reuters and The Defense Post.",
-      "The House and Senate texts carry a $1.14 trillion national defense topline, per Breaking Defense; Reuters and AFP describe the bill as $1.15 trillion. The House rule to bring it to the floor failed 197-224 on December 10.",
+      "President Trump said on December 13 that he would have to veto the FY2027 NDAA if it includes limits on military action against Iran, according to The Defense Post.",
+      "The House and Senate texts carry a $1.14 trillion national defense topline, per Breaking Defense. The House rule to bring the bill to the floor failed 197-224 on December 10.",
       "The stalled bill also carries the space provisions in our FY27 NDAA story, including repeal of the Space Development Agency and Space RCO charters, so they take effect only if an NDAA is enacted."
     ],
     "body": [
-      "President Donald Trump said on December 13 that he may veto the fiscal 2027 National Defense Authorization Act if Congress adds a provision restricting military action against Iran. Asked by reporters at his golf club in Doral, Florida, whether he would veto a bill with such restrictions, Trump said he might: \"Well, I think you'd have to because we may go offensive and just finish it all up,\" according to Reuters. The Defense Post reported the same remarks, made before a meeting with Saudi Arabia's defense minister.",
-      "The language at issue is a Democratic amendment introduced in the House last week that would bar funds for \"uses of military force\" in or against Iran without congressional authorization or a formal declaration of war, Reuters reported. The compromise bill itself leaves out limits on the war and requires only a report on its full cost by April 1, 2027, according to The Defense Post. Any veto could be overridden only by a two-thirds vote in both chambers.",
+      "President Donald Trump has signaled he would veto the fiscal 2027 National Defense Authorization Act if Congress uses it to restrict military action against Iran, The Defense Post reported. Asked by reporters on Sunday, December 13, whether he would veto a defense bill carrying such restrictions, Trump said, \"I think you'd have to,\" adding that \"we may go offensive.\" He made the remarks at his Doral resort in Miami during a meeting with Saudi Defense Minister Prince Khalid bin Salman.",
+      "The compromise bill itself leaves out limits on the war and requires only a report on its full cost by April 1, 2027, according to The Defense Post; Breaking Defense also reported that the final text carries no Iran restrictions. Any veto could be overridden only by a two-thirds vote in both chambers.",
       "On the same day, Sen. Tammy Duckworth (D-Ill.) told CBS News' \"Face the Nation\" that \"I think a deal can be made\" to bar Pentagon funding for offensive operations against Iran while allowing the military to defend itself and allies and conduct intelligence operations. She said she would vote against the NDAA without the provision, that she would like it in the defense bill, and that \"we can also pass this on its own as well.\" Secretary of State Marco Rubio has said the administration would not support Congress \"intruding on the President's rights and obligations under our Constitution to keep our country safe,\" CBS reported.",
-      "The bill is already stalled. On December 10 the House rejected the procedural rule needed to bring it to the floor, 197 to 224, with 14 Republicans joining Democrats, AFP and The Defense Post reported. Rep. Adam Smith, the top Democrat on the House Armed Services Committee, has said he will not vote for it unless \"meaningful language to end Trump's war of choice with Iran\" is added. Democrats take control of both chambers when the new Congress is seated on January 3, and AFP notes that failing to enact an NDAA this year would break a streak dating to 1961.",
-      "The dollar figure varies by outlet. Breaking Defense reported that the House and Senate texts released December 8 both carry a $1.14 trillion topline, and Smith put it at $1.141 trillion; Reuters and AFP describe the bill as $1.15 trillion, and House Armed Services Chairman Mike Rogers framed the bill against the president's $1.15 trillion discretionary budget request. The NDAA authorizes spending levels; the money itself comes from separate appropriations bills.",
+      "The bill is already stalled. On December 10 the House rejected the procedural rule needed to bring it to the floor, 197 to 224, with 14 Republicans joining all voting Democrats, The Defense Post reported. Rep. Adam Smith, the top Democrat on the House Armed Services Committee, has said he will not vote for it unless \"meaningful language to end Trump's war of choice with Iran\" is added. Democrats take control of both chambers when the new Congress is seated on January 3.",
+      "Breaking Defense reported that the House and Senate texts released December 8 both carry a $1.14 trillion national defense topline, and The Defense Post puts the compromise bill at about $1.141 trillion. The NDAA authorizes spending levels; the money itself comes from separate appropriations bills.",
       "For space programs, the bill carries the provisions covered in our story \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO\": Section 1601 of the House text, H.R. 11244, repeals the statutes behind the Space Development Agency and the Space Rapid Capabilities Office. SatNews reports the House and Senate texts set a $56.7 billion Space Force topline, about $536 million below the request, and Breaking Defense reports Golden Dome is authorized at its full request. None of it takes effect unless a final NDAA is enacted.",
       "Compare audited financials for the defense primes that build Space Force and missile defense systems on AerospaceQuant's SEC Defense Primes Scoreboard."
     ],
     "sources": [
-      {
-        "label": "Reuters via Yahoo News: Trump says he may veto defense spending bill if it restricts military action in Iran (Dec. 14, 2026)",
-        "url": "https://sg.news.yahoo.com/trump-says-may-veto-defense-021210093.html"
-      },
       {
         "label": "The Defense Post: Trump Signals Veto of US Defense Bill Over Iran War Limits (Dec. 14, 2026)",
         "url": "https://thedefensepost.com/2026/12/14/trump-signals-veto-defense-bill/"
@@ -13716,10 +13712,6 @@
       {
         "label": "CBS News: Sen. Duckworth says \"a deal can be made\" to bar Pentagon funding for offensive operations in Iran (Dec. 13, 2026)",
         "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/"
-      },
-      {
-        "label": "AFP via Arab News: US House blocks $1.15 trillion defense bill amid Iran war dispute (Dec. 11, 2026)",
-        "url": "https://www.arabnews.pk/world/us-house-blocks-115-trillion-defense-bill-amid-iran-war-dispute-3009643"
       },
       {
         "label": "Breaking Defense: In $1.1T defense policy bill, no defense department renaming or Iran restrictions (Dec. 8, 2026)",
@@ -13738,9 +13730,9 @@
       {
         "after": 0,
         "quote": {
-          "text": "Well, I think you'd have to because we may go offensive and just finish it all up.",
+          "text": "I think you'd have to.",
           "attribution": "Donald Trump",
-          "role": "President of the United States, to reporters in Doral, Florida (Reuters)"
+          "role": "President of the United States, asked whether he would veto a defense bill restricting military action against Iran (The Defense Post)"
         }
       },
       {
@@ -13756,7 +13748,7 @@
             {
               "date": "Dec 10",
               "title": "House rule fails, 197-224",
-              "detail": "14 Republicans join Democrats (AFP)."
+              "detail": "14 Republicans join Democrats (The Defense Post)."
             },
             {
               "date": "Dec 13",
@@ -13774,25 +13766,25 @@
     ],
     "image": "/images/trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "imageAlt": "Illustration: a thick bound bill and pen on a desk"
+    "imageAlt": "Illustration: a thick bound bill and pen on a desk",
+    "updatedAt": "2026-12-21T21:12:00Z"
   },
   {
     "slug": "spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch",
-    "title": "SpaceX Booster 24 Completes First Starship Tanking Test at KSC Pad 39A",
+    "title": "SpaceX Rolls Super Heavy Booster 24 to KSC Pad 39A for Fueling Test",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-14T13:04:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "Super Heavy Booster 24 completed its first cryogenic liquid-oxygen and liquid-methane tanking test at Kennedy Space Center LC-39A without engines installed ahead of Raptor 3 integration.",
+    "excerpt": "SpaceX rolled Super Heavy Booster 24 to Kennedy's Launch Complex 39A on Dec. 17 for a first propellant loading test without engines, ahead of the first Florida Starship launch.",
     "keyTakeaways": [
-      "Super Heavy Booster 24 completed the first-ever Starship cryogenic liquid-oxygen and liquid-methane tanking test at Kennedy Space Center LC-39A on Dec. 18-19, 2026.",
+      "SpaceX rolled Super Heavy Booster 24 to Kennedy Space Center's Launch Complex 39A on December 17, 2026 and lifted it onto the launch mount for its first propellant loading test, with no engines installed, CBS News reported; NASA published photos of the move.",
       "SpaceX said on X on December 13, 2026 that Super Heavy had arrived at NASA's Kennedy Space Center; Spaceflight Now identifies it as Booster 24, shipped from Starbase without its 33 Raptor engines.",
       "The FAA's Final EIS and Record of Decision for Launch Complex 39A cover up to 44 Starship-Super Heavy launches a year; the Air Force's SLC-37 decision covers up to 76, pending an FAA supplemental review."
     ],
     "body": [
-      "Update (Dec. 19): Super Heavy Booster 24 completed its first cryogenic tanking test on the new Starship orbital launch mount at NASA Kennedy Space Center Launch Complex 39A, flowing liquid oxygen and liquid methane to verify Florida ground plumbing and pad systems. Mounted without its 33 Raptor 3 engines to isolate pad infrastructure checks, Booster 24 is slated to return to the Roberts Road Gigabay for engine installation ahead of a full 33-engine static fire and Florida's inaugural Starship launch targeted for early 2027.",
-      "Update (Dec 17): Booster 24 is now on the launch pad. It began a 7-mile trip from the Gigabay to SpaceX's new Starship pad at Launch Complex 39A at 12:36 a.m. EST (05:36 UTC) on Thursday, December 17, and the pad tower's mechanical arms then lifted it onto the launch mount, CBS News reported; Spectrum News 13 also reported that the rollout began early Thursday. This is a fueling test, not a static fire, because the booster still has no engines. Spectrum News 13 says teams will run integrated vehicle and pad system tests, then load the booster with liquid oxygen and liquid methane for the first time, and CBS News says SpaceX engineers plan to load about 8 million pounds of supercold propellant. SpaceX has not announced when tanking will start. After that, the booster goes back to the Gigabay to have its 33 Raptor 3 engines installed, then returns to 39A for a 33-engine static fire. Flight 17, the first Florida launch, still has no announced date. CBS News says it is expected in early February, Spectrum News 13 says January 2027, and as of December 17 Launch Library 2 lists a January 31, 2027 placeholder with status To Be Determined.",
-      "Update (Dec 14): The Super Heavy that SpaceX test-fired this week is not the Florida booster. SpaceX posted on X on December 12 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16, and Space.com reports the test took place on December 11 at Starbase, Texas. Booster 23 is for the Texas flight; the booster now at Kennedy, Booster 24 per Spaceflight Now, remains the one slated for the first Florida launch, which Space.com reports is targeted for January 2027. SpaceX's Flight 16 mission page, posted December 14, sets that launch for no earlier than Sunday, December 20, pending regulatory approval, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), backup attempts on December 21 and 22, and a stand-down until January 4 if needed.",
+      "Update (Dec 17): Booster 24 is now on the launch pad. It began a 7-mile trip from the Gigabay to SpaceX's new Starship pad at Launch Complex 39A at 12:36 a.m. EST (05:36 UTC) on Thursday, December 17, and the pad tower's mechanical arms then lifted it onto the launch mount, CBS News reported; Spectrum News 13 also reported that the rollout began early Thursday. NASA published a photo of Booster 24 in transport to Launch Complex 39A that Thursday, saying the first Super Heavy booster to arrive in Florida was being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. This is a fueling test, not a static fire, because the booster still has no engines. Spectrum News 13 says teams will run integrated vehicle and pad system tests, then load the booster with liquid oxygen and liquid methane for the first time, and CBS News says SpaceX engineers plan to load about 8 million pounds of supercold propellant. SpaceX has not announced when tanking will start. After that, the booster goes back to the Gigabay to have its 33 Raptor 3 engines installed, then returns to 39A for a 33-engine static fire. Flight 17, the first Florida launch, still has no announced date. CBS News says it is expected in early February, Spectrum News 13 says January 2027, and as of December 17 Launch Library 2 lists a January 31, 2027 placeholder with status To Be Determined.",
+      "Update (Dec 14): The Super Heavy that SpaceX test-fired this week is not the Florida booster. SpaceX posted on X on December 12 that Super Heavy Booster 23 completed a full-duration static fire in advance of Flight 16. Booster 23 is for the Texas flight; the booster now at Kennedy, Booster 24 per Spaceflight Now, remains the one slated for the first Florida launch. SpaceX's Flight 16 mission page, posted December 14, sets that launch for no earlier than Sunday, December 20, pending regulatory approval, with a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), backup attempts on December 21 and 22, and a stand-down until January 4 if needed.",
       "SpaceX's first Super Heavy booster for a Florida launch is at Kennedy Space Center. \"Super Heavy has arrived at NASA's Kennedy Space Center, bringing us one step closer to launching Starship from Florida,\" the company posted on X on December 13. According to Spaceflight Now, the vehicle is Booster 24. It traveled more than 1,000 miles from Starbase, Texas, on SpaceX's roll-on/roll-off barge You'll Thank Me Later, reached Kennedy's turn basin on December 12, and was rolled off the barge starting around 7:45 a.m. EST (12:45 UTC) on December 13.",
       "Self-propelled modular transporters then carried the booster about 4 miles to the Gigabay, SpaceX's Starship processing and integration hangar at Kennedy, where it will be prepared for testing at Launch Complex 39A, Spaceflight Now reported. The booster arrived without its 33 Raptor engines. Only one stage can be shipped at a time, so the Starship upper stage is expected at Kennedy in January.",
       "SpaceX has not announced a date for the first Florida Starship launch. Elon Musk wrote on X on December 7 that Starship would launch from Cape Canaveral for the first time \"next month,\" and Kennedy Director Brian Hughes said on December 9 that a late-January launch was possible if SpaceX's next Texas flight goes well, according to Spaceflight Now. Launch Library 2 lists Starship Flight 17 (Starlink Group 30-1) from the Launch Complex 39A Starship pad with a January 31, 2027 placeholder date (status To Be Determined) as of December 17, and NASA Administrator Jared Isaacman welcomed the booster on X.",
@@ -13803,12 +13795,12 @@
     ],
     "sources": [
       {
-        "label": "NASASpaceflight: Booster 24 Completes First Tanking Test at 39A (Dec. 19, 2026)",
-        "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
-      },
-      {
         "label": "CBS News: SpaceX gears up for first Florida launch of giant Starship-Super Heavy rocket (Dec. 17, 2026)",
         "url": "https://www.cbsnews.com/news/spacex-gears-up-for-first-florida-launch-of-giant-starship-super-heavy-rocket/"
+      },
+      {
+        "label": "NASA: SpaceX Super Heavy Booster Heads to Launch Pad (image article, Dec. 17, 2026, NASA/John Kraus)",
+        "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
       },
       {
         "label": "Spectrum News 13: Starship Super Heavy booster rollout to Kennedy's pad 39A (Dec. 16, 2026, updated Dec. 17)",
@@ -13847,17 +13839,13 @@
         "url": "https://www.spacex.com/launches/starship-flight-16"
       },
       {
-        "label": "Space.com: SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (Dec. 14, 2026)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
-      },
-      {
         "label": "Teslarati: SpaceX Booster 24 Florida LC-39A Tanking Milestone (Dec. 2026)",
         "url": "https://www.teslarati.com/spacex-starship-booster-24-florida-39a/"
       }
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 0,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2131794819584491979",
@@ -13865,7 +13853,7 @@
         }
       },
       {
-        "after": 2,
+        "after": 1,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2132196745656356975",
@@ -13873,7 +13861,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 4,
         "agenda": {
           "title": "Starship's road to Florida",
           "items": [
@@ -13914,7 +13902,7 @@
     "image": "/images/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "imageAlt": "Illustration: a giant stainless steel booster on a transporter on a Florida road",
-    "updatedAt": "2026-12-19T08:44:00Z"
+    "updatedAt": "2026-12-21T21:05:00Z"
   },
   {
     "slug": "nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit",
@@ -16699,16 +16687,15 @@
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2-ai.jpg",
     "imageAlt": "Illustration: a giant booster firing its engines in a static fire test",
-    "excerpt": "SpaceX stacked Ship 43 atop Super Heavy Booster 23 at Starbase Pad 2 on Dec. 19 ahead of Sunday's 21:00 UTC Flight 16 window and first dual-stage tower catch attempt.",
+    "excerpt": "SpaceX reset Starship Flight 16 for Dec. 21 at Starbase Pad 2 after a Dec. 20 scrub, with a first attempt to catch both Booster 23 and Ship 43 at the tower.",
     "keyTakeaways": [
       "SpaceX scrubbed Flight 16 on December 20 after a leak in the ground-side propellant system, CNBC reported, and is now targeting 21:00 UTC on Monday, December 21.",
-      "SpaceX fully stacked the 408-foot (124-meter) Ship 43 atop Super Heavy Booster 23 at Starbase Pad 2 on Saturday, December 19, 2026 ahead of a 75-minute Sunday launch window opening at 21:00 UTC (3:00 p.m. CT).",
+      "SpaceX's mission page gives a 75-minute window opening at 21:00 UTC (3:00 p.m. CT), with attempts on December 20, 21 and 22 and a stand-down until January 4 if needed.",
       "SpaceX plans to catch both Super Heavy Booster 23 (about T+6:29) and Ship 43 (about T+22:32) at the tower, which would be the first full recovery of an orbital launch system; Flight 15 caught only the ship.",
       "Launch Library 2 logged FAA approval on December 15 and Drive Tesla reported a revised license, VOL 23-129 Rev. 11.0; SpaceX's mission page still says pending regulatory approval, and AerospaceQuant could not read the FAA document."
     ],
     "body": [
       "Update (Dec 21): SpaceX scrubbed the first Starship Flight 16 attempt on Sunday, December 20, after a hold at T-20 minutes for a ground equipment issue, according to Launch Library 2's log of the SpaceX webcast; the attempt had been moved to 21:10 UTC earlier in the afternoon. A SpaceX representative said on the livestream that a leak had been found in the rocket's ground-side propellant system, CNBC reported, and the company posted on X that it was \"standing down from today's launch attempt due to a ground side issue.\" Elon Musk wrote on X that the delay also reflected \"questionable weather, some ships too close to flight path and launchpad glitches,\" according to CNBC. SpaceX then confirmed on X that it will try again on Monday, December 21, and Launch Library 2 lists the flight as Go for launch no earlier than 21:00 UTC (3:00 p.m. CT). The plan is unchanged: catch Super Heavy Booster 23 and Ship 43 at the Pad 2 tower, which would be the first recovery of both stages. A third attempt is available on December 22. AerospaceQuant will report the result.",
-      "Update (Dec. 19): SpaceX fully stacked Starship Flight 16 at Pad 2 in Starbase, Texas on Saturday, December 19, using the launch tower's mechanical chopstick arms to lift the Ship 43 upper stage atop Super Heavy Booster 23. Standing 408 feet (124 meters) tall on the pad, the integrated vehicle is cleared for a 75-minute launch window opening Sunday, December 20 at 21:00 UTC (3:00 p.m. CT / 4:00 p.m. ET), with backup windows on December 21 and 22. Launch Library 2 continues to list Flight 16 as Go for Launch ahead of SpaceX's first attempt to catch both the booster (about T+6:29) and the upper stage (about T+22:32) on the same mission.",
       "Update (Dec 17): SpaceX still plans to catch both Super Heavy Booster 23 and Ship 43 at the tower on Flight 16, its first attempt to recover both stages of an orbital rocket, with launch from Pad 2 at Starbase, Texas, no earlier than (NET) Sunday, December 20. SpaceX's mission page gives a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), attempts on December 20, 21 and 22, and a stand-down until January 4 if needed. The page still says the date is pending regulatory approval, while Launch Library 2, last updated at 00:17 UTC on December 17, lists the flight as Go for Launch, with FAA approval logged on December 15. The flight is from Texas, not Florida: some earlier reports had named Flight 16 as the first Starship launch from Launch Complex 39A at Kennedy Space Center, but Launch Library 2 now lists Flight 17 for that pad, with January 31, 2027 as a to-be-confirmed placeholder date. SpaceX's flight timeline puts the booster catch about 6 minutes 29 seconds after liftoff and the ship catch at about T+22:32:09, which for an on-time launch would be about 21:06 UTC on December 20 and 19:32 UTC on December 21, by AerospaceQuant's calculation.",
       "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
       "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval. \"Building off of the first ever successful return and catch of Starship, the upcoming flight will attempt to return and catch both Starship and the Super Heavy booster at the launch site,\" SpaceX writes on its Flight 16 mission page. \"If successful, this will mark the first full recovery of an orbital launch system.\" The company notes that three first-generation (V1) Super Heavy boosters were caught on earlier flight tests, two of which flew again. The booster's goals this time are launch, ascent, stage separation, boostback and a return to the launch site for the catch; the ship will only try to come back to Starbase if flight controllers confirm the systems needed for reentry, the final landing burn and the tower approach are healthy.",
@@ -16733,10 +16720,6 @@
       {
         "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
         "label": "SpaceX: Starship Flight 16 webcast on X"
-      },
-      {
-        "label": "Space.com: SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (Dec. 19, 2026)",
-        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
       },
       {
         "label": "SpaceX: Starship Flight 16 mission page and flight timeline (as of Dec. 17, 2026)",
@@ -16782,7 +16765,7 @@
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "exhibits": [
       {
-        "after": 2,
+        "after": 1,
         "table": {
           "caption": "Starship Flight 15 result vs Flight 16 plan (SpaceX mission pages; Launch Library 2, as of Dec. 17, 2026)",
           "headers": [
@@ -16820,7 +16803,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 4,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2131794819584491979",
@@ -16828,7 +16811,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-21T01:50:00Z"
+    "updatedAt": "2026-12-21T20:42:00Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
@@ -17054,7 +17037,7 @@
     "imageAlt": "Illustration: a satellite projecting a honeycomb of spot beams onto Earth",
     "excerpt": "The FCC approved Rocket Lab's roughly $8 billion Iridium acquisition on Dec. 15, and the deal closed on Dec. 17 at $27 in cash plus 0.4 Rocket Lab shares per Iridium share.",
     "keyTakeaways": [
-      "The FCC approved Rocket Lab's (RL Space's) acquisition of Iridium on December 15, 2026, covering 8 MHz of L-band spectrum for direct-to-device service, 66 satellites and ground facilities; the FCC said this concludes its review.",
+      "The FCC approved Rocket Lab's (RL Space's) acquisition of Iridium in an order released December 15, 2026, transferring control of Iridium's licenses, including those for its 66-satellite constellation and ground facilities.",
       "Rocket Lab's 10-Q put the deal at $54 per Iridium share in cash and stock, an enterprise value of about $8.0 billion; the deal closed on December 17, 2026, with each Iridium share converted into $27.00 in cash and 0.4000 Rocket Lab shares, per both companies' Forms 8-K.",
       "Before the approval, Rocket Lab told the FCC in a December 9 letter that next-generation Iridium satellites would go from 48 beams to more than 1,000, per reports on the filing; those are company projections."
     ],
@@ -17062,7 +17045,7 @@
       "Update (Dec 17, closing): The deal has closed. Rocket Lab and Iridium both reported in Forms 8-K filed December 17 that the acquisition was completed that day, with each Iridium share converted into $27.00 in cash and 0.4000 Rocket Lab shares. Iridium has asked Nasdaq to delist its stock, its directors and top officers stepped down at closing, and $1.775 billion of Iridium term loans remain outstanding with a new unsecured guaranty from Rocket Lab USA. Full details are in our story \"Rocket Lab Closes $8B Iridium Deal, Paying $27 Cash Plus 0.4 Shares Each.\"",
       "Update (Dec 17): AerospaceQuant has now read the FCC's December 15 order (DA 26-1346). It was signed by the chiefs of the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, and it explicitly denies requests from SpaceX, Ligado and Globalstar to withhold approval, defer action or attach conditions. The grant is conditioned on continued compliance with Iridium's 2001 and 2011 Letters of Agreement with the Justice Department, the FBI and the Department of Homeland Security. Petitions for reconsideration can be filed within 30 days. Rocket Lab had said the deal would close on or about December 17, and it did (see the closing update above).",
       "Update (Dec 16): The deal was then set to close this week. In a Form 8-K filed with the SEC on December 15, Rocket Lab said that with the FCC's approval, \"all required regulatory approvals to complete the Transaction have now been received,\" and that the acquisition is expected to close on or about December 17, 2026, subject to the remaining customary closing conditions. That is earlier than the 2027 closing Rocket Lab had pointed to in its third-quarter report.",
-      "Update (Dec 15): The FCC has approved the deal. In a December 15 press release, the Commission said it approved RL Space's application to acquire Iridium, including Iridium's FCC licenses covering 8 megahertz of L-band spectrum for direct-to-device service, its 66-satellite operational constellation and its ground facilities, and that the approval concludes its review of the roughly $8 billion acquisition. The order, released by the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs, found that transferring control of Iridium's licenses to RL Space will serve the public interest, convenience and necessity. The FCC's release does not list any conditions; the order itself does (see the Dec. 17 update above). In its quarterly report for the period ended September 30, Rocket Lab had said the transaction also required certain foreign regulatory approvals and was expected to close in 2027; that timetable has since moved up (see the Dec. 16 update above).",
+      "Update (Dec 15): The FCC has approved the deal. In an order released December 15 (DA 26-1346), the Space Bureau, the Office of Engineering and Technology and the Office of International Affairs approved the applications to transfer control of Iridium's licenses and authorizations to RL Space. Iridium's operational constellation of 66 low Earth orbit satellites and its associated ground facilities provide pole-to-pole coverage, and the order found that the transfer will serve the public interest, convenience and necessity. The grant carries conditions (see the Dec. 17 update above). In its quarterly report for the period ended September 30, Rocket Lab had said the transaction also required certain foreign regulatory approvals and was expected to close in 2027; that timetable has since moved up (see the Dec. 16 update above).",
       "Rocket Lab had asked the Federal Communications Commission to approve its acquisition of Iridium Communications promptly. Its ex parte letter, dated December 9, 2026, was posted on December 10 to GN Docket No. 26-257, the proceeding in which the FCC's Space Bureau, Office of International Affairs and Office of Engineering and Technology set a pleading cycle in September. Comments were due October 15, oppositions October 30 and replies November 9. Reports on the letter say Rocket Lab told the FCC the record contained no opposition and no transaction-specific harm. SpaceX and Globalstar both filed in the docket.",
       "The two companies signed the merger agreement on June 28, 2026. Rocket Lab's quarterly report for the period ended September 30 says it agreed to buy all outstanding Iridium shares for $54 per share in a cash and stock transaction, an enterprise value of about $8.0 billion, requiring more than $3.0 billion in cash. Iridium runs a 66-satellite low Earth orbit constellation providing mobile-satellite service in the 1617.775-1626.5 MHz band to more than 2.55 million subscribers, according to the FCC's public notice.",
       "According to reports on the 10-page letter, Rocket Lab told regulators that next-generation Iridium satellites would carry more than 1,000 beams each, up from 48, and would reuse frequencies about four times as often, which together would raise capacity per satellite by roughly 1,000 times. Rocket Lab said it would operate the constellation through its space services business line, RL Space. These figures are Rocket Lab's own projections, not tested performance.",
@@ -17081,14 +17064,6 @@
       {
         "label": "Rocket Lab Form 8-K, Item 8.01: FCC approval received, closing expected on or about Dec. 17, 2026 (SEC EDGAR, filed Dec 15, 2026)",
         "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm"
-      },
-      {
-        "label": "FCC press release: FCC Approves RL Space's $8 Billion Acquisition of Iridium (Dec 15, 2026), as posted by Light Reading",
-        "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt4e764dbefe8a33ae/6b2190a09d42bab2603e8f8a/FCC_approves_Rocket_Lab-Iridium_PR_12-15-2026.pdf"
-      },
-      {
-        "label": "Light Reading: FCC approves Rocket Lab-Iridium deal (Dec 15, 2026)",
-        "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal"
       },
       {
         "label": "FCC ECFS, GN Docket 26-257: Rocket Lab ex parte letter on the Iridium transaction (dated Dec 9, 2026)",
@@ -17112,17 +17087,8 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-17T14:50:00Z",
-    "exhibits": [
-      {
-        "after": 1,
-        "quote": {
-          "text": "More critically, our decision will create a strong competitor that has committed to putting its spectrum to a higher, better, and more productive use, consistent with the policies articulated by this FCC.",
-          "attribution": "Brendan Carr",
-          "role": "Chairman, Federal Communications Commission"
-        }
-      }
-    ]
+    "updatedAt": "2026-12-21T20:58:00Z",
+    "exhibits": []
   },
   {
     "slug": "spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award",
