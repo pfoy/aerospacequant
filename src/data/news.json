@@ -1,5 +1,221 @@
 [
   {
+    "slug": "spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday",
+    "title": "SpaceX Catches Starship Booster on Flight 16, Ship Catch Set for Tuesday",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-21T22:17:13Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic low-angle view at blue hour after sunset of a tall stainless steel rocket booster held upright high in the two mechanical arms of a steel lattice launch tower, wisps of vapor venting from the booster, scorched grid fins, floodlights on the tower, flat sandy coastal scrubland in the foreground, deep blue and violet sky, no people, no text, no logos",
+    "imageAlt": "Illustration: a stainless steel rocket booster held in the mechanical arms of a launch tower at dusk, venting vapor under floodlights",
+    "excerpt": "Starship Flight 16 lifted off from Starbase on Dec. 21 and the tower caught Super Heavy Booster 23. Ship 43 is in orbit and set to try the first double catch on Tuesday.",
+    "keyTakeaways": [
+      "SpaceX launched Starship Flight 16 from Pad 2 at Starbase, Texas, at 21:13:56 UTC on December 21, a day after a ground-side propellant leak scrubbed the first attempt, according to Launch Library 2.",
+      "The tower caught Super Heavy Booster 23 about 6.5 minutes after liftoff, Interesting Engineering reported; it is the first V3 booster caught and the first booster catch since Flight 8 in March 2025.",
+      "Ship 43 reached orbit and began deploying 24 Starlink V3 satellites, Starlust reported; a tower catch about 22.5 hours after liftoff, on Tuesday, December 22, would make Flight 16 the first recovery of both Starship stages."
+    ],
+    "body": [
+      "SpaceX caught its Super Heavy booster at the launch tower on Starship Flight 16 on Monday, December 21, and the upper stage is now in orbit ahead of a planned catch on Tuesday that would recover both stages of the rocket for the first time. Launch Library 2 records liftoff from Pad 2 at Starbase, Texas, at 21:13:56 UTC (3:13 p.m. CT) and lists the landing of Super Heavy Booster 23 on the pad's launch mount as a success. Interesting Engineering reported that the booster returned to Starbase and was caught by the tower's mechanical arms about 6.5 minutes after liftoff, which is about 21:20 UTC by AerospaceQuant's calculation. \"Super Heavy has been caught by Mechazilla!\" SpaceX posted on X. \"We caught the Booster!!\" Elon Musk added.",
+      "The launch came a day late. SpaceX scrubbed its first attempt on Sunday, December 20, after a hold at T-20 minutes for a ground equipment issue, which a company representative on the livestream attributed to a leak in the ground-side propellant system, as we reported in our Flight 16 preview. On Monday the target moved from 21:01 UTC to 21:10 UTC during the afternoon, according to Launch Library 2's update log, before the rocket lifted off at 21:13:56 UTC. Interesting Engineering reported that the booster fired all 33 of its Raptor engines at liftoff.",
+      "Booster 23 is the first third-generation (V3) Super Heavy to be caught and the first booster caught since Flight 8 in March 2025. The V3 boosters on Flights 12 and 13 were lost or hit the water hard, Flight 14's made a planned Gulf splashdown, and on Flight 15 in November the boostback burn of Booster 22 ended early on low fuel mass, so its guidance aborted the catch and sent it offshore. For Flight 16, SpaceX said it would hold more propellant in reserve for the boostback and landing burns.",
+      "The upper stage, Ship 43, separated from the booster and reached orbit after a short insertion burn by one sea-level Raptor engine, Starlust reported in its live coverage, which also said the ship had started deploying the 24 Starlink V3 satellites it carries at about 21:57 UTC. Three of those satellites carry cameras to image the ship's heat shield, according to Launch Library 2, which describes Flight 16 as the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites, under the name Starlink Group 31-3. The ship is to fly about 14 orbits at about 275 km for more than 22 hours.",
+      "The ship catch is the remaining test. Starlust reported that the return and catch will take place roughly 22.5 hours after liftoff, which puts it on Tuesday, December 22, around 19:45 UTC by AerospaceQuant's calculation from SpaceX's earlier timeline figure of T+22:32:09. SpaceX has said the ship will come back to Starbase only if flight controllers confirm that the systems needed for reentry, the landing burn and the tower approach are healthy. Flight 15 caught Ship 42 on November 14, the first Starship upper stage caught; catching Ship 43 as well would make Flight 16 the first time both stages of an orbital rocket have been recovered on the same flight, which Launch Library 2 says would be the first full recovery of an orbital launch vehicle. In its last update before publication, at 21:23 UTC on December 21, Launch Library 2 listed the ship's landing outcome as pending.",
+      "With Booster 23, the tower has now caught four Super Heavy boosters in six tries over 16 flights, by AerospaceQuant's count from Launch Library 2 records; our story \"Starship Has Caught 3 Boosters and 1 Ship in 15 Flights Before Flight 16\" has the flight-by-flight record. For the run-up to this launch, see \"SpaceX Flies Starship Flight 16 and Catches Booster; Ship Catch Next.\" Track upcoming Starship flights on AerospaceQuant's Global Launch Manifest and compare Starship with other heavy-lift rockets on our Starship vehicle page."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/SpaceX/status/2135123539711697034",
+          "caption": "SpaceX on X, Dec. 21, 2026: \"Super Heavy has been caught by Mechazilla!\" The clip shows the booster at T+00:06:14, during its landing burn."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Starship V3 flights so far. Flights 12 to 15 from Launch Library 2 records as of Dec. 19, 2026, via our Starship catch record story; Flight 16 from Launch Library 2 and Interesting Engineering as of 21:23 UTC Dec. 21, 2026.",
+          "headers": [
+            "Flight",
+            "Booster",
+            "Ship",
+            "Booster outcome",
+            "Ship outcome"
+          ],
+          "rows": [
+            [
+              "12 (May 22, 2026)",
+              "B19",
+              "Ship 39",
+              "Lost after off-nominal boostback",
+              "Indian Ocean splashdown, then exploded"
+            ],
+            [
+              "13 (Jul 24, 2026)",
+              "B20",
+              "Ship 40",
+              "Hard splashdown; not all landing engines lit",
+              "Soft splashdown, Indian Ocean"
+            ],
+            [
+              "14 (Sep 28, 2026)",
+              "B21",
+              "Ship 41",
+              "Planned soft splashdown, Gulf",
+              "Orbit, 26 Starlink V3; Pacific splashdown"
+            ],
+            [
+              "15 (Nov 13, 2026)",
+              "B22",
+              "Ship 42",
+              "Catch aborted after short boostback; diverted to the Gulf",
+              "Orbit, 26 Starlink V3; caught at the tower Nov 14"
+            ],
+            [
+              "16 (Dec 21, 2026)",
+              "B23",
+              "Ship 43",
+              "Caught at the tower about T+6.5 min",
+              "In orbit, deploying 24 Starlink V3; catch attempt planned Dec 22"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, liftoff time and Booster 23 landing (as of Dec. 21, 2026, 21:23 UTC update)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+      },
+      {
+        "label": "Interesting Engineering: SpaceX catches massive Super Heavy booster during Starship Flight 16 (Dec. 21, 2026)",
+        "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
+      },
+      {
+        "label": "Starlust: Starship Flight 16 live updates from Starbase, Texas (Dec. 21, 2026)",
+        "url": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
+      },
+      {
+        "label": "SpaceX on X: Starship Flight 16 launch and booster catch (Dec. 21, 2026)",
+        "url": "https://x.com/SpaceX/status/2135123539711697034"
+      },
+      {
+        "label": "Elon Musk on X: \"We caught the Booster!!\" (Dec. 21, 2026)",
+        "url": "https://x.com/elonmusk/status/2135124215925707195"
+      },
+      {
+        "label": "SpaceX: Starship Flight 16 webcast on X",
+        "url": "https://x.com/i/broadcasts/2YRrVkRznZoApm"
+      },
+      {
+        "label": "SpaceX: Starship Flight 16 mission page and flight timeline (as cited in AerospaceQuant's Dec. 17 update)",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      {
+        "label": "CNBC: SpaceX aborts Starship test flight due to fuel leak (Dec. 20, 2026)",
+        "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
+      }
+    ],
+    "image": "/images/spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "nasa-awards-voyager-160m-to-land-northrop-moon-base-demo-by-2029",
+    "title": "NASA Awards Voyager $160M to Land Northrop Moon Base Demo by 2029",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-21T22:16:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A squat four-legged robotic lunar lander resting on gray regolith near the lunar south pole, a boxy payload module with radiator panels lowered beside it, long low-angle sunlight casting deep black shadows across crater rims, Earth low on the horizon, photorealistic, no people, no text, no logos",
+    "imageAlt": "Illustration: a robotic lander on the gray lunar surface near the south pole with a payload module set down beside it under low-angle sunlight",
+    "excerpt": "NASA's CLPS task order, about $160M with options, has Voyager land Northrop Grumman's LID-1 Moon Base payload at the lunar South Pole by 2029. Astrolab, Max Space and Vast split $13.5M.",
+    "keyTakeaways": [
+      "NASA awarded Voyager Technologies a CLPS task order valued at approximately $160 million, including two options, to integrate, test and deliver Northrop Grumman's LID-1 payload to the lunar South Pole region by 2029.",
+      "LID-1 is the first of three planned Northrop Grumman Moon Base infrastructure demonstrations and will test survive-the-night systems; NASA says it is Voyager Lunar Systems' fifth CLPS task order.",
+      "NASA also awarded about $13.5 million in total to Astrolab, Max Space and Vast to develop surface mating system concepts for Moon Base Phase 3, with ground tests and demonstrations due by Sept. 30, 2027."
+    ],
+    "body": [
+      "NASA has awarded Voyager Technologies (NYSE: VOYG) a contract valued at approximately $160 million, including two options, to deliver the agency's Lunar Infrastructure Demonstration-1 (LID-1) payload, developed by Northrop Grumman, to the lunar South Pole region by 2029, the agency said in a December 21, 2026 release. The award covers integration, testing and delivery of LID-1 to the surface as part of the first phase of Moon Base development.",
+      "LID-1 is the first of three planned Northrop Grumman infrastructure technology demonstrations for the Moon Base. It will test survive-the-night systems meant to endure the Moon's extreme conditions and multi-day shadow periods. NASA said the later demonstrations will examine avionics, power capabilities and the groundwork for shared surface power supporting payloads and other Moon Base assets.",
+      "NASA called the award the fifth task order for Voyager Lunar Systems under Commercial Lunar Payload Services (CLPS). The lander business traces to Astrobotic: Voyager agreed on June 1, 2026 to acquire 100% of Astrobotic Technology, according to an 8-K filing, and its third-quarter earnings release counted $347 million of backlog added through the acquisition. NASA's release now describes Griffin-1, the Astrobotic-developed lander mission, as Voyager's.",
+      "Griffin-1 is targeted to launch in early 2027 carrying more than 1,100 pounds of cargo to the area near the lunar South Pole, including Astrolab's FLIP rover, which NASA calls the largest commercial payload ever delivered to the Moon. Launch Library 2 lists Griffin Mission One on a SpaceX Falcon Heavy no earlier than January 2027, with only the month set, as of December 21. Voyager's November 2 earnings release had still pointed to a late-2026 launch.",
+      "Separately, NASA awarded a total of approximately $13.5 million to Astrolab, Max Space and Vast for concept development of surface mating systems. Like docking systems, these would physically connect habitats, logistics modules and other elements delivered separately to the surface, carry structural loads and possibly pass power, data and other utilities during Phase 3 of Moon Base development in the 2030s. The companies will deliver concepts and engineering analysis, with ground testing and demonstrations by September 30, 2027. NASA did not give a per-company split; AerospaceQuant reported on December 20 that federal award records showed a $6.28 million Max Space obligation under the same surface mating systems call.",
+      "The awards extend a run of Moon Base contracting this month, after NASA's $45.8 million transportation engineering support task order to a.i. solutions and its agreement for an Italian-designed 30-day surface habitat. Griffin-1 and other commercial lunar missions are on AerospaceQuant's launch tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "NASA Moon Base awards announced December 21, 2026 (NASA release 26-107)",
+          "headers": [
+            "Company",
+            "Amount",
+            "Scope",
+            "Deadline"
+          ],
+          "rows": [
+            [
+              "Voyager Technologies (Voyager Lunar Systems)",
+              "Approximately $160 million, including two options",
+              "CLPS task order: integrate, test and deliver Northrop Grumman's LID-1 payload to the lunar South Pole region",
+              "Landing by 2029"
+            ],
+            [
+              "Astrolab",
+              "Share of approximately $13.5 million total (split not disclosed)",
+              "Surface mating systems concept development for Moon Base Phase 3",
+              "Ground tests and demonstrations by Sept. 30, 2027"
+            ],
+            [
+              "Max Space",
+              "Share of approximately $13.5 million total (split not disclosed)",
+              "Surface mating systems concept development for Moon Base Phase 3",
+              "Ground tests and demonstrations by Sept. 30, 2027"
+            ],
+            [
+              "Vast",
+              "Share of approximately $13.5 million total (split not disclosed)",
+              "Surface mating systems concept development for Moon Base Phase 3",
+              "Ground tests and demonstrations by Sept. 30, 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA release 26-107: NASA Awards Contracts to Expand Moon Base Development (Dec. 21, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+      },
+      {
+        "label": "Voyager Technologies Form 8-K: agreement to acquire Astrobotic Technology (filed June 4, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026040850/voyg-20260601.htm"
+      },
+      {
+        "label": "Voyager Technologies third-quarter 2026 earnings release, Exhibit 99.1 to Form 8-K (Nov. 2, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026068886/q32026-earningsreleasexex9.htm"
+      },
+      {
+        "label": "Launch Library 2: upcoming Griffin Mission One listing",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Griffin"
+      }
+    ],
+    "tags": [
+      "NASA",
+      "Moon Base",
+      "CLPS",
+      "Voyager Technologies",
+      "Northrop Grumman",
+      "Astrobotic",
+      "Griffin-1",
+      "Astrolab",
+      "Max Space",
+      "Vast"
+    ],
+    "image": "/images/nasa-awards-voyager-160m-to-land-northrop-moon-base-demo-by-2029-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "boeing-mq-25a-stingray-flies-875-miles-nonstop-to-nas-patuxent-river",
     "title": "Boeing MQ-25A Stingray Flies 875 Miles Nonstop to NAS Patuxent River",
     "excerpt": "The U.S. Navy's Boeing MQ-25A Stingray unmanned carrier tanker completed its first nonstop ferry flight on December 20, flying 875 miles from Illinois to NAS Patuxent River in 3 hours and 10 minutes ahead of 2027 sea trials.",
@@ -16775,22 +16991,23 @@
   },
   {
     "slug": "starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2",
-    "title": "SpaceX Scrubs Starship Flight 16 Double-Catch Try, Resets for Dec. 21",
+    "title": "SpaceX Flies Starship Flight 16 and Catches Booster; Ship Catch Next",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-12T11:57:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2-ai.jpg",
     "imageAlt": "Illustration: a giant booster firing its engines in a static fire test",
-    "excerpt": "SpaceX reset Starship Flight 16 for Dec. 21 at Starbase Pad 2 after a Dec. 20 scrub, with a first attempt to catch both Booster 23 and Ship 43 at the tower.",
+    "excerpt": "SpaceX launched Starship Flight 16 from Starbase on Dec. 21, a day after a scrub, and caught Booster 23 at the tower. Ship 43 is in orbit with a catch attempt set for Dec. 22.",
     "keyTakeaways": [
-      "SpaceX scrubbed Flight 16 on December 20 after a leak in the ground-side propellant system, CNBC reported, and is now targeting 21:00 UTC on Monday, December 21.",
+      "SpaceX launched Flight 16 at 21:13:56 UTC on December 21, a day after a ground-side propellant leak scrubbed the first try, and caught Booster 23 at the tower; Ship 43 is in orbit with a catch attempt set for December 22.",
       "SpaceX's mission page gives a 75-minute window opening at 21:00 UTC (3:00 p.m. CT), with attempts on December 20, 21 and 22 and a stand-down until January 4 if needed.",
-      "SpaceX plans to catch both Super Heavy Booster 23 (about T+6:29) and Ship 43 (about T+22:32) at the tower, which would be the first full recovery of an orbital launch system; Flight 15 caught only the ship.",
+      "SpaceX planned to catch both Super Heavy Booster 23 (about T+6:29) and Ship 43 (about T+22:32) at the tower, the first full recovery of an orbital launch system if both succeed; the booster catch worked, and Flight 15 had caught only the ship.",
       "Launch Library 2 logged FAA approval on December 15 and Drive Tesla reported a revised license, VOL 23-129 Rev. 11.0; SpaceX's mission page still says pending regulatory approval, and AerospaceQuant could not read the FAA document."
     ],
     "body": [
-      "Update (Dec 21): SpaceX scrubbed the first Starship Flight 16 attempt on Sunday, December 20, after a hold at T-20 minutes for a ground equipment issue, according to Launch Library 2's log of the SpaceX webcast; the attempt had been moved to 21:10 UTC earlier in the afternoon. A SpaceX representative said on the livestream that a leak had been found in the rocket's ground-side propellant system, CNBC reported, and the company posted on X that it was \"standing down from today's launch attempt due to a ground side issue.\" Elon Musk wrote on X that the delay also reflected \"questionable weather, some ships too close to flight path and launchpad glitches,\" according to CNBC. SpaceX then confirmed on X that it will try again on Monday, December 21, and Launch Library 2 lists the flight as Go for launch no earlier than 21:00 UTC (3:00 p.m. CT). The plan is unchanged: catch Super Heavy Booster 23 and Ship 43 at the Pad 2 tower, which would be the first recovery of both stages. A third attempt is available on December 22. AerospaceQuant will report the result.",
+      "Update (Dec 21): Starship Flight 16 lifted off from Pad 2 at Starbase at 21:13:56 UTC on Monday, December 21, and the tower caught Super Heavy Booster 23, according to Launch Library 2, which lists the booster's landing on the pad's launch mount as a success. Interesting Engineering reported that the booster was caught by the tower's arms about 6.5 minutes after liftoff, and Elon Musk wrote on X, \"We caught the Booster!!\" Ship 43 reached orbit and began deploying its 24 Starlink V3 satellites, Starlust reported, and is set to try a tower catch about 22.5 hours after liftoff, on Tuesday, December 22, which would make Flight 16 the first recovery of both Starship stages. The launch came a day after the December 20 scrub described in the next update. Read the full result in \"SpaceX Catches Starship Booster on Flight 16, Ship Catch Set for Tuesday.\"",
+      "Update (Dec 21, before launch): SpaceX scrubbed the first Starship Flight 16 attempt on Sunday, December 20, after a hold at T-20 minutes for a ground equipment issue, according to Launch Library 2's log of the SpaceX webcast; the attempt had been moved to 21:10 UTC earlier in the afternoon. A SpaceX representative said on the livestream that a leak had been found in the rocket's ground-side propellant system, CNBC reported, and the company posted on X that it was \"standing down from today's launch attempt due to a ground side issue.\" Elon Musk wrote on X that the delay also reflected \"questionable weather, some ships too close to flight path and launchpad glitches,\" according to CNBC. SpaceX then confirmed on X that it will try again on Monday, December 21, and Launch Library 2 lists the flight as Go for launch no earlier than 21:00 UTC (3:00 p.m. CT). The plan is unchanged: catch Super Heavy Booster 23 and Ship 43 at the Pad 2 tower, which would be the first recovery of both stages. A third attempt is available on December 22.",
       "Update (Dec 17): SpaceX still plans to catch both Super Heavy Booster 23 and Ship 43 at the tower on Flight 16, its first attempt to recover both stages of an orbital rocket, with launch from Pad 2 at Starbase, Texas, no earlier than (NET) Sunday, December 20. SpaceX's mission page gives a 75-minute window opening at 3:00 p.m. CT (21:00 UTC), attempts on December 20, 21 and 22, and a stand-down until January 4 if needed. The page still says the date is pending regulatory approval, while Launch Library 2, last updated at 00:17 UTC on December 17, lists the flight as Go for Launch, with FAA approval logged on December 15. The flight is from Texas, not Florida: some earlier reports had named Flight 16 as the first Starship launch from Launch Complex 39A at Kennedy Space Center, but Launch Library 2 now lists Flight 17 for that pad, with January 31, 2027 as a to-be-confirmed placeholder date. SpaceX's flight timeline puts the booster catch about 6 minutes 29 seconds after liftoff and the ship catch at about T+22:32:09, which for an on-time launch would be about 21:06 UTC on December 20 and 19:32 UTC on December 21, by AerospaceQuant's calculation.",
       "Update (Dec 15): Starship Flight 16 now has a date and, according to reports, an updated FAA license. Launch Library 2 lists the flight as Go for Launch no earlier than (NET) December 20 at 21:00 UTC, which is 3 p.m. CT, and on December 15 at 18:57 UTC logged that FAA regulatory approval for the launch had been received, linking to a document in the FAA's Dynamic Regulatory System. Drive Tesla reported on December 15, citing a copy of the FAA license, that the revised Starship-Super Heavy license, VOL 23-129 Rev. 11.0, was issued and took effect on Monday, December 14, and authorizes SpaceX to launch and bring back Starship-Super Heavy. The FAA document did not load for AerospaceQuant, and we did not find a published FAA statement, so the license wording here rests on that report and the Launch Library 2 entry.",
       "SpaceX said on December 14 that it was targeting Flight 16 for as early as December 20, pending regulatory approval. \"Building off of the first ever successful return and catch of Starship, the upcoming flight will attempt to return and catch both Starship and the Super Heavy booster at the launch site,\" SpaceX writes on its Flight 16 mission page. \"If successful, this will mark the first full recovery of an orbital launch system.\" The company notes that three first-generation (V1) Super Heavy boosters were caught on earlier flight tests, two of which flew again. The booster's goals this time are launch, ascent, stage separation, boostback and a return to the launch site for the catch; the ship will only try to come back to Starbase if flight controllers confirm the systems needed for reentry, the final landing burn and the tower approach are healthy.",
@@ -16800,6 +17017,18 @@
       "Flight 15's debris hazard areas reached airports across the Caribbean, which the airline trade group raised this week in our story \"IATA Says Rocket Launches Close Airspace 2+ Hours, Wants Earlier Warning.\" For the Florida side of the program, see \"SpaceX Brings Super Heavy Booster 24 to Florida for First Starship Launch.\" Track Starship Flight 16 on AerospaceQuant's Global Launch Manifest, or compute multi-stage delta-v budgets in our Rocket Delta-V Calculator."
     ],
     "sources": [
+      {
+        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, liftoff time and Booster 23 landing (as of Dec. 21, 2026, 21:23 UTC update)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+      },
+      {
+        "label": "Interesting Engineering: SpaceX catches massive Super Heavy booster during Starship Flight 16 (Dec. 21, 2026)",
+        "url": "https://interestingengineering.com/space/spacex-starship-flight-16-super-heavy-booster-catch"
+      },
+      {
+        "label": "Starlust: Starship Flight 16 live updates from Starbase, Texas (Dec. 21, 2026)",
+        "url": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k/"
+      },
       {
         "label": "CNBC: SpaceX aborts Starship test flight due to fuel leak (Dec. 20, 2026)",
         "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html"
@@ -16860,13 +17089,13 @@
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
           "caption": "Starship Flight 15 result vs Flight 16 plan (SpaceX mission pages; Launch Library 2, as of Dec. 17, 2026)",
           "headers": [
             "",
             "Flight 15 (Nov. 13)",
-            "Flight 16 plan (NET Dec. 20)"
+            "Flight 16 plan (flew Dec. 21)"
           ],
           "rows": [
             [
@@ -16898,7 +17127,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2131794819584491979",
@@ -16906,7 +17135,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-21T20:42:00Z"
+    "updatedAt": "2026-12-21T22:17:26Z"
   },
   {
     "slug": "blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders",
