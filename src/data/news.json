@@ -1,5 +1,119 @@
 [
   {
+    "slug": "spacex-calls-for-42-45b-bead-broadband-program-to-be-cancelled",
+    "title": "SpaceX Calls for $42.45B BEAD Broadband Program to Be Cancelled",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-21T13:44:49Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A photorealistic wide shot of a lone white farmhouse at the end of a gravel lane on open prairie in late afternoon winter light, a flat rectangular satellite broadband dish mounted on a short pole in the yard tilted toward a huge pale blue sky, bare cottonwood trees and a wooden fence, no people, no text, no logos",
+    "imageAlt": "Illustration: a rural farmhouse on open prairie with a flat satellite broadband dish on a pole in the yard under a wide winter sky",
+    "excerpt": "In a Dec. 18 letter answering 13 Senate Democrats, SpaceX said Starlink has made the $42.45B BEAD program unnecessary and its funds should go back to taxpayers.",
+    "keyTakeaways": [
+      "SpaceX said in a Dec. 18 letter, reported by Broadband Breakfast, that the $42.45 billion BEAD program should be cancelled and its federal funding returned to taxpayers.",
+      "The letter, from SpaceX VP of Government Affairs Mat Dunn, answered a Dec. 17 letter from 13 Senate Democrats and called their favoritism charge bewildering.",
+      "SpaceX said it would serve roughly 400,000 BEAD locations without federal subsidies, while Nebraska and Minnesota planned to rebid its locations instead of signing NTIA's zero-outlay agreement."
+    ],
+    "tags": [
+      "SpaceX",
+      "Starlink",
+      "BEAD",
+      "NTIA",
+      "Broadband",
+      "Congress"
+    ],
+    "body": [
+      "SpaceX said in a Dec. 18 letter reported by Broadband Breakfast that the $42.45 billion Broadband Equity, Access, and Deployment (BEAD) program should be cancelled, arguing that its Starlink satellite service has made federal broadband deployment subsidies unnecessary. The letter, signed by SpaceX Vice President of Government Affairs Mat Dunn, answered 13 Senate Democrats who had accused the Trump administration of favoring Starlink.",
+      "\"To be direct, the existence of Starlink effectively has obviated the need for BEAD and the Program should be cancelled, with all of the federal funding returned to U.S. taxpayers in some manner,\" Dunn wrote, according to Broadband Breakfast. SpaceX posted the letter on X. AerospaceQuant could not open X directly, so the quotes here come from Broadband Breakfast's report.",
+      "Dunn also rejected the senators' central charge. \"Your letter's characterization that SpaceX received 'favoritism' is bewildering since SpaceX has been put at a disadvantage relative to other providers throughout the Program,\" he wrote. Sens. Maria Cantwell (D-Wash.) and Chuck Schumer (D-N.Y.) led the Dec. 17 letter to Commerce Secretary Howard Lutnick and NTIA Administrator Arielle Roth.",
+      "The call goes a step beyond SpaceX's position a month ago. On Nov. 23, Broadband Breakfast reported that SpaceX would walk away from more than $700 million in BEAD funding and serve the locations it won at no cost, under a draft agreement NTIA crafted after months of contracting disputes with state broadband offices. In the new letter, SpaceX said it would serve roughly 400,000 BEAD locations without federal subsidies, saving taxpayers more than $600 million. NTIA's Model Zero Outlay Agreement obligates $0.00 in federal funds, requires the provider to give new subscribers equipment at no cost, keeps BEAD's delivery timelines and performance testing, and runs for ten years after the provider certifies service is available.",
+      "States do not have to sign that agreement, and some are not. The Nebraska Broadband Office plans to rebid SpaceX's locations rather than immediately take the free-service offer, Broadband Breakfast reported on Dec. 11. By Dec. 18, the outlet reported, Minnesota also planned to rebid, while Washington State was waiting to see how other states proceeded. Broadband directors in Maine and Vermont have raised concerns about performance testing and default penalties in the model agreement.",
+      "What happens next sits with Washington and the states. BEAD is set in federal law at 47 U.S.C. 1702, the statute the NTIA agreement cites, so SpaceX's request is aimed at Congress. We found no public response from Commerce or NTIA to either the senators' letter or SpaceX's reply in the material we could read. The remaining state decisions on the zero-outlay agreement will show how many of SpaceX's roughly 400,000 locations stay with Starlink.",
+      "For the physics behind satellite broadband service, see AerospaceQuant's Satellite Link Budget Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "To be direct, the existence of Starlink effectively has obviated the need for BEAD and the Program should be cancelled, with all of the federal funding returned to U.S. taxpayers in some manner.",
+          "attribution": "Mat Dunn",
+          "role": "Vice President of Government Affairs, SpaceX (Dec. 18 letter, as reported by Broadband Breakfast)"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "How SpaceX's BEAD dispute unfolded, Nov. to Dec. 2026",
+          "headers": [
+            "Date",
+            "Event",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Nov. 23",
+              "SpaceX to forgo more than $700M in BEAD funding and serve its locations at no cost under an NTIA draft agreement",
+              "Broadband Breakfast"
+            ],
+            [
+              "Dec. 11",
+              "Nebraska Broadband Office plans to rebid SpaceX's BEAD locations",
+              "Broadband Breakfast"
+            ],
+            [
+              "Dec. 17",
+              "13 Senate Democrats led by Cantwell and Schumer question Lutnick and Roth on the SpaceX deal",
+              "Broadband Breakfast"
+            ],
+            [
+              "Dec. 18",
+              "Minnesota reported planning to rebid; Washington State waiting",
+              "Broadband Breakfast"
+            ],
+            [
+              "Dec. 18",
+              "SpaceX letter says BEAD should be cancelled and funds returned to taxpayers",
+              "SpaceX letter via Broadband Breakfast"
+            ]
+          ],
+          "source": "Broadband Breakfast reports dated Nov. 23, Dec. 11, Dec. 18 and Dec. 21, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Broadband Breakfast (Ted Hearn, Dec. 21, 2026): SpaceX Urges Congress to Cancel the BEAD Program",
+        "url": "https://broadbandbreakfast.com/spacex-urges-congress-to-cancel-the-bead-program-given-starlinks-vast-nationwide-footprint/"
+      },
+      {
+        "label": "SpaceX on X: Dec. 18 letter to Senate Democrats (original; not read directly by AerospaceQuant)",
+        "url": "https://x.com/SpaceX/status/2134077146549158116"
+      },
+      {
+        "label": "NTIA: Model Zero Outlay Agreement (PDF)",
+        "url": "https://broadbandusa.ntia.gov/sites/default/files/2026-11/Model%20Zero%20Outlay%20Agreement.pdf"
+      },
+      {
+        "label": "Broadband Breakfast (Nov. 23, 2026): SpaceX Declines BEAD Winnings, Wants to Serve Locations at No Cost",
+        "url": "https://broadbandbreakfast.com/spacex-declines-bead-winnings-wants-to-serve-locations-at-no-cost/"
+      },
+      {
+        "label": "Broadband Breakfast (Dec. 11, 2026): Nebraska Planning to Rebid SpaceX BEAD Locations",
+        "url": "https://broadbandbreakfast.com/nebraska-planning-to-rebid-spacex-bead-locations/"
+      },
+      {
+        "label": "Broadband Breakfast (Dec. 18, 2026): Senate Dems Have Questions About SpaceX BEAD Deal",
+        "url": "https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/"
+      },
+      {
+        "label": "Broadband Breakfast (Dec. 16, 2026): States Concerned About Performance Testing, Accountability in SpaceX BEAD Deal",
+        "url": "https://broadbandbreakfast.com/states-concerned-about-performance-testing-accountability-in-spacex-bead-deal-officials-say/"
+      }
+    ],
+    "image": "/images/spacex-calls-for-42-45b-bead-broadband-program-to-be-cancelled-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "tat-technologies-to-buy-turbineaero-apu-repair-business-for-264m",
     "title": "TAT Technologies to Buy TurbineAero's APU Repair Business for $264M",
     "excerpt": "TAT Technologies said Dec. 14 it will pay $255M in cash plus about $9M of assumed liabilities for TurbineAero's APU MRO unit, about 11.8x EBITDA, with a close targeted in 1H 2027.",
