@@ -13921,11 +13921,13 @@
     "imageAlt": "Illustration: an aging orbiter above Mars at sunset",
     "excerpt": "NASA sent Mars Odyssey an end-of-mission command on Dec. 7 after a second reaction wheel failed and its hydrazine ran low. Perseverance, slowed by radio faults, is back to normal relay use.",
     "keyTakeaways": [
+      "NASA released Odyssey's final Mars images on Dec. 21, 2026, including Mount Sharp and Gale Crater, taken before the Nov. 6 safe mode.",
       "NASA's 2001 Mars Odyssey, in Mars orbit since October 2001 and the longest-operating mission at the planet, received an end-of-mission command sequence on December 7, 2026.",
       "A reaction wheel that malfunctioned in early November was declared no longer viable, leaving two working wheels of the three needed; a Dec. 6 tank pressure drop showed only a day or two of hydrazine left.",
       "Perseverance, which relays data through Mars orbiters, resumed science on Dec. 1 and returned its primary UHF radio to normal use on Dec. 9 after a relay test with Mars Reconnaissance Orbiter."
     ],
     "body": [
+      "Update (Dec 21): NASA released Odyssey's final images of Mars on December 21, 2026. The black-and-white frames, taken before the orbiter entered safe mode on November 6, include a view of Mount Sharp and the rim of Gale Crater, home of the Curiosity rover, and two cratered landscapes, one showing a bright patch of sand dunes picked out by the THEMIS heat-sensitive camera. NASA's release says the mission ended on December 7 when the spacecraft's propellant tanks indicated it was almost out of fuel; Odyssey launched April 7, 2001 and arrived at Mars on October 24, 2001.",
       "NASA's 2001 Mars Odyssey orbiter has come to the end of its mission. In a December 8 update, NASA said engineers sent an end-of-mission command sequence to the spacecraft on December 7, 2026, after concluding that a reaction wheel which malfunctioned in early November is no longer viable for mission operations. Odyssey launched in April 2001, entered Mars orbit in October 2001 on a mission designed to last just over 2.5 years, and has operated around the planet longer than any other mission, according to NASA. By AerospaceQuant's calculation, that is roughly 25 years in orbit, about 10 times its design life.",
       "The end came down to attitude control and fuel. Odyssey launched with four reaction wheels, one of which failed in 2013, and at least three are needed to orient the spacecraft. The orbiter went into safe mode between November 4 and 6, when engineers found a second wheel had stopped spinning. Without three wheels, Odyssey had to rely on its hydrazine thrusters alone. It launched with almost 500 pounds (225.3 kilograms) of hydrazine, but there is no fuel gauge, so engineers inferred consumption indirectly. Their estimate of one to two months of thruster-only operations carried enough uncertainty that the fuel could run out at any time.",
       "On December 6, the team saw a pressure drop in the propellant tanks of the kind expected when the tanks are almost empty, and NASA estimated Odyssey had only a day or two of fuel left. The end-of-mission sequence went up the next day. The spacecraft was led by NASA's Jet Propulsion Laboratory and built and operated by Lockheed Martin, NASA said in a November 19 update.",
@@ -13935,6 +13937,10 @@
       "Odyssey's end is the second long-lived deep space mission in the news this week, after AerospaceQuant's report \"Voyager 1 Resumes Telemetry After 24-Day Outage as NASA Resets Data Computer.\" Follow upcoming missions in AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
+      {
+        "label": "NASA/JPL: NASA Odyssey's Final Images of Mars Show Cratered Landscape (Dec. 21, 2026)",
+        "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+      },
       {
         "label": "NASA Mars blog: NASA's 2001 Mars Odyssey Ceases Operations, Perseverance Returns to Science (Dec. 8, 2026)",
         "url": "https://science.nasa.gov/blogs/mars/2026/12/08/nasas-2001-mars-odyssey-ceases-operations-perseverance-returns-to-science/"
@@ -13950,7 +13956,7 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "agenda": {
           "title": "Odyssey and Perseverance, Oct. 30 to Dec. 9, 2026 (NASA)",
           "items": [
@@ -13993,7 +13999,8 @@
         }
       }
     ],
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-21T17:14:27Z"
   },
   {
     "slug": "kazakhstan-becomes-79th-artemis-accords-signatory-in-record-20-nation-year",
