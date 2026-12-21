@@ -1,5 +1,441 @@
 [
   {
+    "slug": "electric-boat-74-9b-sub-deal-leads-2026s-biggest-pentagon-contracts",
+    "title": "Electric Boat's $74.9B Sub Deal Leads 2026's Biggest Pentagon Contracts",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-21T07:17:41Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide view from a high steel catwalk into a vast, brightly lit shipyard assembly hall, a giant cylindrical submarine hull section resting on steel cradles in the foreground and long rows of plain white missile shipping canisters stacked along the far wall, cool industrial lighting, no people, no text, no logos, no insignia",
+    "imageAlt": "Illustration: a large cylindrical submarine hull section on steel cradles in a brightly lit assembly hall, with rows of white missile canisters stacked along the far wall",
+    "excerpt": "Electric Boat's $74.89B submarine award tops 2026's single-company Pentagon contracts. The top 10 carry about $300B in face value; missile buys dominate, and little is obligated yet.",
+    "keyTakeaways": [
+      "General Dynamics Electric Boat's $74.89 billion July 29 submarine modifications were 2026's largest single-company DoD award, ahead of Lockheed Martin's $58.62 billion PAC-3 and $35.33 billion THAAD contracts.",
+      "The top 10 single-company awards total about $300 billion in face value by AerospaceQuant's count; five are missile production deals, and USAspending shows only a small share obligated so far.",
+      "Shared multi-award ceilings are ranked separately: MDA's $151 billion SHIELD, the Space Force's $17 billion NSSL Lane 1 and the Air Force's $16.1 billion propulsion IDIQ (58 firms)."
+    ],
+    "body": [
+      "The largest single U.S. Department of Defense contract action of 2026 went to General Dynamics Electric Boat: about $74.89 billion in contract modifications, announced July 29, to build nine Block VI Virginia-class attack submarines and five Build II Columbia-class ballistic missile submarines. Together with $1.74 billion for HII's Newport News Shipbuilding, the Navy put the package at $76.6 billion, of which $11.88 billion was obligated at award, WorkBoat reported from the Navy's announcement. Breaking Defense put the split at $42.1 billion for the Virginia boats, $29.5 billion for the Columbia boats and $5 billion in previously awarded shipyard productivity money.",
+      "By AerospaceQuant's count, the ten largest single-company awards announced in calendar 2026 carry about $300 billion in face value, counting the Navy's F/A-XX fighter at the Pentagon's \"more than $20 billion\" floor. Most of that is ceiling, not cash. Federal spending data shows how wide the gap is: USAspending.gov lists $4.76 billion obligated on Lockheed Martin's PAC-3 contract against a $58.62 billion potential value, $843 million on the $35.33 billion THAAD contract and $1.61 billion on the $22.91 billion Tomahawk contract. Anduril's $20 billion Army contract, Dell's $9.69 billion software agreement and Oracle's $6.99 billion software vehicle show $0 obligated at the contract level.",
+      "Missiles dominate the list. After framework agreements early in the year, the Pentagon turned them into multiyear production deals of up to seven years: Lockheed's THAAD contract from the Missile Defense Agency on June 24, which Military Times said would lift annual interceptor output from 96 to 400; the Army's July 29 modification that raised the PAC-3 MSE contract's not-to-exceed ceiling to $58.62 billion, an undefinitized action with no funds obligated at award, according to the Army; and three Raytheon awards for Tomahawk, AMRAAM and SM-6. RTX says the Tomahawk deal supports a ramp to more than 1,000 missiles a year, and the AMRAAM deal follows a framework for at least 1,900 a year. In December, Raytheon added GM Defense as a Tomahawk machining supplier, a step we covered on Dec. 18.",
+      "Two very different awards round out the top ten. On March 13 the Army gave Anduril a 10-year, single-award IDIQ worth up to $20 billion that folds more than 120 separate procurement actions into one vehicle. On Sept. 29 the Navy picked Boeing to design and build the F/A-XX carrier fighter; Boeing called it a multi-billion-dollar contract, and the Pentagon's statement, as quoted by The Aviationist and ExecutiveBiz, valued the full-scale development phase at more than $20 billion. Below them, the Air Force raised Boeing's KC-46A foreign military sales ceiling by $13.4 billion to $19.1 billion on Sept. 11 without ordering any aircraft.",
+      "December added three awards above $5 billion that we reported at the time: L3Harris's $6.005 billion radio modification for foreign partners, Denali Defense Systems JV's $5.38 billion Redstone prototype integration IDIQ and General Dynamics Land Systems' $5.354 billion Abrams SEPv3 IDIQ. We kept multi-award vehicles out of the ranking, because their ceilings are shared and no single firm is promised the total. The largest is the Missile Defense Agency's $151 billion SHIELD IDIQ, which closed its third award tranche on Jan. 15 with about 2,440 companies on it.",
+      "What's next: most of these ceilings depend on appropriations that do not exist yet. The Pentagon is running on a continuing resolution through March 19, 2027, signed Dec. 12, which holds most programs at prior-year rates. That law does carve out $22.0 billion in extra submarine and carrier money, faster spending on LRASM and JASSM-ER, and lets Army missile money buy THAAD interceptors, so the submarine and THAAD deals are better placed than the rest. Watch for definitization of the PAC-3, THAAD and AMRAAM undefinitized actions and for FY27 full-year bills. Our defense contracts tracker compares these headline ceilings with historical federal obligations."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Largest single-company U.S. DoD contract awards announced in 2026 (as of Dec. 21, 2026)",
+          "headers": [
+            "Company",
+            "Program (service)",
+            "Value",
+            "Type",
+            "Date (2026)"
+          ],
+          "rows": [
+            [
+              "1. General Dynamics Electric Boat",
+              "9 Virginia + 5 Columbia subs (Navy)",
+              "$74.89B",
+              "Contract mods; $11.88B obligated (with HII)",
+              "Jul. 29"
+            ],
+            [
+              "2. Lockheed Martin",
+              "PAC-3 MSE interceptors (Army)",
+              "$58.62B",
+              "7-yr UCA ceiling; $4.76B obligated",
+              "Jul. 29"
+            ],
+            [
+              "3. Lockheed Martin",
+              "THAAD interceptors (MDA)",
+              "$35.33B",
+              "7-yr multiyear UCA; $843M obligated",
+              "Jun. 24"
+            ],
+            [
+              "4. Raytheon (RTX)",
+              "SM-6 interceptors (Navy)",
+              "Up to $24.4B",
+              "5-yr multiyear + 2 option yrs",
+              "Oct. 1"
+            ],
+            [
+              "5. Raytheon (RTX)",
+              "Tomahawk cruise missiles (Navy)",
+              "$22.91B",
+              "Multiyear FPI; $1.61B obligated",
+              "Aug. 14 (announced Aug. 17)"
+            ],
+            [
+              "6. Raytheon (RTX)",
+              "AMRAAM (Air Force, Navy, allies)",
+              "Up to $20.7B",
+              "Multiyear UCA; ~$240M obligated",
+              "Sep. 25"
+            ],
+            [
+              "7. Anduril",
+              "Enterprise contract (Army)",
+              "$20.0B",
+              "Single-award IDIQ ceiling, 10 yrs",
+              "Mar. 13"
+            ],
+            [
+              "8. Boeing",
+              "F/A-XX fighter development (Navy)",
+              "More than $20B",
+              "Full-scale development (DoD figure)",
+              "Sep. 29"
+            ],
+            [
+              "9. Boeing",
+              "KC-46A foreign military sales (Air Force)",
+              "$13.4B",
+              "IDIQ ceiling raise to $19.1B; $0 obligated",
+              "Sep. 11"
+            ],
+            [
+              "10. Dell Federal Systems",
+              "Microsoft licenses, DoD-wide (Navy NIWC Pacific)",
+              "$9.69B",
+              "5-yr blanket purchase agreement",
+              "May"
+            ],
+            [
+              "11. Oracle America",
+              "Oracle software, DoD-wide (Navy NIWC Pacific)",
+              "$6.99B",
+              "10-yr IDIQ ceiling",
+              "Jul. 23"
+            ],
+            [
+              "12. L3Harris",
+              "Radios for foreign partners (Army)",
+              "$6.005B",
+              "IDIQ mod; total $9.8B",
+              "Dec. 9"
+            ],
+            [
+              "13. Denali Defense Systems JV",
+              "Redstone prototype integration (Army)",
+              "$5.38B",
+              "Single-award IDIQ ceiling",
+              "Dec. 16 (reported)"
+            ],
+            [
+              "14. General Dynamics Land Systems",
+              "M1A2 SEPv3 Abrams (Army)",
+              "$5.354B",
+              "Single-award IDIQ ceiling",
+              "Dec. 9"
+            ]
+          ],
+          "source": "Army, MDA/Lockheed Martin, RTX, Boeing releases; USAspending.gov award records; WorkBoat, Breaking Defense, Military Times, The Defense Post, ClearanceJobs, Army Recognition. UCA = undefinitized contract action; FPI = fixed-price incentive."
+        }
+      },
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Top 10 single-company DoD awards of 2026, face value ($B)",
+          "categories": [
+            "Electric Boat subs",
+            "Lockheed PAC-3 MSE",
+            "Lockheed THAAD",
+            "Raytheon SM-6",
+            "Raytheon Tomahawk",
+            "Raytheon AMRAAM",
+            "Anduril enterprise IDIQ",
+            "Boeing F/A-XX",
+            "Boeing KC-46A FMS",
+            "Dell Microsoft BPA"
+          ],
+          "series": [
+            {
+              "name": "Announced value or ceiling",
+              "data": [
+                74.89,
+                58.62,
+                35.33,
+                24.4,
+                22.91,
+                20.7,
+                20.0,
+                20.0,
+                13.4,
+                9.69
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Values as announced or as recorded on USAspending.gov (base and all options), not amounts obligated. F/A-XX shown at the Pentagon's stated floor of more than $20B. Multi-award vehicles with shared ceilings excluded. Compiled by AerospaceQuant from service, company and USAspending records as of Dec. 21, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Biggest multi-award vehicles of 2026 (shared ceilings, not ranked above)",
+          "headers": [
+            "Vehicle",
+            "Ceiling",
+            "Awardees",
+            "Date (2026)"
+          ],
+          "rows": [
+            [
+              "Missile Defense Agency SHIELD (Golden Dome)",
+              "$151B shared",
+              "About 2,440",
+              "3rd tranche Jan. 15 (first two Dec. 2025)"
+            ],
+            [
+              "Space Force NSSL Phase 3 Lane 1 launch",
+              "$17B shared (up from $5.6B)",
+              "7",
+              "Jul. 17 ceiling raise"
+            ],
+            [
+              "Air Force advanced propulsion IDIQ",
+              "$16.1B shared",
+              "58",
+              "Dec. 9"
+            ],
+            [
+              "Space Force space-based interceptor OTAs",
+              "Up to $3.2B",
+              "12 (20 agreements)",
+              "Disclosed Apr. 24"
+            ]
+          ],
+          "source": "SatNews (SHIELD), Air & Space Forces Magazine (NSSL Lane 1, space-based interceptors), The Defense Post (propulsion IDIQ)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "WorkBoat: Navy announces $76.6 billion submarine construction package (Jul. 30, 2026)",
+        "url": "https://www.workboat.com/navy-announces-76-6-billion-submarine-construction-package"
+      },
+      {
+        "label": "Breaking Defense: Navy awards $76.6B in contracts for new Virginia, Columbia-class subs (Jul. 29, 2026)",
+        "url": "https://breakingdefense.com/2026/07/navy-awards-76-6b-in-contracts-for-new-virginia-columbia-class-subs/"
+      },
+      {
+        "label": "U.S. Army: PAC-3 seven-year undefinitized contract action, ceiling $58.62 billion (Jul. 29, 2026)",
+        "url": "https://www.army.mil/article/294215"
+      },
+      {
+        "label": "USAspending.gov: Lockheed Martin PAC-3 contract W31P4Q26C0013",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_W31P4Q26C0013_9700_-NONE-_-NONE-"
+      },
+      {
+        "label": "Lockheed Martin: $35 Billion THAAD Seven-Year Procurement Award (Jun. 24, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-06-24-35-Billion-THAAD-Seven-Year-Procurement-Award-Propels-Acceleration-of-Critical-Missile-Defense-Interceptor-Production"
+      },
+      {
+        "label": "Military Times: Lockheed Martin wins over $35 billion contract to quadruple THAAD production (Jun. 25, 2026)",
+        "url": "https://www.militarytimes.com/industry/techwatch/2026/06/25/lockheed-martin-wins-over-35-billion-contract-to-quadruple-thaad-production/"
+      },
+      {
+        "label": "USAspending.gov: MDA THAAD multiyear production contract HQ085326CE003",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_HQ085326CE003_9700_-NONE-_-NONE-"
+      },
+      {
+        "label": "RTX: Raytheon awarded $24.4 billion multi-year contract for SM-6 interceptors (Oct. 1, 2026)",
+        "url": "https://www.rtx.com/news/news-center/2026/10/01/rtxs-raytheon-awarded-24-4-billion-multi-year-contract-for-sm-6-interceptors"
+      },
+      {
+        "label": "RTX: Raytheon awarded seven-year contract for Tomahawk cruise missiles (Aug. 17, 2026)",
+        "url": "https://www.rtx.com/news/news-center/2026/08/17/rtxs-raytheon-awarded-seven-year-contract-for-tomahawk-cruise-missiles"
+      },
+      {
+        "label": "USAspending.gov: Navy multiyear Tomahawk contract N0001926C1010",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_N0001926C1010_9700_-NONE-_-NONE-"
+      },
+      {
+        "label": "Breaking Defense: Raytheon gets $23B contract to boost Tomahawk production (Aug. 17, 2026)",
+        "url": "https://breakingdefense.com/2026/08/raytheon-gets-massive-23b-contract-to-boost-tomahawk-production/"
+      },
+      {
+        "label": "Department of War release on RTX Tomahawk production (original; not fetched, site blocks automated access)",
+        "url": "https://www.war.gov/News/Releases/Release/Article/4573544/department-of-war-and-rtx-accelerate-critical-munitions-production-through-navy/"
+      },
+      {
+        "label": "RTX: Raytheon awarded $20.7 billion multi-year contract for AMRAAM (Sep. 28, 2026)",
+        "url": "https://www.rtx.com/news/news-center/2026/09/28/rtxs-raytheon-awarded-20-7-billion-multi-year-contract-for-amraam-under-landmar"
+      },
+      {
+        "label": "Breaking Defense: Raytheon nets potential $20.7 billion AMRAAM deal (Sep. 29, 2026)",
+        "url": "https://breakingdefense.com/2026/09/raytheon-nets-potential-20-7-billion-amraam-deal/"
+      },
+      {
+        "label": "U.S. Army: Army awards enterprise contract for IT commercial solutions (Anduril, Mar. 13, 2026)",
+        "url": "https://www.army.mil/article/291074"
+      },
+      {
+        "label": "USAspending.gov: Anduril enterprise IDIQ W9128Z26DA001",
+        "url": "https://www.usaspending.gov/award/CONT_IDV_W9128Z26DA001_9700"
+      },
+      {
+        "label": "Boeing: U.S. Navy Selects Boeing for F/A-XX Program (Sep. 29, 2026)",
+        "url": "https://boeing.mediaroom.com/2026-09-29-U-S-Navy-Selects-Boeing-for-F-A-XX-Program"
+      },
+      {
+        "label": "The Aviationist: Boeing awarded contract to build U.S. Navy's F/A-XX fighter (Sep. 30, 2026)",
+        "url": "https://theaviationist.com/2026/09/30/boeing-wins-us-navy-f-a-xx-fighter/"
+      },
+      {
+        "label": "ExecutiveBiz: Boeing F/A-XX award (Sep. 30, 2026)",
+        "url": "https://executivebiz.com/articles/boeing-navy-fa-xx-fighter-production"
+      },
+      {
+        "label": "ClearanceJobs: Boeing lands $13.4B Air Force contract boost for foreign military sales (Sep. 12, 2026)",
+        "url": "https://news.clearancejobs.com/2026/09/12/boeing-lands-13-4b-air-force-contract-boost-for-foreign-military-sales/"
+      },
+      {
+        "label": "Army Recognition: U.S. Air Force opens KC-46 program to more allies through 2035",
+        "url": "https://www.armyrecognition.com/news/aerospace-news/2026/u-s-air-force-opens-kc-46-program-to-more-allies-for-long-range-refueling-operations-through-2035"
+      },
+      {
+        "label": "Breaking Defense: Pentagon awards Dell $9.7B Microsoft software agreement (May 27, 2026)",
+        "url": "https://breakingdefense.com/2026/05/pentagon-awards-dell-9-7-billion-contract-to-consolidate-software-licenses/"
+      },
+      {
+        "label": "USAspending.gov: Dell Federal Systems ESA II BPA N6600126A0051",
+        "url": "https://www.usaspending.gov/award/CONT_IDV_N6600126A0051_9700"
+      },
+      {
+        "label": "USAspending.gov: Oracle America DoW ESI IDIQ N6600126D0020",
+        "url": "https://www.usaspending.gov/award/CONT_IDV_N6600126D0020_9700"
+      },
+      {
+        "label": "The Defense Post: L3Harris gets $6B increase to sell radios to US partner nations (Dec. 10, 2026)",
+        "url": "https://thedefensepost.com/2026/12/10/l3harris-radios-partner-nations/"
+      },
+      {
+        "label": "ClearanceJobs: Defense contracts top $8.6 billion, led by Army integration award (Dec. 16, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/16/defense-contracts-top-8-6-billion-led-by-army-integration-award/"
+      },
+      {
+        "label": "The Defense Post: General Dynamics Abrams tank contract (Dec. 10, 2026)",
+        "url": "https://thedefensepost.com/2026/12/10/general-dynamics-abrams-tanks/"
+      },
+      {
+        "label": "Department of War: Contracts for Dec. 9, 2026 (original; not fetched, site blocks automated access)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/"
+      },
+      {
+        "label": "SatNews: MDA adds 340 vendors to $151 billion SHIELD enterprise in third tranche (Jan. 15, 2026)",
+        "url": "https://satnews.com/2026/01/15/mda-adds-340-vendors-to-151-billion-shield-enterprise-in-third-major-tranche/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Space Force launch program demand surges from 60 missions to 170 (NSSL Lane 1)",
+        "url": "https://www.airandspaceforces.com/space-force-launch-program-demand-surge-60-170/"
+      },
+      {
+        "label": "The Defense Post: US Air Force engine technology pool, $16.1B propulsion IDIQ (Dec. 10, 2026)",
+        "url": "https://thedefensepost.com/2026/12/10/us-air-force-engine-technology-pool/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Space Force reveals $3.2B in space-based interceptor awards (Apr. 24, 2026)",
+        "url": "https://www.airandspaceforces.com/space-force-reveals-space-based-interceptor-awards-golden-dome/"
+      }
+    ],
+    "image": "/images/electric-boat-74-9b-sub-deal-leads-2026s-biggest-pentagon-contracts-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "6k-inc-to-go-public-in-550m-d-boral-spac-deal-with-90m-cash-floor",
+    "title": "6K Inc. to Go Public in $550M D. Boral SPAC Deal With a $90M Cash Floor",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-21T07:15:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic close-up of fine silvery spherical metal powder spilling from a stainless steel scoop onto a steel workbench inside a clean industrial powder lab, a sealed metal 3D printer chamber softly out of focus behind, cool overhead lighting, no people, no text, no logos",
+    "imageAlt": "Illustration: fine spherical metal powder spilling from a steel scoop in an industrial lab, with a metal 3D printer out of focus behind",
+    "excerpt": "D. Boral Acquisition I Corp. agreed Dec. 17 to merge with 6K Inc. at a $550M pre-deal enterprise value, backed by $294.3M in trust and a $100M financing target.",
+    "keyTakeaways": [
+      "D. Boral Acquisition I Corp. (Nasdaq: DBCA) signed a merger with 6K Inc. on Dec. 17 at a $550 million pre-transaction enterprise value, paid in 55 million shares at $10.00.",
+      "Closing requires at least $90 million of available cash, less a company expense deduction; DBCA held $294.3 million in trust as of Sept. 30, 2026, and the parties are seeking $100 million in PIPE or similar financing.",
+      "Majority-owned 6K Additive, which makes metal powders for aerospace and defense 3D printing, holds a $23.4 million DPA Title III grant and a $27.4 million EXIM loan; the deal targets a close in the first half of 2027."
+    ],
+    "body": [
+      "D. Boral Acquisition I Corp. (Nasdaq: DBCA), a blank-check company, agreed on Dec. 17, 2026 to merge with 6K Inc., the North Andover, Massachusetts maker of battery cathode materials and, through majority-owned 6K Additive, metal powders for aerospace and defense additive manufacturing. The deal values 6K at a $550 million pre-transaction enterprise value, payable in 55 million shares of the combined company at $10.00 each, according to an 8-K filed with the SEC on Dec. 18.",
+      "Up to 25 million earnout shares could follow if the stock clears $12.50 and $15.00 within three years of closing. The investor presentation shows a pro forma enterprise value of $701.4 million at $10.00 a share, assuming no redemptions.",
+      "Cash is the main test. Closing requires an available closing cash amount of at least $90 million, less a company expense deduction, counted net of transaction expenses and excluding government grants or loans. DBCA held $294.3 million in trust as of Sept. 30, 2026, before any redemptions, and the two sides will use reasonable best efforts to raise another $100 million through a PIPE, non-redemption agreements or backstop commitments. The agreement can also be ended if the Department of War's Office of Strategic Capital terminates its $250 million conditional loan commitment for 6K's planned cathode plant in Jackson, Tennessee.",
+      "Most of the pitch is about batteries, with an estimated $8 billion pipeline across defense and Tier 1 OEM customers and prospects. The aerospace piece is 6K Additive (ASX: 6KA), which turns scrap metal into alloy powders for 3D printing. The presentation says it serves more than 100 customers across aerospace, defense, medical, energy and industrial markets, with an annualized revenue run rate of about $28.8 million based on Q3 2026 revenue of $7.2 million. It holds a $23.4 million Defense Production Act Title III grant and a $27.4 million Export-Import Bank loan for a five-fold capacity expansion at Burgettstown, Pennsylvania. The filings name no customers and give no separate defense revenue figure.",
+      "Next, DBCA will file a Form S-4 registration statement with a proxy statement, then hold a shareholder vote; 6K shareholders must also approve. Both boards approved the deal unanimously. It also needs Hart-Scott-Rodino clearance and DBCA's move from the British Virgin Islands to Delaware. The parties target a close in the first half of 2027, and either side may walk away after June 17, 2027.",
+      "For how this year's space listings have traded, see our story on SpaceX being the only 2026 space listing above its IPO price."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "DBCA and 6K Inc. business combination: key terms",
+          "headers": [
+            "Term",
+            "Figure"
+          ],
+          "rows": [
+            [
+              "Pre-transaction enterprise value of 6K",
+              "$550 million (55 million shares at $10.00)"
+            ],
+            [
+              "Earnout shares",
+              "Up to 25 million (at $12.50 and $15.00 price targets, 3 years)"
+            ],
+            [
+              "DBCA cash in trust",
+              "$294.3 million (as of Sept. 30, 2026)"
+            ],
+            [
+              "Targeted transaction financing",
+              "$100 million (PIPE, non-redemption or backstop)"
+            ],
+            [
+              "Minimum available closing cash",
+              "$90 million, less company expense deduction"
+            ],
+            [
+              "Pro forma enterprise value (no redemptions)",
+              "$701.4 million"
+            ],
+            [
+              "Pro forma ownership (no redemptions)",
+              "6K holders 50.8%, SPAC shareholders 28.4%, sponsor 11.6%, PIPE 9.2%"
+            ],
+            [
+              "Outside date",
+              "June 17, 2027"
+            ]
+          ],
+          "source": "DBCA Form 8-K (Dec. 18, 2026), Item 1.01 and Exhibit 99.1 investor presentation"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "D. Boral Acquisition I Corp. Form 8-K, Dec. 17, 2026 (SEC, accession 0001213900-26-130594)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/ea0315528-8k425_dboralacq1.htm"
+      },
+      {
+        "label": "Exhibit 99.2: 6K and DBCA joint press release, Dec. 17, 2026 (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/ea031552801ex99-2.htm"
+      },
+      {
+        "label": "Exhibit 99.1: 6K investor presentation (SEC)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2095161/000121390026130594/ea031552801ex99-1.htm"
+      }
+    ],
+    "image": "/images/6k-inc-to-go-public-in-550m-d-boral-spac-deal-with-90m-cash-floor-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "nebraska-and-minnesota-reject-spacex-zero-subsidy-starlink-bead-deal",
     "title": "Nebraska and Minnesota Reject SpaceX Zero-Subsidy Starlink BEAD Deal",
     "summary": "Nebraska and Minnesota broadband offices became the first states to decline NTIA's zero-outlay model agreement for SpaceX's Starlink, preparing to reopen rural BEAD bidding over oversight and regulatory limits.",
