@@ -1,5 +1,95 @@
 [
   {
+    "slug": "fcc-opens-800-mhz-cellular-band-to-drones-from-jan-19-2027",
+    "title": "FCC Lifts Airborne Ban to Open 800 MHz Cellular Band to Drones on Jan. 19",
+    "excerpt": "FCC 26-72, published Dec. 18, lets drones use the 824-849 and 869-894 MHz Cellular band from Jan. 19, 2027, ending a no-airborne rule that dates to a 1984 policy.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T09:09:05Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imageAlt": "Illustration: a small quadcopter drone flying low over green farm fields at dawn with a cellular tower on a rural ridge in the background",
+    "imagePrompt": "Photorealistic wide shot of a small white quadcopter drone flying low over rolling green farm fields at dawn, a lattice cellular tower with panel antennas standing on a rural ridge in the soft-focus background, light mist over the fields, no people, no text, no logos.",
+    "tags": [
+      "FCC",
+      "Drones",
+      "UAS",
+      "Spectrum",
+      "800 MHz Cellular",
+      "BVLOS",
+      "Federal Register"
+    ],
+    "keyTakeaways": [
+      "FCC Report and Order 26-72, published in the Federal Register on December 18, 2026, lets uncrewed aircraft operate in the 824-849 MHz and 869-894 MHz Cellular band starting January 19, 2027.",
+      "A new footnote, NG37, gives drones a primary mobile allocation in the band, and a new section 22.925(b) exempts them from the airborne ban, while phones on crewed aircraft stay prohibited.",
+      "The FCC says the change adds no reporting, recordkeeping or compliance requirements and is non-major under the Congressional Review Act; the summary names no individual commenters and gives no dollar estimate."
+    ],
+    "body": [
+      "Drones can start using the 800 MHz Cellular band on January 19, 2027. The Federal Communications Commission published Report and Order FCC 26-72 in the Federal Register on December 18, 2026, removing a ban on airborne use of the 824-849 MHz and 869-894 MHz spectrum for uncrewed aircraft systems. The Commission adopted the order on October 29 and released it on October 30.",
+      "The change lets licensees in the Cellular Radiotelephone Service offer their networks as platforms for drone operations, which the FCC says will support command-and-control and payload links. The order cites uses raised by commenters, including precision agriculture, utility and pipeline inspection, search and rescue, wildfire monitoring and last-mile delivery. It says 800 MHz propagation suits drones in rural and suburban areas and calls the band a fully deployed, nationwide spectrum resource.",
+      "The prohibition dates to a 1984 Commission policy that the FCC codified in section 22.925 in 1991. The new rule keeps that section's ban on operating cellular phones aboard airborne aircraft, but a new paragraph (b) says it does not apply to uncrewed aircraft using Cellular frequencies. A new footnote to the U.S. Table of Frequency Allocations, NG37, lets uncrewed aircraft operate under the mobile service on a primary basis in both blocks, subject to part 22. The two blocks total 50 MHz (AerospaceQuant calculation).",
+      "The Federal Register summary sets no drone-specific power or altitude limits. On interference, the FCC relies on carriers: it says modern networks can limit harmful interference from airborne devices through technical capabilities, some built into industry standards, and through coordination. Existing part 22 rules require licensees to cooperate on interference, and operations near quiet zones remain subject to coordination under section 1.924 to protect radio astronomy and other sensitive sites.",
+      "The FCC also argues for parity with other flexible-use bands that have no airborne restriction and already carry drone traffic. It says the record showed wide support from wireless carriers, drone companies and operators, equipment makers and their trade groups, but the summary does not name individual commenters. The order draws on a January 2023 notice of proposed rulemaking and a later Unleashing American Drone Dominance public notice, and carries GN Docket 26-74 and WT Dockets 22-323 and 24-629.",
+      "The order gives no dollar estimate of costs or benefits. It says the rule creates no new reporting, recordkeeping or compliance requirements, and the Office of Management and Budget agreed it is non-major under the Congressional Review Act. Census data in the analysis count 1,184 wireless carriers, 1,081 of them small businesses.",
+      "The Commission adopted a separate notice the same day, FCC 26-71, proposing to expand direct-to-device satellite service to 11 bands, including 800 MHz ESMR. AerospaceQuant covered that proposal on December 19 and tracks other FCC spectrum actions on the Satellites & Orbital Ops desk."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "FCC 26-72: key rule parameters",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Bands",
+              "824-849 MHz and 869-894 MHz (800 MHz Cellular)"
+            ],
+            [
+              "Allocation",
+              "Footnote NG37: UAS mobile service, primary basis, subject to part 22"
+            ],
+            [
+              "Rule change",
+              "Section 22.925(b) exempts uncrewed aircraft from airborne ban"
+            ],
+            [
+              "Phones on crewed aircraft",
+              "Still prohibited under section 22.925(a)"
+            ],
+            [
+              "Interference safeguards",
+              "Part 22 cooperation duty; section 1.924 quiet-zone coordination"
+            ],
+            [
+              "New compliance burden",
+              "None (no new reporting or recordkeeping)"
+            ],
+            [
+              "Adopted / published / effective",
+              "Oct. 29, 2026 / Dec. 18, 2026 / Jan. 19, 2027"
+            ]
+          ],
+          "source": "Federal Register Doc. 2026-25770, 91 FR 83777 (Dec. 18, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Unleashing American Drone Dominance; Spectrum Rules and Policies for the Operation of Unmanned Aircraft Systems (Doc. 2026-25770)",
+        "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25770/unleashing-american-drone-dominance-spectrum-rules-and-policies-for-the-operation-of-unmanned"
+      },
+      {
+        "label": "GovInfo: 91 FR 83777 PDF, FCC final rule FCC 26-72",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25770.pdf"
+      }
+    ],
+    "image": "/images/fcc-opens-800-mhz-cellular-band-to-drones-from-jan-19-2027-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "sky-perfect-jsat-ships-first-planet-built-penguin-satellite-to-vandenberg",
     "title": "SKY Perfect JSAT Ships First Planet-Built Penguin Satellite to Vandenberg",
     "excerpt": "SKY Perfect JSAT completed pre-shipment inspection for its first Planet Labs-built JSAT Penguin-1 optical Earth observation satellite and shipped the spacecraft to Vandenberg Space Force Base for SpaceX Transporter-19.",
