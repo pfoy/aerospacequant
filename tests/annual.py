@@ -48,3 +48,24 @@ partial=reconcile({},2026,'2026-12-01T00:00:00Z','initial',fetch)
 closed=reconcile(partial,2026,'2027-01-01T00:00:00Z','january',rollover)
 assert [b['stop'] for b in closed['batches']]==['2026-01-01T00:00:00Z','2027-01-01T00:00:00Z']
 assert len(closed['rows'])==8 and sum(r['checked']=='initial' for r in closed['rows'])==2
+
+# The archived pair closes December and carries forward earlier checked rows unchanged.
+from urllib.parse import urlsplit,parse_qs
+archive=json.loads((Path('src/data/annual/2025.json')).read_text())
+assert archive['stop']=='2026-01-01T00:00:00Z'
+assert len(archive['rows'])==len({r['id'] for r in archive['rows']})==584
+for y,count in [('2024',260),('2025',324)]:
+    group=[r for r in archive['rows'] if r['net'].startswith(y)]
+    assert sorted(r['ordinal'] for r in group)==list(range(1,count+1))
+    assert {r['net'][5:7] for r in group}=={f'{i:02}' for i in range(1,13)}
+for b in archive['batches']:
+    assert b['count']==sum(b['start']<=r['net']<b['stop'] for r in archive['rows'])
+    assert [int(parse_qs(urlsplit(u).query).get('offset',['0'])[0]) for u in b['pages']]==list(range(0,b['count'],100))
+prior={r['id']:r for r in baseline['rows'] if r['net'].startswith('2025')}
+shared=[r for r in archive['rows'] if r['id'] in prior]
+assert len(shared)==len(prior)==284
+for r in shared:
+    old=prior[r['id']]
+    assert r['firstSeen']==old['firstSeen'] and r['families']==old['families']
+    if r['net']<archive['inherited']['before']:assert old==r
+print('584 unique attempts, matched monthly coverage, inherited rows and annual ordinals passed')

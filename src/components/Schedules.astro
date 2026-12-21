@@ -1,10 +1,20 @@
 ---
 import history from '../data/schedules.json'
 import {reportText,observationPair,shift} from '../lib/schedule.mjs'
+const missions=Object.values(history)
+const providers=[...new Set(missions.map(m=>m.provider))].sort()
+const precision=[...new Set(missions.flatMap(m=>m.events.flatMap(e=>e.report?[e.report.precision]:[])))].sort()
 const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
 ---
 <h2>Civilian schedule history</h2>
 <p>Selected weather and communications missions from the first twelve records in dated LL2 upcoming captures. All observation times use UTC. A gap means a mission left this sample. We cannot infer a scrub or cancellation.</p>
+<form id="schedule-search" hidden role="search" aria-label="Search mission history">
+  <label>Mission name<input type="search" name="mission" maxlength="100"/></label>
+  <label>Last known provider<select name="provider"><option value="">All providers</option>{providers.map(p=><option>{p}</option>)}</select></label>
+  <label>Precision observed<select name="precision"><option value="">Any precision</option>{precision.map(p=><option>{p}</option>)}</select></label>
+  <button type="submit">Search</button><button type="reset">Reset</button>
+</form>
+<p id="schedule-count" role="status">Showing all {missions.length} missions. Precision matches any report in the history.</p>
 {Object.entries(history).map(([id,m])=>{
   const pair=observationPair(m.events)
   const latest=m.events.at(-1)!
@@ -12,7 +22,7 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
   const lastReported=m.events.filter(e=>e.report).at(-1)
   return <section id={'mission-'+id}>
     <h3><a href={'#mission-'+id}>{m.name}</a></h3>
-    <p><strong>{pair?.change || 'First observation'}</strong> · Last checked {utc(latest.checked)}</p>
+    <p>{m.provider} · <strong>{pair?.change || 'First observation'}</strong> · Last checked {utc(latest.checked)}</p>
     <div class="observations">
       {pair && <div><small>Before · {utc(pair.before)}</small>{reportText(pair.from)}</div>}
       <div><small>{pair?'After':'Observed'} · {utc(pair?.after||latest.first)}</small>{reportText(latest.report)}</div>
@@ -32,7 +42,44 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
     <a href={m.url}>Current LL2 record →</a>
   </section>
 })}
+<script>
+  import {scopedView} from '../lib/saved.mjs'
+  const form=document.querySelector<HTMLFormElement>('#schedule-search')!
+  const snapshot=JSON.parse(document.getElementById('snapshot')!.textContent!)
+  const count=document.getElementById('schedule-count')!
+  function show(){
+    const view=scopedView(snapshot,location)
+    const params=new URLSearchParams(location.search)
+    for(const field of form.querySelectorAll('input,select'))field.value=view.focus?'':params.get(field.name)||''
+    for(const id of Object.keys(snapshot.missions)){
+      document.getElementById('mission-'+id)!.hidden=!view.focus&&!Object.hasOwn(view.records,id)
+    }
+    const n=Object.keys(view.records).length
+    count.textContent=view.focus?'Selected mission · Full history below':n?n+' of '+Object.keys(snapshot.missions).length+' missions · Precision matches any observation.':'No matching missions. Reset to see all.'
+    window.dispatchEvent(new Event('viewchange'))
+  }
+  function apply(reset=false){
+    const params=new URLSearchParams()
+    if(!reset)for(const field of form.querySelectorAll('input,select')){
+      if(field.value.trim())params.set(field.name,field.value.trim())
+    }
+    const path=location.pathname+(params.size?'?'+params:'')
+    if(path!==location.pathname+location.search+location.hash)history.pushState(null,'',path)
+    show()
+  }
+  form.onsubmit=e=>{e.preventDefault();apply()}
+  form.onreset=e=>{e.preventDefault();apply(true)}
+  form.onchange=e=>{if((e.target as HTMLElement).tagName==='SELECT')apply()}
+  window.addEventListener('popstate',show)
+  window.addEventListener('hashchange',show)
+  form.hidden=false
+  show()
+</script>
 <style>
+  form:not([hidden]){display:flex;align-items:end;gap:.7rem;flex-wrap:wrap}
+  label{display:grid;gap:.3rem;max-width:100%}
+  input,select,button{padding:.65rem;min-width:0;font:inherit;border:1px solid var(--border);border-radius:4px}
+  button{cursor:pointer;background:var(--teal);color:white}
   section{background:white;border:1px solid var(--border);padding:16px;margin:12px 0;scroll-margin-top:80px}
   .observations{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;margin-bottom:12px}
   .observations div{background:var(--bg);padding:12px;font-variant-numeric:tabular-nums}

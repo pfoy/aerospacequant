@@ -1,27 +1,47 @@
 ---
 import {groups,groupSeries,groupDifference} from '../lib/orbits.mjs'
 import history from '../data/orbit-history.json'
-const samples=Object.entries(history.stations).sort()
-const daily=new Map(samples.map(([at,row])=>[at.slice(0,10),{at,row}]))
-const start=Date.parse(samples[0][0].slice(0,10))
-const end=Date.parse(samples.at(-1)![0].slice(0,10))
-const days=Array.from({length:1+(end-start)/86400000},(_,i)=>new Date(start+i*86400000).toISOString().slice(0,10))
+import OrbitPlot from './OrbitPlot.astro'
+import orders from '../data/fcc.json'
+import {orbitDays,regulatoryRecords} from '../lib/orbits.mjs'
+const windows=[7,30,90].map(span=>({span,days:orbitDays(history,span)}))
 ---
-<h2 id="station-history">Station altitude history</h2>
+<h2 id="station-history">Daily station and constellation observations</h2>
+<p>Windows end on the latest UTC observation. Each day uses the last check for that source. Vertical bars span perigee to apogee. Dots show observations, amber squares flag epochs over 48 hours old and grey ticks mark missing days. Each plot uses its own scale. Catalog membership cannot establish service status.</p>
+<fieldset>
+  <legend>History window</legend>
+  {windows.map(({span})=><label><input type="radio" name="orbit-window" value={span} checked={span===7}/> {span} days</label>)}
+  {windows.map(({span,days})=><div class="window" data-span={span}>
+    {Object.entries({'25544':'ISS','48274':'Tiangong',...groups}).map(([key,label])=><OrbitPlot days={days} series={key} label={label}/>)}
+    <details>
+      <summary>Daily observations and gaps · {span} days</summary>
+      <div class="table-wrap" tabindex="0"><table>
+        <thead><tr><th>UTC day</th><th>ISS · km</th><th>Tiangong · km</th>{Object.values(groups).map(label=><th>{label} · IDs</th>)}</tr></thead>
+        <tbody>{days.map(day=><tr data-day={day.date}>
+          <th scope="row">{day.date}</th>
+          {['25544','48274'].map(id=>{
+            const entry=day.stations?.[id]
+            return <td>{entry?<><strong>{entry.perigeeKm} × {entry.apogeeKm}</strong><br/>Checked {day.at.slice(11,19)}<br/>Epoch {entry.epoch.replace('T',' ')} UTC{entry.stale?' · Older than 48 hours':''}</>:'No sample'}</td>
+          })}
+          {Object.keys(groups).map(key=>{
+            const g=day.groups[key]
+            return <td>{g?<>{g.count} · {g.olderThan48h} over 48h old<br/>Checked {g.checked.slice(11,19)}</>:'No sample'}</td>
+          })}
+        </tr>)}</tbody>
+      </table></div>
+    </details>
+  </div>)}
+</fieldset>
+<style>
+fieldset{min-width:0;border:0;padding:0;margin:1rem 0}legend{font-weight:bold}
+label{display:inline-block;padding:.65rem .6rem .65rem 0;cursor:pointer}
+input{accent-color:var(--teal)}
+fieldset:has(input:checked) .window{display:none}
+fieldset:has(input[value="7"]:checked) [data-span="7"],fieldset:has(input[value="30"]:checked) [data-span="30"],fieldset:has(input[value="90"]:checked) [data-span="90"]{display:block}
+summary{cursor:pointer;font-weight:600;padding:.6rem 0}
+</style>
+<h3>Station altitude method</h3>
 <p>Last check each UTC day. Perigee and apogee in kilometres use the mean motion and eccentricity in <a href="https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json">CelesTrak station elements</a>. We derive the semi-major axis from the orbital period and subtract an equatorial radius of 6,378.137 km. Small differences can reflect rounding. The table cannot establish why an orbit changed.</p>
-<div class="table-wrap" tabindex="0"><table>
-  <thead><tr><th>Checked UTC</th><th>ISS · km</th><th>Tiangong · km</th></tr></thead>
-  <tbody>{days.map(day=>{
-    const point=daily.get(day)
-    return <tr><th scope="row">{point?point.at.slice(0,19).replace('T',' '):day}</th>
-      {(['25544','48274'] as const).map(id=>{
-        const entry=point?.row[id]
-        return <td>{entry?<><strong>{entry.perigeeKm} × {entry.apogeeKm}</strong><br/>Epoch {entry.epoch.replace('T',' ')} UTC
-        {Date.parse(point!.at)-Date.parse(entry.epoch+'Z')>172800000?' · Older than 48 hours':''}</>:'No sample'}</td>
-      })}
-    </tr>
-  })}</tbody>
-</table></div>
 <style>h2{margin:24px 0 12px}.table-wrap{margin-bottom:24px}</style>
 <h2 id="operator-groups">Civilian operator groups</h2>
 <p>Each row counts distinct catalog IDs returned in one CelesTrak group, including older observations. A catalog entry alone cannot establish service status. Changes may reflect coverage or group membership. We compare the sorted set of catalog IDs at each check. An increase in the number of older elements can reflect time passing.</p>
@@ -36,14 +56,17 @@ const days=Array.from({length:1+(end-start)/86400000},(_,i)=>new Date(start+i*86
   })}</tbody>
 </table></div>
 <h2 id="regulatory">What the FCC orders cover</h2>
-<p>These figures describe specific decisions on their release dates. The catalog groups above can include several generations, so dividing a group count by a grant would give a misleading deployment percentage.</p>
-<h3>Starlink Gen2</h3>
-<p>On January 9, 2026 the FCC <a href="https://docs.fcc.gov/public/attachments/DA-26-36A1.pdf#page=15">granted another 7,500 satellites</a> under conditions, bringing Gen2 authority to 15,000. CelesTrak’s Starlink group spans generations.</p>
-<h3>OneWeb</h3>
-<p>The <a href="https://docs.fcc.gov/public/attachments/DA-23-362A1.pdf">April 28, 2023 decision</a> modified US market access for WorldVu’s UK-authorized system, call sign S2963. The covered constellation fell from 720 to 716 satellites.</p>
-<h3>Amazon Leo</h3>
-<p>On March 8, 2024 the FCC <a href="https://docs.fcc.gov/public/attachments/DA-24-224A1.pdf">modified Kuiper’s first-generation authorization</a> from 3,236 to 3,232 satellites. The <a href="https://docs.fcc.gov/public/attachments/DA-26-553A1.pdf#page=2">2026 FCC order</a> distinguishes Gen1 from subsequent systems.</p>
-
-<h3>Starmind</h3>
-<p>SpaceX’s orbital data center system has a separate authorization from Starlink. The <a href="https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf">November 25, 2026 order</a> covers up to 1,000,000 satellites under conditions and defers part of the application. We have no matched catalog sample for Starmind. Its observed count is unknown. <a href="/news/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline/">Read the order coverage →</a></p>
-<style>h3{margin:18px 0 6px}h2[id]{scroll-margin-top:80px}</style>
+<p>Each record describes a decision on its release date. The satellite count is the size of the system covered by the order. The group samples above cannot establish how many spacecraft meet those terms, so no deployment percentage is shown.</p>
+<nav aria-label="FCC decisions">{orders.map(o=><a href={'#fcc-'+o.id}>{o.system} </a>)}</nav>
+{regulatoryRecords(orders,history).map(o=><section id={'fcc-'+o.id}>
+  <h3>{o.system}</h3>
+  <p><a href={o.url}>FCC {o.order} · {o.released}</a> · Call sign {o.callSign} · {o.satellites.toLocaleString('en-US')} satellites covered</p>
+  <p>{o.decision} {o.context && <a href={o.context}>June 5, 2026 order distinguishing Gen1 and Gen2</a>}</p>
+  <p>{o.definition} {o.related && <a href="#operator-groups">Related {o.related.label} group checked {o.related.checked.slice(0,10)}</a>}</p>
+  {o.id==='starmind' && <a href="/news/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline/">Read the order coverage →</a>}
+</section>)}
+<style>
+  nav{display:flex;flex-wrap:wrap;gap:1rem}
+  section{border-top:1px solid var(--border);margin-top:1rem;scroll-margin-top:80px}
+  h3{margin:18px 0 6px}h2[id]{scroll-margin-top:80px}
+</style>

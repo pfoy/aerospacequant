@@ -17,6 +17,9 @@ def observe(history, rows, at):
             continue
         seen.add(key)
         mission=history.setdefault(key,dict(name=r['name'],url=r['url'],events=[]))
+        provider=r.get('lsp_name')
+        if isinstance(provider,str) and provider.strip():
+            mission['provider']=provider.strip()
         add(mission,at,dict(net=r['net'],precision=(r.get('net_precision') or {}).get('name'),
                             status=r['status']['abbrev']))
     for key in history.keys()-seen:
