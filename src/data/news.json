@@ -1,5 +1,106 @@
 [
   {
+    "slug": "tat-technologies-to-buy-turbineaero-apu-repair-business-for-264m",
+    "title": "TAT Technologies to Buy TurbineAero's APU Repair Business for $264M",
+    "excerpt": "TAT Technologies said Dec. 14 it will pay $255M in cash plus about $9M of assumed liabilities for TurbineAero's APU MRO unit, about 11.8x EBITDA, with a close targeted in 1H 2027.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T12:39:52Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic view of a partly disassembled aircraft auxiliary power unit mounted on a steel overhaul stand inside a bright, clean engine repair workshop, polished turbine housing and wiring harnesses exposed, tool carts and a test cell door softly out of focus behind, cool overhead lighting, no people, no text, no logos",
+    "imageAlt": "Illustration: a partly disassembled aircraft auxiliary power unit on an overhaul stand in a clean repair workshop",
+    "tags": [
+      "TAT Technologies",
+      "TurbineAero",
+      "M&A",
+      "APU",
+      "MRO",
+      "CFIUS"
+    ],
+    "keyTakeaways": [
+      "TAT Technologies (Nasdaq: TATT) announced Dec. 14, 2026 a deal to buy TurbineAero's APU MRO business for $264 million: about $255 million in cash at closing plus about $9 million of debt-like liabilities and deal compensation.",
+      "The price is about 11.8 times TurbineAero's trailing-twelve-month adjusted EBITDA of $22.4 million, on revenue of about $147 million for the year to Sept. 30, 2026.",
+      "TAT will fund it with cash on hand and about $120 million of debt, expects 2.1x net leverage at closing, and targets a close in the first half of 2027 subject to CFIUS clearance."
+    ],
+    "body": [
+      "TAT Technologies (Nasdaq: TATT) said on Dec. 14, 2026 that it will buy the auxiliary power unit (APU) maintenance, repair and overhaul business of TurbineAero for a base price of $264 million. Its U.S. subsidiary Limco-Piedmont signed a stock purchase agreement, dated Dec. 11, with seller Arizona MRO Holdings, LLC, according to a 6-K that TAT filed with the SEC on Dec. 14. The price is about $255 million in cash at closing plus about $9 million of debt-like liabilities and transaction-related compensation, subject to customary adjustments.",
+      "TAT expects to close in the first half of 2027. Closing needs approval from the Committee on Foreign Investment in the United States (CFIUS) and certain other government approvals, plus a Hart-Scott-Rodino waiting period if a filing becomes required. Either side can walk away if the deal has not closed within 12 months of signing. TAT's unit would owe a $15 million fee if the deal ends because CFIUS imposes a burdensome condition, or $20 million in certain cases tied to geopolitical, hostilities or other force majeure events. The deal has no financing condition.",
+      "TurbineAero, based in Chandler, Arizona, overhauls APUs there and in Chonburi, Thailand, with about 225 employees and five OEM-calibrated test cells. It works on Honeywell GTCP331, GTCP131-9 and TSCP700 units and the Pratt & Whitney PW901 for airlines, cargo carriers, military operators, OEMs and other MROs. TAT's investor presentation says the deal adds A330/A340, 747 and C-17 work to its offering, plus its first Pratt & Whitney APU capability. TurbineAero earned about $147 million of revenue and $22.4 million of adjusted EBITDA in the twelve months to Sept. 30, 2026, based on unaudited figures; Thailand supplied 54% of revenue in the first nine months of 2026.",
+      "TAT puts the price at about 11.8 times that EBITDA, after adding back $2.5 million of board, management and lender fees that will not transfer, and before an expected $10 million of annual run-rate synergies. It says the deal will add to adjusted EPS from closing.",
+      "The target is large relative to TAT. TurbineAero's $146.7 million of trailing revenue is about 75% of TAT's own $196.2 million (AerospaceQuant's calculation from the presentation). On TAT's illustrative combined basis, the pair had $343 million of revenue, $56.7 million of adjusted EBITDA and about $840 million of backlog and long-term agreements. APU MRO would rise from about 35% to 61% of TAT's revenue, and Asia-Pacific from 2% to 24%.",
+      "TAT plans to pay with cash on hand and about $120 million of new debt. It expects net leverage of about 2.1 times at closing, falling to 1.5 times after the first year. TurbineAero CEO Peter Gille and the existing management team are expected to stay.",
+      "For context on listed defense and aerospace suppliers' financials, see the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TAT Technologies / TurbineAero APU MRO deal terms (announced Dec. 14, 2026)",
+          "headers": [
+            "Term",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Base price",
+              "$264 million"
+            ],
+            [
+              "Cash at closing",
+              "About $255 million"
+            ],
+            [
+              "Assumed or paid by buyer",
+              "About $9 million of debt-like liabilities and deal compensation"
+            ],
+            [
+              "Valuation",
+              "About 11.8x TTM adjusted EBITDA ($22.4M, to Sept. 30, 2026)"
+            ],
+            [
+              "Financing",
+              "Cash on hand plus about $120 million of debt; no financing condition"
+            ],
+            [
+              "Net leverage",
+              "About 2.1x at close, 1.5x expected after year one"
+            ],
+            [
+              "Approvals",
+              "CFIUS and other specified government approvals; HSR if required"
+            ],
+            [
+              "Termination fees",
+              "$15 million (CFIUS burdensome condition) or $20 million (force majeure MAE)"
+            ],
+            [
+              "Expected close",
+              "First half of 2027; outside date 12 months after signing"
+            ]
+          ],
+          "source": "TAT Technologies Form 6-K and Exhibit 99.1, SEC, Dec. 14, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC: TAT Technologies Form 6-K, entry into purchase agreement for TurbineAero (Dec. 14, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005682/zk2636631.htm"
+      },
+      {
+        "label": "SEC: TAT Technologies press release, Exhibit 99.1 (Dec. 14, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005682/exhibit_99-1.htm"
+      },
+      {
+        "label": "SEC: TAT Technologies investor presentation on TurbineAero acquisition, Exhibit 99.1 (Dec. 14, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/808439/000117891326005684/exhibit_99-1.htm"
+      }
+    ],
+    "image": "/images/tat-technologies-to-buy-turbineaero-apu-repair-business-for-264m-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "state-department-clears-1-295b-sale-of-16-uh-60m-black-hawks-to-canada",
     "title": "State Department Clears $1.295B Sale of 16 UH-60M Black Hawks to Canada",
     "excerpt": "U.S. Foreign Military Sales Transmittal No. 26-81 clears a proposed $1.295 billion sale of 16 Sikorsky UH-60M Black Hawk helicopters and 38 GE T700 engines to Canada, marking the Canadian military's first Black Hawk buy.",
