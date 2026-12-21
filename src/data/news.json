@@ -1,5 +1,110 @@
 [
   {
+    "slug": "nebraska-and-minnesota-reject-spacex-zero-subsidy-starlink-bead-deal",
+    "title": "Nebraska and Minnesota Reject SpaceX Zero-Subsidy Starlink BEAD Deal",
+    "summary": "Nebraska and Minnesota broadband offices became the first states to decline NTIA's zero-outlay model agreement for SpaceX's Starlink, preparing to reopen rural BEAD bidding over oversight and regulatory limits.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T06:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Space Business Desk",
+    "image": "/images/nebraska-minnesota-starlink-bead.jpg",
+    "imageAlt": "Satellite broadband user terminal overlooking rural Midwestern farmland at sunrise",
+    "tags": [
+      "SpaceX",
+      "Starlink",
+      "BEAD",
+      "NTIA",
+      "Nebraska",
+      "Minnesota",
+      "Satellite Broadband"
+    ],
+    "body": [
+      "Nebraska and Minnesota have become the first two states to reject the National Telecommunications and Information Administration's (NTIA) zero-outlay model agreement for SpaceX's Starlink, opting instead to reopen bidding for rural locations previously slated for satellite service under the $42.45 billion Broadband Equity, Access, and Deployment (BEAD) program.",
+      "The pushback puts state broadband offices directly at odds with a November 23 NTIA contract template designed to let SpaceX walk away from roughly $636 million to $738 million in direct federal grant subsidies while still serving about 476,000 awarded rural homes and businesses nationwide. In exchange for taking $0 in BEAD buildout funds, the federal template strips away financial reporting, cost-allocation rules, and monetary noncompliance penalties.",
+      "State officials in both Midwestern states balked at signing away enforcement leverage for a 10-year commitment. Under Section 7.2 of NTIA's Model Zero-Outlay Agreement, a signing state agrees not to enforce laws regulating broadband rates, terms, and conditions, or impose net neutrality, open-access, or utility-style rules against the provider or its affiliates anywhere they operate in the state while the agreement remains in effect.",
+      "The agreement also narrows state oversight to performance testing and a narrow category of 'Zero Outlay Records.' Sections 6.2 and 6.4 cap state document requests at one per 12 months unless noncompliance is already documented, with 30 days for the operator to respond. If Starlink falls short of BEAD's minimum speeds of 100 Mbps download, 20 Mbps upload, and 100 milliseconds or less latency, Sections 9.1 through 9.3 make reverting those locations to BEAD-eligible status the state's exclusive remedy, barring fines, damages, or claims on security.",
+      "Starlink has indicated it will forfeit BEAD locations in states that decline the zero-outlay template, clearing the way for Nebraska and Minnesota to re-solicit bids from fiber, fixed-wireless, or competing satellite providers. Washington State is also holding off on a decision while watching how early movers handle the rebidding process, according to Broadband Breakfast.",
+      "Reopening those rural territories still carries a steep commercial hurdle. Fiber Broadband Association CEO Gary Bolton has noted that states declining the zero-outlay deal face federal pressure to award replacement projects at costs comparable to Starlink's original bids, a threshold that is difficult for rural fiber builds to match without supplemental state funding.",
+      "For SpaceX, the state-level pushback compounds rising congressional scrutiny after 13 Senate Democrats sent an oversight letter on December 18 challenging NTIA's rule changes. With all 56 state and territory BEAD final proposals already approved by NTIA earlier in 2026, the next wave of state contract decisions in early 2027 will determine how much of Starlink's 476,000-location rural footprint converts into long-term BEAD commitments versus contested re-bids."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key provisions in NTIA's November 23 Model Zero-Outlay Agreement for BEAD",
+          "headers": [
+            "Contract Provision",
+            "Model Zero-Outlay Term",
+            "NTIA Agreement Reference"
+          ],
+          "rows": [
+            [
+              "Federal BEAD grant outlay",
+              "$0 direct buildout subsidy; operator waives original grant award",
+              "Model Agreement (Nov. 23, 2026)"
+            ],
+            [
+              "Minimum service standard",
+              "100 Mbps down / 20 Mbps up, <=100 ms latency; up to 4 years to certify",
+              "BEAD Service Requirements"
+            ],
+            [
+              "State records & audit cap",
+              "Zero Outlay Records only; max 1 request per 12 months (30-day response)",
+              "Sections 6.2 & 6.4"
+            ],
+            [
+              "State regulatory preemption",
+              "State agrees not to enforce rate, net neutrality, or utility-style rules",
+              "Section 7.2"
+            ],
+            [
+              "Noncompliance remedy",
+              "Reverting locations to BEAD-eligible status only; no fines or damages",
+              "Sections 9.1 to 9.3"
+            ]
+          ],
+          "source": "NTIA Model Zero-Outlay Agreement (Nov. 23, 2026); SDxCentral; Adtran analysis"
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "[The] Trump administration is saving taxpayers billions while achieving universal connectivity. The Benefit of the Bargain reforms brought funding in line with today's realities, stretched dollars further, and avoided harmful market distortions.",
+          "attribution": "Arielle Roth, Administrator, National Telecommunications and Information Administration (NTIA)",
+          "source": "SDxCentral"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NTIA Model Zero-Outlay Agreement (PDF)",
+        "url": "https://broadbandusa.ntia.gov/sites/default/files/2026-11/Model%20Zero%20Outlay%20Agreement.pdf"
+      },
+      {
+        "label": "Broadband Breakfast: Senate Dems Have Questions About SpaceX BEAD Deal",
+        "url": "https://broadbandbreakfast.com/senate-dems-have-questions-about-spacex-bead-deal/"
+      },
+      {
+        "label": "SDxCentral: SpaceX Forfeiting BEAD Subsidies Under Zero-Outlay Deal",
+        "url": "https://www.sdxcentral.com/news/spacex-forfeiting-bead-subsidies-in-favor-of-deal-limiting-oversight-to-performance-testing/"
+      },
+      {
+        "label": "Times of India: Nebraska and Minnesota Reject Starlink BEAD Offer",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/two-states-in-america-nebraska-and-minnesota-reject-free-offer-from-elon-musks-starlink-plan-to-reopen-bidding-as-they-are-unhappy-with-the-clause-allowing-/articleshow/136908525.cms"
+      }
+    ],
+    "excerpt": "Nebraska and Minnesota broadband offices became the first states to decline NTIA's zero-outlay model agreement for SpaceX's Starlink, preparing to reopen rural BEAD bidding over oversight and regulatory limits.",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "keyTakeaways": [
+      "Nebraska and Minnesota became the first two states to reject NTIA's November 23 Model Zero-Outlay Agreement for SpaceX's Starlink under the $42.45 billion BEAD program.",
+      "Under Section 7.2 of the federal template, signing states agree not to enforce broadband rate, net neutrality, open-access, or utility-style regulations on the provider or its affiliates anywhere in the state for 10 years.",
+      "Sections 6.2, 6.4, and 9.1 to 9.3 cap state record requests at one per 12 months and limit noncompliance remedies strictly to reverting locations to BEAD-eligible status without fines or damages.",
+      "With Starlink set to forfeit locations in states that decline, both Midwestern states plan to reopen rural bidding, though federal cost-comparison rules create a steep hurdle for fiber alternatives."
+    ]
+  },
+  {
     "slug": "artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build",
     "title": "Artemis III SLS Rolls Out Dec. 28 With Both Lander Test Articles in Build",
     "category": "Launch & Exploration",
