@@ -5266,25 +5266,26 @@
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-17T19:50:00Z",
     "author": "AerospaceQuant Orbit Desk",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "excerpt": "The FCC opened a rulemaking (FCC 26-89) on whether to keep, weaken or scrap the DISCO II presumption that lets foreign-licensed satellites into the U.S. market, citing EU rules.",
     "keyTakeaways": [
-      "The FCC voted on December 17, 2026 to adopt a Notice of Proposed Rulemaking (FCC 26-89, GN Docket No. 26-48) on satellite market access reciprocity; Chairman Carr and Commissioners Gomez and Trusty all approved.",
+      "The FCC adopted the satellite market access reciprocity NPRM (FCC 26-89, GN Docket No. 26-48) 3-0 on December 17, 2026 and released the text on December 18; comments are due 30 days and replies 60 days after Federal Register publication.",
       "The notice asks whether to keep, make easier to rebut, or remove the 1997 DISCO II presumption that lets eligible foreign-licensed satellite systems into the U.S. market, and whether to mirror restrictions other countries place on U.S. operators.",
-      "The public draft names the EU Space Act, the Digital Networks Act and an EU plan for the 2 GHz mobile satellite band as main examples; the adopted text and comment deadlines were not yet posted on Dec. 17."
+      "The notice names the EU Space Act, the Digital Networks Act and an EU plan for the 2 GHz mobile satellite band as main examples; the final text adds the EU Council's December 1 position on that band and Canada's rebuttal of commenters' claims."
     ],
     "body": [
+      "Update (Dec 21): The FCC released the adopted text of the notice (FCC 26-89) on December 18. Comments are due 30 days after it is published in the Federal Register and reply comments 60 days after; as of December 21 it had not appeared there, so calendar dates are not yet set. The final version keeps the draft's three options for the DISCO II presumption, including heightened scrutiny that could reach operators already holding U.S. market access, and now puts the number of FCC-approved satellite systems at more than 200 (the draft said more than 250), about one-fourth of them licensed by foreign governments. It adds language on reciprocity as a driver of competition and direct-to-device service, tied to a WRC-27 agenda item on direct-to-device allocations; a December 10 response from Canada's regulator disputing commenters' descriptions of its rules; and the EU Council's December 1 position on the 2 GHz band. It drops a draft footnote citing a commenter that named Brazil and Japan. All three commissioners approved, with no dissent. Carr wrote that access to the U.S. market \"is a privilege, not an entitlement, and nations that target American companies should be under no illusion that they will get a free shot on goal.\" Gomez, who thanked Carr for incorporating her edits, wrote: \"Our goal is not to close the U.S. market or to retreat from international engagement.\" Trusty wrote that some U.S. operators seeking to serve foreign markets \"face lengthy approvals, requirements to locate facilities in-country, and fees that can make entry prohibitively expensive.\"",
       "The Federal Communications Commission voted on December 17, 2026 to open a rulemaking that could make it harder for foreign-licensed satellite operators to reach U.S. customers. The Notice of Proposed Rulemaking (FCC 26-89, GN Docket No. 26-48) asks whether to keep, weaken or remove the presumption, in place since the 1997 DISCO II order, that eligible foreign-licensed satellite systems should get U.S. market access, and whether to apply comparable restraints to operators from countries that restrict American satellite companies. Chairman Brendan Carr and Commissioners Gomez and Trusty all voted to approve and issued separate statements, according to the FCC's news release.",
-      "The vote does not change any rule or block any operator. It starts a comment cycle. The FCC release says the notice \"seeks comment on whether to mirror the regulatory approach of other nations by applying comparable restraints to satellite providers from countries that impose such restraints on American satellite providers,\" and that it \"contemplates whether and how to restructure the existing presumption.\" It also says the notice expresses the Commission's ongoing commitment to reciprocity and open markets. As of the evening of December 17 the adopted text, the commissioners' statements and the comment deadlines had not been posted on docs.fcc.gov, so the details below come from the public draft (FCC-CIRC2612-01) released November 24, which the FCC notes could change before adoption.",
-      "The draft lays out three main paths. The FCC could remove the DISCO II presumption and apply heightened scrutiny to all foreign-licensed systems, including those already operating under granted market access petitions, and it asks what process and retroactivity issues that would raise. It could keep the status quo, under which the presumption can still be rebutted case by case. Or it could keep the presumption but make it easier to rebut where an applicant's home government treats U.S. operators asymmetrically. The draft also asks about a three-tier country framework proposed by a George Washington Law School clinic, a \"white list\" for faster review of countries that offer equivalent access, and seeking an equivalence decision from the European Union. It asks whether operators that lose the presumption could still enter under specific market access conditions.",
-      "The EU is the main target of the draft's examples. It cites the proposed EU Space Act, which would add an EU-specific registration process for non-EU operators and collision-avoidance requirements that, the draft says, in practice only U.S. constellations would be large enough to trigger; the Digital Networks Act, which would require satellite operators seeking EU spectrum to be established in the EU; and a European Commission plan that would dedicate two-thirds of the 2 GHz mobile satellite band to European operations after current rights expire in May 2027. The draft also notes that the U.S. Trade Representative has for almost 20 years flagged barriers imposed by China and India, cites commenters' complaints about Canada's earth-station and control-center rules, and records that one commenter identified Brazil and Japan as constraining foreign operators.",
-      "The stakes are not small. The draft says about one-fourth of the more than 250 FCC-authorized satellite systems include market access grants for constellations licensed by foreign governments, and that 15 foreign governments have systems with U.S. market access approval. Most commenters did not ask the FCC to scrap the framework: Globalstar, AST SpaceMobile, Viasat, Eutelsat, SES and Myriota generally support keeping it, with SES and Viasat stressing reliance on three decades of stable U.S. access. AST SpaceMobile wants the presumption declared rebutted if the EU enacts the Digital Networks Act or Space Act with protectionist provisions, and SpaceX, while calling the long-standing approach correct, argued that any foreign pre-coordination requirement should be treated as a de facto barrier to entry. The draft says the FCC does not intend to adopt measures that would foreclose U.S. government use of foreign satellite systems, and asks about a safe harbor for national security and tactical missions.",
+      "The vote does not change any rule or block any operator. It starts a comment cycle. The FCC release says the notice \"seeks comment on whether to mirror the regulatory approach of other nations by applying comparable restraints to satellite providers from countries that impose such restraints on American satellite providers,\" and that it \"contemplates whether and how to restructure the existing presumption.\" It also says the notice expresses the Commission's ongoing commitment to reciprocity and open markets. This story was first written from the public draft (FCC-CIRC2612-01) released November 24; the details below have been checked against the adopted text released December 18.",
+      "The notice lays out three main paths. The FCC could remove the DISCO II presumption and apply heightened scrutiny to all foreign-licensed systems, including those already operating under granted market access petitions, and it asks what process and retroactivity issues that would raise. It could keep the status quo, under which the presumption can still be rebutted case by case. Or it could keep the presumption but make it easier to rebut where an applicant's home government treats U.S. operators asymmetrically. It also asks about a three-tier country framework proposed by a George Washington Law School clinic, a \"white list\" for faster review of countries that offer equivalent access, and seeking an equivalence decision from the European Union. It asks whether operators that lose the presumption could still enter under specific market access conditions.",
+      "The EU is the main target of the notice's examples. It cites the proposed EU Space Act, which would add an EU-specific registration process for non-EU operators and collision-avoidance requirements that, the notice says, in practice only U.S. constellations would be large enough to trigger; the Digital Networks Act, which would require satellite operators seeking EU spectrum to be established in the EU; and a European Commission plan that would dedicate two-thirds of the 2 GHz mobile satellite band to European operations after current rights expire in May 2027. The notice also notes that the U.S. Trade Representative has for almost 20 years flagged barriers imposed by China and India, and cites commenters' complaints about Canada's earth-station and control-center rules, which Canada's regulator, ISED, disputes in a December 10 filing quoted in the final text.",
+      "The stakes are not small. The adopted notice says about one-fourth of the more than 200 FCC-authorized satellite systems include market access grants for satellite systems licensed by foreign governments, and that 15 foreign governments have systems with U.S. market access approval. Most commenters did not ask the FCC to scrap the framework: Globalstar, AST SpaceMobile, Viasat, Eutelsat, SES and Myriota generally support keeping it, with SES and Viasat stressing reliance on three decades of stable U.S. access. AST SpaceMobile wants the presumption declared rebutted if the EU enacts the Digital Networks Act or Space Act with protectionist provisions, and SpaceX, while calling the long-standing approach correct, argued that any foreign pre-coordination requirement should be treated as a de facto barrier to entry. The notice says the FCC does not intend to adopt measures that would foreclose U.S. government use of foreign satellite systems, and asks about a safe harbor for national security and tactical missions.",
       "Trusty, speaking at a Department of War commercial satellite communications workshop later the same day, said the Commission had voted \"to examine foreign regulatory measures that may disadvantage U.S.-licensed satellite operators\" and would consider \"whether changes to our own market access framework are warranted.\" Carr, announcing the item on November 23, said that if foreign nations restrict American providers, \"the Notice proposes to apply those or similar regulatory restraints to satellite providers from those countries that are operating here.\"",
-      "The proceeding began with a March 2, 2026 public notice from the Space Bureau and Office of International Affairs, which drew comments by April 1 and replies by April 16. Comment and reply deadlines for the new notice will be set once it is released and, typically, published in the Federal Register. Satellite operators affected by U.S. market access decisions can be tracked in AerospaceQuant's satellite tracker."
+      "The proceeding began with a March 2, 2026 public notice from the Space Bureau and Office of International Affairs, which drew comments by April 1 and replies by April 16. Under the adopted text, comments on the new notice are due 30 days after Federal Register publication and reply comments 60 days after. Satellite operators affected by U.S. market access decisions can be tracked in AerospaceQuant's satellite tracker."
     ],
     "exhibits": [
       {
-        "after": 5,
+        "after": 6,
         "quote": {
           "text": "Although every country has the right to conduct its own satellite licensing reviews, market access reciprocity does not require identical rules. We can respect differences and still expect transparent processes and fair treatment.",
           "attribution": "Olivia Trusty",
@@ -5292,7 +5293,7 @@
         }
       },
       {
-        "after": 6,
+        "after": 7,
         "agenda": {
           "title": "Satellite market access reciprocity, GN Docket No. 26-48",
           "items": [
@@ -5317,15 +5318,36 @@
               "detail": "Carr, Gomez and Trusty approve with separate statements."
             },
             {
+              "date": "Dec 18, 2026",
+              "title": "Adopted text released",
+              "detail": "FCC 26-89 posted with Carr, Gomez and Trusty statements."
+            },
+            {
               "date": "TBD",
               "title": "Comment and reply deadlines",
-              "detail": "Not yet announced as of Dec. 17."
+              "detail": "Comments due 30 days and replies 60 days after Federal Register publication; not yet published as of Dec. 21."
             }
           ]
         }
       }
     ],
     "sources": [
+      {
+        "label": "FCC 26-89 NPRM, adopted text (released Dec. 18, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-26-89A1.pdf"
+      },
+      {
+        "label": "Statement of Chairman Brendan Carr, FCC 26-89 (Dec. 17, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-26-89A2.pdf"
+      },
+      {
+        "label": "Statement of Commissioner Anna M. Gomez, FCC 26-89 (Dec. 17, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-26-89A3.pdf"
+      },
+      {
+        "label": "Statement of Commissioner Olivia Trusty, FCC 26-89 (Dec. 17, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/FCC-26-89A4.pdf"
+      },
       {
         "label": "FCC news release: FCC Reviews Framework for Foreign Satellite Systems Operating in America (Dec. 17, 2026, FCC 26-89)",
         "url": "https://docs.fcc.gov/public/attachments/DOC-428424A1.pdf"
@@ -5354,7 +5376,8 @@
     "imagePrompt": "Photorealistic wide view of a satellite teleport ground station on open high desert at blue hour, a row of six large white parabolic dish antennas of different sizes tilted toward the sky, a low plain equipment building with small lit windows, chain-link fence in the foreground, faint stars appearing above distant mountains. No text, no letters, no logos, no flags, no readable signs, no real people, no named landmarks.",
     "imageAlt": "Illustration: a row of large satellite dish antennas at a desert ground station at blue hour",
     "image": "/images/fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-21T11:11:34Z"
   },
   {
     "slug": "eu-defence-fund-sets-1-02b-euros-for-2027-railguns-lasers-and-drone-swarms",

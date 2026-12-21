@@ -15,6 +15,6 @@ Use after the hits scan, official scans and desk research are done, when a slot 
 ## Explainers with a news hook
 - What a Starship two-stage catch involves and why it matters for cost (SpaceX updates, FAA license); hook: Flight 16 [done starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16]
 - What the FY27 continuing resolution to March means for NASA and Space Force programs (bill text, agency statements) [done 22b-for-subs-2b-for-ai-in-stopgap-signed-through-march-19-2027]
-- How the FCC's satellite reciprocity rulemaking could hit foreign constellations (FCC draft, Dec 17 meeting)
+- How the FCC's satellite reciprocity rulemaking could hit foreign constellations (FCC draft, Dec 17 meeting) [done fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules (Dec 21 update)]
 - Artemis III before the Dec 28 SLS rollout: what's left (NASA updates) [done artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build]
 - Drone Dominance's eight product lines: who is bidding (Breaking Defense, company releases); follow-up to our Dec 15 story
