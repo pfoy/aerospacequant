@@ -42,6 +42,9 @@ async function open(route,{disabled=false,baseline}={}){
     assert(name.startsWith('/_astro/')&&!name.includes('..'))
     await import(pathToFileURL(join(root,name)).href+'?run='+count++)
   }
+  for(const script of document.querySelectorAll('script[type="module"]:not([src])')){
+    await import('data:text/javascript;charset=utf-8,'+encodeURIComponent(script.textContent)+'#run='+count++)
+  }
   w.dispatchEvent(event('pageshow'))
 }
 
@@ -346,3 +349,107 @@ for(const span of [7,30,90]){
   }
 }
 console.log('All 635 daily chart slots match their table cells across three windows')
+
+stored.clear()
+const v1='aerospacequant:comparisons:1',v2='aerospacequant:comparisons:2'
+const initial=JSON.stringify([{path:'/satellites/',records:{sample:1},vintage:'2026-12-01'}])
+stored.set(v1,initial)
+await open('/changes/')
+assert.equal(q('#saved a').pathname,'/satellites/')
+assert.equal(stored.get(v1),initial)
+q('#new-watchlist input').value='Civilian'
+q('#new-watchlist').dispatchEvent(event('submit'))
+assert.equal(q('#saved section:last-child h3').textContent,'Civilian · 0')
+const listForm=q('#saved section:last-child form')
+listForm.querySelector('input').value='Science'
+listForm.dispatchEvent(event('submit'))
+assert.equal(q('#saved section:last-child h3').textContent,'Science · 0')
+q('#saved li select').value='Science'
+q('#saved li select').dispatchEvent(event('change'))
+assert.equal(q('#saved section:last-child h3').textContent,'Science · 1')
+q('#saved section:last-child button[data-action=up]').click()
+assert.equal(q('#saved section:first-child h3').textContent,'Science · 1')
+q('#saved li input').value='Station heights'
+q('#saved li form').dispatchEvent(event('submit'))
+assert.equal(q('#saved a').textContent,'Station heights')
+await open('/launches/2025/?month=02')
+q('#watch-list').value='Science'
+q('#keep').click()
+await open('/changes/')
+assert.equal(q('#saved section:first-child h3').textContent,'Science · 2')
+q('#saved li button[data-action=down]').click()
+assert.equal(q('#saved a').textContent,'Station heights')
+const fromOtherTab=JSON.parse(stored.get(v2))
+fromOtherTab.lists[0].name='Updated elsewhere'
+stored.set(v2,JSON.stringify(fromOtherTab))
+window.dispatchEvent(event('storage'))
+assert.equal(q('#saved h3').textContent,'Updated elsewhere · 2')
+q('#saved li button[data-action=remove]').click()
+assert.equal(q('#saved h3').textContent,'Updated elsewhere · 1')
+q('#saved button[data-action=delete]').click()
+assert.equal(document.querySelectorAll('#saved section').length,1)
+await open('/changes/',{disabled:true})
+assert.match(q('#empty').textContent,/Bookmark/)
+await open('/launches/2025/?month=02',{disabled:true})
+assert.match(q('#difference').textContent,/Bookmark/)
+assert.equal(location.search,'?month=02')
+console.log('Compiled watchlist migration, list and cohort edits, storage events and bookmarks passed')
+stored.clear()
+stored.set(v1,JSON.stringify(['/launches/2099/','/defense/financials/#PL2021-01-31','/launches/#mission-aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa','//untrusted.example/'].map(path=>({path,vintage:'2026-12-01',records:{}}))))
+await open('/changes/')
+assert.equal(q('#saved a[href]'),null)
+assert.equal(document.querySelectorAll('#saved li').length,3)
+assert.match(q('#saved').textContent,/Evidence unavailable/)
+
+stored.clear()
+const watchSource=JSON.parse(readFileSync(join(root,'comparisons/financials.json'))).snapshot
+const baselineRecords=Object.fromEntries(Object.entries(watchSource.records).filter(([id])=>id.startsWith('PL ')))
+const changedRecords={...baselineRecords,'PL FY2027 Q1':'Former value','PL retired':'Older'}
+delete changedRecords['PL FY2027 Q2']
+const watchEntry={path:'/defense/financials/#PL',vintage:'2026-12-01',records:changedRecords}
+stored.set(v2,JSON.stringify({version:2,lists:[{name:'Planets',views:[watchEntry]},{name:'Orbits',views:[{path:'/satellites/',...orbitView(source),evidence:undefined}]}]}))
+const originalWatch=stored.get(v2)
+globalThis.fetch=async route=>{
+  assert.match(route,/^\/comparisons\/[a-z0-9]+\.json$/)
+  return Response.json(JSON.parse(readFileSync(join(root,route))))
+}
+await open('/changes/')
+await q('#review-saved').onclick()
+assert.match(q('#review-output').textContent,/Planets.*Updated record.*Former value.*Gap.*New coverage.*Orbits.*Unchanged/s)
+assert.equal(q('#review-output a').hash,'#PL2026-04-30')
+assert.equal(stored.get(v2),originalWatch)
+console.log('Grouped, source-linked changes and unchanged baselines passed')
+assert.equal(q('#alert-enable').checked,false)
+assert.equal(q('#alert-preview').childElementCount,0)
+const published=JSON.parse(readFileSync(join(root,'comparisons/financials.json')))
+const release=new Date(Date.now()-1000).toISOString()
+const earlier=new Date(Date.now()-8*86400000).toISOString()
+published.snapshot.dates['PL FY2027 Q2']=earlier
+published.snapshot.dates['PL retired']=earlier
+published.snapshot.dates['PL FY2027 Q1']=release
+globalThis.fetch=async route=>Response.json(route.includes('financials')?published:JSON.parse(readFileSync(join(root,route))))
+q('#alert-enable').click()
+await q('#review-saved').onclick()
+assert.match(q('#alert-preview').textContent,/Former value/)
+q('#alert-preview button').click()
+assert.equal(stored.get(v2),originalWatch)
+await q('#review-saved').onclick()
+assert.equal(q('#alert-preview').childElementCount,0)
+q('#review-output button').click()
+await q('#review-saved').onclick()
+assert.match(q('#review-output button').textContent,/Unmute/)
+assert.equal(stored.get(v2),originalWatch)
+q('#digest-week').click()
+await q('#review-saved').onclick()
+assert.match(q('#review-output').textContent,/Former value/)
+assert.equal(document.querySelectorAll('#review-output a').length,1)
+const exportText=stored.get(v2)
+stored.clear()
+await open('/changes/')
+const filePicker=q('#watch-import')
+Object.defineProperty(filePicker,'files',{value:[{size:exportText.length,text:async()=>exportText}]})
+await filePicker.onchange()
+assert.equal(stored.get(v2),exportText)
+await filePicker.onchange()
+assert.match(q('#empty').textContent,/Import failed/)
+assert.equal(stored.get(v2),exportText)

@@ -73,7 +73,7 @@ export function fiscalPair(rows,selection){
     if(p.anchor)evidence[p.label]=p.anchor
   }
   const vintage=points.flat().map(p=>p.checked).filter(Boolean).sort().at(-1)
-  return {selection,points,paired,offset,view:{path,records,evidence,vintage}}
+  return {selection,points,paired,offset,view:{path,records,evidence,vintage,dates:Object.fromEntries(points.flat().map(p=>[p.label,p.checked]))}}
 }
 
 export function fiscalCSV({points,selection:{metric}}){
