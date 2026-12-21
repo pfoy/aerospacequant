@@ -1,4 +1,5 @@
 ---
+import {profilePaths} from '../../lib/directory'
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import DeepContent from '../../components/DeepContent.astro';
 import { getDeep } from '../../lib/deep';
@@ -200,7 +201,7 @@ const deep = getDeep('vehicles', vehicle.slug);
         </li>
         {vehicle.relatedPrime && (
           <li style="margin-bottom:0;">
-            <a href={`/defense/${vehicle.relatedPrime.ticker.toLowerCase()}/`} style="font-weight:600;">
+            <a href={profilePaths[vehicle.relatedPrime.ticker]} style="font-weight:600;">
               {vehicle.relatedPrime.name} ({vehicle.relatedPrime.ticker}) SEC 10-K Profile
             </a>: {vehicle.relatedPrime.role}
           </li>

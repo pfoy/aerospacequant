@@ -1,4 +1,5 @@
 ---
+import {profilePaths} from '../lib/directory'
 import BaseLayout from '../layouts/BaseLayout.astro';
 import DeskSections from '../components/DeskSections.astro';
 import { SITE_NAME, CALCULATORS } from '../config';
@@ -47,7 +48,7 @@ const updated = lead ? formatShortDate(lead.publishedAt) : '';
         <span class="aq-sub">${primesData.combinedNetIncomeB}B net income</span>
       </a>
       {primesData.companies.map((c) => (
-        <a href={`/defense/${c.ticker.toLowerCase()}/`} class="aq-tick">
+        <a href={profilePaths[c.ticker]} class="aq-tick">
           <span class="aq-sym">{c.ticker}</span>
           <span class="aq-px">${c.revenueB >= 10 ? c.revenueB.toFixed(1) : c.revenueB.toFixed(2)}<small>B rev</small></span>
           <span class={c.netMarginPct >= 0 ? 'aq-up' : 'aq-dn'}>{c.netMarginPct >= 0 ? '+' : ''}{c.netMarginPct}% margin</span>

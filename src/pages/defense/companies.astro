@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import {directory} from '../../lib/directory'
+import {echoChange} from '../../lib/issuerDirectory.mjs'
+import issuers from '../../data/issuers.json'
+---
+<BaseLayout title="Aerospace and defense company directory" description="Find quarterly results, annual profiles and SEC identifiers for listed aerospace, defense and satellite companies.">
+  <div class="page-header">
+    <a href="/defense/earnings/">Earnings calendar</a> ·
+    <a href="/defense/">Annual scoreboard</a> · <a href="/defense/financials/">Quarterly comparisons</a>
+    <h1>Company directory</h1>
+    <p class="lead">Explore quarterly results for {directory.length} issuers. {directory.filter(e=>e.company).length} also have annual profiles. The dates below show the latest fiscal quarter covered for each company.</p>
+  </div>
+  <ul class="issuers">
+    {directory.map(({ticker,cik,name,path,latest,company})=><li data-cik={cik}>
+      <div><a class="identity" href={path}><strong>{ticker}</strong> {name}</a>
+        <div class="detail">CIK {cik}{cik===echoChange.cik && <> · <a href={echoChange.notice}>Formerly SATS</a></>}</div>
+      </div>
+      <div><a href={'/defense/financials/#'+ticker}>FY{latest.year} Q{latest.quarter} results</a>
+        <div class="detail">Ended {latest.end}</div>
+      </div>
+      {company ? <a href={path}>FY{company.fiscalYear} annual profile</a> : <span class="detail">Quarterly coverage</span>}
+    </li>)}
+  </ul>
+  <p>The SEC’s Central Index Key (CIK) identifies a company through a ticker change. <a href={issuers.source}>SEC ticker directory</a> checked {issuers.checked}.</p>
+</BaseLayout>
+<style>
+  .issuers {list-style:none;padding:0}
+  .issuers li {display:grid;grid-template-columns: minmax(0,2fr) 1fr 1fr;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--border,#ced5df);overflow-wrap:anywhere}
+  .identity strong {display:inline-block;min-width:4rem}
+  .detail {font-size:.875rem;color:var(--muted,#526071)}
+  @media(max-width:700px){.issuers li {grid-template-columns:1fr;gap:.45rem}}
+</style>

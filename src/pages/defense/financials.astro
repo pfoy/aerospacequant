@@ -1,4 +1,5 @@
 ---
+import {profilePaths} from '../../lib/directory'
 import FiscalPair from '../../components/FiscalPair.astro'
 import {margin,growth as annualGrowth} from '../../lib/fiscal.mjs'
 import Follow from '../../components/Follow.astro'
@@ -38,7 +39,8 @@ const financialView={
 ---
 <BaseLayout title="Quarterly space and defense financials" description="Trace quarterly sales, operating margins, cash flow and balances to SEC filings.">
   <div class="page-header">
-    <a href="/defense/">Annual scoreboard</a>
+    <a href="/defense/earnings/">Earnings calendar</a> ·
+    <a href="/defense/">Annual scoreboard</a> · <a href="/defense/companies/">Company directory</a>
     <h1>Quarterly financials</h1>
     <p class="lead">Compare revenue growth with cash from operations. Amounts in USD millions. Each company uses its own fiscal calendar.</p>
     <p>{companies.map(t=><a href={'#'+t}>{t} · </a>)}<a download="financials.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download exact dollars</a></p>
@@ -70,6 +72,7 @@ const financialView={
     const rows=ledger.filter(r=>r.ticker===t).reverse()
     return <section id={t}>
       <h2>{issuers.companies[t].name} · {t}</h2>
+      <a href={profilePaths[t]}>View {t} profile</a>
       <Outlook ticker={t}/>
       {t==='AVAV' && <p>FY2025 uses the revenue tag including assessed taxes. From FY2026 the tag excludes assessed taxes. The later comparative figures agree with FY2025. The <a href="https://www.sec.gov/Archives/edgar/data/1368622/000110465926096693/tm264086d2_ars.pdf#page=5">annual report</a> confirms $820.627 million for FY2025.</p>}
       {t==='LUNR' && <p>Q1 and Q2 of FY2025 use contract revenue. The <a href="https://www.sec.gov/Archives/edgar/data/1844452/000162828026056821/R55.htm">comparative disclosure</a> shows no grant revenue in that half. Later periods use total revenue, which includes grants.</p>}

@@ -1,2 +1,4 @@
 /rss /rss.xml 301
 /sitemap.xml /sitemap-index.xml 301
+/defense/sats/ /defense/echo/ 301
+/defense/sats /defense/echo/ 301

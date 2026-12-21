@@ -3,7 +3,7 @@ export function midpoint(r){return (r.low+r.high)/2}
 
 export function timeline(rows){
   const priorByIssuer=new Map()
-  return [...rows].sort((a,b)=>a.disclosed.localeCompare(b.disclosed)).map(entry=>{
+  return [...rows].sort((a,b)=>a.disclosed.localeCompare(b.disclosed)||a.issuer.localeCompare(b.issuer)).map(entry=>{
     if(!date(entry.disclosed)||!date(entry.end)||entry.end>=entry.disclosed ||
       !entry.scope||!entry.measure||!entry.issuer||!Number.isInteger(entry.year)||
       !Number.isFinite(entry.low)||!Number.isFinite(entry.high)||entry.low>entry.high||
@@ -14,7 +14,10 @@ export function timeline(rows){
     priorByIssuer.set(entry.issuer,entry)
     const comparable=prior && ['year','scope','measure'].every(k=>prior[k]===entry[k])
     const delta=comparable?midpoint(entry)-midpoint(prior):null
-    return {entry,prior,delta}
+    const sameBacklog=prior && prior.backlogBasis===entry.backlogBasis && prior.scope===entry.scope &&
+      prior.end<entry.end && prior.backlog!=null && entry.backlog!=null
+    const backlogDelta=sameBacklog?Number((entry.backlog-prior.backlog).toFixed(6)):null
+    return {entry,prior,delta,backlogDelta}
   })
 }
 

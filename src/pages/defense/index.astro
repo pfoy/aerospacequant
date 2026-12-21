@@ -1,4 +1,5 @@
 ---
+import {profilePaths} from '../../lib/directory'
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import primesData from '../../data/defense_primes.json';
 import { SEC_PRIMES_SUMMARY } from '../../data/facts';
@@ -25,7 +26,7 @@ const datasetSchema = {
 >
   <div class="page-header">
     <p class="eyebrow">Dated SEC EDGAR XBRL Form 10-K Filings</p>
-    <a href="/defense/contracts/">Compare federal contract obligations →</a>
+    <a href="/defense/earnings/">Earnings calendar</a> · <a href="/defense/companies/">Company directory</a> · <a href="/defense/contracts/">Compare federal contract obligations →</a>
     <h1>Aerospace, Defense &amp; Space Primes Scoreboard</h1>
     <p class="lead">
       Audited annual financials across {primesData.companyCount} publicly traded defense contractors, propulsion leaders, defense AI platforms, and launch providers with different fiscal periods. <a href="#common">Compare the same fiscal year</a> or <a href="/defense/financials/">review quarterly financials →</a>
@@ -79,12 +80,12 @@ const datasetSchema = {
         {primesData.companies.map((c) => (
           <tr data-text={`${c.ticker} ${c.name} ${c.segment}`.toLowerCase()}>
             <td>
-              <a href={`/defense/${c.ticker.toLowerCase()}/`} style="text-decoration:none;">
+              <a href={profilePaths[c.ticker]} style="text-decoration:none;">
                 <span class="ticker-pill">{c.ticker}</span>
               </a>
             </td>
             <td style="font-weight:700;">
-              <a href={`/defense/${c.ticker.toLowerCase()}/`} style="color:var(--ink);">{c.name}</a>
+              <a href={profilePaths[c.ticker]} style="color:var(--ink);">{c.name}</a>
             </td>
             <td><span class="badge badge-indigo">{c.segment}</span></td>
             <td class="num" style="font-weight:700;">${c.revenueB.toFixed(2)}B</td>

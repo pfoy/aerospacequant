@@ -1,0 +1,145 @@
+{
+  "reviewed": "2026-12-19",
+  "events": [
+    {
+      "cik": "0000936468",
+      "year": 2026,
+      "quarter": 2,
+      "end": "2026-06-28",
+      "status": "reported",
+      "published": "2026-07-23",
+      "date": "2026-07-23",
+      "url": "https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-second-quarter-2026-financial-results"
+    },
+    {
+      "cik": "0001844452",
+      "year": 2026,
+      "quarter": 2,
+      "end": "2026-06-30",
+      "status": "reported",
+      "published": "2026-08-13",
+      "date": "2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026056476/lunr-20260630xexx991.htm"
+    },
+    {
+      "cik": "0001836833",
+      "year": 2027,
+      "quarter": 2,
+      "end": "2026-07-31",
+      "status": "reported",
+      "published": "2026-09-03",
+      "date": "2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm"
+    },
+    {
+      "cik": "0001368622",
+      "year": 2027,
+      "quarter": 1,
+      "end": "2026-08-01",
+      "status": "reported",
+      "published": "2026-09-09",
+      "date": "2026-09-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926106304/avav-20260909xex99d1.htm"
+    },
+    {
+      "cik": "0001819994",
+      "year": 2026,
+      "quarter": 3,
+      "end": "2026-09-30",
+      "status": "confirmed",
+      "published": "2026-10-20",
+      "date": "2026-11-09",
+      "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-date-third-quarter-2026-financial-results"
+    },
+    {
+      "cik": "0001133421",
+      "year": 2026,
+      "quarter": 3,
+      "end": "2026-09-30",
+      "status": "reported",
+      "published": "2026-10-20",
+      "date": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000037/noc-09302026xearningsrelea.htm"
+    },
+    {
+      "cik": "0000936468",
+      "year": 2026,
+      "quarter": 3,
+      "end": "2026-09-27",
+      "status": "reported",
+      "published": "2026-10-22",
+      "date": "2026-10-22",
+      "url": "https://investors.lockheedmartin.com/news-releases/news-release-details/lockheed-martin-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "cik": "0001844452",
+      "year": 2026,
+      "quarter": 3,
+      "end": "2026-09-30",
+      "status": "confirmed",
+      "published": "2026-10-29",
+      "date": "2026-11-12",
+      "url": "https://investors.intuitivemachines.com/news-releases/news-release-details/intuitive-machines-announces-date-third-quarter-2026-financial"
+    },
+    {
+      "cik": "0001819994",
+      "year": 2026,
+      "quarter": 3,
+      "end": "2026-09-30",
+      "status": "reported",
+      "published": "2026-11-09",
+      "date": "2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-11092026ex991.htm"
+    },
+    {
+      "cik": "0001844452",
+      "year": 2026,
+      "quarter": 3,
+      "end": "2026-09-30",
+      "status": "reported",
+      "published": "2026-11-12",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm"
+    },
+    {
+      "cik": "0001368622",
+      "year": 2027,
+      "quarter": 2,
+      "end": "2026-10-31",
+      "status": "confirmed",
+      "published": "2026-11-24",
+      "date": "2026-12-08",
+      "url": "https://www.avinc.com/2026/11/24/aerovironment-inc-to-announce-second-quarter-of-fiscal-year-2027-earnings-and-host-conference-call/"
+    },
+    {
+      "cik": "0001368622",
+      "year": 2027,
+      "quarter": 2,
+      "end": "2026-10-31",
+      "status": "reported",
+      "published": "2026-12-08",
+      "date": "2026-12-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm"
+    },
+    {
+      "cik": "0001836833",
+      "year": 2027,
+      "quarter": 3,
+      "end": "2026-10-31",
+      "status": "reported",
+      "published": "2026-12-10",
+      "date": "2026-12-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm"
+    },
+    {
+      "cik": "0001133421",
+      "year": 2026,
+      "quarter": 4,
+      "end": "2026-12-31",
+      "status": "confirmed",
+      "published": "2026-12-17",
+      "date": "2027-01-26",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423995/189/en/northrop-grumman-announces-date-for-fourth-quarter-and-full-year-2026-financial-results-and-webcast.html"
+    }
+  ]
+}
