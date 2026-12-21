@@ -2,7 +2,7 @@
 
 December 21, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
 
-**Start here.** Checkpoint D is live. 23 of 30 sprints implemented. Next is **24**, auditing earnings stories, aliases, related cards and search routes. The 360 px visual and physical keyboard checks remain open. Read the [discovery brief](BRIEFS.md#f-search-and-editorial-discovery) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
+**Start here.** Checkpoint E is live. 23 of 30 sprints implemented. Next is **24**, auditing earnings stories, aliases, related cards and search routes. The 360 px visual and physical keyboard checks remain open. Read the [discovery brief](BRIEFS.md#f-search-and-editorial-discovery) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
 
 The most useful return visit starts with a question. “I saved this comparison last week. Has the answer changed, and can I cite the reason?” Phase 2 gives the reader a dated answer, a chart they can reproduce and a way to follow the same question. The first release improves the evidence used by every later feature.
 
@@ -166,3 +166,5 @@ The number in each row is permanent. A completed item has a dated log entry with
 - 2026-12-21 · 22 · Local. [Alerts](../../../src/lib/digest.mjs) require explicit opt-in and a foreground check. The preview uses a 24-hour record freshness window and deduplicates by path, release, kind and record. Muting and acknowledgement leave baselines untouched. Tests covered simulated corrections, failure, stale and missing data, muted views, repeated checks and acknowledgement. No outbound delivery. The isolated 272-page build passed TypeScript, exports, 718 fragments, interactions, facts and repetition. 27 short pages and no deep files. Browser checks remain open. Next 23.
 
 - 2026-12-21 · 23 · Local. [Weekly digest](../../../src/components/WatchReview.astro) filters by source release across seven UTC dates. [Portable JSON](../../../src/lib/saved.mjs) carries named lists and figures, excludes alert preferences and rejects malformed, unsafe and duplicate records. The compiled tests reimported into empty storage, checked evidence links and confirmed no overwrite on duplication. TypeScript, 272 pages, 718 fragments, exports, facts and repetition passed on 118aa4e. Browser checks remain open. No outbound delivery. Next 24.
+
+- 2026-12-21 · Checkpoint E live · [Deployment 10c121d5](https://10c121d5.aerospacequant.pages.dev) from 58790f7, product 0fd55cc. Both builds passed. Public checks matched seven comparison feeds, profiles, both sitemaps, three latest articles, data views, CSVs and 14 scripts. SATS redirected once to ECHO. Browser checks remain open.
