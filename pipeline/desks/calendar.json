@@ -9,7 +9,7 @@
   {"date": "2026-12-16", "time_et": "21:21", "desk": "launch", "event": "Falcon 9 USSF-491 from Vandenberg (NET Dec 17 02:21 UTC)", "angle": "national security launch: story or update"},
   {"date": "2026-12-17", "time_et": "10:30", "desk": "sats", "event": "FCC open meeting: satellite reciprocity rulemaking", "angle": "what the FCC adopts; foreign operators affected"},
   {"date": "2026-12-21", "time_et": "19:36", "desk": "launch", "event": "Ariane 6 (A62) Metop-SG B1 from Kourou (NET Dec 22 00:36 UTC, slipped twice)", "angle": "European launch with NOAA/EUMETSAT weather angle"},
-  {"date": "2026-12-21", "time_et": "16:00", "desk": "launch", "event": "Starship Flight 16 (NET Dec 21 21:00 UTC, Dec 20 scrubbed for GSE), first two-stage catch attempt", "angle": "preview day before, result story, UPDATE starship-flight-16 story"},
+  {"date": "2026-12-21", "time_et": "16:00", "desk": "launch", "event": "Starship Flight 16 (NET Dec 21 21:10:35 UTC per LL2, Dec 20 scrubbed for GSE), first two-stage catch attempt", "angle": "preview day before, result story, UPDATE starship-flight-16 story"},
   {"date": "2026-12-23", "time_et": "04:44", "desk": "launch", "event": "Vega-C IRIDE 1 from Kourou (NET 09:44 UTC)", "angle": "only if notable"},
   {"date": "2026-12-28", "time_et": "09:00", "desk": "launch", "event": "Artemis III SLS rollout target (per our Dec story)", "angle": "UPDATE/new on rollout or slip"}
  ]
