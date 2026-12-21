@@ -1,5 +1,190 @@
 [
   {
+    "slug": "gao-denies-rocket-lab-protest-of-blue-origins-700m-nasa-mars-orbiter",
+    "title": "GAO Denies Rocket Lab Protest of Blue Origin's $700M NASA Mars Orbiter",
+    "excerpt": "The Government Accountability Office denied Rocket Lab's bid protest challenging NASA's up to $700 million Mars Telecommunications Network award to Blue Origin, clearing Blue Origin to resume work toward a 2028 delivery deadline.",
+    "category": "Launch & Exploration",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T17:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/gao-denies-rocket-lab-protest-of-blue-origins-700m-nasa-mars-orbiter.jpg",
+    "imageAlt": "NASA JPL artist concept of a Mars communications and reconnaissance orbiter above the red planet",
+    "imageCredit": "NASA/JPL",
+    "tags": [
+      "GAO",
+      "Rocket Lab",
+      "Blue Origin",
+      "NASA",
+      "Mars Telecommunications Network",
+      "RKLB"
+    ],
+    "keyTakeaways": [
+      "The U.S. Government Accountability Office (GAO) denied Rocket Lab's bid protest against NASA's up to $700 million Mars Telecommunications Network (MTN) contract awarded to Blue Origin.",
+      "NASA issued the firm-fixed-price award in September 2026 for a commercial Mars communications relay orbiter required to be delivered by December 31, 2028.",
+      "Rocket Lab had protested that NASA's technical evaluation was flawed and inconsistent with July 2025 congressional eligibility rules tied to prior fiscal 2024-2025 Mars Sample Return studies.",
+      "Upholding the award removes the automatic protest work suspension, letting Blue Origin proceed on its Blue Ring-based Mars orbiter design ahead of the late-2028 launch window."
+    ],
+    "body": [
+      "The U.S. Government Accountability Office (GAO) has denied Rocket Lab's bid protest contesting NASA's award of the up to $700 million Mars Telecommunications Network (MTN) contract to Blue Origin, Aviation Week reported on December 21, clearing a major legal hurdle for NASA's commercial Mars relay orbiter.",
+      "NASA awarded the firm-fixed-price contract to Blue Origin in September 2026 following a May request for proposals, tasking the company with designing, building, launching, and operating a dedicated communications relay orbiter at Mars. Congress appropriated $700 million in July 2025 for the program, setting a tight delivery deadline of December 31, 2028.",
+      "Rocket Lab challenged the selection before the GAO in September, arguing that NASA's award appeared inconsistent with congressionally mandated eligibility criteria requiring bidders to have received fiscal 2024 or 2025 NASA funding for a commercial Mars Sample Return study and to have proposed a separate, independently launched telecommunications orbiter. Rocket Lab also alleged that NASA conducted a punitive technical review of its Explorer-based spacecraft proposal.",
+      "Filing the protest triggered a temporary pause on contract execution while the GAO reviewed the procurement record. With the GAO denying Rocket Lab's challenge and leaving NASA's selection intact, Blue Origin can resume full-scale development of its Blue Ring-derived Mars orbiter to hit the late-2028 planetary launch window.",
+      "The ruling is a setback for Rocket Lab (NASDAQ: RKLB) in its bid to expand its deep-space spacecraft franchise after building the twin ESCAPADE Mars orbiters for NASA, while giving Blue Origin a high-profile civil deep-space anchor contract alongside its New Glenn launch manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "NASA Mars Telecommunications Network (MTN) contract and GAO protest timeline",
+          "headers": [
+            "Program Element",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Congressional funding",
+              "$700 million appropriated in July 2025 for Mars telecom orbiter"
+            ],
+            [
+              "Contract structure",
+              "Firm-fixed-price design, build, launch, and operations (RFP May 2026)"
+            ],
+            [
+              "Selected contractor",
+              "Blue Origin (Blue Ring-based Mars orbiter; awarded Sept. 2026)"
+            ],
+            [
+              "Protesting bidder",
+              "Rocket Lab (proposed Explorer-based optical-comm orbiter)"
+            ],
+            [
+              "GAO decision",
+              "Protest denied (reported Dec. 21, 2026), upholding NASA's award"
+            ],
+            [
+              "Contract delivery deadline",
+              "December 31, 2028"
+            ]
+          ],
+          "source": "Aviation Week (Dec. 21, 2026) and BigGo Finance"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Procurement standards exist to ensure fair competition and protect public investment. We are pursuing this review to ensure those standards are upheld for critical infrastructure that will underpin American exploration at Mars for decades to come.",
+          "attribution": "Rocket Lab statement upon filing its GAO protest",
+          "source": "BigGo Finance"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviation Week: GAO Denies Rocket Lab Protest on NASA's Mars Telecom Project",
+        "url": "https://aviationweek.com/space/launch-vehicles-propulsion/gao-denies-rocket-lab-protest-nasas-mars-telecom-project"
+      },
+      {
+        "label": "BigGo Finance: Rocket Lab Challenges Blue Origin's $700M NASA Mars Orbiter Contract",
+        "url": "https://finance.biggo.com/news/15a5115f-a22a-487c-b6b4-85ab94e106c7"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA04758"
+  },
+  {
+    "slug": "att-verizon-and-t-mobile-venture-picks-ast-spacemobile-for-satellite",
+    "title": "AT&T, Verizon, and T-Mobile Venture Picks AST SpaceMobile for Satellite",
+    "excerpt": "A non-exclusive joint venture backed by AT&T, T-Mobile, and Verizon named AST SpaceMobile its first strategic direct-to-device satellite partner for 2027 U.S. service, sending ASTS shares sharply higher.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T17:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Satellites Desk",
+    "image": "/images/att-verizon-and-t-mobile-venture-picks-ast-spacemobile-for-satellite.jpg",
+    "imageAlt": "View of Earth's sunlit limb and atmosphere from low Earth orbit",
+    "imageCredit": "NASA",
+    "tags": [
+      "AST SpaceMobile",
+      "AT&T",
+      "Verizon",
+      "T-Mobile",
+      "Direct-to-Device",
+      "Satellite Broadband",
+      "ASTS"
+    ],
+    "keyTakeaways": [
+      "A joint venture formed by AT&T, T-Mobile, and Verizon selected AST SpaceMobile on December 21 as its first strategic direct-to-device (D2D) satellite partner.",
+      "The venture pools carrier terrestrial spectrum and sets common technical standards so unmodified consumer smartphones can roam onto low Earth orbit satellites in U.S. cellular dead zones.",
+      "Commercial service through the joint venture is targeted for 2027, subject to definitive agreements and regulatory approvals, while remaining non-exclusive so carriers can keep independent satellite deals.",
+      "AST SpaceMobile (NASDAQ: ASTS) shares jumped between 18% and 24.9% intraday on December 21, reaching $35.12 on pace for the stock's strongest single-day gain in more than two years."
+    ],
+    "body": [
+      "A joint venture formed by AT&T, T-Mobile, and Verizon has selected AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner, uniting all three major U.S. wireless carriers behind a shared framework to eliminate rural mobile dead zones starting in 2027.",
+      "Under the December 21 announcement, the three carriers are pooling portions of their licensed terrestrial spectrum and establishing common technical specifications so satellite operators can link directly into existing cellular core networks. The planned space-based broadband service is engineered to work with unmodified everyday smartphones, without dedicated satellite antennas or specialized hardware.",
+      "The joint venture operates on a non-exclusive basis, allowing it to onboard additional satellite constellations in the future while permitting AT&T, T-Mobile, and Verizon to maintain their separate bilateral satellite programs. Wireless operators choosing to offer AST SpaceMobile's U.S. coverage will be able to procure capacity through the venture and deliver it directly to subscribers under their own brands, pending definitive agreements and federal regulatory clearances.",
+      "Investors reacted swiftly to AST SpaceMobile's inclusion across the entire Big Three U.S. carrier footprint. Shares of AST SpaceMobile (NASDAQ: ASTS) rallied sharply in Monday trading, rising 18% in early action and extending gains to 24.9% at $35.12 per share, putting the stock on track for its largest single-day jump since November 2024. T-Mobile (NASDAQ: TMUS) gained 2%, while AT&T (NYSE: T) and Verizon (NYSE: VZ) edged higher.",
+      "The deal lands as direct-to-device satellite competition accelerates across U.S. spectrum policy and commercial constellations. Alongside SpaceX's expanding Starlink direct-to-cell service and the Federal Communications Commission's December rulemaking opening comment on 11 additional direct-to-device spectrum bands, securing a unified multi-carrier distribution channel gives AST SpaceMobile a major commercial beachhead ahead of its 2027 service target."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "AT&T, T-Mobile, and Verizon D2D joint venture partnership with AST SpaceMobile",
+          "headers": [
+            "Partnership Element",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Carrier joint venture",
+              "AT&T, T-Mobile, and Verizon (non-exclusive U.S. D2D venture)"
+            ],
+            [
+              "First satellite partner",
+              "AST SpaceMobile (NASDAQ: ASTS)"
+            ],
+            [
+              "Spectrum & handset model",
+              "Pooled carrier terrestrial spectrum; unmodified existing smartphones"
+            ],
+            [
+              "Target commercial launch",
+              "2027 (subject to definitive agreements and regulatory approvals)"
+            ],
+            [
+              "Exclusivity structure",
+              "Non-exclusive; carriers may continue independent satellite initiatives"
+            ],
+            [
+              "Dec. 21 intraday reaction",
+              "ASTS surged 18% to 24.9% ($35.12); TMUS +2%; T and VZ edged higher"
+            ]
+          ],
+          "source": "TradingView / Stocktwits and The Economic Times (Dec. 21, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The partnership with AST SpaceMobile will be the first step toward delivering on the JV's vision of connecting customers everywhere, and paving the way for a new era of innovative data services and applications.",
+          "attribution": "Paul Roth, Interim CEO, AT&T / T-Mobile / Verizon Joint Venture",
+          "source": "TradingView News (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TradingView News: AT&T, T-Mobile, Verizon JV Selects AST SpaceMobile as First Satellite Partner",
+        "url": "https://www.tradingview.com/news/stocktwits:d1f4ad536094b:0-asts-stock-on-track-to-see-best-day-in-over-2-years-after-at-t-t-mobile-verizon-jv-selects-ast-spacemobile-as-first-satellite-partner/"
+      },
+      {
+        "label": "The Economic Times: ASTS Stock Jumps 25% After AT&T, Verizon and T-Mobile Pick AST SpaceMobile",
+        "url": "https://economictimes.indiatimes.com/world/us/asts-stock-jumps-25-today-after-att-verizon-and-t-mobile-pick-ast-spacemobile-how-the-satellite-stock-staged-a-53-rebound-from-december-lows/articleshow/136927292.cms?from=mdr"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/s127e012776"
+  },
+  {
     "slug": "red-cat-clears-50-threshold-in-eur-205m-steyr-motors-takeover-bid",
     "title": "Red Cat Clears 50% Threshold in EUR 205M Steyr Motors Takeover Bid",
     "category": "Space Business & Policy",
