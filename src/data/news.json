@@ -1,5 +1,100 @@
 [
   {
+    "slug": "boeing-mq-25a-stingray-flies-875-miles-nonstop-to-nas-patuxent-river",
+    "title": "Boeing MQ-25A Stingray Flies 875 Miles Nonstop to NAS Patuxent River",
+    "excerpt": "The U.S. Navy's Boeing MQ-25A Stingray unmanned carrier tanker completed its first nonstop ferry flight on December 20, flying 875 miles from Illinois to NAS Patuxent River in 3 hours and 10 minutes ahead of 2027 sea trials.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T20:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/mq25a-stingray-ferry.jpg",
+    "imageAlt": "Low-visibility gray carrier-based unmanned aerial refueling tanker cruising above clouds along the eastern U.S. coastline",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "Boeing",
+      "MQ-25A Stingray",
+      "U.S. Navy",
+      "Unmanned Aircraft",
+      "NAS Patuxent River",
+      "Naval Aviation"
+    ],
+    "keyTakeaways": [
+      "Boeing's MQ-25A Stingray (BuNo 170662, callsign Stingray 33) completed its first nonstop ferry flight on December 20, flying 875 miles from Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland.",
+      "The uncrewed carrier tanker flew for 3 hours and 10 minutes, cruising at 19,000 feet and reaching a top ground speed of 358 mph while transferring control over beyond-line-of-sight links.",
+      "Prior to takeoff, Boeing and VX-23 pilots handed control from the MD-5 Ground Control System in Illinois to the Integrated Test Team at Patuxent River, validating multi-site autonomous operations.",
+      "Arrival at Patuxent River sets up final flight-envelope expansion and spring 2027 carrier risk-reduction trials for the Navy's planned 72-aircraft, $13 billion refueling program."
+    ],
+    "body": [
+      "The U.S. Navy and Boeing have completed the first nonstop ferry flight of the MQ-25A Stingray carrier-based unmanned aerial refueler, flying 875 miles from Boeing's production plant at MidAmerica St. Louis Airport in Mascoutah, Illinois, to Naval Air Station Patuxent River, Maryland, on December 20.",
+      "Assigned Bureau Number 170662 and operating under callsign Stingray 33, the test aircraft remained aloft for 3 hours and 10 minutes, cruising at 19,000 feet and reaching ground speeds of up to 358 mph. The flight marks the first delivery of an MQ-25A directly to a Navy flight-test base since the aircraft's maiden flight on April 25, 2026.",
+      "Shortly before takeoff, Boeing and Air Test and Evaluation Squadron VX-23 air vehicle pilots transferred command from the MD-5 Ground Control System in Illinois to the joint Boeing, Lockheed Martin, and Navy Integrated Test Team at Patuxent River. Navy operators in Maryland monitored the autonomous tanker along its preprogrammed route over beyond-line-of-sight communications links without interruption in navigation or control.",
+      "Delivering the Stingray to Patuxent River clears the way for expanded envelope testing and at-sea carrier risk-reduction events slated for spring 2027. In March 2026, USS Theodore Roosevelt became the first aircraft carrier fitted with an Unmanned Air Warfare Center to operate the Stingray, and Navy leadership confirmed in May that the program was advancing toward low-rate initial production.",
+      "Originally awarded to Boeing (NYSE: BA) in 2018 under an $805 million development contract for four aircraft, the MQ-25A fleet is projected to total 72 unmanned tankers at an estimated $13 billion program cost. Each Stingray is designed to offload at least 14,000 pounds of fuel at 500 nautical miles from a carrier, relieving F/A-18 Super Hornets of tanker duties and extending carrier air wing strike range."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Boeing MQ-25A Stingray December 20 ferry flight and program baseline",
+          "headers": [
+            "Flight / Program Metric",
+            "Verified Specification"
+          ],
+          "rows": [
+            [
+              "Aircraft & callsign",
+              "MQ-25A Stingray (BuNo 170662; callsign Stingray 33)"
+            ],
+            [
+              "Route & distance",
+              "MidAmerica St. Louis Airport (Mascoutah, IL) to NAS Patuxent River, MD (875 miles)"
+            ],
+            [
+              "Flight time & profile",
+              "3 hours 10 minutes; 19,000 ft cruise; 358 mph peak ground speed"
+            ],
+            [
+              "Command architecture",
+              "MD-5 Ground Control System with beyond-line-of-sight handoff to NAS Patuxent River"
+            ],
+            [
+              "Refueling requirement",
+              "At least 14,000 lb of fuel delivered at 500 nautical miles"
+            ],
+            [
+              "Program scale & next test",
+              "72 planned aircraft (~$13B total); spring 2027 carrier risk-reduction trials"
+            ]
+          ],
+          "source": "Defense News, The Aviationist, and Defence Industry Europe (Dec. 21, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Today marks another historic milestone for naval aviation as we bring the world's first fully integrated carrier-based unmanned aircraft home to Naval Air Station Patuxent River.",
+          "attribution": "Capt. Daniel Fucito, Unmanned Carrier Aviation Program Manager, U.S. Navy",
+          "source": "Defense News / The Aviationist (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News: U.S. Navy's MQ-25A Stingray Flies Nearly 900 Miles Nonstop for First Ferry Flight",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/"
+      },
+      {
+        "label": "The Aviationist: MQ-25A Stingray Arrives at NAS Patuxent River",
+        "url": "https://theaviationist.com/2026/12/21/mq-25a-stingray-arrives-at-nas-patuxent-river/"
+      },
+      {
+        "label": "Defence Industry Europe: Boeing MQ-25A Stingray Completes First Ferry Flight",
+        "url": "https://defence-industry.eu/u-s-navy-says-boeing-mq-25a-stingray-completes-first-ferry-flight-moving-closer-to-carrier-deck/"
+      }
+    ]
+  },
+  {
     "slug": "gao-denies-rocket-lab-protest-of-blue-origins-700m-nasa-mars-orbiter",
     "title": "GAO Denies Rocket Lab Protest of Blue Origin's $700M NASA Mars Orbiter",
     "excerpt": "The Government Accountability Office denied Rocket Lab's bid protest challenging NASA's up to $700 million Mars Telecommunications Network award to Blue Origin, clearing Blue Origin to resume work toward a 2028 delivery deadline.",
