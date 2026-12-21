@@ -16,5 +16,5 @@ Use after the hits scan, official scans and desk research are done, when a slot 
 - What a Starship two-stage catch involves and why it matters for cost (SpaceX updates, FAA license); hook: Flight 16
 - What the FY27 continuing resolution to March means for NASA and Space Force programs (bill text, agency statements)
 - How the FCC's satellite reciprocity rulemaking could hit foreign constellations (FCC draft, Dec 17 meeting)
-- Artemis III before the Dec 28 SLS rollout: what's left (NASA updates)
+- Artemis III before the Dec 28 SLS rollout: what's left (NASA updates) [done artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build]
 - Drone Dominance's eight product lines: who is bidding (Breaking Defense, company releases); follow-up to our Dec 15 story
