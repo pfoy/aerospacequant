@@ -8,7 +8,9 @@ export function getStaticPaths(){
   return releases.map(data=>({params:{year:String(data.year)},props:{data}}))
 }
 const {data}=Astro.props
-const last=closedMonths(data).at(-1)
+const months=closedMonths(data)
+const last=months.at(-1)
+const unavailable='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').slice(months.length)
 ---
 <BaseLayout title={data.year+' orbital launches by provider, vehicle and site'} description="Compare orbital attempts across matched UTC months and inspect the underlying launch reports.">
   <article class="ledger">
@@ -16,6 +18,8 @@ const last=closedMonths(data).at(-1)
       <a href="/launches/">Launch manifest</a>
       <h1>Orbital launches in {data.year}</h1>
       <p class="lead">January through {last} UTC · Same months of {data.year-1} and {data.year}. Only closed months are included.</p>
+      {unavailable.length>0 && <p>Outside this comparison · {unavailable.join(', ')} in both years. These months are unavailable here and do not count as zero attempts.</p>}
+      <nav aria-label="Other annual comparisons">{releases.filter(d=>d.year!==data.year).map(d=><a href={'/launches/'+d.year+'/'}>Compare {d.year-1} and {d.year} → </a>)}</nav>
       <p>Checked {data.observed.slice(0,10)} · <a href="https://thespacedevs.com/llapi">The Space Devs, Launch Library 2</a>
       <strong id="lag">{data.failedAt?' · Refresh failed, showing last verified release':''}</strong></p>
     </div>
@@ -36,7 +40,12 @@ const last=closedMonths(data).at(-1)
     <p>Choose a month to compare its attempts in both years. Increases and decreases sum the signed changes for the selected grouping. The CSV includes a separate monthly breakdown for that grouping. Each breakdown counts the same attempts, so use one at a time.</p>
     <p>A vehicle can belong to several LL2 families. Choose one family to count each matching attempt once. Adding overlapping families would count some attempts twice. Unmapped means LL2 supplied no family. Expand the attempt lists to check names and IDs against each source.</p>
     <p>Contributions describe volume. They cannot establish causes, payload mass or future performance. The source may revise older records. <a href={data.batches[0].pages[0]}>Prior refresh query</a> · <a href={data.batches[1].pages[0]}>Current refresh query</a></p>
-    <script type="application/json" id="ledger" set:html={JSON.stringify({...data,rows:data.rows.map(({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal}:any)=>({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal}))}).replaceAll('<','\\u003c')}/>
+    {data.inherited && <p>The {data.year} records before {data.inherited.before.slice(0,10)} come from the <a href={'/launches/'+data.inherited.release+'/'}>overlapping comparison</a> checked {data.inherited.observed.slice(0,10)}. Later months were reconciled separately. {data.rows.some((r:any)=>r.revision)?'Revised classifications appear beside the LL2 records.':'No classification changes in the rechecked overlap.'}</p>}
+    <details><summary>Source pages by UTC window</summary>
+      {data.batches.map((b:any)=><p>{b.start.slice(0,10)} to {b.stop.slice(0,10)} exclusive · {b.count} attempts · {b.pages.map((url:string,i:number)=><a href={url}>Page {i+1} </a>)}</p>)}
+      {data.inherited && <p>Earlier capture · {data.inherited.pages.map((url:string,i:number)=><a href={url}>Page {i+1} </a>)}</p>}
+    </details>
+    <script type="application/json"  id="ledger" set:html={JSON.stringify({...data,rows:data.rows.map(({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal,revision}:any)=>({id,net,provider,country,vehicle,vehicleId,families,site,status,url,ordinal,revision}))}).replaceAll('<','\\u003c')}/>
   </article>
 </BaseLayout>
 <script>

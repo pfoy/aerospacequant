@@ -42,3 +42,5 @@ assert.equal(dateLabel({net:'2026-02-31T12:00:00Z',precision:'Day'}),'Unknown da
 assert.equal(dateLabel({net:'2026-03-01T00:15:00+01:00',precision:'Minute'}),'2026-02-28 23:15')
 assert.equal(check([{...row,net:'2026-02-01T00:15:00+01:00',precision:'Minute'}]).other[0].state,'Awaiting update')
 assert.equal(check([{...row,net:'2026-02-01T00:15:00'}]).other[0].state,'Uncertain')
+assert.equal(shift(a,{...b,net:'2026-02-31T12:00:00Z'}),'Dates not comparable')
+assert.equal(shift(a,{...b,net:'2026-02-01T00:01:30Z'}),'Dates not comparable')

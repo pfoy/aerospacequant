@@ -1,0 +1,35 @@
+---
+import {orbitSeries} from '../lib/orbits.mjs'
+const {days,series,label}=Astro.props
+const {points,count,min,max,staleDays}=orbitSeries(days,series)
+const x=(i:number)=>10+i*580/(days.length-1)
+const y=(n:number)=>max===min?42:76-(n-min)*68/(max-min)
+const unit=series==='25544'||series==='48274'?'km':'IDs'
+---
+<figure data-series={series}>
+  <figcaption><strong>{label}</strong> · {count}/{days.length} days sampled · {staleDays} days with older epochs</figcaption>
+  {count>0 && <div class="plot">
+    <div><span>{max} {unit}</span>{min!==max && <span>{min} {unit}</span>}</div>
+    <svg viewBox="0 0 600 90" role="img" aria-label={label+' daily '+unit+' from '+min+' to '+max+'. '+(days.length-count)+' missing days.'}>
+      {points.map((p,i)=><g data-day={p.date} data-low={p.low} data-high={p.high} class:list={{old:p.stale}}>
+        <title>{p.date} · {p.label}</title>
+        {p.low==null ? <path d={'M'+x(i)+' 39v7'} stroke="#a2adbb" stroke-width="2"/> :
+          <>
+            <line x1={x(i)} x2={x(i)} y1={y(p.high)} y2={y(p.low)} stroke="currentColor" stroke-width="2"/>
+            {p.low!==p.high && <circle cx={x(i)} cy={y(p.low)} r="2.6"/>}
+            {p.stale ? <rect x={x(i)-3} y={y(p.high)-3} width="6" height="6"/> : <circle cx={x(i)} cy={y(p.high)} r="2.8"/>}
+          </>}
+      </g>)}
+    </svg>
+  </div>}
+  <div class="axis"><span>{days[0].date}</span><span>{days.at(-1).date}</span></div>
+</figure>
+<style>
+figure{margin:1rem 0;padding:.85rem 0;border-top:1px solid var(--border);font-variant-numeric:tabular-nums}
+.plot{display:grid;grid-template-columns:5rem minmax(0,1fr);align-items:stretch;margin-top:.4rem}
+svg{display:block;width:100%;background:var(--bg);color:#006d71;fill:currentColor}
+.old{color:#ac500b}
+.plot div,.axis{display:flex;justify-content:space-between;font-size:.8rem}
+.plot div{flex-direction:column}
+.axis{margin-left:5rem}
+</style>

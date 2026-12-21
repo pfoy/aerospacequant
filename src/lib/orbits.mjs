@@ -33,3 +33,58 @@ export function orbitView(history){
   }
   return {evidence:Object.fromEntries(Object.keys(records).map(k=>[k,k.includes(' at ')?'#station-history':'#operator-groups'])),vintage:times.sort((a,b)=>Date.parse(a)-Date.parse(b)).at(-1),records}
 }
+
+export function orbitDays(history,span){
+  if(![7,30,90].includes(span))throw Error('Unsupported orbit window')
+  const rows=[
+    ...Object.entries(history.stations).map(([at,stations])=>({at,stations})),
+    ...Object.values(history.groups).map(s=>({at:s.checked,group:s.group,sample:s}))
+  ].sort((a,b)=>Date.parse(a.at)-Date.parse(b.at))
+  const utc=at=>new Date(at).toISOString().slice(0,10)
+  const end=Date.parse(utc(rows.at(-1).at))
+  const days=Array.from({length:span},(_,i)=>({date:utc(end-(span-1-i)*86400000),groups:{}}))
+  const index=new Map(days.map(d=>[d.date,d]))
+  for(const r of rows){
+    const day=index.get(utc(r.at))
+    if(!day)continue
+    if(r.stations){
+      day.at=r.at
+      day.stations=Object.fromEntries(Object.entries(r.stations).map(([id,s])=>{
+        const epoch=Date.parse(/Z|[+-]\d\d:\d\d$/.test(s.epoch)?s.epoch:s.epoch+'Z')
+        return [id,{...s,stale:Date.parse(r.at)-epoch>172800000}]
+      }))
+    }else day.groups[r.group]=r.sample
+  }
+  return days
+}
+
+export function orbitSeries(days,key){
+  const points=days.map(day=>{
+    const station=day.stations?.[key],sample=day.groups[key]
+    if(station)return {date:day.date,low:station.perigeeKm,high:station.apogeeKm,stale:station.stale,
+      label:station.perigeeKm+' to '+station.apogeeKm+' km'+(station.stale?' · epoch over 48h old':'')}
+    if(sample)return {date:day.date,low:sample.count,high:sample.count,stale:sample.olderThan48h>0,
+      label:sample.count+' IDs · '+sample.olderThan48h+' over 48h old'}
+    return {date:day.date,label:'No sample'}
+  })
+  const observed=points.filter(p=>p.low!=null)
+  return {points,count:observed.length,min:observed.length?Math.min(...observed.map(p=>p.low)):null,
+    max:observed.length?Math.max(...observed.map(p=>p.high)):null,
+    staleDays:observed.filter(p=>p.stale).length}
+}
+
+// A related source group is useful for navigation, never a deployment numerator.
+export function regulatoryRecords(orders,history){
+  const seen=new Set()
+  return orders.map(order=>{
+    if(!order.id||seen.has(order.id)||!order.definition||!order.callSign||
+       !/^DA-\d\d-\d+$/.test(order.order)||!Number.isSafeInteger(order.satellites)||order.satellites<=0||
+       !/^\d{4}-\d{2}-\d{2}$/.test(order.released)||new Date(order.released).toISOString().slice(0,10)!==order.released||
+       (order.group!==null&&!Object.hasOwn(groups,order.group)))throw Error('Invalid regulatory record')
+    seen.add(order.id)
+    const sample=order.group?groupSeries(history,order.group).at(-1):null
+    return {...order,url:'https://docs.fcc.gov/public/attachments/'+order.order+'A1.pdf',
+      related:sample?{label:groups[order.group],checked:sample.checked}:null,
+      observed:null,ratio:null}
+  })
+}

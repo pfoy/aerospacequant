@@ -101,7 +101,7 @@ function evidence(rows,title){
   return '<details><summary>'+title+' · '+rows.length+'</summary>'+table(
     ['UTC date','Configuration','LL2 families','Provider','Site','Outcome','LL2'],
     rows.map(r=>[r.net.slice(0,10),esc(value(r,'vehicle')),esc(memberships(r).join(', ')),esc(value(r,'provider')),esc(value(r,'site')),
-      esc(r.status),'<a href="'+esc(r.url)+'">#'+r.ordinal+'</a>']))+'</details>'
+      esc(r.status)+(r.revision?'<br>Previously '+esc(Object.entries(r.revision).map(([field,v])=>field+' '+JSON.stringify(v)).join(', ')):''),'<a href="'+esc(r.url)+'">#'+r.ordinal+'</a>']))+'</details>'
 }
 function results(data,sample,years){
   const included=new Set(sample)

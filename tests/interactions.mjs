@@ -305,3 +305,44 @@ assert.match(q('#changes li').textContent,/New disclosure.*AVAV.*2175 to 2275/)
 assert.equal(q('#changes li a').hash,'#outlook-AVAV')
 q('#forget').click()
 current.close()
+
+await open('/launches/?precision=Second&provider=SpaceX')
+const visibleMissions=()=>Array.from(document.querySelectorAll('section[id^="mission-"]')).filter(el=>!el.hidden)
+assert.equal(visibleMissions().length,Object.values(schedules).filter(m=>m.provider==='SpaceX'&&m.events.some(e=>e.report?.precision==='Second')).length)
+q('#schedule-search input').value='Metop'
+q('#schedule-search').dispatchEvent(event('submit'))
+assert.equal(visibleMissions().length,0)
+change('provider','Arianespace')
+assert.equal(visibleMissions().length,1)
+q('#keep').click()
+assert(!q('#forget').hidden)
+await open('/launches/?mission=Metop&provider=Arianespace&precision=Second')
+assert(!q('#forget').hidden)
+q('#forget').click()
+q('#schedule-search').dispatchEvent(event('reset'))
+assert.equal(visibleMissions().length,Object.keys(schedules).length)
+assert.equal(location.search,'')
+history.back()
+await new Promise(resolve=>window.addEventListener('popstate',resolve,{once:true}))
+assert.equal(visibleMissions().length,1)
+console.log('Mission search, historical precision, provider, reset, saved URL and Back passed')
+
+await open('/satellites/',{disabled:true})
+for(const span of [7,30,90]){
+  const radio=q('input[name=orbit-window][value="'+span+'"]')
+  radio.click()
+  assert(radio.checked)
+  const panel=q('[data-span="'+span+'"]')
+  assert.equal(panel.querySelectorAll('figure').length,5)
+  assert.equal(panel.querySelectorAll('tbody tr[data-day]').length,span)
+  for(const [index,figure] of Array.from(panel.querySelectorAll('figure')).entries()){
+    const points=figure.querySelectorAll('g[data-day]')
+    assert.equal(points.length,span)
+    for(const point of points){
+      const cell=panel.querySelector('tr[data-day="'+point.dataset.day+'"]').cells[index+1]
+      if(!point.dataset.low)assert.equal(cell.textContent.trim(),'No sample')
+      else for(const n of [point.dataset.low,point.dataset.high])assert(cell.textContent.includes(n))
+    }
+  }
+}
+console.log('All 635 daily chart slots match their table cells across three windows')

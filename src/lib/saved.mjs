@@ -57,7 +57,23 @@ export function scopedView(data,location){
     const mission=entries.filter(([key])=>evidence[key]===hash)
     if(mission.length){selected=mission;focus=hash}
   }
-  const {dates,...view}=data
+  let suffix=''
+  if(pathname==='/launches/'&&!focus&&data.missions){
+    const params=new URLSearchParams(location.search)
+    const clean=new URLSearchParams()
+    for(const k of ['mission','provider','precision']){
+      const value=params.get(k)?.trim()
+      if(value)clean.set(k,value)
+    }
+    selected=entries.filter(([id])=>{
+      const m=data.missions[id]
+      return (!clean.has('provider')||clean.get('provider')===m.provider)&&
+        (!clean.has('precision')||m.precision.includes(clean.get('precision')))&&
+        m.name.toLowerCase().includes((clean.get('mission')||'').toLowerCase())
+    })
+    if(clean.size)suffix='?'+clean
+  }
+  const {dates,missions,...view}=data
   const vintage=dates?selected.map(([id])=>dates[id]).filter(Boolean).sort().at(-1)??data.vintage:data.vintage
-  return {...view,vintage,path:pathname+focus,records:Object.fromEntries(selected),focus}
+  return {...view,vintage,path:pathname+suffix+focus,records:Object.fromEntries(selected),focus}
 }

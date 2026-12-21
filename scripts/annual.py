@@ -54,7 +54,7 @@ def reconcile(old, year, stop, stamp, fetch, full=False):
     for y in [year-1,year]:
         end = str(y+int(stop[:4])-year)+stop[4:]
         start = f'{y}-01-01T00:00:00Z'
-        if not full and old and old['stop']<=stop:
+        if not full and old and old['stop']<=stop and any(r['net'][:4]==str(y) for r in previous.values()):
             # Reopen the last two completed months and all newly closed months.
             month = max(1,int(old['stop'][5:7])-2) if old['stop'][:4]==str(year) else 11
             start = f'{y}-{month:02}-01T00:00:00Z'
@@ -81,8 +81,37 @@ def reconcile(old, year, stop, stamp, fetch, full=False):
     return dict(schema=1,year=year,stop=stop,observed=stamp,batches=batches,rows=list(rows.values()))
 
 
+def earlier(newer, stamp, fetch):
+    # Reuse the shared year, reopening its last two months and the unobserved tail.
+    year=newer['year']-1
+    old=dict(stop=str(year)+newer['stop'][4:],
+             rows=[r for r in newer['rows'] if r['net'].startswith(str(year))])
+    if not old['rows'] or newer['stop'][5:7]=='01':
+        raise ValueError('Expected an overlapping partial year')
+    data=reconcile(old,year,f'{year+1}-01-01T00:00:00Z',stamp,fetch)
+    prior={r['id']:r for r in old['rows']}
+    for r in data['rows']:
+        prev=prior.get(r['id'])
+        if prev and r['fingerprint']!=prev['fingerprint']:
+            r['revision']={k:prev[k] for k in ('net','ordinal','provider','vehicle','families','country','site','status','raw')
+                           if r[k]!=prev[k]}
+    if set(prior)-{r['id'] for r in data['rows']}:
+        raise ValueError('Missing IDs in overlapping year')
+    data['inherited']={'release':newer['year'],'observed':newer['observed'],
+                       'before':data['batches'][1]['start'],'pages':newer['batches'][0]['pages']}
+    return data
+
+
 def main():
     now=datetime.now(timezone.utc)
+    if '--stage-earlier' in sys.argv:
+        source=DATA/(str(int(sys.argv[sys.argv.index('--stage-earlier')+1]))+'.json')
+        with ll2_budget.batch('archive') as get:
+            candidate=earlier(json.loads(source.read_text()),now.isoformat(),get)
+        path=ROOT/'.runs'/f"annual-{candidate['year']}-candidate.json"
+        path.write_text(json.dumps(candidate,ensure_ascii=False,indent=1))
+        print(path,len(candidate['rows']),[len(b['pages']) for b in candidate['batches']])
+        return
     year=now.year if now.month>1 else now.year-1
     stop=now.strftime('%Y-%m-01T00:00:00Z')
     DATA.mkdir(exist_ok=True)

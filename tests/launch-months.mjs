@@ -57,3 +57,12 @@ assert.match(draw(data,empty),/No matching records/)
 assert.match(draw({...data,rows:current.rows.map(r=>({...r,net:r.day}))},cohortParams('?month=05')),/no baseline/)
 assert.deepEqual(compare({...data,stop:'2027-01-01'},missing).months,[['Dec',0,0]])
 console.log('All 88 monthly grouping comparisons, signed totals, IDs and CSV rows reconciled')
+
+import archive from '../src/data/annual/2025.json' with {type:'json'}
+for(let i=1;i<=12;i++){
+  const month=String(i).padStart(2,'0')
+  const rows=archive.rows.filter(r=>r.net.slice(5,7)===month)
+  const params=new URLSearchParams({month})
+  assert.deepEqual(compare(archive,params).counts,[2024,2025].map(y=>rows.filter(r=>r.net.startsWith(String(y))).length))
+  assert(csv(archive,params).includes('2024,2025')||csv(archive,params).includes('"2024","2025"'))
+}

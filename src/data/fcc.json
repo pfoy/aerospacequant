@@ -1,0 +1,27 @@
+[
+  {
+    "system": "Starlink Gen2", "id": "starlink-gen2", "callSign": "S2992/3069",
+    "released": "2026-01-09", "order": "DA-26-36", "satellites": 15000,
+    "decision": "The FCC conditionally authorized a second tranche of 7,500 satellites, bringing the Gen2 total to 15,000.",
+    "group": "starlink", "definition": "The Starlink group spans generations. Its distinct catalog IDs cannot isolate Gen2."
+  },
+  {
+    "system": "OneWeb", "id": "oneweb-s2963", "callSign": "S2963",
+    "released": "2023-04-28", "order": "DA-23-362", "satellites": 716,
+    "decision": "The FCC modified US market access for WorldVu’s UK-authorized system, reducing the constellation from 720 to 716 satellites.",
+    "group": "oneweb", "definition": "OneWeb group membership does not identify which spacecraft fall under this specific US market access decision."
+  },
+  {
+    "system": "Amazon Leo Gen1", "id": "kuiper-gen1", "callSign": "S3051",
+    "released": "2024-03-08", "order": "DA-24-224", "satellites": 3232,
+    "decision": "The FCC modified Kuiper’s first-generation authorization from 3,236 to 3,232 satellites and changed the orbital parameters.",
+    "group": "kuiper", "definition": "The Kuiper group identifies Amazon Leo objects without separating Gen1 from later systems.",
+    "context": "https://docs.fcc.gov/public/attachments/DA-26-553A1.pdf#page=2"
+  },
+  {
+    "system": "Starmind", "id": "starmind", "callSign": "S00798",
+    "released": "2026-11-25", "order": "DA-26-1273", "satellites": 1000000,
+    "decision": "The conditional partial grant covers backup and emergency telemetry, tracking and command communications for SpaceX’s orbital data center system. The FCC deferred part of the application.",
+    "group": null, "definition": "We have no matched catalog sample for Starmind. Its observed count is unknown. Starlink belongs to a separate system."
+  }
+]
