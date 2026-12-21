@@ -8,6 +8,7 @@ done
 for file in annual quarters obligations vintages orbit recovery product_health schedules launch_budget daily refresh; do python3 -B "tests/$file.py"; done
 if [ "$#" -gt 0 ]; then
   python3 -B tests/built.py "$1"
+  python3 -B tests/profiles.py "$1"
   python3 -B tests/evidence.py "$1"
   python3 -B tests/release.py "$1"
   node tests/interactions.mjs "$1"

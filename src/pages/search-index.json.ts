@@ -1,3 +1,4 @@
+import {directory,profilePaths} from '../lib/directory'
 import { releases } from '../lib/releases';
 import type { APIRoute } from 'astro';
 import { CALCULATORS } from '../config';
@@ -7,6 +8,9 @@ import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
 
 export const GET: APIRoute = () => {
   const items = [
+    {type:'Tracker',title:'Earnings calendar and reported results',url:'/defense/earnings/',excerpt:'Company announcements, fiscal periods, SEC filing dates and amendments.'},
+    {type:'Database',title:'Aerospace and defense company directory',url:'/defense/companies/',
+      excerpt:'Find quarterly results by SEC identifier or ticker, including EchoStar (formerly SATS). '+directory.filter(e=>!e.company).map(e=>e.name+' ('+e.ticker+')').join(', ')},
     ...releases.map(d=>({type:'Tracker',title:d.year+' orbital launch comparison',url:'/launches/'+d.year+'/',excerpt:'Attempts and full success by provider, geography, site and vehicle.'})),
     {type:'Tracker',title:'Quarterly financials',url:'/defense/financials/',excerpt:'Revenue, operating margin, cash flow and outlook.'},
     {type:'Tracker',title:'Defense contract obligations',url:'/defense/contracts/',excerpt:'Signed prime obligations by recipient and service.'},
@@ -23,7 +27,7 @@ export const GET: APIRoute = () => {
     ...primesData.companies.map((c) => ({
       type: 'Defense Prime',
       title: `${c.name} (${c.ticker}) SEC 10-K Financials & Profile`,
-      url: `/defense/${c.ticker.toLowerCase()}/`,
+      url: profilePaths[c.ticker],
       excerpt: `${c.segment}: $${c.revenueB.toFixed(2)}B revenue, ${c.netMarginPct.toFixed(1)}% net margin, $${c.operatingCashFlowB.toFixed(2)}B operating cash flow (FY ${c.fiscalYearEnd}).`,
     })),
     ...CALCULATORS.map((c) => ({

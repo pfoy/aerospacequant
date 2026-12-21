@@ -67,8 +67,10 @@ def routes(dist):
     stories=locations((dist/'news-sitemap.xml').read_bytes())[:3]
     if any(not url.startswith(origin+'/news/') for url in stories):
         raise ValueError('Unexpected news URL')
-    return ['/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
-            '/outlooks.csv','/obligations.csv','/purchase-orders.csv']
+    profiles=sorted('/defense/'+p.parent.name+'/' for p in (dist/'defense').glob('*/index.html')
+                    if p.parent.name not in ('financials','contracts'))
+    return [*profiles,'/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
+            '/earnings.csv','/outlooks.csv','/obligations.csv','/purchase-orders.csv']
 
 
 def main():

@@ -5510,6 +5510,313 @@
   {
     "ticker": "RKLB",
     "cik": "0001819994",
+    "year": 2024,
+    "quarter": 1,
+    "sources": {
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2024-01-01",
+          "end": "2024-03-31",
+          "amount": 92767000,
+          "accession": "0000950170-24-053646",
+          "form": "10-Q",
+          "filed": "2024-05-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024053646/0000950170-24-053646-index.htm"
+        }
+      ],
+      "income": [
+        {
+          "concept": "OperatingIncomeLoss",
+          "start": "2024-01-01",
+          "end": "2024-03-31",
+          "amount": -43079000,
+          "accession": "0000950170-24-053646",
+          "form": "10-Q",
+          "filed": "2024-05-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024053646/0000950170-24-053646-index.htm"
+        }
+      ],
+      "operatingCash": [
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-03-31",
+          "amount": -2588000,
+          "accession": "0000950170-24-053646",
+          "form": "10-Q",
+          "filed": "2024-05-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024053646/0000950170-24-053646-index.htm"
+        }
+      ],
+      "cash": [
+        {
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "start": null,
+          "end": "2024-03-31",
+          "amount": 365929000,
+          "accession": "0000950170-24-053646",
+          "form": "10-Q",
+          "filed": "2024-05-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024053646/0000950170-24-053646-index.htm"
+        }
+      ]
+    },
+    "revenue": 92767000,
+    "income": -43079000,
+    "operatingCash": -2588000,
+    "cash": 365929000,
+    "end": "2024-03-31",
+    "start": "2024-01-01",
+    "checked": "2026-12-16T21:01:24.696029+00:00"
+  },
+  {
+    "ticker": "RKLB",
+    "cik": "0001819994",
+    "year": 2024,
+    "quarter": 2,
+    "sources": {
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2024-04-01",
+          "end": "2024-06-30",
+          "amount": 106251000,
+          "accession": "0000950170-24-094122",
+          "form": "10-Q",
+          "filed": "2024-08-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024094122/0000950170-24-094122-index.htm"
+        }
+      ],
+      "income": [
+        {
+          "concept": "OperatingIncomeLoss",
+          "start": "2024-04-01",
+          "end": "2024-06-30",
+          "amount": -43274000,
+          "accession": "0000950170-24-094122",
+          "form": "10-Q",
+          "filed": "2024-08-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024094122/0000950170-24-094122-index.htm"
+        }
+      ],
+      "operatingCash": [
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-03-31",
+          "amount": -2588000,
+          "accession": "0000950170-24-053646",
+          "form": "10-Q",
+          "filed": "2024-05-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024053646/0000950170-24-053646-index.htm",
+          "subtract": true
+        },
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-06-30",
+          "amount": -15588000,
+          "accession": "0000950170-24-094122",
+          "form": "10-Q",
+          "filed": "2024-08-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024094122/0000950170-24-094122-index.htm"
+        }
+      ],
+      "cash": [
+        {
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "start": null,
+          "end": "2024-06-30",
+          "amount": 340911000,
+          "accession": "0000950170-24-094122",
+          "form": "10-Q",
+          "filed": "2024-08-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024094122/0000950170-24-094122-index.htm"
+        }
+      ]
+    },
+    "revenue": 106251000,
+    "income": -43274000,
+    "operatingCash": -13000000,
+    "cash": 340911000,
+    "end": "2024-06-30",
+    "start": "2024-04-01",
+    "checked": "2026-12-16T21:01:24.696029+00:00"
+  },
+  {
+    "ticker": "RKLB",
+    "cik": "0001819994",
+    "year": 2024,
+    "quarter": 3,
+    "sources": {
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2024-07-01",
+          "end": "2024-09-30",
+          "amount": 104808000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm"
+        }
+      ],
+      "income": [
+        {
+          "concept": "OperatingIncomeLoss",
+          "start": "2024-07-01",
+          "end": "2024-09-30",
+          "amount": -51899000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm"
+        }
+      ],
+      "operatingCash": [
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-06-30",
+          "amount": -15588000,
+          "accession": "0000950170-24-094122",
+          "form": "10-Q",
+          "filed": "2024-08-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024094122/0000950170-24-094122-index.htm",
+          "subtract": true
+        },
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "amount": -46503000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm"
+        }
+      ],
+      "cash": [
+        {
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "start": null,
+          "end": "2024-09-30",
+          "amount": 292470000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm"
+        }
+      ]
+    },
+    "revenue": 104808000,
+    "income": -51899000,
+    "operatingCash": -30915000,
+    "cash": 292470000,
+    "end": "2024-09-30",
+    "start": "2024-07-01",
+    "checked": "2026-12-16T21:01:24.696029+00:00"
+  },
+  {
+    "ticker": "RKLB",
+    "cik": "0001819994",
+    "year": 2024,
+    "quarter": 4,
+    "sources": {
+      "revenue": [
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "amount": 303826000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm",
+          "subtract": true
+        },
+        {
+          "concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "amount": 436214000,
+          "accession": "0001628280-25-008724",
+          "form": "10-K",
+          "filed": "2025-02-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828025008724/0001628280-25-008724-index.htm"
+        }
+      ],
+      "income": [
+        {
+          "concept": "OperatingIncomeLoss",
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "amount": -138252000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm",
+          "subtract": true
+        },
+        {
+          "concept": "OperatingIncomeLoss",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "amount": -189801000,
+          "accession": "0001628280-25-008724",
+          "form": "10-K",
+          "filed": "2025-02-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828025008724/0001628280-25-008724-index.htm"
+        }
+      ],
+      "operatingCash": [
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-09-30",
+          "amount": -46503000,
+          "accession": "0000950170-24-125529",
+          "form": "10-Q",
+          "filed": "2024-11-12",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000095017024125529/0000950170-24-125529-index.htm",
+          "subtract": true
+        },
+        {
+          "concept": "NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-12-31",
+          "amount": -48890000,
+          "accession": "0001628280-25-008724",
+          "form": "10-K",
+          "filed": "2025-02-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828025008724/0001628280-25-008724-index.htm"
+        }
+      ],
+      "cash": [
+        {
+          "concept": "CashAndCashEquivalentsAtCarryingValue",
+          "start": null,
+          "end": "2024-12-31",
+          "amount": 271042000,
+          "accession": "0001628280-25-008724",
+          "form": "10-K",
+          "filed": "2025-02-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828025008724/0001628280-25-008724-index.htm"
+        }
+      ]
+    },
+    "revenue": 132388000,
+    "income": -51549000,
+    "operatingCash": -2387000,
+    "cash": 271042000,
+    "end": "2024-12-31",
+    "start": "2024-10-01",
+    "checked": "2026-12-16T21:01:24.696029+00:00"
+  },
+  {
+    "ticker": "RKLB",
+    "cik": "0001819994",
     "year": 2025,
     "quarter": 1,
     "sources": {

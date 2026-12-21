@@ -16,7 +16,7 @@ for(const t of ['PL','LMT']){
 }
 import {timeline,midpoint,outlookRecord} from '../src/lib/outlooks.mjs'
 const revised=timeline([...releases].reverse()).filter(r=>r.delta!==null)
-assert.deepEqual(revised.map(r=>[r.entry.issuer,r.delta]),[['LMT',250],['LUNR',-15],['AVAV',50],['PL',-3]])
+assert.deepEqual(revised.map(r=>[r.entry.issuer,r.delta]),[['NOC',0],['RTX',1750],['LMT',250],['LUNR',-15],['AVAV',50],['PL',-3]])
 for(const r of releases){
   assert(ledger.some(q=>q.ticker===r.issuer&&q.end===r.end&&q.revenue!=null))
   assert(outlookRecord(r).includes(r.backlogBasis))
@@ -28,3 +28,8 @@ for(const field of [{year:2028},{scope:'segment'},{measure:'earnings'}])
 for(const field of [{low:1000},{disclosed:a.disclosed},{scope:''},{end:'2026-02-31'}])
   assert.throws(()=>timeline([a,{...b,...field}]))
 assert.match(outlookRecord({...b,backlog:null}),/Missing/)
+assert.equal(revised.find(r=>r.entry.issuer==='NOC').backlogDelta,4905)
+assert.equal(revised.find(r=>r.entry.issuer==='RTX').backlogDelta,51000)
+assert.equal(timeline([a,b])[1].backlogDelta,-36.754)
+for(const field of [{scope:'segment'},{backlogBasis:'Funded only'},{backlog:null},{end:a.end}])
+  assert.equal(timeline([a,{...b,...field}])[1].backlogDelta,null)

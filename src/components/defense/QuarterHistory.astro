@@ -1,0 +1,64 @@
+---
+import {profileHistory,profileCSV} from '../../lib/profileHistory.mjs'
+import outlooks from '../../data/outlooks.json'
+import {getAllNews} from '../../lib/content'
+import {storyIssuers} from '../../lib/storyIssuers.mjs'
+import type {directory} from '../../lib/directory'
+interface Props {entry:typeof directory[number]}
+const {entry}=Astro.props
+const {ticker,latest}=entry
+const history=profileHistory(entry)
+const {periods,annual}=history
+const peer=ticker==='RKLB'?'PL':'RKLB'
+const news=getAllNews().filter(n=>storyIssuers(n.title).includes(ticker)).slice(0,4)
+const money=(n:number|null)=>n==null?'Unavailable':(n/1e6).toLocaleString('en-US',{maximumFractionDigits:6})
+const yoy=(n:number|null)=>n==null?'Unavailable':n.toFixed(1)+'%'
+const prior=periods[4].row
+const covered=periods.filter(p=>p.row).length
+---
+<section id="quarters" aria-labelledby="history-heading">
+  <h2 id="history-heading">Quarterly results</h2>
+  <p class="lead">In FY{latest.year} Q{latest.quarter}, revenue was USD {money(latest.revenue)} million{prior?.revenue!=null && <> against USD {money(prior.revenue)} million a year earlier</>}.
+    {latest.operatingCash==null && <> Operating cash flow is unavailable for this quarter.</>}
+    {latest.operatingCash!=null && <> Operations {latest.operatingCash<0?'used':'generated'} USD {money(Math.abs(latest.operatingCash))} million{prior?.operatingCash!=null && <>, compared with USD {money(Math.abs(prior.operatingCash))} million {prior.operatingCash<0?'used':'generated'} in the same quarter last year</>}.</>}
+  </p>
+  <p>{covered} of 8 fiscal quarters available. {annual && <>FY{annual.year} ended {annual.end}.</>} Check period ends when comparing the same quarter number.
+    <a href={'/defense/financials/?left='+ticker+'&right='+peer+'#compare-issuers'}>Compare {ticker} with {peer}</a></p>
+  <p><a href={'/defense/earnings/#'+ticker}>Earnings dates</a> · {outlooks.some(r=>r.issuer===ticker) && <><a href={'/defense/financials/#outlook-'+ticker}>Guidance and backlog</a> · </>} <a download={ticker+'-quarters.csv'} href={'data:text/csv;charset=utf-8,'+encodeURIComponent(profileCSV(history))}>Download exact USD and SEC sources</a> · Latest quarter checked {latest.checked.slice(0,10)}</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Quarterly financials in USD millions">
+    <table>
+      <caption>USD millions · Revenue change compares the same fiscal quarter one year earlier</caption>
+      <thead><tr><th>Fiscal quarter</th><th>Period end</th><th>Revenue</th><th>Change YoY</th><th>Operating income</th><th>Operating cash flow</th><th>Closing cash</th><th>SEC filings</th></tr></thead>
+      <tbody>{periods.map(({year,quarter,row,growth,filings})=><tr data-period={year+'Q'+quarter}>
+        <th scope="row">FY{year} Q{quarter}</th>
+        {row ? <>
+          <td><a href={'/defense/financials/#'+ticker+row.end}>{row.end}</a></td>
+          <td>{money(row.revenue)}</td><td>{yoy(growth)}</td><td>{money(row.income)}</td>
+          <td>{money(row.operatingCash)}</td><td>{money(row.cash)}</td>
+          <td>{filings.map(f=><a class="filing" href={f.url} title={f.accession}>{f.form} · {f.filed}</a>)}</td>
+        </> : <td colspan="7">No period in the ledger</td>}
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p><a href={'/defense/financials/#'+ticker}>Review all {entry.quarters.length} quarters</a> · Select a period end to inspect its SEC source cells. A quarter can use more than one filing when we subtract earlier cumulative flows. Closing cash is the balance at quarter end.</p>
+  <h3>Annual reconciliation</h3>
+  {annual ? <>
+    <p><a href={annual.source}>FY{annual.year} Form 10-K</a> · {annual.start} to {annual.end}. Q4 flows use the full year less the first nine months. The difference below subtracts the quarterly sum from the filing.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Annual reconciliation in USD millions">
+      <table><thead><tr><th>USD millions</th><th>Annual filing</th><th>Four quarters</th><th>Difference</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Revenue</th><td>{money(annual.revenue)}</td><td>{money(annual.sales)}</td><td>{money(annual.salesGap)}</td></tr>
+          <tr><th scope="row">Operating cash flow</th><td>{money(annual.operatingCash)}</td><td>{money(annual.flow)}</td><td>{money(annual.cashGap)}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </> : <p>No complete fiscal year with matching annual sources in this window.</p>}
+  {news.length>0 && <><h3>Related reporting</h3><ul>{news.map(n=><li><time datetime={n.publishedAt}>{n.publishedAt.slice(0,10)}</time> · <a href={'/news/'+n.slug+'/'}>{n.title}</a></li>)}</ul></>}
+</section>
+<style>
+  #quarters {margin:2rem 0;scroll-margin-top:6rem}
+  caption {text-align:left;padding:.75rem 0}
+  .filing {display:block;white-space:nowrap}
+  td {font-variant-numeric:tabular-nums}
+  li {margin:.5rem 0}
+</style>

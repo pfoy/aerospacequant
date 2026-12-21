@@ -11,8 +11,8 @@ const signed=(n:number)=>n>0?'+'+fmt(n):fmt(n)
   <h3>{ticker} management outlook</h3>
   <p>USD millions. Each full-year forecast is dated by its release. The midpoint is the average of the two limits. Quarterly results and backlog use the period end shown.</p>
   <div class="table-wrap" tabindex="0"><table>
-    <thead><tr><th>Disclosure</th><th>Fiscal target</th><th>Full year forecast</th><th>Midpoint</th><th>Midpoint change</th><th>Quarter end</th><th>Quarterly revenue</th><th>Reported backlog</th></tr></thead>
-    <tbody>{releases.map(({entry:r,prior,delta})=>{
+    <thead><tr><th>Disclosure</th><th>Fiscal target</th><th>Full year forecast</th><th>Midpoint</th><th>Midpoint change</th><th>Quarter end</th><th>Quarterly revenue</th><th>Reported backlog</th><th>Backlog change</th></tr></thead>
+    <tbody>{releases.map(({entry:r,prior,delta,backlogDelta})=>{
       const actual=ledger.find(q=>q.ticker===ticker && q.end===r.end)?.revenue
       return <tr>
         <th scope="row"><a href={r.url}>{r.disclosed}</a></th>
@@ -21,10 +21,13 @@ const signed=(n:number)=>n>0?'+'+fmt(n):fmt(n)
         <td>{delta==null?(prior?'Basis changed':'First disclosure'):signed(delta)}</td>
         <td><a href={'#'+ticker+r.end}>{r.end}</a></td><td>{actual==null?'Missing':fmt(actual/1e6)}</td>
         <td>{r.backlogBasis}<br/>{r.backlog==null?'Missing':fmt(r.backlog)}</td>
+        <td>{backlogDelta==null?'No comparison':signed(backlogDelta)}</td>
       </tr>
     })}</tbody>
   </table></div>
   {releases.map(({entry:r,prior,delta})=>delta!=null && <p>On {r.disclosed}, the lower limit changed by {signed(r.low-prior.low)} million and the upper limit by {signed(r.high-prior.high)} million compared with {prior.disclosed}. The midpoint {delta===0?'was unchanged':(delta>0?'rose':'fell')+' by $'+fmt(Math.abs(delta))+' million'}.</p>)}
+  {ticker==='NOC' && <p>Northrop Grumman combines funded and unfunded work. Options enter backlog when exercised and indefinite-delivery orders enter when awarded. The October release kept the same 2026 sales range as July.</p>}
+  {ticker==='RTX' && <p>RTX forecasts adjusted sales, a non-GAAP measure. The quarterly revenue column uses SEC figures. The company rounds backlog to billions of dollars and includes both commercial and defense orders.</p>}
   {ticker==='PL' && <p>In September 2026, Planet forecast $101 million to $105 million for Q3. The <a href="#PL2026-10-31">October quarter</a> came in $2.07 million above that range. The December forecast covers a fiscal year ending January 31, 2027. Planet adds certain cancelable commitments and orders awaiting appropriations to remaining performance obligations. Unexercised options are excluded. <a href="/news/planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal/">Read the Q3 report →</a></p>}
   {ticker==='LMT' && <p>Lockheed Martin cited momentum across the business in October 2026. Its backlog includes multi-year awards across business segments. The total can change before sales are recognized.</p>}
   {ticker==='AVAV' && <p>AeroVironment cited stronger visibility into the second half in December 2026. Funded backlog covers performance still owed on firm orders with funding already appropriated. The releases round it to the nearest tenth of a billion dollars. <a href="/news/aerovironment-raises-fy2027-outlook-to-2-275b-as-funded-backlog-hits-2b/">Read the Q2 report →</a></p>}

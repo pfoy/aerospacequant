@@ -16,6 +16,8 @@ def ledger(ticker,raw):
     cik=issuers[ticker]['cik']
     if int(cik)!=int(raw['cik']):
         raise ValueError('Issuer mismatch')
+    # Include the prior annual filing and nine-month base for the eight-quarter profile.
+    first_year=2024 if ticker=="RKLB" else 2025
     values={}
     direct={}
     for metric,concept in tags.items():
@@ -30,7 +32,7 @@ def ledger(ticker,raw):
                     for item in raw['facts']['us-gaap'].get(tag,{}).get('units',{}).get('USD',[]))
         for concept,item in candidates:
             fy=item.get('fy')
-            if not fy or fy<2025 or item['form'] not in ('10-K','10-K/A','10-Q','10-Q/A'):
+            if not fy or fy<first_year or item['form'] not in ('10-K','10-K/A','10-Q','10-Q/A'):
                 continue
             q={'Q1':1,'Q2':2,'Q3':3,'FY':4}.get(item['fp'])
             if not q:

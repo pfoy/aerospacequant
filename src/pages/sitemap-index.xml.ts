@@ -1,3 +1,4 @@
+import {profilePaths} from '../lib/directory'
 import { releases } from '../lib/releases';
 import type { APIRoute } from 'astro';
 import { SITE_URL, CALCULATORS } from '../config';
@@ -14,6 +15,8 @@ export const GET: APIRoute = () => {
     ...releases.map(d=>'/launches/'+d.year+'/'),
     '/vehicles/',
     '/defense/',
+    '/defense/companies/',
+    '/defense/earnings/',
     '/defense/contracts/',
     '/defense/financials/',
     '/satellites/',
@@ -36,7 +39,7 @@ export const GET: APIRoute = () => {
       lastmod: today,
     })),
     ...primesData.companies.map((c) => ({
-      path: `/defense/${c.ticker.toLowerCase()}/`,
+      path: profilePaths[c.ticker],
       lastmod: primesMod,
     })),
     ...CALCULATORS.map((c) => ({ path: `/calculators/${c.slug}/`, lastmod: today })),

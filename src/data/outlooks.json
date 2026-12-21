@@ -110,5 +110,61 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1844452/000162828026073106/lunr-20260930xexx991.htm",
     "scope": "consolidated",
     "backlogBasis": "Contracted backlog"
+  },
+  {
+    "issuer": "NOC",
+    "year": 2026,
+    "measure": "sales",
+    "disclosed": "2026-07-21",
+    "end": "2026-06-30",
+    "low": 43750,
+    "high": 44250,
+    "backlog": 104692,
+    "nextQuarter": null,
+    "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000033/noc-06302026xearningsrelea.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Total funded and unfunded backlog"
+  },
+  {
+    "issuer": "NOC",
+    "year": 2026,
+    "measure": "sales",
+    "disclosed": "2026-10-20",
+    "end": "2026-09-30",
+    "low": 43750,
+    "high": 44250,
+    "backlog": 109597,
+    "nextQuarter": null,
+    "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000037/noc-09302026xearningsrelea.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Total funded and unfunded backlog"
+  },
+  {
+    "issuer": "RTX",
+    "year": 2026,
+    "measure": "adjusted sales (non-GAAP)",
+    "disclosed": "2026-07-23",
+    "end": "2026-06-30",
+    "low": 95000,
+    "high": 96000,
+    "backlog": 289000,
+    "nextQuarter": null,
+    "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000025/a2026-07x238xkerexhibit99.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Commercial and defense backlog"
+  },
+  {
+    "issuer": "RTX",
+    "year": 2026,
+    "measure": "adjusted sales (non-GAAP)",
+    "disclosed": "2026-10-20",
+    "end": "2026-09-30",
+    "low": 97000,
+    "high": 97500,
+    "backlog": 340000,
+    "nextQuarter": null,
+    "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000030/a2026-10x208xkerexhibit99.htm",
+    "scope": "consolidated",
+    "backlogBasis": "Commercial and defense backlog"
   }
 ]

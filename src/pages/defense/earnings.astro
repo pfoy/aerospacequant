@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import {directory} from '../../lib/directory'
+import {calendar} from '../../lib/earnings.mjs'
+import notices from '../../data/earnings.json'
+const {reviewed,latest,upcoming,reported,overdue,amendments,notices:groups}=calendar(directory,notices)
+const money=(n:number|null)=>n==null?'Unavailable':(n/1e6).toLocaleString('en-US',{maximumFractionDigits:6})
+const period=(r:{year:number,quarter:number})=>'FY'+r.year+' Q'+r.quarter
+const schedules=groups.filter(g=>g.history.length>1||g.row&&g.current.status!=='reported')
+const missing=latest.filter(g=>!g.next.length)
+---
+<BaseLayout title="Aerospace and defense earnings calendar" description="Review confirmed earnings dates, results announcements, SEC filing dates and amendments by fiscal quarter.">
+  <div class="page-header">
+    <a href="/defense/companies/">Company directory</a> · <a href="/defense/financials/">Quarterly comparisons</a>
+    <h1>Earnings calendar</h1>
+    <p class="lead">Release dates reviewed {reviewed} · {latest.length} issuers · <a href="/earnings.csv" download>Download dates, filings and exact USD</a></p>
+    <p><a href="#results">Latest results</a> · <a href="#releases">Release history</a> · <a href="#changes">Date changes and amendments</a></p>
+  </div>
+  <h2>Upcoming as of {reviewed}</h2>
+  {(['confirmed','estimated'] as const).map(status=>{
+    const entries=upcoming.filter(g=>g.current.status===status)
+    return <>
+      <h3>{status==='confirmed'?'Confirmed by the issuer':'Estimates'}</h3>
+      {entries.length ? <ul class="schedule">{entries.map(g=><li>
+        <time datetime={g.current.date}>{g.current.date}</time>
+        <div><a href={g.issuer.path}>{g.issuer.name} ({g.issuer.ticker})</a> · {period(g)} ending {g.end}
+          <div><a href={g.current.url}>{status==='confirmed'?'Notice':'Estimate'} published {g.current.published}</a></div>
+        </div>
+      </li>)}</ul> : <p>{status==='confirmed'?'No upcoming releases confirmed in this review.':'No sourced estimates in this review.'}</p>}
+    </>
+  })}
+  <p>{missing.length} issuers have no next release date recorded here. We only add dates from published notices or attributed estimates. A past filing supplies no future date.</p>
+  {overdue.length>0 && <><h3>Awaiting results verification</h3><ul>{overdue.map(g=><li>{g.issuer.ticker} · {period(g)} · <a href={g.current.url}>{g.current.status} for {g.current.date}</a></li>)}</ul></>}
+  <h2 id="results">Latest results by issuer</h2>
+  <p>USD millions. The release date comes from a results announcement. SEC filing dates can differ. “Unverified” means we have no results announcement for that period in our records.</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Latest results and dates">
+    <table><thead><tr><th>Issuer</th><th>Next release</th><th>Fiscal period</th><th>Released</th><th>SEC filing</th><th>Revenue</th><th>Operating cash flow</th></tr></thead>
+      <tbody>{latest.map(({issuer,row,next,release,filings})=><tr id={issuer.ticker}>
+        <th scope="row"><a href={issuer.path} title={issuer.name}>{issuer.ticker}</a></th>
+        <td>{next.length?next.map(g=><a href={g.current.url}>{g.current.date} · {g.current.status}</a>):'No date recorded'}</td>
+        <td><a href={'/defense/financials/#'+issuer.ticker+row.end}>{period(row)} · {row.end}</a></td>
+        <td>{release?<a href={release.current.url}>{release.current.date}</a>:'Unverified'}</td>
+        <td>{filings.map(f=><a href={f.url}>{f.form} · {f.filed}</a>)}</td>
+        <td>{money(row.revenue)}</td><td>{money(row.operatingCash)}</td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <h2 id="releases">Verified results announcements</h2>
+  <ul class="schedule">{reported.map(g=><li><time datetime={g.current.date}>{g.current.date}</time>
+    <div><a href={g.current.url}>{g.issuer.ticker} · {period(g)} results</a> · Period ended {g.end}
+      {g.row ? <div><a href={'/defense/financials/#'+g.issuer.ticker+g.end}>Revenue {money(g.row.revenue)} million USD · SEC evidence</a>{g.filings.map(f=><span> · <a href={f.url}>{f.form} filed {f.filed}</a></span>)}</div> : <div>SEC figures pending</div>}
+    </div>
+  </li>)}</ul>
+  <h2 id="changes">Date changes and amendments</h2>
+  <p>Read each timeline from the first announcement forward. A revised schedule keeps its earlier date. A filing amendment is listed separately.</p>
+  {schedules.map(g=><details>
+    <summary>{g.issuer.ticker} · {period(g)} · {g.end}</summary>
+    <ol>{g.history.map(e=><li><a href={e.url}>{e.published}</a> · {e.status} · Release {e.date}</li>)}</ol>
+  </details>)}
+  <h3>Amended filings</h3>
+  {amendments.map(({issuer,row,filings})=><div>
+    <a href={'/defense/financials/#'+issuer.ticker+row.end}>{issuer.ticker} · {period(row)} ended {row.end}</a>
+    <ul>{filings.map(f=><li><a href={f.url}>{f.filed} · {f.form} · {f.accession}</a></li>)}</ul>
+  </div>)}
+</BaseLayout>
+<style>
+  .schedule {list-style:none;padding:0}
+  .schedule li {display:flex;flex-wrap:wrap;gap:.45rem 1.5rem;padding:.8rem 0;border-bottom:1px solid var(--border,#ced5df)}
+  time {font-weight:600}
+  time,td {font-variant-numeric:tabular-nums}
+  td a {display:block;white-space:nowrap}
+  summary {cursor:pointer;padding:.6rem 0}
+  [id] {scroll-margin-top:6rem}
+</style>

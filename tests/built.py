@@ -93,3 +93,24 @@ for row in forecasts:
     assert Decimal(row['quarterRevenueUSDm'])*1000000==Decimal(quarter['revenueUSD'])
     assert row['revenueSources'] and all(url in quarter['filings'] for url in row['revenueSources'].split())
     assert f'id="outlook-{key}"' in finance
+
+calendar=read('defense/earnings')
+assert '/defense/earnings/' in (dist/'sitemap-index.xml').read_text()
+assert '/defense/earnings/' in (dist/'search-index.json').read_text()
+assert 'href="/earnings.csv"' in calendar
+events=json.loads(Path('src/data/earnings.json').read_text())['events']
+records=list(csv.DictReader((dist/'earnings.csv').read_text().splitlines()))
+for e in events:
+    assert e['url'] in calendar and e['date'] in calendar
+    assert any((r['CIK'],r['periodEnd'],r['record'],r['published'],r['releaseDate'],r['source'])==
+               (e['cik'],e['end'],e['status'],e['published'],e['date'],e['url']) for r in records)
+for f in ['0001104659-26-025979','0001104659-26-076141']:
+    assert f in calendar and sum(r['accession']==f for r in records)==1
+latest={r['ticker']:r for r in json.loads(Path('src/data/quarters.json').read_text())}
+for ticker,row in latest.items():
+    assert f'id="{ticker}"' in calendar
+    r,=[r for r in records if r['ticker']==ticker and r['record']=='latest ledger']
+    assert r['periodEnd']==row['end'] and r['CIK']==row['cik']
+    assert r['revenueUSD']==str(row['revenue']) and not r['releaseDate']
+    assert r['operatingCashUSD']==('' if row['operatingCash'] is None else str(row['operatingCash']))
+print('Static earnings calendar, notice evidence, 21 issuer exports and amendment history passed')
