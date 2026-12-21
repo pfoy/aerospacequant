@@ -1,5 +1,87 @@
 [
   {
+    "slug": "hypersonix-names-former-pentagon-cto-heidi-shyu-opens-huntsville-hq",
+    "title": "Hypersonix Names Former Pentagon CTO Heidi Shyu, Opens Huntsville HQ",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-21T02:44:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant News Desk",
+    "image": "/images/hypersonix-names-former-pentagon-cto-heidi-shyu-opens-huntsville-hq.jpg",
+    "imageAlt": "Matte-black 3D-printed scramjet hypersonic test vehicle resting on an assembly stand inside an aerospace hangar",
+    "imagePrompt": "Editorial photograph of a matte-black 3D-printed scramjet hypersonic test vehicle resting on a modern aluminum assembly stand inside a bright high-tech aerospace hangar, crisp photojournalism style",
+    "imageCredit": "AerospaceQuant illustration",
+    "excerpt": "Australian scramjet developer Hypersonix appointed former Pentagon CTO Heidi Shyu as advisor and retired Col. Jong Lee as U.S. CEO ahead of opening its Huntsville HQ in January 2027.",
+    "keyTakeaways": [
+      "Brisbane-based hypersonic aircraft developer Hypersonix appointed former Pentagon Chief Technology Officer Heidi Shyu (Under Secretary of Defense for Research & Engineering, 2021-2025) as advisor.",
+      "Retired U.S. Army Col. Jong Lee will serve as President and CEO of Hypersonix Systems USA starting in February 2027, with the company opening its Huntsville, Alabama headquarters in January 2027.",
+      "The U.S. expansion follows Hypersonix's February 2026 Mach 5+ Cassowary Vex flight aboard Rocket Lab's HASTE vehicle and a second contract from the Pentagon's Defense Innovation Unit (DIU)."
+    ],
+    "body": [
+      "Australian hypersonic aircraft developer Hypersonix has appointed former Pentagon Chief Technology Officer Heidi Shyu as an advisor and named retired U.S. Army Col. Jong Lee to lead its new American subsidiary as the company opens a U.S. headquarters in Huntsville, Alabama in January 2027.",
+      "Announced December 21, 2026, the leadership additions cap a breakout year for Brisbane-based Hypersonix, which achieved sustained air-breathing flight above Mach 5 in February 2026 and won a second contract from the Pentagon's Defense Innovation Unit (DIU). Hypersonix will keep its global headquarters and core engineering operations in Brisbane while standing up Hypersonix Systems USA in Huntsville, home to NASA's Marshall Space Flight Center and the U.S. Army's Redstone Arsenal.",
+      "Shyu served as U.S. Under Secretary of Defense for Research and Engineering from 2021 to 2025, overseeing DARPA, the Missile Defense Agency, and Pentagon prototyping priorities, including bilateral U.S.-Australia integrated air and missile defense cooperation. Lee, who assumes the U.S. president and CEO role in February 2027, brings more than 30 years of U.S. military and aerospace experience across missile defense and aviation.",
+      "Chief Operating Officer Nick Lindsay, a former U.S. naval officer who previously directed SpaceX Dragon spacecraft manufacturing and held senior roles at Gilmour Space, is overseeing the setup of Hypersonix Systems USA's governance, manufacturing, and supply chain operations.",
+      "Founded in 2019 around propulsion research led by co-founder and CTO Dr. Michael Smart, Hypersonix builds the DART AE hypersonic test vehicle using a 3D-printed high-temperature alloy airframe and its hydrogen-fueled SPARTAN scramjet engine, which has no moving parts. Originally selected by DIU in 2023 from 63 applicants under the Hypersonic and High-Cadence Airborne Testing Capabilities (HyCAT) program, DART AE flew above Mach 5 on the Cassowary Vex mission launched from NASA Wallops Flight Facility aboard Rocket Lab's HASTE booster.",
+      "Hypersonix's second DIU contract funds an additional DART AE flight to test the scramjet vehicle across a broader envelope of operating conditions. Establishing a cleared Huntsville footprint positions the company to compete directly for recurring U.S. hypersonic test-cadence contracts as the Pentagon seeks lower-cost, rapid-turnaround flight testbeds."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Hypersonix Systems USA Leadership and DIU Flight-Test Profile",
+          "headers": [
+            "Dimension",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "New Advisor",
+              "Heidi Shyu (former Under Secretary of Defense for R&E / Pentagon CTO, 2021-2025)"
+            ],
+            [
+              "U.S. President & CEO",
+              "Jong Lee (retired U.S. Army Colonel; starting February 2027)"
+            ],
+            [
+              "U.S. HQ & Opening",
+              "Hypersonix Systems USA in Huntsville, Alabama (opening January 2027); global HQ stays in Brisbane"
+            ],
+            [
+              "Operations Lead",
+              "COO Nick Lindsay (former SpaceX Dragon manufacturing director and Gilmour Space executive)"
+            ],
+            [
+              "Vehicle & Propulsion",
+              "DART AE 3D-printed alloy airframe with hydrogen-fueled SPARTAN scramjet (no moving parts)"
+            ],
+            [
+              "Pentagon Milestones",
+              "Selected by DIU in 2023 (from 63 applicants); Feb. 2026 Mach 5+ Cassowary Vex on Rocket Lab HASTE; 2nd DIU flight contract won"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Having grown over the last seven years, Hypersonix is entering an exciting new chapter with its expansion into the US. I am delighted to support this innovative team as an advisor during this important milestone. I look forward to helping Hypersonix accelerate its growth and bring new capabilities to the US.",
+          "attribution": "Heidi Shyu",
+          "role": "Advisor, Hypersonix; former Under Secretary of Defense for Research and Engineering"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hypersonix Press Release: Hypersonic Pioneer Appoints Former Pentagon Chief and US CEO (Dec. 2026)",
+        "url": "https://hypersonix.com/resources/news/hypersonic-pioneer-appoints-former-pentagon-chief-and-us-ceo"
+      },
+      {
+        "label": "IT Brief Australia: Hypersonix appoints Pentagon veteran for US expansion (Dec. 21, 2026)",
+        "url": "https://itbrief.com.au/story/hypersonix-appoints-pentagon-veteran-for-us-expansion"
+      }
+    ]
+  },
+  {
     "slug": "spacex-only-2026-space-listing-above-ipo-price-as-york-falls-88",
     "title": "SpaceX Is the Only 2026 Space Listing Trading Above Its IPO Price, Up 14%",
     "category": "Space Business & Policy",
