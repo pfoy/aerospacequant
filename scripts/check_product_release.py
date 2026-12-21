@@ -45,9 +45,9 @@ def verify(route,candidate,live):
         if not locations(candidate) or locations(candidate)!=locations(live):
             raise ValueError('Sitemap locations differ')
         return
-    if route.endswith('.csv'):
+    if route.endswith(('.csv','.json')):
         if not candidate or hashlib.sha256(candidate).digest()!=hashlib.sha256(live).digest():
-            raise ValueError('CSV bytes differ')
+            raise ValueError('Export bytes differ')
         return
     a,b=Evidence(candidate),Evidence(live)
     if a.canonical!=[origin+route] or b.canonical!=a.canonical:
@@ -69,7 +69,8 @@ def routes(dist):
         raise ValueError('Unexpected news URL')
     profiles=sorted('/defense/'+p.parent.name+'/' for p in (dist/'defense').glob('*/index.html')
                     if p.parent.name not in ('financials','contracts'))
-    return [*profiles,'/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
+    snapshots=sorted('/comparisons/'+p.name for p in (dist/'comparisons').glob('*.json'))
+    return [*snapshots,*profiles,'/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
             '/earnings.csv','/outlooks.csv','/obligations.csv','/purchase-orders.csv']
 
 

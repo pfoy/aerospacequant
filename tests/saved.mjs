@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import {read,save,difference} from '../src/lib/saved.mjs'
-let data
-const storage={getItem:()=>data,setItem:(k,v)=>{data=v}}
+const values=new Map()
+const storage={getItem:k=>values.get(k)??null,setItem:(k,v)=>values.set(k,v)}
 const old={path:'/launches/2026/?exclude=1',vintage:'a',records:{x:'Failure',y:'Success'}}
 assert.deepEqual(read(storage),[])
 save(storage,old)
@@ -11,7 +11,8 @@ assert.deepEqual(difference(old,{records:{x:'Success',z:'Success'}}).map(c=>c.ki
 save(storage,old,true)
 assert.deepEqual(read(storage),[])
 assert.throws(()=>save({getItem(){throw Error()}},old))
-data='[{"path":"//example.org","records":{},"vintage":"a"}]'
+values.clear()
+values.set('aerospacequant:comparisons:1','[{"path":"//example.org","records":{},"vintage":"a"}]')
 assert.deepEqual(read(storage),[])
 import orbit from '../src/data/orbit-history.json' with {type:'json'}
 const snapshots=Object.entries(orbit.stations)

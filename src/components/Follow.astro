@@ -4,6 +4,7 @@ const {view=null}=Astro.props
 <span hidden id="follow-origin"></span>
 <aside id="follow" hidden>
   <div>
+    <label id="watch-destination" hidden>Watchlist <select id="watch-list"></select></label>
     <button id="keep" type="button">Save this view</button>
     <button id="forget" type="button" hidden>Remove</button>
     <a href="/changes/">Saved views and weekly changes</a>
@@ -13,10 +14,13 @@ const {view=null}=Astro.props
   <script type="application/json" id="snapshot" set:html={JSON.stringify(view).replaceAll('<','\\u003c')}/>
 </aside>
 <script>
-  import {read,save,difference,scopedView} from '../lib/saved.mjs'
+  import {read,save,difference,scopedView,watchlists,savedPath} from '../lib/saved.mjs'
   import {fiscalSelection,fiscalPair} from '../lib/fiscal.mjs'
-  import {compare,cohortParams} from '../lib/annual.mjs'
+  import {annualView} from '../lib/digest.mjs'
+  import {cohortParams} from '../lib/annual.mjs'
   const panel=document.getElementById('follow')!
+  const destination=document.querySelector<HTMLSelectElement>('#watch-list')!
+  const selector=document.getElementById('watch-destination')!
   const keep=document.getElementById('keep')!
   const forget=document.getElementById('forget')!
   const message=document.getElementById('difference')!
@@ -44,17 +48,24 @@ const {view=null}=Astro.props
     if(!book)return scopedView(data,location)
     const params=cohortParams(location.search)
     const path=location.pathname+(params.size?'?'+params:'')
-    const {sample,months}=compare(book,params)
-    if(!months.length)return null
-    return {path,vintage:book.observed,stop:book.stop,records:Object.fromEntries(sample.map((r:any)=>[r.id,
-      [r.net.slice(0,10),r.provider,r.country,r.vehicle,r.site,r.status].join(' · ')]))}
+    return annualView(book,params,path)
   }
   function update(action=''){
     panel.hidden=false
     try{
       const view=current()
       if(!view){panel.hidden=true;return}
-      if(action)save(localStorage,{...view,evidence:undefined,transitions:undefined},action==='forget')
+      view.path=savedPath(view.path)
+      if(!view.path){panel.hidden=true;return}
+      if(action)save(localStorage,{...view,evidence:undefined,transitions:undefined},action==='forget',destination.value)
+      const {lists}=watchlists(localStorage)
+      const owner=lists.find(l=>l.views.some(v=>v.path===view.path))
+      const chosen=owner?.name||destination.value
+      destination.replaceChildren(...lists.map(l=>new Option(l.name,l.name)))
+      if(lists.some(l=>l.name===chosen))destination.value=chosen
+      selector.hidden=lists.length<2
+      destination.disabled=!!owner
+      keep.hidden=false
       const previous=read(localStorage).find((s:any)=>s.path===view.path)
       const focus='focus' in view && view.focus
       const target=focus?document.getElementById(focus.slice(1)):null
@@ -95,6 +106,9 @@ const {view=null}=Astro.props
         list.append(li)
       }
     }catch{
+      selector.hidden=true
+      forget.hidden=true
+      details.hidden=true
       message.textContent='Could not access saved views. Bookmark this URL instead.'
     }
   }
@@ -106,6 +120,7 @@ const {view=null}=Astro.props
 <style>
 aside{background:white;border-left:4px solid var(--teal);padding:16px;margin:18px 0;overflow-wrap:anywhere}
 div{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+select{max-width:100%;padding:.55rem;font:inherit}
 button{background:var(--teal);color:white;border:0;border-radius:4px;padding:12px;cursor:pointer;font:inherit}
 p{margin:8px 0 0;font-size:14px}
 </style>

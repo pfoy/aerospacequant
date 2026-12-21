@@ -16,11 +16,12 @@ export function groupDifference(previous,current){
 }
 
 export function orbitView(history){
-  const records={}
+  const records={},dates={}
   const times=Object.keys(history.stations)
   for(const [stamp,rows] of Object.entries(history.stations).sort()){
     for(const id of ['25544','48274']){
       const r=rows[id]
+      dates[id+' at '+(r?.epoch||stamp)]=stamp
       if(r)records[id+' at '+r.epoch]=r.perigeeKm+' × '+r.apogeeKm+' km'
       else records[id+' at '+stamp]='Missing from station sample'
     }
@@ -29,9 +30,10 @@ export function orbitView(history){
     const latest=groupSeries(history,key).at(-1)
     if(!latest)continue
     times.push(latest.checked)
+    dates[groups[key]]=latest.checked
     records[groups[key]]=latest.count+' catalog IDs · '+latest.olderThan48h+' over 48 hours old · ID set '+latest.digest.slice(0,12)
   }
-  return {evidence:Object.fromEntries(Object.keys(records).map(k=>[k,k.includes(' at ')?'#station-history':'#operator-groups'])),vintage:times.sort((a,b)=>Date.parse(a)-Date.parse(b)).at(-1),records}
+  return {dates,evidence:Object.fromEntries(Object.keys(records).map(k=>[k,k.includes(' at ')?'#station-history':'#operator-groups'])),vintage:times.sort((a,b)=>Date.parse(a)-Date.parse(b)).at(-1),records}
 }
 
 export function orbitDays(history,span){

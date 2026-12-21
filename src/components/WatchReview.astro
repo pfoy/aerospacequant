@@ -1,0 +1,121 @@
+<section aria-labelledby="review-title">
+  <h2 id="review-title">Changes by watchlist</h2>
+  <p>Check published figures against your saved baselines. Only updating a baseline on its comparison page replaces it.</p>
+  <div hidden id="alert-settings">
+    <label><input id="alert-enable" type="checkbox"/> Preview one new alert when I check saved views</label>
+    <p>Only checks made in the past 24 hours qualify. No background checks, email or push notifications. Acknowledging an alert leaves the saved baseline intact.</p>
+    <div id="alert-preview" role="status"></div>
+  </div>
+  <label><input id="digest-week" type="checkbox"/> Weekly digest only · Releases from the past seven UTC dates</label>
+  <button id="review-saved"   type="button" hidden>Check saved views</button>
+  <p id="review-status" role="status"></p>
+  <div id="review-output"></div>
+</section>
+<script>
+  import {watchlists} from '../lib/saved.mjs'
+  import {resolver,review,recent,preferences,preference,preview} from '../lib/digest.mjs'
+  const targets=new Set(JSON.parse(document.getElementById('watch-targets')!.textContent!))
+  const button=document.querySelector<HTMLButtonElement>('#review-saved')!
+  const output=document.getElementById('review-output')!
+  const status=document.getElementById('review-status')!
+  function node(tag:string,text:string){
+    const el=document.createElement(tag)
+    el.textContent=text
+    return el
+  }
+  const settings=document.getElementById('alert-settings')!
+  const enable=document.querySelector<HTMLInputElement>('#alert-enable')!
+  const alertBox=document.getElementById('alert-preview')!
+  function sync(){
+    try{enable.checked=preferences(localStorage).enabled;settings.hidden=false}
+    catch{settings.hidden=true}
+  }
+  function choose(action:string,value:string|boolean){
+    try{preference(localStorage,action,value);return true}
+    catch{status.textContent='Alert settings unavailable.';sync();return false}
+  }
+  enable.onchange=()=>{reset();choose('enabled',enable.checked)}
+  sync()
+  window.addEventListener('storage',sync)
+  let version=0
+  function reset(){
+    version++
+    output.replaceChildren()
+    alertBox.replaceChildren()
+    status.textContent=''
+    button.disabled=false
+  }
+  window.addEventListener('storage',reset)
+  window.addEventListener('watchchange',reset)
+  const week=document.querySelector<HTMLInputElement>('#digest-week')!
+  week.onchange=reset
+  button.hidden=false
+  button.onclick=async()=>{
+    reset()
+    const run=version
+    button.disabled=true
+    const resolve=resolver(targets,async(url:string)=>{
+      const response=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-cache'})
+      if(!response.ok)throw Error('Release unavailable')
+      return response.json()
+    })
+    try{
+      const {lists}=watchlists(localStorage)
+      let total=0
+      status.textContent='Checking published releases…'
+      for(const list of lists){
+        if(!list.views.length)continue
+        output.append(node('h3',list.name))
+        for(const entry of list.views){
+          const current=await resolve(entry.path).catch(()=>null)
+          if(run!==version)return
+          total++
+          const all=review(entry,current)
+          const changes=week.checked?recent(all):all
+          const prefs=preferences(localStorage)
+          const alert=preview(prefs,entry,current,changes)
+          if(alert&&!alertBox.childElementCount&&choose('seen',alert.idKey)){
+            const link=document.createElement('a')
+            link.href=alert.href
+            link.textContent='Inspect evidence'
+            const ack=document.createElement('button')
+            ack.textContent='Acknowledge'
+            ack.onclick=()=>{if(choose('acknowledged',alert.idKey))alertBox.textContent='Acknowledged. Baseline retained.'}
+            alertBox.append(node('strong',list.name+' · '+(entry.name||entry.path)),
+              node('p',alert.release+' · '+alert.kind+' · '+alert.id+' · '+(alert.old??'Absent')+' → '+alert.current),link,ack)
+          }
+          const block=document.createElement('details')
+          block.append(node('summary',(entry.name||entry.path)+' · '+(changes.length?changes.length+' differences':!current?'Evidence unavailable':week.checked?'No verified releases with changes this week':'Unchanged')))
+          block.append(node('p','Saved '+entry.vintage+' · Current '+(current?.vintage??'unavailable')))
+          if(prefs.enabled){
+            const mute=document.createElement('button')
+            mute.textContent=prefs.muted.includes(entry.path)?'Unmute this view':'Mute this view'
+            mute.onclick=()=>{if(choose('muted',entry.path)){reset();status.textContent='Alert preference saved.'}}
+            block.append(mute)
+          }
+          for(const row of changes){
+            const item=node('p',(row.release?row.release+' · ':'')+row.group+' · '+row.kind+' · '+row.id+' · '+(row.old??'Absent')+' → '+(row.current??'Absent')+' ')
+            if(targets.has(entry.path.split('?')[0])){
+              const a=document.createElement('a')
+              a.href=row.href
+              a.textContent='Review evidence'
+              item.append(a)
+            }
+            block.append(item)
+          }
+          output.append(block)
+        }
+      }
+      status.textContent=total?total+' views checked. Saved figures unchanged.':'Save a comparison first.'
+    }catch{status.textContent='Could not read the watchlists on this device.'}
+    finally{if(run===version)button.disabled=false}
+  }
+</script>
+<style>
+  button{font:inherit;padding:.65rem .85rem;color:white;background:var(--teal);border:0;border-radius:4px;cursor:pointer}
+  #alert-preview:not(:empty){border-left:4px solid var(--teal);padding:1rem;margin:1rem 0;background:white}
+  section :global(button){cursor:pointer;padding:.55rem .8rem;margin:.25rem}
+  #review-output{overflow-wrap:anywhere}
+  #review-output :global(summary){cursor:pointer;padding:.6rem 0;font-weight:600}
+  #review-output :global(details){border-bottom:1px solid var(--border)}
+</style>

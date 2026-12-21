@@ -20,22 +20,7 @@ const cashGrowth=comparable.filter(r=>r.operatingCash!=null&&r.operatingCash>0&&
 const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','growthPct','operatingIncomeUSD','marginPct','operatingCashUSD','cashUSD','checked','filings'],
  ...ledger.map(r=>[r.ticker,r.cik,r.year,r.quarter,r.start,r.end,r.revenue,growth(r),r.income,margin(r),r.operatingCash,r.cash,r.checked,
  [...new Set(Object.values(r.sources).flat().map(x=>x.url))].join(' ')])].map(r=>r.join(',')).join('\r\n')
-const financialView={
-  vintage:[...ledger.map(r=>r.checked),...outlooks.map(r=>r.disclosed)].sort().at(-1),
-  dates:Object.fromEntries([
-    ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,r.checked]),
-    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,r.disclosed])
-  ]),
-  evidence:Object.fromEntries([
-    ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,'#'+r.ticker+r.end]),
-    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,'#outlook-'+r.issuer])
-  ]),
-  records:Object.fromEntries([
-    ...ledger.map(r=>[r.ticker+' FY'+r.year+' Q'+r.quarter,
-      'USD m · Revenue '+money(r.revenue)+' · Operating income '+money(r.income)+' · Cash flow '+money(r.operatingCash)+' · Cash '+money(r.cash)]),
-    ...outlooks.map(r=>[r.issuer+' outlook '+r.disclosed,outlookRecord(r)])
-  ])
-}
+import {financialView} from '../../lib/comparisonSources'
 ---
 <BaseLayout title="Quarterly space and defense financials" description="Trace quarterly sales, operating margins, cash flow and balances to SEC filings.">
   <div class="page-header">

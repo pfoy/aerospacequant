@@ -11,14 +11,7 @@ const vintage=report.sources.map(s=>s.checked).sort().at(-1)
 type Adjustment={prior:number,current:number,addedCount:number,removedCount:number,added:number,removed:number,revisions:number,changed:number,reassigned:number}
 type Revision=Adjustment & {month:string,byType?:Record<string,Adjustment>,reclassified:number,timestampOnly:number,movedIn:number,movedOut:number}
 const {previousSources=[],revisions=[]}=report as typeof report & {previousSources?:typeof report.sources,revisions?:Revision[]}
-const metrics=[
-  ...services.map(([name,v])=>({name,v,anchor:'#services'})),
-  ...table.map(([id,n,v])=>({name:id||n,v,anchor:'#recipients'})),
-  ...Object.entries(codes).map(([k,name])=>({name,v:report.types[k as keyof typeof codes],anchor:'#types'}))
-]
-const view={vintage,scope:'DoD-ABCD-2026-06-07',
-  evidence:Object.fromEntries(metrics.map(m=>[m.name,m.anchor])),
-  records:Object.fromEntries(metrics.map(({name,v})=>[name,money(v[0])+' / '+money(v[1])]))}
+import {contractView as view} from '../../lib/comparisonSources'
 ---
 <BaseLayout title="Defense contract obligations by recipient and service" description="Reconcile federal prime obligations across four contract types by recipient, service and action month.">
   <div class="page-header">
