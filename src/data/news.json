@@ -1,5 +1,111 @@
 [
   {
+    "slug": "senate-confirms-david-miller-space-command-50-47-en-bloc-vote",
+    "title": "Senate Confirms David Miller to Lead Space Command in 50-47 En Bloc Vote",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-21T14:39:23Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A photorealistic wide shot of a darkened military satellite operations floor at night, rows of empty consoles with glowing monitors showing abstract orbital tracks and blank status panels, a large curved wall display of a dim blue globe, empty office chairs pushed in, cool blue and amber light, no people, no text, no logos, no readable insignia",
+    "imageAlt": "Illustration: an empty satellite operations floor at night with rows of glowing consoles and a large wall display of a globe",
+    "excerpt": "Lt. Gen. David Miller gets a fourth star and command of U.S. Space Command. LaNeve, Frank and Cao were left out of the Dec. 20 package, Breaking Defense reported.",
+    "keyTakeaways": [
+      "The Senate confirmed Lt. Gen. David Miller as commander of U.S. Space Command, with a fourth star, in an en bloc package that passed 50-47 on Sunday, Dec. 20, Breaking Defense reported.",
+      "The same package confirmed Adm. John \"Brad\" Skillman as Vice Chief of Naval Operations and Daniel Zimmerman as the first Assistant Secretary of Defense for International Armaments Cooperation.",
+      "Gen. Christopher LaNeve (Army chief of staff), Lt. Gen. Patrick Frank (U.S. Northern Command) and Hung Cao (Navy secretary) were left out, with Democrats set to take a Senate majority in the new Congress."
+    ],
+    "tags": [
+      "U.S. Space Command",
+      "Senate",
+      "Nominations",
+      "Space Force",
+      "Navy",
+      "Pentagon"
+    ],
+    "body": [
+      "Breaking Defense reported Monday that the Senate confirmed Lt. Gen. David Miller as commander of U.S. Space Command on Sunday, December 20, 2026, granting him a fourth star. Miller was part of a larger en bloc package of nominations that passed the chamber 50 to 47. He replaces Gen. Stephen Whiting, who is set to retire at the end of the year, according to the outlet.",
+      "Miller's confirmation closes out a nomination the White House sent to the Senate in September. At his December 10 hearing before the Senate Armed Services Committee, which AerospaceQuant covered under the headline \"Space Command Nominee Says U.S. Commanders, Not SpaceX, Will Run Starshield,\" Miller told senators that a U.S. commander, not a vendor, would decide how the military uses the government-owned Starshield network. That story described him as the nominee; he now takes command, including oversight of Space Command's planned headquarters move from Colorado to Redstone Arsenal in Huntsville, Alabama, which Air & Space Forces Magazine reported is slated to finish in 2031.",
+      "The same package confirmed Adm. John \"Brad\" Skillman as Vice Chief of Naval Operations, the Navy's second-ranking officer. The White House nominated him in September, Breaking Defense reported.",
+      "It also confirmed Daniel Zimmerman as the first Assistant Secretary of Defense for International Armaments Cooperation, a post Congress created in the fiscal 2026 National Defense Authorization Act. Zimmerman is currently performing the duties of deputy under secretary of defense for acquisition and sustainment and served 16 years at the CIA, according to Breaking Defense. Michael Cadenazzi, the assistant secretary for industrial base policy, had been performing the duties of the new post. The outlet said Zimmerman will oversee co-development and co-production with allies as the Pentagon works on Foreign Military Sales changes and AUKUS.",
+      "Three nominees were not in the package: Gen. Christopher LaNeve for Army chief of staff, Lt. Gen. Patrick Frank for U.S. Northern Command, and Hung Cao, the acting Navy secretary, for the permanent job. Breaking Defense said it is unclear whether any of them will get another chance in the new Congress, where Democrats will hold a commanding Senate majority and full control over moving nominees.",
+      "For LaNeve, Sunday's vote confirms what our December 15 story, \"Senate Shelves LaNeve Army Chief Nomination, Army Expects Renomination,\" reported: Armed Services Chairman Roger Wicker said Republicans lacked the votes, and an Army official expected the White House to resubmit the nomination in 2027. Nothing in the Breaking Defense report changes that outlook, and no renomination has been announced.",
+      "AerospaceQuant did not find a second report or official announcement of the vote as of publication; the Pentagon had not posted one on sites we can access. National security launches and the providers flying them are tracked on our Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Pentagon nominations in the Senate's Dec. 20, 2026 en bloc vote",
+          "headers": [
+            "Nominee",
+            "Post",
+            "Outcome",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Lt. Gen. David Miller",
+              "Commander, U.S. Space Command",
+              "Confirmed",
+              "Fourth star; replaces Gen. Stephen Whiting, retiring at year end"
+            ],
+            [
+              "Adm. John \"Brad\" Skillman",
+              "Vice Chief of Naval Operations",
+              "Confirmed",
+              "Nominated in September"
+            ],
+            [
+              "Daniel Zimmerman",
+              "Assistant Secretary of Defense for International Armaments Cooperation",
+              "Confirmed",
+              "First holder; post created by FY2026 NDAA"
+            ],
+            [
+              "Gen. Christopher LaNeve",
+              "Army Chief of Staff",
+              "Not included",
+              "Nomination set to lapse; Army expects renomination"
+            ],
+            [
+              "Lt. Gen. Patrick Frank",
+              "Commander, U.S. Northern Command",
+              "Not included",
+              "Nomination stalled, per Breaking Defense"
+            ],
+            [
+              "Hung Cao",
+              "Secretary of the Navy",
+              "Not included",
+              "Currently acting Navy secretary"
+            ]
+          ],
+          "footnote": "Source: Breaking Defense, Dec. 21, 2026; LaNeve note from Task & Purpose and Stars and Stripes, Dec. 15, 2026."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Breaking Defense: Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
+        "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: White House Taps Miller to Lead US Space Command",
+        "url": "https://www.airandspaceforces.com/white-house-miller-nominated-lead-us-space-command/"
+      },
+      {
+        "label": "DefenseScoop: Space Command nominee confronts senators' concerns over SpaceX reliance",
+        "url": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller/"
+      },
+      {
+        "label": "Task & Purpose: Army chief of staff nomination for Gen. LaNeve",
+        "url": "https://taskandpurpose.com/news/army-chief-of-staff-nomination-gen-laneve"
+      }
+    ],
+    "image": "/images/senate-confirms-david-miller-space-command-50-47-en-bloc-vote-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "spacex-calls-for-42-45b-bead-broadband-program-to-be-cancelled",
     "title": "SpaceX Calls for $42.45B BEAD Broadband Program to Be Cancelled",
     "category": "Space Business & Policy",
@@ -12452,11 +12558,13 @@
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "excerpt": "At his Dec. 10 confirmation hearing, Lt. Gen. David Miller told senators no vendor will decide military communications on the government-owned Starshield network.",
     "keyTakeaways": [
+      "The Senate confirmed Miller as U.S. Space Command commander on December 20, 2026 in a 50-47 en bloc vote, per Breaking Defense.",
       "Lt. Gen. David Miller, nominated to lead U.S. Space Command, told the Senate Armed Services Committee on Dec. 10 that a U.S. commander, not contract language, will make decisions on the government-owned Starshield network.",
       "Miller said Ukraine's Starlink service came through Space Systems Command's Commercial Space Office, not the military's Starshield constellation.",
       "On launch, Miller said he sees no imminent risk to national security payloads after Sen. Jack Reed said SpaceX had stated it would no longer take part in DoD launch services."
     ],
     "body": [
+      "Update (Dec 21): The Senate confirmed Lt. Gen. David Miller as commander of U.S. Space Command on Sunday, December 20, 2026, as part of an en bloc package of nominees that passed 50 to 47, Breaking Defense reported. Miller receives a fourth star and succeeds Gen. Stephen Whiting, who is set to retire at the end of the year; he will now oversee the command's planned move to Redstone Arsenal. Details of the vote are in our story on the confirmations.",
       "Lt. Gen. David Miller, the nominee to lead U.S. Space Command, told senators at his Dec. 10 confirmation hearing that the Pentagon, not SpaceX, will decide how the military's SpaceX-built Starshield network is used. \"We will not leave those decisions up to the vicissitudes of contract language,\" Miller told the Senate Armed Services Committee, according to DefenseScoop. \"That'll be a commander who will make those decisions on a U.S. government-owned and operated Starshield.\" SpaceNews reported the same exchange under the headline \"Space Command nominee assures senators U.S. controls SpaceX-built military network.\"",
       "The question came from Sen. Jeanne Shaheen, D-N.H., who raised the Pentagon's heavy reliance on SpaceX's Starshield services amid recent slowdowns in Ukraine, DefenseScoop reported. Starshield is the basis of the Space Data Network Backbone, for which the Space Force gave SpaceX a $2.29 billion other transaction authority award in May. Miller added later: \"No vendor will be making decisions about providing communications to the U.S. military for critical communications.\"",
       "Miller separated that network from the commercial service used in Ukraine. Ukraine's Starlink capability was provided through Space Systems Command's Commercial Space Office and did not draw on the military's Starshield constellation, he said. \"But it was not provided by the U.S. military,\" Miller said. \"There was no decision-making there.\" Todd Harrison of the American Enterprise Institute told DefenseScoop that SpaceX does control the Starlink satellites Ukraine uses.",
@@ -12465,6 +12573,10 @@
       "National security launches and the providers flying them are tracked on our Launch Tracker."
     ],
     "sources": [
+      {
+        "label": "Breaking Defense: Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss (Dec. 21, 2026)",
+        "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/"
+      },
       {
         "label": "DefenseScoop: Space Command nominee confronts senators' concerns over SpaceX reliance (Dec. 10, 2026)",
         "url": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller/"
@@ -12480,14 +12592,15 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "quote": {
           "text": "No vendor will be making decisions about providing communications to the U.S. military for critical communications.",
           "attribution": "Lt. Gen. David Miller",
           "role": "Nominee for commander, U.S. Space Command, at his Dec. 10 Senate confirmation hearing (via DefenseScoop)"
         }
       }
-    ]
+    ],
+    "updatedAt": "2026-12-21T14:39:48Z"
   },
   {
     "slug": "spacex-commands-1000-starlink-satellites-to-deorbit-under-new-safety-rule",
