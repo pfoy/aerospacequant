@@ -10,7 +10,7 @@ Use after the hits scan, official scans and desk research are done, when a slot 
 - Golden Dome money so far: awards, vendors, budget lines (DoD/MDA releases, budget docs) [done golden-dome-got-24-4b-from-congress-only-398m-is-in-its-fy27-base]
 - SDA Tranche awards to date: vendor, satellites, value (SDA releases) [done sda-has-awarded-15-4-billion-for-554-satellites-across-four-tranches]
 - Defense prime backlogs at Q3 2026, ranked (10-Qs via src/data/defense_primes.json) [done general-dynamics-backlog-doubles-to-220b-as-prime-backlogs-jump-36]
-- Space SPAC/IPO class of 2026: who listed, how they trade vs listing price, filings due (SEC; no buy/sell advice)
+- Space SPAC/IPO class of 2026: who listed, how they trade vs listing price, filings due (SEC; no buy/sell advice) [done spacex-only-2026-space-listing-above-ipo-price-as-york-falls-88]
 
 ## Explainers with a news hook
 - What a Starship two-stage catch involves and why it matters for cost (SpaceX updates, FAA license); hook: Flight 16
