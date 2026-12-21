@@ -2,7 +2,7 @@
 
 December 21, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
 
-**Start here.** Checkpoint F is live. 27 of 30 sprints implemented. Next is **28**, the privacy and measurement plan. The 360 px visual and physical keyboard checks remain open. Read the [measurement brief](BRIEFS.md#g-measurement-and-commercial-decisions) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
+**Phase 2 complete.** All 30 sprints implemented. Checkpoint F is live. Checkpoint G is an offline measurement and business review. [Coverage is unavailable](BASELINE.md) and the [paid digest decision is stop](DECISION.md). Keep the free workflow running. Narrow-screen and physical keyboard checks remain open. Follow the [operating rules](#how-to-ship) for future changes. Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
 
 The most useful return visit starts with a question. “I saved this comparison last week. Has the answer changed, and can I cite the reason?” Phase 2 gives the reader a dated answer, a chart they can reproduce and a way to follow the same question. The first release improves the evidence used by every later feature.
 
@@ -169,7 +169,7 @@ The number in each row is permanent. A completed item has a dated log entry with
 
 - 2026-12-21 · Checkpoint E live · [Deployment 10c121d5](https://10c121d5.aerospacequant.pages.dev) from 58790f7, product 0fd55cc. Both builds passed. Public checks matched seven comparison feeds, profiles, both sitemaps, three latest articles, data views, CSVs and 14 scripts. SATS redirected once to ECHO. Browser checks remain open.
 
-- 2026-12-21 · 24 · [Discovery audit](DISCOVERY.md) covered 200 headlines, 250 search results and 261 sitemap entries. Checked all 13 earnings desk stories, including one policy story without a named company. Added profile and filing pairs, alias ranking, one link per related card and build checks. Refreshed the [original queue](BATCHES.md). TypeScript, isolated build and test suite passed. Next 25.
+- 2026-12-21 · 24 · [Discovery audit](DISCOVERY.md) covered 200 headlines, 250 search results and 261 sitemap entries before the two guides. The release inventory includes both guides. Checked all 13 earnings desk stories, including one policy story without a named company. Added profile and filing pairs, alias ranking, one link per related card and build checks. Refreshed the [original queue](BATCHES.md). TypeScript, isolated build and test suite passed. Next 25.
 
 - 2026-12-21 · 25 · Completed ranks 1–12 of [the refreshed queue](BATCHES.md). Eight annual filing reconciliations and four launch worksheets passed the isolated build, tests, fact and editorial checks. Vehicle repetition 1%, defense 0%. Restored missing noindex and sitemap gates for incomplete pages. Fourteen original pages remain. No deferrals. Next 26.
 
@@ -178,3 +178,9 @@ The number in each row is permanent. A completed item has a dated log entry with
 - 2026-12-21 · 27 · Local. [Eight calculator reviews](CALCULATORS.md), [launch guide](../../../src/data/guides.json) and common-year fiscal worksheet passed built-script, source row and static fallback tests. All 274 pages built, 757 fragment checks passed and all 26 rewrites cleared. Thirteen short index or quarterly-only pages remain. Pending release. Next 28.
 
 - 2026-12-21 · Checkpoint F live · [Deployment 121da6e5](https://121da6e5.aerospacequant.pages.dev) from 03adc6a, product 357d15e. The 274-page newsroom and 165-page product builds passed. Production matched all 26 reviews, eight calculators, eight guides including [launch growth](https://aerospacequant.com/guides/launch-growth-without-spacex/) and [sales reconciliation](https://aerospacequant.com/guides/reconcile-fiscal-year-sales/), search, comparison feeds, profiles, sitemaps, three newest stories, exports and 14 scripts. SATS redirected once. Narrow-screen and keyboard review remains open.
+
+- 2026-12-21 · 28 · Offline. [Measurement contract](MEASUREMENT.md) and [fixture tests](../../../tests/measurement.mjs) cover repeat actions, exclusion, storage eligibility, invalidation, partial UTC windows and gaps. Privacy review found no approved collection mechanism. Export completion and live retention are unavailable. No reader instrumentation deployed. Next 29.
+
+- 2026-12-21 · 29 · [Baseline](BASELINE.md) recorded 0 of 7 complete UTC days with approved coverage. Seven measures have unknown denominators and unavailable rates. Workflow presence and December 13 cohort cutoff checks passed. No live reader data or target. Checkpoint F remains public. Next 30.
+
+- 2026-12-21 · 30 · Offline. [Analyst brief decision](DECISION.md) compares the free workflow and public sources with a weekly review. [Sensitivity tests](../../../tests/brief_cost.mjs) passed for three cost cases. Stop paid development pending direct repeat demand, measured labor, rights and delivery approval. No subscriber collection, payments or enrollment. Phase 2 closes here.

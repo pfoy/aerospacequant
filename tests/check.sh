@@ -13,5 +13,6 @@ if [ "$#" -gt 0 ]; then
   python3 -B tests/editorial.py "$1"
   python3 -B tests/evidence.py "$1"
   python3 -B tests/release.py "$1"
+  node tests/measurement.mjs "$1"
   node tests/interactions.mjs "$1"
 fi
