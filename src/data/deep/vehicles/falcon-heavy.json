@@ -1,0 +1,152 @@
+{
+  "slug": "falcon-heavy",
+  "title": "Falcon Heavy: Why three cores do not triple the payload",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Falcon Heavy payload assumptions, orbital records and launch economics. Work through a 30,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Why three cores do not triple the payload",
+      "paras": [
+        "SpaceX combines two side boosters and a central core under one upper stage on Falcon Heavy. The three-core arrangement is easy to recognize from a launch photograph. It is also an invitation to make a misleading estimate by multiplying a Falcon 9 payload by three.",
+        "Use the fleet comparison in SpaceX’s June 2026 prospectus. The low orbit figures are 63,800 kg for Heavy and 22,800 kg for Falcon 9. Dividing gives about 2.80. For geostationary transfer the corresponding figures are 26,700 and 8,300 kg, a ratio of about 3.22. One multiplier cannot describe both destinations."
+      ]
+    },
+    {
+      "h": "How much room does an extra core buy?",
+      "paras": [
+        "The additional stages sit beside the central core. They increase lifting capability without tripling the space around the satellite. The standard fairing described in the Falcon user guide is 5.2 meters in outside diameter. A wide observatory that fails a clearance check on the smaller rocket still needs a specific packaging solution on Heavy.",
+        "Another constraint is the plan for returning hardware. Keep provider maximum performance separate from a proposed flight with booster recovery. The vehicle must reserve enough resources to execute any planned return. A procurement comparison should specify the recovery arrangement in writing before treating a maximum as a quoted payload guarantee."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "NASA’s Europa Clipper departed Kennedy Space Center aboard Falcon Heavy on October 14, 2024. The mission demonstrates how a valuable science flight can disappear from a recent activity comparison simply because the launch happened before the chosen window. Reaching the spacecraft’s final science destination takes a separate journey. The launch date measures the beginning of that journey.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Falcon Heavy selection below contains 0 attempts in the earlier window and 3 in the later one. The matched launch sites were Kennedy Space Center, FL, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard.",
+        "One way to check that decision is to request two mass statements, one for each individual batch. Add the common structure only once in the combined case. A separate flight for each group may require two independent support systems."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Falcon Heavy",
+            "Jan to Nov 2025",
+            "0",
+            "0",
+            "None recorded",
+            "No matching row"
+          ],
+          [
+            "Falcon Heavy",
+            "Jan to Nov 2026",
+            "3",
+            "3",
+            "None recorded",
+            "2026-04-29 to 2026-10-02"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 30,000 kg example",
+      "paras": [
+        "A hypothetical 30,000 kg low orbit manifest lies above the published single Falcon 9 reference. Splitting it evenly leaves two 15,000 kg groups. Holding the combined customer budget at $97 million implies a break-even amount of $48.5 million per smaller flight before any difference in integration costs. That is a threshold for evaluating proposals.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Falcon Heavy flight budget at $97 million. Divide 97,000,000 dollars by the reference 63,800 kg to get $1,520.38 per kilogram. Substitute the example manifest of 30,000 kg. The same budget now works out to $3,233.33 per kilogram, or 2.13 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "63,800",
+            "100.00%",
+            "97,000,000 ÷ 63,800",
+            "1,520.38"
+          ],
+          [
+            "Three quarters of capacity",
+            "47,850",
+            "75.00%",
+            "97,000,000 ÷ 47,850",
+            "2,027.17"
+          ],
+          [
+            "Half of reference mass",
+            "31,900",
+            "50.00%",
+            "97,000,000 ÷ 31,900",
+            "3,040.75"
+          ],
+          [
+            "Example customer load",
+            "30,000",
+            "47.02%",
+            "97,000,000 ÷ 30,000",
+            "3,233.33"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "Consider a choice between one large stack and two independent launches. Separate flights can reduce the number of spacecraft exposed to a single delay. They can also require a second integration campaign and two sets of site services. Compare those costs against the extra dispenser engineering needed to combine both groups on Heavy.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 30,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/new-glenn/\">New Glenn</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Falcon Heavy mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Falcon Heavy supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that SpaceX will deliver 30,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Heavy use three upper stages?",
+      "a": "No. The three cores belong to the initial propulsion assembly. One upper stage continues the mission."
+    },
+    {
+      "q": "Did Europa Clipper launch in 2025?",
+      "a": "It launched in October 2024. An empty 2025 window cannot erase that flight."
+    },
+    {
+      "q": "Is 63,800 kg available to Jupiter?",
+      "a": "No. It is a low Earth orbit reference. Interplanetary departures require their own performance calculation."
+    },
+    {
+      "q": "How many launches does one Heavy flight count as?",
+      "a": "One. The ledger counts the departure of the assembled launch vehicle."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon vehicle configurations and fairings",
+      "url": "https://www.spacex.com/assets/media/falcon-users-guide-2025-05-09.pdf",
+      "publisher": "SpaceX"
+    },
+    {
+      "title": "June 2026 fleet comparison",
+      "url": "https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf",
+      "publisher": "SpaceX"
+    },
+    {
+      "title": "Europa Clipper launch and journey",
+      "url": "https://science.nasa.gov/mission/europa-clipper/",
+      "publisher": "NASA"
+    }
+  ]
+}

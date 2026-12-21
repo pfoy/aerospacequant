@@ -1,0 +1,156 @@
+{
+  "slug": "lmt",
+  "title": "Lockheed Martin: Why aircraft sales and margins diverged",
+  "updated": "2026-12-21",
+  "metaDescription": "Check LMT fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "Why aircraft sales and margins diverged",
+      "paras": [
+        "Lockheed Martin sells aircraft, space systems, electronics and support to the US government and allied customers. To see why additional orders can coexist with weaker earnings, start with the business that builds and supports the F-35. An aircraft enters the accounts through several channels. Production, upgrades and work on jets already delivered can all affect sales in a year when the delivery count tells only part of the story."
+      ]
+    },
+    {
+      "h": "What changed in Aeronautics?",
+      "paras": [
+        "Aeronautics generated $30,257 million in fiscal 2025, up $1,639 million from 2024. Yet operating profit fell from $2,523 million to $2,086 million. Divide those profits by the respective sales figures of $28,618 million and $30,257 million. The reported operating margin fell from 8.8% to 6.9%, a decline of 1.9 percentage points.",
+        "The filing attributes about $1.9 billion of additional sales to the F-35 alone. That exceeds the division’s entire increase. Other activity therefore offset part of the gain. This is a useful check on any explanation based exclusively on aircraft volume. Under a fixed price, a higher estimate of the cost to finish work can reduce profit before all those costs are paid.",
+        "One additional check is to hold the 2024 segment margin constant. Applying 8.8% to $30,257 million gives roughly $2,663 million of operating profit. The difference from the reported $2,086 million illustrates the scale of the margin change at the new sales level."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "Lockheed reported $120.2 billion of funded work at the end of 2025. Subtracting it leaves approximately $73.4 billion outside that category. Treating every dollar as already financed overstates the amount backed by funding.",
+        "At 2025-12-31, LMT reported $193,600 million in backlog. Scale that balance by the $75,048 million of sales earned over fiscal 2025. The calculation is 193,600 ÷ 75,048 = 2.58 times annual revenue. At half that historical sales pace the same balance would represent 5.16 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Aeronautics ended 2025 with $59,435 million of orders outstanding, down from $62,763 million a year earlier even as the group total rose from $176 billion. The aircraft division and the consolidated company moved in opposite directions."
+      ]
+    },
+    {
+      "h": "The LMT cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $5,017 million. Keep its sign when dividing by $75,048 million in revenue. The result is a 6.69% net margin. Next, substitute operating cash flow of $8,557 million in the numerator. The cash margin comes to 11.40%.",
+        "Divide 8,557 by 5,017 to get 1.71 dollars of operating cash for each dollar of net profit. The gap of $3,540 million is operating cash less net income. Compare <a href=\"/defense/noc/\">Northrop Grumman</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "5,017 ÷ 75,048",
+            "6.69%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "8,557 ÷ 75,048",
+            "11.40%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "8,557 − (5,017)",
+            "$3,540 million"
+          ],
+          [
+            "Difference between the two margins",
+            "11.40% minus 6.69%",
+            "4.72 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did LMT generate or use cash?",
+      "paras": [
+        "Compare the second and third quarters. Sales differed by less than half a billion dollars while operating cash changed by more than $3.5 billion. A payment milestone or the settlement of a supplier balance can move cash independently of aircraft output. These totals alone cannot identify the cause.",
+        "The largest spread within FY2025 runs from $201 million in Q2 to $3,728 million in Q3, a difference of $3,527 million. Over the same pair of quarters sales moved from $18,155 million to $18,609 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-30",
+            "17,963",
+            "1,409",
+            "7.84%",
+            "1,409"
+          ],
+          [
+            "Q2 ended 2025-06-29",
+            "18,155",
+            "201",
+            "1.11%",
+            "1,610"
+          ],
+          [
+            "Q3 ended 2025-09-28",
+            "18,609",
+            "3,728",
+            "20.03%",
+            "5,338"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "20,321",
+            "3,219",
+            "15.84%",
+            "8,557"
+          ],
+          [
+            "FY2025 filing",
+            "75,048",
+            "8,557",
+            "11.40%",
+            "8,557"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#LMT\">LMT quarterly filings</a> and select the period ending 2025-09-28. Adding the first three cash observations gives $5,338 million. Subtract that nine-month flow from $8,557 million in the annual statement. The implied closing quarter contributes $3,219 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four LMT revenue amounts total $75,048 million. The closing quarter accounts for 27.08% of the year. Multiplying its sales by four instead would give $81,284 million, a difference of $6,236 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is all Lockheed revenue from the F-35?",
+      "a": "No. Even the entire Aeronautics division represented about 40% of 2025 sales. It also includes work on other aircraft."
+    },
+    {
+      "q": "Is funded backlog money in the bank?",
+      "a": "No. Funding establishes support for ordered work. The payment schedule still matters."
+    },
+    {
+      "q": "Which dates belong to LMT fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-01-29."
+    },
+    {
+      "q": "Can I use the LMT cash figure as free cash flow?",
+      "a": "No. The $8,557 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Lockheed Martin FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/lmt-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "LMT third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828025045693/0001628280-25-045693-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

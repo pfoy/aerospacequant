@@ -1,3 +1,4 @@
+import {getDeep,hasDeep} from '../lib/deep'
 import {profilePaths} from '../lib/directory'
 import { releases } from '../lib/releases';
 import type { APIRoute } from 'astro';
@@ -34,13 +35,13 @@ export const GET: APIRoute = () => {
 
   const entries = [
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
-    ...LAUNCH_VEHICLES.map((v) => ({
+    ...LAUNCH_VEHICLES.filter(v=>hasDeep("vehicles",v.slug)).map((v) => ({
       path: `/vehicles/${v.slug}/`,
-      lastmod: today,
+      lastmod: getDeep("vehicles",v.slug)!.updated,
     })),
-    ...primesData.companies.map((c) => ({
+    ...primesData.companies.filter(c=>hasDeep("defense",c.ticker.toLowerCase())).map((c) => ({
       path: profilePaths[c.ticker],
-      lastmod: primesMod,
+      lastmod: [primesMod,getDeep("defense",c.ticker.toLowerCase())!.updated].sort()[1],
     })),
     ...CALCULATORS.map((c) => ({ path: `/calculators/${c.slug}/`, lastmod: today })),
     ...getAllNews().map((n) => ({ path: `/news/${n.slug}/`, lastmod: n.publishedAt.slice(0, 10) })),

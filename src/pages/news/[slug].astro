@@ -17,10 +17,11 @@ interface Props {
 }
 
 const { article } = Astro.props;
-import {storyIssuers} from '../../lib/storyIssuers.mjs'
+import {profilePaths} from '../../lib/directory'
+import {articleIssuers,scoreboardSlug} from '../../lib/storyIssuers.mjs'
 const operatorStory=/\b(Starlink|OneWeb|Amazon Leo|Kuiper|Starmind)\b/i.test(article.title)
-const originalScoreboard=article.slug==='aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins'
-const issuers=originalScoreboard?['GE','PLTR']:storyIssuers(article.title)
+const originalScoreboard=article.slug===scoreboardSlug
+const issuers:string[]=articleIssuers(article)
 const exhibits = article.exhibits ?? [];
 const exhibitsAfter = (i: number) => exhibits.filter((e) => e.after === i);
 const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
@@ -98,7 +99,9 @@ const articleSchema = {
   {operatorStory && <p><a href="/satellites/#regulatory">Compare dated FCC orders with civilian catalog coverage →</a></p>}
   {article.category==='Launch & Exploration' && <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital launches →</a>}
   {originalScoreboard && <p><strong>Data update · December 14, 2026</strong> · The $444.2 billion figure reflects the earlier dataset. The <a href="/defense/lhx/">L3Harris filing</a> puts FY2025 revenue at $21.865 billion. The updated 12-company total was $444.8 billion across different fiscal years. <a href="/defense/#common">Check the latest filings and common-year comparison →</a></p>}
-  {issuers.length>0 ? <p>{issuers.map(t=><a href={'/defense/financials/#'+t}>{t} quarterly filings → </a>)}</p> :
+  {issuers.length>0 ? <nav aria-label="Company research">
+    {issuers.map(t=><p><a href={profilePaths[t]}>{t} company profile</a> · <a href={'/defense/financials/#'+t}>{t} quarterly filings →</a></p>)}
+  </nav> :
     article.category==='Defense Primes & Earnings' && <a href="/defense/financials/">Compare quarterly results for the covered issuers →</a>}
   </article>
 
@@ -109,9 +112,7 @@ const articleSchema = {
   <div class="grid-3">
     {related.map((r) => (
       <article class="news-card">
-        <a href={`/news/${r.slug}/`}>
-          <img src={r.image} alt={r.imageAlt} width="1200" height="675" loading="lazy" />
-        </a>
+        <img src={r.image} alt={r.imageAlt} width="1200" height="675" loading="lazy" />
         <div class="news-card-body">
           <div class="news-meta">
             <span class="badge badge-indigo">{r.category}</span>

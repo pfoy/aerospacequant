@@ -1,0 +1,147 @@
+{
+  "slug": "electron",
+  "title": "Electron: What a dedicated small launch buys",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Electron payload assumptions, orbital records and launch economics. Work through a 160 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "What a dedicated small launch buys",
+      "paras": [
+        "Rocket Lab flies Electron for customers who want to send small spacecraft to orbit. An Earth observation operator choosing a flight may care more about the time of day its camera passes overhead than the maximum mass a much larger rocket could carry. A dedicated departure can give that operator a say in the destination and timing.",
+        "The alternative is to join other spacecraft on a shared flight. Compare the time the satellite becomes useful in the requested orbit. A secondary passenger might arrive early near the correct altitude yet spend additional time drifting toward the intended position. That interval can matter more than the launch date itself."
+      ]
+    },
+    {
+      "h": "What reaches the final orbit?",
+      "paras": [
+        "Rocket Lab lists a payload of up to 300 kg and describes the Kick Stage as a means of delivering satellites to specific orbits. The maximum is a starting point for discussion. A polar trajectory or a sequence of releases can require a different allowance. The worksheet’s 200 kg Sun-synchronous case is a model input and needs confirmation for a particular altitude.",
+        "For a cluster of satellites, draw the sequence of releases before dividing capacity by unit mass. The structure that holds the satellites must fit too. An adapter may stay with the stage while several spacecraft leave at different times. Clarify who supplies that hardware and whether the performance figure includes it.",
+        "The provider lists nine sea-level Rutherford engines. A count of engines says little about the room for deployers. Small spacecraft can exhaust available mounting positions well before they exhaust the stated mass allowance."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "Rocket Lab reported 21 launch missions in fiscal 2025. The orbital selection here uses the exact Electron label and stops in November. The company also describes suborbital activity in its filing. A reconciliation requires the December manifest and a mission classification for each additional departure. Subtracting these counts cannot identify individual missing missions.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Electron selection below contains 15 attempts in the earlier window and 20 in the later one. The matched launch sites were Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand, Wallops Flight Facility, Virginia, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Electron",
+            "Jan to Nov 2025",
+            "15",
+            "15",
+            "None recorded",
+            "2025-02-08 to 2025-11-20"
+          ],
+          [
+            "Electron",
+            "Jan to Nov 2026",
+            "20",
+            "20",
+            "None recorded",
+            "2026-01-22 to 2026-11-27"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 160 kg example",
+      "paras": [
+        "Suppose four satellites weigh 40 kg each. They account for 160 kg of useful payload. An equal split of the illustrative $8.4 million budget gives $2.1 million per spacecraft before dispenser charges. If one passenger withdraws, the remaining three must each cover $2.8 million to hold the budget constant.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Electron flight budget at $8.4 million. Divide 8,400,000 dollars by the reference 300 kg to get $28,000.00 per kilogram. Substitute the example manifest of 160 kg. The same budget now works out to $52,500.00 per kilogram, or 1.88 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "300",
+            "100.00%",
+            "8,400,000 ÷ 300",
+            "28,000.00"
+          ],
+          [
+            "Three quarters of capacity",
+            "225",
+            "75.00%",
+            "8,400,000 ÷ 225",
+            "37,333.33"
+          ],
+          [
+            "Half of reference mass",
+            "150",
+            "50.00%",
+            "8,400,000 ÷ 150",
+            "56,000.00"
+          ],
+          [
+            "Example customer load",
+            "160",
+            "53.33%",
+            "8,400,000 ÷ 160",
+            "52,500.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "If a shared offer saves $2 million but delays useful service by four months, the break-even value of earlier service is $500,000 per month under those assumptions. Compare that threshold with the customer’s own revenue or research schedule. Keep the financial effect of delay separate from any hardware expense for changing orbits.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 160 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/firefly-alpha/\">Firefly Alpha</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Electron mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Electron supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that Rocket Lab USA will deliver 160 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is a Kick Stage a customer satellite?",
+      "a": "No. It is part of the delivery service. It can position payloads for release."
+    },
+    {
+      "q": "Can Electron carry a shared load?",
+      "a": "Yes. Rocket Lab offers both dedicated and shared arrangements. An individual mission still requires an integration plan."
+    },
+    {
+      "q": "Does the ledger include every Rocket Lab test?",
+      "a": "No. The orbital filter excludes suborbital launches. The accounting period also matters."
+    },
+    {
+      "q": "Where can I compare sales with flight activity?",
+      "a": "Use the Rocket Lab annual profile. Space systems contribute revenue independently of the Electron flight count."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Electron and Kick Stage",
+      "url": "https://rocketlabcorp.com/launch/electron/",
+      "publisher": "Rocket Lab"
+    },
+    {
+      "title": "Rocket Lab FY2025 business and launch metrics",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

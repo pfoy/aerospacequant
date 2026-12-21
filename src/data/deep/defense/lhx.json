@@ -1,0 +1,156 @@
+{
+  "slug": "lhx",
+  "title": "L3Harris: The January close behind fiscal 2025",
+  "updated": "2026-12-21",
+  "metaDescription": "Check LHX fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare contractual backlog with annual sales.",
+  "sections": [
+    {
+      "h": "The January close behind fiscal 2025",
+      "paras": [
+        "L3Harris supplies communications equipment, integrated systems and propulsion products to government and commercial customers. Its fiscal 2025 balance sheet carries a January 2026 date. A screen that groups reports by the calendar year of the last day will put this business in a different column from most of its peers.",
+        "Use the annual period from January 4, 2025 through January 2, 2026. A second trap is to stop the third quarter on September 30. The company’s third reporting period ended October 3. Stripping the October days out of one observation without adding them elsewhere would leave a hole in the year."
+      ]
+    },
+    {
+      "h": "How communications sales rose while orders fell",
+      "paras": [
+        "Communication Systems reported $5,673 million of fiscal 2025 revenue compared with $5,459 million a year earlier. The business generated $1,432 million in segment operating income. Dividing by sales gives roughly 25.2%, well above the consolidated net margin calculated below. Segment operating income precedes several charges that enter the parent company’s bottom line.",
+        "The filing identifies a $179 million revenue increase in Tactical Communications associated with international deliveries and a $40 million decline in civil communications activity. Together these explain $139 million of the $214 million segment increase. The remaining $75 million shows why a list of selected drivers should be checked against the full movement."
+      ]
+    },
+    {
+      "h": "How large is contractual backlog relative to sales?",
+      "paras": [
+        "Communication Systems ended fiscal 2025 with $6,935 million outstanding, down $405 million from the preceding close. The division delivered more revenue while ending the year with fewer orders measured in dollars. Changes in deliveries and new bookings can pull in opposite directions.",
+        "At 2026-01-02, LHX reported $38,700 million in contractual backlog. Scale that balance by the $21,865 million of sales earned over fiscal 2025. The calculation is 38,700 ÷ 21,865 = 1.77 times annual revenue. At half that historical sales pace the same balance would represent 3.54 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "At group level the filing reported 13% growth. Applying that rate to the communication business would reverse the direction of its actual change. Compare the segment order table with the consolidated disclosure whenever a new radio award appears in the news."
+      ]
+    },
+    {
+      "h": "The LHX cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $1,606 million. Keep its sign when dividing by $21,865 million in revenue. The result is a 7.35% net margin. Next, substitute operating cash flow of $3,106 million in the numerator. The cash margin comes to 14.21%.",
+        "Divide 3,106 by 1,606 to get 1.93 dollars of operating cash for each dollar of net profit. The gap of $1,500 million is operating cash less net income. Compare <a href=\"/defense/rtx/\">RTX Corporation</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "1,606 ÷ 21,865",
+            "7.35%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "3,106 ÷ 21,865",
+            "14.21%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "3,106 − (1,606)",
+            "$1,500 million"
+          ],
+          [
+            "Difference between the two margins",
+            "14.21% minus 7.35%",
+            "6.86 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did LHX generate or use cash?",
+      "paras": [
+        "The final quarter generated $1,962 million even though sales were $11 million lower than in the preceding quarter. Looking solely at sequential revenue would miss the concentration of cash at the year end. Check timing of customer payments before extrapolating that quarter.",
+        "The largest spread within FY2025 runs from -$42 million in Q1 to $1,962 million in Q4, a difference of $2,004 million. Over the same pair of quarters sales moved from $5,132 million to $5,648 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-04 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-28",
+            "5,132",
+            "-42",
+            "-0.82%",
+            "-42"
+          ],
+          [
+            "Q2 ended 2025-06-27",
+            "5,426",
+            "640",
+            "11.80%",
+            "598"
+          ],
+          [
+            "Q3 ended 2025-10-03",
+            "5,659",
+            "546",
+            "9.65%",
+            "1,144"
+          ],
+          [
+            "Q4 ended 2026-01-02",
+            "5,648",
+            "1,962",
+            "34.74%",
+            "3,106"
+          ],
+          [
+            "FY2025 filing",
+            "21,865",
+            "3,106",
+            "14.21%",
+            "3,106"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2026-01-02 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#LHX\">LHX quarterly filings</a> and select the period ending 2025-10-03. Adding the first three cash observations gives $1,144 million. Subtract that nine-month flow from $3,106 million in the annual statement. The implied closing quarter contributes $1,962 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four LHX revenue amounts total $21,865 million. The closing quarter accounts for 25.83% of the year. Multiplying its sales by four instead would give $22,592 million, a difference of $727 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should the January filing period enter a fiscal 2026 total?",
+      "a": "Use the issuer’s fiscal label. The January 2 close belongs to fiscal 2025."
+    },
+    {
+      "q": "Is a radio shipment an additional order?",
+      "a": "Shipment can fulfill an order booked earlier. Counting both events as new demand can double count the same purchase."
+    },
+    {
+      "q": "Which dates belong to LHX fiscal 2025?",
+      "a": "The year runs from 2025-01-04 through 2026-01-02. The annual filing reached the SEC on 2026-02-12."
+    },
+    {
+      "q": "Can I use the LHX cash figure as free cash flow?",
+      "a": "No. The $3,106 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "L3Harris Technologies FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205826000015/hrs-20260102.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "LHX third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/202058/000020205825000173/0000202058-25-000173-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

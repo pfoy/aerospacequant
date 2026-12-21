@@ -24,7 +24,7 @@ const covered=periods.filter(p=>p.row).length
   </p>
   <p>{covered} of 8 fiscal quarters available. {annual && <>FY{annual.year} ended {annual.end}.</>} Check period ends when comparing the same quarter number.
     <a href={'/defense/financials/?left='+ticker+'&right='+peer+'#compare-issuers'}>Compare {ticker} with {peer}</a></p>
-  <p><a href={'/defense/earnings/#'+ticker}>Earnings dates</a> · {outlooks.some(r=>r.issuer===ticker) && <><a href={'/defense/financials/#outlook-'+ticker}>Guidance and backlog</a> · </>} <a download={ticker+'-quarters.csv'} href={'data:text/csv;charset=utf-8,'+encodeURIComponent(profileCSV(history))}>Download exact USD and SEC sources</a> · Latest quarter checked {latest.checked.slice(0,10)}</p>
+  <p><a href={'/defense/earnings/#'+ticker}>{ticker} earnings dates</a> · {outlooks.some(r=>r.issuer===ticker) && <><a href={'/defense/financials/#outlook-'+ticker}>Guidance and backlog</a> · </>} <a download={ticker+'-quarters.csv'} href={'data:text/csv;charset=utf-8,'+encodeURIComponent(profileCSV(history))}>Download exact USD and SEC sources</a> · Latest quarter checked {latest.checked.slice(0,10)}</p>
   <div class="table-wrap" tabindex="0" role="region" aria-label="Quarterly financials in USD millions">
     <table>
       <caption>USD millions · Revenue change compares the same fiscal quarter one year earlier</caption>
@@ -40,10 +40,10 @@ const covered=periods.filter(p=>p.row).length
       </tr>)}</tbody>
     </table>
   </div>
-  <p><a href={'/defense/financials/#'+ticker}>Review all {entry.quarters.length} quarters</a> · Select a period end to inspect its SEC source cells. A quarter can use more than one filing when we subtract earlier cumulative flows. Closing cash is the balance at quarter end.</p>
+  <p><a href={'/defense/financials/#'+ticker}>Review all {entry.quarters.length} quarters for {ticker}</a> · Select a period end to inspect its SEC source cells. A quarter can use more than one filing when we subtract earlier cumulative flows. Closing cash is the balance at quarter end.</p>
   <h3>Annual reconciliation</h3>
   {annual ? <>
-    <p><a href={annual.source}>FY{annual.year} Form 10-K</a> · {annual.start} to {annual.end}. Q4 flows use the full year less the first nine months. The difference below subtracts the quarterly sum from the filing.</p>
+    <p><a href={annual.source}>{ticker} FY{annual.year} Form 10-K</a> · {annual.start} to {annual.end}. Q4 flows use the full year less the first nine months. The difference below subtracts the quarterly sum from the filing.</p>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Annual reconciliation in USD millions">
       <table><thead><tr><th>USD millions</th><th>Annual filing</th><th>Four quarters</th><th>Difference</th></tr></thead>
         <tbody>

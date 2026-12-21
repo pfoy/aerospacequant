@@ -1,0 +1,156 @@
+{
+  "slug": "rklb",
+  "title": "Rocket Lab: What an Electron launch count misses",
+  "updated": "2026-12-21",
+  "metaDescription": "Check RKLB fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "What an Electron launch count misses",
+      "paras": [
+        "Rocket Lab provides launches to commercial and government customers and sells spacecraft, components and related services. A customer can procure hardware from Rocket Lab and fly it on another provider. Conversely, a launch customer can bring its own satellite. Counting departures therefore misses an important part of the company’s business even with a perfect flight record."
+      ]
+    },
+    {
+      "h": "Follow the spacecraft before counting rockets",
+      "paras": [
+        "Consider a customer ordering several spacecraft under one contract. Design work, parts procurement, integration and acceptance can span multiple reporting periods. A change to the launch date may leave hardware work in progress. To map an announcement to revenue, first establish whether the contract covers space systems, transportation or both. Then look for the applicable recognition policy in the annual report.",
+        "The <a href=\"/vehicles/electron/\">Electron profile</a> describes the small launch service. The <a href=\"/vehicles/neutron/\">Neutron project</a> involves development spending ahead of routine operations. A margin calculated on current company revenue carries the burden of that wider business. Dividing a consolidated loss by completed Electron missions would assign unrelated development and hardware activity to each flight.",
+        "For fiscal 2025 Rocket Lab attributed about $199 million to launch services across a year with 21 launch missions. That is roughly one third of consolidated revenue. The balance of approximately $403 million is large enough that a launch-only model would omit most sales."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "At year end, $1,371.7 million belonged to Space Systems and $475.6 million to Launch Services. Adding those two pieces reproduces the total at one decimal place. Space Systems alone accounted for roughly 74% of outstanding orders.",
+        "At 2025-12-31, RKLB reported $1,847.3 million in backlog. Scale that balance by the $601.799 million of sales earned over fiscal 2025. The calculation is 1,847.3 ÷ 601.799 = 3.07 times annual revenue. At half that historical sales pace the same balance would represent 6.14 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Management expected about 37% of that balance to become revenue within twelve months at the filing date. Applying that rounded fraction yields about $684 million. This excludes future bookings and remains sensitive to execution and customer schedules."
+      ]
+    },
+    {
+      "h": "The RKLB cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net loss of $198.209 million. Keep its sign when dividing by $601.799 million in revenue. The result is a -32.94% net margin. Next, substitute operating cash flow of -$165.521 million in the numerator. The cash margin comes to -27.50%.",
+        "Dividing two negatives gives a positive 0.84. Calling that healthy conversion would hide a cash outflow. The gap of $32.688 million is operating cash less net income. Compare <a href=\"/defense/ba/\">The Boeing Company</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "-198.209 ÷ 601.799",
+            "-32.94%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "-165.521 ÷ 601.799",
+            "-27.50%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "-165.521 − (-198.209)",
+            "$32.688 million"
+          ],
+          [
+            "Difference between the two margins",
+            "-27.50% minus -32.94%",
+            "5.43 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did RKLB generate or use cash?",
+      "paras": [
+        "Every quarter consumed operating cash despite rising quarterly sales. Comparing the year’s first and last observations rules out a simple assumption that higher revenue immediately closes a funding gap. Investment in facilities would require a separate examination of investing cash flows.",
+        "The largest spread within FY2025 runs from -$64.531 million in Q4 to -$23.242 million in Q2, a difference of $41.289 million. Over the same pair of quarters sales moved from $179.652 million to $144.498 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "122.569",
+            "-54.225",
+            "-44.24%",
+            "-54.225"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "144.498",
+            "-23.242",
+            "-16.08%",
+            "-77.467"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "155.08",
+            "-23.523",
+            "-15.17%",
+            "-100.99"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "179.652",
+            "-64.531",
+            "-35.92%",
+            "-165.521"
+          ],
+          [
+            "FY2025 filing",
+            "601.799",
+            "-165.521",
+            "-27.50%",
+            "-165.521"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#RKLB\">RKLB quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives -$100.99 million. Subtract that nine-month flow from -$165.521 million in the annual statement. The implied closing quarter contributes -$64.531 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four RKLB revenue amounts total $601.799 million. The closing quarter accounts for 29.85% of the year. Multiplying its sales by four instead would give $718.608 million, a difference of $116.809 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do suborbital tests appear in the orbital tracker?",
+      "a": "No. The launch comparison excludes suborbital activity. Company launch metrics can cover a different population."
+    },
+    {
+      "q": "Can I divide launch backlog by an Electron price?",
+      "a": "That would mix contract scope and vehicle types. The disclosed dollar balance does not specify a uniform price for every mission."
+    },
+    {
+      "q": "Which dates belong to RKLB fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-02-26."
+    },
+    {
+      "q": "Can I use the RKLB cash figure as free cash flow?",
+      "a": "No. The -$165.521 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rocket Lab USA FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "RKLB third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999425000021/0001819994-25-000021-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

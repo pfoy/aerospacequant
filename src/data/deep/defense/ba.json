@@ -1,0 +1,157 @@
+{
+  "slug": "ba",
+  "title": "Boeing: Separating aircraft sales from a disposal gain",
+  "updated": "2026-12-21",
+  "metaDescription": "Check BA fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "Separating aircraft sales from a disposal gain",
+      "paras": [
+        "Boeing builds commercial aircraft for airlines and leasing companies, supplies defense and space systems to governments and services fleets. Its 2025 return to annual profit poses a specific accounting question. How much does that result tell us about building airplanes when the company also sold a substantial part of its aviation software business?",
+        "Start with the three divisions. Commercial Airplanes reported $41,494 million in 2025 revenue, Defense, Space & Security $27,234 million and Global Services $20,923 million. Their sum reaches $89,651 million. Deduct $188 million in unallocated items, eliminations and other adjustments to arrive at consolidated revenue."
+      ]
+    },
+    {
+      "h": "Trace the Jeppesen transaction",
+      "paras": [
+        "On October 31, 2025 Boeing sold parts of Digital Aviation Solutions, including Jeppesen and ForeFlight, to Thoma Bravo. Boeing recorded $10,550 million in proceeds and a $9,566 million gain. The two numbers answer different questions. One measures the consideration received. The other captures the accounting gain on assets and liabilities leaving the group.",
+        "That gain alone exceeds the year’s net profit. Subtracting a pretax disposal gain directly from after-tax net income would produce a misleading estimate of underlying profit. A defensible adjustment would also address tax effects and the earnings of the disposed operations. To evaluate future service growth, check which products still belong to Boeing in both comparison periods.",
+        "A reader comparing jet production across years can start with the Commercial Airplanes line. Its increase from $22,861 million in 2024 was $18,633 million, a change separate from the software sale."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "Commercial Airplanes represented $567,290 million of the December balance. The group also distinguished $639,721 million of contractual orders from $42,486 million of unobligated work. Those classifications overlap the business breakdown. Adding the two breakdowns together would double count orders.",
+        "At 2025-12-31, BA reported $682,207 million in backlog. Scale that balance by the $89,463 million of sales earned over fiscal 2025. The calculation is 682,207 ÷ 89,463 = 7.63 times annual revenue. At half that historical sales pace the same balance would represent 15.25 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Commercial deliveries depend on production and certification schedules as well as customer acceptance. A large queue can grow when deliveries slow, even with no improvement in the economics of an individual aircraft."
+      ]
+    },
+    {
+      "h": "The BA cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $2,235 million. Keep its sign when dividing by $89,463 million in revenue. The result is a 2.50% net margin. Next, substitute operating cash flow of $1,065 million in the numerator. The cash margin comes to 1.19%.",
+        "Divide 1,065 by 2,235 to get 0.48 dollars of operating cash for each dollar of net profit. The gap of -$1,170 million is operating cash less net income. Compare <a href=\"/defense/gd/\">General Dynamics</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "2,235 ÷ 89,463",
+            "2.50%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "1,065 ÷ 89,463",
+            "1.19%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "1,065 − (2,235)",
+            "-$1,170 million"
+          ],
+          [
+            "Difference between the two margins",
+            "1.19% minus 2.50%",
+            "-1.31 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did BA generate or use cash?",
+      "paras": [
+        "Boeing spent more cash in operations during the opening quarter than it generated in the closing quarter. To explain the positive full year, bring the two middle periods back into view. Their combined $1,350 million made the difference.",
+        "The largest spread within FY2025 runs from -$1,616 million in Q1 to $1,331 million in Q4, a difference of $2,947 million. Over the same pair of quarters sales moved from $19,496 million to $23,948 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "19,496",
+            "-1,616",
+            "-8.29%",
+            "-1,616"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "22,749",
+            "227",
+            "1.00%",
+            "-1,389"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "23,270",
+            "1,123",
+            "4.83%",
+            "-266"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "23,948",
+            "1,331",
+            "5.56%",
+            "1,065"
+          ],
+          [
+            "FY2025 filing",
+            "89,463",
+            "1,065",
+            "1.19%",
+            "1,065"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#BA\">BA quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives -$266 million. Subtract that nine-month flow from $1,065 million in the annual statement. The implied closing quarter contributes $1,331 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four BA revenue amounts total $89,463 million. The closing quarter accounts for 26.77% of the year. Multiplying its sales by four instead would give $95,792 million, a difference of $6,329 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was the entire software sale recorded as revenue?",
+      "a": "No. Boeing reported a gain on dispositions. Counting the proceeds as aircraft or service sales would distort the comparison."
+    },
+    {
+      "q": "Is Boeing’s order book entirely commercial?",
+      "a": "No. Defense, Space & Security contributed $84,786 million at year end. Global Services had another $29,720 million."
+    },
+    {
+      "q": "Which dates belong to BA fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-01-30."
+    },
+    {
+      "q": "Can I use the BA cash figure as free cash flow?",
+      "a": "No. The $1,065 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Boeing Company FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "BA third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/0001628280-25-047023-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

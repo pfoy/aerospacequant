@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_NAME, SITE_URL } from '../../config';
-import { LAUNCH_VEHICLES } from '../../data/launch_vehicles';
+import { vehicles as LAUNCH_VEHICLES } from '../../lib/vehicleProfiles';
 
 const sorted = [...LAUNCH_VEHICLES].sort((a, b) => b.payloadLeoKg - a.payloadLeoKg);
 const activeCount = LAUNCH_VEHICLES.filter((v) => v.status === 'Active').length;
@@ -14,7 +14,7 @@ const datasetSchema = {
   '@type': 'Dataset',
   name: 'Global Orbital Launch Vehicle Specifications & Economics Database',
   description:
-    'Payload to LEO and GTO, vacuum specific impulse (Isp), estimated launch price, $/kg unit economics, reusability, and reliability benchmarks across 14 global orbital rockets.',
+    'Payload to LEO and GTO, vacuum specific impulse (Isp), estimated launch price, $/kg unit economics, reusability, and illustrative cost scenarios across 14 global orbital rockets.',
   creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
   url: `${SITE_URL}/vehicles/`,
 };
@@ -29,10 +29,11 @@ const datasetSchema = {
     <p class="eyebrow">AerospaceQuant Launch Vehicle Database</p>
     <h1>Orbital Launch Vehicle Specs &amp; Economics</h1>
     <p class="lead">
-      Side-by-side propulsion, payload mass to LEO/GTO, vacuum specific impulse (I<sub>sp</sub>), dedicated launch pricing ($/kg), and reliability benchmarks across {LAUNCH_VEHICLES.length} global orbital rockets.
+      Side-by-side propulsion, payload mass to LEO/GTO, vacuum specific impulse (I<sub>sp</sub>), dedicated launch pricing ($/kg), and illustrative cost scenarios across {LAUNCH_VEHICLES.length} global orbital rockets.
     </p>
   </div>
 
+  <p>These scenarios mix development targets and operational vehicles. Flight budgets are illustrative. Open a vehicle for its configuration, assumptions and sources.</p>
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
       <div class="kpi-label">Tracked Rockets</div>
@@ -84,7 +85,7 @@ const datasetSchema = {
           <th class="num">LEO (kg)</th>
           <th class="num">GTO (kg)</th>
           <th class="num">Upper I<sub>sp</sub></th>
-          <th class="num">Est. Price</th>
+          <th class="num">Model budget</th>
           <th class="num">$/kg LEO</th>
         </tr>
       </thead>
@@ -114,7 +115,7 @@ const datasetSchema = {
               <td class="num" style="font-weight:700;">{v.payloadLeoKg.toLocaleString()}</td>
               <td class="num">{v.payloadGtoKg ? v.payloadGtoKg.toLocaleString() : 'N/A'}</td>
               <td class="num">{upperIsp} s</td>
-              <td class="num">${v.estPriceM >= 1000 ? `${(v.estPriceM / 1000).toFixed(2)}B` : `${v.estPriceM.toFixed(1)}M`}</td>
+              <td class="num">${v.estPriceM >= 1000 ? `${(v.estPriceM / 1000).toFixed(2)}B` : `${v.estPriceM}M`}</td>
               <td class="num" style="font-weight:700;color:var(--teal);">${v.costPerKgLeo.toLocaleString()}</td>
             </tr>
           );

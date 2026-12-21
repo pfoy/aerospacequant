@@ -1,0 +1,148 @@
+{
+  "slug": "vega-c",
+  "title": "Vega-C: Choosing a mass limit for Earth observation",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Vega-C payload assumptions, orbital records and launch economics. Work through a 2,100 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Choosing a mass limit for Earth observation",
+      "paras": [
+        "Vega-C launches from French Guiana and serves European Earth observation missions among other customers. ESA lists separate figures for a generic low orbit and a Sun-synchronous destination. For a camera operator interested in repeatable lighting, the second is usually the better place to begin an inquiry.",
+        "A Sun-synchronous orbit allows crossings at approximately the same local solar time. The orbit is still close to Earth. Its geometry matters as much as the broad altitude category. Describing both destinations simply as low orbit hides the performance difference a customer needs for a first mass estimate."
+      ]
+    },
+    {
+      "h": "How much margin disappears?",
+      "paras": [
+        "ESA quotes 3.3 metric tons to low Earth orbit and 2.3 metric tons to a Sun-synchronous orbit. That is a difference of 1,000 kg, about 30% of the larger figure. A manifest that fits comfortably under the first ceiling can exceed the second without any change in hardware.",
+        "The fairing measures 3.3 meters across and more than nine meters tall. The coincidence between the 3.3 meter diameter and the 3.3 ton mass makes unit labels particularly important. A folded radar antenna needs a clearance assessment even if the spacecraft comes in well under its mass allocation.",
+        "Three solid stages precede the AVUM+ upper module. ESA describes the latter as responsible for precise positioning and capable of a final maneuver to leave orbit after payload release. When comparing offers, ask whether the proposed sequence includes that disposal step and all passenger separations."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "ESA documented the return to flight on December 5, 2024 with Copernicus Sentinel-1C aboard mission VV25. The radar spacecraft provides a specific Earth observation example. The event precedes the comparison below by less than a month, so neither of the two totals includes it. A count since return to flight would need a different start date.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Vega-C selection below contains 2 attempts in the earlier window and 2 in the later one. The matched launch sites were Guiana Space Centre, French Guiana. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard.",
+        "Another practical check is to ask when the upper stage releases each spacecraft. Passengers on the same flight may require different separation attitudes even when they share an orbit."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Vega-C",
+            "Jan to Nov 2025",
+            "2",
+            "2",
+            "None recorded",
+            "2025-04-29 to 2025-07-26"
+          ],
+          [
+            "Vega-C",
+            "Jan to Nov 2026",
+            "2",
+            "2",
+            "None recorded",
+            "2026-05-19 to 2026-09-15"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 2,100 kg example",
+      "paras": [
+        "Take a 2,100 kg imaging spacecraft. The Sun-synchronous figure leaves only 200 kg against the stated reference, while the general low orbit figure suggests 1,200 kg. If mission hardware charged against the same limit adds 250 kg, the first case exceeds its allowance by 50 kg. The second still appears comfortable.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Vega-C flight budget at $40 million. Divide 40,000,000 dollars by the reference 3,300 kg to get $12,121.21 per kilogram. Substitute the example manifest of 2,100 kg. The same budget now works out to $19,047.62 per kilogram, or 1.57 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "3,300",
+            "100.00%",
+            "40,000,000 ÷ 3,300",
+            "12,121.21"
+          ],
+          [
+            "Three quarters of capacity",
+            "2,475",
+            "75.00%",
+            "40,000,000 ÷ 2,475",
+            "16,161.62"
+          ],
+          [
+            "Half of reference mass",
+            "1,650",
+            "50.00%",
+            "40,000,000 ÷ 1,650",
+            "24,242.42"
+          ],
+          [
+            "Example customer load",
+            "2,100",
+            "63.64%",
+            "40,000,000 ÷ 2,100",
+            "19,047.62"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "A larger launcher may offer spare capacity to the correct orbit. Check the planned local crossing time and separation date before assigning a value to that space. If the primary customer requires a different observation schedule, the cheaper secondary opportunity may be unusable even with ample room and mass allowance.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 2,100 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/ariane-6/\">Ariane 6 (A64)</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Vega-C mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Vega-C supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that Avio / Arianespace will deliver 2,100 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was Sentinel-1C counted in 2025?",
+      "a": "No. VV25 flew in December 2024. The table begins the next January."
+    },
+    {
+      "q": "Is AVUM+ one of the solid stages?",
+      "a": "No. It follows them and performs orbital positioning. ESA describes a liquid propulsion upper stage."
+    },
+    {
+      "q": "What does a 3.3 meter fairing tell me?",
+      "a": "It describes the outer size class. Clearance depends on the internal shape and the mounting position."
+    },
+    {
+      "q": "Can a Sun-synchronous satellite be in low orbit?",
+      "a": "Yes. The terms describe different properties. Select a performance figure that includes both altitude and inclination."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Vega-C configuration and payload performance",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Vega-C",
+      "publisher": "ESA"
+    },
+    {
+      "title": "Sentinel-1C on flight VV25",
+      "url": "https://www.esa.int/ESA_Multimedia/Videos/2024/12/Vega-C_liftoff_and_return-to-flight",
+      "publisher": "ESA"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 ---
+import CalculatorCheck from '../../components/CalculatorCheck.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { LAUNCH_VEHICLES } from '../../data/launch_vehicles';
 
@@ -16,7 +17,7 @@ const benchmarkVehicles = benchmarkSlugs
     <p class="eyebrow"><a href="/calculators/">Calculators</a> / Space Economics</p>
     <h1>Orbital Payload Launch Cost ($/kg)</h1>
     <p class="lead">
-      Compare dedicated vehicle list prices against SpaceX Transporter rideshare pricing per kilogram to Low Earth Orbit (LEO) or Sun-Synchronous Orbit (SSO), including capacity utilization and breakeven payload mass.
+      Compare illustrative dedicated and shared budgets per kilogram to Low Earth Orbit (LEO) or Sun-Synchronous Orbit (SSO), including capacity utilization and breakeven payload mass.
     </p>
   </div>
 
@@ -26,6 +27,7 @@ const benchmarkVehicles = benchmarkSlugs
       <div class="field">
         <label for="vehicle">Launch Vehicle / Service</label>
         <select id="vehicle">
+          <option value="custom">Custom dedicated flight</option>
           <option value="f9_ride" selected>SpaceX Transporter Rideshare (~$6,500/kg SSO, $325k min)</option>
           <option value="f9_ded">SpaceX Falcon 9 Dedicated Reusable (~$69.75M / 17,500 kg LEO)</option>
           <option value="fh_ded">SpaceX Falcon Heavy Expendable (~$150M / 63,800 kg LEO)</option>
@@ -38,8 +40,15 @@ const benchmarkVehicles = benchmarkSlugs
         </select>
       </div>
       <div class="field">
+        <fieldset id="custom-flight" hidden disabled>
+          <legend>Dedicated scenario</legend>
+          <label for="budget">Flight cost (USD)</label>
+          <input id="budget" type="number" min="1" max="100000000000" value="97000000" step="any" />
+          <label for="capacity">Reference capacity (kg)</label>
+          <input id="capacity" type="number" min="1" max="1000000" value="63800" step="any" />
+        </fieldset>
         <label for="massKg">Spacecraft / Batch Payload Mass (kg)</label>
-        <input id="massKg" type="number" value="250" min="10" max="63800" step="10" />
+        <input id="massKg" type="number" value="250" min="10" max="1000000" step="any" />
       </div>
       <p style="font-size:13px;color:var(--ink-muted);margin:10px 0 0;">
         Dedicated vehicle pricing reflects full-rocket procurement regardless of whether the fairing is 10% or 100% filled, illustrating why under-filled dedicated rockets carry steep effective $/kg costs.
@@ -47,6 +56,7 @@ const benchmarkVehicles = benchmarkSlugs
     </div>
 
     <div class="result-panel">
+      <CalculatorCheck />
       <div class="kpi-label">Estimated Mission Launch Cost</div>
       <div class="result-big" id="out-cost">$1.63M</div>
       <div class="result-row">
@@ -63,7 +73,7 @@ const benchmarkVehicles = benchmarkSlugs
       </div>
       <div class="result-row">
         <span>Capacity Check</span>
-        <span id="out-fit">Within Envelope</span>
+        <span id="out-fit">Within assumed mass limit</span>
       </div>
     </div>
   </div>
@@ -173,21 +183,25 @@ const benchmarkVehicles = benchmarkSlugs
     };
 
     function calcLaunchCost() {
-      const s = SPECS[vehEl.value];
-      const mass = Math.max(1, parseFloat(massEl.value) || 250);
+      const custom = vehEl.value === 'custom';
+      const fields = document.getElementById('custom-flight');
+      fields.hidden = fields.disabled = !custom;
+      if (!validExample()) return;
+      const s = custom ? {price:document.getElementById('budget').valueAsNumber,
+        cap:document.getElementById('capacity').valueAsNumber,label:'Custom dedicated flight'} : SPECS[vehEl.value];
+      const mass = massEl.valueAsNumber;
+      if (mass > s.cap) return validExample('Payload exceeds this scenario by ' + (mass - s.cap).toLocaleString() + ' kg. Choose another service or reduce mass.');
       let cost = 0;
       let util = '';
-      let fit = 'Within Vehicle Envelope';
+      let fit = 'Within assumed mass limit';
 
       if (s.mode === 'rideshare') {
         cost = Math.max(s.minPrice, mass * s.rate);
         util = 'Rideshare Allocation';
-        if (mass > s.cap) fit = 'Exceeds Typical Rideshare Batch (Consider Dedicated)';
       } else {
         cost = s.price;
         const pct = (mass / s.cap) * 100;
         util = Math.min(999, pct).toFixed(1) + `% of ${s.cap.toLocaleString()} kg max`;
-        if (mass > s.cap) fit = `Exceeds Max LEO Mass by ${(mass - s.cap).toLocaleString()} kg`;
       }
       const perKg = cost / mass;
 
@@ -198,7 +212,7 @@ const benchmarkVehicles = benchmarkSlugs
       document.getElementById('out-fit').textContent = fit;
     }
 
-    [vehEl, massEl].forEach((el) => el.addEventListener('input', calcLaunchCost));
+    [vehEl, massEl, document.getElementById('budget'), document.getElementById('capacity')].forEach((el) => el.addEventListener('input', calcLaunchCost));
     vehEl.addEventListener('change', calcLaunchCost);
     calcLaunchCost();
   </script>

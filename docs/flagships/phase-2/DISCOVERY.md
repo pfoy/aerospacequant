@@ -1,0 +1,230 @@
+# Discovery inventory
+
+263 sitemap routes, 252 search entries and 200 headlines.
+
+## Search terms and destinations
+
+- BA, Boeing → /defense/ba/
+- RTX, RTX, Raytheon Technologies, Raytheon → /defense/rtx/
+- LMT, Lockheed Martin, Lockheed → /defense/lmt/
+- GD, General Dynamics → /defense/gd/
+- GE, GE Aerospace → /defense/ge/
+- NOC, Northrop Grumman, Northrop → /defense/noc/
+- LHX, L3Harris, L3 Harris → /defense/lhx/
+- HII, Huntington Ingalls, HII → /defense/hii/
+- TDG, TransDigm → /defense/tdg/
+- PLTR, Palantir → /defense/pltr/
+- KTOS, Kratos Defense, Kratos → /defense/ktos/
+- RKLB, Rocket Lab → /defense/rklb/
+- ASTS, AST SpaceMobile → /defense/companies/
+- PL, Planet Labs → /defense/companies/
+- LUNR, Intuitive Machines → /defense/companies/
+- RDW, Redwire → /defense/companies/
+- BKSY, BlackSky → /defense/companies/
+- IRDM, Iridium Communications, Iridium → /defense/companies/
+- VSAT, Viasat → /defense/companies/
+- ECHO, EchoStar, SATS → /defense/companies/
+- AVAV, AeroVironment → /defense/companies/
+
+## Stories in publication order
+
+- [Red Cat Clears 50% Threshold in EUR 205M Steyr Motors Takeover Bid](https://aerospacequant.com/news/red-cat-clears-50-threshold-in-eur-205m-steyr-motors-takeover-bid/) · No named issuer
+- [NASA Launches EXCITE Exoplanet Telescope Balloon to 127,000 Feet](https://aerospacequant.com/news/nasa-launches-excite-exoplanet-telescope-balloon-to-127000-feet/) · No named issuer
+- [Senate Confirms David Miller to Lead Space Command in 50-47 En Bloc Vote](https://aerospacequant.com/news/senate-confirms-david-miller-space-command-50-47-en-bloc-vote/) · No named issuer
+- [SpaceX Calls for $42.45B BEAD Broadband Program to Be Cancelled](https://aerospacequant.com/news/spacex-calls-for-42-45b-bead-broadband-program-to-be-cancelled/) · No named issuer
+- [TAT Technologies to Buy TurbineAero's APU Repair Business for $264M](https://aerospacequant.com/news/tat-technologies-to-buy-turbineaero-apu-repair-business-for-264m/) · No named issuer
+- [State Department Clears $1.295B Sale of 16 UH-60M Black Hawks to Canada](https://aerospacequant.com/news/state-department-clears-1-295b-sale-of-16-uh-60m-black-hawks-to-canada/) · No named issuer
+- [USS Zumwalt Rejoins Pacific Fleet After 3-Year Hypersonic Refit](https://aerospacequant.com/news/uss-zumwalt-rejoins-pacific-fleet-after-3-year-hypersonic-refit/) · No named issuer
+- [FCC Lifts Airborne Ban to Open 800 MHz Cellular Band to Drones on Jan. 19](https://aerospacequant.com/news/fcc-opens-800-mhz-cellular-band-to-drones-from-jan-19-2027/) · No named issuer
+- [SKY Perfect JSAT Ships First Planet-Built Penguin Satellite to Vandenberg](https://aerospacequant.com/news/sky-perfect-jsat-ships-first-planet-built-penguin-satellite-to-vandenberg/) · No named issuer
+- [Hanwha Aerospace Wins $594M South Korea Contract for Cheonho Air Defense](https://aerospacequant.com/news/hanwha-aerospace-wins-594m-south-korea-contract-for-cheonho-air-defense/) · No named issuer
+- [Electric Boat's $74.9B Sub Deal Leads 2026's Biggest Pentagon Contracts](https://aerospacequant.com/news/electric-boat-74-9b-sub-deal-leads-2026s-biggest-pentagon-contracts/) · No named issuer
+- [6K Inc. to Go Public in $550M D. Boral SPAC Deal With a $90M Cash Floor](https://aerospacequant.com/news/6k-inc-to-go-public-in-550m-d-boral-spac-deal-with-90m-cash-floor/) · No named issuer
+- [Nebraska and Minnesota Reject SpaceX Zero-Subsidy Starlink BEAD Deal](https://aerospacequant.com/news/nebraska-and-minnesota-reject-spacex-zero-subsidy-starlink-bead-deal/) · No named issuer
+- [Artemis III SLS Rolls Out Dec. 28 With Both Lander Test Articles in Build](https://aerospacequant.com/news/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build/) · No named issuer
+- [Hypersonix Names Former Pentagon CTO Heidi Shyu, Opens Huntsville HQ](https://aerospacequant.com/news/hypersonix-names-former-pentagon-cto-heidi-shyu-opens-huntsville-hq/) · No named issuer
+- [SpaceX Is the Only 2026 Space Listing Trading Above Its IPO Price, Up 14%](https://aerospacequant.com/news/spacex-only-2026-space-listing-above-ipo-price-as-york-falls-88/) · No named issuer
+- [Golden Dome Got $24.4B From Congress; Only $398M Is in Its FY27 Base](https://aerospacequant.com/news/golden-dome-got-24-4b-from-congress-only-398m-is-in-its-fy27-base/) · No named issuer
+- [Australia Selects Avalon for Lockheed Martin 4,000-a-Year Missile Plant](https://aerospacequant.com/news/australia-selects-avalon-for-lockheed-martin-4000-a-year-missile-plant/) · LMT
+- [General Dynamics Backlog Doubles to $220.3B as Prime Backlogs Jump 36%](https://aerospacequant.com/news/general-dynamics-backlog-doubles-to-220b-as-prime-backlogs-jump-36/) · GD (earnings desk)
+- [Study Says China's Yaogan-50 02 Kept Flying After 75-Piece Orbital Hit](https://aerospacequant.com/news/study-says-chinas-yaogan-50-02-kept-flying-after-75-piece-orbital-hit/) · No named issuer
+- [Germany Signs $4.9B EuroPULS Missile Deals With Elbit and Diehl Defence](https://aerospacequant.com/news/germany-signs-4-9b-europuls-missile-deals-with-elbit-and-diehl-defence/) · No named issuer
+- [Senate Democrats Block $1.15 Trillion NDAA, Breaking 65-Year Streak](https://aerospacequant.com/news/senate-democrats-block-1-15-trillion-ndaa-breaking-65-year-streak/) · No named issuer
+- [NASA Obligates $27.8M to Astrobotic and Max Space for Lunar Surface Work](https://aerospacequant.com/news/nasa-obligates-27-8m-to-astrobotic-and-max-space-for-lunar-surface-work/) · No named issuer
+- [Epirus Wins $18M Army Expansion to Shift Leonidas Microwave Units Mobile](https://aerospacequant.com/news/epirus-wins-18m-army-expansion-to-shift-leonidas-microwave-units-mobile/) · No named issuer
+- [DMEA Picks Six Domestic Foundries Under $500M Trusted Chip IDIQ](https://aerospacequant.com/news/dmea-picks-six-domestic-foundries-under-500m-trusted-chip-idiq/) · No named issuer
+- [EU Allocates Remaining €12.7B in SAFE Defence Loans to 10 Countries](https://aerospacequant.com/news/eu-allocates-remaining-12-7b-euros-in-safe-defence-loans-to-10-countries/) · No named issuer
+- [Singapore Rolls Out First of 12 F-35Bs, Pilot Training to Start in 2027](https://aerospacequant.com/news/singapore-rolls-out-first-of-12-f-35bs-pilot-training-to-start-in-2027/) · No named issuer
+- [Japan Eyes Record $80.5B FY2027 Defense Budget Under $410.5B Buildup](https://aerospacequant.com/news/japan-eyes-record-80-5b-fy2027-defense-budget-under-410-5b-buildup/) · No named issuer
+- [UK Approves £190M Precision Strike Missile Buy for British Army M270A2](https://aerospacequant.com/news/uk-approves-190m-precision-strike-missile-buy-for-british-army-m270a2/) · No named issuer
+- [FCC Opens Comment on Expanding Direct-to-Device Spectrum to 11 Bands](https://aerospacequant.com/news/fcc-opens-comment-on-expanding-direct-to-device-spectrum-to-11-bands/) · No named issuer
+- [SDA Has Awarded $15.4 Billion for 554 Satellites Across Four Tranches](https://aerospacequant.com/news/sda-has-awarded-15-4-billion-for-554-satellites-across-four-tranches/) · No named issuer
+- [Air Force Sets Feb. 9 Industry Day to Speed 1,000-nm AFLRW Missile](https://aerospacequant.com/news/air-force-sets-feb-9-industry-day-to-speed-1000-nm-aflrw-missile/) · No named issuer
+- [HII Delivers Virginia-Class Submarine Arkansas (SSN 800) to U.S. Navy](https://aerospacequant.com/news/hii-delivers-virginia-class-submarine-arkansas-ssn-800-to-us-navy/) · HII
+- [Commerce Overhauls Space Export Controls With June 2027 ITAR Shift](https://aerospacequant.com/news/commerce-overhauls-space-export-controls-with-june-2027-itar-to-ear-shift/) · No named issuer
+- [Army Awards Boeing $255M for Six Remanufactured AH-64E Apaches in Mesa](https://aerospacequant.com/news/army-awards-boeing-255m-for-six-remanufactured-ah-64e-apaches-in-mesa/) · BA
+- [State Notifies Congress of $7.75B in Arms Sales, About $6B for Israel](https://aerospacequant.com/news/state-notifies-congress-of-7-75b-in-arms-sales-about-6b-for-israel/) · No named issuer
+- [Rocket Lab Flies Record 24 Launches in 2026 as Neutron Waits for 2027](https://aerospacequant.com/news/rocket-lab-flies-record-24-launches-in-2026-as-neutron-slips-to-2027/) · RKLB
+- [AVIC Details PLFR-1 Reusable Jet Interceptor to Counter Drone Swarms](https://aerospacequant.com/news/avic-details-plfr-1-reusable-jet-interceptor-to-counter-drone-swarms/) · No named issuer
+- [Starship Has Caught 3 Boosters and 1 Ship in 15 Flights Before Flight 16](https://aerospacequant.com/news/starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16/) · No named issuer
+- [L3Harris Breaks Ground on $1.27B Virginia Solid Rocket Motor Campus](https://aerospacequant.com/news/l3harris-breaks-ground-on-1-27b-virginia-solid-rocket-motor-campus/) · LHX
+- [Europe Races to Add TNT Plants After Serbian Blast Killed 14 at Prva Iskra](https://aerospacequant.com/news/europe-races-to-add-tnt-plants-after-serbian-blast-killed-14-at-prva-iskra/) · No named issuer
+- [Eta Space LOXSAT to Test 3 Ways to Move Liquid Oxygen in Orbit on Electron](https://aerospacequant.com/news/eta-space-loxsat-to-test-liquid-oxygen-transfer-in-orbit-on-electron/) · No named issuer
+- [NASA Sends Single Photons Between a PC-12 and the Ground in a US First](https://aerospacequant.com/news/nasa-sends-single-photons-between-pc-12-and-ground-in-us-quantum-first/) · No named issuer
+- [Planet Labs Ships 15 Satellites to Vandenberg for SpaceX Transporter-19](https://aerospacequant.com/news/planet-labs-ships-15-satellites-to-vandenberg-for-spacex-transporter-19/) · PL
+- [Amazon Taps Zipline for First External Drone Delivery Deal Starting 2027](https://aerospacequant.com/news/amazon-taps-zipline-for-first-external-drone-delivery-deal-starting-2027/) · No named issuer
+- [Dragonfly Integrates DraGNS Spectrometer at APL for 2028 Titan Launch](https://aerospacequant.com/news/dragonfly-integrates-dragns-spectrometer-at-apl-for-2028-titan-launch/) · No named issuer
+- [NASA Awards Up to $750K Each to 11 NIAC Phase II Aerospace Concepts](https://aerospacequant.com/news/nasa-awards-up-to-750k-each-to-11-niac-phase-ii-aerospace-concepts/) · No named issuer
+- [Brazil Orders 16 More Saab Gripen E Fighters in $2.1B Deal Through 2036](https://aerospacequant.com/news/brazil-orders-16-more-saab-gripen-e-fighters-in-2-1b-deal-through-2036/) · No named issuer
+- [Finland Picks Elbit 155mm ATMOS Howitzers to Replace Fixed Coastal Guns](https://aerospacequant.com/news/finland-picks-elbit-155mm-atmos-howitzers-to-replace-fixed-coastal-guns/) · No named issuer
+- [RTX Taps GM Defense Under $22.9B Tomahawk Cruise Missile Contract](https://aerospacequant.com/news/rtx-taps-gm-defense-under-22-9b-tomahawk-cruise-missile-contract/) · RTX
+- [Ryanair Expects First Boeing 737 MAX 10 in January, 16 by End of April](https://aerospacequant.com/news/ryanair-expects-first-boeing-737-max-10-in-january-16-by-end-of-april/) · BA (earnings desk)
+- [Sidus Space Clears LizzieSat-4 Testing for April SpaceX Bandwagon-6](https://aerospacequant.com/news/sidus-space-clears-lizziesat-4-testing-for-april-spacex-bandwagon-6/) · No named issuer
+- [Japan Plans VLS Submarines by 2031, Sets FY27 Nuclear Propulsion Review](https://aerospacequant.com/news/japan-plans-vls-submarines-by-2031-sets-fy27-nuclear-propulsion-review/) · No named issuer
+- [Senate Democrats Challenge NTIA Over $42.5B BEAD Rules for SpaceX](https://aerospacequant.com/news/senate-democrats-challenge-ntia-over-42-5b-bead-rules-for-spacex/) · No named issuer
+- [Army Awards Ondas Unit DZYNE $500M Counter-Drone IDIQ Through 2029](https://aerospacequant.com/news/army-awards-ondas-unit-dzyne-500m-counter-drone-idiq-through-2029/) · No named issuer
+- [Fincantieri Wins $1.2B U.S. Navy Contract to Build Four LSM Vessels](https://aerospacequant.com/news/fincantieri-wins-1-2b-us-navy-contract-to-build-four-lsm-vessels/) · No named issuer
+- [Falcon 9 Launches 24 Amazon Leo Satellites on Booster B1080 30th Flight](https://aerospacequant.com/news/falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40/) · No named issuer
+- [Relativity Mates 13-Engine Terran R Booster, Readies Barge Trip to Stennis](https://aerospacequant.com/news/relativity-mates-13-engine-terran-r-first-stage-readies-barge-trip-to-stennis/) · No named issuer
+- [FCC Votes 3-0 to Reopen Its 1997 Foreign Satellite Market-Access Rules](https://aerospacequant.com/news/fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules/) · No named issuer
+- [EU Defence Fund Sets €1.02B for 2027 Railgun, Laser, Drone Swarm Work](https://aerospacequant.com/news/eu-defence-fund-sets-1-02b-euros-for-2027-railguns-lasers-and-drone-swarms/) · No named issuer
+- [SpaceX Expects Louisiana Spaceport Permits in February, Starship by 2029](https://aerospacequant.com/news/spacex-expects-first-starbase-louisiana-permits-in-february-starship-in-2029/) · No named issuer
+- [Lockheed Wins Up to $135M Army Deal for Guam Defense Battle Manager](https://aerospacequant.com/news/lockheed-wins-up-to-135m-army-deal-for-guam-defense-battle-manager/) · LMT
+- [Moog to Build 8 Cruise-Stage Thrusters for NASA's SkyFall Mars Helicopters](https://aerospacequant.com/news/moog-to-build-8-cruise-stage-thrusters-for-nasas-skyfall-mars-helicopters/) · No named issuer
+- [NASA's New Moon-to-Mars Architecture Drops Gateway, Adds 4 Mars Elements](https://aerospacequant.com/news/nasas-new-moon-to-mars-architecture-drops-gateway-adds-4-mars-elements/) · No named issuer
+- [Lore Space Raises $10M Pre-Seed to Fly Mars-1 Orbiter and Relay in 2028](https://aerospacequant.com/news/lore-space-raises-10m-pre-seed-to-fly-mars-1-orbiter-and-relay-in-2028/) · No named issuer
+- [Boeing Completes Toowoomba MQ-28 Ghost Bat Factory, Production in 2027](https://aerospacequant.com/news/boeing-completes-toowoomba-mq-28-ghost-bat-factory-with-production-in-2027/) · BA
+- [UPS Orders 20 Boeing 777 Freighters, Including 12 Next-Generation 777-8Fs](https://aerospacequant.com/news/ups-orders-20-boeing-777-freighters-including-12-next-generation-777-8fs/) · BA (earnings desk)
+- [Rocket Lab Closes $8B Iridium Deal, Paying $27 Cash Plus 0.4 Shares Each](https://aerospacequant.com/news/rocket-lab-closes-8b-iridium-deal-paying-27-cash-plus-0-4-shares-each/) · RKLB, IRDM
+- [Germany Clears €20.7B Arms Package With Taurus Neo and 75 Leopard 2 A8s](https://aerospacequant.com/news/germany-clears-20-7b-euro-arms-package-with-taurus-neo-and-75-leopards/) · No named issuer
+- [Lockheed PAC-3 Edge Clears Seeker Test Weeks After $1.08B Army Deal](https://aerospacequant.com/news/lockheed-pac-3-edge-passes-seeker-compatibility-test-at-white-sands/) · LMT
+- [BAE Systems Wins Eight Bofors Naval Guns for Sweden's Luleå Frigates](https://aerospacequant.com/news/bae-wins-eight-bofors-naval-guns-for-swedens-lulea-class-frigates/) · No named issuer
+- [Spire Global Guides to 30% Growth in 2027 After $75M in Weather Awards](https://aerospacequant.com/news/spire-global-guides-to-30-growth-in-2027-after-75m-in-weather-awards/) · No named issuer
+- [Anduril Says Fury Is Ready for Scaled Production at Arsenal-1 in 2027](https://aerospacequant.com/news/anduril-says-fury-is-ready-for-scaled-production-at-arsenal-1-in-2027/) · No named issuer
+- [Damen Sues Germany for €2.3 Billion Over Canceled F126 Frigate Program](https://aerospacequant.com/news/damen-sues-germany-for-2-3-billion-euros-over-canceled-f126-frigates/) · No named issuer
+- [Renk America Wins $257.6M Army Diesel Engine Contract Through 2031](https://aerospacequant.com/news/renk-america-wins-257-6m-army-diesel-engine-contract-through-2031/) · No named issuer
+- [Ariane 6 Slips Metop-SG B1 Weather Satellite Launch to Dec. 22 on Winds](https://aerospacequant.com/news/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite/) · No named issuer
+- [NASA's MUSE Solar Mission Targets Late 2027 Falcon 9 Launch From Vandenberg](https://aerospacequant.com/news/nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg/) · No named issuer
+- [IATA Says Rocket Launches Close Airspace 2+ Hours, Wants Earlier Warning](https://aerospacequant.com/news/iata-says-rocket-launches-close-airspace-2-hours-each-wants-earlier-warning/) · No named issuer
+- [Army Puts 5 Huntsville Firms on $967M D3I II Missile Defense R&D Vehicle](https://aerospacequant.com/news/army-puts-5-huntsville-firms-on-967m-d3i-ii-domain-2-vehicle/) · No named issuer
+- [Germany Clears €2.7B for Two Airbus-Built Missile Early-Warning Satellites](https://aerospacequant.com/news/germany-clears-2-7b-euro-buy-of-two-missile-early-warning-satellites/) · No named issuer
+- [Elbit Signs $4.9B German EXTRA Missile Deal After Bundestag Approval](https://aerospacequant.com/news/bundestag-panels-clear-elbit-extra-missile-buy-and-german-production-line/) · No named issuer
+- [Leidos Wins $95M Army Contract to Prototype Mobile ALPS Air Surveillance](https://aerospacequant.com/news/leidos-wins-95m-army-contract-to-prototype-mobile-alps-air-surveillance/) · No named issuer
+- [Goldman Waives Musk's SpaceX Lock-Up So He Can Gift a Share Per Child](https://aerospacequant.com/news/goldman-waives-musks-spacex-lock-up-so-he-can-gift-a-share-per-child/) · No named issuer
+- [House Rejects $1.15 Trillion NDAA 205-216, Third Failure This Month](https://aerospacequant.com/news/house-rejects-1-15-trillion-ndaa-205-216-third-failure-this-month/) · No named issuer
+- [Rolls-Royce Wins £600M UK Deal to Expand Derby Submarine Reactor Site](https://aerospacequant.com/news/rolls-royce-wins-600m-uk-deal-to-expand-derby-submarine-reactor-site/) · No named issuer
+- [1AU Raises $325M at $1.6B Valuation to Build Chip-Based Laser Weapons](https://aerospacequant.com/news/1au-raises-325m-at-1-6b-valuation-to-build-chip-based-laser-weapons/) · No named issuer
+- [Starlink Tops Spectranet as Nigeria's Biggest ISP With 108,072 Users](https://aerospacequant.com/news/starlink-tops-spectranet-as-nigerias-biggest-isp-with-108072-users/) · No named issuer
+- [Space Force Faces a Two-to-Three-Year Launch Crunch as Falcon 9 Winds Down](https://aerospacequant.com/news/space-force-faces-two-to-three-year-launch-crunch-as-falcon-9-winds-down/) · No named issuer
+- [SpaceX Flies 135 of 2026's 295 Orbital Launches, Down From 165 in 2025](https://aerospacequant.com/news/spacex-flies-135-of-2026s-295-orbital-launches-down-from-165-in-2025/) · No named issuer
+- [SpaceX Launches USSF-491, Eighth Space Data Network Flight, at Vandenberg](https://aerospacequant.com/news/spacex-readies-ussf-491-eighth-space-data-network-launch-from-vandenberg/) · No named issuer
+- [NASA's X-59 Completes 50th Flight, Moves Toward Sonic Thump Measurements](https://aerospacequant.com/news/nasas-x-59-completes-50th-flight-moves-toward-sonic-thump-measurements/) · No named issuer
+- [Starlink Seeks Two-Year Spectrum to Test Made-in-India User Terminals](https://aerospacequant.com/news/starlink-seeks-two-year-spectrum-to-test-made-in-india-user-terminals/) · No named issuer
+- [Denali JV Wins $5.38B Army Prototype Integration Contract at Redstone](https://aerospacequant.com/news/denali-jv-wins-5-38b-army-prototype-integration-contract-at-redstone/) · No named issuer
+- [Amca Raises $960M to Re-Engineer Hard-to-Source Defense Parts](https://aerospacequant.com/news/amca-raises-960m-to-re-engineer-hard-to-source-defense-parts/) · No named issuer
+- [Putin Says Russia's Sarmat ICBM Is on Combat Duty After Years of Delays](https://aerospacequant.com/news/putin-says-russias-sarmat-icbm-is-on-combat-duty-after-years-of-delays/) · No named issuer
+- [Army Names Lockheed NGC2 Deployment Manager Under $90M Ceiling Deal](https://aerospacequant.com/news/army-names-lockheed-ngc2-deployment-manager-under-90m-ceiling-deal/) · LMT
+- [GAO Finds 41 of 53 Military Aircraft Never Met Mission-Capable Goals](https://aerospacequant.com/news/gao-finds-41-of-53-military-aircraft-never-met-mission-capable-goals/) · No named issuer
+- [Navy Stands Up 9th Fleet With 6,000 Sailors to Command Nuclear Deterrent](https://aerospacequant.com/news/navy-stands-up-9th-fleet-with-6000-sailors-to-command-nuclear-deterrent/) · No named issuer
+- [ESA Signs €173M Launcher Challenge Contract With MaiaSpace After Delay](https://aerospacequant.com/news/esa-signs-173m-euro-launcher-challenge-deal-with-maiaspace-after-delay/) · No named issuer
+- [Denmark Signs NOK 2.4B Deal for Kongsberg Joint Strike Missiles for F-35s](https://aerospacequant.com/news/denmark-signs-nok-2-4b-deal-for-kongsberg-joint-strike-missiles-for-f-35s/) · No named issuer
+- [AEye Signs Five-Year Lidar Deal With Anduril, Shares Close Up 83%](https://aerospacequant.com/news/aeye-signs-five-year-lidar-deal-with-anduril-shares-close-up-83/) · No named issuer
+- [Arianespace CEO Cavaillolès Moves to Maiaspace, Arnoux Takes Interim Role](https://aerospacequant.com/news/arianespace-ceo-cavailloles-moves-to-maiaspace-arnoux-takes-interim-role/) · No named issuer
+- [CAS Space Kinetica-1 Launches 2 Satellites in Second Sea Launch in 15 Days](https://aerospacequant.com/news/cas-space-kinetica-1-launches-2-satellites-from-the-yellow-sea/) · No named issuer
+- [CBO Puts Golden Dome Space Interceptors at $33M Each, Stands by $1.2T](https://aerospacequant.com/news/cbo-puts-golden-dome-space-interceptors-at-33m-each-stands-by-1-2t/) · No named issuer
+- [Pentagon Offers Atomic Industries Up to $1.125B Loan for Tooling Plant](https://aerospacequant.com/news/pentagon-offers-atomic-industries-up-to-1-125b-loan-for-tooling-plant/) · No named issuer
+- [Starlink Is the Largest Internet Provider in 14 Places, Cloudflare Says](https://aerospacequant.com/news/starlink-is-largest-internet-provider-in-14-places-cloudflare-data-shows/) · No named issuer
+- [Sentinel ICBM Cost Estimate Climbs to $185 Billion, Air Force Targets $155B](https://aerospacequant.com/news/sentinel-icbm-cost-estimate-climbs-to-185-billion-air-force-targets-155b/) · No named issuer
+- [Boeing Delivers First 737 MAX 7 to Southwest Seven Years Behind Schedule](https://aerospacequant.com/news/boeing-delivers-first-737-max-7-to-southwest-seven-years-behind-schedule/) · BA (earnings desk)
+- [Boeing 777X Faces New Delay Risk as GE9X Mid-Seal Fix Fails Tests](https://aerospacequant.com/news/boeing-777x-faces-new-delay-risk-as-ge9x-mid-seal-fix-fails-tests/) · BA (earnings desk)
+- [USA Rare Earth's Pentagon-Funded Buyer Got $750M, Its Owners Still Secret](https://aerospacequant.com/news/usa-rare-earths-pentagon-funded-buyer-got-750m-owners-still-secret/) · No named issuer
+- [Democrats' Bill Would Freeze New SpaceX Funding Until Ukraine Probe Ends](https://aerospacequant.com/news/democrats-bill-would-freeze-new-spacex-funding-until-ukraine-probe-ends/) · No named issuer
+- [Lockheed and Three Laser Rivals Get $1M Each After Pentagon Drone Shoot-Off](https://aerospacequant.com/news/lockheed-and-three-laser-rivals-get-1m-each-after-pentagon-drone-shoot-off/) · LMT
+- [EU Signs Letter With Arianespace for 22 Ariane 6 Launches to Deploy IRIS²](https://aerospacequant.com/news/eu-signs-letter-with-arianespace-for-22-ariane-6-launches-to-deploy-iris2/) · No named issuer
+- [House Rejects $1.14 Trillion NDAA Rule 212-216, Second Failure in a Week](https://aerospacequant.com/news/house-rejects-1-14-trillion-ndaa-rule-212-216-second-failure-in-a-week/) · No named issuer
+- [Senate Shelves LaNeve Army Chief Nomination, Army Expects Renomination](https://aerospacequant.com/news/senate-shelves-laneve-army-chief-nomination-renomination-expected-2027/) · No named issuer
+- [Lockheed Gets $3.95B Navy Option to Sustain Global F-35 Fleet Through 2027](https://aerospacequant.com/news/lockheed-gets-3-95b-navy-option-to-sustain-global-f-35-fleet-through-2027/) · LMT
+- [Lockheed Flies Ramjet PrSM Increment 4 From HIMARS in First Flight Test](https://aerospacequant.com/news/lockheed-flies-ramjet-prsm-increment-4-from-himars-in-first-flight-test/) · LMT
+- [Antares Raises $465M at $4B Valuation for Military and Space Reactors](https://aerospacequant.com/news/antares-raises-465m-series-d-at-4b-valuation-for-military-and-space-reactors/) · No named issuer
+- [Pentagon Names 4 Drone Bomber Winners, Plans About $32M in Prototype Orders](https://aerospacequant.com/news/pentagon-names-4-drone-bomber-winners-plans-about-32m-in-prototype-orders/) · No named issuer
+- [ESA Ministers Back €260M Shift to Start Europe's Own Crew Spacecraft](https://aerospacequant.com/news/esa-ministers-back-260m-euro-shift-to-start-europes-own-crew-spacecraft/) · No named issuer
+- [Blue Origin Renames Blue Ring Spacecraft Raven Ahead of Early 2027 Launch](https://aerospacequant.com/news/blue-origin-renames-blue-ring-spacecraft-raven-ahead-of-early-2027-launch/) · No named issuer
+- [Trump Tells Erdogan Turkey 'Fully Qualifies' for F-35s After S-400 Pledge](https://aerospacequant.com/news/trump-tells-erdogan-turkey-fully-qualifies-for-f-35s-after-s-400-pledge/) · No named issuer
+- [Saudi Arabia Reportedly Signs Offer Letter for 48 F-35As Worth Up to $24.3B](https://aerospacequant.com/news/saudi-arabia-reportedly-signs-offer-letter-for-48-f-35as-worth-up-to-24-3b/) · No named issuer
+- [General Dynamics Wins $5.35B Army Contract for M1A2 SEPv3 Abrams Tanks](https://aerospacequant.com/news/general-dynamics-wins-5-35b-army-contract-for-m1a2-sepv3-abrams-tanks/) · GD
+- [L3Harris Wins $6B Army Radio Modification for Foreign Partners, Total $9.8B](https://aerospacequant.com/news/l3harris-wins-6b-army-radio-modification-for-foreign-partners/) · LHX
+- [Anduril, Palantir and SpaceX Beat 200+ Entries for DIU Drone Fleet Software](https://aerospacequant.com/news/anduril-palantir-and-spacex-beat-200-entries-for-diu-drone-fleet-software/) · PLTR
+- [Boeing Files WARN Notice to Lay Off 835 Washington Workers in February](https://aerospacequant.com/news/boeing-files-warn-notice-to-lay-off-835-washington-workers/) · BA (earnings desk)
+- [General Atomics Reopens MQ-9 Reaper Line With About $600M, Plans Block 10](https://aerospacequant.com/news/general-atomics-reopens-mq-9-reaper-line-with-about-600m-plans-block-10/) · No named issuer
+- [GE Aerospace Plans Nearly $350M Ohio Plant for U.S. Military Engines](https://aerospacequant.com/news/ge-aerospace-plans-nearly-350m-ohio-plant-for-us-military-engines/) · GE (earnings desk)
+- [Hegseth Names Eight Drone Dominance Product Lines, $4.9B for Counter-Drone](https://aerospacequant.com/news/hegseth-names-eight-drone-dominance-product-lines-4-9b-for-counter-drone/) · No named issuer
+- [Gravitics Wins $270M Axiom Space Cargo Deal, First of Up to Six Missions](https://aerospacequant.com/news/gravitics-wins-270m-axiom-space-cargo-deal-for-axiom-station/) · No named issuer
+- [MDA Space Closes €567M Deal for 70% of French Geointelligence Firm CLS](https://aerospacequant.com/news/mda-space-closes-70-percent-cls-stake-agreed-at-567-million-euros/) · No named issuer
+- [Vantor Wins NGA Contract for Nearly 2 Million km² of 3D Terrain Data](https://aerospacequant.com/news/vantor-wins-nga-contract-for-2-million-sq-km-of-3d-terrain/) · No named issuer
+- [Kratos Receives About $200M in Added Funding for Hypersonic Programs](https://aerospacequant.com/news/kratos-receives-about-200m-in-added-funding-for-hypersonic-programs/) · KTOS
+- [Hermeus Expands DIU Contract by $929M to $1.15B Ceiling Through 2030](https://aerospacequant.com/news/hermeus-expands-diu-contract-by-929m-to-1-15b-ceiling-through-2030/) · No named issuer
+- [Ursa Major Flies Self-Funded HAVOC Missile Test From NASA Wallops](https://aerospacequant.com/news/ursa-major-flies-self-funded-havoc-missile-test-from-nasa-wallops/) · No named issuer
+- [Syria Licenses SpaceX's Starlink Nationwide, Requires ID Checks for Users](https://aerospacequant.com/news/syria-licenses-spacex-starlink-nationwide-with-id-checks-for-users/) · No named issuer
+- [Raytheon-MBDA Venture COMLOG Wins €2.42B NATO Order for Patriot GEM-T](https://aerospacequant.com/news/comlog-wins-2-42b-nato-order-for-patriot-gem-t-missiles-for-four-nations/) · RTX
+- [SpaceX and Tesla End Merger Talks After Failing to Agree on Valuation](https://aerospacequant.com/news/spacex-and-tesla-end-merger-talks-after-failing-to-agree-on-valuation/) · No named issuer
+- [F-15EX Directs Anduril YFQ-44A Fury to Fire AIM-120 at a Live Target](https://aerospacequant.com/news/f-15ex-directs-anduril-yfq-44a-fury-to-fire-aim-120-at-live-target/) · No named issuer
+- [Oshkosh Wins $152M Marine Corps Deal to Return as Second JLTV Supplier](https://aerospacequant.com/news/oshkosh-defense-wins-152m-marine-corps-deal-as-second-jltv-supplier/) · No named issuer
+- [Katalyst Space Wins Space Force Funding to Prototype a GEO Fuel Depot](https://aerospacequant.com/news/katalyst-space-wins-space-force-funding-for-pod-geo-refueling-depot/) · No named issuer
+- [Boeing's Uncrewed Starliner-1 Now Targets Jan. 19 Launch on Atlas V](https://aerospacequant.com/news/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v/) · BA
+- [Space Command Nominee Says U.S. Commanders, Not SpaceX, Will Run Starshield](https://aerospacequant.com/news/space-command-nominee-says-us-commanders-not-spacex-will-run-starshield/) · No named issuer
+- [SpaceX Commands 1,000 Starlink Satellites to Deorbit Under New Safety Rule](https://aerospacequant.com/news/spacex-commands-1000-starlink-satellites-to-deorbit-under-new-safety-rule/) · No named issuer
+- [Rocket Lab Wins $591M Viasat Order for 160 Equatys Satellite Buses](https://aerospacequant.com/news/rocket-lab-wins-591m-viasat-order-for-160-equatys-satellite-buses/) · RKLB, VSAT
+- [Pentagon Poses 30 Questions on Tying Contractor Profit to Commercial Peers](https://aerospacequant.com/news/pentagon-poses-30-questions-on-tying-contractor-profit-to-commercial-peers/) · No named issuer (earnings desk)
+- [FCC Weighs 138.25 GHz of D-Band for Satellites and Weird Space Stuff](https://aerospacequant.com/news/fcc-weighs-138-ghz-of-d-band-for-satellites-and-weird-space-stuff/) · No named issuer
+- [BAE Systems Leads Dec. 11 Pentagon Awards With $421M F-16 IFF Contract](https://aerospacequant.com/news/bae-systems-leads-dec-11-pentagon-awards-with-421m-f-16-iff-contract/) · No named issuer
+- [Carnegie Robotics Wins $605.7M Army Contract to Automate PLS Trucks](https://aerospacequant.com/news/carnegie-robotics-wins-605-7m-army-contract-to-automate-pls-trucks/) · No named issuer
+- [Globalstar Asks South Africa to Move Licences to Amazon in $11.6B Deal](https://aerospacequant.com/news/globalstar-asks-south-africa-to-move-licences-to-amazon-in-11-6b-deal/) · No named issuer
+- [Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits](https://aerospacequant.com/news/trump-says-he-may-veto-1-14-trillion-ndaa-over-iran-war-funding-limits/) · No named issuer
+- [SpaceX Booster 24 Completes First Starship Tanking Test at KSC Pad 39A](https://aerospacequant.com/news/spacex-brings-super-heavy-booster-24-to-florida-for-first-starship-launch/) · No named issuer
+- [NASA Taps Northrop CASTOR 30B Kick Stage to Put Orion in Low Lunar Orbit](https://aerospacequant.com/news/nasa-picks-northrop-castor-30b-kick-stage-to-put-orion-in-low-lunar-orbit/) · NOC
+- [a.i. solutions Wins $45.8M NASA Moon Base Transportation Support Task Order](https://aerospacequant.com/news/45-8m-moon-base-transportation-support-task-order-goes-to-a-i-solutions/) · No named issuer
+- [Italy to Design 30-Day Moon Base Habitat as NASA Plans 2 ASI Astronaut Flights](https://aerospacequant.com/news/italy-to-design-30-day-moon-base-habitat-as-nasa-plans-2-asi-astronaut-flights/) · No named issuer
+- [2001 Mars Odyssey Ends 25-Year Mission After Wheel Failure and Low Fuel](https://aerospacequant.com/news/2001-mars-odyssey-ends-25-year-mission-after-wheel-failure-and-low-fuel/) · No named issuer
+- [Kazakhstan Becomes 79th Artemis Accords Signatory in Record 20-Nation Year](https://aerospacequant.com/news/kazakhstan-becomes-79th-artemis-accords-signatory-in-record-20-nation-year/) · No named issuer
+- [Planet Labs Q3 Revenue Rises 32% to $107M, Adds €450M European Defense Deal](https://aerospacequant.com/news/planet-labs-q3-revenue-rises-32-to-107m-adds-450m-euro-defense-deal/) · PL (earnings desk)
+- [AeroVironment Raises FY2027 Outlook to $2.275B as Funded Backlog Hits $2B](https://aerospacequant.com/news/aerovironment-raises-fy2027-outlook-to-2-275b-as-funded-backlog-hits-2b/) · AVAV (earnings desk)
+- [NASA Picks Rocket Lab ($31M-$36M) and Impulse ($14M) for GDC Space Weather](https://aerospacequant.com/news/nasa-picks-rocket-lab-and-impulse-space-for-gdc-space-weather-mission/) · RKLB
+- [Senate Clears $26.07B NASA Authorization Act by Unanimous Consent](https://aerospacequant.com/news/nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal/) · No named issuer
+- [Air Force and DIU Pick 7 Firms to Design MQ-9 Reaper Successor Under MMA](https://aerospacequant.com/news/air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design/) · No named issuer
+- [Europa Clipper Passes 3,228 km Above Earth in Gravity Assist Toward Jupiter](https://aerospacequant.com/news/europa-clipper-passes-3228-km-above-earth-in-gravity-assist-toward-jupiter/) · No named issuer
+- [Sikorsky Wins $1.8B Navy Award for 25 Coast Guard MH-60R/CG Helicopters](https://aerospacequant.com/news/sikorsky-wins-1-8b-navy-award-for-25-coast-guard-mh-60r-cg-helicopters/) · No named issuer
+- [YFQ-42A Vengeance Fires Live Missile From Internal Bay in First CCA Shot](https://aerospacequant.com/news/ga-yfq-42a-vengeance-fires-first-live-missile-from-internal-bay/) · No named issuer
+- [Kepler Raises $430M Series D With $141M From Canadian Public Investors](https://aerospacequant.com/news/430m-kepler-series-d-includes-141m-from-canadian-public-investors/) · No named issuer
+- [Cygnus XL Named for Jim Lovell Berths at ISS With 11,000 lb on NG-25](https://aerospacequant.com/news/cygnus-xl-named-for-jim-lovell-berths-at-iss-with-11000-lb-on-ng-25/) · No named issuer
+- [FCC Approves 1 Million SpaceX Starmind Satellites With a 2040 Deadline](https://aerospacequant.com/news/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline/) · No named issuer
+- [Shenzhou-24 Flies Pakistan's First Astronaut, Tiangong's First Foreign Visitor](https://aerospacequant.com/news/shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor/) · No named issuer
+- [Cerberus Closes Airbus U.S. Satellite Unit Deal, Renames It Republic Space](https://aerospacequant.com/news/650-satellite-airbus-u-s-space-unit-to-be-acquired-by-cerberus-capital/) · No named issuer
+- [Air Force Orders 15 More Boeing KC-46A Tankers, Lifting Total to 203](https://aerospacequant.com/news/air-force-orders-15-more-boeing-kc-46a-tankers-in-2-82b-lot-13-award/) · BA
+- [Vulcan Loses 40 Amazon Leo Satellites as ULA Traces Low Thrust to Fuel Supply](https://aerospacequant.com/news/vulcan-loses-40-amazon-leo-satellites-as-ula-traces-low-thrust-to-fuel-supply/) · No named issuer
+- [Starship Flight 15: SpaceX Catches Ship 42 at the Tower for the First Time](https://aerospacequant.com/news/starship-flight-15-spacex-catches-ship-42-at-the-tower-for-the-first-time/) · No named issuer
+- [Rocket Lab Flies 100th Electron, Deploying iQPS YAMATSUMI-II Radar Satellite](https://aerospacequant.com/news/rocket-lab-flies-100th-electron-deploying-iqps-yamatsumi-ii-radar-satellite/) · RKLB
+- [Intuitive Machines Q3 Revenue Hits $269M as Backlog Reaches $1.87 Billion](https://aerospacequant.com/news/intuitive-machines-q3-revenue-hits-269m-as-backlog-reaches-1-87b/) · LUNR (earnings desk)
+- [Stopgap Through March 19, 2027 Adds $22B for Navy Ships and $2B for AI](https://aerospacequant.com/news/22b-for-subs-2b-for-ai-in-stopgap-signed-through-march-19-2027/) · No named issuer
+- [NASA Roman Telescope Reaches L2 After 6-Second Burn, Science Due by Jan. 1](https://aerospacequant.com/news/nasa-roman-telescope-reaches-l2-after-6-second-insertion-burn/) · No named issuer
+- [Lockheed Flies 30-Plus Drone Swarm and Guided QuadStar Stinger Replacement](https://aerospacequant.com/news/lockheed-flies-30-drone-swarm-and-guided-quadstar-stinger-replacement-test/) · LMT
+- [Voyager 1 Resumes Telemetry After 24-Day Outage as NASA Resets Data Computer](https://aerospacequant.com/news/voyager-1-resumes-telemetry-after-24-day-outage/) · No named issuer
+- [ICEYE's €2.05B Bid for Avio Tests Italy as Leonardo Eyes 29.9% Stake](https://aerospacequant.com/news/2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake/) · No named issuer
+- [Amazon Leo Books 28 Terran R Launches as Relativity Plans Second Cape Pad](https://aerospacequant.com/news/28-firm-terran-r-launches-for-amazon-leo-as-relativity-plans-second-cape-pad/) · No named issuer
+- [BepiColombo Splits Into 2 Mercury Orbiters as MPO and Mio Separate in Orbit](https://aerospacequant.com/news/bepicolombo-mpo-and-mio-separate-in-mercury-orbit/) · No named issuer
+- [Texas Parks Advances Review of SpaceX Bid for 1,300 Boca Chica Acres](https://aerospacequant.com/news/texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres/) · No named issuer
+- [FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO](https://aerospacequant.com/news/fy27-ndaa-moves-to-dissolve-space-development-agency-and-space-rco/) · No named issuer
+- [RTX Completes $53M Andover Expansion to Scale LTAMDS Radar Output](https://aerospacequant.com/news/rtx-completes-53m-andover-expansion-to-scale-ltamds-radar-output/) · RTX
+- [Astroscale ADRAS-J Debris Inspector Completes Accelerated LEO Reentry](https://aerospacequant.com/news/astroscale-adras-j-debris-inspector-completes-accelerated-leo-reentry/) · No named issuer
+- [SpaceX Scrubs Starship Flight 16 Double-Catch Try, Resets for Dec. 21](https://aerospacequant.com/news/starship-flight-16-clears-booster-23-and-ship-43-static-fires-at-pad-2/) · No named issuer
+- [Blue Origin Raises $10B+ at $140B Valuation After 120 New Glenn Orders](https://aerospacequant.com/news/blue-origin-raises-10b-series-a-at-140b-valuation-after-120-new-glenn-orders/) · No named issuer
+- [Epirus Leonidas Microwave Weapon Downs 29 Drones Including Fiber-Optic](https://aerospacequant.com/news/epirus-leonidas-microwave-weapon-downs-29-drones-including-fiber-optic/) · No named issuer
+- [NASA Targets Dec. 28 Artemis III SLS Short Stack Rollout to Pad 39B](https://aerospacequant.com/news/nasa-targets-dec-28-artemis-iii-sls-short-stack-rollout-to-pad-39b/) · No named issuer
+- [Rocket Lab Wins Lockheed HASTE Missile Defense Flight Before Blizzard](https://aerospacequant.com/news/rocket-lab-wins-lockheed-martin-haste-flight-ahead-of-blizzard-launch/) · RKLB, LMT
+- [Rocket Lab Wins FCC Approval for $8B Iridium Deal, Targets Dec. 17 Close](https://aerospacequant.com/news/rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites/) · RKLB, IRDM
+- [SpaceX Launches USSF-321 From Vandenberg After $93M Space Force SDA-5 Award](https://aerospacequant.com/news/spacex-readies-ussf-321-starshield-launch-after-93m-sda-5-award/) · No named issuer
+- [Defense Primes Post $444.2B in 10-K Revenue as GE and Palantir Lead Margins](https://aerospacequant.com/news/aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins/) · GE, PLTR (earnings desk)
+- [NORAD Data Puts ISS at 412x422 km and Tiangong at 382x392 km in LEO](https://aerospacequant.com/news/norad-ephemeris-shows-iss-at-412x422-km-and-tiangong-at-382x392-km-in-leo/) · No named issuer
+- [Rocket Lab Launches Record 23rd Electron of 2026, Deploys Imaging Satellite](https://aerospacequant.com/news/rocket-lab-readies-blacksky-gen-3-electron-flight-as-smallsat-revenue-hits-600m/) · RKLB
+- [GE Aerospace's $8.70B Net Income Shows Why Engine Aftermarkets Drive Cash](https://aerospacequant.com/news/ge-aerospace-87b-profit-proves-jet-propulsion-aftermarkets-rule-aerospace-cash-flow/) · GE (earnings desk)
+- [LEO vs. GEO: Why 550 km Constellations Cut RF Path Loss by 36 dB](https://aerospacequant.com/news/leo-vs-geo-satcom-physics-why-550-km-constellations-cut-latency-by-65x/) · No named issuer
+- [SpaceX NROL-53 Leads Three Orbital Launches on Dec. 11 With Angara, Long March](https://aerospacequant.com/news/spacex-nrol-53-leads-triple-orbital-launch-day-alongside-angara-and-long-march/) · No named issuer

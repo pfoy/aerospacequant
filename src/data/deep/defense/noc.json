@@ -1,0 +1,156 @@
+{
+  "slug": "noc",
+  "title": "Northrop Grumman: Reading the funded share of orders",
+  "updated": "2026-12-21",
+  "metaDescription": "Check NOC fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "Reading the funded share of orders",
+      "paras": [
+        "Northrop Grumman develops aircraft, electronics, defense systems and space hardware principally for government customers. A contract can be signed before funding covers all its expected work. That distinction matters particularly for programs extending beyond a single government budget year.",
+        "At the end of 2025 the company carried $43,529 million of funded orders and $52,152 million of unfunded orders. The difference was $8,623 million. The larger unfunded portion deserves a separate line in any model of future activity. Appropriation schedules and customer decisions can affect what work proceeds in each reporting period."
+      ]
+    },
+    {
+      "h": "Where the segments differ",
+      "paras": [
+        "Mission Systems had $13,251 million funded out of $18,632 million outstanding, or about 71%. Space Systems had $9,083 million funded out of $26,201 million, roughly 35%. So Space had a larger total order book while Mission Systems had more funded work. Reversing the ranking takes only a change of column.",
+        "The Air Force B-21 program illustrates a separate distinction about cost exposure. Northrop describes engineering and manufacturing development as largely cost type and the initial production options as largely fixed price. Even if the customer supplies funding, the contractor may still bear additional costs when production requires more labor or material than estimated. Funding and profitability answer different questions."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "The four December 2025 balances were $23,052 million in Aeronautics, $27,796 million in Defense, $18,632 million in Mission and $26,201 million in Space. The filing equates the consolidated amount with remaining performance obligations.",
+        "At 2025-12-31, NOC reported $95,681 million in backlog. Scale that balance by the $41,954 million of sales earned over fiscal 2025. The calculation is 95,681 ÷ 41,954 = 2.28 times annual revenue. At half that historical sales pace the same balance would represent 4.56 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Year-end 2024 backlog was $91,468 million. The $4,213 million net increase includes a $2,150 million decline at Aeronautics. Growth in the other three businesses had to offset that decline first. Looking only at the consolidated percentage misses the shift."
+      ]
+    },
+    {
+      "h": "The NOC cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $4,182 million. Keep its sign when dividing by $41,954 million in revenue. The result is a 9.97% net margin. Next, substitute operating cash flow of $4,757 million in the numerator. The cash margin comes to 11.34%.",
+        "Divide 4,757 by 4,182 to get 1.14 dollars of operating cash for each dollar of net profit. The gap of $575 million is operating cash less net income. Compare <a href=\"/defense/lmt/\">Lockheed Martin</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "4,182 ÷ 41,954",
+            "9.97%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "4,757 ÷ 41,954",
+            "11.34%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "4,757 − (4,182)",
+            "$575 million"
+          ],
+          [
+            "Difference between the two margins",
+            "11.34% minus 9.97%",
+            "1.37 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did NOC generate or use cash?",
+      "paras": [
+        "Through September the running cash total was $860 million. The closing period then generated $3,897 million. In isolation the December result suggests a very different cash yield from the annual one. Compare collections with the earlier cash requirements before assuming the December pace can continue.",
+        "The largest spread within FY2025 runs from -$1,565 million in Q1 to $3,897 million in Q4, a difference of $5,462 million. Over the same pair of quarters sales moved from $9,468 million to $11,712 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "9,468",
+            "-1,565",
+            "-16.53%",
+            "-1,565"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "10,351",
+            "868",
+            "8.39%",
+            "-697"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "10,423",
+            "1,557",
+            "14.94%",
+            "860"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "11,712",
+            "3,897",
+            "33.27%",
+            "4,757"
+          ],
+          [
+            "FY2025 filing",
+            "41,954",
+            "4,757",
+            "11.34%",
+            "4,757"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#NOC\">NOC quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives $860 million. Subtract that nine-month flow from $4,757 million in the annual statement. The implied closing quarter contributes $3,897 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four NOC revenue amounts total $41,954 million. The closing quarter accounts for 27.92% of the year. Multiplying its sales by four instead would give $46,848 million, a difference of $4,894 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much of the order book had funding?",
+      "a": "Approximately 45.5% at December 2025. Divide $43,529 million by $95,681 million."
+    },
+    {
+      "q": "Which business had the largest order balance?",
+      "a": "Defense Systems ranked first in total dollars. Mission Systems led in funded dollars."
+    },
+    {
+      "q": "Which dates belong to NOC fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-01-27."
+    },
+    {
+      "q": "Can I use the NOC cash figure as free cash flow?",
+      "a": "No. The $4,757 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Northrop Grumman FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/noc-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "NOC third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342125000053/0001133421-25-000053-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

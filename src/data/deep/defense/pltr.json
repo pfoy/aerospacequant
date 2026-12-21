@@ -1,0 +1,157 @@
+{
+  "slug": "pltr",
+  "title": "Palantir: How contract options change the sales comparison",
+  "updated": "2026-12-21",
+  "metaDescription": "Check PLTR fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare remaining deal value with annual sales.",
+  "sections": [
+    {
+      "h": "How contract options change the sales comparison",
+      "paras": [
+        "Palantir sells software and associated services to government agencies and commercial organizations. It reports those customer groups separately. At the end of 2025 the smaller business by recognized revenue was the larger business by remaining deal value. The reversal is a useful reason to inspect the definition before treating a large multiyear announcement as a sale.",
+        "Government customers generated $2,402.287 million in 2025. Commercial customers generated $2,073.159 million. Adding those two amounts reproduces the consolidated result to the nearest thousand dollars. Government therefore supplied about 54% of revenue, with the balance coming from commercial users."
+      ]
+    },
+    {
+      "h": "Contribution is a different profit measure",
+      "paras": [
+        "Subtract $826.217 million of attributable government expenses from the government revenue figure. That leaves $1,576.070 million of contribution. The equivalent commercial calculation subtracts $706.532 million and yields $1,366.627 million. Both contributions round to 66% of their respective revenues in the filing.",
+        "Combining them produces $2,942.697 million. That amount sits well above consolidated net income. Segment contribution leaves expenses outside the allocation and answers a narrower question about costs attributable to each group. Using it as though it were the return available from all company activity would skip the reconciliation to the consolidated statements."
+      ]
+    },
+    {
+      "h": "How large is remaining deal value relative to sales?",
+      "paras": [
+        "Palantir included available contract options in the December measure. Commercial deals contributed $6.8 billion and government deals $4.4 billion. Commercial therefore supplied about 61% of the total even though its share of current revenue was below half.",
+        "At 2025-12-31, PLTR reported $11,200 million in remaining deal value. Scale that balance by the $4,475.446 million of sales earned over fiscal 2025. The calculation is 11,200 ÷ 4,475.446 = 2.50 times annual revenue. At half that historical sales pace the same balance would represent 5.01 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Customers may decline an option or terminate an arrangement. An exercise decision can affect the eventual value without indicating a problem with software delivery. Keep this company measure separate from the narrower accounting disclosure of remaining performance obligations.",
+        "For an additional check, divide the $6.8 billion of commercial deals by $2,073.159 million of commercial sales. The result is about 3.28 times. Government deals divided by government sales give about 1.83 times. Differences in contract duration and options can drive the spread."
+      ]
+    },
+    {
+      "h": "The PLTR cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $1,625.033 million. Keep its sign when dividing by $4,475.446 million in revenue. The result is a 36.31% net margin. Next, substitute operating cash flow of $2,134.473 million in the numerator. The cash margin comes to 47.69%.",
+        "Divide 2,134.473 by 1,625.033 to get 1.31 dollars of operating cash for each dollar of net profit. The gap of $509.44 million is operating cash less net income. Compare <a href=\"/defense/lhx/\">L3Harris Technologies</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "1,625.033 ÷ 4,475.446",
+            "36.31%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "2,134.473 ÷ 4,475.446",
+            "47.69%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "2,134.473 − (1,625.033)",
+            "$509.44 million"
+          ],
+          [
+            "Difference between the two margins",
+            "47.69% minus 36.31%",
+            "11.38 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did PLTR generate or use cash?",
+      "paras": [
+        "Each quarter generated positive operating cash. The September amount fell below June even as recognized sales increased. Billing in advance and later collection can both separate recognized subscription activity from receipts. Check contract balances before inferring a change in customer retention.",
+        "The largest spread within FY2025 runs from $310.263 million in Q1 to $777.295 million in Q4, a difference of $467.032 million. Over the same pair of quarters sales moved from $883.855 million to $1,406.802 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "883.855",
+            "310.263",
+            "35.10%",
+            "310.263"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "1,003.697",
+            "539.251",
+            "53.73%",
+            "849.514"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "1,181.092",
+            "507.664",
+            "42.98%",
+            "1,357.178"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "1,406.802",
+            "777.295",
+            "55.25%",
+            "2,134.473"
+          ],
+          [
+            "FY2025 filing",
+            "4,475.446",
+            "2,134.473",
+            "47.69%",
+            "2,134.473"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#PLTR\">PLTR quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives $1,357.178 million. Subtract that nine-month flow from $2,134.473 million in the annual statement. The implied closing quarter contributes $777.295 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four PLTR revenue amounts total $4,475.446 million. The closing quarter accounts for 31.43% of the year. Multiplying its sales by four instead would give $5,627.208 million, a difference of $1,151.762 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is remaining deal value guaranteed revenue?",
+      "a": "No. It includes options customers may leave unused. The scale comparison assumes no specific exercise date."
+    },
+    {
+      "q": "Does the government line measure only US military work?",
+      "a": "No. It covers a broader government customer group. Treating every dollar as a US defense purchase would overstate that exposure."
+    },
+    {
+      "q": "Which dates belong to PLTR fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-02-17."
+    },
+    {
+      "q": "Can I use the PLTR cash figure as free cash flow?",
+      "a": "No. The $2,134.473 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Palantir Technologies FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "PLTR third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000131/0001321655-25-000131-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

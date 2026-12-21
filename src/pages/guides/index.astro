@@ -20,9 +20,7 @@ const guides = getAllGuides();
   <div class="grid-3">
     {guides.map((g) => (
       <article class="news-card">
-        <a href={`/guides/${g.slug}/`}>
-          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
-        </a>
+        <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
         <div class="news-card-body">
           <div class="news-meta">
             <span class="badge badge-indigo">{g.category}</span>

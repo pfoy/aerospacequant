@@ -1,4 +1,5 @@
 ---
+import CalculatorCheck from '../../components/CalculatorCheck.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { PHYSICAL_FACTS } from '../../data/facts';
 import { LAUNCH_VEHICLES } from '../../data/launch_vehicles';
@@ -38,15 +39,15 @@ const twrBenchmarks = ['falcon-9', 'starship', 'electron', 'new-glenn', 'vulcan-
       </div>
       <div class="field">
         <label for="thrust">Total Sea-Level / Liftoff Thrust F (kN)</label>
-        <input id="thrust" type="number" value="7607" min="0.1" step="10" />
+        <input id="thrust" type="number" value="7607" min="0.1" max="10000000" step="any" />
       </div>
       <div class="field">
         <label for="mass">Vehicle Wet Mass at Ignition m<sub>0</sub> (metric tons)</label>
-        <input id="mass" type="number" value="549" min="0.05" step="1" />
+        <input id="mass" type="number" value="549" min="0.05" max="10000000" step="any" />
       </div>
       <div class="field">
         <label for="isp">Engine Specific Impulse I<sub>sp</sub> (seconds, for mass flow)</label>
-        <input id="isp" type="number" value="282" min="50" max="5000" step="1" />
+        <input id="isp" type="number" value="282" min="50" max="5000" step="any" />
       </div>
       <div class="field">
         <label for="grav">Local Surface Gravity g (m/s<sup>2</sup>)</label>
@@ -59,6 +60,7 @@ const twrBenchmarks = ['falcon-9', 'starship', 'electron', 'new-glenn', 'vulcan-
     </div>
 
     <div class="result-panel">
+      <CalculatorCheck />
       <div class="kpi-label">Liftoff Thrust-to-Weight Ratio</div>
       <div class="result-big" id="out-twr">1.41</div>
       <div class="result-row">
@@ -166,9 +168,10 @@ const twrBenchmarks = ['falcon-9', 'starship', 'electron', 'new-glenn', 'vulcan-
     const gravEl = document.getElementById('grav');
 
     function calcTwr() {
-      const thrustKN = Math.max(0.01, parseFloat(thrustEl.value) || 7607);
-      const massTons = Math.max(0.01, parseFloat(massEl.value) || 549);
-      const isp = Math.max(10, parseFloat(ispEl.value) || 282);
+      if (!validExample()) return;
+      const thrustKN = thrustEl.valueAsNumber;
+      const massTons = massEl.valueAsNumber;
+      const isp = ispEl.valueAsNumber;
       const g = parseFloat(gravEl.value) || G0;
 
       const massKg = massTons * 1000;

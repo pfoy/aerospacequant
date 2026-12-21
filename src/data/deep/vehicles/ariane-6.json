@@ -1,0 +1,163 @@
+{
+  "slug": "ariane-6",
+  "title": "Ariane 6: Choosing between two and four boosters",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare Ariane 6 (A64) payload assumptions, orbital records and launch economics. Work through a 12,000 kg example and check the limits of the estimate.",
+  "sections": [
+    {
+      "h": "Choosing between two and four boosters",
+      "paras": [
+        "Arianespace offers Ariane 6 in two principal configurations. The final digit tells a satellite operator how many solid boosters assist the central stage. Ariane 62 uses two and Ariane 64 uses four. A count of all Ariane 6 flights therefore combines vehicles with different payload limits.",
+        "For a European Earth observation mission, start with the actual altitude and inclination. For a communications operator, ask which transfer orbit the upper stage can provide. The same change in booster count has a different proportional effect in those two comparisons."
+      ]
+    },
+    {
+      "h": "How much capacity does the larger variant add?",
+      "paras": [
+        "ESA quotes approximately 10.3 metric tons to low Earth orbit for Ariane 62 and 21.6 for Ariane 64. The difference is about 11.3 tons. To geostationary transfer orbit the figures are 4.5 and 11.5 tons, a difference of seven. That is roughly 2.56 times the smaller transfer capacity compared with about 2.10 times the smaller low orbit capacity.",
+        "ESA describes fairings 14 or 20 meters long with a common 5.4 meter diameter. A longer cover may solve a stack height problem without making more room across the stack. The upper stage uses the restartable Vinci engine. Multiple burns can help deliver passengers to different orbits, subject to the agreed mission sequence.",
+        "This distinction also affects procurement. A customer who needs a taller fairing may still be within the two-booster mass limit. Request a matching combination before assuming that more boosters are necessary."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "The 2025 rows below belong to Ariane 62. They provide evidence about the family’s return to regular service but cannot establish a flight record for the four-booster configuration. The later ledger separates the Block 2 designation where supplied. Combine rows only when the question concerns total family activity.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Ariane 6 (A64) selection below contains 3 attempts in the earlier window and 5 in the later one. The matched launch sites were Guiana Space Centre, French Guiana. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Ariane 62",
+            "Jan to Nov 2025",
+            "3",
+            "3",
+            "None recorded",
+            "2025-03-06 to 2025-11-04"
+          ],
+          [
+            "Ariane 62",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-08-27"
+          ],
+          [
+            "Ariane 64",
+            "Jan to Nov 2026",
+            "2",
+            "2",
+            "None recorded",
+            "2026-02-12 to 2026-04-30"
+          ],
+          [
+            "Ariane 64 Block 2",
+            "Jan to Nov 2026",
+            "2",
+            "2",
+            "None recorded",
+            "2026-06-17 to 2026-11-24"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 12,000 kg example",
+      "paras": [
+        "A 12,000 kg constellation shipment exceeds ESA’s smaller low orbit reference by about 1,700 kg. It fits below the larger reference on mass alone. The site uses 21,650 kg in its cost worksheet, 50 kg above a literal conversion of ESA’s rounded 21.6 tons. That precision is an assumption.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Ariane 6 (A64) flight budget at $125 million. Divide 125,000,000 dollars by the reference 21,650 kg to get $5,773.67 per kilogram. Substitute the example manifest of 12,000 kg. The same budget now works out to $10,416.67 per kilogram, or 1.80 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "21,650",
+            "100.00%",
+            "125,000,000 ÷ 21,650",
+            "5,773.67"
+          ],
+          [
+            "Three quarters of capacity",
+            "16,237.5",
+            "75.00%",
+            "125,000,000 ÷ 16,237.5",
+            "7,698.23"
+          ],
+          [
+            "Half of reference mass",
+            "10,825",
+            "50.00%",
+            "125,000,000 ÷ 10,825",
+            "11,547.34"
+          ],
+          [
+            "Example customer load",
+            "12,000",
+            "55.43%",
+            "125,000,000 ÷ 12,000",
+            "10,416.67"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "Suppose two customers can split the stack. Each might prefer the smaller rocket on an independent date. Compare the sum of those two quotations with one four-booster mission including shared integration. A delay by the second customer can hold back the entire common flight. Add the cost of that exposure before allocating savings by mass.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 12,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/vulcan-centaur/\">Vulcan Centaur (VC6)</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Ariane 6 (A64) mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Ariane 6 (A64) supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that ArianeGroup / Arianespace will deliver 12,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Ariane 64 mean sixty-four engines?",
+      "a": "No. The four describes the booster count. The six names the launcher family."
+    },
+    {
+      "q": "Can the upper stage restart?",
+      "a": "Yes. Vinci can ignite again to support a planned series of maneuvers."
+    },
+    {
+      "q": "Will the longer fairing fit a wider spacecraft?",
+      "a": "Both ESA options have the same nominal diameter. Check the usable cross section at the relevant height."
+    },
+    {
+      "q": "Can small satellites join the main payload?",
+      "a": "ESA describes secondary payload carriers. The primary passenger still constrains timing and orbit."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ariane 6 overview and configuration limits",
+      "url": "https://www.esa.int/Enabling_Support/Space_Transportation/Launch_vehicles/Ariane_6",
+      "publisher": "ESA"
+    },
+    {
+      "title": "Ariane 6 launch service",
+      "url": "https://www.arianespace.com/ariane-6/",
+      "publisher": "Arianespace"
+    }
+  ]
+}

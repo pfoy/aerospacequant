@@ -2,7 +2,7 @@
 
 December 21, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
 
-**Start here.** Checkpoint E is live. 23 of 30 sprints implemented. Next is **24**, auditing earnings stories, aliases, related cards and search routes. The 360 px visual and physical keyboard checks remain open. Read the [discovery brief](BRIEFS.md#f-search-and-editorial-discovery) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
+**Start here.** Checkpoint E is live. 27 of 30 sprints implemented. Next is **28**, the privacy and measurement plan. The 360 px visual and physical keyboard checks remain open. Read the [measurement brief](BRIEFS.md#g-measurement-and-commercial-decisions) and the [operating rules](#how-to-ship). Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
 
 The most useful return visit starts with a question. “I saved this comparison last week. Has the answer changed, and can I cite the reason?” Phase 2 gives the reader a dated answer, a chart they can reproduce and a way to follow the same question. The first release improves the evidence used by every later feature.
 
@@ -168,3 +168,11 @@ The number in each row is permanent. A completed item has a dated log entry with
 - 2026-12-21 · 23 · Local. [Weekly digest](../../../src/components/WatchReview.astro) filters by source release across seven UTC dates. [Portable JSON](../../../src/lib/saved.mjs) carries named lists and figures, excludes alert preferences and rejects malformed, unsafe and duplicate records. The compiled tests reimported into empty storage, checked evidence links and confirmed no overwrite on duplication. TypeScript, 272 pages, 718 fragments, exports, facts and repetition passed on 118aa4e. Browser checks remain open. No outbound delivery. Next 24.
 
 - 2026-12-21 · Checkpoint E live · [Deployment 10c121d5](https://10c121d5.aerospacequant.pages.dev) from 58790f7, product 0fd55cc. Both builds passed. Public checks matched seven comparison feeds, profiles, both sitemaps, three latest articles, data views, CSVs and 14 scripts. SATS redirected once to ECHO. Browser checks remain open.
+
+- 2026-12-21 · 24 · [Discovery audit](DISCOVERY.md) covered 200 headlines, 250 search results and 261 sitemap entries. Checked all 13 earnings desk stories, including one policy story without a named company. Added profile and filing pairs, alias ranking, one link per related card and build checks. Refreshed the [original queue](BATCHES.md). TypeScript, isolated build and test suite passed. Next 25.
+
+- 2026-12-21 · 25 · Completed ranks 1–12 of [the refreshed queue](BATCHES.md). Eight annual filing reconciliations and four launch worksheets passed the isolated build, tests, fact and editorial checks. Vehicle repetition 1%, defense 0%. Restored missing noindex and sitemap gates for incomplete pages. Fourteen original pages remain. No deferrals. Next 26.
+
+- 2026-12-21 · 26 · Local. [Batch reconciliation](BATCHES.md) closed the next 12 and then H3 and Neutron. All 26 original pages passed static route, citation presence, arithmetic and deep checks. Duplicate audit reported 0% in each section. The remaining 13 short pages are four indexes and nine noindex quarterly profiles. No deferrals. Next 27.
+
+- 2026-12-21 · 27 · Local. [Eight calculator reviews](CALCULATORS.md), [launch guide](../../../src/data/guides.json) and common-year fiscal worksheet passed built-script, source row and static fallback tests. All 274 pages built, 757 fragment checks passed and all 26 rewrites cleared. Thirteen short index or quarterly-only pages remain. Pending release. Next 28.

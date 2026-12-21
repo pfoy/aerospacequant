@@ -71,7 +71,7 @@ def main():
            f'({sum(1 for r in todo if r[0] == "vehicles")} vehicles, {sum(1 for r in todo if r[0] == "defense")} defense primes).\n',
            f'## Next {min(top, len(todo))} to rewrite (section, slug, name, priority score, unique words now)\n']
     out += [f'{i + 1}. `{s}/{slug}`: {name} (score {sc:.2f}, {w} unique words)' for i, (s, slug, name, sc, w) in enumerate(todo[:top])]
-    open(os.path.join(ROOT, 'pipeline/evergreen/queue.md'), 'w').write('\n'.join(out) + '\n')
+    open(os.path.join(ROOT, 'pipeline/evergreen/queue.md'), 'w').write('\n'.join(out).rstrip() + '\n')
     print('\n'.join(out[:2]))
 
 

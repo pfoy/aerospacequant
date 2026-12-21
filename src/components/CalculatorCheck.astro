@@ -1,0 +1,17 @@
+<p id="calculation-status" role="status"></p>
+<noscript>Results show the initial example. Enable JavaScript to recalculate after changing the inputs.</noscript>
+<script is:inline>
+  function validExample(message = '') {
+    for (const field of document.querySelectorAll('.calc-grid input[type="number"]:enabled')) {
+      const bad = field.value === '' || !Number.isFinite(field.valueAsNumber) ||
+        field.valueAsNumber < Number(field.min) || field.valueAsNumber > Number(field.max);
+      field.setAttribute('aria-invalid', String(bad));
+      if (bad) message = field.labels[0].textContent + ' requires a number from ' + field.min + ' to ' + field.max + '.';
+    }
+    document.getElementById('calculation-status').textContent = message;
+    if (message) {
+      for (const output of document.querySelectorAll('.result-panel [id^="out-"]')) output.textContent = 'Unavailable';
+    }
+    return !message;
+  }
+</script>

@@ -1,0 +1,147 @@
+{
+  "slug": "sls",
+  "title": "SLS Block 1: Why lunar payload needs its own denominator",
+  "updated": "2026-12-21",
+  "metaDescription": "Compare NASA’s SLS Block 1 lunar figure with a low orbit model and work through a 25,000 kg budget example using Artemis I as context.",
+  "sections": [
+    {
+      "h": "Why lunar payload needs its own denominator",
+      "paras": [
+        "NASA developed the Space Launch System to send Orion and associated hardware beyond low Earth orbit. Block 1 is the initial configuration. Its job on Artemis I was to begin an uncrewed demonstration that would take Orion around the Moon and back to Earth.",
+        "A lunar mission creates a basic accounting problem. One observer may count everything placed in a temporary Earth orbit. Another may count the spacecraft continuing toward the Moon. A third may care only about instruments carried by that spacecraft. All three masses can describe the same departure. They answer different questions about the service purchased."
+      ]
+    },
+    {
+      "h": "Use the Block 1 lunar figure carefully",
+      "paras": [
+        "NASA describes a capability of more than 27 metric tons toward the Moon for Block 1. Its core uses four RS-25 engines. The Interim Cryogenic Propulsion Stage uses one RL10 engine and provides the push beyond the initial Earth orbit. The 27 ton figure belongs to lunar departure. A geostationary transfer entry would describe a different destination.",
+        "The 95,000 kg low orbit assumption in the reference worksheet provides a common denominator for the site’s arithmetic. It does not describe the cargo available inside Orion or freight delivered to the lunar surface. Even the mass leaving Earth includes spacecraft equipment needed for the trip. A lander would have to provide further transportation.",
+        "Check the block number whenever a larger figure appears. NASA distinguishes later upper stage concepts from the initial hardware. A future configuration cannot retroactively increase the capacity of an Artemis I flight."
+      ]
+    },
+    {
+      "h": "What the orbital record captures",
+      "paras": [
+        "Artemis I launched from Kennedy Space Center on November 16, 2022. NASA records a duration of 25 days, 10 hours and 53 minutes. That flight sits outside both windows below. The dates in the table count departures, so the length of a trip cannot increase the number of launches in a month.",
+        "Compare the first eleven months in the <a href=\"/launches/2025/\">2025 ledger</a> and the <a href=\"/launches/2026/\">2026 ledger</a>. The Space Launch System (SLS Block 1) selection below contains 0 attempts in the earlier window and 1 in the later one. The matched launch sites were Kennedy Space Center, FL, USA. December is excluded from both columns. Each Launch Library 2 row represents one attempt regardless of the number of spacecraft aboard."
+      ],
+      "table": {
+        "headers": [
+          "LL2 configuration",
+          "UTC window",
+          "Attempts",
+          "Full successes",
+          "Other results",
+          "First and last dates"
+        ],
+        "rows": [
+          [
+            "Space Launch System (SLS Block 1)",
+            "Jan to Nov 2025",
+            "0",
+            "0",
+            "None recorded",
+            "No matching row"
+          ],
+          [
+            "Space Launch System Block 1",
+            "Jan to Nov 2026",
+            "1",
+            "1",
+            "None recorded",
+            "2026-04-01"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "A 25,000 kg example",
+      "paras": [
+        "Use a hypothetical 25,000 kg departing stack and assign $2.2 billion to one flight solely to test the denominator. The result is a budget allocation. NASA does not sell this example as a freight service. A project with only 250 kg of instruments would obtain a value one hundred times larger by assigning the entire budget to instruments alone.",
+        "For the December 2026 AerospaceQuant scenario, hold the assumed Space Launch System (SLS Block 1) flight budget at $2,200 million. Divide 2,200,000,000 dollars by the reference 95,000 kg to get $23,157.89 per kilogram. Substitute the example manifest of 25,000 kg. The same budget now works out to $88,000.00 per kilogram, or 3.80 times the fully loaded figure. The difference comes entirely from the denominator. No supplier price or discount is implied."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative load",
+          "Mass (kg)",
+          "Fraction used",
+          "Calculation in USD",
+          "Dollars per kg"
+        ],
+        "rows": [
+          [
+            "Full reference payload",
+            "95,000",
+            "100.00%",
+            "2,200,000,000 ÷ 95,000",
+            "23,157.89"
+          ],
+          [
+            "Three quarters of capacity",
+            "71,250",
+            "75.00%",
+            "2,200,000,000 ÷ 71,250",
+            "30,877.19"
+          ],
+          [
+            "Half of reference mass",
+            "47,500",
+            "50.00%",
+            "2,200,000,000 ÷ 47,500",
+            "46,315.79"
+          ],
+          [
+            "Example customer load",
+            "25,000",
+            "26.32%",
+            "2,200,000,000 ÷ 25,000",
+            "88,000.00"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What would change the comparison?",
+      "paras": [
+        "An agency estimate may include vehicle production, ground operations or mission support in varying combinations. Ask which items the budget covers before comparing it with a commercial offer. A quote to transport a satellite would ordinarily leave the purchaser responsible for the spacecraft and for running its science mission.",
+        "Use the <a href=\"/calculators/launch-cost-per-kg/\">launch cost calculator</a> with the 25,000 kg example and then replace the assumed budget with a comparable quote. Against <a href=\"/vehicles/falcon-heavy/\">Falcon Heavy</a>, hold destination and delivered mass constant before comparing prices. A lower published cost per kilogram at full capacity can still leave a higher total bill for this specific manifest."
+      ]
+    },
+    {
+      "h": "Checking a Space Launch System (SLS Block 1) mission",
+      "paras": [
+        "Look up the customer and intended orbit in the <a href=\"/launches/\">dated launch manifest</a>. A schedule entry for Space Launch System (SLS Block 1) supplies evidence about timing. Confirm the outcome separately in the orbital record. For an orbit change after separation, the <a href=\"/calculators/rocket-delta-v/\">ideal delta-v calculator</a> relates the spacecraft’s mass ratio to propulsion performance. It cannot certify that NASA / Boeing will deliver 25,000 kg to a particular orbit."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does SLS land on the Moon?",
+      "a": "No. It supplies launch and departure energy. A separate spacecraft must carry out any landing."
+    },
+    {
+      "q": "Was anyone aboard Artemis I?",
+      "a": "No. Orion made that demonstration without a crew."
+    },
+    {
+      "q": "Is the example a NASA ticket price?",
+      "a": "No. It uses a hypothetical allocation to illustrate how the denominator changes the result."
+    },
+    {
+      "q": "Does the lunar rating apply to geostationary transfer?",
+      "a": "No. They are separate trajectories. No transfer orbit capacity is inferred here."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Space Launch System reference",
+      "url": "https://www.nasa.gov/reference/space-launch-system/",
+      "publisher": "NASA"
+    },
+    {
+      "title": "Artemis I mission record",
+      "url": "https://www.nasa.gov/mission/artemis-i/",
+      "publisher": "NASA"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "tdg",
+  "title": "TransDigm: An aftermarket business with a September close",
+  "updated": "2026-12-21",
+  "metaDescription": "Check TDG fiscal 2026 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare Power & Control sales with annual sales.",
+  "sections": [
+    {
+      "h": "An aftermarket business with a September close",
+      "paras": [
+        "TransDigm supplies aircraft components to manufacturers and to operators replacing parts already in service. Customers include both commercial and defense users. The fiscal year closes in September, so a report headed fiscal 2026 includes activity from the final months of calendar 2025. Match reporting windows before comparing growth with a December reporter.",
+        "TransDigm estimates that roughly 90% of fiscal 2026 net sales came from proprietary products. Proprietary describes the product position. Aftermarket describes when a part is sold in the life of an aircraft. A component designed into a new plane can be proprietary on the original shipment and again when sold as a replacement."
+      ]
+    },
+    {
+      "h": "Separate volume from a change in business mix",
+      "paras": [
+        "Power & Control contributed $5,773 million, up from $4,559 million in fiscal 2025. Airframe generated $4,603 million compared with $4,112 million. Non-aviation added $181 million compared with $160 million. The three increases of $1,214 million, $491 million and $21 million sum to the reported $1,726 million rise in net sales.",
+        "Power & Control therefore accounted for about 70% of the increase. Its share of current sales was smaller. A segment can gain weight because it grows faster than the rest of the portfolio. Acquired businesses can also change the sales base. To isolate demand for existing products, consult the filing’s discussion of organic changes before drawing conclusions from reported growth."
+      ]
+    },
+    {
+      "h": "How large is Power & Control sales relative to sales?",
+      "paras": [
+        "The revenue table offers a reproducible mix calculation. TransDigm uses a disclosure exemption for contracts originally expected to last one year or less. This review therefore leaves comprehensive backlog coverage unavailable. An acquired order backlog listed among intangible assets would measure a different accounting item.",
+        "Divide $5,773 million of Power & Control sales by the $10,557 million group total to get 54.7%. Repeating the calculation with $4,559 million and $8,831 million for fiscal 2025 gives 51.6%. The business gained 3.1 percentage points of group sales while the other two segments also grew in dollars.",
+        "The filing describes an aircraft life commonly estimated at 25 to 30 years. Over that time operators can retire aircraft early, reduce flying or change maintenance practices. A long potential replacement cycle creates opportunities for parts sales without committing the operator to purchase a fixed quantity today."
+      ]
+    },
+    {
+      "h": "The TDG cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2026 net profit of $2,107 million. Keep its sign when dividing by $10,557 million in revenue. The result is a 19.96% net margin. Next, substitute operating cash flow of $2,187 million in the numerator. The cash margin comes to 20.72%.",
+        "Divide 2,187 by 2,107 to get 1.04 dollars of operating cash for each dollar of net profit. The gap of $80 million is operating cash less net income. Compare <a href=\"/defense/ge/\">GE Aerospace</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2026 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "2,107 ÷ 10,557",
+            "19.96%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "2,187 ÷ 10,557",
+            "20.72%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "2,187 − (2,107)",
+            "$80 million"
+          ],
+          [
+            "Difference between the two margins",
+            "20.72% minus 19.96%",
+            "0.76 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did TDG generate or use cash?",
+      "paras": [
+        "The March quarter generated just $135 million in operations compared with $832 million in the opening quarter. Both recorded positive sales and cash. The sharp movement in their ratio deserves more attention than the small residual between rounded annual and quarterly sales figures.",
+        "The largest spread within FY2026 runs from $135 million in Q2 to $832 million in Q1, a difference of $697 million. Over the same pair of quarters sales moved from $2,544 million to $2,285 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-10-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-12-27",
+            "2,285",
+            "832",
+            "36.41%",
+            "832"
+          ],
+          [
+            "Q2 ended 2026-03-28",
+            "2,544",
+            "135",
+            "5.31%",
+            "967"
+          ],
+          [
+            "Q3 ended 2026-06-27",
+            "2,741",
+            "724",
+            "26.41%",
+            "1,691"
+          ],
+          [
+            "Q4 ended 2026-09-30",
+            "2,988",
+            "496",
+            "16.60%",
+            "2,187"
+          ],
+          [
+            "FY2026 filing",
+            "10,557",
+            "2,187",
+            "20.72%",
+            "2,187"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2026-09-30 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#TDG\">TDG quarterly filings</a> and select the period ending 2026-06-27. Adding the first three cash observations gives $1,691 million. Subtract that nine-month flow from $2,187 million in the annual statement. The implied closing quarter contributes $496 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "The four displayed TDG sales figures add to $10,558 million. Annual less quarterly revenue is -$1 million. Keep that residual visible at the reported precision. The annual denominator here remains $10,557 million."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is every proprietary sale a replacement?",
+      "a": "No. The original aircraft manufacturer can also purchase a proprietary component. The product and customer classifications overlap."
+    },
+    {
+      "q": "Which fiscal year belongs in a 2025 peer total?",
+      "a": "Use the September 2025 annual period. The current September 2026 filing is a separate vintage."
+    },
+    {
+      "q": "Which dates belong to TDG fiscal 2026?",
+      "a": "The year runs from 2025-10-01 through 2026-09-30. The annual filing reached the SEC on 2026-11-10."
+    },
+    {
+      "q": "Can I use the TDG cash figure as free cash flow?",
+      "a": "No. The $2,187 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "TransDigm Group FY2026 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "TDG third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000053/0001260221-26-000053-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "slug": "rtx",
+  "title": "RTX: How engine service changes the order book",
+  "updated": "2026-12-21",
+  "metaDescription": "Check RTX fiscal 2025 sales, net margin and cash flow quarter by quarter. Rebuild the closing period and compare backlog with annual sales.",
+  "sections": [
+    {
+      "h": "How engine service changes the order book",
+      "paras": [
+        "RTX supplies airline and aircraft manufacturers through Collins Aerospace and Pratt & Whitney and serves government customers through businesses including Raytheon. Those customers commit to very different kinds of purchases. A contract for replacement parts can be fulfilled with a shipment. A long engine service agreement may generate activity across many visits to maintenance shops.",
+        "To understand exposure to the installed fleet, start with the terms of service and the availability of repair capacity. An aircraft waiting for an engine can create substantial demand for work while simultaneously making it harder for the supplier to meet its existing commitments."
+      ]
+    },
+    {
+      "h": "Where inspection costs enter the picture",
+      "paras": [
+        "Pratt & Whitney identified a powder metal condition that required accelerated inspections for certain PW1100G-JM engine parts. A shorter interval brings work into the shop sooner. If parts or repair slots are scarce, the extra demand can lengthen queues. The filing identifies execution of the maintenance ramp and supplier performance as risks.",
+        "Compare that exposure with Collins, whose 2025 net sales reached $30,196 million against $28,284 million in 2024. The $1,912 million increase is measured on the segment’s own sales basis. It cannot establish how much cash the engine business required for inspections or how much compensation affected airline customers."
+      ]
+    },
+    {
+      "h": "How large is backlog relative to sales?",
+      "paras": [
+        "In billions of dollars the year-end split was 42 at Collins, 151 at Pratt & Whitney and 75 at Raytheon. Pratt represented about 56% of the total. The prior year split was 36, 119 and 63 respectively.",
+        "At 2025-12-31, RTX reported $268,000 million in backlog. Scale that balance by the $88,603 million of sales earned over fiscal 2025. The calculation is 268,000 ÷ 88,603 = 3.02 times annual revenue. At half that historical sales pace the same balance would represent 6.05 years of work. Both are scale comparisons. Neither assigns a delivery date to an order.",
+        "Subtract $119 billion from $151 billion and compare the $32 billion increase with the group’s $50 billion rise. Pratt accounted for about 64% of the change. That share of growth exceeds its share of the ending balance. Large multiyear engine commitments can affect both measures."
+      ]
+    },
+    {
+      "h": "The RTX cash test in three steps",
+      "paras": [
+        "Begin with the fiscal 2025 net profit of $6,732 million. Keep its sign when dividing by $88,603 million in revenue. The result is a 7.60% net margin. Next, substitute operating cash flow of $10,567 million in the numerator. The cash margin comes to 11.93%.",
+        "Divide 10,567 by 6,732 to get 1.57 dollars of operating cash for each dollar of net profit. The gap of $3,835 million is operating cash less net income. Compare <a href=\"/defense/ge/\">GE Aerospace</a> on the <a href=\"/defense/#common\">common fiscal year scoreboard</a> before interpreting any difference as a feature of the business."
+      ],
+      "table": {
+        "headers": [
+          "FY2025 measure",
+          "Calculation in USD millions",
+          "Result"
+        ],
+        "rows": [
+          [
+            "Net margin on reported sales",
+            "6,732 ÷ 88,603",
+            "7.60%"
+          ],
+          [
+            "Operating cash per sales dollar",
+            "10,567 ÷ 88,603",
+            "11.93%"
+          ],
+          [
+            "Operating cash less signed earnings",
+            "10,567 − (6,732)",
+            "$3,835 million"
+          ],
+          [
+            "Difference between the two margins",
+            "11.93% minus 7.60%",
+            "4.33 percentage points"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "When did RTX generate or use cash?",
+      "paras": [
+        "RTX earned more than half of annual sales in the second half and generated $8,804 million in operating cash then. The corresponding first-half amount was $1,763 million. A forecast built by doubling first-half collections would miss most of that year’s actual cash generation.",
+        "The largest spread within FY2025 runs from $458 million in Q2 to $4,639 million in Q3, a difference of $4,181 million. Over the same pair of quarters sales moved from $21,581 million to $22,478 million. Read the two series together. The cash column measures what passed through operations during each period. Its running total starts at zero on 2025-01-01 and excludes financing and investing flows."
+      ],
+      "table": {
+        "headers": [
+          "Fiscal period",
+          "Sales ($M)",
+          "Operating cash ($M)",
+          "Cash / sales",
+          "Cumulative cash ($M)"
+        ],
+        "rows": [
+          [
+            "Q1 ended 2025-03-31",
+            "20,306",
+            "1,305",
+            "6.43%",
+            "1,305"
+          ],
+          [
+            "Q2 ended 2025-06-30",
+            "21,581",
+            "458",
+            "2.12%",
+            "1,763"
+          ],
+          [
+            "Q3 ended 2025-09-30",
+            "22,478",
+            "4,639",
+            "20.64%",
+            "6,402"
+          ],
+          [
+            "Q4 ended 2025-12-31",
+            "24,238",
+            "4,165",
+            "17.18%",
+            "10,567"
+          ],
+          [
+            "FY2025 filing",
+            "88,603",
+            "10,567",
+            "11.93%",
+            "10,567"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Rebuilding the 2025-12-31 close",
+      "paras": [
+        "Open the <a href=\"/defense/financials/#RTX\">RTX quarterly filings</a> and select the period ending 2025-09-30. Adding the first three cash observations gives $6,402 million. Subtract that nine-month flow from $10,567 million in the annual statement. The implied closing quarter contributes $4,165 million. Adding a cumulative figure to a standalone quarter without checking the dates would count some activity twice.",
+        "As a cross-check, the four RTX revenue amounts total $88,603 million. The closing quarter accounts for 27.36% of the year. Multiplying its sales by four instead would give $96,952 million, a difference of $8,349 million from the actual fiscal total."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does Raytheon publish these consolidated numbers separately?",
+      "a": "Raytheon is a segment in this filing. RTX is the reporting company whose shares and consolidated statements are tracked here."
+    },
+    {
+      "q": "Did all three order balances grow?",
+      "a": "Yes. The reported increases were $6 billion at Collins, $32 billion at Pratt and $12 billion at Raytheon."
+    },
+    {
+      "q": "Which dates belong to RTX fiscal 2025?",
+      "a": "The year runs from 2025-01-01 through 2025-12-31. The annual filing reached the SEC on 2026-02-06."
+    },
+    {
+      "q": "Can I use the RTX cash figure as free cash flow?",
+      "a": "No. The $10,567 million figure is cash from operations. Capital spending still needs to be accounted for under a specified free cash flow definition."
+    }
+  ],
+  "sources": [
+    {
+      "title": "RTX Corporation FY2025 Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/rtx-20251231.htm",
+      "publisher": "SEC"
+    },
+    {
+      "title": "RTX third quarter Form 10-Q and financial exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182925000042/0000101829-25-000042-index.htm",
+      "publisher": "SEC"
+    }
+  ]
+}
