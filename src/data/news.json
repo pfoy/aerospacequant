@@ -1,5 +1,97 @@
 [
   {
+    "slug": "nasa-launches-excite-exoplanet-telescope-balloon-to-127000-feet",
+    "title": "NASA Launches EXCITE Exoplanet Telescope Balloon to 127,000 Feet",
+    "excerpt": "NASA opened its 2026-2027 Antarctic Long-Duration Balloon campaign from McMurdo Station, lifting the EXCITE infrared exoplanet telescope to 127,000 feet to map hot-Jupiter atmospheres continuously.",
+    "category": "Launch & Exploration",
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-21T14:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasa-launches-excite-exoplanet-telescope-balloon-to-127000-feet.jpg",
+    "imageAlt": "NASA scientific balloon lifting off from the Ross Ice Shelf near McMurdo Station in Antarctica",
+    "imageCredit": "NASA",
+    "tags": [
+      "NASA",
+      "EXCITE",
+      "Antarctica",
+      "Scientific Balloons",
+      "Exoplanets",
+      "Goddard Space Flight Center"
+    ],
+    "keyTakeaways": [
+      "NASA announced on December 21 that the first flight of its 2026-2027 Antarctic Long-Duration Balloon campaign reached a float altitude of roughly 127,000 feet above Earth's surface.",
+      "Carrying the Exoplanet Climate Infrared Telescope (EXCITE), the balloon lifted off near the National Science Foundation's McMurdo Station on the Ross Ice Shelf at 9:50 a.m. NZDT on December 19 (20:50 UTC December 18).",
+      "EXCITE uses phase-resolved infrared spectroscopy to observe tidally locked hot-Jupiter exoplanets across their entire orbits, tracking heat circulation and water, methane, and carbon dioxide signatures.",
+      "Continuous polar daylight and non-setting southern stars allow EXCITE to monitor target orbits uninterrupted, complementing scarce observing time on the Hubble and James Webb space telescopes."
+    ],
+    "body": [
+      "NASA has opened its 2026-2027 Antarctic Long-Duration Balloon campaign with the launch of the Exoplanet Climate Infrared Telescope (EXCITE), lifting the stratospheric observatory to a float altitude of approximately 127,000 feet above Earth's surface, the agency announced on December 21.",
+      "The balloon lifted off from NASA's Long Duration Balloon Facility near the U.S. National Science Foundation's McMurdo Station on the Ross Ice Shelf at 9:50 a.m. NZDT on Saturday, December 19 (3:50 p.m. EST / 20:50 UTC on Friday, December 18). Managed by NASA's Columbia Scientific Balloon Facility, the flight follows communications testing completed earlier in December and a 2024 test flight.",
+      "Operating in the thin upper stratosphere above more than 99 percent of Earth's atmosphere, EXCITE is built to perform phase-resolved infrared spectroscopy on 'hot Jupiters,' gas giant exoplanets orbiting close to their host stars every few days. Because these worlds are tidally locked with one hemisphere permanently facing their star, tracking infrared light throughout a full orbit reveals how heat circulates from the dayside to the cooler nightside and maps atmospheric molecules including water, methane, and carbon dioxide.",
+      "Dedicated full-orbit exoplanet surveys are rare on space-based flagship observatories because telescope time is heavily oversubscribed. NASA noted that a 2014 survey of exoplanet WASP-43 b required 60 hours on the Hubble Space Telescope and 46 hours on the retired Spitzer Space Telescope to map a single 22-hour planetary day. Near the South Pole, target stars do not set during the austral summer, giving EXCITE uninterrupted access to roughly 20 continuously visible exoplanet candidates.",
+      "EXCITE leads a broader 2026-2027 austral summer campaign from McMurdo Station that also includes planned stratospheric payloads such as ADAPT and BALBOA, providing NASA with lower-cost, rapid-turnaround astrophysics and heliophysics flight opportunities alongside orbital missions."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "NASA EXCITE 2026-2027 Antarctic Long-Duration Balloon mission profile",
+          "headers": [
+            "Mission Parameter",
+            "Verified Specification"
+          ],
+          "rows": [
+            [
+              "Payload",
+              "EXCITE (Exoplanet Climate Infrared Telescope)"
+            ],
+            [
+              "Launch site",
+              "NASA Long Duration Balloon Facility, Ross Ice Shelf near McMurdo Station"
+            ],
+            [
+              "Liftoff time",
+              "Dec. 19, 2026 at 9:50 a.m. NZDT (Dec. 18, 20:50 UTC)"
+            ],
+            [
+              "Float altitude",
+              "~127,000 feet (~38.7 km) above Earth's surface"
+            ],
+            [
+              "Lead science center",
+              "NASA Goddard Space Flight Center (PI Peter Nagler)"
+            ],
+            [
+              "Science method & targets",
+              "Phase-resolved infrared spectroscopy of ~20 continuously visible hot-Jupiter candidates"
+            ]
+          ],
+          "source": "NASA Scientific Balloons Blog (Dec. 21, 2026) and NASA Science EXCITE mission brief"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The EXCITE mission is designed to watch a planet the entire time it orbits its star. The infrared data it collects can help us construct a three-dimensional picture of the world's temperature and atmosphere.",
+          "attribution": "Peter Nagler, EXCITE Principal Investigator, NASA Goddard Space Flight Center",
+          "source": "NASA Science"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Scientific Balloons Blog: NASA Launches First Balloon of 2026-2027 Antarctic Season",
+        "url": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/"
+      },
+      {
+        "label": "NASA Science: EXCITE Balloon Mission Ready for Antarctic Flight",
+        "url": "https://science.nasa.gov/missions/scientific-balloons/nasas-excite-balloon-mission-ready-for-antarctic-flight/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000153"
+  },
+  {
     "slug": "senate-confirms-david-miller-space-command-50-47-en-bloc-vote",
     "title": "Senate Confirms David Miller to Lead Space Command in 50-47 En Bloc Vote",
     "category": "Defense Programs & Contracts",
@@ -1249,7 +1341,7 @@
       "The agreement also narrows state oversight to performance testing and a narrow category of 'Zero Outlay Records.' Sections 6.2 and 6.4 cap state document requests at one per 12 months unless noncompliance is already documented, with 30 days for the operator to respond. If Starlink falls short of BEAD's minimum speeds of 100 Mbps download, 20 Mbps upload, and 100 milliseconds or less latency, Sections 9.1 through 9.3 make reverting those locations to BEAD-eligible status the state's exclusive remedy, barring fines, damages, or claims on security.",
       "Starlink has indicated it will forfeit BEAD locations in states that decline the zero-outlay template, clearing the way for Nebraska and Minnesota to re-solicit bids from fiber, fixed-wireless, or competing satellite providers. Washington State is also holding off on a decision while watching how early movers handle the rebidding process, according to Broadband Breakfast.",
       "Reopening those rural territories still carries a steep commercial hurdle. Fiber Broadband Association CEO Gary Bolton has noted that states declining the zero-outlay deal face federal pressure to award replacement projects at costs comparable to Starlink's original bids, a threshold that is difficult for rural fiber builds to match without supplemental state funding.",
-      "For SpaceX, the state-level pushback compounds rising congressional scrutiny after 13 Senate Democrats sent an oversight letter on December 18 challenging NTIA's rule changes. With all 56 state and territory BEAD final proposals already approved by NTIA earlier in 2026, the next wave of state contract decisions in early 2027 will determine how much of Starlink's 476,000-location rural footprint converts into long-term BEAD commitments versus contested re-bids."
+      "For SpaceX, the state-level pushback compounds rising congressional scrutiny after 13 Senate Democrats sent an oversight letter on December 17 challenging NTIA's rule changes. With all 56 state and territory BEAD final proposals already approved by NTIA earlier in 2026, the next wave of state contract decisions in early 2027 will determine how much of Starlink's 476,000-location rural footprint converts into long-term BEAD commitments versus contested re-bids."
     ],
     "exhibits": [
       {
