@@ -1,5 +1,223 @@
 [
   {
+    "slug": "peru-signs-39-5m-thales-deal-for-515-km-ground-master-400-alpha-radar",
+    "title": "Peru Signs $39.5M Thales Deal for 515-Km Ground Master 400 Alpha Radar",
+    "excerpt": "The Peruvian Air Force formalized a contract with Thales for a mobile Ground Master 400 Alpha 3D AESA radar with a 515-kilometer detection range after beating Lockheed Martin and Indra.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T11:46:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/peru-thales-gm400-radar.jpg",
+    "imageAlt": "Mobile long-range 3D AESA air surveillance radar deployed on an Andean mountain ridge",
+    "imageCredit": "AerospaceQuant illustration",
+    "tags": [
+      "Thales",
+      "Peru",
+      "Air Defense",
+      "Radar",
+      "GM400 Alpha",
+      "AESA",
+      "Defense Contracts"
+    ],
+    "keyTakeaways": [
+      "Peru formalized its Ground Master 400 Alpha radar contract with Thales on Dec. 21, 2026, following an October procurement award valued at roughly $39.5 million.",
+      "The mobile 3D AESA radar tracks targets from low-flying drones to fighter aircraft out to 515 kilometers (320 miles) and deploys from a 20-foot container in under an hour.",
+      "The purchase replaces legacy 1970s-era sensors and pairs with Peru's December 2026 deal for 24 Lockheed Martin F-16 Block 70 fighters."
+    ],
+    "body": [
+      "The Peruvian Air Force has formalized a contract with French defense electronics maker Thales for a mobile Ground Master 400 Alpha (GM400a) long-range air surveillance radar, advancing Lima's effort to rebuild national airspace monitoring across coastal, Andean, and Amazonian terrain. The signing follows an October 2026 selection by Peru's Armed Forces Procurement Agency (ACFFAA), which awarded the roughly $39.5 million contract to Thales ahead of rival bids from Lockheed Martin and Spain's Indra.",
+      "Built around a digital 3D active electronically scanned array (AESA) antenna, the GM400a carries an instrumented detection range of up to 515 kilometers (320 miles). Thales says the Alpha variant delivers five times the data-processing power of earlier Ground Master generations, incorporates built-in cyber protections, and is designed to track simultaneous air targets ranging from small, low-altitude tactical drones to high-speed fighter aircraft and missiles.",
+      "Mobility was a decisive requirement for Peru, where steep Andean mountain chains and dense Amazon jungle limit the coverage of fixed radar installations. Housed inside a standard 20-foot ISO container with an integrated lifting system, the truck-mounted radar can be transported to remote ridgelines and brought into continuous operation in less than an hour. It also plugs into Thales' SkyDefender layered air and missile defense command-and-control architecture.",
+      "The new sensor begins retiring legacy Peruvian air surveillance radars dating back to the late 1970s that cannot link into modern automated air-control networks. It arrives alongside a broader combat aviation overhaul in Lima after Peru finalized an agreement earlier this month to acquire 24 Lockheed Martin F-16 Block 70 fighter jets.",
+      "For Thales, the Peruvian order adds to an installed base of more than 130 GM400a radars delivered across 25 countries and over 300 Ground Master family systems operating in more than 35 nations. Thales Land and Air Systems executive vice president Herve Dammann said the company has expanded factory capacity to meet surging global air-defense demand, shortening radar delivery timelines to months."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Peruvian Air Force Ground Master 400 Alpha Contract Profile",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Customer / Procurement Agency",
+              "Peruvian Air Force (FAP) / ACFFAA"
+            ],
+            [
+              "Prime Contractor",
+              "Thales (selected over Lockheed Martin and Indra)"
+            ],
+            [
+              "Estimated Contract Value",
+              "~$39.5 million (Oct. 2026 award; formalized Dec. 21, 2026)"
+            ],
+            [
+              "Radar Architecture",
+              "Digital 3D AESA; 5x processing power vs. prior generation"
+            ],
+            [
+              "Instrumented Detection Range",
+              "Up to 515 km (320 miles)"
+            ],
+            [
+              "Deployment & Mobility",
+              "20-ft ISO container, truck-mounted, operational in <1 hour"
+            ],
+            [
+              "C2 Integration",
+              "Compatible with Thales SkyDefender layered air defense"
+            ],
+            [
+              "Global Installed Base",
+              "130+ GM400a radars in 25 countries (300+ Ground Master family)"
+            ]
+          ],
+          "source": "Thales / Defence Industry Europe / The Defense Post (Dec. 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "With this strategic acquisition, the Peruvian Air Force takes a decisive step toward restoring and consolidating its aerospace control capabilities across the national territory. Thanks to the long-range coverage of the GM400a, capable of monitoring up to 515 kilometers and adapting to Peru's complex coastal, Andean, and Amazonian geography, the institution significantly strengthens its sovereignty and airspace situational awareness.",
+          "attribution": "Col. Eugenio Sanchez Casabona, Commander, Peruvian Air Force Air Defense Group"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thales Press Release: Peru Air Force GM400 Alpha Contract (Dec. 21, 2026)",
+        "url": "https://www.thalesgroup.com/en/news-centre/press-releases/thales-signs-contract-peruvian-air-force-strengthen-countrys-air"
+      },
+      {
+        "label": "Defence Industry Europe: Thales Signs Contract With Peruvian Air Force (Dec. 2026)",
+        "url": "https://defence-industry.eu/thales-signs-contract-with-peruvian-air-force-for-ground-master-400-alpha-long-range-surveillance-radar/"
+      },
+      {
+        "label": "The Defense Post: Peru Signs for Thales Long-Range Radar (Dec. 22, 2026)",
+        "url": "https://www.thedefensepost.com/2026/12/22/peru-thales-long-range-radar/"
+      }
+    ]
+  },
+  {
+    "slug": "federal-register-opens-jan-21-comment-window-on-nasa-x-59-noise-surveys",
+    "title": "Federal Register Opens Jan. 21 Comment Window on NASA X-59 Noise Surveys",
+    "excerpt": "NASA published a Dec. 22 Federal Register notice opening a 30-day public comment period through Jan. 21, 2027, for up to five U.S. community noise surveys tied to X-59 quiet supersonic research flights.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T11:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/federal-register-opens-jan-21-comment-window-on-nasa-x-59-noise-surveys.jpg",
+    "imageAlt": "NASA X-59 quiet supersonic research aircraft in flight with an F/A-18 chase aircraft",
+    "imageCredit": "NASA/Jim Ross",
+    "tags": [
+      "NASA",
+      "X-59",
+      "Quesst",
+      "Supersonic",
+      "Federal Register",
+      "FAA",
+      "Aviation Regulation"
+    ],
+    "keyTakeaways": [
+      "NASA filed Federal Register Document 2026-26081 (91 FR 84696) on Dec. 22, 2026, setting a Jan. 21, 2027 deadline for public comments on its X-59 community noise survey plan.",
+      "The agency plans up to five community overflight surveys across the contiguous United States, running up to two surveys per year with 1,000 respondents each.",
+      "Each participant will log roughly 175 responses over a 30-day window via web link or mobile app, generating about 240,000 annual responses to inform FAA and international overland supersonic rules."
+    ],
+    "body": [
+      "NASA opened a 30-day federal public comment window on Dec. 22, 2026, for the nationwide community noise surveys that will evaluate whether its X-59 quiet supersonic research aircraft can support lifting the U.S. ban on overland supersonic passenger flights. Published in the Federal Register as Document 2026-26081 (NASA Document Number 26-063, 91 FR 84696), the Paperwork Reduction Act notice sets a Jan. 21, 2027 deadline for written comments to the Office of Management and Budget.",
+      "Commercial supersonic flight over land remains prohibited across the United States and most international jurisdictions because conventional sonic booms disrupt communities on the ground. Under the Quesst mission, NASA and contractor Lockheed Martin shaped the X-59 airframe to replace sharp sonic booms with quieter acoustic thumps, and the upcoming surveys are designed to measure real-world public acceptability before regulators consider revising federal and international noise standards.",
+      "According to the Dec. 22 filing, NASA plans to conduct up to five Community Surveys in different regions of the contiguous United States, executing up to two surveys per year. Each campaign is scoped for 1,000 respondents who will submit approximately 175 responses per person over a 30-day flight window, with prompts occurring up to six times per day alongside daily summary questionnaires. NASA estimates roughly 240,000 annual responses at an average of one minute per response, totaling about 4,000 annual burden hours across participants.",
+      "Participants selected from overflown communities will receive postal mailings inviting them to report perceived sound levels either through a direct web URL or an optional NASA mobile application. Before requesting formal OMB approval under control series 2700-xxxx, NASA validated the logistics without aircraft overflights and drew methodology lessons from two earlier field tests: a smaller military community study at Edwards Air Force Base in California and a larger urban test in Galveston, Texas.",
+      "NASA emphasized in the filing that data from the Edwards and Galveston field trials were strictly for refining survey methodology rather than supporting regulatory changes. Once OMB clears the new collection after the Jan. 21, 2027 comment cutoff, the five-community X-59 dataset will form the empirical record NASA delivers to the Federal Aviation Administration and the International Civil Aviation Organization to evaluate a noise-based standard for overland supersonic aviation."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "NASA X-59 Community Noise Survey Parameters (FR Doc. 2026-26081)",
+          "headers": [
+            "Parameter",
+            "Filing Detail"
+          ],
+          "rows": [
+            [
+              "Federal Register Citation",
+              "91 FR 84696 (NASA Document No. 26-063)"
+            ],
+            [
+              "Publication Date / Comment Deadline",
+              "Dec. 22, 2026 / Jan. 21, 2027 (30 days)"
+            ],
+            [
+              "Planned Survey Scope",
+              "Up to 5 communities across contiguous U.S."
+            ],
+            [
+              "Annual Cadence",
+              "Up to 2 Community Surveys per year"
+            ],
+            [
+              "Respondents per Survey",
+              "1,000 individuals and households"
+            ],
+            [
+              "Response Frequency",
+              "~175 per respondent over ~30 days (up to 6x/day)"
+            ],
+            [
+              "Estimated Annual Volume",
+              "~240,000 responses (~4,000 burden hours)"
+            ],
+            [
+              "Collection Channels",
+              "Mailed invite to direct web URL or mobile app"
+            ]
+          ],
+          "source": "Federal Register / NASA PRA Notice 2026-26081 (Dec. 22, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Path From Federal Register Notice to Overland Supersonic Rulemaking",
+          "items": [
+            {
+              "date": "Prior Field Tests",
+              "label": "Methodology trials completed at Edwards AFB, Calif., and Galveston, Texas, plus a non-flight survey process check."
+            },
+            {
+              "date": "Dec. 22, 2026",
+              "label": "NASA publishes 30-day Paperwork Reduction Act notice (91 FR 84696) for OMB review."
+            },
+            {
+              "date": "Jan. 21, 2027",
+              "label": "Public comment window closes on reginfo.gov; comments summarized for OMB clearance."
+            },
+            {
+              "date": "Post-OMB Approval",
+              "label": "NASA executes up to five 30-day X-59 overflight surveys (up to two per year) to supply acoustic acceptability data to the FAA and ICAO."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: NASA Notice of Information Collection (FR Doc. 2026-26081, Dec. 22, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26081/name-of-information-collection-community-surveys-on-noise-from-a-supersonic-plane"
+      },
+      {
+        "label": "Federal Register Full Text HTML (91 FR 84696)",
+        "url": "https://www.federalregister.gov/documents/full_text/html/2026/12/22/2026-26081.html"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/AFRC2025-0168-025"
+  },
+  {
     "slug": "nasa-wants-houston-mission-control-not-vendors-in-command-of-moon-base",
     "title": "NASA Wants Houston Mission Control, Not Vendors, in Command of Moon Base",
     "category": "Launch & Exploration",
