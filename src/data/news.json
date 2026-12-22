@@ -10045,26 +10045,27 @@
   },
   {
     "slug": "ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite",
-    "title": "Ariane 6 Slips Metop-SG B1 Weather Satellite Launch to Dec. 23 on Winds",
+    "title": "Ariane 6 Delays Metop-SG B1 Weather Satellite Launch to Early January",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-17T11:20:00Z",
     "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "Photorealistic night scene of a tall white two-booster rocket standing on a tropical coastal launch pad, lit by floodlights, low clouds and humid air, dense green jungle around the pad, calm and still before launch, no people, no text, no logos, no insignia, no flags",
     "imageAlt": "Illustration: a floodlit rocket on a jungle launch pad at night before liftoff",
-    "excerpt": "Ariane 6 flight VA272 with EUMETSAT's Metop-SG B1 now targets 00:36 UTC on Dec. 22 after high-altitude winds, following the Dec. 18 scrub for a technical event.",
+    "excerpt": "Ariane 6 flight VA272 with EUMETSAT's Metop-SG B1 is postponed to early January 2027 after a ground equipment problem, ESA said Dec. 22, following three slips.",
     "keyTakeaways": [
-      "Launch Library 2 now lists Ariane 6 VA272 with Metop-SG B1 for NET 00:36 UTC Dec. 23, 2026, after a second high-altitude-winds delay.",
+      "ESA said Dec. 22 that Ariane 6 VA272 with Metop-SG B1 is postponed to early January 2027 after a technical event affecting the launcher's ground support means; no new date yet.",
       "Update (Dec 18): Arianespace stopped the Ariane 6 VA272 synchronous sequence after a \"technical event\" and rescheduled the launch for no earlier than 00:36 UTC on December 20, 2026 (21:36 on December 19 in Kourou); rocket and satellite are safe.",
       "Airbus says the roughly four-ton satellite carries a scatterometer, radio occultation sounder, microwave imager, ice cloud imager and Argos-4, and will join Metop-SG A1 in a sun-synchronous orbit around 800 km up.",
       "Metop-SG covers the mid-morning orbit of the NOAA-EUMETSAT Joint Polar System, with NOAA's JPSS satellites in the afternoon orbit, according to NOAA."
     ],
     "body": [
+      "Update (Dec 22): Metop-SG B1 will not launch this year. ESA said on December 22 that, \"following a technical event affecting the launcher's ground support means,\" the launch has been postponed to early January 2027, with a new date to be announced. The Launch Library 2 record for flight VA272 shows Arianespace scrubbed the December 23 attempt at about 15:43 UTC on December 22 for a ground equipment issue, then at 20:03 UTC moved the mission to early January; the record now carries a to-be-determined date. It is the fourth slip since the first attempt was halted on December 18, after two delays for high-altitude winds. ESA's announcement gives no cause beyond the ground support event and says nothing about the satellite's condition; after the December 18 stop, Arianespace said rocket and satellite were safe.",
       "Update (Dec 21): Ariane 6 has slipped again. The Launch Library 2 record for flight VA272, updated at 19:45 UTC on December 21, now lists Metop-SG B1 for no earlier than 00:36 UTC on Wednesday, December 23 (21:36 on December 22 in Kourou), again citing high-altitude winds. It is the third postponement since the December 18 attempt was stopped, and the second in a row for winds over the Guiana Space Centre.",
       "Update (Dec 20): The December 20 attempt is off. The Launch Library 2 record for flight VA272, updated at 23:08 UTC on December 19 and citing an Arianespace post on X, now lists the launch for no earlier than 00:36 UTC on Tuesday, December 22 (21:36 on December 21 in Kourou), and gives high-altitude winds as the reason. Arianespace had not posted a newsroom release on the new date when we published. This is the second delay after the December 18 attempt was stopped by a technical event, described below.",
       "Earlier update (Dec 18): The first attempt did not fly. Arianespace said in a December 18 launch update that \"due to a technical event, the synchronous sequence has to be stopped,\" and that Ariane 6 and Metop-SG B1 were \"in stable and safe conditions.\" ESA also said the launch had been postponed. Arianespace has not described the technical event beyond saying it occurred on December 17 local time during the launch chronology. After analyses and checks, Arianespace rescheduled flight VA272 for 21:36 Kourou time on December 19, which is 00:36 UTC on Sunday, December 20 (01:36 in Paris). As of December 18, Launch Library 2 lists the same time, no earlier than 00:36 UTC on December 20, with status Go for Launch.",
       "Arianespace had targeted the launch of EUMETSAT's Metop-SG B1 weather satellite on an Ariane 6 from Europe's Spaceport in Kourou, French Guiana, at 00:36 UTC on December 18, 2026 (21:36 local time on December 17). Designated VA272, it is the eleventh flight of Ariane 6 and uses the two-booster Ariane 62 configuration, according to Arianespace.",
-      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff. For the new 00:36 UTC liftoff on December 22, that puts separation at about 01:41 UTC (AerospaceQuant's calculation from Arianespace's timeline).",
+      "Arianespace says the rocket will place the satellite in a sun-synchronous polar orbit at an altitude of around 800 km, about one hour and five minutes after liftoff.",
       "The satellite was developed under ESA's lead for EUMETSAT, which will operate it. Airbus, which built it, says the B-series satellite has a launch mass of around four tons and carries five payloads: a scatterometer, a radio occultation sounder, a microwave imager, an ice cloud imager and the Argos-4 data collection system. Each Metop-SG satellite has a nominal life of 7.5 years, extendable to 9.5 years, according to Airbus. B1 pairs with Metop-SG A1, which launched on August 13, 2025; ESA says the two operate in tandem, separated by 90 degrees.",
       "The launch matters for U.S. forecasting too. Under a 2015 agreement, NOAA and EUMETSAT set up a Joint Polar System in which the Metop-SG series covers the mid-morning orbit and NOAA's JPSS satellites cover the afternoon orbit, according to NOAA's satellite service, NESDIS. When the two agencies signed their long-term cooperation agreement in 2013, NOAA said the shared polar satellite data form the backbone of all medium-range weather forecasts in the United States and Europe.",
       "The flight follows ArianeGroup's appointment of Caroline Arnoux as interim Arianespace CEO, covered in AerospaceQuant's story on David Cavaillolès moving to Maiaspace, and a Commission official's statement that the EU signed a letter of agreement for 22 Ariane 6 launches to deploy IRIS².",
@@ -10072,7 +10073,11 @@
     ],
     "sources": [
       {
-        "label": "Launch Library 2: Ariane 62 | Metop-SG B1 launch record (updated Dec. 19, 2026)",
+        "label": "ESA: Watch live: MetOp-SG-B1 launch on Ariane 6 (updated Dec. 22, 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+      },
+      {
+        "label": "Launch Library 2: Ariane 62 | Metop-SG B1 launch record (updated Dec. 22, 2026)",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?search=Metop-SG%20B1"
       },
       {
@@ -10104,15 +10109,15 @@
         "url": "https://www.noaa.gov/media-release/noaa-eumetsat-sign-long-term-agreement-for-weather-climate-monitoring"
       },
       {
-        "label": "Launch Library 2: Ariane 62 | Metop-SG B1 launch record",
+        "label": "Launch Library 2: Ariane 62 | Metop-SG B1 launch record (updated Dec. 22, 2026)",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/"
       }
     ],
     "exhibits": [
       {
-        "after": 4,
+        "after": 5,
         "agenda": {
-          "title": "VA272 launch timeline (UTC, per Arianespace and Launch Library 2)",
+          "title": "VA272 launch timeline (UTC, per Arianespace, ESA and Launch Library 2)",
           "items": [
             {
               "date": "Dec 18",
@@ -10126,19 +10131,24 @@
             },
             {
               "date": "Dec 22",
-              "title": "Liftoff NET 00:36 UTC",
-              "detail": "21:36 Kourou time on Dec. 21, Ariane 62 flight VA272."
+              "title": "00:36 UTC attempt off for winds",
+              "detail": "Launch Library 2 moved the launch to 00:36 UTC on Dec. 23, again citing high-altitude winds."
             },
             {
               "date": "Dec 22",
-              "title": "Metop-SG B1 separation about 01:41 UTC",
-              "detail": "About one hour and five minutes after liftoff, into a roughly 800 km sun-synchronous orbit (AerospaceQuant's calculation)."
+              "title": "Scrubbed for ground equipment issue",
+              "detail": "Launch Library 2 logged the scrub at about 15:43 UTC, citing Arianespace."
+            },
+            {
+              "date": "Early Jan 2027",
+              "title": "New launch date to be announced",
+              "detail": "ESA said Dec. 22 the launch is postponed to early January 2027."
             }
           ]
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "quote": {
           "text": "...the addition of B1 will complete the instrument suite for this second generation of low-Earth orbit weather satellites.",
           "attribution": "Marc Steckling",
@@ -10148,7 +10158,7 @@
     ],
     "image": "/images/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-21T20:38:28Z"
+    "updatedAt": "2026-12-22T20:40:10Z"
   },
   {
     "slug": "nasas-muse-solar-mission-targets-late-2027-falcon-9-launch-from-vandenberg",
