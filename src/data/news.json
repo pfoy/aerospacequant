@@ -1,5 +1,145 @@
 [
   {
+    "slug": "florida-flies-64-launches-in-2026-down-41-percent-from-2025s-record-109",
+    "title": "Florida Flies 64 Launches in 2026, Down 41% From 2025's Record 109",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-22T19:43:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Florida's 2026 launch count closed at 64 after the Dec. 19 Amazon Leo flight, down from 109 in 2025. Florida Starlink launches fell from 73 to 33 after SpaceX moved them to Starship.",
+    "keyTakeaways": [
+      "Spectrum News reported that the Dec. 19 Falcon 9 Amazon Leo LF-04 launch was Florida's last of 2026, for 64 liftoffs against 109 in 2025. Launch Library 2 counts the same 64 and 109, a drop of about 41%.",
+      "Starlink explains most of the gap: Launch Library 2 lists 33 Florida Starlink launches in 2026 versus 73 in 2025. SpaceX's Kiko Dontchev said Aug. 25 was the last planned Falcon 9 Starlink launch from Florida.",
+      "No Florida launch remains on the Launch Library 2 manifest before Dec. 31. The next is ULA's Atlas V Starliner-1, no earlier than 19:35 UTC on Jan. 19, 2027."
+    ],
+    "body": [
+      "Florida's Space Coast closed 2026 with 64 orbital launches, down about 41% from the record 109 in 2025. Spectrum News reported that SpaceX's Falcon 9 launch of 24 Amazon Leo satellites on mission LF-04 (/news/falcon-9-targets-dec-19-liftoff-for-24-amazon-leo-satellites-at-pad-40/), which lifted off from Space Launch Complex 40 at 11:18 UTC on December 19, was the last Florida launch of the year, bringing the total to 64 liftoffs. Launch Library 2, the open launch database, counts the same totals for Cape Canaveral Space Force Station and Kennedy Space Center: 64 launches in 2026 and 109 in 2025.",
+      "The year is final. As of December 22, the next Florida launch on the Launch Library 2 manifest is United Launch Alliance's Atlas V Starliner-1 mission, no earlier than 19:35 UTC on January 19, 2027.",
+      "SpaceX still flew most of what left Florida: 53 Falcon 9 and 3 Falcon Heavy launches, or 56 of 64, according to Launch Library 2. In 2025 it flew 101 Falcon 9 launches from the state. United Launch Alliance flew four Atlas V and two Vulcan missions, Blue Origin one New Glenn and NASA one SLS, Artemis II on April 1. Two Florida launches failed: New Glenn on April 19 and Vulcan's Amazon Leo LV-01 on November 15.",
+      "Starlink accounts for most of the decline. Launch Library 2 lists 33 Florida Starlink launches in 2026, down from 73 in 2025, a drop of 40 out of the 45-launch gap, by AerospaceQuant's calculation. On August 25, SpaceX Vice President of Launch Kiko Dontchev said that day's Starlink mission was \"the last planned Falcon 9 Starlink launch from Florida\" and that \"from here on, Starlink missions out of Florida will fly on Starship,\" as reported by Spectrum News and Aerospace Global News. Only 11 Florida launches followed in the rest of the year.",
+      "The national picture is similar. SpaceX flew 135 of the world's 295 orbital launches through mid-December, down from 165 in 2025, as AerospaceQuant reported (/news/spacex-flies-135-of-2026s-295-orbital-launches-down-from-165-in-2025/).",
+      "Launch Library 2's early 2027 Florida list includes Starship Flight 17, carrying Starlink satellites from the Starship pad at Launch Complex 39A, and New Glenn's Raven-1 mission from Launch Complex 36A. Neither has a firm date: the database lists them only for January and February 2027. Aerospace Global News reported that work is under way on Starship pads at Launch Complex 39A and Launch Complex 37.",
+      "Upcoming Florida flights are tracked on AerospaceQuant's Global Launch Manifest, which updates from Launch Library 2."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Florida orbital launches by vehicle, 2025 vs 2026 (Cape Canaveral SFS and Kennedy Space Center). Source: Launch Library 2, queried Dec. 22, 2026; 2026 includes two failures.",
+          "headers": [
+            "Vehicle",
+            "Provider",
+            "2025",
+            "2026"
+          ],
+          "rows": [
+            [
+              "Falcon 9",
+              "SpaceX",
+              "101",
+              "53"
+            ],
+            [
+              "Falcon Heavy",
+              "SpaceX",
+              "0",
+              "3"
+            ],
+            [
+              "Atlas V",
+              "United Launch Alliance",
+              "5",
+              "4"
+            ],
+            [
+              "Vulcan",
+              "United Launch Alliance",
+              "1",
+              "2"
+            ],
+            [
+              "New Glenn",
+              "Blue Origin",
+              "2",
+              "1"
+            ],
+            [
+              "SLS",
+              "NASA",
+              "0",
+              "1"
+            ],
+            [
+              "Total",
+              "",
+              "109",
+              "64"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "Florida launches: Starlink vs other missions",
+          "categories": [
+            "Starlink",
+            "All other missions"
+          ],
+          "series": [
+            {
+              "name": "2025",
+              "data": [
+                73,
+                36
+              ]
+            },
+            {
+              "name": "2026",
+              "data": [
+                33,
+                31
+              ]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Launches from Cape Canaveral SFS and Kennedy Space Center by mission name in Launch Library 2, Jan. 1 to Dec. 31 of each year, queried Dec. 22, 2026. Grouping by AerospaceQuant."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Spectrum News: SpaceX launches Amazon Leo LF-04, last Florida launch of 2026 (Dec. 18, 2026)",
+        "url": "https://spectrumnews1.com/ky/louisville/space/2026/12/18/spacex-amazon-leo-4"
+      },
+      {
+        "label": "Launch Library 2: Florida launches in 2026 (Cape Canaveral SFS and Kennedy, 64 records)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?net__gte=2026-01-01&net__lt=2027-01-01&location__ids=12,27&limit=100&mode=list"
+      },
+      {
+        "label": "Launch Library 2: Florida launches in 2025 (109 records)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/previous/?net__gte=2025-01-01&net__lt=2026-01-01&location__ids=12,27&limit=100&mode=list"
+      },
+      {
+        "label": "Launch Library 2: upcoming Florida launches",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/upcoming/?location__ids=12,27&limit=10"
+      },
+      {
+        "label": "Bay News 9 (Spectrum News): SpaceX to only launch Starlink satellites from Florida on Starship (Aug. 25, 2026)",
+        "url": "https://baynews9.com/fl/tampa/space/2026/08/25/spacex-to-only-launch-starlink-satellites-from-florida-on-starship"
+      },
+      {
+        "label": "Aerospace Global News: SpaceX ends Falcon 9 Starlink launches from Florida as Starship takes over (Aug. 26, 2026)",
+        "url": "https://aerospaceglobalnews.com/news/spacex-falcon-9-starlink-launches-florida-starship/"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide shot at sunset of an empty coastal rocket launch pad with a tall steel service tower and lightning masts standing over flat scrubland and marsh, a calm Atlantic shoreline and low clouds in the background, quiet and still with no rocket on the pad, no people, no text, no logos, no flags, no insignia, no numbers",
+    "imageAlt": "Illustration: empty coastal rocket launch pad with a steel service tower and lightning masts over marshland at sunset",
+    "image": "/images/florida-flies-64-launches-in-2026-down-41-percent-from-2025s-record-109-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "anduril-starts-demolition-at-3-7b-arsenal-2-submarine-yard-in-maryland",
     "title": "Anduril Starts Demolition at $3.7B Arsenal-2 Submarine Yard in Maryland",
     "category": "Defense Programs & Contracts",
