@@ -1,5 +1,251 @@
 [
   {
+    "slug": "anduril-starts-demolition-at-3-7b-arsenal-2-submarine-yard-in-maryland",
+    "title": "Anduril Starts Demolition at $3.7B Arsenal-2 Submarine Yard in Maryland",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-22T18:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot of a vast waterfront brownfield industrial site at dawn, a tracked demolition excavator pulling down the rusted steel frame of an old shed, piles of scrap steel and concrete rubble in the foreground, tall gantry cranes and flat grey bay water in the background under a pale winter sky, no people, no text, no logos, no flags, no insignia, no numbers",
+    "imageAlt": "Illustration: a demolition excavator tears down a rusted steel shed on a waterfront industrial site at dawn, with cranes and bay water behind it.",
+    "excerpt": "Anduril is demolishing buildings at Tradepoint Atlantic to clear the site for Arsenal-2, its Virginia-class submarine parts yard, WYPR reported Dec. 22. New construction is expected early in 2027.",
+    "keyTakeaways": [
+      "WYPR reported on Dec. 22, 2026 that Anduril is demolishing existing buildings at its Tradepoint Atlantic site in Sparrows Point after Baltimore County issued a demolition permit; new construction is expected to start early in 2027.",
+      "Arsenal-2 is a planned 2-million-square-foot yard for Virginia-class submarine components, backed by a $3.7 billion Anduril investment, with about 3,100 jobs, hiring from 2029 and initial operations in 2030.",
+      "Baltimore County approved a $210 million, 30-year personal property tax break on Nov. 2; the state's share of incentives still needs the Maryland General Assembly, with a package expected in the 2027 session."
+    ],
+    "body": [
+      "Anduril Industries has started work on Arsenal-2, its planned submarine-component shipyard at Tradepoint Atlantic in Sparrows Point, Maryland, WYPR reported on Tuesday, December 22, 2026. An Anduril spokesperson told the Baltimore public radio station that the company is demolishing some existing buildings on the site to make way for new construction, which is expected to begin early next year. Dakarai Turner, press secretary for Baltimore County Executive Julian Jones, said the county has issued Anduril a demolition permit.",
+      "The demolition is the first physical work at the site since the project was announced on October 6. Company officials said then that they wanted to break ground by the end of 2026. WYPR did not report a groundbreaking ceremony or a construction start date, and new building work has not yet begun.",
+      "Maryland Governor Wes Moore's office described Arsenal-2 in its October 6 release as a 2-million-square-foot software-defined shipyard backed by a $3.7 billion private investment from Anduril. DefenseScoop reported that Anduril's release put the Navy's contract at up to $2.9 billion, part of a combined $6.6 billion effort. WYPR has reported that the yard will build Virginia-class attack submarine components, starting with smaller parts such as torpedo tubes and moving to bows and sterns; the submarines themselves will be assembled elsewhere.",
+      "Anduril says it will hire about 3,100 people and hopes to open Arsenal-2 in 2030, with hiring getting under way the year before, according to WYPR. The company also confirmed to WYPR that \"in the far-off future\" it plans to build large-scale autonomous systems at the yard.",
+      "The public money is only partly in place. Maryland and Baltimore County committed to match up to 13% of the anticipated private investment, subject to approval by the Maryland General Assembly and the Baltimore County Council; on $3.7 billion that works out to about $481 million (AerospaceQuant's calculation, matching WYPR's October estimate, which Anduril did not confirm). The county council unanimously approved its piece, a personal property tax break of $210 million over 30 years, on November 2. A state incentive package is expected to be introduced in the General Assembly's 2027 session.",
+      "Jones, speaking at a council meeting on Monday, called the news welcome at a time of county budget strain but added a caution: \"We won't get a penny from Anduril for at least a year.\"",
+      "Arsenal-2 joins a wave of new US naval yard projects, alongside the Navy's 34-yard small boat contract (/news/us-navy-awards-40-contracts-to-34-yards-in-3-5b-small-boat-program/) and American Rheinmetall's planned Tampa frigate yard (/news/american-rheinmetall-plans-1700-job-tampa-frigate-shipyard-for-navy-bid/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Arsenal-2 key numbers. Sources: Maryland Governor's Office release (Oct. 6, 2026); DefenseScoop (Oct. 6, citing Anduril's release); WYPR (Oct. 6, Nov. 2 and Dec. 22, 2026). Incentive total is AerospaceQuant's calculation of 13% of $3.7B.",
+          "headers": [
+            "Item",
+            "Figure",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Anduril private investment",
+              "$3.7 billion",
+              "Governor's Office"
+            ],
+            [
+              "Navy contract",
+              "Up to $2.9 billion ($6.6 billion combined)",
+              "DefenseScoop, citing Anduril"
+            ],
+            [
+              "Facility size",
+              "2 million sq ft at Tradepoint Atlantic",
+              "Governor's Office; WYPR"
+            ],
+            [
+              "Permanent jobs",
+              "About 3,100; hiring from 2029",
+              "Governor's Office; WYPR"
+            ],
+            [
+              "State and county match",
+              "Up to 13% of investment (about $481M)",
+              "Governor's Office; AerospaceQuant calc."
+            ],
+            [
+              "County tax break",
+              "$210M over 30 years, approved Nov. 2",
+              "WYPR"
+            ],
+            [
+              "Site work",
+              "Demolition under way; construction early 2027",
+              "WYPR, Dec. 22"
+            ],
+            [
+              "Initial operations",
+              "2030",
+              "WYPR; DefenseScoop"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Arsenal-2 milestones",
+          "items": [
+            {
+              "date": "Oct 6, 2026",
+              "title": "Project announced",
+              "detail": "$3.7B Anduril investment at Tradepoint Atlantic, Sparrows Point."
+            },
+            {
+              "date": "Nov 2, 2026",
+              "title": "County tax break approved",
+              "detail": "Baltimore County Council votes unanimously for $210M over 30 years."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Demolition under way",
+              "detail": "County has issued a demolition permit; existing buildings coming down."
+            },
+            {
+              "date": "Early 2027",
+              "title": "New construction expected",
+              "detail": "State incentive package expected in the 2027 General Assembly session."
+            },
+            {
+              "date": "2029",
+              "title": "Hiring begins",
+              "detail": "Toward about 3,100 jobs."
+            },
+            {
+              "date": "2030",
+              "title": "Initial operations",
+              "detail": "Production to scale after opening."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "WYPR: Anduril starts work on Arsenal-2 in Baltimore County (Dec. 22, 2026)",
+        "url": "https://www.wypr.org/wypr-news/2026-12-22/anduril-starts-work-on-arsenal-2-in-baltimore-county"
+      },
+      {
+        "label": "Maryland Governor's Office: Anduril to invest $3.7B, create over 3,100 jobs (Oct. 6, 2026)",
+        "url": "https://governor.maryland.gov/news/press-releases/arsenal-2-expected-directly-or-indirectly-support-over-14000-jobs-total"
+      },
+      {
+        "label": "WYPR: Anduril shipyard cleared for launch by Baltimore County Council (Nov. 2, 2026)",
+        "url": "https://www.wypr.org/wypr-news/2026-11-02/anduril-shipyard-cleared-for-launch-by-baltimore-county-council"
+      },
+      {
+        "label": "WYPR: Anduril plans a shipyard and 3,100 jobs at Tradepoint Atlantic (Oct. 6, 2026)",
+        "url": "https://www.wypr.org/wypr-news/2026-10-06/anduril-plans-a-shipyard-and-3-100-jobs-at-tradepoint-atlantic-in-baltimore-county"
+      },
+      {
+        "label": "DefenseScoop: White House, Anduril announce new shipyard (Oct. 6, 2026)",
+        "url": "https://defensescoop.com/2026/10/06/white-house-anduril-announce-new-shipyard-baltimore-county/"
+      }
+    ],
+    "image": "/images/anduril-starts-demolition-at-3-7b-arsenal-2-submarine-yard-in-maryland-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "saab-wins-sek-1-1b-swedish-order-for-more-gripen-c-d-radars-and-upgrades",
+    "title": "Saab Wins SEK 1.1B Swedish Order for More Gripen C/D Radars and Upgrades",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-22T18:41:44Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "Illustration: a grey single-engine delta-wing fighter jet parked inside an open hangar at a snowy Nordic air base at dusk, with a radar nose cone on a maintenance stand beside it",
+    "imagePrompt": "Photorealistic wide shot of a grey single-engine delta-wing fighter jet with small front canards parked inside an open, brightly lit hangar at a snow-covered Nordic air base at dusk, a detached grey radar nose cone resting on a wheeled maintenance stand beside the aircraft, pine forest and low winter light in the background, no people, no text, no markings, no flags, no insignia, no numbers",
+    "excerpt": "Sweden's FMV ordered about SEK 1.1B ($104M) of new Gripen C/D functionality, weapons integration prep and extra radars from Saab on Dec. 21, adding to its 2023-2029 upgrade contract.",
+    "keyTakeaways": [
+      "Saab said on December 21, 2026 that Sweden's Defence Materiel Administration (FMV) ordered about SEK 1.1 billion, roughly $104 million at AerospaceQuant's conversion, of further Gripen C/D development.",
+      "The order buys new and updated functionality across several Gripen capabilities, preparations for weapons integration and an increased number of radar systems.",
+      "It is an addition to the Gripen C/D block-upgrade contract Saab signed with FMV in December 2022, worth about SEK 3.5 billion with a 2023-2029 contract period."
+    ],
+    "body": [
+      "Saab said on December 21, 2026 that Sweden's Defence Materiel Administration (FMV) has ordered about SEK 1.1 billion of further development work on the JAS 39 Gripen C/D fighter. At the European Central Bank's December 22 reference rates (about SEK 10.53 per dollar), that is roughly $104 million, an AerospaceQuant conversion. The money buys three things, according to Saab: new and updated functionality for several of Gripen's capabilities, preparations for weapons integration, and an increased number of radar systems.",
+      "The order is an addition to the existing contract for the Gripen C/D block upgrade. That contract, announced on December 16, 2022, was valued at about SEK 3.5 billion with a contract period of 2023-2029, and included options for FMV to order further capability enhancements. Saab said then that the upgrade covers a new engine version, a more effective electronic warfare system, an upgrade to Saab's latest fighter radar, new avionics that allow fast sensor software updates, and better interoperability with Gripen E. The December 21 release gives no separate delivery schedule, so the next milestone on record is the 2029 end of the base contract period.",
+      "\"With this order, we are ensuring that Gripen C/D remains relevant for many years to come and continues to meet our customers' needs,\" said Jonas Härmä, acting head of business unit Gripen at Saab.",
+      "At about SEK 1.1 billion, the new order is larger than any of the earlier follow-ons we found. Those in Saab's own releases include a SEK 308 million option call-off in April 2023 for maintenance development, studies and avionics computers; about SEK 220 million in 2023 for integrating the LDP15 laser designator pod; SEK 579 million in October 2023 for new development and simulation environments and support systems to harmonise C/D with Gripen E; and SEK 466 million in December 2024 for updates and studies of upcoming air-to-air and air-to-ground missiles. Together with the base contract, those announced orders total about SEK 6.2 billion, by AerospaceQuant's count.",
+      "Saab has also been booking work on the newer Gripen E, including Brazil's order for 16 more Gripen E fighters (/news/brazil-orders-16-more-saab-gripen-e-fighters-in-2-1b-deal-through-2036/). Saab reports in Sweden rather than to the SEC, so it is not among the 12 primes on AerospaceQuant's Defense Primes Scoreboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Gripen C/D upgrade orders from FMV announced in Saab press releases since the December 2022 block-upgrade contract (not necessarily every order).",
+          "headers": [
+            "Date",
+            "Order value",
+            "Scope (per Saab)"
+          ],
+          "rows": [
+            [
+              "Dec 16, 2022",
+              "~SEK 3.5B",
+              "Block-upgrade contract, 2023-2029: engine, EW, radar, avionics, interoperability with Gripen E"
+            ],
+            [
+              "Apr 12, 2023",
+              "SEK 308M",
+              "Option call-off: maintenance development and studies, avionics computers"
+            ],
+            [
+              "2023 (per Apr 12 release)",
+              "~SEK 220M",
+              "Two services incl. LDP15 laser designator pod integration"
+            ],
+            [
+              "Oct 24, 2023",
+              "SEK 579M",
+              "Development and simulation environments, support systems, equipment"
+            ],
+            [
+              "Dec 20, 2024",
+              "SEK 466M",
+              "Updates and studies of upcoming air-to-air and air-to-ground missiles"
+            ],
+            [
+              "Dec 21, 2026",
+              "~SEK 1.1B",
+              "New and updated functionality, weapons integration prep, more radar systems"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "With this order, we are ensuring that Gripen C/D remains relevant for many years to come and continues to meet our customers' needs.",
+          "attribution": "Jonas Härmä",
+          "role": "Acting head of business unit Gripen, Saab"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Saab: Saab receives order for further development of Gripen C/D (Dec. 21, 2026)",
+        "url": "https://www.saab.com/newsroom/press-releases/2026/saab-receives-order-for-further-development-of-gripen-cd"
+      },
+      {
+        "label": "Saab: Saab Receives Order for Upgrade of Gripen C/D (Dec. 16, 2022)",
+        "url": "https://www.saab.com/newsroom/press-releases/2022/saab-receives-order-for-upgrade-of-gripen-cd"
+      },
+      {
+        "label": "Saab: Saab Receives Order for Gripen C/D Development (Apr. 12, 2023)",
+        "url": "https://www.saab.com/newsroom/press-releases/2023/saab-receives-order-for-gripen-cd-development"
+      },
+      {
+        "label": "Saab: Saab Receives Order for Gripen C/D Upgrade (Oct. 24, 2023)",
+        "url": "https://www.saab.com/newsroom/press-releases/2023/saab-receives-order-for-gripen-cd-upgrade"
+      },
+      {
+        "label": "Saab: Enhanced Capability for Gripen C/D (Dec. 20, 2024)",
+        "url": "https://www.saab.com/newsroom/press-releases/2024/enhanced-capability-for-gripen-cd"
+      },
+      {
+        "label": "European Central Bank euro foreign exchange reference rates (Dec. 22, 2026)",
+        "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+      }
+    ],
+    "image": "/images/saab-wins-sek-1-1b-swedish-order-for-more-gripen-c-d-radars-and-upgrades-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "switzerland-orders-8-rheinmetall-skyranger-35-units-adds-2-iris-t-slm",
     "title": "Switzerland Orders 8 Rheinmetall Skyranger 35 Units, Adds 2 IRIS-T SLM",
     "excerpt": "armasuisse signed for eight truck-mounted Skyranger 35 fire units due Q4 2028 to Q1 2030, days after adding two Diehl IRIS-T SLM units to its 2025 order of five.",
