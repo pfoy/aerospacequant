@@ -1,5 +1,105 @@
 [
   {
+    "slug": "nasa-wants-houston-mission-control-not-vendors-in-command-of-moon-base",
+    "title": "NASA Wants Houston Mission Control, Not Vendors, in Command of Moon Base",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-22T11:15:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imageAlt": "Apollo flight director Gene Kranz, NASA Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán and a moderator seated on stage in Teague Auditorium at Johnson Space Center on Dec. 21, 2026, with a Moon Base model on the table",
+    "excerpt": "At a Dec. 21 Johnson Space Center event, Isaacman and Gene Kranz said NASA's Houston Mission Control, not separate vendor control rooms, must command Moon Base operations.",
+    "keyTakeaways": [
+      "NASA leaders said on December 21 at Johnson Space Center that Houston's Mission Control must hold command of Moon Base operations when astronauts are on the Moon, instead of coordinating with separate vendor control rooms.",
+      "Chief Flight Director Emily Nelson described a centralized NASA Mission System for partner data, plus a revamp of Houston's physical infrastructure and computing capacity, Starlust reported.",
+      "NASA gave no building, schedule, staffing or cost for the integrated control center; ABC13 reported the first phase of uncrewed Moon Base missions launches in the coming weeks."
+    ],
+    "body": [
+      "NASA's Mission Control in Houston, not a set of separate commercial control rooms, should command operations at the agency's planned Moon Base, NASA leaders said on Monday, December 21, at a fireside chat in Teague Auditorium at Johnson Space Center. Administrator Jared Isaacman, Moon Base Program Manager Carlos García-Galán, Chief Flight Director Emily Nelson and Apollo flight director Gene Kranz shared what NASA called its vision for Moon Base Mission Control. In a post-event feature, NASA said a lasting human presence on the Moon will need much greater coordination and integration across crewed and robotic missions, science investigations and hundreds of lunar assets.",
+      "The change is about who is in charge. Landers, rovers, crewed landers, power grids and communication satellites were originally slated to run from separate vendor control rooms, Starlust reported from NASA's video of the event. Isaacman said NASA must hold direct authority whenever astronauts are on the Moon, and that Houston flight directors would not be \"playing telephone\" \"between seven other mission control centers trying to get coordinated during dynamic operations.\" Stars and Stripes quoted him: \"It will not work if we don't have command and control.\"",
+      "Nelson described a NASA Mission System, a centralized digital architecture meant to keep partner data secure and use automation and decision-support tools to ease the load on flight controllers. Starlust reported that the plan includes a revamp of Houston's physical infrastructure and more computing capacity. ABC13 Houston reported that many companies sending spacecraft to the Moon run their own control centers, and that NASA says Johnson has the infrastructure to bring them together.",
+      "What NASA did not say matters too. Its materials name no building, schedule, staffing level or cost for an integrated control center, and no outlet AerospaceQuant reviewed reported a confirmed change to the SpaceX or Blue Origin lander contracts. Stars and Stripes also reported that Isaacman said a permanent base will need US Space Force protection, without detail on what form it would take.",
+      "The next step is hardware. ABC13 reported that NASA will launch the first phase of Moon Base missions in the coming weeks, with uncrewed spacecraft delivering supplies before crews return. NASA awarded Voyager about $160 million on December 21 to land Northrop Grumman's LID-1 demonstration by 2029, after a $45.8 million transportation support task order to a.i. solutions. The Artemis III SLS short stack is due to roll to Pad 39B no earlier than December 28 for a 2027 crewed docking test in low Earth orbit; Launch Library 2 lists Artemis III NET June 2027 and Artemis IV, the planned landing, NET June 2028, as of December 22.",
+      "Kranz, 93, told the Johnson audience, per ABC13: \"I wish I was about 80 years younger, so I could be part of this team that you're forming.\" Upcoming lunar missions are on AerospaceQuant's launch tracker, and related coverage includes NASA's $160 million Voyager Moon Base award (/news/nasa-awards-voyager-160m-to-land-northrop-moon-base-demo-by-2029/), the a.i. solutions task order (/news/45-8m-moon-base-transportation-support-task-order-goes-to-a-i-solutions/) and the Artemis III rollout (/news/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Mission Control must be the NASA responsibility",
+          "attribution": "Gene Kranz",
+          "role": "Apollo flight director, speaking at NASA Johnson Space Center (via Stars and Stripes)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Moon Base Mission Control: what NASA leaders set out on Dec. 21, 2026, and what remains open",
+          "headers": [
+            "Item",
+            "What was said",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Authority",
+              "NASA in Houston holds command when astronauts are on the Moon",
+              "Isaacman, via Starlust and Stars and Stripes"
+            ],
+            [
+              "Software",
+              "NASA Mission System, a centralized digital architecture for partner data",
+              "Nelson, via Starlust"
+            ],
+            [
+              "Facilities",
+              "Revamp of Houston physical infrastructure and computing capacity",
+              "Starlust"
+            ],
+            [
+              "Building, schedule, staffing, cost",
+              "Not announced",
+              "NASA feature, Dec. 21"
+            ],
+            [
+              "Lander contracts",
+              "No confirmed change reported",
+              "AerospaceQuant review of coverage"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA Looks Ahead to Moon Base Mission Control (Dec. 21, 2026)",
+        "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+      },
+      {
+        "label": "NASA media advisory M26-094: NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control (Dec. 17, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/"
+      },
+      {
+        "label": "Stars and Stripes (Gary Warner): US base on the moon will need Space Force protection, NASA says (Dec. 21, 2026)",
+        "url": "https://www.stripes.com/branches/space_force/2026-12-21/nasa-lunar-missions-space-force-23826570.html"
+      },
+      {
+        "label": "ABC13 Houston (Nick Natario): Apollo flight director Gene Kranz believes NASA is ready to go back to the Moon (Dec. 22, 2026)",
+        "url": "https://abc13.com/story/apollo-flight-director-gene-kranz-believes-nasa-is-ready-go-back-moon/20186115/"
+      },
+      {
+        "label": "Starlust (Pranjal Pranit): Apollo legend Gene Kranz previews NASA's Moon Base plans",
+        "url": "https://starlust.org/not-because-they-are-easy-apollo-legend-gene-kranz-previews-nasas-moon-base-plans-quotes-kennedy/"
+      },
+      {
+        "label": "Launch Library 2: upcoming Artemis launches",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Artemis"
+      }
+    ],
+    "image": "/images/nasa-wants-houston-mission-control-not-vendors-in-command-of-moon-base.jpg",
+    "imageCredit": "NASA/David DeHoyos",
+    "imageCreditUrl": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
+  },
+  {
     "slug": "korea-aerospace-wins-173m-boeing-787-engine-mount-order-through-2033",
     "title": "Korea Aerospace Wins $173M Boeing 787 Engine Mount Order Through 2033",
     "excerpt": "KAI disclosed a 233.9 billion won Boeing follow-on for 787 engine mounting structures delivered 2028-2033, about 6.3% of 2025 revenue, as Boeing holds 787 output at eight a month.",
