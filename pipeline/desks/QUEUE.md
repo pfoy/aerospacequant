@@ -18,3 +18,4 @@ Use after the hits scan, official scans and desk research are done, when a slot 
 - How the FCC's satellite reciprocity rulemaking could hit foreign constellations (FCC draft, Dec 17 meeting) [done fcc-votes-3-0-to-reopen-1997-foreign-satellite-market-access-rules (Dec 21 update)]
 - Artemis III before the Dec 28 SLS rollout: what's left (NASA updates) [done artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build]
 - Drone Dominance's eight product lines: who is bidding (Breaking Defense, company releases); follow-up to our Dec 15 story [dropped 2026-12-21: writer blocked by safeguards]
+- 2026 year in review, defense primes (write Dec 30-31): backlog, revenue and share moves for LMT/RTX/NOC/GD/BA/LHX/HII from SEC 10-Qs (src/data/defense_primes.json) plus our year's biggest contract stories; table. Primes desk.
