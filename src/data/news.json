@@ -1,5 +1,84 @@
 [
   {
+    "slug": "raytheon-wins-711-8m-in-egypt-nasams-and-us-navy-ram-missile-deals",
+    "title": "Raytheon Wins $711.8M in Egypt NASAMS and US Navy RAM Missile Deals",
+    "excerpt": "RTX subsidiary Raytheon secured $711.81 million in combined U.S. defense modifications, led by a $692.42 million Army Foreign Military Sales award for four Egyptian NASAMS fire units through 2031.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T08:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/raytheon-nasams-ram-missile.jpg",
+    "imageAlt": "U.S. Navy sailors loading a Raytheon RIM-116 Rolling Airframe Missile launcher aboard a warship",
+    "imageCredit": "U.S. Navy Public Domain via Wikimedia Commons",
+    "tags": [
+      "RTX",
+      "Raytheon",
+      "NASAMS",
+      "Egypt",
+      "Rolling Airframe Missile",
+      "U.S. Navy",
+      "U.S. Army"
+    ],
+    "keyTakeaways": [
+      "RTX Corporation subsidiary Raytheon won two U.S. defense contract modifications totaling $711.81 million covering allied air defense and naval shipboard missile launchers.",
+      "The larger $692.42 million award (modification P00001 to W31P4Q-26-C-0008) funds four National Advanced Surface-to-Air Missile System (NASAMS) fire units for Egypt via FY27 Foreign Military Sales funds.",
+      "Primary NASAMS production work will take place in Tewksbury, Massachusetts, with completion estimated for January 31, 2031, under Army Contracting Command at Redstone Arsenal.",
+      "A companion $19.39 million U.S. Navy modification (P00001 to N0002426C5404) exercises options for Rolling Airframe Missile (RAM) Mod 5 equipment and spares across Kentucky, Germany, and Florida through December 2030."
+    ],
+    "body": [
+      "RTX Corporation's Raytheon business unit has captured $711.81 million in combined U.S. Army and U.S. Navy missile-defense contract modifications, anchored by a $692.42 million Foreign Military Sales (FMS) order for four National Advanced Surface-to-Air Missile System (NASAMS) fire units for Egypt.",
+      "Issued by Army Contracting Command at Redstone Arsenal, Alabama, the $692.42 million firm-fixed-price, undefinitized modification (P00001 to contract W31P4Q-26-C-0008) was fully obligated at award using fiscal 2027 Egypt FMS funds. Production and integration work will be performed at Raytheon's Tewksbury, Massachusetts, facility with an estimated completion date of January 31, 2031.",
+      "In a parallel naval award, the Portfolio Acquisition Executive Munitions in Washington, D.C., awarded Raytheon a $19.39 million firm-fixed-price modification (P00001 to contract N0002426C5404) exercising options for Rolling Airframe Missile (RAM) Mod 5 launching equipment and spares. Funded with fiscal 2026 and fiscal 2027 U.S. Navy allocations, work will be split primarily across Louisville, Kentucky (41%), Ottobrunn, Germany (31%), and St. Petersburg, Florida (7%) through December 2030.",
+      "Together, the two multi-year modifications extend Raytheon's air-and-missile defense backlog into the early 2030s across both land-based medium-range air defense and close-in naval point defense. For parent company RTX (NYSE: RTX), sustained FMS demand for NASAMS fire units alongside U.S. Navy RAM Mod 5 sustainment reinforces multi-year revenue visibility in its Raytheon defense segment."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "RTX Raytheon December 2026 NASAMS and RAM Mod 5 contract modifications ($711.81M total)",
+          "headers": [
+            "Contract / Program",
+            "Value",
+            "Contracting Activity",
+            "Work Locations & Completion"
+          ],
+          "rows": [
+            [
+              "Egypt NASAMS (4 fire units; W31P4Q-26-C-0008 P00001)",
+              "$692.42M",
+              "Army Contracting Command, Redstone Arsenal, AL (FY27 FMS)",
+              "Tewksbury, MA; est. Jan. 31, 2031"
+            ],
+            [
+              "U.S. Navy RAM Mod 5 (N0002426C5404 P00001)",
+              "$19.39M",
+              "Portfolio Acquisition Executive Munitions, Washington, D.C.",
+              "Louisville, KY (41%), Ottobrunn, Germany (31%), St. Petersburg, FL (7%); Dec. 2030"
+            ],
+            [
+              "Combined Raytheon total",
+              "$711.81M",
+              "U.S. Army FMS & U.S. Navy",
+              "Multi-year production through Jan. 2031"
+            ]
+          ],
+          "source": "TradingView / Seeking Alpha and GuruFocus (Dec. 22, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TradingView / Seeking Alpha: RTX's Raytheon Secures ~$711.8M in Combined U.S. Navy and Egypt FMS Missile Contracts",
+        "url": "https://www.tradingview.com/news/seekingalpha:3b9b44558094b:0-rtx-s-raytheon-secures-711-8m-in-combined-u-s-navy-and-egypt-fms-missile-system-contracts/"
+      },
+      {
+        "label": "GuruFocus: RTX Unit Wins $711.8M in Egypt NASAMS, Missile Orders",
+        "url": "https://www.gurufocus.com/news/9267171/rtx-unit-wins-7118m-in-egypt-nasams-missile-orders"
+      }
+    ]
+  },
+  {
     "slug": "hd-hyundai-delivers-second-8200-ton-aegis-destroyer-to-south-korean-navy",
     "title": "HD Hyundai Delivers Second 8,200-Ton Aegis Destroyer to South Korean Navy",
     "excerpt": "HD Hyundai Heavy Industries handed over the 8,200-ton Aegis destroyer Dasan Jeong Yak-yong ahead of schedule in Ulsan on December 22, strengthening South Korea's sea-based ballistic missile defense.",
