@@ -1963,30 +1963,31 @@
   },
   {
     "slug": "spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday",
-    "title": "SpaceX Catches Starship Booster on Flight 16, Ship Catch Set for Tuesday",
+    "title": "SpaceX Catches Both Starship Stages on Flight 16 in First Double Catch",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-21T22:17:13Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "Photorealistic low-angle view at blue hour after sunset of a tall stainless steel rocket booster held upright high in the two mechanical arms of a steel lattice launch tower, wisps of vapor venting from the booster, scorched grid fins, floodlights on the tower, flat sandy coastal scrubland in the foreground, deep blue and violet sky, no people, no text, no logos",
     "imageAlt": "Illustration: a stainless steel rocket booster held in the mechanical arms of a launch tower at dusk, venting vapor under floodlights",
-    "excerpt": "Starship Flight 16 lifted off from Starbase on Dec. 21 and the tower caught Super Heavy Booster 23. Ship 43 is in orbit and set to try the first double catch on Tuesday.",
+    "excerpt": "Starbase's tower caught Booster 23 on Dec. 21 and Ship 43 on Dec. 22, about 22.5 hours after liftoff, the first Starship flight to recover both stages.",
     "keyTakeaways": [
-      "SpaceX launched Starship Flight 16 from Pad 2 at Starbase, Texas, at 21:13:56 UTC on December 21, a day after a ground-side propellant leak scrubbed the first attempt, according to Launch Library 2.",
+      "The Starbase tower caught Ship 43 at about 19:45 UTC on December 22, about 22.5 hours after Flight 16's 21:13:57 UTC liftoff, a day after it caught Booster 23, the first Starship flight to recover both stages, Scientific American and Launch Library 2 report.",
       "The tower caught Super Heavy Booster 23 about 6.5 minutes after liftoff, Interesting Engineering reported; it is the first V3 booster caught and the first booster catch since Flight 8 in March 2025.",
-      "Ship 43 reached orbit and began deploying 24 Starlink V3 satellites, Starlust reported; a tower catch about 22.5 hours after liftoff, on Tuesday, December 22, would make Flight 16 the first recovery of both Starship stages."
+      "Ship 43 reached orbit, deployed 24 Starlink V3 satellites and flew more than 14 orbits before its return; Flight 17 is listed as the first Starship launch from LC-39A in Florida, placeholder NET January 31, 2027, per Launch Library 2."
     ],
     "body": [
-      "SpaceX caught its Super Heavy booster at the launch tower on Starship Flight 16 on Monday, December 21, and the upper stage is now in orbit ahead of a planned catch on Tuesday that would recover both stages of the rocket for the first time. Launch Library 2 records liftoff from Pad 2 at Starbase, Texas, at 21:13:56 UTC (3:13 p.m. CT) and lists the landing of Super Heavy Booster 23 on the pad's launch mount as a success. Interesting Engineering reported that the booster returned to Starbase and was caught by the tower's mechanical arms about 6.5 minutes after liftoff, which is about 21:20 UTC by AerospaceQuant's calculation. \"Super Heavy has been caught by Mechazilla!\" SpaceX posted on X. \"We caught the Booster!!\" Elon Musk added.",
-      "The launch came a day late. SpaceX scrubbed its first attempt on Sunday, December 20, after a hold at T-20 minutes for a ground equipment issue, which a company representative on the livestream attributed to a leak in the ground-side propellant system, as we reported in our Flight 16 preview. On Monday the target moved from 21:01 UTC to 21:10 UTC during the afternoon, according to Launch Library 2's update log, before the rocket lifted off at 21:13:56 UTC. Interesting Engineering reported that the booster fired all 33 of its Raptor engines at liftoff.",
+      "Update (Dec. 22): The tower at Starbase Pad 2 caught Ship 43 at about 19:45 UTC (1:45 p.m. CT, 2:45 p.m. ET) on Tuesday, December 22, about 22.5 hours after liftoff, making Flight 16 the first Starship flight to recover both stages. Scientific American reported that the ship flew more than 14 orbits, fired its engines to leave orbit, fell belly-first through the atmosphere and flipped upright for the catch, and that no one had recovered an orbital rocket in full until now; it also reported that one of Booster 23's three center engines did not light for Monday's landing burn and the others compensated. Launch Library 2 logged \"Ship 43 has landed\" and lists the ship's mission end at 19:45:19 UTC, and Starlust's live coverage reported that the ship completed a 10-second deorbit burn at T+21:35:27, entered the atmosphere at T+22:10:01, lost two heat shield tiles during reentry and was caught at T+22:32:09. \"This vehicle, it's operational, and it's time to really start to scale,\" Kiko Dontchev, SpaceX's vice president of launch, said, according to Scientific American, which also reported that Elon Musk said a Starship launch from Kennedy Space Center in Florida could come in January. Launch Library 2 lists Flight 17 as the first Starship launch from Launch Complex 39A with a placeholder date of no earlier than January 31, 2027.",
+      "SpaceX caught its Super Heavy booster at the launch tower on Starship Flight 16 on Monday, December 21, and put the upper stage into orbit ahead of a planned catch on Tuesday. Launch Library 2 records liftoff from Pad 2 at Starbase, Texas, at 21:13:57 UTC (3:13 p.m. CT) and lists the landing of Super Heavy Booster 23 on the pad's launch mount as a success. Interesting Engineering reported that the booster returned to Starbase and was caught by the tower's mechanical arms about 6.5 minutes after liftoff, which is about 21:20 UTC by AerospaceQuant's calculation. \"Super Heavy has been caught by Mechazilla!\" SpaceX posted on X. \"We caught the Booster!!\" Elon Musk added.",
+      "The launch came a day late. SpaceX scrubbed its first attempt on Sunday, December 20, after a hold at T-20 minutes for a ground equipment issue, which a company representative on the livestream attributed to a leak in the ground-side propellant system, as we reported in our Flight 16 preview. On Monday the target moved from 21:01 UTC to 21:10 UTC during the afternoon, according to Launch Library 2's update log, before the rocket lifted off at 21:13:57 UTC. Interesting Engineering reported that the booster fired all 33 of its Raptor engines at liftoff.",
       "Booster 23 is the first third-generation (V3) Super Heavy to be caught and the first booster caught since Flight 8 in March 2025. The V3 boosters on Flights 12 and 13 were lost or hit the water hard, Flight 14's made a planned Gulf splashdown, and on Flight 15 in November the boostback burn of Booster 22 ended early on low fuel mass, so its guidance aborted the catch and sent it offshore. For Flight 16, SpaceX said it would hold more propellant in reserve for the boostback and landing burns.",
       "The upper stage, Ship 43, separated from the booster and reached orbit after a short insertion burn by one sea-level Raptor engine, Starlust reported in its live coverage, which also said the ship had started deploying the 24 Starlink V3 satellites it carries at about 21:57 UTC. Three of those satellites carry cameras to image the ship's heat shield, according to Launch Library 2, which describes Flight 16 as the fifth flight of Starship V3 and the third Starship flight to deploy Starlink satellites, under the name Starlink Group 31-3. The ship is to fly about 14 orbits at about 275 km for more than 22 hours.",
-      "The ship catch is the remaining test. Starlust reported that the return and catch will take place roughly 22.5 hours after liftoff, which puts it on Tuesday, December 22, around 19:45 UTC by AerospaceQuant's calculation from SpaceX's earlier timeline figure of T+22:32:09. SpaceX has said the ship will come back to Starbase only if flight controllers confirm that the systems needed for reentry, the landing burn and the tower approach are healthy. Flight 15 caught Ship 42 on November 14, the first Starship upper stage caught; catching Ship 43 as well would make Flight 16 the first time both stages of an orbital rocket have been recovered on the same flight, which Launch Library 2 says would be the first full recovery of an orbital launch vehicle. In its last update before publication, at 21:23 UTC on December 21, Launch Library 2 listed the ship's landing outcome as pending.",
+      "The ship catch was the remaining test. Starlust reported before the attempt that the return and catch would take place roughly 22.5 hours after liftoff, around 19:45 UTC on Tuesday, December 22, by AerospaceQuant's calculation from SpaceX's timeline figure of T+22:32:09. SpaceX had said the ship would come back to Starbase only if flight controllers confirmed that the systems needed for reentry, the landing burn and the tower approach were healthy. Flight 15 caught Ship 42 on November 14, the first Starship upper stage caught, but lost its booster, so Flight 16 is the first Starship flight on which both stages were caught, which Launch Library 2 had said would be the first full recovery of an orbital launch vehicle.",
       "With Booster 23, the tower has now caught four Super Heavy boosters in six tries over 16 flights, by AerospaceQuant's count from Launch Library 2 records; our story \"Starship Has Caught 3 Boosters and 1 Ship in 15 Flights Before Flight 16\" has the flight-by-flight record. For the run-up to this launch, see \"SpaceX Flies Starship Flight 16 and Catches Booster; Ship Catch Next.\" Track upcoming Starship flights on AerospaceQuant's Global Launch Manifest and compare Starship with other heavy-lift rockets on our Starship vehicle page."
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "embed": {
           "type": "x",
           "url": "https://x.com/SpaceX/status/2135123539711697034",
@@ -1994,9 +1995,9 @@
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "table": {
-          "caption": "Starship V3 flights so far. Flights 12 to 15 from Launch Library 2 records as of Dec. 19, 2026, via our Starship catch record story; Flight 16 from Launch Library 2 and Interesting Engineering as of 21:23 UTC Dec. 21, 2026.",
+          "caption": "Starship V3 flights so far. Flights 12 to 15 from Launch Library 2 records as of Dec. 19, 2026, via our Starship catch record story; Flight 16 from Launch Library 2 as of 19:51 UTC Dec. 22, 2026, Interesting Engineering and Scientific American.",
           "headers": [
             "Flight",
             "Booster",
@@ -2038,7 +2039,7 @@
               "B23",
               "Ship 43",
               "Caught at the tower about T+6.5 min",
-              "In orbit, deploying 24 Starlink V3; catch attempt planned Dec 22"
+              "Orbit, 24 Starlink V3; caught at the tower Dec 22"
             ]
           ]
         }
@@ -2046,7 +2047,11 @@
     ],
     "sources": [
       {
-        "label": "Launch Library 2: Starship | Starlink Group 31-3 (Starship Flight 16) launch record, liftoff time and Booster 23 landing (as of Dec. 21, 2026, 21:23 UTC update)",
+        "label": "Scientific American: SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight (Lee Billings, Dec. 22, 2026)",
+        "url": "https://scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight"
+      },
+      {
+        "label": "Launch Library 2: Starship Flight 16 record, Ship 43 landing success and mission end 19:45:19 UTC Dec. 22 (as of 19:51 UTC update)",
         "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
       },
       {
@@ -2079,7 +2084,8 @@
       }
     ],
     "image": "/images/spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-22T20:00:28Z"
   },
   {
     "slug": "nasa-awards-voyager-160m-to-land-northrop-moon-base-demo-by-2029",
@@ -6964,13 +6970,14 @@
     "author": "AerospaceQuant Launch Desk",
     "imageAlt": "Illustration: a stainless steel rocket booster descending on engine flames toward the open mechanical arms of a tall launch tower over flat coastal wetlands at dusk",
     "imagePrompt": "Photorealistic view at dusk across flat coastal tidal wetlands of a tall steel lattice launch tower with two huge mechanical catch arms swung open, a tall stainless steel rocket booster descending tail first on bright engine flames toward the arms, steam and orange glow at the base, purple and orange sky, no text, no logos, no people",
-    "excerpt": "In 15 flights since April 2023, Starship's tower has caught 3 of 5 boosters it tried for and its only returning ship. Flight 16, NET Dec. 20 at 21:00 UTC, tries to catch both.",
+    "excerpt": "In 15 flights since April 2023, Starship caught 3 of 5 boosters it tried for and its only returning ship. Flight 16 then caught both stages, on Dec. 21 and 22.",
     "keyTakeaways": [
+      "Flight 16 caught Booster 23 on December 21 and Ship 43 on December 22, the first Starship flight to recover both stages, per Scientific American and Launch Library 2; the tally is now four boosters and two ships caught over 16 flights.",
       "Across 15 integrated Starship flights since April 20, 2023, SpaceX planned a tower catch of the Super Heavy booster on five (Flights 5, 6, 7, 8 and 15) and caught three: Boosters 12, 14 and 15; Flights 6 and 15 aborted to the Gulf, according to Launch Library 2.",
-      "Nine of 15 Starship upper stages came through reentry to a controlled end (Flights 4 to 6 and 10 to 15), including the first ship catch, Ship 42 on November 14; the other six were lost on ascent, in the coast phase or during reentry.",
-      "Flight 16, with Booster 23 and Ship 43, is Go for launch no earlier than December 20 at 21:00 UTC from Pad 2 at Starbase and plans to catch both stages, which Launch Library 2 says would be the first full recovery of an orbital launch vehicle."
+      "Nine of 15 Starship upper stages came through reentry to a controlled end (Flights 4 to 6 and 10 to 15), including the first ship catch, Ship 42 on November 14; the other six were lost on ascent, in the coast phase or during reentry."
     ],
     "body": [
+      "Update (Dec. 22): Flight 16 lifted off at 21:13:57 UTC on December 21 and caught both stages at the Pad 2 tower: Booster 23 about 6.5 minutes after liftoff and Ship 43 at about 19:45 UTC (1:45 p.m. CT) on December 22, the first Starship flight to recover both its booster and its ship, Scientific American reported and Launch Library 2 records. That brings the tally to four boosters caught in six tries and two ships caught in two tries over 16 flights, by AerospaceQuant's count. Read \"SpaceX Catches Both Starship Stages on Flight 16 in First Double Catch\" at /news/spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday/ for the details.",
       "SpaceX has flown its Starship rocket 15 times as a two-stage vehicle since April 2023, and its launch tower has caught a returning Super Heavy booster three times and a Starship upper stage once. Flight 16, set for no earlier than (NET) Sunday, December 20, at 21:00 UTC from Pad 2 at Starbase, Texas, is planned to try both catches on the same flight for the first time. The record below comes from Launch Library 2's entries for each flight, as of December 19, checked against CBS News and CNBC reports for the 2025 and 2026 flights. Flights 1 to 11 flew from Starbase's first orbital pad and Flights 12 to 15 from Pad 2, the four so far with the third-generation (V3) vehicles.",
       "Booster catches have been tried on five flights, according to Launch Library 2, which lists the tower as the planned landing site for Flights 5, 6, 7, 8 and 15. Booster 12 was caught on Flight 5 on October 13, 2024, Booster 14 on Flight 7 in January 2025 and Booster 15 on Flight 8 in March 2025. On Flight 6, hardware problems on the tower triggered an abort and Booster 13 splashed down in the Gulf instead. On Flight 15 the boostback burn of Booster 22 ended early on low fuel mass, SpaceX said, and the booster's guidance system aborted the catch and sent it offshore; CBS News and CNBC reported that it exploded just before reaching the water. Two of the caught boosters flew again: Booster 14 broke up as its landing burn started on Flight 9, and Booster 15 made a planned Gulf splashdown on Flight 11. SpaceX's Flight 16 page, as quoted in our December 17 update, likewise counts three first-generation boosters caught, two of them reflown.",
       "The ship record is more mixed than the booster's. Nine of the 15 ships came through reentry to a controlled end: soft landings or splashdowns in the Indian Ocean on Flights 4, 5, 6, 10, 11, 12 and 13, a Pacific splashdown on Flight 14 and the tower catch on Flight 15. The six others were lost: Flight 1's ship never separated from its booster, Flight 2's was destroyed by its flight termination system about eight minutes after launch, Flight 3's broke up during reentry, Flights 7 and 8 were lost during ascent, and Flight 9's ship lost attitude control in the coast phase and could not make a controlled reentry. Flight 12's Ship 39 reached its Indian Ocean target and then, CBS News reported, broke apart and exploded as leftover propellant ignited, an outcome CBS News has described as expected with a water landing.",
@@ -6981,7 +6988,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "table": {
           "caption": "Every integrated Starship flight, launch time in UTC. B = Super Heavy booster. Outcomes from Launch Library 2 flight records as of Dec. 19, 2026, cross-checked with CBS News and CNBC for Flights 10 to 15.",
           "headers": [
@@ -7101,7 +7108,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "agenda": {
           "title": "Starship Flight 16 plan (if it launches on time)",
           "items": [
@@ -7130,6 +7137,14 @@
       }
     ],
     "sources": [
+      {
+        "label": "Scientific American: SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight (Lee Billings, Dec. 22, 2026)",
+        "url": "https://scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight"
+      },
+      {
+        "label": "Launch Library 2: Starship Flight 16 record, Booster 23 and Ship 43 landings (as of Dec. 22, 2026, 19:51 UTC update)",
+        "url": "https://ll.thespacedevs.com/2.3.0/launches/82873f6f-dc68-46bd-a3cb-456a3871ed27/"
+      },
       {
         "label": "Launch Library 2: previous Starship launches, flight-by-flight booster and ship outcomes (as of Dec. 19, 2026)",
         "url": "https://ll.thespacedevs.com/2.2.0/launch/previous/?search=Starship&mode=detailed"
@@ -7180,7 +7195,8 @@
       }
     ],
     "image": "/images/starship-has-caught-3-boosters-and-1-ship-in-15-flights-before-flight-16-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-22T20:00:28Z"
   },
   {
     "slug": "l3harris-breaks-ground-on-1-27b-virginia-solid-rocket-motor-campus",
