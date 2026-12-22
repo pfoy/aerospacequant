@@ -1,5 +1,95 @@
 [
   {
+    "slug": "state-department-sets-feb-22-start-for-itar-general-license-framework",
+    "title": "State Department Sets Feb. 22 Start for ITAR General License Framework",
+    "excerpt": "An interim final rule widens the NATO+5 reexport exemption to cover U.S.-origin parts and lets DDTC issue general licenses in the Federal Register. No general license is issued yet.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T13:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot of wooden and steel shipping crates holding military hardware stacked on a container port pier beside a large gray cargo ship at overcast dawn, cranes in the background, no people, no text, no flags, no insignia, no numbers, no logos",
+    "imageAlt": "Illustration: crated defense hardware stacked on a port pier beside a cargo ship at dawn",
+    "tags": [
+      "ITAR",
+      "DDTC",
+      "Export Controls",
+      "State Department",
+      "South Korea",
+      "NATO",
+      "General License"
+    ],
+    "keyTakeaways": [
+      "The State Department's interim final rule (FR Doc. 2026-26072, RIN 1400-AG37), published December 22, 2026, takes effect February 22, 2027; comments are due February 5, 2027.",
+      "A new ITAR 126.8 replaces 123.9(e) and lets companies reexport or retransfer U.S.-origin parts, not only components, inside foreign defense articles to NATO, Australia, Israel, Japan, New Zealand and South Korea without a license.",
+      "A new ITAR 126.10 lets DDTC issue general licenses in the Federal Register, but the rule itself issues none, so no new license-free trade channel opens until one is published."
+    ],
+    "body": [
+      "The State Department's Directorate of Defense Trade Controls (DDTC) published an interim final rule on December 22, 2026 that changes two ways companies can move U.S. defense articles without a case-by-case license. The rule, \"Reexport Retransfer Exemption and General Licenses\" (FR Doc. 2026-26072, 91 FR 84504), takes effect February 22, 2027. Comments are due February 5, 2027 under docket DOS-2026-1354.",
+      "The first change widens an existing exemption. Under the old ITAR 123.9(e), foreign manufacturers could reexport or retransfer U.S.-origin components built into their own defense articles to NATO, NATO agencies, NATO governments and the governments of Australia, Israel, Japan, New Zealand and South Korea (the rule calls this group NATO +5) without a license. The new 126.8 adds \"parts\" to \"components\" and drops a condition the department called redundant. The countries stay the same, so South Korea and Japan were already covered.",
+      "The limits stay in place. The exemption does not apply to items in supplement no. 2 to part 126, significant military equipment or MTCR-controlled items, or to major defense equipment sold under contracts of $25 million or more and defense articles sold under contracts of $100 million or more. Users must notify DDTC within 30 days of each transfer, giving the parts, USML categories, quantity, value and recipient government. The rule also says DDTC plans to add electronic notification to its DECCS portal.",
+      "The second change creates ITAR 126.10, a framework for general licenses. DDTC can publish them in the Federal Register to authorize exports, reexports, retransfers, temporary imports, defense services or brokering. Companies would use them without applying, by certifying that they meet the terms, the same way exemptions work now. The rule extends the 2022 open general license pilot for Australia, Canada and the United Kingdom. It states plainly that it \"does not, in itself, constitute or issue a GL\". Which countries and items the first general license will cover is not yet known.",
+      "That general license is what Seoul has been waiting for. Korea JoongAng Daily reported that Fleet White, the assistant secretary of state for political-military affairs, told a CSIS conference on Korea-U.S. defense industry cooperation in Washington on December 3 that \"we expect the general license will pre-approve transfers of certain defense articles to some of our most trusted partners.\" He pointed to Hanwha Ocean's Philly Shipyard as a place where the effort could produce concrete results.",
+      "For U.S. primes and their allied suppliers, the immediate gain from February is narrower: fewer reexport license requests for U.S. parts in allied-built systems sold among NATO +5 governments. The larger shift depends on the first general license. For the space side of export reform, see our report on Commerce's June 2027 ITAR-to-EAR shift: /news/commerce-overhauls-space-export-controls-with-june-2027-itar-to-ear-shift/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What the December 22, 2026 ITAR interim final rule changes (FR Doc. 2026-26072)",
+          "headers": [
+            "Provision",
+            "What changes",
+            "Who can use it",
+            "Effective"
+          ],
+          "rows": [
+            [
+              "ITAR 126.8 (replaces 123.9(e))",
+              "License-free reexport/retransfer of U.S. parts or components in foreign defense articles",
+              "NATO, NATO agencies and governments; Australia, Israel, Japan, New Zealand, South Korea",
+              "Feb. 22, 2027"
+            ],
+            [
+              "ITAR 126.10 (new)",
+              "Framework for DDTC to issue general licenses in the Federal Register; none issued yet",
+              "DDTC-registered U.S. persons and foreign persons meeting each license's terms",
+              "Feb. 22, 2027"
+            ],
+            [
+              "ITAR 123.10(a)",
+              "DSP-83 nontransfer certificate not needed where a general license waives it",
+              "General license users",
+              "Feb. 22, 2027"
+            ],
+            [
+              "ITAR 120.57(a), (c)",
+              "License and exemption definitions changed to \"specified\" articles or services",
+              "All ITAR users",
+              "Feb. 22, 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Reexport Retransfer Exemption and General Licenses, interim final rule, FR Doc. 2026-26072 (Dec. 22, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses"
+      },
+      {
+        "label": "GovInfo: 91 FR 84504-84506, FR Doc. 2026-26072 (PDF)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26072.pdf"
+      },
+      {
+        "label": "Korea JoongAng Daily: Washington moves to ease defense export controls in potential boost to Korea-U.S. shipbuilding (Dec. 4, 2026)",
+        "url": "https://www.koreajoongangdaily.com/korea/washington-moves-to-ease-defense-export-controls-in-potential-boost-to-koreaus-shipbuilding/13006900"
+      }
+    ],
+    "image": "/images/state-department-sets-feb-22-start-for-itar-general-license-framework-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "peru-signs-39-5m-thales-deal-for-515-km-ground-master-400-alpha-radar",
     "title": "Peru Signs $39.5M Thales Deal for 515-Km Ground Master 400 Alpha Radar",
     "excerpt": "The Peruvian Air Force formalized a contract with Thales for a mobile Ground Master 400 Alpha 3D AESA radar with a 515-kilometer detection range after beating Lockheed Martin and Indra.",
