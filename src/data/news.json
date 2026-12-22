@@ -4094,20 +4094,22 @@
   },
   {
     "slug": "artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build",
-    "title": "Artemis III SLS Rolls Out Dec. 28 With Both Lander Test Articles in Build",
+    "title": "Artemis III SLS Rolls Out Dec. 28, Tanking Test Set for Jan. 6",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-21T04:15:00Z",
     "readTime": "7 min read",
     "author": "AerospaceQuant Launch Desk",
     "imageAlt": "The Artemis III SLS core stage stands between its twin solid rocket boosters inside High Bay 3 of the Vehicle Assembly Building at Kennedy Space Center on Oct. 26, 2026",
-    "excerpt": "NASA still targets a Dec. 28 short stack rollout, but by its own charts SpaceX's docking test article ships to Florida around June and Blue Moon's New Glenn has not flown since April.",
+    "excerpt": "NASA will roll the Artemis III SLS short stack to Pad 39B on Dec. 28 and fuel it Jan. 6 to test redesigned quick disconnects, while both lander test articles are still in build.",
     "keyTakeaways": [
+      "NASA's Dec. 22 advisory sets rollout for NET 6 a.m. EST Dec. 28 and a tanking test Jan. 6 to check redesigned quick disconnect hardware that leaked hydrogen on Artemis I and II.",
       "NASA still targets no earlier than December 28 to roll the Artemis III SLS short stack to Pad 39B; the spacer that replaces the upper stage, both stage adapters and Orion are still to be stacked, with the spacer and adapters due at Kennedy in early 2027.",
       "On NASA's October 23 milestone charts, SpaceX's Starship lander test article gets its docking system around February 2027 and goes by barge to the Cape around June, while Blue Origin's Blue Moon test article is integrated with New Glenn around April to May.",
       "Artemis III is a 2027 crewed docking test in low Earth orbit, which Administrator Jared Isaacman said should fly in summer 2027; New Glenn has not launched since a failure on April 19, 2026, and Axiom's lunar suit is still in production."
     ],
     "body": [
-      "NASA is still targeting no earlier than (NET) Monday, December 28, to roll the Artemis III Space Launch System (SLS) short stack, the core stage and twin solid rocket boosters, from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center for a tanking test; no NASA release since its December 9 media advisory has changed that date. The rocket is the furthest-along piece of the mission. The two spacecraft Orion is supposed to dock with are not: on development charts NASA showed at its October 23 Artemis briefing, SpaceX's Starship lander test article does not get its docking system until about February 2027 or leave by barge for Florida until about June, and Blue Origin's Blue Moon Mark 2 test article is not integrated with its New Glenn rocket until about April or May. New Glenn has not flown since a failed launch on April 19, 2026, according to Launch Library 2.",
+      "Update (Dec 22): NASA confirmed the rollout and set the test dates in a Dec. 22 media advisory. The crawler-transporter is to begin carrying the short stack to Launch Pad 39B no earlier than 6 a.m. EST on Monday, Dec. 28, a trip of about 4 miles that can take up to 12 hours. The tanking test follows on Wednesday, Jan. 6, when teams will load the roughly 733,000-gallon core stage to check newly redesigned quick disconnect hardware, the area that leaked hydrogen on Artemis I and II, and run the final 10 minutes of the countdown to just after T-30 seconds. A news conference is set for Jan. 7.",
+      "NASA is still targeting no earlier than (NET) Monday, December 28, to roll the Artemis III Space Launch System (SLS) short stack, the core stage and twin solid rocket boosters, from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center for a tanking test. The rocket is the furthest-along piece of the mission. The two spacecraft Orion is supposed to dock with are not: on development charts NASA showed at its October 23 Artemis briefing, SpaceX's Starship lander test article does not get its docking system until about February 2027 or leave by barge for Florida until about June, and Blue Origin's Blue Moon Mark 2 test article is not integrated with its New Glenn rocket until about April or May. New Glenn has not flown since a failed launch on April 19, 2026, according to Launch Library 2.",
       "Artemis III is no longer a Moon landing. NASA describes it as a 2027 crewed demonstration in low Earth orbit, with NASA astronauts Randy Bresnik (commander), Andre Douglas and Frank Rubio (mission specialists) and ESA astronaut Luca Parmitano (pilot). NASA's operations concept graphic has New Glenn launching the Blue Moon Mark 2 test article from Launch Complex 36A, SLS launching Orion from Pad 39B, and Starship launching its lander test article from Pad 39A; Orion docks with Blue Moon, flies free for a checkout, docks with Starship, runs further tests and splashes down. At the October 23 briefing, NASA Administrator Jared Isaacman said Artemis III is expected to lift off in summer 2027, and officials laid out a 14-day flight that could stretch to 17, Scientific American reported: Orion docks with Blue Moon on day 3, Starship launches on day 6, and the Starship docking lasts about two hours, with the crew staying out of Starship. NASA's inspector general wrote in November that the agency's March 2026 plan set Artemis III for June 2027, and Launch Library 2 lists it NET June 2027 at month-level precision.",
       "The SLS work left after the tanking test is mostly the top half of the rocket. Artemis III flies a non-propulsive spacer in place of the interim cryogenic propulsion stage, which NASA reassigned to Artemis IV, plus an Orion stage adapter and launch vehicle stage adapter converted from structural test articles. NASA said on October 13 that the spacer's primary structure was complete at Marshall Space Flight Center and that the spacer and both adapters were on track to ship to Kennedy early next year; its October readiness chart lists all three as production complete in the first quarter of 2027, along with Artemis III mobile launcher work on the elevator shaft, a door and helium and high-pressure nitrogen panel reinforcements. While the short stack is at the pad, the crew is also slated to rehearse launch day and walk down the emergency exit route, NASA said.",
       "Orion is further along. Its crew and service modules were joined on July 30 inside Kennedy's Neil A. Armstrong Operations and Checkout Building, after which NASA said teams would power the spacecraft up for the first time, run integrated testing and finish final installations; ESA and Airbus engineers have since inspected the solar array wings. The four crew members inspected an Orion window panel at Kennedy on November 17. NASA also plans to test an upgraded heat shield on Orion's return. The agency has not published a date for stacking Orion on the rocket.",
@@ -4118,7 +4120,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "table": {
           "caption": "What Artemis III still needs (as of Dec. 21, 2026)",
           "headers": [
@@ -4180,7 +4182,7 @@
         }
       },
       {
-        "after": 1,
+        "after": 2,
         "figure": {
           "src": "/images/news/fig/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build-1.jpg",
           "alt": "NASA graphic of the Artemis III operations concept in low Earth orbit, showing New Glenn, SLS and Starship launches and the Orion docking sequence with Blue Moon and Starship test articles",
@@ -4190,19 +4192,24 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "agenda": {
           "title": "Road to Artemis III (NASA plan dates; ~ = month read from NASA's Oct. 23 charts)",
           "items": [
             {
-              "date": "Dec 21",
-              "title": "Starship Flight 16 (NET 21:00 UTC)",
-              "detail": "Starbase Pad 2; double-catch attempt, per Launch Library 2"
+              "date": "Dec 21-22",
+              "title": "Starship Flight 16 flown",
+              "detail": "Booster 23 caught Dec 21, Ship 43 caught Dec 22: first double catch"
             },
             {
               "date": "Dec 28",
-              "title": "SLS short stack rollout to Pad 39B (NET)",
-              "detail": "Tanking test, crew launch-day rehearsal and emergency exit walkdown follow"
+              "title": "SLS short stack rollout to Pad 39B (NET 6 a.m. EST)",
+              "detail": "Up to 12 hours by crawler-transporter, per NASA's Dec. 22 advisory"
+            },
+            {
+              "date": "Jan 6",
+              "title": "Short stack tanking test",
+              "detail": "Tests redesigned quick disconnects; terminal count to T-30 s; news conference Jan. 7"
             },
             {
               "date": "Q1 2027",
@@ -4239,6 +4246,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "NASA media advisory M26-097: NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage (Dec. 22, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+      },
       {
         "label": "NASA media advisory M26-091: NASA Invites Media to Artemis III Short Stack Tanking Test (Dec. 9, 2026)",
         "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
@@ -4306,7 +4317,8 @@
     ],
     "image": "/images/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build.jpg",
     "imageCredit": "NASA/Frank Michaux",
-    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20261026-PH-FMX01_0018"
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20261026-PH-FMX01_0018",
+    "updatedAt": "2026-12-22T23:09:52Z"
   },
   {
     "slug": "hypersonix-names-former-pentagon-cto-heidi-shyu-opens-huntsville-hq",
