@@ -1,5 +1,374 @@
 [
   {
+    "slug": "switzerland-orders-8-rheinmetall-skyranger-35-units-adds-2-iris-t-slm",
+    "title": "Switzerland Orders 8 Rheinmetall Skyranger 35 Units, Adds 2 IRIS-T SLM",
+    "excerpt": "armasuisse signed for eight truck-mounted Skyranger 35 fire units due Q4 2028 to Q1 2030, days after adding two Diehl IRIS-T SLM units to its 2025 order of five.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T17:18:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot of a truck-mounted twin-barrel style air-defense cannon turret on a heavy military truck parked on a snowy alpine valley road at dawn, pine forest and mountain slopes behind, a power line pylon in the distance, no people, no text, no flags, no insignia, no numbers, no logos",
+    "imageAlt": "Illustration: a truck-mounted air-defense cannon on a snowy alpine valley road at dawn",
+    "tags": [
+      "Switzerland",
+      "armasuisse",
+      "Rheinmetall",
+      "Skyranger",
+      "Diehl Defence",
+      "IRIS-T SLM",
+      "Air Defense",
+      "ESSI"
+    ],
+    "keyTakeaways": [
+      "armasuisse signed on December 16, 2026 with Rheinmetall Air Defence AG for eight Skyranger 35 TM fire units (four truck-mounted 35 mm cannons and a command post each), due from Q4 2028 through Q1 2030.",
+      "The price is only described as mid-three-digit millions (francs per armasuisse, euros per Rheinmetall); CHF 250 million goes to down payments to lock in production capacity.",
+      "Switzerland signed for two more Diehl IRIS-T SLM fire units on December 17, arriving from 2030, on top of the five ordered in July 2025 for about CHF 500 million."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Switzerland's ground-based air defence contracts with Rheinmetall and Diehl, 2025-2026 (armasuisse/DDPS releases)",
+          "headers": [
+            "System (contractor)",
+            "Quantity",
+            "Value",
+            "Signed",
+            "Deliveries"
+          ],
+          "rows": [
+            [
+              "IRIS-T SLM (Diehl Defence), via ESSI",
+              "5 fire units",
+              "About CHF 500M",
+              "Jul. 22, 2025",
+              "First unit end-2028; rest 2029-2031"
+            ],
+            [
+              "IRIS-T SLM (Diehl Defence), add-on",
+              "2 fire units plus missiles, spares",
+              "Not disclosed",
+              "Announced Dec. 17, 2026",
+              "Missiles from 2028; units from 2030"
+            ],
+            [
+              "Skyranger 35 TM (Rheinmetall Air Defence)",
+              "8 fire units (32 cannons)",
+              "Mid-three-digit millions; CHF 250M down payment",
+              "Dec. 16, 2026",
+              "Q4 2028 to Q1 2030"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "armasuisse: Short-range ground-based air defence: armasuisse signs contract for eight Skyranger-35 fire units (Dec. 22, 2026)",
+        "url": "https://www.admin.ch/en/newnsb/G5VFTJHvxrBx"
+      },
+      {
+        "label": "Rheinmetall: Rheinmetall receives contract to supply Skyranger 35 air defence systems to the Swiss Armed Forces (Dec. 22, 2026)",
+        "url": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-22-rheinmetall-receives-contract-to-supply-skyranger-35s-to-the-swiss-army"
+      },
+      {
+        "label": "DDPS: IRIS-T SLM additional fire units (Dec. 17, 2026, French)",
+        "url": "https://www.vbs.admin.ch/fr/newnsb/1CnKTpY2K4Eh"
+      },
+      {
+        "label": "armasuisse: GBAD MR contract on cooperative procurement for medium-range ground-based air defence signed (Jul. 22, 2025)",
+        "url": "https://www.admin.ch/en/newnsb/ZjsNYPpgoETj"
+      },
+      {
+        "label": "Defense News: Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units (Dec. 22, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/"
+      }
+    ],
+    "body": [
+      "Switzerland's procurement agency armasuisse said on December 22, 2026 that it signed a contract on December 16 with Rheinmetall Air Defence AG for eight Skyranger 35 TM short-range air-defence fire units, with the first system components due in the fourth quarter of 2028 and all eight units delivered by the first quarter of 2030. A day after that signing, the Swiss defence department (DDPS) said contracts had been signed with Diehl Defence for two more IRIS-T SLM medium-range fire units, on top of the five Switzerland ordered in 2025. Defense News reported both deals on December 22.",
+      "Each Skyranger fire unit consists of four truck-mounted Skyranger 35 cannons and one command post, according to armasuisse. The 35 mm revolver cannon fires air-burst ammunition, and the package includes logistics support and an initial ammunition quota. Rheinmetall said the Ahead rounds will come from its Swiss unit, Rheinmetall Waffe Munition Schweiz. The guns are meant to protect sites such as power plants and aerodromes against drones and cruise missiles, armasuisse said.",
+      "Neither side gave an exact price. armasuisse put the value in the mid-three-digit million Swiss franc range, while Rheinmetall's release describes it as mid three-digit million euros. Defense News said that phrasing typically means CHF 400 million to 600 million, or $462 million to $694 million. armasuisse said CHF 250 million from the supplementary credit for urgent defence procurement goes to down payments, about $289 million at roughly $1.16 per franc (AerospaceQuant's calculation, using the exchange rate implied by Defense News' conversion). Roman Köhne, CEO of Rheinmetall Air Defence AG, said the order \"confirms the trust placed in our technological expertise in the field of ground-based air defence.\"",
+      "The IRIS-T SLM top-up builds on a contract signed on July 22, 2025, when Germany's procurement office BAAINBw signed on Switzerland's behalf for five Diehl fire units worth about CHF 500 million (about $580 million at the same rate) under the European Sky Shield Initiative. The Federal Council amended that agreement on December 4, 2026 to add the two units and did not state the add-on's value. Additional missiles arrive from 2028 and the two extra fire units from 2030, which would give Switzerland seven IRIS-T SLM units (AerospaceQuant's tally; the DDPS release does not state a total).",
+      "The schedule now stacks up from late 2028. The first IRIS-T SLM fire unit and the first Skyranger components are both due at the end of 2028, the remaining original IRIS-T units and their integration follow from 2029 to 2031, and the medium-range project is scheduled to close in 2032. Switzerland is also still choosing a second long-range system: in October it shortlisted SAMP/T and Israel's Barak MX as delivery of its Patriot order faces years of delays, Defense News reported.",
+      "Both German contractors are busy elsewhere: Rheinmetall is pushing into the US market with a planned Tampa frigate shipyard (/news/american-rheinmetall-plans-1700-job-tampa-frigate-shipyard-for-navy-bid/), and Diehl signed EuroPULS rocket munition deals with Germany the same week (/news/germany-signs-4-9b-europuls-missile-deals-with-elbit-and-diehl-defence/)."
+    ],
+    "image": "/images/switzerland-orders-8-rheinmetall-skyranger-35-units-adds-2-iris-t-slm-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "us-navy-awards-40-contracts-to-34-yards-in-3-5b-small-boat-program",
+    "title": "US Navy Awards 40 Contracts to 34 Yards in $3.5B Small Boat Program",
+    "excerpt": "The Service Craft and Boat MAC guarantees each winner just $1,000. Real money now depends on delivery orders for boats, targets, tugs and floating dry docks.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T17:18:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide view at overcast midday of a small riverside aluminum boatyard on a Gulf Coast bayou, two unmarked gray aluminum patrol boats on steel cradles beside an open fabrication shed, a rust-red steel harbor tug hull on blocks behind them, a low floating dry dock section moored in the brown water, cranes and stacked aluminum plate in the yard, no people, no text, no logos, no insignia",
+    "imageAlt": "Illustration: unmarked gray aluminum patrol boats on cradles and a steel tug hull at a small riverside boatyard, with a floating dry dock section moored nearby",
+    "tags": [
+      "U.S. Navy",
+      "NAVSEA",
+      "Service Craft and Boat MAC",
+      "Shipbuilding",
+      "Small business",
+      "Bollinger",
+      "Metal Shark",
+      "Floating dry dock"
+    ],
+    "keyTakeaways": [
+      "The Navy awarded 40 contracts to 34 companies under the roughly $3.5 billion Service Craft and Boat multiple-award contract, WorkBoat reported; the Defense Department announced the awards on Dec. 21.",
+      "Each awardee is guaranteed only $1,000 and just $33,000 was obligated at award, so revenue for the yards depends on competed delivery orders, with the first expected to be complete by October 2031.",
+      "Lot One covers small boats and craft (planned as a small-business set-aside, per WorkBoat); Lot Two covers large service craft and auxiliary floating dry docks. All but Birdon America and Bollinger Shipyards Lockport are listed as small businesses."
+    ],
+    "body": [
+      "The next step for the 34 shipbuilders and boatbuilders now holding spots on the US Navy's Service Craft and Boat multiple-award contract is the first round of competed delivery orders, because the award itself guarantees each company just $1,000. WorkBoat and The Defense Post both reported on Dec. 22 that the Navy's vehicle carries an estimated ceiling of about $3.5 billion, that only $33,000 was obligated at award, and that the first orders under it are expected to be completed by October 2031. The Defense Department listed the awards in its Dec. 21 contract announcements.",
+      "WorkBoat counted 40 firm-fixed-price, indefinite-delivery/indefinite-quantity contracts awarded Dec. 18 to 34 companies, with six firms receiving two awards each: American Marine Engineering Services, Birdon America, Colonna's Shipyard, Conrad Shipyard, Eastern Shipbuilding Group and Senesco Marine. The Defense Post, which described the winners as dozens of builders, named Bollinger Shipyards, Conrad, Eastern Shipbuilding Group, Metal Shark, SAFE Boats International, Silver Ships, Lake Assault Boats, Birdon America, Colonna's, Senesco Marine and Nichols Brothers Boat Builders; all of those appear on WorkBoat's list. The contracting activity is Portfolio Acquisition Executive Maritime in Washington, D.C., according to WorkBoat.",
+      "The vehicle is split in two. Lot One covers small boats and craft; Lot Two covers large service craft and auxiliary floating dry docks. WorkBoat reported that Lot One was planned as a small-business set-aside and Lot Two as full and open competition, and that the Navy received 32 offers for Lot One and seven for Lot Two. Neither outlet published which awardees hold which lot, so the table below lists the companies, their home cities and their award count.",
+      "For small and mid-sized US yards the shape of the list matters more than the headline figure. All but two of the 34 companies, Birdon America and Bollinger Shipyards Lockport, are marked as small businesses in the announcement, according to WorkBoat, and the winners run from Gulf Coast steel yards such as Conrad and Eastern to aluminum boat shops in Washington state, Wisconsin, Tennessee and California. The $3.5 billion is a shared ceiling, not guaranteed spending: each yard must now win orders against the other holders. The funds obligated so far are fiscal 2027 Other Procurement, Navy money, with further funding to be made available per delivery order.",
+      "WorkBoat said Navy officials, speaking at the International WorkBoat Show this month, described the multiple-award approach as a way to shorten procurement timelines, broaden the industrial base and cut administrative layers, and cautioned that the schedule depends on congressional funding, with a yearlong continuing resolution able to delay some buys. The outlet also reported that rolling admissions are expected to let companies that missed the initial round join later. The September 2025 request for information described a 10-year vehicle covering about 2,800 boats, targets and service craft, per WorkBoat; neither report gave the ordering period of the awarded contracts.",
+      "The award adds a high-volume, low-dollar track alongside the Navy's bigger hull programs, including Fincantieri's $1.2 billion order for four Landing Ship Medium vessels (/news/fincantieri-wins-1-2b-us-navy-contract-to-build-four-lsm-vessels/) and American Rheinmetall's planned Tampa frigate yard (/news/american-rheinmetall-plans-1700-job-tampa-frigate-shipyard-for-navy-bid/). Prime contractor financials are on AerospaceQuant's defense primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Service Craft and Boat MAC awardees (40 contracts, 34 companies; per-lot assignments not published in the reports)",
+          "headers": [
+            "Company",
+            "Location",
+            "Awards",
+            "Size status"
+          ],
+          "rows": [
+            [
+              "American Marine Engineering Services LLC",
+              "Bremerton, WA",
+              "2",
+              "Small"
+            ],
+            [
+              "Birdon America Inc.",
+              "Denver, CO",
+              "2",
+              "Other than small"
+            ],
+            [
+              "Colonna's Shipyard Inc.",
+              "Norfolk, VA",
+              "2",
+              "Small"
+            ],
+            [
+              "Conrad Shipyard LLC",
+              "Morgan City, LA",
+              "2",
+              "Small"
+            ],
+            [
+              "Eastern Shipbuilding Group Inc.",
+              "Panama City, FL",
+              "2",
+              "Small"
+            ],
+            [
+              "Senesco Marine LLC",
+              "North Kingstown, RI",
+              "2",
+              "Small"
+            ],
+            [
+              "Blount Boats Inc.",
+              "Warren, RI",
+              "1",
+              "Small"
+            ],
+            [
+              "Bollinger Shipyards Lockport LLC",
+              "Lockport, LA",
+              "1",
+              "Other than small"
+            ],
+            [
+              "Derecktor Fort Pierce LLC",
+              "Fort Pierce, FL",
+              "1",
+              "Small"
+            ],
+            [
+              "Derektor Shipyards",
+              "Mamaroneck, NY",
+              "1",
+              "Small"
+            ],
+            [
+              "Gravois Aluminum Boats LLC (Metal Shark)",
+              "Jeanerette, LA",
+              "1",
+              "Small"
+            ],
+            [
+              "Gulf Coast Tactical LA LLC",
+              "New Iberia, LA",
+              "1",
+              "Small"
+            ],
+            [
+              "Ice Floe LLC (Nichols Brothers Boat Builders)",
+              "Freeland, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "Inventech Marine Solutions LLC",
+              "Bremerton, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "JT Marine Inc.",
+              "Vancouver, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "Lake Assault Boats Inc.",
+              "Superior, WI",
+              "1",
+              "Small"
+            ],
+            [
+              "Maritime Applied Physics Corp.",
+              "Baltimore, MD",
+              "1",
+              "Small"
+            ],
+            [
+              "Master Boat Builders Inc.",
+              "Coden, AL",
+              "1",
+              "Small"
+            ],
+            [
+              "MetalCraft Marine Inc.",
+              "Clayton, NY",
+              "1",
+              "Small"
+            ],
+            [
+              "Neal Technical Innovations LLC",
+              "Clarksville, TN",
+              "1",
+              "Small"
+            ],
+            [
+              "New Pacific Industries LLC",
+              "Port Townsend, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "Platypus Marine Inc.",
+              "Port Angeles, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "ReconCraft LLC",
+              "Boston, MA",
+              "1",
+              "Small"
+            ],
+            [
+              "Rozema's Boat Works Inc.",
+              "Mount Vernon, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "SAFE Boats International LLC",
+              "Bremerton, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "SciTeach Services Inc.",
+              "Panama City, FL",
+              "1",
+              "Small"
+            ],
+            [
+              "Signet Maritime Corp.",
+              "Houston, TX",
+              "1",
+              "Small"
+            ],
+            [
+              "Silver Ships Inc.",
+              "Theodore, AL",
+              "1",
+              "Small"
+            ],
+            [
+              "Snow & Co. Inc.",
+              "Seattle, WA",
+              "1",
+              "Small"
+            ],
+            [
+              "St. Johns Ship Building Inc.",
+              "Palatka, FL",
+              "1",
+              "Small"
+            ],
+            [
+              "Structural Composites Inc.",
+              "Melbourne, FL",
+              "1",
+              "Small"
+            ],
+            [
+              "TAI Holdings Inc.",
+              "Arlington, VA",
+              "1",
+              "Small"
+            ],
+            [
+              "The Whiskey Project Group USA LLC",
+              "Edenton, NC",
+              "1",
+              "Small"
+            ],
+            [
+              "Willard Marine Inc.",
+              "Anaheim, CA",
+              "1",
+              "Small"
+            ]
+          ],
+          "source": "WorkBoat (Dec. 22, 2026), citing the Dec. 21 DoD contract announcement"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 21, 2026",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4683322/contracts-for-dec-21-2026/"
+      },
+      {
+        "label": "WorkBoat: Navy awards 40 contracts in $3.5 billion small boat and service craft program",
+        "url": "https://www.workboat.com/navy-awards-40-contracts-in-3-5-billion-small-boat-and-service-craft-program"
+      },
+      {
+        "label": "The Defense Post: US Navy Picks Dozens of Builders to Compete for Small Craft, Floating Dry Dock Orders",
+        "url": "https://thedefensepost.com/2026/12/22/navy-small-craft-dry-docks/"
+      }
+    ],
+    "image": "/images/us-navy-awards-40-contracts-to-34-yards-in-3-5b-small-boat-program-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "state-department-sets-feb-22-start-for-itar-general-license-framework",
     "title": "State Department Sets Feb. 22 Start for ITAR General License Framework",
     "excerpt": "An interim final rule widens the NATO+5 reexport exemption to cover U.S.-origin parts and lets DDTC issue general licenses in the Federal Register. No general license is issued yet.",
