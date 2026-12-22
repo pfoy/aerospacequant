@@ -1,5 +1,169 @@
 [
   {
+    "slug": "hd-hyundai-delivers-second-8200-ton-aegis-destroyer-to-south-korean-navy",
+    "title": "HD Hyundai Delivers Second 8,200-Ton Aegis Destroyer to South Korean Navy",
+    "excerpt": "HD Hyundai Heavy Industries handed over the 8,200-ton Aegis destroyer Dasan Jeong Yak-yong ahead of schedule in Ulsan on December 22, strengthening South Korea's sea-based ballistic missile defense.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T05:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/korea-aegis-destroyer.jpg",
+    "imageAlt": "South Korean 8,200-ton Aegis guided-missile destroyer steaming through deep blue coastal waters at dawn",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "HD Hyundai",
+      "South Korea",
+      "Aegis Destroyer",
+      "DAPA",
+      "Missile Defense",
+      "Naval Shipbuilding"
+    ],
+    "keyTakeaways": [
+      "HD Hyundai Heavy Industries delivered the 8,200-ton Aegis guided-missile destroyer ROKS Dasan Jeong Yak-yong to the Republic of Korea Navy on December 22 at its Ulsan shipyard.",
+      "Handed over ahead of schedule following sea trial evaluations, the 170-meter-long warship is the second of three Jeongjo the Great-class (Gwanggaeto-III Batch-II) destroyers.",
+      "Equipped with an upgraded Aegis combat system, stealth hull shaping, a domestically developed integrated sonar suite, and a Korean Vertical Launching System, the ship bolsters South Korea's maritime ballistic missile defense.",
+      "The delivery follows the late-2024 commissioning of lead ship ROKS Jeongjo the Great and advances Seoul's three-hull Batch-II modernization plan."
+    ],
+    "body": [
+      "HD Hyundai Heavy Industries delivered the 8,200-ton next-generation Aegis guided-missile destroyer ROKS Dasan Jeong Yak-yong to the Republic of Korea Navy on December 22 during a handover ceremony at its Ulsan shipyard, South Korea's Defense Acquisition Program Administration (DAPA) and the Navy announced in a joint statement.",
+      "Completed ahead of schedule after clearing sea trial evaluations, the 170-meter-long, 21-meter-wide warship is the second of three hulls being built under Seoul's Gwanggaeto-III Batch-II (Jeongjo the Great-class) destroyer program. The lead vessel, ROKS Jeongjo the Great, entered Republic of Korea Navy service in late 2024.",
+      "Named after the renowned Joseon Dynasty scholar Jeong Yak-yong, the destroyer pairs an upgraded U.S.-origin Aegis combat system with reduced radar cross-section shaping to detect, track, and intercept multiple simultaneous ballistic missile and aerial threats. Compared with South Korea's earlier Batch-I Sejong the Great-class destroyers, the Batch-II design expands domestic subsystem integration, incorporating a locally developed integrated sonar suite for anti-submarine warfare alongside a Korean Vertical Launching System.",
+      "Adding a second Batch-II Aegis destroyer deepens South Korea's sea-based tier of its multi-layered air and missile defense architecture in Northeast Asia, while underscoring HD Hyundai Heavy Industries' rapid series-production tempo as allied navies look to South Korean shipbuilders to help close Western surface-combatant construction bottlenecks."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "ROKS Dasan Jeong Yak-yong (Gwanggaeto-III Batch-II) warship profile",
+          "headers": [
+            "Ship Parameter",
+            "Verified Specification"
+          ],
+          "rows": [
+            [
+              "Vessel & class",
+              "ROKS Dasan Jeong Yak-yong (2nd of 3 Jeongjo the Great-class / KDX-III Batch-II)"
+            ],
+            [
+              "Builder & delivery site",
+              "HD Hyundai Heavy Industries, Ulsan Shipyard, South Korea"
+            ],
+            [
+              "Delivery date",
+              "December 22, 2026 (delivered ahead of schedule after sea trials)"
+            ],
+            [
+              "Displacement & dimensions",
+              "8,200 tons; 170 meters long by 21 meters wide"
+            ],
+            [
+              "Combat & weapon suites",
+              "Upgraded Aegis ballistic missile defense system, Korean VLS, domestic integrated sonar"
+            ],
+            [
+              "Program milestones",
+              "Lead ship ROKS Jeongjo the Great commissioned late 2024; 3rd hull planned"
+            ]
+          ],
+          "source": "South Korea DAPA / ROK Navy joint statement via The Korea Times (Yonhap) and Chosun Ilbo (Dec. 22, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Korea Times (Yonhap): New Aegis Destroyer Dasan Jeong Yak-yong Delivered to Navy",
+        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261222/new-aegis-destroyer-delivered-to-navy"
+      },
+      {
+        "label": "Chosun Ilbo: HD Hyundai Heavy Industries Delivers Aegis Destroyer to Navy",
+        "url": "https://www.chosun.com/english/industry-en/2026/12/22/3E5KYAY7P5BZPLUKXVU445XLWA/"
+      }
+    ]
+  },
+  {
+    "slug": "jaxa-sets-feb-27-h3-launch-for-japans-first-space-surveillance-satellite",
+    "title": "JAXA Sets Feb. 27 H3 Launch for Japan's First Space Surveillance Satellite",
+    "excerpt": "Japan Aerospace Exploration Agency scheduled H3 Launch Vehicle Flight No. 12 for February 27, 2027, from Tanegashima to orbit Japan's first Ministry of Defense Space Domain Awareness satellite.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T05:42:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Satellites Desk",
+    "image": "/images/japan-h3-sda-satellite.jpg",
+    "imageAlt": "White Japanese H3 heavy-lift orbital rocket standing on a coastal launch pad at Tanegashima Space Center in morning sunlight",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "JAXA",
+      "Japan",
+      "H3 Rocket",
+      "Space Domain Awareness",
+      "Tanegashima",
+      "Defense Space"
+    ],
+    "keyTakeaways": [
+      "JAXA announced on December 22 that H3 Launch Vehicle Flight No. 12 (H3 F12) is scheduled to lift off on February 27, 2027, between 3:50 p.m. and 5:30 p.m. JST (06:50 to 08:30 UTC) from Tanegashima Space Center.",
+      "The mission will carry Japan's first dedicated Space Domain Awareness (SDA) satellite for the Ministry of Defense, with a reserved launch window extending through March 31, 2027.",
+      "H3 F12 will fly in the heavy H3-24 configuration equipped with four solid-fuel rocket boosters, with JAXA retaining direct launch operations responsibility even as standard H3-22 flights transition to Mitsubishi Heavy Industries.",
+      "Once on orbit, the SDA spacecraft will detect, track, and characterize space debris and rival satellites to support Japan's Self-Defense Forces and allied orbital situational awareness."
+    ],
+    "body": [
+      "The Japan Aerospace Exploration Agency (JAXA) announced on December 22 that it has scheduled the launch of Japan's first dedicated Space Domain Awareness (SDA) satellite for February 27, 2027, aboard H3 Launch Vehicle Flight No. 12 (H3 F12).",
+      "Liftoff from the Yoshinobu Launch Complex at Tanegashima Space Center in Kagoshima Prefecture is targeted between 3:50 p.m. and 5:30 p.m. JST (06:50 to 08:30 UTC), with a reserved backup launch period running through March 31, 2027. The spacecraft is built for Japan's Ministry of Defense and is set to become the first orbital surveillance satellite operated directly by Japan's Self-Defense Forces.",
+      "The mission will use the H3-24 heavy configuration, which pairs the H3 core stage with four solid-fuel strap-on boosters. While JAXA is in the process of transferring routine commercial and civil H3 launch operations to prime contractor Mitsubishi Heavy Industries Ltd. starting with the proven two-booster H3-22 variant, Jiji Press reported that JAXA will remain directly responsible for conducting Flight 12.",
+      "Designed to detect, track, and monitor orbital debris and maneuvering spacecraft, the SDA satellite will help Japanese defense planners evaluate the positions and capabilities of foreign satellites amid rising regional concerns over anti-satellite and rendezvous-and-proximity operations. The mission aligns with Japan's broader defense-space buildup, including its planned Space Operations Wing expansion and deeper space-surveillance data sharing with the U.S. Space Force."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "JAXA H3 Flight No. 12 (Space Domain Awareness satellite) launch schedule",
+          "headers": [
+            "Mission Parameter",
+            "Official Schedule / Specification"
+          ],
+          "rows": [
+            [
+              "Payload & customer",
+              "Space Domain Awareness (SDA) satellite; Japan Ministry of Defense"
+            ],
+            [
+              "Launch vehicle",
+              "H3 Launch Vehicle Flight No. 12 (H3-24 configuration, four solid boosters)"
+            ],
+            [
+              "Target launch date",
+              "February 27, 2027 (reserved period through March 31, 2027)"
+            ],
+            [
+              "Launch window",
+              "3:50 p.m. to 5:30 p.m. JST (06:50 to 08:30 UTC)"
+            ],
+            [
+              "Launch site",
+              "Yoshinobu Launch Complex, Tanegashima Space Center, Kagoshima Prefecture"
+            ],
+            [
+              "Launch operator",
+              "JAXA (retaining H3-24 F12 operations as H3-22 transfers to MHI)"
+            ]
+          ],
+          "source": "JAXA press release (Dec. 22, 2026) and Nippon.com / Jiji Press"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "JAXA: Launch Schedule of Space Domain Awareness Satellite Aboard H3 Flight No. 12",
+        "url": "https://global.jaxa.jp/press/2026/12/20261222-1_e.html"
+      },
+      {
+        "label": "Nippon.com (Jiji Press): Japan to Launch Space Domain Awareness Satellite in February",
+        "url": "https://www.nippon.com/en/articles/-/59350"
+      }
+    ]
+  },
+  {
     "slug": "us-clears-12b-saudi-missile-warning-and-satcom-satellite-system-sale",
     "title": "US Clears $12B Saudi Missile-Warning and SATCOM Satellite System Sale",
     "excerpt": "The U.S. State Department notified Congress of a proposed $12 billion Foreign Military Sale to Saudi Arabia covering ballistic missile warning satellites, ground control stations, and secure COMSEC hardware.",
