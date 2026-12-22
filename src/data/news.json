@@ -1,5 +1,176 @@
 [
   {
+    "slug": "us-clears-12b-saudi-missile-warning-and-satcom-satellite-system-sale",
+    "title": "US Clears $12B Saudi Missile-Warning and SATCOM Satellite System Sale",
+    "excerpt": "The U.S. State Department notified Congress of a proposed $12 billion Foreign Military Sale to Saudi Arabia covering ballistic missile warning satellites, ground control stations, and secure COMSEC hardware.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T02:43:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/saudi-missile-warning-sat.jpg",
+    "imageAlt": "Ballistic missile warning and secure communications satellite orbiting above the sunlit Arabian Peninsula and Persian Gulf",
+    "imageCredit": "AerospaceQuant editorial illustration",
+    "tags": [
+      "Saudi Arabia",
+      "Foreign Military Sales",
+      "Missile Warning",
+      "SATCOM",
+      "State Department",
+      "Space Defense"
+    ],
+    "keyTakeaways": [
+      "The U.S. Department of State Bureau of Political-Military Affairs approved a possible $12 billion Foreign Military Sale to Saudi Arabia under Transmittal No. 26-107, notifying Congress on December 18, 2026.",
+      "The requested architecture includes ballistic missile warning satellites, satellite ground control stations, KG-255XJ, KI-103, KGR-42, and KI-18 communications security devices, software, spares, and training.",
+      "Unlike sole-source FMS notifications, the State Department said the principal U.S. contractor will be chosen through competitive procurement under the Federal Acquisition Regulation.",
+      "At $12 billion, the prospective space-based warning and SATCOM package ranks among the largest U.S. allied space-defense export notifications, positioning major U.S. defense primes to compete."
+    ],
+    "body": [
+      "The U.S. Department of State has approved a potential $12 billion Foreign Military Sale (FMS) to the Kingdom of Saudi Arabia for a dedicated ballistic missile warning and satellite communications architecture, according to Bureau of Political-Military Affairs Transmittal No. 26-107 delivered to Congress on December 18, 2026.",
+      "Saudi Arabia requested ballistic missile warning satellites paired with satellite ground control stations, secure communications equipment, and cryptographic communications security (COMSEC) devices including KG-255XJ, KI-103, KGR-42, and KI-18 units. The $12 billion ceiling also covers software, technical publications, spare parts, repair and return services, warranties, personnel training, and long-term satellite operations support.",
+      "In its formal notification, the State Department said the proposed sale supports U.S. foreign policy and national security objectives by strengthening the defense posture of a Major Non-NATO Ally. Dedicated overhead persistent infrared missile-warning satellites and hardened ground stations would give Riyadh sovereign early-warning and resilient command links against regional ballistic missile and drone threats.",
+      "Crucially for U.S. defense and space primes, the State Department did not name a pre-selected vendor. Instead, the notice states that the principal contractor will be chosen through competitive procurement conducted by the U.S. government under the Federal Acquisition Regulation, setting up a multi-billion-dollar competition among U.S. missile-warning and military SATCOM manufacturers such as Lockheed Martin (NYSE: LMT), Northrop Grumman (NYSE: NOC), RTX (NYSE: RTX), L3Harris Technologies (NYSE: LHX), and Boeing (NYSE: BA).",
+      "As with all FMS notifications, congressional transmittal establishes the maximum estimated value and equipment scope rather than a finalized contract. Exact satellite quantities, orbital regime, delivery schedule, and final pricing will be defined once the competitive U.S. solicitation and letter of offer and acceptance are completed."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Saudi Arabia $12B Ballistic Missile Warning & SATCOM Foreign Military Sale (Transmittal No. 26-107)",
+          "headers": [
+            "Notification Element",
+            "Verified Official Detail"
+          ],
+          "rows": [
+            [
+              "Transmittal number",
+              "Transmittal # 26-107 (State Dept. Bureau of Political-Military Affairs)"
+            ],
+            [
+              "Congressional notification",
+              "December 18, 2026"
+            ],
+            [
+              "Estimated ceiling value",
+              "$12 billion"
+            ],
+            [
+              "Core space & ground assets",
+              "Ballistic missile warning satellites and satellite ground control stations"
+            ],
+            [
+              "COMSEC hardware",
+              "KG-255XJ, KI-103, KGR-42, KI-18, and related communications security devices"
+            ],
+            [
+              "Contractor selection",
+              "Competitive U.S. Government procurement under Federal Acquisition Regulation"
+            ],
+            [
+              "Allied designation",
+              "Kingdom of Saudi Arabia (Major Non-NATO Ally)"
+            ]
+          ],
+          "source": "U.S. Department of State Bureau of Political-Military Affairs (Dec. 2026); Anadolu Agency"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of State: Saudi Arabia Ballistic Missile Warning and Satellite Communications System (Transmittal #26-107)",
+        "url": "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/12/saudi-arabia-ballistic-missile-warning-and-satellite-communications-system/"
+      },
+      {
+        "label": "Anadolu Agency: U.S. Approves Possible $12B Missile Warning and SATCOM Sale to Saudi Arabia",
+        "url": "https://aa.com.tr/en/world/us-approves-possible-sale-of-ballistic-missile-warning-satellite-communications-system-to-saudi-arabia/4166682"
+      }
+    ]
+  },
+  {
+    "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
+    "title": "ISS External Cooling Loop B Fails, Prompting NASA Spacewalk Review",
+    "excerpt": "One of the International Space Station's two external thermal cooling loops shut down on December 21 after pump restart attempts failed, leading NASA to shed nonessential loads and weigh a spare-pump spacewalk.",
+    "category": "Launch & Exploration",
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-22T02:42:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review.jpg",
+    "imageAlt": "Exterior flyaround view of the International Space Station showing its main truss, solar arrays, and external thermal radiators",
+    "imageCredit": "NASA",
+    "tags": [
+      "NASA",
+      "ISS",
+      "International Space Station",
+      "Thermal Control",
+      "Spacewalk",
+      "Orbital Operations"
+    ],
+    "keyTakeaways": [
+      "External thermal cooling Loop B on the International Space Station shut down around 8:30 a.m. CST (14:30 UTC) on Monday, December 21, 2026.",
+      "NASA flight controllers attempted to restart the affected pump module on the station's port-side truss, but those restart efforts were unsuccessful.",
+      "Ground teams powered down nonessential equipment primarily in the Harmony, Columbus, and Kibo modules while prioritizing life support, critical power systems, and science sample freezers, and crew members reconfigured jumper cables to shift loads onto Loop A.",
+      "NASA said the crew remains safe and the station is stable on Loop A while engineers evaluate options including potential spacewalks to swap in a spare pump module already stowed on the station."
+    ],
+    "body": [
+      "One of the International Space Station's two external ammonia thermal control loops shut down on Monday, December 21, forcing NASA flight controllers to power down nonessential hardware across three station modules and evaluate potential spacewalks to replace a faulty pump module.",
+      "According to a December 21 NASA Space Station operational update, cooling Loop B stopped operating at approximately 8:30 a.m. CST (14:30 UTC). Flight controllers attempted to restart the pump module mounted on the station's port-side integrated truss, but troubleshooting efforts were unsuccessful.",
+      "Following standard thermal-management procedures, ground teams shed heat loads by powering down nonessential equipment primarily inside the U.S. Harmony node, Europe's Columbus laboratory, and Japan's Kibo module. Controllers prioritized environmental life support, critical electrical buses, and science freezers preserving orbital research samples, while astronauts aboard the station reconfigured jumper cables to transfer additional cooling loads onto the fully operational Loop A.",
+      "NASA confirmed that the crew is safe and the orbiting laboratory remains in a stable configuration supported by Loop A. Engineering teams in Houston are analyzing telemetry from the port-side pump module to determine the root cause and next recovery steps.",
+      "Among the recovery options under review are contingency spacewalks to remove the failed pump module and install a spare unit already stowed externally on the station. External thermal control loops reject heat generated by avionics, power distribution, and laboratory racks into space, making full two-loop redundancy essential for supporting maximum research utilization and docked visiting vehicles."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "International Space Station Cooling Loop B anomaly and mitigation status (Dec. 21, 2026)",
+          "headers": [
+            "System Parameter",
+            "Verified Operational Status"
+          ],
+          "rows": [
+            [
+              "Affected subsystem",
+              "External Active Thermal Control System, Cooling Loop B (port-side truss pump module)"
+            ],
+            [
+              "Shutdown time",
+              "~8:30 a.m. CST (14:30 UTC), Monday, December 21, 2026"
+            ],
+            [
+              "Pump restart result",
+              "Unsuccessful; engineering teams reviewing system telemetry"
+            ],
+            [
+              "Load-shedding modules",
+              "Nonessential equipment powered down in Harmony, Columbus, and Kibo"
+            ],
+            [
+              "Protected systems",
+              "Life support, critical electrical systems, and science sample freezers"
+            ],
+            [
+              "Current configuration",
+              "Crew safe; station stable on Loop A with jumper cables reconfigured"
+            ],
+            [
+              "Recovery options",
+              "Evaluating potential spacewalks to install spare pump module stowed on ISS"
+            ]
+          ],
+          "source": "NASA International Space Station Blog (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Space Station Blog: NASA Troubleshooting Space Station Thermal System Issue",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/s132e013215"
+  },
+  {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
     "title": "Air Force Shortlists Four Guard Bases for Next F-35A Fighter Squadrons",
     "excerpt": "The Department of the Air Force narrowed nine Air National Guard F-16 bases to four finalists in Minnesota, Maryland, South Carolina, and Ohio competing for two future F-35A Lightning II basing slots.",
