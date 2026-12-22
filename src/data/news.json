@@ -1,5 +1,90 @@
 [
   {
+    "slug": "shield-ai-runs-x-bat-engine-upright-ahead-of-tethered-crane-flights",
+    "title": "Shield AI Runs X-BAT Engine Upright, Targets Missionized Flight in 2028",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-22T22:18:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "Illustration: a tailless jet drone standing vertically on a trailer at a desert test site at dusk",
+    "imagePrompt": "Photorealistic scene of a tailless, grey jet-powered drone standing nose-up vertically on a flatbed launch trailer at a remote desert test site at dusk, heat shimmer from the exhaust nozzle, test crew vehicles and floodlights in the distance, no text, no logos, no insignia, no people's faces",
+    "excerpt": "Shield AI ran X-BAT 001's F110 engine with the drone standing vertically on its trailer. Tethered crane flights in Kansas come next, with a missionized flight targeted for 2028.",
+    "keyTakeaways": [
+      "Shield AI completed the first round of engine runs on its first X-BAT prototype standing vertically on its launch and recovery trailer, The War Zone reported on December 22, 2026.",
+      "Next come tethered flights hanging from a crane at Shield AI's Newton, Kansas test site, then untethered flights. Shield AI aims to fly a missionized X-BAT in 2028 and start production in 2029.",
+      "A newly visible opening atop the fuselage is an auxiliary inlet for airflow at low airspeed and high angle of attack; Shield AI told TWZ a door will be fitted later."
+    ],
+    "body": [
+      "Shield AI's first X-BAT prototype is moving toward tethered flight after completing its first round of engine runs while standing vertically on its launch and recovery trailer. Shield AI told The War Zone (TWZ), which reported the test on December 22, 2026, that a large opening seen on top of the aircraft's central fuselage during the runs is an auxiliary inlet. \"The aux inlet ensures proper air flow at low airspeed/angles of attack,\" the company said, adding that \"there will be a door that will open and close as required\" and that \"the aux inlet door is just not on for this testing.\" TWZ did not give the date of the test.",
+      "The vertical runs follow engine runs with the prototype lying horizontal on the same trailer. Next, the aircraft will be suspended from a large crane for tethered free flight at X-Forge 2, Shield AI's flight test site at Newton City-County Airport in Kansas, before moving to untethered flights; TWZ reported the crane was still being set up. Shield AI said in October that X-BAT flight testing would begin later in 2026. Its longer-range goals are to fly a fully missionized aircraft in 2028 and to begin production in 2029, with full-rate production in the early 2030s.",
+      "X-BAT is an AI-piloted strike fighter that takes off and lands vertically, with no landing gear: it launches from and recovers onto a trailer. Shield AI unveiled it in Washington, D.C. on October 21, 2025. It is powered by a GE Aerospace F110 turbofan with a thrust-vectoring nozzle, which TWZ says is based on the Axisymmetric Vectoring Exhaust Nozzle first developed in the 1990s for an experimental F-16. In vertical flight the nozzle handles pitch and yaw, while roll control comes from bleed air routed to thrusters in the wings, according to TWZ. Shield AI completed the first full-scale prototype in Frisco, Texas and announced on November 4 that it was shipping it to Newton; a second full-scale prototype is under construction.",
+      "The U.S. Navy is funding much of the work through other transaction agreement modifications, including a $50 million action under the Runway Independent Maritime Expeditionary Strike (RIMES) effort in August and a $150 million modification in October from the Pentagon's Defense Exportability Features program. With Shield AI's own matching capital, the company puts public and private commitments to X-BAT at $400 million. Shield AI has not disclosed a unit price.",
+      "Shield AI is also one of seven firms the Air Force and the Defense Innovation Unit picked this month to mature designs for the Massed Modular Aircraft, the planned MQ-9 Reaper successor (/news/air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design/). Prime contractor financials are tracked on our Defense page."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "X-BAT key facts as stated by Shield AI (releases of Oct. 22, 2025, Sept. 30, Oct. 8 and Nov. 4, 2026)",
+          "headers": [
+            "Item",
+            "Shield AI figure"
+          ],
+          "rows": [
+            [
+              "Engine",
+              "GE Aerospace F110 with thrust-vectoring nozzle"
+            ],
+            [
+              "Objective combat radius",
+              "1,000 nautical miles"
+            ],
+            [
+              "Internal weapons",
+              "Up to the 2,000-pound class"
+            ],
+            [
+              "Announced funding commitments",
+              "$400 million (public and private)"
+            ],
+            [
+              "Missionized flight target",
+              "2028"
+            ],
+            [
+              "Production start target",
+              "2029"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: X-BAT VTOL fighter drone engine test shows crucial design feature (Dec. 22, 2026)",
+        "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature"
+      },
+      {
+        "label": "Shield AI: We built the first X-BAT prototype in one year. Now we put it to the test (Nov. 4, 2026)",
+        "url": "https://shield.ai/we-built-the-first-x-bat-prototype-in-one-year-now-we-put-it-to-the-test/"
+      },
+      {
+        "label": "Shield AI: Shield AI and U.S. government investment in X-BAT reaches $400 million (Oct. 8, 2026)",
+        "url": "https://shield.ai/shield-ai-and-u-s-government-investment-in-x-bat-reaches-400-million/"
+      },
+      {
+        "label": "Shield AI: Shield AI names Kansas and Washington the flight test and production homes of X-BAT (Sept. 30, 2026)",
+        "url": "https://shield.ai/shield-ai-names-kansas-and-washington-the-flight-test-and-production-homes-of-x-bat/"
+      },
+      {
+        "label": "Shield AI: Shield AI unveils X-BAT, an AI-piloted VTOL fighter jet for contested environments (Oct. 22, 2025)",
+        "url": "https://shield.ai/shield-ai-unveils-x-bat-an-ai-piloted-vtol-fighter-jet-for-contested-environments/"
+      }
+    ],
+    "image": "/images/shield-ai-runs-x-bat-engine-upright-ahead-of-tethered-crane-flights-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "florida-flies-64-launches-in-2026-down-41-percent-from-2025s-record-109",
     "title": "Florida Flies 64 Launches in 2026, Down 41% From 2025's Record 109",
     "category": "Launch & Exploration",
@@ -1696,8 +1781,8 @@
   },
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
-    "title": "ISS External Cooling Loop B Fails, Prompting NASA Spacewalk Review",
-    "excerpt": "One of the International Space Station's two external thermal cooling loops shut down on December 21 after pump restart attempts failed, leading NASA to shed nonessential loads and weigh a spare-pump spacewalk.",
+    "title": "NASA Sets Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop B",
+    "excerpt": "NASA will send Anil Menon and Joshua Kutryk outside the ISS on Dec. 24 to begin replacing the pump on failed cooling Loop B, with follow-up spacewalks Dec. 26 and possibly Dec. 29.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
@@ -1715,21 +1800,23 @@
       "Orbital Operations"
     ],
     "keyTakeaways": [
+      "NASA scheduled U.S. spacewalk 102 for 7 a.m. EST Dec. 24 (Menon and Kutryk), a second spacewalk Dec. 26 to install the spare pump, and a possible third on Dec. 29.",
       "External thermal cooling Loop B on the International Space Station shut down around 8:30 a.m. CST (14:30 UTC) on Monday, December 21, 2026.",
       "NASA flight controllers attempted to restart the affected pump module on the station's port-side truss, but those restart efforts were unsuccessful.",
       "Ground teams powered down nonessential equipment primarily in the Harmony, Columbus, and Kibo modules while prioritizing life support, critical power systems, and science sample freezers, and crew members reconfigured jumper cables to shift loads onto Loop A.",
       "NASA said the crew remains safe and the station is stable on Loop A while engineers evaluate options including potential spacewalks to swap in a spare pump module already stowed on the station."
     ],
     "body": [
+      "Update (Dec 22): NASA has scheduled the repair. In a Dec. 22 media advisory, the agency said NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will begin U.S. spacewalk 102 at 7 a.m. EST (12:00 UTC) on Thursday, Dec. 24, to disconnect the failed Loop B pump module and prepare the spare. A second spacewalk, U.S. spacewalk 103, is planned for Saturday, Dec. 26, to remove the failed pump and install the spare, and a third, U.S. spacewalk 104, is possible on Tuesday, Dec. 29, to finish stowing the old unit. NASA said the crew is safe and Loop A is operating normally. The outings would be the 287th, 288th and, if needed, 289th spacewalks in support of the station.",
       "One of the International Space Station's two external ammonia thermal control loops shut down on Monday, December 21, forcing NASA flight controllers to power down nonessential hardware across three station modules and evaluate potential spacewalks to replace a faulty pump module.",
       "According to a December 21 NASA Space Station operational update, cooling Loop B stopped operating at approximately 8:30 a.m. CST (14:30 UTC). Flight controllers attempted to restart the pump module mounted on the station's port-side integrated truss, but troubleshooting efforts were unsuccessful.",
       "Following standard thermal-management procedures, ground teams shed heat loads by powering down nonessential equipment primarily inside the U.S. Harmony node, Europe's Columbus laboratory, and Japan's Kibo module. Controllers prioritized environmental life support, critical electrical buses, and science freezers preserving orbital research samples, while astronauts aboard the station reconfigured jumper cables to transfer additional cooling loads onto the fully operational Loop A.",
       "NASA confirmed that the crew is safe and the orbiting laboratory remains in a stable configuration supported by Loop A. Engineering teams in Houston are analyzing telemetry from the port-side pump module to determine the root cause and next recovery steps.",
-      "Among the recovery options under review are contingency spacewalks to remove the failed pump module and install a spare unit already stowed externally on the station. External thermal control loops reject heat generated by avionics, power distribution, and laboratory racks into space, making full two-loop redundancy essential for supporting maximum research utilization and docked visiting vehicles."
+      "The fix NASA has now scheduled is a series of spacewalks to remove the failed pump module and install a spare unit already stowed externally on the station. External thermal control loops reject heat generated by avionics, power distribution, and laboratory racks into space, making full two-loop redundancy essential for supporting maximum research utilization and docked visiting vehicles."
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "table": {
           "caption": "International Space Station Cooling Loop B anomaly and mitigation status (Dec. 21, 2026)",
           "headers": [
@@ -1772,11 +1859,16 @@
     ],
     "sources": [
       {
+        "label": "NASA media advisory M26-098: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module (Dec. 22, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
+      },
+      {
         "label": "NASA Space Station Blog: NASA Troubleshooting Space Station Thermal System Issue",
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
       }
     ],
-    "imageCreditUrl": "https://images.nasa.gov/details/s132e013215"
+    "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
+    "updatedAt": "2026-12-22T22:17:17Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
