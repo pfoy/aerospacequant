@@ -1,5 +1,94 @@
 [
   {
+    "slug": "japan-targets-1-trillion-yen-arms-exports-by-fy2035-in-industrial-base-strategy",
+    "title": "Japan Targets ¥1 Trillion in Arms Exports by FY2035, 18x the FY2024 Level",
+    "excerpt": "Japan's first Defense Industrial Base Strategy, issued Dec. 18 with the revised security documents, sets FY2035 goals for exports, 75% domestic content and a Japanese version of FMS.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T18:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot inside a large clean aerospace and defense factory hall with rows of unpainted gray missile canisters and aircraft fuselage sections on assembly jigs under bright overhead lights, an overhead gantry crane, no people, no text, no logos, no flags, no insignia, no numbers",
+    "imageAlt": "Illustration: missile canisters and aircraft fuselage sections on assembly jigs in a large defense factory hall",
+    "tags": [
+      "Japan",
+      "Ministry of Defense",
+      "METI",
+      "Defense Exports",
+      "Defense Industrial Base",
+      "FMS",
+      "National Security Strategy"
+    ],
+    "keyTakeaways": [
+      "Japan's first Defense Industrial Base Strategy aims to lift defense equipment exports to about 1 trillion yen around FY2035, from an estimated 55 billion yen in FY2024.",
+      "It also targets a 75% domestic share of the equipment supply chain (about 67% in FY2025), a 13 trillion yen dual-use market and a 10% sales share for small firms and startups.",
+      "A new independent administrative agency would run a Japanese version of US Foreign Military Sales, government-owned plants and supplier loans; Prime Minister Takaichi said 2 to 3 trillion yen in FILP and similar funding will be used."
+    ],
+    "body": [
+      "Japan wants to sell about 1 trillion yen of defense equipment abroad a year by around fiscal 2035, up from an estimated 55 billion yen in fiscal 2024, according to its first Defense Industrial Base Strategy. That is roughly 18 times the FY2024 level (AerospaceQuant's calculation). The Ministry of Defense and the Ministry of Economy, Trade and Industry drew up the strategy, and Prime Minister Takaichi announced it on December 18, 2026, the day her cabinet approved the revised National Security Strategy, National Defense Strategy and Defense Buildup Program.",
+      "The export goal is one of four headline targets set with FY2035 in mind. The others: a dual-use market of about 13 trillion yen (about 6 trillion yen in FY2025), a domestic share of about 75% of equipment purchase and upkeep spending that reaches Japanese companies (about 67% in FY2025), and about 10% of defense sales going to small and midsize firms and startups (about 6% in FY2025).",
+      "The strategy says Japan will drop the view that exports are the exception and design equipment on the premise that it may be sold abroad. It notes that until the April 2026 revision of the arms export rules made all finished products eligible in principle, sales of finished systems were limited to a few cases, such as air surveillance radars for the Philippines and upgraded Mogami-class frigates for Australia.",
+      "Much of the plan runs through a new independent administrative agency that the Defense Ministry and METI will set up together. Modeled on US Foreign Military Sales, a Japanese FMS would let that agency buy equipment and transfer it to a foreign government when a manufacturer will not export it itself, with a fee charged. The agency would also own plants and run them through contractors under a new government-owned, contractor-operated (GOCO) system for lifeline items such as ammunition and aircraft, and lend to or subsidize standby production capacity. Takaichi said 2 to 3 trillion yen from the Fiscal Investment and Loan Program and similar sources will be used, alongside a five-year buildup contract scale of about 70 trillion yen and about 90 trillion yen in total security-related spending.",
+      "For US industry, the strategy calls for deeper supplier ties with US defense companies rebuilding production capacity, through the US-Japan Defense Industrial Cooperation, Acquisition and Sustainment (DICAS) forum. It also cites the F-35's development cost of 12 trillion yen, against 360 billion yen for Japan's F-2 fighter, to argue that international co-development is now the norm.",
+      "Separately, Defense News reported on December 23, citing the Yomiuri Shimbun, that Japan approved a new Air Self-Defense Force base on Iwo Jima with hangars for fighters and General Atomics MQ-9B SeaGuardian drones. AerospaceQuant has not seen a government document on the base. The buildup's budget side is covered in our story on Japan's record FY2027 defense budget (/news/japan-eyes-record-80-5b-fy2027-defense-budget-under-410-5b-buildup/) and its submarine plans in Japan's VLS submarine roadmap (/news/japan-plans-vls-submarines-by-2031-sets-fy27-nuclear-propulsion-review/). US prime revenue and backlog are on the AerospaceQuant defense primes tracker (/defense/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key targets in Japan's Defense Industrial Base Strategy (December 2026), set with FY2035 in mind",
+          "headers": [
+            "Measure",
+            "Latest estimate",
+            "FY2035 target"
+          ],
+          "rows": [
+            [
+              "Defense equipment exports",
+              "About 55 billion yen (FY2024)",
+              "About 1 trillion yen"
+            ],
+            [
+              "Domestic share of equipment supply chain",
+              "About 67% (FY2025)",
+              "About 75%"
+            ],
+            [
+              "Dual-use market size",
+              "About 6 trillion yen (FY2025)",
+              "About 13 trillion yen"
+            ],
+            [
+              "Small firms and startups' share of defense sales",
+              "About 6% (FY2025)",
+              "About 10%"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Japan Ministry of Defense: Defense Industrial Base Strategy (防衛産業基盤戦略), full text (PDF, Japanese)",
+        "url": "https://www.mod.go.jp/j/policy/defense/industrial_base/pdf/industrial_base.pdf"
+      },
+      {
+        "label": "Prime Minister's Office of Japan: Press conference on cabinet approval of the three security documents (Dec. 18, 2026, Japanese)",
+        "url": "https://www.kantei.go.jp/jp/105/statement/2026/1218kaiken.html"
+      },
+      {
+        "label": "Japan Ministry of Defense: National Defense Strategy, December 2026 (PDF, Japanese)",
+        "url": "https://www.mod.go.jp/j/policy/agenda/guideline/strategy/pdf/strategy.pdf"
+      },
+      {
+        "label": "Defense News: Japan to fortify Iwo Jima with new military base (Dec. 23, 2026)",
+        "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/"
+      }
+    ],
+    "image": "/images/japan-targets-1-trillion-yen-arms-exports-by-fy2035-in-industrial-base-strategy-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "nasas-curiosity-rover-passes-opportunity-with-5-112-sols-on-mars",
     "title": "NASA's Curiosity Rover Passes Opportunity With 5,112 Sols on Mars",
     "category": "Launch & Exploration",
