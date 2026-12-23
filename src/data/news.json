@@ -1,30 +1,117 @@
 [
   {
-    "slug": "finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas",
-    "title": "Finnish F/A-18 Hornets Shoot Down Suspected Drone 20 km From Pihtipudas",
-    "category": "Defense Programs & Contracts",
-    "publishedAt": "2026-12-23T14:42:00Z",
-    "readTime": "3 min read",
-    "author": "AerospaceQuant Defense Desk",
-    "excerpt": "Finnish Hornets downed a suspected drone deep inside Finland on Dec. 23 after tracking it from the eastern border. The Border Guard is investigating; the object's origin is not yet known.",
+    "slug": "nasas-curiosity-rover-passes-opportunity-with-5-112-sols-on-mars",
+    "title": "NASA's Curiosity Rover Passes Opportunity With 5,112 Sols on Mars",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-23T17:18:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/nasas-curiosity-rover-passes-opportunity-with-5-112-sols-on-mars.jpg",
+    "imageAlt": "NASA's Curiosity rover selfie, its deck coated in dust, in the Valle Grande valley on Mount Sharp with the butte Cordillera behind it and Gale Crater's northern rim in haze on the horizon",
+    "imageCredit": "NASA/JPL-Caltech/MSSS",
+    "imageCreditUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "excerpt": "Curiosity has now worked 5,112 sols on Mars, one more than Opportunity, making it the longest-operating surface mission on another world, NASA said Dec. 23. It marked the day with a new selfie.",
     "keyTakeaways": [
-      "Finnish Air Force F/A-18 Hornets shot down a suspected drone at 11:55 local time on December 23, 2026, about 20 km northeast of Pihtipudas, after following it from Finland's eastern border, Yle reported.",
-      "Air Force Commander Timo Herranen ordered the interception under Section 34 of the Territorial Surveillance Act; Defence Minister Antti Häkkänen said he authorised the Air Force to open fire and that allies were informed immediately.",
-      "The Border Guard opened a preliminary investigation into a suspected airspace violation and contacted Russia's Border Guard Service. Where the object came from, and who operated it, has not been confirmed."
+      "NASA said Curiosity broke the record for the longest-operating Mars surface mission on Wednesday, Dec. 23, 2026, sol 5,112 of a mission that landed in Gale Crater on Aug. 6, 2012.",
+      "That is one sol more than NASA's Opportunity rover operated; by AerospaceQuant's calculation, 5,112 sols is about 5,252 Earth days, or roughly 14.4 years.",
+      "A new selfie, its first in five years, was built from 57 MAHLI images taken Dec. 11 plus Mastcam frames from Dec. 17, using an arm routine adapted to limit wear on the arm's brakes."
     ],
     "body": [
-      "Finnish Air Force F/A-18 Hornets shot down a suspected drone over Finland on Wednesday, December 23, 2026, after following it from the country's eastern border, public broadcaster Yle reported, citing the Air Force and senior officials. Radar showed the object crossing the eastern border at 11:18 local time; Air Force Commander Timo Herranen gave the order to open fire at 11:43, and the object was brought down at 11:55 (09:55 GMT) in the Havukkamäki area, about 20 km northeast of Pihtipudas.",
-      "Yle's English report places the site in Central Finland, while Dronewatch Europe says Havukkamäki lies in Pyhäjärvi municipality, North Ostrobothnia, just across the regional boundary. Authorities cordoned off the area and asked the public to stay away. The Air Force said it acted under Section 34 of the Territorial Surveillance Act.",
+      "NASA's Curiosity rover has now operated on Mars for 5,112 Martian days, or sols, one more than NASA's Opportunity rover, making it the longest-operating mission on the Martian surface. NASA said the record fell on Wednesday, December 23, 2026, and the agency's photo caption calls Curiosity the longest operating spacecraft on another world. A sol lasts 24 hours and 39 minutes.",
+      "Curiosity launched on November 26, 2011 and landed in Gale Crater on August 6, 2012, according to NASA's mission page. By AerospaceQuant's calculation, 5,112 sols is about 5,252 Earth days, or roughly 14.4 years on the surface. Two years after landing, the rover began climbing the foothills of Mount Sharp, which rises 3 miles (5 kilometers) from the crater floor. On August 26, 2026 it passed 1 kilometer (3,281 feet) of elevation gain, another mission record.",
+      "The rover is working in a valley nicknamed Valle Grande, below a butte called Cordillera. It recently drilled a rock sample there, where scientists noticed rice-grain-size flakes of crystallized sediment. The release does not lay out the next leg of Curiosity's route, and it gives no update on the rover's power supply or budget.",
+      "To mark the milestone, Curiosity took its first selfie in five years. The Mars Hand Lens Imager (MAHLI), a camera on the end of the 7-foot (2.5-meter) robotic arm, captured 57 images on December 11, sol 5,101, each requiring an arm movement; Mastcam added frames on December 17, sol 5,106, to fill in the top of the scene. The images were stitched together on Earth.",
+      "Arm time is now rationed. NASA said engineers at the Jet Propulsion Laboratory have reserved arm movements mainly for science in recent years to reduce wear on the arm's braking mechanisms. JPL rover driver Joseph Carsten, who choreographed Curiosity's first selfie in 2012, adapted that routine so this one put about the same demand on the brakes as a normal day of science operations.",
+      "The record comes weeks after NASA ended 2001 Mars Odyssey, the longest-operating spacecraft at Mars, which had relayed data from Curiosity and other surface missions (/news/2001-mars-odyssey-ends-25-year-mission-after-wheel-failure-and-low-fuel/). JPL, managed by Caltech, built Curiosity and runs the mission for NASA's Science Mission Directorate under the Mars Exploration Program. Upcoming planetary launches are on AerospaceQuant's launch tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Curiosity key facts (sources: NASA release, Dec. 23, 2026; NASA Curiosity mission page; NASA, Aug. 26, 2026). Earth-day figure is AerospaceQuant's calculation.",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Launch / landing",
+              "Nov. 26, 2011 / Aug. 6, 2012, Gale Crater"
+            ],
+            [
+              "Record date",
+              "Dec. 23, 2026, sol 5,112"
+            ],
+            [
+              "Previous record",
+              "Opportunity, one sol fewer (5,111)"
+            ],
+            [
+              "Time on surface",
+              "About 5,252 Earth days (~14.4 years)"
+            ],
+            [
+              "Elevation gained",
+              "1 km (3,281 ft), reached Aug. 26, 2026"
+            ],
+            [
+              "Current location",
+              "Valle Grande, Mount Sharp"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "It's a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.",
+          "attribution": "Joseph Carsten",
+          "role": "Rover driver, NASA Jet Propulsion Laboratory"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission (Dec. 23, 2026)",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+        "label": "NASA Science: Mars Science Laboratory Curiosity mission page",
+        "url": "https://science.nasa.gov/mission/msl-curiosity/"
+      },
+      {
+        "label": "NASA Science: Curiosity Reaches 1-Kilometer Elevation Gain (Aug. 26, 2026)",
+        "url": "https://science.nasa.gov/mars/curiosity-reaches-1-kilometer-elevation-gain/"
+      }
+    ]
+  },
+  {
+    "slug": "finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas",
+    "title": "Finnish Hornet Fires AIM-120 AMRAAM at Drone or Missile Near Pihtipudas",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-23T14:42:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "A Finnish Hornet downed a likely drone or missile with an AIM-120 AMRAAM on Dec. 23. Officials said it entered from Russia; its type and operator are still under investigation.",
+    "keyTakeaways": [
+      "The Finnish Air Force engaged the object with an AIM-120 AMRAAM radar-guided missile at 11:53 local time on December 23, 2026, in the Havukkamäki area about 20 km northeast of Pihtipudas, the Defence Forces said.",
+      "The Defence Forces now say the target was likely an unmanned aerial vehicle or a missile; officials said at the 16:00 press conference that it entered from Russia across the eastern border at 11:18, Yle reported.",
+      "Only one object was detected. Oulu police are leading the wreckage search, the Border Guard is investigating a suspected territorial violation, and who launched the object has not been confirmed."
+    ],
+    "body": [
+      "Update (Dec 23): The Finnish Defence Forces said in an updated release at 17:15 local time that the Air Force engaged the target with an AIM-120 AMRAAM radar-guided missile at 11:53, about 35 minutes after it crossed the eastern border at 11:18, and that it was likely an unmanned aerial vehicle or a missile; the type will be determined in the investigation. Only one target was detected in Finnish airspace. At the 16:00 press conference at the Air Force Academy in Tikkakoski, officials said the object entered Finnish airspace from Russia on a straight course from the southeast, Yle reported. Oulu police are leading the search for the wreckage with the Defence Forces and have told the public not to approach any parts. Officials have not said who launched the object.",
+      "Finnish Air Force F/A-18 Hornets shot down a suspected drone, later described as a drone or a missile, over Finland on Wednesday, December 23, 2026, after following it from the country's eastern border, public broadcaster Yle reported, citing the Air Force and senior officials. Radar showed the object crossing the eastern border at 11:18 local time; Air Force Commander Timo Herranen gave the order to open fire at 11:43, and the object was brought down in the Havukkamäki area, about 20 km northeast of Pihtipudas. The Air Force's first bulletin gave the time as 11:55; the Defence Forces' updated release gives 11:53 (09:53 GMT).",
+      "Yle's first English report placed the site in Central Finland, but the Defence Forces' release and Yle's later reporting put Havukkamäki in Pyhäjärvi municipality, North Ostrobothnia, just across the regional boundary, as Dronewatch Europe had noted. Authorities cordoned off the area and asked the public to stay away. The Air Force said it acted under Section 34 of the Territorial Surveillance Act.",
       "Defence Minister Antti Häkkänen said on X that he had authorised the Air Force to open fire. \"Information about the situation was also shared immediately with our allies,\" he said, according to Yle. Herranen said the Air Force had \"good surveillance and situational awareness throughout\" and was ready to destroy the target from the moment it crossed the border. Brigadier General Aki Heikkinen said the object was likely a drone or a missile, that it did not fly over populated areas, and that \"there is no military threat to Finland.\"",
-      "What it was, and where it came from, is still open. Authorities have not said where the object took off or who operated it. The Finnish Border Guard has opened a preliminary investigation into a suspected airspace violation and said on X that it had also been in contact with Russia's Border Guard Service; it said it would next update on Thursday, December 24. The Finnish Defence Forces held a press conference at 16:00 local time on Wednesday; AerospaceQuant will update this story with what officials disclosed. President Alexander Stubb said the Air Force acted quickly and decisively, and Prime Minister Petteri Orpo praised the cooperation between authorities.",
+      "What it was, and who sent it, is still open. Authorities have not said where the object was launched or who operated it. The Finnish Border Guard has opened a preliminary investigation into a suspected airspace violation and said on X that it had also been in contact with Russia's Border Guard Service; it said it would next update on Thursday, December 24. Yle's verification team estimated from the officials' times and the roughly 8 km no-fly zone that the object flew at about 380 to 630 km/h, which it said rules out propeller-driven strike drones. Analysts Henri Vanhanen and Charly Salonius-Pasternak told Yle a missile was unlikely, and Salonius-Pasternak said he believed it was a Russian drone. No public warning was issued: Jussi Korhonen, head of preparedness at the Interior Ministry, said the Defence Forces' threat assessment gave no reason to warn the public. President Alexander Stubb said the Air Force acted quickly and decisively, and Prime Minister Petteri Orpo praised the cooperation between authorities.",
       "The shoot-down marks a shift from March 29, when two drones came down near Kouvola and the Air Force decided against firing because doing so could have caused additional damage, Dronewatch Europe noted. Security policy expert Henri Vanhanen told Yle the last reported shootdown in Finnish airspace was during the Second World War.",
       "The engagement fell to the US-built Hornet fleet that Finland is retiring. The Air Force has said its F-35s and Hornets will operate side by side until about 2030, when the F-35 reaches full operational capability and the Hornets leave service. Related: Finland's choice of Elbit 155mm ATMOS howitzers for its coast (/news/finland-picks-elbit-155mm-atmos-howitzers-to-replace-fixed-coastal-guns/) and the Air Force's shortlist of Guard bases for new F-35A squadrons (/news/air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons/). How far a ground radar can see a low-flying target is modeled in AerospaceQuant's Radar Horizon Calculator (/calculators/radar-horizon/)."
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
-          "caption": "Key facts as reported on Dec. 23, 2026 (sources: Yle; Dronewatch Europe). All times Finnish local (GMT+2).",
+          "caption": "Key facts as of Dec. 23, 2026 evening (sources: Finnish Defence Forces; Yle; Dronewatch Europe). All times Finnish local (GMT+2).",
           "headers": [
             "Item",
             "Detail"
@@ -32,7 +119,7 @@
           "rows": [
             [
               "Border crossing on radar",
-              "11:18, eastern border"
+              "11:18, eastern border, from the southeast"
             ],
             [
               "Order to open fire",
@@ -40,7 +127,15 @@
             ],
             [
               "Shoot-down",
-              "11:55, Havukkamäki, ~20 km NE of Pihtipudas"
+              "11:53 (first bulletin: 11:55), Havukkamäki, Pyhäjärvi, ~20 km NE of Pihtipudas"
+            ],
+            [
+              "Weapon",
+              "AIM-120 AMRAAM radar-guided missile"
+            ],
+            [
+              "Object",
+              "Likely a UAV or a missile; type under investigation"
             ],
             [
               "Aircraft",
@@ -56,13 +151,13 @@
             ],
             [
               "Origin",
-              "Not confirmed"
+              "From Russia, officials said at press conference (Yle); operator not confirmed"
             ]
           ]
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "quote": {
           "text": "Information about the situation was also shared immediately with our allies.",
           "attribution": "Antti Häkkänen",
@@ -71,6 +166,18 @@
       }
     ],
     "sources": [
+      {
+        "label": "Finnish Defence Forces: Air Force engaged a target in Finnish airspace (release updated Dec. 23, 2026, 17:15)",
+        "url": "https://puolustusvoimat.fi/en/-/the-finnish-defence-forces-is-conducting-a-counter-uav-operation-in-the-pohjanmaa-or-ostrobothnia-region"
+      },
+      {
+        "label": "Yle: Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta (What we know about the drone or missile shot down in Pyhäjärvi, Dec. 23, 2026)",
+        "url": "https://yle.fi/a/74-20263933"
+      },
+      {
+        "label": "Yle live: Ilmavoimat: Pohjois-Pohjanmaalla alas ammuttu kohde oli drooni tai ohjus, joka tuli itärajan yli (Dec. 23, 2026)",
+        "url": "https://yle.fi/a/74-20263911"
+      },
       {
         "label": "Yle: Air Force shoots down probable drone suspected of violating Finnish airspace (Dec. 23, 2026)",
         "url": "https://yle.fi/a/74-20263893"
@@ -91,7 +198,8 @@
     "imagePrompt": "Photorealistic wide shot of a snow-covered boreal spruce forest clearing in winter twilight, a faint line of smoke rising from the treeline, a grey twin-engine fighter jet silhouette banking low against a pale overcast sky, no people, no numbers, no flags, no insignia",
     "imageAlt": "Illustration: a fighter jet banking over a snowy spruce forest at twilight with smoke rising from the treeline",
     "image": "/images/finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-23T17:20:05Z"
   },
   {
     "slug": "transdigm-extant-closes-240m-woodward-hydraulic-actuation-deal",
