@@ -7420,30 +7420,39 @@
   },
   {
     "slug": "eta-space-loxsat-to-test-liquid-oxygen-transfer-in-orbit-on-electron",
-    "title": "Eta Space LOXSAT to Test 3 Ways to Move Liquid Oxygen in Orbit on Electron",
+    "title": "Rocket Lab Launches Eta Space LOXSAT to Test Liquid Oxygen Transfer",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-19T01:07:00Z",
     "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "A small boxy satellite with a cylindrical insulated propellant tank wrapped in silver multilayer blankets, sitting on a payload adapter in a bright clean room, photorealistic, soft overhead lighting, no text, no logos",
     "imageAlt": "Illustration: a small satellite with a silver-insulated cryogenic tank on a payload adapter in a clean room",
-    "excerpt": "NASA says Eta Space's LOXSAT, built on a Rocket Lab Photon bus, will launch on Electron from New Zealand in late December to test storing and moving liquid oxygen in orbit for nine months.",
+    "excerpt": "Electron put Eta Space's NASA-backed LOXSAT into orbit on December 23, starting nine months of tests of storing and moving liquid oxygen between tanks in microgravity.",
     "keyTakeaways": [
-      "NASA said on December 18 that Eta Space's LOXSAT cryogenic demonstration will launch on a Rocket Lab Electron from Launch Complex 1 in New Zealand no earlier than late December 2026.",
+      "Electron launched LOXSAT from New Zealand at 05:16 UTC on December 23, 2026, with spacecraft separation at 06:36 UTC, per Launch Library 2: Rocket Lab's 25th launch of 2026.",
       "The payload rides a Rocket Lab Photon bus and will spend nine months in low Earth orbit testing boiloff control and three ways to move liquid oxygen between two tanks.",
       "LOXSAT is a NASA Tipping Point project; NASA's release gives no dollar value for the award."
     ],
     "body": [
-      "A NASA-backed demonstration of how to store and move liquid oxygen in orbit is set to fly this month. NASA said on December 18, 2026 that the Liquid Oxygen Flight Demonstration (LOXSAT), developed by Eta Space with NASA, will launch on Rocket Lab's Electron rocket from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than late December. NASA did not give a specific date.",
+      "Update (Dec 23): LOXSAT is in orbit. Rocket Lab's Electron lifted off from Launch Complex 1 on New Zealand's Mahia Peninsula at 05:16 UTC on December 23, 2026, after weather and countdown slips from December 22, and the spacecraft separated about 80 minutes later, at 06:36 UTC, according to the Launch Library 2 record, which lists the launch as successful. It was Rocket Lab's 25th launch of 2026 and its 104th overall, by Launch Library 2's count. LOXSAT now begins its planned nine months of liquid oxygen storage and transfer tests in low Earth orbit.",
+      "A NASA-backed demonstration of how to store and move liquid oxygen in orbit flew on December 23. NASA said on December 18, 2026 that the Liquid Oxygen Flight Demonstration (LOXSAT), developed by Eta Space with NASA, would launch on Rocket Lab's Electron rocket from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than late December.",
       "LOXSAT is integrated with a Rocket Lab Photon satellite bus and is planned to operate for nine months in low Earth orbit. It will test several cryogenic fluid management technologies meant to keep liquid oxygen cold and limit boiloff, including a cryocooler and multilayer reflective insulation.",
       "The core experiment is transfer. The spacecraft will move propellant between two internal tanks in microgravity using three different methods: a mechanical pump, helium pressurization, and heating a tank to raise its pressure. An internal camera will record how the liquid behaves, and NASA said the data will be used to validate design and analysis models.",
       "The work is funded through NASA's Tipping Point program, which backs commercially promising space technologies close to maturity, with companies paying a minimum share of project costs based on their size. NASA's release does not state the value of the Eta Space award. NASA said the results are meant to support in-space propellant depots that could refuel spacecraft bound for the Moon, Mars and beyond.",
       "Sean Kenny, acting manager of NASA's Cryogenic Fluid Management Portfolio Project at Marshall Space Flight Center, said in the release that demonstrating cryogenic fluid management in orbit is a pivotal step. Travis Belcher, NASA's LOXSAT project manager at Marshall, said handling super-cold propellants in space is fundamentally different from doing it on the ground.",
-      "As of December 19, 2026, the Launch Library 2 manifest lists Electron | LOXSAT 1 with a month-level target of December 2026 and status To Be Determined. Track the flight on AerospaceQuant's Global Launch Manifest."
+      "Launch Library 2 records the Electron | LOXSAT 1 flight as a success, with liftoff at 05:16 UTC on December 23, 2026. Track Rocket Lab's next flights on AerospaceQuant's Global Launch Manifest."
     ],
     "exhibits": [
       {
-        "after": 4,
+        "after": 0,
+        "embed": {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
+          "caption": "Rocket Lab's launch webcast for 'LOX'd & Loaded,' the Electron flight that carried Eta Space's LOXSAT on December 23, 2026."
+        }
+      },
+      {
+        "after": 5,
         "quote": {
           "text": "Demonstrating cryogenic fluid management in orbit is a pivotal step enabling the next steps in space exploration.",
           "attribution": "Sean Kenny",
@@ -7453,16 +7462,21 @@
     ],
     "sources": [
       {
+        "label": "Rocket Lab: LOX'd & Loaded launch webcast (YouTube, Dec. 23, 2026)",
+        "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
+      },
+      {
         "label": "NASA: NASA-Supported Mission to Test Cryogenic Propellant Technologies (Dec 18, 2026)",
         "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
       },
       {
-        "label": "Launch Library 2: Electron | LOXSAT 1 upcoming launch entry",
-        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=LOXSAT"
+        "label": "Launch Library 2: Electron | LOX'd & Loaded (LOXSAT 1) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/"
       }
     ],
     "image": "/images/eta-space-loxsat-to-test-liquid-oxygen-transfer-in-orbit-on-electron-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-23T07:09:44Z"
   },
   {
     "slug": "nasa-sends-single-photons-between-pc-12-and-ground-in-us-quantum-first",
