@@ -1,5 +1,82 @@
 [
   {
+    "slug": "eva-air-board-approves-16-boeing-787-9s-for-up-to-6-757b",
+    "title": "EVA Air Board Approves 16 Boeing 787-9s for Up to $6.757 Billion",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-23T11:11:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "EVA Airways' board approved buying 16 Boeing 787-9s for no more than $6.757 billion, plus GE spare engines, its third and largest 787-9 approval since 2023. No delivery schedule was given.",
+    "keyTakeaways": [
+      "EVA Airways (TWSE: 2618) told the Taiwan Stock Exchange its board approved buying 16 Boeing 787-9s on December 23, 2026, for a total not exceeding US$6.757 billion.",
+      "A separate filing covers four GEnx-1B74/75 spare engines from General Electric for up to US$239 million: one approved in August 2026 and three approved December 23.",
+      "The ceiling works out to about $422 million per jet (AerospaceQuant's calculation), a cap rather than a price paid. EVA gave no delivery schedule, saying delivery and payment follow the contract."
+    ],
+    "body": [
+      "EVA Airways (TWSE: 2618), the Taiwanese carrier that flies as EVA Air, said its board approved buying 16 Boeing 787-9 Dreamliners for a total not exceeding US$6.757 billion. The approval came on December 23, 2026, according to a material-information filing EVA posted to the Taiwan Stock Exchange's MOPS disclosure system at 16:37 Taiwan time that day, under the name of spokesperson Chen Yao-ming, deputy general manager of public relations. The counterparty is The Boeing Company, which the filing says has no related-party relationship with EVA.",
+      "The filing says the price was negotiated, based on market prices, and decided by the board, with the audit committee approving the same day. EVA lists the purpose as operational needs. It gives no delivery schedule: delivery and payment terms are \"per contract,\" with no other material conditions disclosed.",
+      "A second filing, posted at 16:42 Taiwan time, covers four GEnx-1B74/75 spare engines from General Electric for no more than US$239 million. The board approved one engine on August 13, 2026, below the disclosure threshold, and three more on December 23; together they crossed the threshold for purchases from the same counterparty within a year, which triggered the filing.",
+      "This is EVA's third 787-9 board approval since 2023 and by far the biggest of the three. The board approved five 787-9s for no more than $1.777 billion in March 2023, the Taipei Times reported, and four for up to $1.94 billion on December 26, 2025, according to Aviation News. Dividing each ceiling by the jet count gives about $422 million per aircraft this time, against roughly $485 million in 2025 and $355 million in 2023. That is AerospaceQuant's calculation from board caps; it is not a price paid and does not say what equipment or terms each cap includes.",
+      "What comes next: the filing does not say whether Boeing has signed a firm order. Watch Boeing's monthly orders and deliveries posting for 16 787-9s attributed to EVA or an unidentified customer, and for EVA to disclose when the jets arrive. Related: Korea Aerospace Industries' 787 engine mount follow-on order through 2033 (/news/korea-aerospace-wins-173m-boeing-787-engine-mount-order-through-2033/). Boeing's annual revenue, margins and backlog from its 10-K filings are on the AerospaceQuant defense primes tracker (/defense/ba/)."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "EVA Airways board approvals for Boeing 787-9s (sources: TWSE MOPS filing Dec. 23, 2026; Aviation News; Taipei Times). Per-jet ceiling is AerospaceQuant's calculation.",
+          "headers": [
+            "Board approval",
+            "Jets",
+            "Ceiling (US$)",
+            "Implied per-jet ceiling"
+          ],
+          "rows": [
+            [
+              "March 2023",
+              "5",
+              "$1.777B",
+              "~$355M"
+            ],
+            [
+              "Dec. 26, 2025",
+              "4",
+              "$1.94B",
+              "~$485M"
+            ],
+            [
+              "Dec. 23, 2026",
+              "16",
+              "$6.757B",
+              "~$422M"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TWSE MOPS material information: EVA Airways (2618), Dec. 23, 2026 (purchase of 16 787-9 aircraft, posted 16:37:58)",
+        "url": "https://mopsov.twse.com.tw/mops/web/t05st01"
+      },
+      {
+        "label": "TWSE MOPS material information: EVA Airways (2618), Dec. 23, 2026 (purchase of 4 GEnx-1B74/75 spare engines, posted 16:42:31)",
+        "url": "https://mopsov.twse.com.tw/mops/web/t05st01"
+      },
+      {
+        "label": "Aviation News: EVA Air approves purchase of four Boeing 787-9s, extends 777-300ER leases (Dec. 29, 2025)",
+        "url": "https://aviationnews.eu/news/2025/12/eva-air-approves-purchase-of-four-boeing-787-9s-extends-777-300er-leases/"
+      },
+      {
+        "label": "Taipei Times: EVA Air board approval of five 787-9s (Mar. 15, 2023)",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2023/03/15/2003796102"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide shot of a plain white unpainted twin-engine widebody airliner parked on a wet factory flight-line apron at dawn, engine covers on, soft overcast light reflecting off the tarmac, hangar doors open in the background, no people, no numbers, no flags, no insignia",
+    "imageAlt": "Illustration: an unpainted white widebody airliner parked on a wet factory apron at dawn",
+    "image": "/images/eva-air-board-approves-16-boeing-787-9s-for-up-to-6-757b-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "shield-ai-runs-x-bat-engine-upright-ahead-of-tethered-crane-flights",
     "title": "Shield AI Runs X-BAT Engine Upright, Targets Missionized Flight in 2028",
     "category": "Defense Programs & Contracts",
