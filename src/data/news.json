@@ -1,5 +1,76 @@
 [
   {
+    "slug": "air-force-museum-confirms-nasa-request-to-evaluate-sr-71-components",
+    "title": "Air Force Museum Confirms NASA Request to Evaluate SR-71 Components",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-23T22:19:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A black Mach 3 reconnaissance jet with a long chined fuselage and twin canted tails parked on a polished concrete floor inside a dim museum hangar, soft overhead spotlights, a few inspection stands beside the engine nacelles, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no insignia, no flags, no people, no named landmarks.",
+    "imageAlt": "Illustration: a black SR-71-style reconnaissance jet parked under spotlights in a museum hangar, with inspection stands beside its engines",
+    "excerpt": "The National Museum of the U.S. Air Force told The War Zone it is working with NASA on a request to evaluate SR-71 parts. NASA has not said what the parts are for.",
+    "keyTakeaways": [
+      "The National Museum of the U.S. Air Force told The War Zone it is coordinating with NASA on a NASA request to identify and evaluate selected SR-71 components and ground support equipment.",
+      "No NASA solicitation, letter or parts list has been published, and the article reports no NASA response to its request for comment.",
+      "The War Zone reads the request as more evidence of a Blackbird revival; NASA has not confirmed any plan to fly an SR-71 again."
+    ],
+    "body": [
+      "NASA has asked the National Museum of the U.S. Air Force to help it look over SR-71 Blackbird parts, The War Zone reported on December 23, 2026. In a statement to the outlet, the museum said it \"is coordinating with NASA regarding its request to identify and evaluate selected SR-71 aircraft components,\" a request that also covers ground support equipment. The museum referred questions about NASA's project to NASA Public Affairs.",
+      "That statement is the only on-record confirmation. The War Zone, in an article by editor-in-chief Tyler Rogoway, said it contacted every museum with an SR-71 on display to ask whether NASA had requested components and why, but it reported a reply only from the Air Force museum. No NASA solicitation, letter to museums or parts list has been made public, and AerospaceQuant found none. NASA has not said which parts it wants, how many, from which other museums, or what it plans to do with them. The War Zone said it asked NASA for comment; its article reports no response.",
+      "The revival angle is The War Zone's reading, not a NASA statement. The outlet ties the request to several earlier signs: SR-71 tail number 844, which last flew for NASA in 1999 and was displayed at NASA's Armstrong Flight Research Center in Edwards, California, disappeared from display earlier this year; former Blackbird crews and staff say NASA has contacted key people about a possible return to flight; and NASA Administrator Jared Isaacman showed a rendering with an SR-71-like silhouette in a September presentation, which NASA re-shared in a year-end video now labeled \"generated content.\"",
+      "The War Zone also stressed how hard a revival would be. It called getting an SR-71 back into flying condition \"a monumental undertaking,\" noting that specialized support equipment, airframe parts and possibly engines are scattered across the United States and Europe, and that earlier stockpiles of SR-71 parts and tooling in California were destroyed.",
+      "Armstrong is also home to NASA's X-59 quiet supersonic jet, covered in AerospaceQuant's story on the X-59's 50th flight. Follow NASA's other programs on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SR-71 parts request: what is on record and what is not (as of Dec. 23, 2026)",
+          "headers": [
+            "Item",
+            "Status",
+            "Source"
+          ],
+          "rows": [
+            [
+              "NASA request to identify and evaluate selected SR-71 components and ground support equipment",
+              "Confirmed by the Air Force museum",
+              "Museum statement to The War Zone"
+            ],
+            [
+              "Which parts, how many, from which other museums",
+              "Not disclosed",
+              "None published"
+            ],
+            [
+              "Purpose of the request",
+              "Not stated by NASA or the museum",
+              "None published"
+            ],
+            [
+              "NASA comment",
+              "None reported",
+              "The War Zone"
+            ],
+            [
+              "Plan to return an SR-71 to flight",
+              "Not confirmed by NASA; The War Zone's analysis",
+              "The War Zone"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow (Dec. 23, 2026)",
+        "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request"
+      }
+    ],
+    "image": "/images/air-force-museum-confirms-nasa-request-to-evaluate-sr-71-components-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "saronic-prototyping-marine-narco-sub-drone-to-haul-18000-pounds",
     "title": "Saronic Prototyping Marine Narco-Sub Drone to Haul 18,000 Pounds",
     "excerpt": "Saronic is building an autonomous semi-submersible cargo boat for Marine resupply under a DIU prototype deal. DIU's spec asks for 18,000 lb of cargo over 2,000 nautical miles.",
@@ -8109,11 +8180,11 @@
     "excerpt": "Electron put Eta Space's NASA-backed LOXSAT into orbit on December 23, starting nine months of tests of storing and moving liquid oxygen between tanks in microgravity.",
     "keyTakeaways": [
       "Electron launched LOXSAT from New Zealand at 05:16 UTC on December 23, 2026, with spacecraft separation at 06:36 UTC, per Launch Library 2: Rocket Lab's 25th launch of 2026.",
-      "The payload rides a Rocket Lab Photon bus and will spend nine months in low Earth orbit testing boiloff control and three ways to move liquid oxygen between two tanks.",
+      "The payload rides a Rocket Lab Photon bus; Eta Space says its nine months of boiloff, transfer and slosh tests begin after commissioning and will inform a commercial depot, Cryo-Dock, planned for 2030.",
       "LOXSAT is a NASA Tipping Point project; NASA's release gives no dollar value for the award."
     ],
     "body": [
-      "Update (Dec 23): LOXSAT is in orbit. Rocket Lab's Electron lifted off from Launch Complex 1 on New Zealand's Mahia Peninsula at 05:16 UTC on December 23, 2026, after weather and countdown slips from December 22, and the spacecraft separated about 80 minutes later, at 06:36 UTC, according to the Launch Library 2 record, which lists the launch as successful. It was Rocket Lab's 25th launch of 2026 and its 104th overall, by Launch Library 2's count. LOXSAT now begins its planned nine months of liquid oxygen storage and transfer tests in low Earth orbit.",
+      "Update (Dec 23): LOXSAT is in orbit. Rocket Lab's Electron lifted off from Launch Complex 1 on New Zealand's Mahia Peninsula at 05:16 UTC on December 23, 2026, after weather and countdown slips from December 22, and the spacecraft separated about 80 minutes later, at 06:36 UTC, according to the Launch Library 2 record, which lists the launch as successful. It was Rocket Lab's 25th launch of 2026 and its 104th overall, by Launch Library 2's count. LOXSAT now begins its planned nine months of liquid oxygen storage and transfer tests in low Earth orbit. In a December 23 release, Eta Space said the nine-month campaign starts once the spacecraft is commissioned, and that it will test zero-loss storage and transfer of liquid oxygen, several pressurization and depressurization methods, and propellant slosh and settling in microgravity. The company said the data will feed the design of Cryo-Dock, a commercial orbiting cryogenic propellant depot it plans to launch in 2030. The release did not report first contact with the spacecraft or its health, or give a commissioning date.",
       "A NASA-backed demonstration of how to store and move liquid oxygen in orbit flew on December 23. NASA said on December 18, 2026 that the Liquid Oxygen Flight Demonstration (LOXSAT), developed by Eta Space with NASA, would launch on Rocket Lab's Electron rocket from Launch Complex 1 on New Zealand's Mahia Peninsula no earlier than late December.",
       "LOXSAT is integrated with a Rocket Lab Photon satellite bus and is planned to operate for nine months in low Earth orbit. It will test several cryogenic fluid management technologies meant to keep liquid oxygen cold and limit boiloff, including a cryocooler and multilayer reflective insulation.",
       "The core experiment is transfer. The spacecraft will move propellant between two internal tanks in microgravity using three different methods: a mechanical pump, helium pressurization, and heating a tank to raise its pressure. An internal camera will record how the liquid behaves, and NASA said the data will be used to validate design and analysis models.",
@@ -8141,6 +8212,10 @@
     ],
     "sources": [
       {
+        "label": "Eta Space: Eta Space Successfully Kicks Off the LOXSAT Mission with Support from NASA and Rocket Lab (EIN Presswire, Dec. 23, 2026)",
+        "url": "https://www.einpresswire.com/article/964643988/eta-space-successfully-kicks-off-the-loxsat-mission-with-support-from-nasa-and-rocket-lab"
+      },
+      {
         "label": "Rocket Lab: LOX'd & Loaded launch webcast (YouTube, Dec. 23, 2026)",
         "url": "https://www.youtube.com/watch?v=XXhtGLsOodw"
       },
@@ -8155,7 +8230,7 @@
     ],
     "image": "/images/eta-space-loxsat-to-test-liquid-oxygen-transfer-in-orbit-on-electron-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-23T07:09:44Z"
+    "updatedAt": "2026-12-23T22:21:00Z"
   },
   {
     "slug": "nasa-sends-single-photons-between-pc-12-and-ground-in-us-quantum-first",
