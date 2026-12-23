@@ -1,5 +1,90 @@
 [
   {
+    "slug": "ukraine-says-250-km-fp-7-ballistic-missile-hit-russian-drone-command-post",
+    "title": "Ukraine's FP-7 Ballistic Missile Hit Russian Drone Post, Maker Says",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-23T23:13:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Maker Fire Point said Ukraine's homegrown FP-7 ballistic missile hit a Russian drone unit's command post in occupied Kherson on Dec. 22. Russia has not commented.",
+    "keyTakeaways": [
+      "Fire Point said on December 22, 2026 that an FP-7 ballistic missile hit a command post and deployment site of a Russian drone unit in occupied Kherson Oblast.",
+      "The result has not been independently confirmed, and we found no Russian response; RAND's Michael Bohnert told Defense News the missile matters only if Ukraine can build it in very high volumes.",
+      "The FP-7 is a tactical ballistic missile with a claimed range of up to 250 km; its first combat use was announced on October 1, 2026, without a target."
+    ],
+    "body": [
+      "Ukraine's domestically built FP-7 ballistic missile hit a Russian drone unit's command post in occupied Kherson Oblast, its maker Fire Point said on December 22, 2026, the first strike with the weapon for which a Ukrainian source has publicly named a target. Defense News, which reported the strike on December 23, said it was the first time Kyiv had claimed a result for the missile.",
+      "Fire Point's Telegram post said the Defense Forces carried out a ballistic strike with an FP-7 on a control point and deployment site of a drone unit in temporarily occupied Kherson Oblast, adding that Russian forces use such sites to control strike drones and plan launches. The Kyiv Independent reported that the open-source group Cyber Boroshno placed the strike at two recreation centers between Lazurne and Prymorske, about 50 km from the front line, and that Dnipro OSINT, citing satellite imagery, said it was at least the second FP-7 strike on the site.",
+      "None of these claims has been independently verified, and we found no statement from Russia's Defense Ministry confirming or denying a strike. Speaking at a news conference, President Volodymyr Zelensky said, according to Defense News: \"We will do things like the FP-7, destroy military targets.\"",
+      "Published figures for the missile vary. Defense News reported a range of up to 250 km (155 miles), a top speed of 1,500 meters per second and a warhead of up to 200 kg; the Kyiv Independent gave the same numbers, while the Kyiv Post reported in October a 150 kg warhead and a reach of roughly 200 to 250 km. The Kyiv Independent said the design is based on the Soviet-era 48N6 interceptor with modern components, and that Denys Shtilierman of Fire Point has described it as an ATACMS analog costing at most half as much.",
+      "The December strike is not the FP-7's combat debut. Ukraine announced its first combat use on October 1, 2026, without identifying the target, the Kyiv Post reported. Fire Point, which Defense News describes as Ukraine's biggest producer of long-range drones and which also makes the Flamingo cruise missile, says mass production of the FP-7 is the goal. Michael Bohnert of RAND told Defense News the strike will not shift the war on its own unless Ukraine can produce ballistic missiles in very high volumes."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "FP-7 as described in reporting (Defense News, Kyiv Independent, Dec. 22-23, 2026; Kyiv Post, Oct. 4, 2026). Manufacturer claims, not independently tested.",
+          "headers": [
+            "Item",
+            "Reported figure"
+          ],
+          "rows": [
+            [
+              "Maker",
+              "Fire Point (Ukraine)"
+            ],
+            [
+              "Type",
+              "Ground-launched tactical ballistic missile"
+            ],
+            [
+              "Range",
+              "Up to 250 km (Kyiv Post: about 200 to 250 km)"
+            ],
+            [
+              "Top speed",
+              "1,500 m/s"
+            ],
+            [
+              "Warhead",
+              "Up to 200 kg (Kyiv Post: 150 kg)"
+            ],
+            [
+              "First combat use announced",
+              "Oct. 1, 2026 (target not disclosed)"
+            ],
+            [
+              "First claimed hit on a named target",
+              "Dec. 22, 2026, drone unit command post, occupied Kherson Oblast"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fire Point on Telegram: FP-7 strike on drone unit command post in Kherson Oblast (Dec. 22, 2026)",
+        "url": "https://t.me/firepointofficial/598"
+      },
+      {
+        "label": "Kyiv Independent: Ukraine successfully uses domestically produced ballistic missile against Russian military target for 1st time, Zelensky says (Dec. 22, 2026)",
+        "url": "https://kyivindependent.com/ukraine-successfully-uses-domestically-produced-ballistic-missile-against-russia-for-1st-time-zelensky-says/"
+      },
+      {
+        "label": "Defense News: Ukraine takes out first Russian target with homegrown ballistic missile (Dec. 23, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/"
+      },
+      {
+        "label": "Kyiv Post: Long-Range FP-9 Missile Ready This Fall, Zelensky Says (Oct. 4, 2026)",
+        "url": "https://www.kyivpost.com/post/86051"
+      }
+    ],
+    "imagePrompt": "A tall olive-drab tactical ballistic missile rising at a steep angle from a camouflaged wheeled launcher in a flat, snowy steppe field at dawn, a bright exhaust plume and drifting white smoke low over frozen grass, distant tree line, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no insignia, no flags, no people, no named landmarks.",
+    "imageAlt": "Illustration: a tactical ballistic missile lifting off from a camouflaged wheeled launcher on a snowy steppe at dawn",
+    "image": "/images/ukraine-says-250-km-fp-7-ballistic-missile-hit-russian-drone-command-post-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "air-force-museum-confirms-nasa-request-to-evaluate-sr-71-components",
     "title": "Air Force Museum Confirms NASA Request to Evaluate SR-71 Components",
     "category": "Launch & Exploration",
