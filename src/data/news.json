@@ -18667,28 +18667,33 @@
   },
   {
     "slug": "voyager-1-resumes-telemetry-after-24-day-outage",
-    "title": "Voyager 1 Resumes Telemetry After 24-Day Outage as NASA Resets Data Computer",
+    "title": "Voyager 1 Returns Science Data After Month-Long Outage, NASA Says",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-13T12:54:00Z",
     "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/voyager-1-resumes-telemetry-after-24-day-outage-ai.jpg",
     "imageAlt": "Illustration: a lone probe with a dish antenna in interstellar space",
-    "excerpt": "Voyager 1 began sending engineering data again on Dec. 8 after engineers reset its flight data subsystem. It stopped on Nov. 14; science data stays off while NASA checks its health.",
+    "excerpt": "Voyager 1 is sending science data again after a Nov. 14 outage. NASA commanded it Dec. 17, data arrived Dec. 19, and clock and pointing fixes are planned for early 2027.",
     "keyTakeaways": [
       "Voyager 1 resumed sending engineering data on December 8, 2026, after stopping on November 14; its carrier signal never went away, so the craft was not fully silent.",
       "JPL engineers reset the flight data subsystem (FDS) and set its state vectors, settings that had become misconfigured; the cause of that misconfiguration is still under investigation.",
-      "Science data stays off for now while the team requests a full FDS memory readout; at one light-day away, each command and reply takes a day each way."
+      "Science data is flowing again: NASA commanded it on Dec. 17 and the first data reached Earth on Dec. 19; clock and pointing-sequence fixes are planned for early 2027."
     ],
     "body": [
+      "Update (Dec. 23): Voyager 1 is returning science data again for the first time in more than a month, NASA said in a December 22 mission blog post. The team commanded the spacecraft on December 17 to start transmitting from its science instruments, and the first of that data reached the Deep Space Network on December 19. Voyager 1 also sent full memory readouts from two of its three onboard computers, which engineers will analyze over the coming week; a readout from the third, the computer command subsystem, will follow. NASA expects that computer's clock to be out of sync with the flight data subsystem after the outage. \"A timing test we've uplinked to the spacecraft will tell us if we need to reset the clock,\" said Kareem Badaruddin, Voyager mission manager at JPL, adding that a correction to the stored pointing sequence is also planned for the first few weeks of 2027. NASA said Voyager 1 can still aim its antenna accurately enough to talk to Earth, but fully fine-tuning that aim could take several months.",
       "NASA's Voyager 1 is sending engineering data to Earth again. According to NASA's Voyager mission blog, telemetry resumed on December 8, 2026, after the spacecraft unexpectedly stopped transmitting data on November 14. That was a gap of 24 days. Voyager 1 was never fully silent: throughout the outage it kept broadcasting its carrier signal, the radio tone that normally carries its science and engineering data.",
       "A Deep Space Network antenna in Canberra, Australia, locked on to that carrier after the data stopped, NASA said in a November 18 update. The carrier showed that the attitude control computer was still keeping the spacecraft pointed at Earth and that its antenna and transmitter worked, which pointed engineers toward the computer that collects data from the spacecraft's subsystems and formats it for transmission.",
       "The fix was a reset of that computer, the flight data subsystem (FDS). The team also properly set the FDS state vectors, a list of settings that had become misconfigured and caused the stoppage. NASA said the team is still investigating what caused the state vectors to become misconfigured. Engineers drew on mission records from 1981, IFLScience reported; Voyager 1 also stopped sending data while keeping its carrier in 1981 and in 2023, each time for a different reason.",
-      "Science data is not flowing yet. The team plans to command Voyager 1 to transmit a full readout of FDS memory to help find the root cause, and in the meantime will keep the spacecraft in an operational mode in which it does not return science data while the team confirms it is healthy.",
+      "Before science resumed, the team kept Voyager 1 in an operational mode that returned only telemetry while it confirmed the spacecraft was healthy, and planned a full readout of FDS memory to help find the root cause.",
       "Distance makes every step slow. Voyager 1 is now one light-day from Earth, about 16.1 billion miles (25.9 billion km), a distance it reached at 2:16 a.m. PST on November 18, according to JPL. Commands take a full day to reach the spacecraft and a reply takes another day to come back, so NASA warns that diagnosing the cause may take weeks or longer. The outage followed a separate communications pause of about 48 hours in October, from which the spacecraft recovered on its own.",
       "Voyager 1 launched in 1977. See AerospaceQuant's Global Launch Manifest for upcoming missions and spacecraft events."
     ],
     "sources": [
+      {
+        "label": "NASA Voyager blog: Voyager 1 Returns Science Data to Earth Again (Dec. 22, 2026)",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+      },
       {
         "label": "NASA Voyager blog: NASA's Voyager 1 Sending Data to Earth Again (Dec 10, 2026)",
         "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/"
@@ -18706,7 +18711,8 @@
         "url": "https://www.iflscience.com/voyager-1-is-back-sending-engineering-data-after-3-weeks-thanks-to-mission-records-from-1981-85435"
       }
     ],
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-23T13:43:44Z"
   },
   {
     "slug": "2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake",
