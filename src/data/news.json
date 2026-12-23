@@ -1,5 +1,212 @@
 [
   {
+    "slug": "saronic-prototyping-marine-narco-sub-drone-to-haul-18000-pounds",
+    "title": "Saronic Prototyping Marine Narco-Sub Drone to Haul 18,000 Pounds",
+    "excerpt": "Saronic is building an autonomous semi-submersible cargo boat for Marine resupply under a DIU prototype deal. DIU's spec asks for 18,000 lb of cargo over 2,000 nautical miles.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T19:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "tags": [
+      "Saronic",
+      "US Marine Corps",
+      "Defense Innovation Unit",
+      "ALPV",
+      "Unmanned Surface Vessels",
+      "Contested Logistics"
+    ],
+    "keyTakeaways": [
+      "DIU announced on Nov. 9, 2026, prototype contracts with Rudder Industries, Saronic Technologies and Sea Machines Robotics for its Autonomous Low Profile Vessel (ALPV) project; no values were disclosed.",
+      "DIU's solicitation, per The War Zone, called for at least 18,000 pounds of cargo, 12 knots in 8-foot waves and a 2,000-nautical-mile range fully loaded in sea state 5.",
+      "The Marine Corps' FY2027 budget request sought nearly $17 million for the ALPV, now called Whaleshark, TWZ reported; DIU has not set a timeline for evaluation or a down-select."
+    ],
+    "body": [
+      "Saronic is building an autonomous semi-submersible cargo vessel to resupply dispersed U.S. Marine Corps units, and its co-founder told The War Zone the company is designing it around the Defense Innovation Unit's 18,000-pound cargo requirement. Rob Lehman, Saronic's co-founder and chief commercial officer and a retired Marine lieutenant colonel, spoke to TWZ on the sidelines of the Reagan National Defense Forum earlier this month, in a report published on December 23.",
+      "The work runs under DIU's Autonomous Low Profile Vessel (ALPV) project. DIU announced on Monday, November 9, 2026, that it had awarded three prototype contracts after a competitive solicitation earlier in the year, to Rudder Industries (a first-time Defense Department partner), Saronic Technologies and Sea Machines Robotics. Neither DIU nor Saronic disclosed a contract value, and DIU has not announced a timeline for prototype evaluation or a down-select, TWZ reported.",
+      "The vessel rides nearly flush with the water, the narco-sub layout smugglers use because it is hard to detect. According to TWZ, DIU's solicitation, which closed in March, asked for at least 18,000 pounds of cargo of any supply class, including bulk liquids, at least six Joint Modular Intermodal Containers of 3,000 pounds each, a sustained 12 knots in waves up to 8 feet, and a 2,000-nautical-mile range with a full load in NATO sea state 5, while surviving sea state 6.",
+      "The Marine Corps has tested the concept before. It has experimented since 2023 with Leidos-built ALPV prototypes, 55-foot vessels with a 5-ton payload that went to the 12th Marine Littoral Regiment in Okinawa, and said at the end of 2025 that the ALPV would become a program of record. TWZ reported that the service's fiscal 2027 budget request sought nearly $17 million for the ALPV, now called Whaleshark, as a new start under the Family of Organic Littoral Mobility and Distribution Systems, without a production quantity. DIU said in November that the Corps must move faster while reducing costs.",
+      "Lehman told TWZ that funding for production, training and sustainment would decide the program and that Saronic is using a design-for-manufacture approach.",
+      "Not yet public: the dimensions and payload of Saronic's own design, a delivery or test date, and any Marine Corps statement on the DIU prototypes."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "DIU ALPV solicitation requirements vs. the Marine Corps' earlier prototype (The War Zone, Dec. 23, 2026)",
+          "headers": [
+            "Item",
+            "DIU ALPV requirement",
+            "Leidos ALPV prototype (since 2023)"
+          ],
+          "rows": [
+            [
+              "Cargo",
+              "At least 18,000 lb, all supply classes incl. bulk liquids",
+              "5 tons"
+            ],
+            [
+              "Containers",
+              "At least six JMICs at 3,000 lb each",
+              "n/a"
+            ],
+            [
+              "Speed",
+              "12 knots sustained in waves up to 8 ft",
+              "n/a"
+            ],
+            [
+              "Range",
+              "2,000 nmi with full payload in sea state 5",
+              "n/a"
+            ],
+            [
+              "Survivability",
+              "Survive NATO sea state 6 (waves to 20 ft, winds to 47 kt)",
+              "n/a"
+            ],
+            [
+              "Length",
+              "Not specified",
+              "55 ft"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Prototyping is easy. Production is incredibly difficult.",
+          "attribution": "Rob Lehman",
+          "role": "Co-founder and Chief Commercial Officer, Saronic (to The War Zone)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: Marines Getting Autonomous 'Narco-Sub' Capable Of Hauling Nine-Tons (Dec. 23, 2026)",
+        "url": "https://www.twz.com/uncategorized/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons"
+      },
+      {
+        "label": "Ocean News & Technology: DIU Awards Three Prototype Contracts For Autonomous Low Profile Vessel Program (Nov. 10, 2026)",
+        "url": "https://oceannews.com/news/defense/diu-awards-three-prototype-contracts-for-autonomous-low-profile-vessel-program/"
+      },
+      {
+        "label": "Defense Daily: DIU Awards Three Prototype Contracts For Marine Corps ALPV (Nov. 10, 2026)",
+        "url": "https://www.defensedaily.com/diu-awards-three-prototype-contracts-for-marine-corps-alpv/navy-usmc/"
+      }
+    ],
+    "imagePrompt": "Photorealistic photograph of a low dark-grey uncrewed semi-submersible cargo vessel riding almost awash in choppy blue-grey Pacific swells near a rocky tropical island at dawn, only a slim deckhouse and short mast above the waterline, spray over the bow, overcast sky, no people, no text, no logos, no insignia, no flags, no numbers",
+    "imageAlt": "Illustration: a low dark-grey uncrewed semi-submersible cargo vessel riding almost awash in choppy swells near a rocky island at dawn",
+    "image": "/images/saronic-prototyping-marine-narco-sub-drone-to-haul-18000-pounds-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "belgium-delays-11-f-35a-order-as-us-envoy-warns-of-consequences",
+    "title": "Belgium Delays 11 F-35A Order as US Envoy Warns of Consequences",
+    "excerpt": "Belgium's caretaker cabinet shelved an order for 11 more F-35As that would lift its fleet to 45. US Ambassador Bill White wrote on Dec. 21 urging approval and tying it to F-16s for Ukraine.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-23T19:41:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "tags": [
+      "Belgium",
+      "F-35",
+      "Lockheed Martin",
+      "Caretaker Government",
+      "Ukraine",
+      "F-16",
+      "NATO"
+    ],
+    "keyTakeaways": [
+      "Belgium's order for 11 more F-35As, which would take its planned fleet from 34 to 45, now needs a Council of Ministers decision that the caretaker coalition says it will not take for now.",
+      "US Ambassador Bill White wrote to Prime Minister Bart De Wever and his deputy prime ministers on December 21, 2026, warning of consequences from a delay and linking the jets to Belgium's F-16 pledge to Ukraine.",
+      "Foreign Minister Maxime Prévot said committing several billion euros is not appropriate in caretaker mode; Defence Minister Theo Francken says the purchase has a legal basis and can be handled now."
+    ],
+    "body": [
+      "Belgium's purchase of 11 additional F-35A fighters stays on hold until its caretaker government agrees to put it before the Council of Ministers, and none of the reports gave a date. Defence Minister Theo Francken (N-VA) said on Monday, December 21, 2026, that the file still has to be placed on the cabinet agenda and approved, which requires agreement inside the government, according to Belga. Prime Minister Bart De Wever announced last Thursday that he would take steps toward early elections, Anadolu Agency reported, so the decision could slip to a new government.",
+      "The pressure came the same day from Washington's envoy. US Ambassador Bill White wrote to De Wever and his deputy prime ministers asking them to authorize the order Belgium had committed to, and warned of the consequences of delaying the project, Belga reported; broadcaster RTL reported the letter, according to Anadolu. Belgium's foreign ministry confirmed the letter's authenticity to the Kyiv Independent. White argued the jets would let Belgium keep its pledge to donate F-16s to Ukraine.",
+      "According to EFE, White also said there is no procedural obstacle and called it a political decision, citing earlier caretaker governments that bought minehunters, drones and a patrol vessel. EFE reported he said he helped negotiate moving production of the new jets to the F-35 final assembly plant at Cameri in northern Italy, and warned that a delay could put that arrangement at risk.",
+      "The order was pulled from the cabinet agenda on Friday, December 18, after coalition partners Vooruit and CD&V argued that a commitment of this size exceeds a caretaker government's mandate. King Philippe accepted De Wever's resignation on December 12 after his five-party coalition failed to agree on a 2027 budget, Anadolu reported.",
+      "Foreign Minister Maxime Prévot (Les Engagés) said all majority parties agree that spending several billion euros is not appropriate during caretaker status, according to Belga. He called it legitimate for the ambassador to defend US commercial interests and said Belgium is entitled to make its own choices. Francken countered that the purchase implements NATO capability targets approved in 2021, is written into the Strategic Vision and the military programming law passed by parliament, and received a positive opinion from the parliamentary committee on military procurement.",
+      "Belgium ordered 34 F-35s in 2018 to replace its F-16s and added the 11 extra jets to its defense strategy and the December 2025 military programming law, EFE reported. With them the F-35A fleet would reach 45, which Anadolu said is expected to cost 20 billion euros over 42 years for the whole fleet. No source we read gave a separate price for the 11 jets beyond the government's \"several billion euros.\" De Wever has said deliveries of the first jets are starting to arrive after delays, the Kyiv Independent reported.",
+      "Lockheed Martin builds the F-35; its annual 10-K figures are on our Defense Primes tracker at /defense/lmt/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Belgium cannot afford to delay a purchase that strengthens Europe's ability to defend itself",
+          "attribution": "Bill White",
+          "role": "US Ambassador to Belgium, letter of Dec. 21, 2026 (via the Kyiv Independent)"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Belgium's F-35A plan (EFE, Anadolu Agency, Belga, Dec. 21, 2026)",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Original order",
+              "34 F-35s, ordered in 2018 to replace F-16s (EFE)"
+            ],
+            [
+              "Add-on order",
+              "11 F-35As, in the December 2025 military programming law (EFE)"
+            ],
+            [
+              "Planned fleet",
+              "45 F-35As (Anadolu)"
+            ],
+            [
+              "Whole-fleet cost",
+              "20 billion euros over 42 years (Anadolu)"
+            ],
+            [
+              "Status",
+              "Pulled from cabinet agenda Dec. 18; needs Council of Ministers approval (Belga)"
+            ]
+          ]
+        }
+      }
+    ],
+    "imagePrompt": "Photorealistic photograph of two grey stealth fighter jets parked inside open concrete hardened aircraft shelters on a flat rain-wet military airbase at blue hour, low grey clouds, puddles reflecting shelter lights, no people, no text, no logos, no insignia, no flags, no numbers",
+    "imageAlt": "Illustration: two grey stealth fighter jets in open hardened aircraft shelters on a wet airbase at dusk",
+    "sources": [
+      {
+        "label": "La Libre (Belga): Les États-Unis exhortent la Belgique à commander les 11 F-35 supplémentaires (Dec. 21, 2026)",
+        "url": "https://www.lalibre.be/dernieres-depeches/2026/12/21/les-etats-unis-exhortent-la-belgique-a-commander-les-11-f-35-supplementaires-LTX2GHHE2ZB5POBQRX6D34XLOM/"
+      },
+      {
+        "label": "DH (Belga): Achat de F-35, pas opportun en affaires courantes selon Prévot (Dec. 21, 2026)",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/21/achat-de-f-35-ce-nest-pas-opportun-en-affaires-courantes-selon-prevot-CWBBOOVPYBF45HEMRAJH7B4OEQ/"
+      },
+      {
+        "label": "DH (Belga): L'achat de F-35 peut être traité en affaires courantes selon Francken (Dec. 21, 2026)",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/21/achat-de-f-35-lachat-de-f-35-peut-etre-traite-en-affaires-courantes-selon-francken-7MJMCY5LAJHDJK7VY3RCJXI6YA/"
+      },
+      {
+        "label": "Kyiv Independent: US ambassador links Belgium's F-35 purchase to its ability to arm Ukraine",
+        "url": "https://kyivindependent.com/us-ambassador-links-belgiums-f-35-purchase-to-its-ability-to-arm-ukraine/"
+      },
+      {
+        "label": "Anadolu Agency: US envoy warns Belgium of consequences over F-35 delay (Dec. 21, 2026)",
+        "url": "https://aa.com.tr/en/europe/us-envoy-warns-belgium-of-consequences-over-f-35-delay/4166017"
+      },
+      {
+        "label": "Swissinfo (EFE): EE.UU. presiona al Gobierno belga en funciones para que compre otros once F-35",
+        "url": "https://www.swissinfo.ch/spa/ee%2euu%2e-presiona-al-gobierno-belga-en-funciones-para-que-compre-otros-once-f-35/92579165"
+      }
+    ],
+    "image": "/images/belgium-delays-11-f-35a-order-as-us-envoy-warns-of-consequences-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "japan-targets-1-trillion-yen-arms-exports-by-fy2035-in-industrial-base-strategy",
     "title": "Japan Targets ¥1 Trillion in Arms Exports by FY2035, 18x the FY2024 Level",
     "excerpt": "Japan's first Defense Industrial Base Strategy, issued Dec. 18 with the revised security documents, sets FY2035 goals for exports, 75% domestic content and a Japanese version of FMS.",
@@ -4560,32 +4767,32 @@
     "title": "Artemis III SLS Rolls Out Dec. 28, Tanking Test Set for Jan. 6",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-21T04:15:00Z",
-    "readTime": "7 min read",
+    "readTime": "8 min read",
     "author": "AerospaceQuant Launch Desk",
     "imageAlt": "The Artemis III SLS core stage stands between its twin solid rocket boosters inside High Bay 3 of the Vehicle Assembly Building at Kennedy Space Center on Oct. 26, 2026",
-    "excerpt": "NASA will roll the Artemis III SLS short stack to Pad 39B on Dec. 28 and fuel it Jan. 6 to test redesigned quick disconnects, while both lander test articles are still in build.",
+    "excerpt": "NASA rolls the Artemis III SLS short stack to Pad 39B NET Dec. 28 for a Jan. 6 tanking test; Orion now has all 11 parachutes, and the first lander docking fit check is done.",
     "keyTakeaways": [
-      "NASA's Dec. 22 advisory sets rollout for NET 6 a.m. EST Dec. 28 and a tanking test Jan. 6 to check redesigned quick disconnect hardware that leaked hydrogen on Artemis I and II.",
-      "NASA still targets no earlier than December 28 to roll the Artemis III SLS short stack to Pad 39B; the spacer that replaces the upper stage, both stage adapters and Orion are still to be stacked, with the spacer and adapters due at Kennedy in early 2027.",
-      "On NASA's October 23 milestone charts, SpaceX's Starship lander test article gets its docking system around February 2027 and goes by barge to the Cape around June, while Blue Origin's Blue Moon test article is integrated with New Glenn around April to May.",
-      "Artemis III is a 2027 crewed docking test in low Earth orbit, which Administrator Jared Isaacman said should fly in summer 2027; New Glenn has not launched since a failure on April 19, 2026, and Axiom's lunar suit is still in production."
+      "NASA's Dec. 22 advisory sets rollout for NET 6 a.m. EST Dec. 28 and a tanking test Jan. 6 to check redesigned quick disconnects; platforms around the stack were retracted Dec. 23.",
+      "Orion's backshell, all 11 parachutes and two Starlink laser terminals are installed, with vacuum and acoustic tests early 2027; Marshall completed a fit check of SpaceX's passive docking unit.",
+      "Artemis III is a 2027 crewed docking test in low Earth orbit; NASA will fly two Axiom Sortie pressure garments on Blue Origin's test lander for a don/doff demo, and New Glenn has not flown since April 19."
     ],
     "body": [
+      "Update (Dec 23): NASA's Dec. 23 status post adds progress on the spacecraft and landers. Work platforms around the core stage and boosters in High Bay 3 were retracted on Dec. 23, after engineering tests confirmed the hardware talks to launch control and the mobile launcher. Orion's crew module backshell tile panels are installed, the final five parachutes complete its 11-parachute system, and two SpaceX Starlink mini laser terminals were installed and tested on its exterior; the forward bay cover and docking module go on later this month, with vacuum chamber and acoustic testing early next year. At Marshall, teams completed the first docking mechanism test, a mechanical fit check of the passive docking unit SpaceX delivered for its Starship test lander in early November, with the same tests to follow for Blue Moon. NASA also baselined two Axiom Sortie suit pressure-garment systems to fly aboard Blue Origin's test lander for donning and doffing practice, set a three-engine BE-7 cluster test at Glenn's Neil Armstrong Test Facility for early 2027, and said a Super Heavy booster reached Kennedy's Turn Basin on Dec. 12.",
       "Update (Dec 22): NASA confirmed the rollout and set the test dates in a Dec. 22 media advisory. The crawler-transporter is to begin carrying the short stack to Launch Pad 39B no earlier than 6 a.m. EST on Monday, Dec. 28, a trip of about 4 miles that can take up to 12 hours. The tanking test follows on Wednesday, Jan. 6, when teams will load the roughly 733,000-gallon core stage to check newly redesigned quick disconnect hardware, the area that leaked hydrogen on Artemis I and II, and run the final 10 minutes of the countdown to just after T-30 seconds. A news conference is set for Jan. 7.",
       "NASA is still targeting no earlier than (NET) Monday, December 28, to roll the Artemis III Space Launch System (SLS) short stack, the core stage and twin solid rocket boosters, from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center for a tanking test. The rocket is the furthest-along piece of the mission. The two spacecraft Orion is supposed to dock with are not: on development charts NASA showed at its October 23 Artemis briefing, SpaceX's Starship lander test article does not get its docking system until about February 2027 or leave by barge for Florida until about June, and Blue Origin's Blue Moon Mark 2 test article is not integrated with its New Glenn rocket until about April or May. New Glenn has not flown since a failed launch on April 19, 2026, according to Launch Library 2.",
       "Artemis III is no longer a Moon landing. NASA describes it as a 2027 crewed demonstration in low Earth orbit, with NASA astronauts Randy Bresnik (commander), Andre Douglas and Frank Rubio (mission specialists) and ESA astronaut Luca Parmitano (pilot). NASA's operations concept graphic has New Glenn launching the Blue Moon Mark 2 test article from Launch Complex 36A, SLS launching Orion from Pad 39B, and Starship launching its lander test article from Pad 39A; Orion docks with Blue Moon, flies free for a checkout, docks with Starship, runs further tests and splashes down. At the October 23 briefing, NASA Administrator Jared Isaacman said Artemis III is expected to lift off in summer 2027, and officials laid out a 14-day flight that could stretch to 17, Scientific American reported: Orion docks with Blue Moon on day 3, Starship launches on day 6, and the Starship docking lasts about two hours, with the crew staying out of Starship. NASA's inspector general wrote in November that the agency's March 2026 plan set Artemis III for June 2027, and Launch Library 2 lists it NET June 2027 at month-level precision.",
       "The SLS work left after the tanking test is mostly the top half of the rocket. Artemis III flies a non-propulsive spacer in place of the interim cryogenic propulsion stage, which NASA reassigned to Artemis IV, plus an Orion stage adapter and launch vehicle stage adapter converted from structural test articles. NASA said on October 13 that the spacer's primary structure was complete at Marshall Space Flight Center and that the spacer and both adapters were on track to ship to Kennedy early next year; its October readiness chart lists all three as production complete in the first quarter of 2027, along with Artemis III mobile launcher work on the elevator shaft, a door and helium and high-pressure nitrogen panel reinforcements. While the short stack is at the pad, the crew is also slated to rehearse launch day and walk down the emergency exit route, NASA said.",
-      "Orion is further along. Its crew and service modules were joined on July 30 inside Kennedy's Neil A. Armstrong Operations and Checkout Building, after which NASA said teams would power the spacecraft up for the first time, run integrated testing and finish final installations; ESA and Airbus engineers have since inspected the solar array wings. The four crew members inspected an Orion window panel at Kennedy on November 17. NASA also plans to test an upgraded heat shield on Orion's return. The agency has not published a date for stacking Orion on the rocket.",
-      "SpaceX's side runs through Starship. NASA's SpaceX chart lists, for the Artemis III test article, a passive docking mechanical fit check and an emulator delivery in the fourth quarter of 2026, then docking system and aerocover integration, communications systems, engine installation and a static fire, a cryogenic proof test and the barge trip to the Cape through June 2027. The same chart put the first Starship flight from Florida in December 2026; Launch Library 2 now lists Flight 17 from Pad 39A NET January 31, 2027, with the date still to be confirmed. The ship-to-ship propellant transfer demonstration and the uncrewed lunar landing sit on the Artemis IV row of NASA's chart, not the Artemis III one: Kelvin Manning, NASA deputy associate administrator for human exploration, said in October that SpaceX plans the transfer demo in early 2027 and the uncrewed landing test in late 2027, SpacePolicyOnline reported. Starship's next step is Flight 16, NET 21:00 UTC today, December 21, after the scrub covered in our story \"SpaceX Scrubs Starship Flight 16 Double-Catch Try, Resets for Dec. 21\".",
+      "Orion is further along. Its crew and service modules were joined on July 30 inside Kennedy's Neil A. Armstrong Operations and Checkout Building, after which NASA said teams would power the spacecraft up for the first time, run integrated testing and finish final installations; ESA and Airbus engineers have since inspected the solar array wings. The four crew members inspected an Orion window panel at Kennedy on November 17. NASA also plans to test an upgraded heat shield on Orion's return. As of Dec. 23, its backshell, all 11 parachutes and two Starlink laser terminals are installed, with vacuum chamber and acoustic tests early next year; the agency has not published a date for stacking Orion on the rocket.",
+      "SpaceX's side runs through Starship. NASA's SpaceX chart lists, for the Artemis III test article, a passive docking mechanical fit check and an emulator delivery in the fourth quarter of 2026, then docking system and aerocover integration, communications systems, engine installation and a static fire, a cryogenic proof test and the barge trip to the Cape through June 2027. The same chart put the first Starship flight from Florida in December 2026; Launch Library 2 now lists Flight 17 from Pad 39A NET January 31, 2027, with the date still to be confirmed. The ship-to-ship propellant transfer demonstration and the uncrewed lunar landing sit on the Artemis IV row of NASA's chart, not the Artemis III one: Kelvin Manning, NASA deputy associate administrator for human exploration, said in October that SpaceX plans the transfer demo in early 2027 and the uncrewed landing test in late 2027, SpacePolicyOnline reported. Starship Flight 16 flew on December 21 and 22, with SpaceX catching both Booster 23 and Ship 43, as covered in our story \"SpaceX Catches Both Starship Stages on Flight 16 in First Double Catch\". NASA said on December 23 that the passive docking fit check on the chart is done.",
       "Blue Origin's chart lists dome, tunnel and barrel panel work in the fourth quarter of 2026, weldment completion and proof testing in January 2027, communications systems in February, assembly, integration and test in March, and integration and encapsulation with New Glenn after that. Its precursor row put a New Glenn return to flight in late 2026 and a Blue Moon Mark 1 endurance mission in February 2027. As of December 21, Launch Library 2 lists the next New Glenn launch NET February 2027, Blue Moon Pathfinder NET the first quarter of 2027 and a \"Blue Origin HLS LEO Demo\" NET June 2027, all without firm dates. In October, Scientific American reported that Blue Origin expected New Glenn to fly again in November.",
-      "Spacesuits are the least settled item. NASA's mission pages and operations graphic do not show a spacewalk or suit demonstration; in May, NASA said it was still weighing options to evaluate the lander interfaces of Axiom Space's AxEMU suit, while the inspector general's November report lists next-generation spacesuits among the capabilities Artemis III will test in orbit. Axiom said on November 13 that it had closed the suit's critical design review and expects to complete the pressure garment and assemble the life support backpack by early 2027, and it is building a lighter Sortie variant (AxEMU-S1) for short surface excursions. NASA's readiness chart has the first fully functional Sortie suit assembled in the first quarter of 2027 and the Sortie system delivered for its first mission need in the first half of 2028. The inspector general warned that, at historical rates of delay, the suits might not be ready until 2031, and noted that NASA revised requirements and added resources for Axiom in August 2026.",
+      "Spacesuits were the least settled item until NASA's Dec. 23 post, which says two pressure-garment systems based on Axiom's Sortie suit will fly aboard Blue Origin's test lander so crews can practice donning and doffing while teams check stowage, reach, restraints and handholds; NASA has not described a spacewalk. In May, NASA had said it was still weighing options to evaluate the lander interfaces of Axiom Space's AxEMU suit, while the inspector general's November report lists next-generation spacesuits among the capabilities Artemis III will test in orbit. Axiom said on November 13 that it had closed the suit's critical design review and expects to complete the pressure garment and assemble the life support backpack by early 2027, and it is building a lighter Sortie variant (AxEMU-S1) for short surface excursions. NASA's readiness chart has the first fully functional Sortie suit assembled in the first quarter of 2027 and the Sortie system delivered for its first mission need in the first half of 2028. The inspector general warned that, at historical rates of delay, the suits might not be ready until 2031, and noted that NASA revised requirements and added resources for Axiom in August 2026.",
       "The inspector general calls cryogenic propellant transfer one of the most significant technical challenges facing both lander providers, and Artemis III's docking results will feed NASA's choice of lander for the Artemis IV landing, Scientific American reported. Upcoming dates for Starship, New Glenn and SLS are on AerospaceQuant's launch tracker, and vehicle specifications are on our SLS, Starship and New Glenn pages."
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
-          "caption": "What Artemis III still needs (as of Dec. 21, 2026)",
+          "caption": "What Artemis III still needs (as of Dec. 23, 2026)",
           "headers": [
             "Milestone",
             "Owner",
@@ -4596,26 +4803,26 @@
             [
               "Short stack rollout and tanking test, Pad 39B",
               "NASA (EGS)",
-              "Core stage and boosters stacked Oct. 26",
-              "NET Dec. 28, 2026 / NASA advisory Dec. 9"
+              "Platforms retracted Dec. 23; engineering tests done",
+              "NET Dec. 28, 2026 / NASA advisory Dec. 22, NASA Dec. 23"
             ],
             [
               "Spacer, Orion stage adapter, launch vehicle stage adapter",
               "NASA (Marshall)",
-              "In production",
-              "Ship to Kennedy early 2027, production complete Q1 2027 / NASA Oct. 13 and Oct. readiness chart"
+              "LVSA primed, spray foam in coming weeks; spacer primed",
+              "Ship to Kennedy early 2027, production complete Q1 2027 / NASA Oct. 13, Oct. readiness chart, Dec. 23"
             ],
             [
               "Orion integrated testing and stacking",
               "NASA, ESA, Airbus",
-              "Modules joined July 30; testing",
-              "No stacking date published / NASA Aug. 5 and Oct. 13"
+              "Backshell, 11 parachutes, Starlink laser terminals installed",
+              "Vacuum and acoustic tests early 2027; no stacking date / NASA Dec. 23"
             ],
             [
               "Starship lander test article",
               "SpaceX",
-              "In build (per NASA's Oct. 23 plan)",
-              "Docking system ~Feb. 2027, barge to Cape ~Jun. 2027 / NASA chart Oct. 23"
+              "Passive docking unit fit check done at Marshall",
+              "Docking system ~Feb. 2027, barge to Cape ~Jun. 2027 / NASA chart Oct. 23, NASA Dec. 23"
             ],
             [
               "Blue Moon Mark 2 test article and New Glenn",
@@ -4627,7 +4834,7 @@
               "AxEMU and Sortie suits",
               "Axiom Space",
               "CDR closed Nov. 13; in production",
-              "Pressure garment and PLSS early 2027; role on Artemis III not set / Axiom, NASA, NASA OIG"
+              "Pressure garment and PLSS early 2027; two Sortie pressure garments to fly on Blue Moon test lander for don/doff demo / Axiom, NASA Dec. 23"
             ],
             [
               "Crew training",
@@ -4645,7 +4852,7 @@
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "figure": {
           "src": "/images/news/fig/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build-1.jpg",
           "alt": "NASA graphic of the Artemis III operations concept in low Earth orbit, showing New Glenn, SLS and Starship launches and the Orion docking sequence with Blue Moon and Starship test articles",
@@ -4655,7 +4862,7 @@
         }
       },
       {
-        "after": 6,
+        "after": 7,
         "agenda": {
           "title": "Road to Artemis III (NASA plan dates; ~ = month read from NASA's Oct. 23 charts)",
           "items": [
@@ -4678,6 +4885,11 @@
               "date": "Q1 2027",
               "title": "Spacer and stage adapters complete",
               "detail": "Ship to Kennedy early 2027 for stacking"
+            },
+            {
+              "date": "Early 2027",
+              "title": "Orion vacuum chamber and acoustic tests; BE-7 cluster engine test",
+              "detail": "Three Blue Origin BE-7s fire together at Glenn's Neil Armstrong Test Facility, per NASA Dec. 23"
             },
             {
               "date": "~Feb 2027",
@@ -4709,6 +4921,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "NASA: NASA Advances Artemis III Rocket Test Preparations, Spacecraft Build (Dec. 23, 2026)",
+        "url": "https://www.nasa.gov/blogs/missions/2026/12/23/nasa-advances-artemis-iii-rocket-test-preparations-spacecraft-build/"
+      },
       {
         "label": "NASA media advisory M26-097: NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage (Dec. 22, 2026)",
         "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
@@ -4781,7 +4997,7 @@
     "image": "/images/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build.jpg",
     "imageCredit": "NASA/Frank Michaux",
     "imageCreditUrl": "https://images.nasa.gov/details/KSC-20261026-PH-FMX01_0018",
-    "updatedAt": "2026-12-22T23:09:52Z"
+    "updatedAt": "2026-12-23T19:55:00Z"
   },
   {
     "slug": "hypersonix-names-former-pentagon-cto-heidi-shyu-opens-huntsville-hq",
