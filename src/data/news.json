@@ -1,5 +1,194 @@
 [
   {
+    "slug": "finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas",
+    "title": "Finnish F/A-18 Hornets Shoot Down Suspected Drone 20 km From Pihtipudas",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-23T14:42:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Finnish Hornets downed a suspected drone deep inside Finland on Dec. 23 after tracking it from the eastern border. The Border Guard is investigating; the object's origin is not yet known.",
+    "keyTakeaways": [
+      "Finnish Air Force F/A-18 Hornets shot down a suspected drone at 11:55 local time on December 23, 2026, about 20 km northeast of Pihtipudas, after following it from Finland's eastern border, Yle reported.",
+      "Air Force Commander Timo Herranen ordered the interception under Section 34 of the Territorial Surveillance Act; Defence Minister Antti Häkkänen said he authorised the Air Force to open fire and that allies were informed immediately.",
+      "The Border Guard opened a preliminary investigation into a suspected airspace violation and contacted Russia's Border Guard Service. Where the object came from, and who operated it, has not been confirmed."
+    ],
+    "body": [
+      "Finnish Air Force F/A-18 Hornets shot down a suspected drone over Finland on Wednesday, December 23, 2026, after following it from the country's eastern border, public broadcaster Yle reported, citing the Air Force and senior officials. Radar showed the object crossing the eastern border at 11:18 local time; Air Force Commander Timo Herranen gave the order to open fire at 11:43, and the object was brought down at 11:55 (09:55 GMT) in the Havukkamäki area, about 20 km northeast of Pihtipudas.",
+      "Yle's English report places the site in Central Finland, while Dronewatch Europe says Havukkamäki lies in Pyhäjärvi municipality, North Ostrobothnia, just across the regional boundary. Authorities cordoned off the area and asked the public to stay away. The Air Force said it acted under Section 34 of the Territorial Surveillance Act.",
+      "Defence Minister Antti Häkkänen said on X that he had authorised the Air Force to open fire. \"Information about the situation was also shared immediately with our allies,\" he said, according to Yle. Herranen said the Air Force had \"good surveillance and situational awareness throughout\" and was ready to destroy the target from the moment it crossed the border. Brigadier General Aki Heikkinen said the object was likely a drone or a missile, that it did not fly over populated areas, and that \"there is no military threat to Finland.\"",
+      "What it was, and where it came from, is still open. Authorities have not said where the object took off or who operated it. The Finnish Border Guard has opened a preliminary investigation into a suspected airspace violation and said on X that it had also been in contact with Russia's Border Guard Service; it said it would next update on Thursday, December 24. The Finnish Defence Forces held a press conference at 16:00 local time on Wednesday; AerospaceQuant will update this story with what officials disclosed. President Alexander Stubb said the Air Force acted quickly and decisively, and Prime Minister Petteri Orpo praised the cooperation between authorities.",
+      "The shoot-down marks a shift from March 29, when two drones came down near Kouvola and the Air Force decided against firing because doing so could have caused additional damage, Dronewatch Europe noted. Security policy expert Henri Vanhanen told Yle the last reported shootdown in Finnish airspace was during the Second World War.",
+      "The engagement fell to the US-built Hornet fleet that Finland is retiring. The Air Force has said its F-35s and Hornets will operate side by side until about 2030, when the F-35 reaches full operational capability and the Hornets leave service. Related: Finland's choice of Elbit 155mm ATMOS howitzers for its coast (/news/finland-picks-elbit-155mm-atmos-howitzers-to-replace-fixed-coastal-guns/) and the Air Force's shortlist of Guard bases for new F-35A squadrons (/news/air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons/). How far a ground radar can see a low-flying target is modeled in AerospaceQuant's Radar Horizon Calculator (/calculators/radar-horizon/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key facts as reported on Dec. 23, 2026 (sources: Yle; Dronewatch Europe). All times Finnish local (GMT+2).",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Border crossing on radar",
+              "11:18, eastern border"
+            ],
+            [
+              "Order to open fire",
+              "11:43, Air Force Commander Timo Herranen"
+            ],
+            [
+              "Shoot-down",
+              "11:55, Havukkamäki, ~20 km NE of Pihtipudas"
+            ],
+            [
+              "Aircraft",
+              "Finnish Air Force F/A-18 Hornets"
+            ],
+            [
+              "Legal basis",
+              "Section 34, Territorial Surveillance Act"
+            ],
+            [
+              "Investigation",
+              "Border Guard preliminary probe, suspected airspace violation"
+            ],
+            [
+              "Origin",
+              "Not confirmed"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Information about the situation was also shared immediately with our allies.",
+          "attribution": "Antti Häkkänen",
+          "role": "Minister of Defence, Finland (as reported by Yle)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yle: Air Force shoots down probable drone suspected of violating Finnish airspace (Dec. 23, 2026)",
+        "url": "https://yle.fi/a/74-20263893"
+      },
+      {
+        "label": "Yle: Rajavartiolaitos aloitti esitutkinnan epäillystä alueloukkauksesta (Border Guard opens preliminary investigation, Dec. 23, 2026)",
+        "url": "https://yle.fi/a/74-20263881"
+      },
+      {
+        "label": "Dronewatch Europe: Finnish jets shoot down suspected drone over central Finland (Dec. 23, 2026)",
+        "url": "https://www.dronewatch.eu/finnish-fighter-jets-shoot-down-suspected-drone-over-central-finland/"
+      },
+      {
+        "label": "Finnish Air Force: The status of the F-35 programme (Sept. 15, 2023)",
+        "url": "https://ilmavoimat.fi/en/-/the-status-of-the-f-35-programme"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide shot of a snow-covered boreal spruce forest clearing in winter twilight, a faint line of smoke rising from the treeline, a grey twin-engine fighter jet silhouette banking low against a pale overcast sky, no people, no numbers, no flags, no insignia",
+    "imageAlt": "Illustration: a fighter jet banking over a snowy spruce forest at twilight with smoke rising from the treeline",
+    "image": "/images/finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "transdigm-extant-closes-240m-woodward-hydraulic-actuation-deal",
+    "title": "TransDigm's Extant Closes $240M Buy of Woodward Hydraulic Actuation Lines",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-23T14:41:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "TransDigm unit Extant Aerospace closed its roughly $240 million cash purchase of Woodward hydraulic actuation lines that serve the C-17, Bell H-1 and M1 Abrams, per a Dec. 23 SEC filing.",
+    "keyTakeaways": [
+      "TransDigm (NYSE: TDG) said on December 23, 2026 that Extant Aerospace completed the purchase of hydraulic actuation and motion control product lines from Woodward HRT for about $240 million in cash.",
+      "The products include main and tail rotor actuators, hydraulic power control modules and trim and spoiler actuators for the C-17, Bell H-1 variants, the M1 Abrams, Bell helicopters and Cessna and Embraer aircraft.",
+      "Woodward is moving its military fixed-wing and rotorcraft flight control actuation work from Santa Clarita, California, to Spartanburg, South Carolina, and expects a gain on the sale."
+    ],
+    "body": [
+      "TransDigm Group (NYSE: TDG) said on December 23, 2026 that its operating unit Extant Aerospace has completed the purchase of certain hydraulic actuation and motion control product lines and related assets from Woodward HRT, Inc., a subsidiary of Woodward, Inc. (NASDAQ: WWD), for about $240 million in cash. TransDigm disclosed the close in an 8-K filed the same day, along with a press release attached as Exhibit 99.1. The deal was first announced on September 21, 2026.",
+      "The portfolio covers main and tail rotor actuators, hydraulic power control modules, and trim and spoiler actuators. TransDigm says the products serve military platforms including the C-17 Globemaster III, Bell H-1 helicopter variants and the M1 Abrams main battle tank, plus commercial Bell helicopters and Cessna and Embraer aircraft. Extant will supply OEM parts for various programs and provide aftermarket spares, repair and overhaul for the installed base.",
+      "TransDigm's September 21 8-K described the assets as commercial rotorcraft, land systems and business jet products, including a California facility, and said TransDigm usually does not disclose asset purchases by its units but did here because of the deal's size. The December filing does not say whether the facility changed hands at closing.",
+      "The deal is small next to TransDigm's fiscal 2026 spending: its 10-K lists Simmonds (about $757 million), JPE and VSA (about $2,142 million), Prince & Izant (about $1,058 million) and $434 million of smaller bolt-ons. TransDigm says it targets proprietary aerospace component businesses with significant aftermarket content, seeking \"private equity-like returns.\"",
+      "Woodward's side is a footprint cut. Its September 21 8-K says the board approved leaving Santa Clarita, California, on September 15. Military fixed-wing and rotorcraft flight control actuation moves to a new Spartanburg, South Carolina, campus; legacy commercial rotorcraft, land systems and business jet lines and the Santa Clarita campus were to be sold, not moved. Woodward expects $34 million to $47.5 million of pre-tax charges, about 400 affected roles, and the site closed by December 2027.",
+      "Woodward's fiscal 2026 10-K says it signed the $240 million sale on September 19, subject to price adjustments, and expects an accounting gain. At September 30 it classified $62.5 million of assets and $8.2 million of liabilities from the lines as held for sale. Woodward had not filed its own notice of the closing on EDGAR as of December 23.",
+      "What comes next: TransDigm's next 10-Q, for its fiscal first quarter, will be its first periodic report after the close; neither company has disclosed revenue for the acquired lines. TransDigm's 10-K revenue, net income and margins are on the AerospaceQuant defense primes tracker (/defense/tdg/), and our December 11 primes roundup, \"Defense Primes Post $444.2B in 10-K Revenue as GE and Palantir Lead Margins\" (/news/aerospace-and-defense-primes-reach-444-billion-in-sec-10k-revenue-led-by-ge-and-palantir-margins/), puts its 20.0% net margin in context."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Deal terms (sources: TransDigm 8-Ks of Sept. 21 and Dec. 23, 2026; Woodward 8-K of Sept. 21, 2026 and fiscal 2026 10-K).",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Buyer",
+              "Extant Aerospace (TransDigm Group, NYSE: TDG)"
+            ],
+            [
+              "Seller",
+              "Woodward HRT, Inc. (Woodward, Inc., NASDAQ: WWD)"
+            ],
+            [
+              "Price",
+              "About $240 million in cash, subject to price adjustments"
+            ],
+            [
+              "Signed / announced",
+              "Sept. 19, 2026 / Sept. 21, 2026"
+            ],
+            [
+              "Closed",
+              "Dec. 23, 2026"
+            ],
+            [
+              "Held-for-sale net assets at Sept. 30",
+              "$62.5M assets, $8.2M liabilities (Woodward)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TransDigm Group Form 8-K, Dec. 23, 2026 (completion of Extant acquisition of Woodward HRT product lines)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000083/tdg-20261223.htm"
+      },
+      {
+        "label": "TransDigm Group Exhibit 99.1 press release, Dec. 23, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000083/exhibit991pressreleaseexta.htm"
+      },
+      {
+        "label": "TransDigm Group Form 8-K, Sept. 21, 2026 (Extant definitive agreement)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000062/tdg-20260921.htm"
+      },
+      {
+        "label": "TransDigm Group Form 10-K for fiscal year ended Sept. 30, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1260221/000126022126000077/tdg-20260930.htm"
+      },
+      {
+        "label": "Woodward Form 8-K, Sept. 21, 2026 (Item 2.05, Santa Clarita exit plan)",
+        "url": "https://www.sec.gov/Archives/edgar/data/108312/000117184326006140/f8k_092126.htm"
+      },
+      {
+        "label": "Woodward Exhibit 99.1 press release, Sept. 21, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/108312/000117184326006140/exh_991.htm"
+      },
+      {
+        "label": "Woodward Form 10-K for fiscal year ended Sept. 30, 2026 (Note 10, held for sale)",
+        "url": "https://www.sec.gov/Archives/edgar/data/108312/000119312526468267/wwd-20260930.htm"
+      }
+    ],
+    "imagePrompt": "Photorealistic close-up of a polished steel hydraulic rotor actuator assembly resting on a clean aerospace workshop bench beside a disassembled servo housing, soft overhead industrial lighting, shallow depth of field, no people, no numbers, no flags, no insignia",
+    "imageAlt": "Illustration: a steel hydraulic rotor actuator assembly on an aerospace workshop bench",
+    "image": "/images/transdigm-extant-closes-240m-woodward-hydraulic-actuation-deal-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "eva-air-board-approves-16-boeing-787-9s-for-up-to-6-757b",
     "title": "EVA Air Board Approves 16 Boeing 787-9s for Up to $6.757 Billion",
     "category": "Defense Primes & Earnings",
