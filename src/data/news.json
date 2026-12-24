@@ -1,5 +1,304 @@
 [
   {
+    "slug": "space-force-names-erin-carper-first-chief-of-20b-satcom-and-pnt-portfolio",
+    "title": "Space Force Names Erin Carper First Chief of $20B SATCOM and PNT Portfolio",
+    "excerpt": "Space Systems Command elevated Erin Carper to the Senior Executive Service as the Space Force's first Portfolio Acquisition Executive overseeing a $20B+ SATCOM and GPS portfolio.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T10:07:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/space-force-satcom-pnt-pae.jpg",
+    "imageAlt": "Erin Carper takes the Senior Executive Service oath as Space Force Portfolio Acquisition Executive for SATCOM and PNT at Los Angeles Air Force Base",
+    "imageCredit": "U.S. Space Force / Van Ha (DVIDS)",
+    "tags": [
+      "Space Force",
+      "Space Systems Command",
+      "SATCOM",
+      "PNT",
+      "GPS III",
+      "Defense Acquisition",
+      "MilSatCom"
+    ],
+    "keyTakeaways": [
+      "Space Systems Command promoted Erin Carper to the Senior Executive Service as the Space Force's first Portfolio Acquisition Executive for SATCOM and PNT.",
+      "Carper manages a multi-service, multinational portfolio worth more than $20 billion, reporting to the Assistant Secretary of the Air Force for Space Acquisition and Integration.",
+      "Since September 2025, the portfolio has completed GPS III fielding, reached operational acceptance for Enhanced Polar System Recapitalization, and awarded over $3 billion in new satellite contracts."
+    ],
+    "body": [
+      "Space Systems Command has confirmed the promotion of Erin Carper to the Senior Executive Service as the U.S. Space Force's first Portfolio Acquisition Executive (PAE) for Satellite Communications (SATCOM) and Positioning, Navigation, and Timing (PNT). Formalized during an oath-of-office ceremony at Los Angeles Air Force Base in El Segundo, California, the appointment places Carper in permanent command of a multi-service, multinational orbital portfolio valued at more than $20 billion.",
+      "Carper is one of nine Space Force Portfolio Acquisition Executives standing up under the Department of the Air Force's acquisition overhaul, which recently declared initial operating capability across all nine mission areas. Reporting directly to the Assistant Secretary of the Air Force for Space Acquisition and Integration, the PAE structure consolidates related satellite programs into unified mission portfolios so executives can trade budget, schedule, and commercial capacity across programs rather than managing stovepiped offices.",
+      "Before her permanent appointment, Carper served as Program Executive Officer for the SATCOM and PNT mission area starting in September 2025 and stepped in as acting Space Force PAE in March 2026. Under her leadership over the past 15 months, the office completed fielding of the GPS III navigation satellite constellation and achieved operational acceptance of the Enhanced Polar System Recapitalization (EPS-R), which provides protected communications over high-latitude Arctic regions.",
+      "During the same stretch, the SATCOM and PNT portfolio awarded more than $3 billion in contracts to build next-generation satellite constellations and extend the operational lifespan of legacy on-orbit assets. Carper's remit spans both dedicated military spacecraft and resilient commercial satellite communications integrations required for joint all-domain command and control.",
+      "At the Dec. 3 Los Angeles Air Force Base ceremony documented by Space Systems Command, former Military Satellite Communications Directorate chief Thomas Becht administered Carper's oath into the Senior Executive Service, the federal civilian rank equivalent to a general or flag officer. The formal standup of the nine Space Force PAE offices aligns space procurement with the Pentagon's broader push to accelerate fielding cycles against contested orbital threats."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Space Force SATCOM & PNT Portfolio Acquisition Executive Profile",
+          "headers": [
+            "Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Executive & Rank",
+              "Erin Carper, Senior Executive Service (SES)"
+            ],
+            [
+              "Title & Command",
+              "First Space Force PAE for SATCOM and PNT (Space Systems Command, Los Angeles AFB)"
+            ],
+            [
+              "Portfolio Value",
+              "More than $20 billion (multi-service and multinational systems)"
+            ],
+            [
+              "Reporting Chain",
+              "Assistant Secretary of the Air Force for Space Acquisition and Integration"
+            ],
+            [
+              "Broader Reform",
+              "1 of 9 Space Force PAE mission areas (recently declared IOC)"
+            ],
+            [
+              "Recent Milestones (Since Sept. 2025)",
+              "Completed GPS III fielding; operational acceptance of EPS-R; $3B+ in new satellite awards"
+            ]
+          ],
+          "source": "Space Systems Command (DVIDS) / Via Satellite (Dec. 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "SATCOM and PNT Portfolio Leadership Timeline",
+          "items": [
+            {
+              "date": "Sept. 2025",
+              "label": "Erin Carper takes over as Program Executive Officer (PEO) for Space Systems Command SATCOM and PNT."
+            },
+            {
+              "date": "March 2026",
+              "label": "Named acting Space Force Portfolio Acquisition Executive during transition from PEO to PAE structure."
+            },
+            {
+              "date": "Dec. 3, 2026",
+              "label": "Sworn into Senior Executive Service at Los Angeles AFB by former MilSatCom director Thomas Becht."
+            },
+            {
+              "date": "Late Dec. 2026",
+              "label": "Department of the Air Force declares IOC for all nine Space Force PAE mission areas; Space Systems Command announces appointment."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DVIDS / Space Systems Command: Erin Carper Appointed First-Ever Space PAE for SATCOM and PNT",
+        "url": "https://www.dvidshub.net/image/10149916/erin-carper-appointed-first-ever-space-portfolio-acquisition-executive-satcom-and-pnt"
+      },
+      {
+        "label": "Via Satellite: Erin Carper Appointed as First Space Force PAE for SATCOM and PNT (Dec. 23, 2026)",
+        "url": "https://www.satellitetoday.com/government-military/2026/12/23/erin-carper-appointed-as-first-space-force-portfolio-acquisition-executive-for-satcom-and-pnt/"
+      }
+    ]
+  },
+  {
+    "slug": "usaf-stands-up-autonomous-warfare-cell-ahead-of-2027-pentagon-command",
+    "title": "USAF Stands Up Autonomous Warfare Cell Ahead of 2027 Pentagon Command",
+    "excerpt": "The U.S. Air Force launched the fully staffed Autonomous Warfare Integration Cell under Maj. Gen. Alan Matney to align drone budgets and requirements before the Pentagon's October 2027 Autowarcom standup.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T10:06:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/usaf-awic-autonomous-drones.jpg",
+    "imageAlt": "U.S. Air Force autonomous combat drones and small interceptor aircraft staged on a flightline apron at dusk",
+    "imageCredit": "AerospaceQuant illustration",
+    "tags": [
+      "USAF",
+      "Pentagon",
+      "Drones",
+      "Autonomy",
+      "Project Agincourt",
+      "Autowarcom",
+      "Defense Acquisition"
+    ],
+    "keyTakeaways": [
+      "The Air Force stood up the Autonomous Warfare Integration Cell (AWIC) in early December 2026 as its centralized hub for offensive and defensive drone and robotics programs.",
+      "Led by Maj. Gen. Alan Matney and reporting directly to the Air Force vice chief of staff, the fully staffed cell coordinates across Air Force commands, the Air Staff, and the Space Force.",
+      "AWIC feeds into the Pentagon's Project Agincourt sprint, which is building the organizational and budgetary framework for a four-star Autonomous Warfare Command targeting an October 2027 launch."
+    ],
+    "body": [
+      "The U.S. Air Force has stood up a new headquarters organization, the Autonomous Warfare Integration Cell (AWIC), to consolidate previously fragmented drone and robotics programs across the service and align them with the Pentagon's push to establish a four-star Autonomous Warfare Command by October 2027. An Air Force spokesperson confirmed the fully staffed office opened earlier this month and now serves as the centralized focal point for offensive and defensive autonomous systems across both the Air Force and Space Force.",
+      "AWIC is led by Maj. Gen. Alan Matney, who was appointed the Air Force's first autonomous warfare director in November 2026, alongside a deputy director drawn from the Air Force acquisition office. Reporting directly to the vice chief of staff of the Air Force, the cell works with the Air Force Secretariat and Air Staff to set program priorities and defend funding across current and future fiscal years, while linking combatant command warfighting needs directly into the service's acquisition pipeline.",
+      "Speaking at the Pentagon's Project Agincourt Industry Day in Virginia on Dec. 15, Matney said the cell was 10 days old and built to push existing Air Force unmanned work to operate at enterprise speed and scale. Project Agincourt, led by the Pentagon's Direct Reporting Portfolio Manager for Unmanned Systems, is executing the organizational, legislative, and doctrinal roadmap ordered by Defense Secretary Pete Hegseth in September 2026 to unify scattered military drone efforts under a single four-star functional combatant command known as Autowarcom.",
+      "Senior commanders at the same industry day cautioned that standing up Autowarcom within 10 months requires closing long-standing gaps between joint theater requirements and service-level budgeting. Marine Corps Gen. Frank Donovan, commander of U.S. Southern Command and former head of the Pentagon's Defense Autonomous Warfare Group, warned that theater operational needs have often failed to connect cleanly with acquisition and budget cycles, noting that his own command's autonomous unit is already fielding mixed unmanned systems across the Western Hemisphere.",
+      "Matney acknowledged that long-term institutionalization remains the hardest piece of the transition as the Pentagon defines how service components will plug into a new functional combatant command. Beyond buying airframes and software, he said the Air Force must build repeatable training, deployment, and sustainment pipelines so autonomous systems can be operated at scale once Autowarcom formally stands up in October 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Air Force AWIC and Pentagon Autowarcom Reorganization",
+          "headers": [
+            "Element",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "New Air Force Organization",
+              "Autonomous Warfare Integration Cell (AWIC)"
+            ],
+            [
+              "Leadership",
+              "Maj. Gen. Alan Matney (first USAF autonomous warfare director) + acquisition deputy"
+            ],
+            [
+              "Reporting Line & Scope",
+              "Reports to Vice Chief of Staff of the Air Force; spans USAF commands, Staff, and Space Force"
+            ],
+            [
+              "Standup Date",
+              "Early December 2026 (10 days old at Dec. 15 industry day; fully staffed)"
+            ],
+            [
+              "Pentagon Sprint",
+              "Project Agincourt (Direct Reporting Portfolio Manager for Unmanned Systems)"
+            ],
+            [
+              "Target Combatant Command",
+              "Autonomous Warfare Command (Autowarcom), four-star functional command"
+            ],
+            [
+              "Target Launch Date",
+              "October 2027 (announced by Defense Secretary Pete Hegseth in Sept. 2026)"
+            ]
+          ],
+          "source": "DefenseScoop / USAF / Project Agincourt Industry Day (Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "That need for speed and adaptability is just putting pressure on our enterprise effort to work at scale. So what our role is, is to help the good work that's already going on across the service, work at a pace and at a scale, frankly, so that we keep up with what's going on right now.",
+          "attribution": "Maj. Gen. Alan Matney, Director, USAF Autonomous Warfare Integration Cell"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DefenseScoop: New Air Force Org Aims to Unify Service-Wide Drone, Robotics Work (Dec. 23, 2026)",
+        "url": "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work/"
+      },
+      {
+        "label": "DefenseScoop: Defense and Military Officials Spotlight Complexities of New Autowarcom Standup (Dec. 23, 2026)",
+        "url": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day/"
+      }
+    ]
+  },
+  {
+    "slug": "jpl-starts-building-three-moonfall-lunar-drones-for-2028-new-glenn-flight",
+    "title": "JPL Starts Building Three MoonFall Lunar Drones for 2028 New Glenn Flight",
+    "excerpt": "A team of about 140 NASA JPL engineers is transitioning the MoonFall lunar hopping drone mission into hardware fabrication ahead of a late-2028 Blue Origin New Glenn launch.",
+    "category": "Launch & Exploration",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T10:05:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/jpl-moonfall-lunar-drones.jpg",
+    "imageAlt": "Artist concept of three NASA MoonFall propulsive drones scouting the lunar South Pole surface",
+    "imageCredit": "NASA / JPL-Caltech",
+    "tags": [
+      "NASA",
+      "JPL",
+      "MoonFall",
+      "Blue Origin",
+      "New Glenn",
+      "Firefly Aerospace",
+      "Lunar Exploration"
+    ],
+    "keyTakeaways": [
+      "Roughly 140 engineers at NASA's Jet Propulsion Laboratory have moved the MoonFall lunar drone mission from preliminary design into hardware fabrication, targeting environmental testing in late 2027.",
+      "Three 550-pound (250-kilogram) six-engine propulsive drones will launch by the end of 2028 on a Blue Origin New Glenn rocket and ride a customized Firefly Aerospace Elytra Dark spacecraft to lunar orbit.",
+      "Each drone will perform up to four parabolic hops covering about 3.1 miles (5 kilometers) during a 14-day lunar daylight period before activating Caltech's 18-month CASTLE survive-the-night seismometer."
+    ],
+    "body": [
+      "NASA's Jet Propulsion Laboratory has moved its MoonFall lunar drone program from preliminary design into hardware build, keeping three propulsive scouting spacecraft on track for a late-2028 launch aboard a Blue Origin New Glenn rocket. Announced by NASA in March 2026 as part of Phase 1 of its Moon Base architecture, the mission now employs about 140 JPL engineers and specialists who are field-testing autonomous flight software on commercial drones ahead of completing the first flight unit for environmental testing in roughly one year.",
+      "Each three-legged MoonFall vehicle measures about 6.6 feet (2 meters) in diameter, stands 3.8 feet (1.2 meters) tall, and weighs 550 pounds (250 kilograms). Three flight drones will launch from Cape Canaveral Space Force Station in Florida while a fourth remains on Earth as a spare. A customized Firefly Aerospace Elytra Dark transfer spacecraft will carry the trio from Earth orbit to the Moon and deploy them roughly 22 miles (35 kilometers) above the lunar surface, where each vehicle will fire six small rocket engines to land autonomously at separate South Pole sites.",
+      "Operating one at a time during a single 14-Earth-day lunar daylight window, each drone is designed to execute up to four parabolic hops covering roughly 3.1 miles (5 kilometers) in total distance, depending on propellant consumed during initial descent. Fixed solar arrays recharge onboard batteries between flights, requiring each craft to hop within about 72 hours as the low polar Sun angle shifts. Borrowing from JPL's Ingenuity Mars Helicopter playbook, the team uses commercial off-the-shelf flight computers and electronics alongside autonomous hazard-avoidance cameras to cut cost and speed hardware testing.",
+      "For imaging and landing-site reconnaissance, each drone carries Lunar Dashcam, a JPL-built suite of 10 ultrahigh-definition 24-megapixel cameras derived from the Perseverance Mars rover entry, descent, and landing camera system. The cameras will capture time-lapse terrain maps and measure how rocket plumes disturb lunar regolith. Additional science payloads include a Neutron Spectrometer System to hunt for subsurface hydrogen and water ice, the Linear Energy Transfer Spectrometer II to measure radiation for future crews, and a Laser Retroflector Array for precision positioning.",
+      "Once propellant runs out near lunar sunset, each drone will activate the Cold Avionics Survival Technology Lunar Experiment (CASTLE), a Caltech-developed payload housing a seismometer and dedicated direct-to-Earth radio and antennas. Built to survive extreme lunar night temperatures that disable the rest of the drone's electronics, CASTLE is engineered to operate for about 18 months at each vehicle's final landing site, establishing long-term geophysical stations around the South Pole."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "NASA JPL MoonFall Mission and Vehicle Specifications",
+          "headers": [
+            "Parameter",
+            "Verified Mission Detail"
+          ],
+          "rows": [
+            [
+              "Fleet Size",
+              "3 flight drones + 1 Earth spare (~140 JPL team)"
+            ],
+            [
+              "Vehicle Dimensions & Mass",
+              "6.6 ft (2 m) wide x 3.8 ft (1.2 m) tall; 550 lb (250 kg)"
+            ],
+            [
+              "Propulsion",
+              "6 small rocket engines per drone; autonomous descent & hops"
+            ],
+            [
+              "Launch Vehicle & Site",
+              "Blue Origin New Glenn from Cape Canaveral SFS (NET late 2028)"
+            ],
+            [
+              "Lunar Transfer Vehicle",
+              "Customized Firefly Aerospace Elytra Dark (deploys at 22 mi / 35 km)"
+            ],
+            [
+              "Surface Mobility Profile",
+              "Up to 4 parabolic hops; ~3.1 mi (5 km) range over 14-day lunar day"
+            ],
+            [
+              "Primary Imaging Payload",
+              "Lunar Dashcam: 10 x 24-MP UHD cameras (Perseverance EDL heritage)"
+            ],
+            [
+              "Survive-the-Night Payload",
+              "Caltech CASTLE seismometer + direct-to-Earth radio (~18-month life)"
+            ]
+          ],
+          "source": "NASA / Jet Propulsion Laboratory (Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "They'll fly over and survey the terrain we can't access with astronauts or rovers, doing reconnaissance for the Moon Base. We're calling them drones because they'll perform a similar function to terrestrial drones, but really these are small spacecraft in their own right.",
+          "attribution": "Autumn Lui, Deputy Project Manager for MoonFall, NASA Jet Propulsion Laboratory"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: NASA's MoonFall Lunar Drones Taking Shape at JPL (Dec. 23, 2026)",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      },
+      {
+        "label": "NASA JPL MoonFall Mission Overview",
+        "url": "https://www.jpl.nasa.gov/missions/moonfall"
+      }
+    ]
+  },
+  {
     "slug": "aar-closes-4-0b-mro-holdings-deal-targets-3-0x-net-leverage",
     "title": "AAR Closes $4.0B MRO Holdings Deal, Targets 3.0x Net Leverage in Two Years",
     "category": "Defense Primes & Earnings",
