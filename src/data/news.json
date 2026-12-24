@@ -1,5 +1,99 @@
 [
   {
+    "slug": "quantum-systems-hits-11b-valuation-in-first-close-of-series-d-extension",
+    "title": "Quantum Systems Hits $11B Valuation in First Close of Series D Extension",
+    "excerpt": "Munich-based defense drone maker Quantum Systems signed the first closing of a Series D extension at an $11 billion valuation, up from $8 billion in July 2026, with final close set for early Q1 2027.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T20:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/quantum-systems-11b-series-d.jpg",
+    "imageAlt": "Tactical reconnaissance unmanned aerial vehicle deployed for multi-domain defense operations",
+    "imageCredit": "U.S. Department of Defense / Wikimedia Commons",
+    "tags": [
+      "Quantum Systems",
+      "Defense Tech",
+      "Drones",
+      "Series D",
+      "MOSAIC UXS",
+      "Germany",
+      "Venture Capital"
+    ],
+    "keyTakeaways": [
+      "Quantum Systems announced on Dec. 22, 2026, that it signed the first closing of its Series D extension at an $11 billion valuation, making the Munich drone maker Germany's fourth decacorn.",
+      "The valuation climbs 37.5% from July 2026, when the company valued at $8 billion; final closing of the extension is scheduled for early Q1 2027.",
+      "Operating with more than 2,000 employees across eight countries and demonstrated profitability, Quantum Systems will deploy the capital to scale production and expand its MOSAIC UXS AI mission platform across air, land, and sea."
+    ],
+    "body": [
+      "Munich-based defense drone manufacturer Quantum Systems has signed the first closing of a Series D extension at an $11 billion valuation, vaulting the European unmanned systems maker into decacorn territory less than six months after its previous round. Announced in a Dec. 22 company release, the extension was driven by inbound demand from both new institutional investors and existing shareholders, with the final closing scheduled for early Q1 2027.",
+      "The $11 billion mark represents a 37.5% step-up from July 2026, when Quantum Systems raised a $1.2 billion Series D at an $8 billion valuation. While the company did not disclose the exact dollar size of the new tranche in its Dec. 22 statement, European tech press reports placed the extension at roughly $100 million to $150 million, making Quantum Systems Germany's fourth decacorn alongside Europe's fastest-scaling defense technology primes.",
+      "Quantum Systems said the fresh capital will accelerate manufacturing scale-up, international expansion, and industrialization across its portfolio of software-defined, AI-powered unmanned systems spanning air, land, and sea domains as well as counter-unmanned systems (counter-UXS). Central to that strategy is MOSAIC UXS, the company's AI-enabled mission combat software designed to network sensors and autonomous platforms across allied forces.",
+      "In its disclosure, the Gilching, Germany-headquartered company reported employing more than 2,000 people across eight countries while combining rapid revenue growth with demonstrated profitability. CFO Jonas Jarosch attributed the $11 billion valuation to commercial traction and a growing defense order backlog across European and allied markets.",
+      "The round underscores the rapid repricing of European defense neo-primes as NATO governments shift procurement toward high-volume, software-defined reconnaissance and strike drones. By closing the extension ahead of Q1 2027, Quantum Systems strengthens its balance sheet to compete for multi-domain autonomous contracts alongside U.S. rivals such as Anduril and Shield AI."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Quantum Systems Series D Extension Profile (Dec. 2026)",
+          "headers": [
+            "Metric",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Announcement Date",
+              "Dec. 22, 2026 (first closing signed)"
+            ],
+            [
+              "Valuation",
+              "$11 billion (Germany's fourth decacorn)"
+            ],
+            [
+              "Prior Valuation Benchmark",
+              "$8 billion (July 2026 $1.2B Series D; +37.5% step-up)"
+            ],
+            [
+              "Final Closing Target",
+              "Early Q1 2027"
+            ],
+            [
+              "Headquarters & Footprint",
+              "Gilching / Munich, Germany; 2,000+ employees across 8 countries"
+            ],
+            [
+              "Core Software & Hardware",
+              "MOSAIC UXS AI mission combat system; air, land, sea UXS & counter-UXS"
+            ],
+            [
+              "Financial Posture",
+              "Fast-growing revenue, expanding order backlog, demonstrated profitability"
+            ]
+          ],
+          "source": "Quantum-Systems GmbH Official Press Release (Dec. 22, 2026) / TNW"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This investment gives us the capital to further accelerate the scaling of our production and the development of our products and to build a defence neo-prime with a truly global industrial footprint.",
+          "attribution": "Sven Kruck, Co-CEO, Quantum Systems"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Quantum-Systems GmbH Official Press Release PDF: Series D Extension First Close (Dec. 22, 2026)",
+        "url": "https://lp.quantum-systems.com/hubfs/Downloadables/Downloadables%20GmbH/261221_SeriesD_Ext_First_Close_ENG_1.pdf"
+      },
+      {
+        "label": "The Next Web: Quantum Systems Reaches $11B Valuation in Series D Extension (Dec. 2026)",
+        "url": "https://thenextweb.com/news/quantum-systems-valuation-11bn-series-d-extension"
+      }
+    ]
+  },
+  {
     "slug": "pentagon-cyber-strategy-would-task-firms-with-cyber-effects-as-a-service",
     "title": "Pentagon Cyber Strategy Would Task Firms With Cyber Effects as a Service",
     "excerpt": "The Pentagon's 2026 cyber strategy would task pre-qualified firms with cyber missions via Other Transaction Authorities, Defense One reported, and it stresses AI threats and faster AI adoption.",
