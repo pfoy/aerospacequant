@@ -1,5 +1,99 @@
 [
   {
+    "slug": "ukraine-launches-7-8m-turbojet-grants-and-600-kmh-interceptor-drone-bar",
+    "title": "Ukraine Launches $7.8M Turbojet Grants and 600 km/h Interceptor Drone Bar",
+    "excerpt": "Ukraine's Ministry of Defence and Brave1 cluster opened 70/30 co-financed grants up to UAH 350 million ($7.8M) for domestic turbojet engines while raising interceptor drone speed requirements to 600+ km/h.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T23:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/ukraine-brave1-turbojet-grants.jpg",
+    "imageAlt": "Turbojet propulsion engine test assembly representing small jet-powered defense propulsion",
+    "imageCredit": "Wikimedia Commons (Turbojet engine)",
+    "tags": [
+      "Ukraine",
+      "Brave1",
+      "Turbojet Engines",
+      "Interceptor Drones",
+      "Electronic Warfare",
+      "Space Defense",
+      "Defense Grants"
+    ],
+    "keyTakeaways": [
+      "Ukraine's Ministry of Defence, Ministry of Digital Transformation, and Brave1 cluster launched a Dec. 24 grant competition offering up to UAH 350 million ($7.8 million) per project on a 70% state / 30% company co-financing basis to scale domestic turbojet engine production.",
+      "Applications run Dec. 31, 2026 through Jan. 20, 2027 via a confidential Prozorro procurement module, judging candidates on thrust, continuous operating time, and unit production cost.",
+      "Brave1 simultaneously added 12 technology priority categories, raised its interceptor drone speed bar from 450+ km/h to 600+ km/h (373 mph) for at least 60 seconds, and updated BraveTech EU grants (up to UAH 8 million) to target hostile LEO satcom networks such as Russia's Rassvet."
+    ],
+    "body": [
+      "Ukraine's Ministry of Defence, Ministry of Digital Transformation, and the Brave1 defense innovation cluster launched a new co-financed grant competition on Dec. 24 to scale domestic turbojet engine manufacturing, offering up to UAH 350 million ($7.8 million) per project. Under the 70/30 funding structure, the Ukrainian state will cover 70% of approved project budgets while participating manufacturers fund the remaining 30% to mass-produce affordable engines for jet-powered drones and cruise munitions.",
+      "Expressions of interest open Dec. 31, 2026 and close Jan. 20, 2027 through a dedicated confidential module inside Ukraine's Prozorro public procurement platform. After clearing compliance vetting, engine builders will be evaluated on three primary engineering metrics: thrust output, continuous operating time, and unit production cost. The Defense Ministry said Ukraine built initial jet-engine production from scratch using earlier Brave1 support and is now moving to saturate domestic supply.",
+      "Alongside the propulsion competition, Brave1 overhauled two standing defense-tech grant instruments and added priorities across 12 battlefield categories. New focus areas in the standard Brave1 program, which awards tiered grants up to UAH 8 million ($178,000) depending on technology readiness level, include missile-carrying unmanned aerial vehicles, proximity fuzes for missiles and interceptors, wireless power transmission, and detectors for Russian electronic warfare systems targeting satellite communications.",
+      "Brave1 also tightened performance thresholds for existing counter-drone categories as jet-powered one-way attack drones proliferate over Ukraine. Interceptor drones seeking funding must now sustain speeds above 600 kilometers per hour (373 miles per hour) for at least 60 seconds, a sharp increase from the prior 450 kilometers per hour (280 miles per hour) threshold.",
+      "In parallel, Kyiv updated the BraveTech EU special grant track, which provides up to UAH 8 million per project regardless of technology readiness level. The revised EU-linked program prioritizes space and radar solutions, specifically including systems designed to counter adversary low-Earth-orbit satellite communications constellations such as Russia's Rassvet network."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Ukraine Brave1 Dec. 24 Defense Propulsion & Tech Grant Overhaul",
+          "headers": [
+            "Program / Requirement",
+            "Verified Terms"
+          ],
+          "rows": [
+            [
+              "Turbojet Engine Grant Cap",
+              "Up to UAH 350 million (~$7.8 million) per project"
+            ],
+            [
+              "Co-Financing Split",
+              "70% Ukrainian state grant / 30% manufacturer contribution"
+            ],
+            [
+              "Application Window & Portal",
+              "Dec. 31, 2026 - Jan. 20, 2027 (confidential Prozorro module)"
+            ],
+            [
+              "Engine Evaluation Criteria",
+              "Thrust, continuous operating time, and unit production cost"
+            ],
+            [
+              "New Interceptor Drone Speed Bar",
+              "600+ km/h (373 mph) for >=60 seconds (up from 450+ km/h)"
+            ],
+            [
+              "Standard Brave1 Grant Track",
+              "Up to UAH 8M (~$178K) tiered by TRL; 12 new priority categories"
+            ],
+            [
+              "BraveTech EU Special Track",
+              "Up to UAH 8M regardless of TRL; space, radar & counter-LEO satcom (Rassvet)"
+            ]
+          ],
+          "source": "Ministry of Defence of Ukraine (Dec. 24, 2026) / Kyiv Post"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We are scaling up production of Ukrainian turbojet engines. The state is offering grants of up to UAH 350 million on a co-financing basis: the government will cover 70% of a project's budget, while the manufacturing company will contribute the remaining 30%.",
+          "attribution": "Serhii Koretskyi, Prime Minister of Ukraine (Dec. 24, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministry of Defence of Ukraine: Brave1 Launches Grants of Up to UAH 350 Million for Turbojet Engines (Dec. 24, 2026)",
+        "url": "https://mod.gov.ua/en/news/brave1-grants-turbojet-engines-350-million"
+      },
+      {
+        "label": "Kyiv Post: Ukraine to Cover Turbojet Engine Production Costs as Brave1 Expands Defense Technology (Dec. 24, 2026)",
+        "url": "https://www.kyivpost.com/post/93895"
+      }
+    ]
+  },
+  {
     "slug": "quantum-systems-hits-11b-valuation-in-first-close-of-series-d-extension",
     "title": "Quantum Systems Hits $11B Valuation in First Close of Series D Extension",
     "excerpt": "Munich-based defense drone maker Quantum Systems signed the first closing of a Series D extension at an $11 billion valuation, up from $8 billion in July 2026, with final close set for early Q1 2027.",
