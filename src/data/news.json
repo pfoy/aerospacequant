@@ -1,5 +1,99 @@
 [
   {
+    "slug": "mbda-led-50-firm-team-wins-eur-100m-eu-grant-for-hypersonic-interceptor",
+    "title": "MBDA-Led 50-Firm Team Wins EUR 100M EU Grant for Hypersonic Interceptor",
+    "excerpt": "The European Commission selected MBDA's 50-participant HYDIS2dp consortium for a EUR 100 million European Defence Fund grant to design and demonstrate the AQUILA hypersonic interceptor by 2030.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T17:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/mbda-hydis2dp-aquila-interceptor.jpg",
+    "imageAlt": "European MBDA Aster surface-to-air interceptor missile launching from a vertical defense battery",
+    "imageCredit": "Wikimedia Commons (MBDA Aster missile)",
+    "tags": [
+      "MBDA",
+      "HYDIS2dp",
+      "AQUILA",
+      "Hypersonic Defense",
+      "European Defence Fund",
+      "Missile Defense",
+      "EU Defense"
+    ],
+    "keyTakeaways": [
+      "The European Commission awarded a EUR 100 million ($107.1 million) European Defence Fund grant to the MBDA-led HYDIS2dp consortium under the competitive EATMI 2 endo-atmospheric interceptor call.",
+      "The consortium beat rival HYDEF (Diehl Defence / SMS) and brings together 50 participants (36 partners and 14 subcontractors) across 17 European nations.",
+      "MBDA will architect the multi-stage AQUILA interceptor against maneuvering hypersonic glide vehicles, hypersonic cruise missiles, and ballistic threats up to 3,500 km, targeting a 2030 demonstrator flight."
+    ],
+    "body": [
+      "The European Commission has selected the MBDA-led HYDIS2dp consortium for a EUR 100 million ($107.1 million) European Defence Fund (EDF) grant to design and demonstrate a sovereign European interceptor against hypersonic and ballistic missiles. Announced by MBDA on Dec. 17 following the EDF 2026 competitive call for an Endo-Atmospheric Interceptor (EATMI 2), the single-winner award advances MBDA's AQUILA interceptor concept into its Design and Demonstration Phase with a target system-level demonstrator flight by 2030.",
+      "MBDA defeated the competing HYDEF proposal led by Germany's Diehl Defence and coordinated by Spain's SMS, securing the sole EUR 100 million funding slot set aside in the 2026 EDF work program. Coordinated by MBDA France, HYDIS2dp expands into the largest European industrial consortium assembled for hypersonic defense, uniting 50 participants, including 36 core partners and 14 subcontractors, across 17 European countries spanning major defense primes, small and medium enterprises, and research institutes.",
+      "As lead design architect, MBDA is developing AQUILA as a multi-stage endo-atmospheric interceptor engineered to defeat high-speed, maneuvering hypersonic glide vehicles (HGVs) and hypersonic cruise missiles (HCMs), alongside ballistic missiles with ranges up to 3,500 kilometers (2,175 miles). The effort builds directly on the three-year HYDIS2 concept-study phase funded under earlier European Defence Fund cycles.",
+      "The Commission paired the interceptor grant with EUR 68 million for the complementary HYROGLIVE2 sensor and tracking initiative, bringing total EU hypersonic defense backing in this package to EUR 168 million. Together, the programs aim to close a critical gap in European integrated air and missile defense as NATO allies race to counter maneuvering theater weapons that fly below the engagement envelopes of traditional exo-atmospheric interceptors.",
+      "With the demonstrator flight targeted for 2030 and operational entry projected around 2035, HYDIS2dp positions MBDA's multinational network as the backbone of Europe's next-generation upper-tier missile shield alongside existing Aster and SAMP/T NG air-defense batteries."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "EU HYDIS2dp / AQUILA Hypersonic Interceptor Grant Profile",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Awarding Authority & Program",
+              "European Commission / European Defence Fund (EDF) 2026 EATMI 2 call"
+            ],
+            [
+              "Grant Value",
+              "EUR 100 million ($107.1 million); paired with EUR 68M HYROGLIVE2 sensor grant"
+            ],
+            [
+              "Lead Coordinator & Architect",
+              "MBDA (AQUILA multi-stage endo-atmospheric interceptor)"
+            ],
+            [
+              "Consortium Footprint",
+              "50 participants (36 partners + 14 subcontractors) across 17 European countries"
+            ],
+            [
+              "Competing Bid Defeated",
+              "HYDEF consortium (Diehl Defence / SMS)"
+            ],
+            [
+              "Target Threat Envelope",
+              "Maneuvering hypersonic glide vehicles, hypersonic cruise missiles, ballistic missiles up to 3,500 km"
+            ],
+            [
+              "Schedule Milestones",
+              "System-level demonstrator flight by 2030; projected entry into service ~2035"
+            ]
+          ],
+          "source": "MBDA Press Release (Dec. 17, 2026) / The Defense Post (Dec. 18, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This achievement is a perfect example of European cooperation, which lies at the core of MBDA's DNA.",
+          "attribution": "Jean-Brice Dumont, Chief Executive Officer, MBDA"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "MBDA Press Release: MBDA Celebrates the Success of the HYDIS2dp Consortium (Dec. 17, 2026)",
+        "url": "https://www.mbda-systems.com/mbda-celebrates-success-hydis2dp-consortium"
+      },
+      {
+        "label": "The Defense Post: EU Picks MBDA-Led Team for Hypersonic Interceptor (Dec. 18, 2026)",
+        "url": "https://thedefensepost.com/2026/12/18/eu-mbda-hypersonic-interceptor/"
+      }
+    ]
+  },
+  {
     "slug": "uss-pinckney-first-flight-iia-destroyer-to-get-spy-6-v-4-radar",
     "title": "USS Pinckney Becomes First Flight IIA Destroyer to Get SPY-6(V)4 Radar",
     "excerpt": "Crews at NASSCO San Diego have begun removing USS Pinckney's four SPY-1D arrays for Raytheon's 96-module SPY-6(V)4 backfit, The War Zone reported, with a return to the fleet expected in 2028.",
