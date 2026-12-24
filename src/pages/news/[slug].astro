@@ -1,4 +1,5 @@
 ---
+import NewsletterBox from '../../components/NewsletterBox.astro';
 import {latestYear} from '../../lib/releases'
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StoryExhibit from '../../components/StoryExhibit.astro';
@@ -104,6 +105,7 @@ const articleSchema = {
   </nav> :
     article.category==='Defense Primes & Earnings' && <a href="/defense/financials/">Compare quarterly results for the covered issuers →</a>}
   </article>
+  <NewsletterBox site="aerospacequant.com" brand="AerospaceQuant" tagline="Defense contracts, space launches, and orbital manifests." placement="article" />
 
   <div class="section-head">
     <h2>More From AerospaceQuant Newsroom</h2>
