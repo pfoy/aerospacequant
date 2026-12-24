@@ -20121,7 +20121,7 @@
   },
   {
     "slug": "bepicolombo-mpo-and-mio-separate-in-mercury-orbit",
-    "title": "BepiColombo Splits Into 2 Mercury Orbiters as MPO and Mio Separate in Orbit",
+    "title": "BepiColombo's Sunshield Stuck on Mercury Orbiter After Split, ESA Says",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-13T12:54:00Z",
     "readTime": "4 min read",
@@ -20129,24 +20129,25 @@
     "image": "/images/bepicolombo-mpo-and-mio-separate-in-mercury-orbit-ai.jpg",
     "imageAlt": "Illustration: two spacecraft separating in orbit around Mercury",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "excerpt": "ESA's Mercury Planetary Orbiter and JAXA's Mio separated around Mercury late on December 9 UTC. Both reported healthy; joint science is due to start in April 2027.",
+    "excerpt": "ESA's MPO and JAXA's Mio separated at Mercury on Dec. 9, but ESA now says MPO's MOSIF sunshield failed to eject on Dec. 16; an update is due by mid-January.",
     "keyTakeaways": [
       "BepiColombo's two science orbiters separated at Mercury late on December 9, 2026 (scheduled for 22:47 GMT), about 11,640 km above the surface, after eight years flying as one stack.",
       "JAXA's Usuda station heard Mio at 23:37 GMT and ESA's New Norcia station heard MPO at 00:36 GMT on December 10; ESA and JAXA confirmed success at 09:10 GMT.",
-      "Next: MPO drops Mio's MOSIF sunshield on December 16, lowers to its 480 to 1,500 km science orbit by March 2027, and both craft start science in April 2027."
+      "ESA said on December 18 that the MOSIF sunshield, due to be ejected December 16, is still attached; the craft is safe, analysis continues, and an update is due by mid-January, before the March 2027 science-orbit descent."
     ],
     "body": [
+      "Update (Dec 24): ESA says the MOSIF sunshield, the structure that shielded Mio and was due to be ejected from MPO on December 16, is still attached. In its mission log entry of December 18 (10:03 GMT), ESA said telemetry during the separation sequence first indicated a successful release, but that \"in the following hours, the processing of additional indirect observables\" led the team to conclude the sunshield had not separated. ESA said the spacecraft is safe and ready for its next planned steps, a long eclipse season and solar conjunction, that engineers are still analysing what happened and the course of action after conjunction, and that it will give an update by mid-January at the latest. ESA has not said whether the issue affects MPO's descent to its science orbit, planned for March 2027, or the science phase due to start in April 2027.",
       "The European Space Agency's Mercury Planetary Orbiter (MPO) and the Japan Aerospace Exploration Agency's Mercury Magnetospheric Orbiter, Mio, are now flying as two independent spacecraft around Mercury. ESA's mission log says the pre-programmed separation was scheduled to run autonomously at 22:47 GMT on December 9, 2026: power and data links were disconnected, a restraining wire was cut and a spring pushed Mio away. Germany's space agency DLR put the event at 23:47 CET (22:47 UTC), about 11,640 km above Mercury's surface.",
       "Confirmation came in stages. Preliminary Doppler data at 23:18 GMT showed a velocity bump most likely caused by Mio's ejection. JAXA received Mio's first signal at the Usuda Deep Space Center at 23:37 GMT, showing it had woken up outside MPO's sunshield, and ESA's mission control in Darmstadt picked up MPO through the New Norcia 1 antenna at 00:36 GMT on December 10, with telemetry showing it had recognised the separation. After health checks, ESA Director General Josef Aschbacher and JAXA President Hiroshi Yamakawa announced the success at a briefing at ESOC at 09:10 GMT.",
       "The split ends eight years of joint travel. The two orbiters launched together in October 2018 and made nine planetary swing-bys of Earth, Venus and Mercury, according to Jiji Press. For the first time Mio is drawing power from its own solar cells, DLR said, and JAXA told Jiji that Mio is checking its four 15-meter wire antennas and other equipment.",
       "The arrival had a hiccup. BepiColombo began entering Mercury orbit at 18:24 UTC on November 21 using weak stability capture, but a software glitch ended a thruster burn early and the spacecraft came back in safe mode, in a 75-hour orbit instead of the planned 58-hour one. ESA adapted the remaining sequence, said no extra burns were needed, and stated the deviation did not affect the MPO and Mio separation or MPO's path to its science orbit.",
       "The two craft now have different jobs. Mio, which DLR says is already in its science orbit farther out, will study Mercury's magnetic field, its interaction with the solar wind, escaping gases and dust. MPO will map the surface, composition and interior and search for water ice in polar craters, using instruments including DLR's BELA laser altimeter and MERTIS infrared spectrometer. \"BepiColombo impressively demonstrates what international cooperation in space can achieve,\" said Anke Pagels-Kerp, DLR's divisional board member for space.",
-      "MPO still has work to do before science starts. ESA has scheduled separation of the MOSIF, the sunshield and interface structure that protected Mio, for December 16. MPO will then lower its orbit gradually to reach its final science orbit of 480 to 1,500 km in March 2027, and the science phase, with both spacecraft observing Mercury at the same time, is set to begin in April 2027.",
+      "MPO still has work to do before science starts. ESA had scheduled separation of the MOSIF, the sunshield and interface structure that protected Mio, for December 16; as of December 18 ESA says it is still attached (see update above). MPO is then due to lower its orbit gradually to reach its final science orbit of 480 to 1,500 km in March 2027, and the science phase, with both spacecraft observing Mercury at the same time, is set to begin in April 2027.",
       "Follow upcoming launches and mission events on AerospaceQuant's Global Launch Manifest."
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "agenda": {
           "title": "BepiColombo at Mercury: milestones (ESA, DLR)",
           "items": [
@@ -20186,7 +20187,7 @@
     ],
     "sources": [
       {
-        "label": "ESA: Latest updates, BepiColombo's arrival at Mercury",
+        "label": "ESA: BepiColombo arrival log (Dec 18: MOSIF still attached; Dec 9-10 separation)",
         "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
       },
       {
@@ -20197,7 +20198,8 @@
         "label": "Jiji Press via Nippon.com: Japan's Mercury probe separates from European probe (Dec 10, 2026)",
         "url": "https://nippon.com/en/articles/-/58706"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-24T11:10:22Z"
   },
   {
     "slug": "texas-parks-advances-review-of-spacex-bid-for-1300-boca-chica-acres",
