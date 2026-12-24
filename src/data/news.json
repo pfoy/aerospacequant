@@ -1,5 +1,91 @@
 [
   {
+    "slug": "italy-raised-defense-golden-power-interventions-71-pct-in-2026-amid-ma-boom",
+    "title": "Italy Raised Defense Golden Power Interventions 71% in 2026 Amid M&A Boom",
+    "excerpt": "Rome invoked its Golden Power national security vetting authority 12 times in defense and aerospace in 2026, up 71% from 2025, as private equity and foreign bids target Italian firms like Avio.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T14:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/italy-golden-power-defense-ma.jpg",
+    "imageAlt": "Leonardo headquarters at Piazza Monte Grappa in Rome, Italy",
+    "imageCredit": "Wikimedia Commons (Leonardo HQ, Rome)",
+    "tags": [
+      "Italy",
+      "Golden Power",
+      "Leonardo",
+      "Avio",
+      "ICEYE",
+      "Baykar",
+      "Defense M&A"
+    ],
+    "keyTakeaways": [
+      "Italy enforced its Golden Power law 12 times in the defense and aerospace sector in 2026, a 71% jump from seven interventions in both 2024 and 2025, according to a Golden Power Observatory report.",
+      "Defense and aerospace accounted for one-third of all Italian Golden Power actions in 2026, following 154 sector M&A reviews in 2025 compared with 55 in 2023.",
+      "Prime Minister Giorgia Meloni confirmed that Finnish radar satellite maker ICEYE's bid for Italian launcher and missile-motor builder Avio is under Golden Power committee review as Leonardo moves to lift its stake to 29.9%."
+    ],
+    "body": [
+      "Italy increased its use of national security Golden Power interventions in the defense and aerospace sector by 71% in 2026, intervening 12 times to impose conditions or restrictions on transactions compared with seven times in both 2024 and 2025. Reported by Defense News from a new study by the Golden Power Observatory, a research group backed by Rome-based Comin & Partners, the surge reflects a sharp rise in private equity and cross-border dealmaking across Italy's strategic industrial base.",
+      "Enacted in 2012, Italy's Golden Power statute empowers the prime minister's office to veto or attach binding operational conditions to acquisitions of domestic defense, space, and dual-use companies to ring-fence sensitive technologies and protect local jobs. Defense and aerospace accounted for one-third of all Golden Power actions across the Italian economy in 2026, alongside telecoms, semiconductors, energy, automotive, and health. Overall scrutiny has expanded rapidly: the government examined 154 defense and aerospace M&A transactions in 2025, nearly triple the 55 deals reviewed in 2023.",
+      "Among its 2026 interventions, Rome attached conditions to Leonardo's joint venture with Turkish drone manufacturer Baykar to produce unmanned aerial vehicles in Italy combining Turkish airframe expertise with Italian mission systems. The actions build on earlier precedents, including 2024 conditions placed on France's Safran during its acquisition of Eurofighter supplier Microtecnica, and a 2022 enforcement case triggered after police uncovered an unapproved sale of an Italian special-forces drone supplier to a Chinese buyer.",
+      "The highest-profile test now before Rome's Golden Power committee is Finnish synthetic-aperture radar satellite company ICEYE's takeover bid for Avio, Italy's Vega-C space launcher and solid rocket motor prime. Addressing parliament this month, Prime Minister Giorgia Meloni confirmed the bid is under Golden Power review to safeguard strategic national interests, while Italian defense champion Leonardo announced plans to raise its shareholding in Avio to 29.9%.",
+      "Leonardo CEO Lorenzo Mariani told lawmakers that expanding Leonardo's anchor stake could reduce the need for heavy regulatory remedies, cautioning that excessive Golden Power conditions can dampen market capacity. However, Golden Power Observatory co-author Luca Picotti noted that a larger Leonardo stake would not eliminate the government's formal vetting role as European aerospace consolidation accelerates."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Italy Defense and Aerospace Golden Power Activity (2023-2026)",
+          "headers": [
+            "Metric / Case",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "2026 Defense & Aerospace Interventions",
+              "12 cases (+71% YoY; 1/3 of all Italian Golden Power actions)"
+            ],
+            [
+              "2024 & 2025 Interventions",
+              "7 cases per year in defense and aerospace"
+            ],
+            [
+              "Sector M&A Transactions Reviewed",
+              "154 deals in 2025 (up from 55 deals in 2023)"
+            ],
+            [
+              "2026 Active High-Profile Review",
+              "ICEYE bid for launcher/missile-motor prime Avio (Leonardo raising stake to 29.9%)"
+            ],
+            [
+              "2026 Conditional Approval",
+              "Leonardo-Baykar drone manufacturing joint venture in Italy"
+            ],
+            [
+              "Prior Precedents",
+              "Safran-Microtecnica Eurofighter supplier (2024); Chinese drone-firm sale block (2022)"
+            ]
+          ],
+          "source": "Golden Power Observatory (Comin & Partners) / Defense News (Dec. 24, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "I agree with building European champions through consolidation, but I do not agree with selling off strategic Italian companies.",
+          "attribution": "Giorgia Meloni, Prime Minister of Italy, addressing Parliament (Dec. 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News: Italy Flexes Regulatory Muscles in Bid to Keep Tabs on Local Defense Firms Eyed for M&A (Dec. 24, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/"
+      }
+    ]
+  },
+  {
     "slug": "telesat-offers-geo-lenders-2-5-pct-equity-as-creditors-seek-22-5-pct-and-15-pct",
     "title": "Telesat Lenders Seek 22.5% Stake and 15% Rates; Telesat Offers 2.5%",
     "category": "Space Business & Policy",
@@ -3455,8 +3541,8 @@
   },
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
-    "title": "NASA Sets Christmas Eve Spacewalk to Fix Failed ISS Cooling Loop B",
-    "excerpt": "NASA will send Anil Menon and Joshua Kutryk outside the ISS on Dec. 24 to begin replacing the pump on failed cooling Loop B, with follow-up spacewalks Dec. 26 and possibly Dec. 29.",
+    "title": "NASA and CSA Spacewalkers Exit ISS on Christmas Eve to Prep Loop B Pump",
+    "excerpt": "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk exited the ISS Quest airlock at 7:22 a.m. EST on Dec. 24 to begin a seven-hour spacewalk preparing the failed Loop B ammonia pump module for replacement.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
@@ -3481,6 +3567,7 @@
       "NASA said the crew remains safe and the station is stable on Loop A while engineers evaluate options including potential spacewalks to swap in a spare pump module already stowed on the station."
     ],
     "body": [
+      "Update (Dec. 24, 2026): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk exited the International Space Station Quest airlock at 7:22 a.m. EST (12:22 UTC) on Christmas Eve to begin U.S. Spacewalk 102, a roughly seven-hour excursion to prepare the failed port-truss Loop B ammonia pump module for replacement. Wearing the red-striped suit as EV1 on his sixth spacewalk, Menon joined Kutryk (EV2, unmarked suit, third spacewalk) to disconnect fluid lines and electrical cables, install jumper cables, and ready the spare pump module for installation on a follow-up spacewalk during the 287th EVA in ISS history.",
       "Update (Dec 22): NASA has scheduled the repair. In a Dec. 22 media advisory, the agency said NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will begin U.S. spacewalk 102 at 7 a.m. EST (12:00 UTC) on Thursday, Dec. 24, to disconnect the failed Loop B pump module and prepare the spare. A second spacewalk, U.S. spacewalk 103, is planned for Saturday, Dec. 26, to remove the failed pump and install the spare, and a third, U.S. spacewalk 104, is possible on Tuesday, Dec. 29, to finish stowing the old unit. NASA said the crew is safe and Loop A is operating normally. The outings would be the 287th, 288th and, if needed, 289th spacewalks in support of the station.",
       "One of the International Space Station's two external ammonia thermal control loops shut down on Monday, December 21, forcing NASA flight controllers to power down nonessential hardware across three station modules and evaluate potential spacewalks to replace a faulty pump module.",
       "According to a December 21 NASA Space Station operational update, cooling Loop B stopped operating at approximately 8:30 a.m. CST (14:30 UTC). Flight controllers attempted to restart the pump module mounted on the station's port-side integrated truss, but troubleshooting efforts were unsuccessful.",
@@ -3533,6 +3620,14 @@
     ],
     "sources": [
       {
+        "label": "NASA ISS Blog: Spacewalkers Prepare to Fix Thermal Issue, Replace Pump Module (Dec. 24, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-prepare-to-fix-thermal-issue-replace-pump-module/"
+      },
+      {
+        "label": "NASA ISS Blog: Spacewalkers Exit Station to Replace Faulty Pump With Spare (Dec. 24, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/spacewalkers-exit-station-to-replace-faulty-pump-with-spare/"
+      },
+      {
         "label": "NASA media advisory M26-098: NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module (Dec. 22, 2026)",
         "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
       },
@@ -3542,7 +3637,7 @@
       }
     ],
     "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
-    "updatedAt": "2026-12-22T22:17:17Z"
+    "updatedAt": "2026-12-24T14:51:00Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
