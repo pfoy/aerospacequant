@@ -1,5 +1,107 @@
 [
   {
+    "slug": "pentagon-cyber-strategy-would-task-firms-with-cyber-effects-as-a-service",
+    "title": "Pentagon Cyber Strategy Would Task Firms With Cyber Effects as a Service",
+    "excerpt": "The Pentagon's 2026 cyber strategy would task pre-qualified firms with cyber missions via Other Transaction Authorities, Defense One reported, and it stresses AI threats and faster AI adoption.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T18:41:17Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot of a dim military cyber operations center, rows of desks with glowing monitors showing abstract blue and amber network graphs, large wall displays, operators seen only from behind as dark silhouettes, cool blue light, no readable text, no faces, no logos, no insignia",
+    "imageAlt": "Illustration: a dim military cyber operations center with rows of glowing screens and a large wall display",
+    "tags": [
+      "Pentagon",
+      "Cyber Strategy",
+      "Pete Hegseth",
+      "U.S. Cyber Command",
+      "CYBERCOM 2.0",
+      "Cyber Effects as a Service",
+      "Artificial Intelligence",
+      "Other Transaction Authority"
+    ],
+    "keyTakeaways": [
+      "The Pentagon's 2026 Cyber Strategy, released as an unclassified summary on Dec. 24, introduces Cyber Effects as a Service, under which industry delivers mission-ready cyber outcomes under department direction and oversight, DefenseScoop and Defense One reported.",
+      "Defense One reported the model would use Other Transaction Authorities to task pre-qualified firms; neither outlet reported a dollar figure or start date.",
+      "The strategy warns AI lets more actors weaponize cyber, calls for faster AI adoption and machine-speed threat hunting, and makes CYBERCOM 2.0 its top initiative, the outlets reported."
+    ],
+    "body": [
+      "The Pentagon will use \"flexible instruments\" such as Other Transaction Authorities to task \"pre-qualified\" companies with cyber missions under Defense Department oversight, Defense One reported December 24, describing the unclassified summary of the department's new 2026 Cyber Strategy. The model is called Cyber Effects as a Service (CEaaS). \"Cyber Effects as a Service is not traditional contractor augmentation,\" Katie Sutton, the assistant defense secretary for cyber policy, told the outlet. \"All actions will occur under direct department authorities and oversight.\"",
+      "DefenseScoop reported that CEaaS would have industry deliver \"effective mission-ready outcomes and services,\" with the Pentagon providing direction and oversight, and quoted the document as saying CEaaS \"will enable DoW to overcome capacity constraints, exploit industry technologies and network visibility.\" Sutton told Defense One the arrangement is \"absolutely not an unconstrained, vigilante 'hackbacks' or letters of marque.\" Neither outlet reported a dollar figure, contract size or start date for the model.",
+      "Defense Secretary Pete Hegseth signed off on the strategy through a memo dated November 20, DefenseScoop reported. In it he wrote that the department \"has the most lethal cyber forces in the world, and we must employ them with precision, speed, and scale.\" The new document replaces one issued in September 2023, according to Defense One, which said it calls for tying cyber operations more closely to other military functions and for focusing the cyber force on long-term strategic impacts rather than \"tactical outputs.\"",
+      "\"We cannot, and should not, go it alone,\" the summary says, according to DefenseScoop, which reported that it calls private-sector partners \"vital frontline defenders\" and says the department's relationship with industry \"must evolve from a strictly transactional, information-sharing model to a broader outcomes-oriented relationship.\"",
+      "Artificial intelligence is central. DefenseScoop reported that the strategy says rapid advances in AI and machine learning are \"enabling a broader set of threat actors to leverage cyber as a weapon of choice,\" and that it treats frontier models, which the document calls \"frontier SI models,\" as likely targets, saying that securing them \"and the data, compute, and digital infrastructure that support them, is essential.\" One action plan initiative accelerates AI and machine learning adoption across the department's cyber missions, the outlet said, and the strategy calls for hunting threats at \"machine speed.\"",
+      "Defense One said the strategy's number-one strategic initiative is CYBERCOM 2.0, the revised force generation model, and that it also includes a Cyber Innovation Warfare Center. \"We will no longer measure success by the end strength of cyber forces,\" the document says, per DefenseScoop. Neither outlet found a position on a separate cyber service; Mark Montgomery of the Foundation for Defense of Democracies told Defense One the strategy provides \"a long-overdue emphasis on campaigning.\" Defense One also noted the summary makes no specific mention of Russia, Iran or North Korea.",
+      "The strategy follows other Hegseth moves to buy more from industry, including his eight drone dominance product lines (/news/hegseth-names-eight-drone-dominance-product-lines-4-9b-for-counter-drone/) and the Air Force cell set up ahead of the 2027 autonomous warfare command (/news/usaf-stands-up-autonomous-warfare-cell-ahead-of-2027-pentagon-command/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Cyber Effects as a Service is not traditional contractor augmentation.",
+          "attribution": "Katie Sutton",
+          "role": "Assistant Secretary of Defense for Cyber Policy (to Defense One)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DefenseScoop: Pentagon unveils new cyber strategy that highlights AI threats and opportunities (Dec. 24, 2026)",
+        "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+      },
+      {
+        "label": "Defense One: Pentagon will hire firms to help execute cyber operations, new strategy says (Dec. 24, 2026)",
+        "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/"
+      }
+    ],
+    "image": "/images/pentagon-cyber-strategy-would-task-firms-with-cyber-effects-as-a-service-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "pentagon-memo-clears-up-to-800-flight-hours-for-ice-deportation-flights",
+    "title": "Pentagon Memo Clears Up to 800 Flight Hours for ICE Deportation Flights",
+    "excerpt": "A Dec. 21 DoD memo reviewed by Military Times allows up to six domestic and three Texas-to-Honduras military flights a week for ICE in FY2027, Defense News reported.",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-24T18:40:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot of a gray US Air Force C-17 transport aircraft parked on an empty airfield apron at dusk, rear cargo ramp lowered, ground power cart beside it, orange sky over flat Texas scrubland, no tail markings, no text, no logos, no people visible",
+    "imageAlt": "Illustration: a gray C-17 military transport parked on an airfield apron at dusk with its cargo ramp lowered",
+    "tags": [
+      "ICE",
+      "DHS",
+      "Pentagon",
+      "Hegseth",
+      "U.S. Transportation Command",
+      "C-17",
+      "C-130J",
+      "Deportation Flights",
+      "Honduras"
+    ],
+    "keyTakeaways": [
+      "A memo signed Dec. 21 by DoD Executive Secretary Anthony Fuscellaro authorizes up to 800 military flight hours for ICE in fiscal 2027, according to Military Times and Defense News.",
+      "The approval covers up to six flights a week inside the contiguous U.S. and up to three a week between Harlingen, Texas, and San Pedro Sula, Honduras, subject to available funds.",
+      "International flights must be reimbursed in advance by DHS; domestic flights are not reimbursed, and the Pentagon declined to confirm the memo, calling it an internal or leaked document."
+    ],
+    "body": [
+      "The Pentagon has approved an Immigration and Customs Enforcement request for up to 800 hours of military flights in fiscal 2027 to move detainees inside the United States and to ICE's deportation arrival hub in Honduras, Defense News reported Thursday, Dec. 24, citing a memo first reviewed by its sister outlet Military Times. The memo, signed Dec. 21 by Defense Department Executive Secretary Anthony Fuscellaro, answers a request ICE made in late October.",
+      "According to the report, the memo allows up to six military flights per week within the contiguous U.S. and up to three international flights per week between Harlingen, Texas, and San Pedro Sula, Honduras, all \"subject to the availability of funds.\" It does not say which aircraft will fly the missions or how many troops will be involved. Flights beyond 800 hours are possible if they are reimbursable, and only the Secretary of War, Pete Hegseth, can approve support beyond the stated limits.",
+      "Pentagon officials would not confirm the memo's authenticity or say where the money would come from. \"The Department doesn't comment on internal or leaked documents,\" a spokesperson told Defense News, while reaffirming support for interagency immigration efforts. AerospaceQuant has not seen the memo itself.",
+      "The cost terms split by route. Domestic flights are not reimbursed, while international flights must be paid for by DHS in advance, and no DoD funds will be spent if DHS falls more than 90 days behind on payments. Defense News cited a December 2025 report from Sen. Elizabeth Warren's office that found the military had spent $40.3 million on DHS detainee and deportation flights, with \"the vast majority\" unreimbursed at the time.",
+      "The operating rules are detailed. Flight plans are due at least 14 days ahead and manifests at least 18 hours before departure. Flights must be at least 80% full or U.S. Transportation Command will cancel them, no cargo will be carried, and minors, pregnant women and people with \"acute psychological or medical conditions\" will not be flown. The military will not provide guards, and DHS keeps \"full custody and responsibility.\" Military airfields may be used if DHS files detailed requests in advance.",
+      "The memo formalizes flights that had run informally. Citing Human Rights First, Defense News said military deportation flights were paused from September 2025 to June, and that 73 flights have since gone from Texas to Honduras on C-17 and C-130J aircraft, about three a week. The approval adds to other recent Pentagon moves under Hegseth (/news/hegseth-names-eight-drone-dominance-product-lines-4-9b-for-counter-drone/), and the FY2027 NDAA, which has not yet passed, is expected to come up in Congress in January."
+    ],
+    "sources": [
+      {
+        "label": "Defense News: Hegseth authorizes more military flights for ICE deportations (Hope Hodge Seck, Dec. 24, 2026)",
+        "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
+      }
+    ],
+    "date": "2026-12-24",
+    "image": "/images/pentagon-memo-clears-up-to-800-flight-hours-for-ice-deportation-flights-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "mbda-led-50-firm-team-wins-eur-100m-eu-grant-for-hypersonic-interceptor",
     "title": "MBDA-Led 50-Firm Team Wins EUR 100M EU Grant for Hypersonic Interceptor",
     "excerpt": "The European Commission selected MBDA's 50-participant HYDIS2dp consortium for a EUR 100 million European Defence Fund grant to design and demonstrate the AQUILA hypersonic interceptor by 2030.",
