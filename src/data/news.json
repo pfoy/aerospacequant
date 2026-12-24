@@ -1,5 +1,125 @@
 [
   {
+    "slug": "china-moves-change-7-lunar-south-pole-mission-to-2027-after-august-scrub",
+    "title": "China Moves Chang'e-7 Lunar South Pole Mission to 2027 After August Scrub",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-24T15:45:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "China's Chang'e-7 south pole probe, pulled from its 2026 window in August, will now launch in 2027, CMSA said Thursday. No month was given. Lanyue-1 and Long March-10 tests also fly in 2027.",
+    "keyTakeaways": [
+      "Chang'e-7, which the China Manned Space Agency (CMSA) said in August could not launch in its planned 2026 window, will now launch in 2027, AFP reported Thursday, citing a CMSA statement. No month was given.",
+      "The mission will orbit, land, rove and hop to survey the environment and resources of the lunar south pole, including a search for water, according to CMSA statements carried by Xinhua and AFP.",
+      "A CMSA call for 2027 mission emblems, published Dec. 24, lists Chang'e-7 alongside the Lanyue-1 lander flight test and a Long March-10 technology verification flight; Mengzhou-1 also moved to 2027."
+    ],
+    "body": [
+      "China's Chang'e-7 lunar south pole mission will now launch in 2027, AFP reported Thursday, December 24, citing a China Manned Space Agency (CMSA) statement. The agency did not say when in 2027 the probe will fly. On August 23, CMSA had said the probe did not meet launch conditions and could not launch during its planned window this year, according to Xinhua, after an assessment it said put reliability and mission success first.",
+      "The probe was ready to go when it stood down. CMSA said on August 19 that Chang'e-7 and its Long March 5 Y14 rocket had been moved vertically to the launch area at the Wenchang Spacecraft Launch Site in Hainan, with functional checks, a joint test and propellant loading still ahead. The spacecraft reached Wenchang in April, when CMSA was still targeting the second half of 2026, and the rocket arrived in July.",
+      "Chang'e-7 is built to orbit, land, rove and hop, surveying the environment and resources of the lunar south pole, CMSA said in August. AFP said the probe will search for water there and test pinpoint landing, flyover exploration of shadowed craters, and intelligent robots able to adapt to the region's extreme environment. Xinhua said the mission also tests high-precision soft landing and legged movement, and carries international cooperation.",
+      "The new date puts Chang'e-7 into a crowded 2027 for China's human spaceflight program. AFP said CMSA plans eight missions next year, including the flight of the Lanyue-1 crewed lunar lander on a Long March-10. A CMSA call for 2027 mission emblems, published the same day, names seven: Shenzhou-25 and Shenzhou-26, Tianzhou-11, Qingzhou-1, a Long March-10 technology verification flight, Chang'e-7 and a Lanyue-1 flight test. It adds that the Mengzhou-1 crew spacecraft flight test has been moved to 2027, which makes eight. Beijing aims to land astronauts on the Moon by 2030, AFP said.",
+      "The south pole is also NASA's target. Its next step, Artemis III, is a test of rendezvous and docking with commercial lander test articles in low Earth orbit, with lunar landings starting on Artemis IV in 2028, NASA said in a December 22 advisory. NASA plans to roll the Artemis III SLS short stack to Pad 39B no earlier than 6 a.m. EST on Monday, December 28 (11:00 UTC). Our rollout report has the full Artemis III schedule (/news/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build/).",
+      "Launch Library 2 lists Chang'e-7 on a Long March 5 from Wenchang with a 2027 target and year-level precision, as of December 24, 2026. For China's most recent crewed mission, see our coverage of Shenzhou-24 (/news/shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor/). Upcoming flights are on the AerospaceQuant launch tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "China's 2027 crewed and lunar flight tests, per CMSA's Dec. 24, 2026 mission emblem call (no dates given)",
+          "headers": [
+            "Mission",
+            "What it is",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Shenzhou-25",
+              "Crewed flight",
+              "CMSA emblem call"
+            ],
+            [
+              "Shenzhou-26",
+              "Crewed flight",
+              "CMSA emblem call"
+            ],
+            [
+              "Tianzhou-11",
+              "Cargo flight",
+              "CMSA emblem call"
+            ],
+            [
+              "Qingzhou-1",
+              "Flight test",
+              "CMSA emblem call"
+            ],
+            [
+              "Long March-10",
+              "Rocket technology verification flight test",
+              "CMSA emblem call"
+            ],
+            [
+              "Chang'e-7",
+              "Lunar south pole flight",
+              "CMSA emblem call; AFP"
+            ],
+            [
+              "Lanyue-1",
+              "Crewed lunar lander flight test",
+              "CMSA emblem call; AFP"
+            ],
+            [
+              "Mengzhou-1",
+              "Flight test, moved to 2027",
+              "CMSA emblem call"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AFP via Phys.org: China says delayed uncrewed moon mission to launch in 2027 (Dec. 24, 2026)",
+        "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+      },
+      {
+        "label": "CMSA: Call for 2027 crewed spaceflight mission emblems (Dec. 24, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202612/t20261224_58017.html"
+      },
+      {
+        "label": "Xinhua: Chang'e-7 launch cannot take place during planned window this year (Aug. 23, 2026)",
+        "url": "https://english.news.cn/20260823/eabbb60384b7477594e7fd84789044ae/c.html"
+      },
+      {
+        "label": "Xinhua: Chang'e-7 and Long March-5 Y14 moved to Wenchang launch area (Aug. 19, 2026)",
+        "url": "https://english.news.cn/20260819/37a2a8ad760145308a5378c606b3914f/c.html"
+      },
+      {
+        "label": "Xinhua: Chang'e-7 arrives at Wenchang, launch in second half of 2026 (Apr. 10, 2026)",
+        "url": "https://english.news.cn/20260410/1d22b14ede6348e5bfbf31f942bf898a/c.html"
+      },
+      {
+        "label": "NASA: NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage (Dec. 22, 2026)",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+      },
+      {
+        "label": "Launch Library 2: upcoming launches (Chang'e 7), checked Dec. 24, 2026",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/?search=Chang"
+      }
+    ],
+    "tags": [
+      "Chang'e-7",
+      "CMSA",
+      "China",
+      "Lunar South Pole",
+      "Long March 5",
+      "Lanyue",
+      "Artemis"
+    ],
+    "imagePrompt": "Photorealistic wide shot of a white Long March 5 heavy rocket with four strap-on boosters standing on a coastal tropical launch pad beside its service tower at dawn, palm trees and ocean haze in the background, no text, no logos, no flags, no people",
+    "imageAlt": "Illustration: a Long March 5 heavy rocket on a coastal launch pad beside its service tower at dawn",
+    "image": "/images/china-moves-change-7-lunar-south-pole-mission-to-2027-after-august-scrub-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "italy-raised-defense-golden-power-interventions-71-pct-in-2026-amid-ma-boom",
     "title": "Italy Raised Defense Golden Power Interventions 71% in 2026 Amid M&A Boom",
     "excerpt": "Rome invoked its Golden Power national security vetting authority 12 times in defense and aerospace in 2026, up 71% from 2025, as private equity and foreign bids target Italian firms like Avio.",
