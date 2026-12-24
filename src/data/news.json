@@ -1,5 +1,90 @@
 [
   {
+    "slug": "uss-pinckney-first-flight-iia-destroyer-to-get-spy-6-v-4-radar",
+    "title": "USS Pinckney Becomes First Flight IIA Destroyer to Get SPY-6(V)4 Radar",
+    "excerpt": "Crews at NASSCO San Diego have begun removing USS Pinckney's four SPY-1D arrays for Raytheon's 96-module SPY-6(V)4 backfit, The War Zone reported, with a return to the fleet expected in 2028.",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-24T17:20:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Photorealistic wide shot of a gray guided-missile destroyer sitting in a floating drydock at a sunny Southern California shipyard, scaffolding and white shrink wrap wrapped around its forward superstructure, cranes overhead, workers in hard hats on the dock, no hull numbers, no text, no logos",
+    "imageAlt": "Illustration: a gray Arleigh Burke-class destroyer in a San Diego shipyard drydock with scaffolding around its superstructure",
+    "tags": [
+      "USS Pinckney",
+      "U.S. Navy",
+      "AN/SPY-6",
+      "Raytheon",
+      "RTX",
+      "Arleigh Burke",
+      "DDG MOD 2.0",
+      "NASSCO",
+      "Aegis"
+    ],
+    "keyTakeaways": [
+      "Work has started to strip USS Pinckney's four AN/SPY-1D arrays so the Flight IIA destroyer can receive the AN/SPY-6(V)4 radar, which The War Zone called a first for a ship in its class.",
+      "SPY-6(V)4 uses four arrays of 24 Radar Modular Assemblies each (96 total), versus four arrays of 37 (148 total) for the SPY-6(V)1 on Flight III ships.",
+      "Pinckney's second Depot Modernization Period began in October at General Dynamics NASSCO in San Diego, and the Navy expects the ship back in the fleet in 2028."
+    ],
+    "body": [
+      "Shipyard crews have begun removing the four AN/SPY-1D radar arrays from USS Pinckney (DDG 91), a Flight IIA Arleigh Burke-class destroyer, to make way for Raytheon's AN/SPY-6(V)4 radar, The War Zone reported on December 24, citing Navy photos of the removal work. The outlet said Pinckney is first in line for the radar, a first for a ship in its class.",
+      "The work is part of Pinckney's second Depot Modernization Period (DMP), which formally began in October at General Dynamics NASSCO's yard in San Diego, according to The War Zone. Besides the radar, the availability adds new High Efficiency Super-Capacity (HESC) air conditioning plants, or chillers. The Navy expects Pinckney to return to active duty in its new configuration in 2028.",
+      "The SPY-6(V)4, known as the AMDR Backfit, is a smaller version of the SPY-6(V)1 Air and Missile Defense Radar fitted as standard on Flight III destroyers. The War Zone reported that the backfit uses four arrays of 24 Radar Modular Assemblies (RMAs) each, 96 in total, against four arrays of 37 RMAs, or 148, on the Flight III set. Each RMA is a two-foot cube containing its own active electronically scanned antenna. The SPY-1D it replaces is a passive electronically scanned array whose development traces back to the 1980s. The Navy says pairing SPY-6(V)4 with Aegis Baseline 10 will improve volume search, tracking, ballistic missile defense discrimination and missile communications, the outlet reported. An AMDR Backfit radar was installed at the Navy's Wallops Island, Virginia, test site in August.",
+      "Pinckney already looks different from its sisters. About three years ago it became the first Flight IIA to receive the AN/SLQ-32(V)7 electronic warfare suite, also called SEWIP Block III, according to The War Zone. Capt. Tim Moore, who leads the Destroyer Modernization 2.0 (DDG MOD 2.0) program office, said in an October Navy release quoted by the outlet that the ship will rejoin the fleet with what he called the most comprehensive multi-spectral integrated sensor suite.",
+      "DDG MOD 2.0 is the Navy's mid-life upgrade for Flight IIA destroyers. The Navy has said as many as 20 Flight IIAs could be brought up to the standard, though The War Zone noted it is unclear how many will get the full package. USS Chung-Hoon (DDG 93) and USS James E. Williams (DDG 95) completed their DDG MOD 2.0 periods earlier in 2026, the Mid-Atlantic Regional Maintenance Center said in a June 26 release, which said waterfront teams built on lessons from the package first installed aboard Pinckney. USS Halsey and USS Sterett are also in the plan, and Sterett is slated to be the first to receive the entire package in a single in-port availability.",
+      "The backfit follows other recent surface-fleet refits, including USS Zumwalt's return to San Diego after its hypersonic conversion (/news/uss-zumwalt-rejoins-pacific-fleet-after-3-year-hypersonic-refit/), and adds to Raytheon's Navy work such as its recent RAM missile award (/news/raytheon-wins-711-8m-in-egypt-nasams-and-us-navy-ram-missile-deals/). RTX's revenue, margins and backlog are tracked on the AerospaceQuant defense primes dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Arleigh Burke-class radars compared, per The War Zone (Dec. 24, 2026)",
+          "headers": [
+            "Radar",
+            "Arrays",
+            "RMAs per array",
+            "Total RMAs",
+            "Ships"
+          ],
+          "rows": [
+            [
+              "AN/SPY-1D (passive array)",
+              "4",
+              "n/a",
+              "n/a",
+              "Flight IIA as built, including Pinckney before DMP"
+            ],
+            [
+              "AN/SPY-6(V)4 (AMDR Backfit)",
+              "4",
+              "24",
+              "96",
+              "Flight IIA under DDG MOD 2.0, Pinckney first"
+            ],
+            [
+              "AN/SPY-6(V)1 (AMDR)",
+              "4",
+              "37",
+              "148",
+              "Flight III"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: USS Pinckney getting SPY-6 radar (Joseph Trevithick, Dec. 24, 2026)",
+        "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+      },
+      {
+        "label": "DVIDS / MARMC: Navy delivers major capability with completion of USS Chung-Hoon and USS James E. Williams modernizations (June 26, 2026)",
+        "url": "https://www.dvidshub.net/news/568662/navy-delivers-major-capability-with-completion-uss-chung-hoon-ddg-93-and-uss-james-e-williams-ddg-95-modernizations"
+      }
+    ],
+    "image": "/images/uss-pinckney-first-flight-iia-destroyer-to-get-spy-6-v-4-radar-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "china-moves-change-7-lunar-south-pole-mission-to-2027-after-august-scrub",
     "title": "China Moves Chang'e-7 Lunar South Pole Mission to 2027 After August Scrub",
     "category": "Launch & Exploration",
