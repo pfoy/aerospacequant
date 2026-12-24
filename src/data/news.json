@@ -11373,22 +11373,23 @@
   },
   {
     "slug": "germany-clears-2-7b-euro-buy-of-two-missile-early-warning-satellites",
-    "title": "Germany Clears €2.7B for Two Airbus-Built Missile Early-Warning Satellites",
+    "title": "Germany Orders Two Airbus Missile Early-Warning Satellites in €2.7B Plan",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-17T11:12:00Z",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "author": "AerospaceQuant Defense Desk",
     "imagePrompt": "Photorealistic view of a large boxy satellite with folded solar arrays and a cylindrical infrared telescope payload standing on a test stand inside a bright white clean room, foil-wrapped panels, cranes overhead, no people, no text, no logos, no insignia, no flags",
     "imageAlt": "Illustration: a boxy satellite with folded solar arrays and a cylindrical infrared telescope on a test stand in a white clean room.",
-    "excerpt": "The Bundestag budget committee approved Satellite Based Missile Detection on Dec. 16, hartpunkt reports: two geostationary infrared satellites from Airbus and OHB for about €2.7B.",
+    "excerpt": "Airbus says the Bundeswehr awarded it a contract for two geostationary infrared early-warning satellites on Dec. 17, a day after lawmakers cleared the roughly €2.7B SBMD program.",
     "keyTakeaways": [
-      "The Bundestag budget committee on December 16, 2026 approved the €25 million submission for Satellite Based Missile Detection (SBMD), a roughly €2.7 billion program for two geostationary infrared early-warning satellites, German defense outlet hartpunkt reported.",
-      "Airbus Defence and Space is the prime contractor and supplies the sensors, with OHB as subcontractor for the satellite bus; the money also covers ground infrastructure and flight operations.",
-      "Today the U.S. is the only NATO member with full space-based ballistic missile warning and gives the Bundeswehr only data unsuitable for directly cueing interceptors, hartpunkt reported; initial capability is planned for 2031."
+      "Airbus Defence and Space said on December 17, 2026 that the Bundeswehr awarded it a contract for two geostationary infrared early-warning satellites, with OHB as subcontractor and first operational capability by the early 2030s.",
+      "The award followed the Bundestag budget committee's December 16 approval of Satellite Based Missile Detection (SBMD), a program of about 2.7 billion euros per German reports; Airbus did not disclose the contract value, and launch costs go to parliament in 2027.",
+      "The satellites will feed national and allied networks including the Franco-German JEWEL initiative; today the U.S. is the only NATO member with full space-based missile warning, hartpunkt reported."
     ],
     "body": [
+      "Update (Dec 24): Airbus Defence and Space said on December 17, 2026, the day after the budget vote, that the Bundeswehr has awarded it a contract to deliver two geostationary infrared early-warning satellites, with Airbus as prime contractor working closely with OHB as subcontractor. Airbus said the design, manufacturing and integration phase will give the Bundeswehr a first operational capability in this field by the early 2030s, and that the satellites will feed early-warning data to national and allied defense networks, for example within the Franco-German JEWEL initiative, supporting ground-based air defense with target assignment and coordinated fire control. Airbus did not disclose the contract value; the roughly 2.7 billion euros is the program approval reported by German outlets, covering the satellites, ground infrastructure and operations. Germany's Defense Ministry said on December 16 that SBMD will provide regional, space-based missile early warning for national and alliance defense and civil protection. German trade outlet ES&T reported on December 18 that the cost of the two launches is not included and will be put to parliament in 2027, and that the satellites are designed to operate for at least 15 years.",
       "Germany is buying its own satellites to spot ballistic missile launches. The Bundestag's budget committee on Wednesday, December 16, 2026 approved the government's submission for Satellite Based Missile Detection (SBMD), German defense news site hartpunkt reported the same day. The program, worth about 2.7 billion euros, covers two geostationary surveillance satellites plus the ground infrastructure and support for flight operations. Airbus Defence and Space is the prime contractor and responsible for the sensors, with OHB as subcontractor supplying the satellite bus, according to hartpunkt.",
-      "The item, listed as \"Entwicklung und Beschaffung des satellitengestützten Frühwarnsystems Satellite Based Missile Detection (SBMD)\" (development and procurement of the satellite-based early-warning system SBMD), also appears as BMF submission No. 281/2026 on the agenda of the Bundestag defense committee's 45th session that morning. Neither Airbus, OHB nor the Defense Ministry had issued a statement on the approval when AerospaceQuant checked, and no contract signing has been reported.",
+      "The item, listed as \"Entwicklung und Beschaffung des satellitengestützten Frühwarnsystems Satellite Based Missile Detection (SBMD)\" (development and procurement of the satellite-based early-warning system SBMD), also appears as BMF submission No. 281/2026 on the agenda of the Bundestag defense committee's 45th session that morning. The Defense Ministry listed SBMD among the projects the committee approved that day, and Airbus announced the contract award on December 17.",
       "The satellites carry infrared sensors meant to detect a missile in its boost phase, track it until burnout and classify it, hartpunkt reported. That is the job U.S. early-warning satellites do for NATO today. According to hartpunkt, the United States is the only NATO country with comprehensive space-based ballistic missile reconnaissance, and it supplies the Bundeswehr only with data that is not suitable for directly cueing air defense systems. The Defense Ministry's reasoning, as quoted by hartpunkt, is that missile defense is not achievable without satellite-based early warning and target cueing. Euronews, reporting before the vote, linked the satellite data to air defense systems such as Arrow 3 and IRIS-T.",
       "Timing is later than first hoped. In November, hartpunkt reported that negotiations were largely concluded and that, given three to four years to build geostationary satellites, a first detection capability might come in 2029 or 2030. Its December report, citing Der Spiegel, puts initial operational capability in 2031 and full operational capability two years later. Germany is not alone: under the French-German JEWEL cooperation, France plans its own geostationary infrared detection satellite before 2035 and mobile UHF early-warning radars, hartpunkt reported in November. hartpunkt also reported that the ministry is exploring a separate low Earth orbit constellation that might also see hypersonic weapons.",
       "The approval came in the committee's last regular session of 2026, which released more than 20 billion euros across 15 procurement submissions, according to a second hartpunkt report. Lawmakers were less generous with the rest of the space portfolio: of a 6.7 billion euro package of five projects managed by the German Aerospace Center (DLR), they approved only about 400 million euros for the R2ST launch services project, holding back APOLLO, SIMON, GISMO and CoSpaCa for further committee review. The same session cleared 75 Leopard 2 A8 tanks, Taurus Neo missile funding and more than 8 billion euros for artillery and rocket artillery ammunition. Elbit said on December 17 that the defense and budget committees had approved its EXTRA missiles; see AerospaceQuant's story on the Bundestag EXTRA vote.",
@@ -11396,7 +11397,15 @@
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 0,
+        "quote": {
+          "text": "Space-based early warning is an indispensable pillar of modern deterrence and European security.",
+          "attribution": "Marc Steckling",
+          "role": "Head of Earth Observation, Science and Exploration, and Head of Space Systems in Germany, Airbus Defence and Space"
+        }
+      },
+      {
+        "after": 4,
         "agenda": {
           "title": "Germany's SBMD early-warning satellite timeline",
           "items": [
@@ -11409,6 +11418,16 @@
               "date": "Dec 16, 2026",
               "title": "Budget committee approval",
               "detail": "Bundestag budget committee approves the SBMD submission, about 2.7 billion euros (hartpunkt)."
+            },
+            {
+              "date": "Dec 17, 2026",
+              "title": "Contract awarded to Airbus",
+              "detail": "Two geostationary infrared early-warning satellites; OHB as subcontractor (Airbus). Value not disclosed."
+            },
+            {
+              "date": "2027",
+              "title": "Launch costs go to parliament",
+              "detail": "The two launches are not in the approved package (ES&T)."
             },
             {
               "date": "2031",
@@ -11425,6 +11444,18 @@
       }
     ],
     "sources": [
+      {
+        "label": "Airbus: German Armed Forces awards contract to Airbus for space-based missile detection satellites (Ottobrunn, Dec. 17, 2026)",
+        "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-german-armed-forces-awards-contract-to-airbus-for-space-based-missile-detection-satellites"
+      },
+      {
+        "label": "German Federal Ministry of Defence: Beschaffung: Weltraumsicherheit, Kampfpanzer und Raketenartillerie (Dec. 16, 2026)",
+        "url": "https://www.bmvg.de/de/beschaffung-25-millionen-euro-vorlagen/ruestung-weltraumsicherheit-kampfpanzer-raketenartillerie-6181118"
+      },
+      {
+        "label": "ES&T: Bundeswehr bestellt zwei Frühwarnsatelliten bei Airbus (Dec. 18, 2026)",
+        "url": "https://esut.de/2026/12/meldungen/space/77635/bundeswehr-satelliten-airbus/"
+      },
       {
         "label": "hartpunkt: Bundeswehr erhält zwei Frühwarnsatelliten für die Raketenabwehr (Dec. 16, 2026)",
         "url": "https://www.hartpunkt.de/bundeswehr-erhaelt-zwei-fruehwarnsatelliten-fuer-die-raketenabwehr/"
@@ -11451,7 +11482,8 @@
       }
     ],
     "image": "/images/germany-clears-2-7b-euro-buy-of-two-missile-early-warning-satellites-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-24T07:13:00Z"
   },
   {
     "slug": "bundestag-panels-clear-elbit-extra-missile-buy-and-german-production-line",
