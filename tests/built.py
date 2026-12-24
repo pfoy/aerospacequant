@@ -13,7 +13,6 @@ success=sum(r['status']=='Success' for r in current_year)
 resolved=sum(r['status']!='Unresolved' for r in current_year)
 assert all(label in annual for label in (f'{len(current_year)} attempts',f'{success}/{resolved}','LL2 families','Matching attempts','Download CSV'))
 assert 'No sample' in read('satellites')
-assert 'Saved comparisons' in read('changes')
 manifest=read('launches')
 ids=lambda h:re.findall(r'data-id="([^"]+)',h)
 home=ids((dist/'index.html').read_text())
@@ -69,10 +68,6 @@ satellites=read('satellites')
 for order in ('DA-26-36','DA-23-362','DA-24-224','DA-26-553','DA-26-1273'):
     assert 'https://docs.fcc.gov/public/attachments/'+order+'A1.pdf' in satellites
 assert 'no matched catalog sample for Starmind' in satellites
-weekly=read('changes')
-assert '/changes/#launch-week' in annual and 'id="launch-week"' in weekly
-for anchor in re.findall(r'href="/launches/#(report-[^"]+)"',weekly):
-    assert f'id="{anchor}"' in manifest
 starmind=read('news/1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline')
 assert starmind.count('href="/satellites/#regulatory"')==1
 forecasts=list(csv.DictReader((dist/'outlooks.csv').open()))

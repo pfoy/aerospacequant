@@ -59,7 +59,6 @@ const tickers=Object.entries(companies.companies).sort(([a],[b])=>a.localeCompar
       download.removeAttribute('href')
       link.removeAttribute('href')
     }
-    window.dispatchEvent(new Event('viewchange'))
   }
   function navigate(query:string){
     history.pushState(null,'',location.pathname+(query?'?'+query:''))

@@ -13,7 +13,7 @@ export function coverage(dist){
     dom.window.close()
   }
   check('defense/financials',['#pair-filters','#pair-output','#pair-export[download]'])
-  check('changes',['main','link[rel=canonical]'])
+  check('defense/companies',['main','link[rel=canonical]'])
   check('privacy',['main'])
   const unavailable={numerator:null,denominator:null,rate:null}
   const missing=Object.fromEntries(['comparisons','sources','exportIntent','exportCompletion','storage',

@@ -41,6 +41,10 @@ class Evidence(HTMLParser):
 
 
 def verify(route,candidate,live):
+    if route=='/rss.xml':
+        if not ElementTree.fromstring(candidate).findall('./channel/item') or candidate!=live:
+            raise ValueError('RSS differs')
+        return
     if route.endswith('.xml'):
         if not locations(candidate) or locations(candidate)!=locations(live):
             raise ValueError('Sitemap locations differ')
@@ -69,10 +73,9 @@ def routes(dist):
         raise ValueError('Unexpected news URL')
     profiles=sorted('/defense/'+p.parent.name+'/' for p in (dist/'defense').glob('*/index.html')
                     if p.parent.name not in ('financials','contracts'))
-    snapshots=sorted('/comparisons/'+p.name for p in (dist/'comparisons').glob('*.json'))
     library=sorted('/'+folder+'/'+p.parent.name+'/' for folder in ('vehicles','guides','calculators')
                    for p in (dist/folder).glob('*/index.html'))
-    return [*library,'/vehicles/','/guides/','/search/','/search-index.json',*snapshots,*profiles,'/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/changes/','/launches/','/defense/','/satellites/',
+    return [*library,'/vehicles/','/guides/','/search/','/search-index.json',*profiles,'/sitemap-index.xml','/news-sitemap.xml',*[url[len(origin):] for url in stories],*annual,'/defense/financials/','/defense/contracts/','/rss.xml','/launches/','/defense/','/satellites/',
             '/earnings.csv','/outlooks.csv','/obligations.csv','/purchase-orders.csv']
 
 

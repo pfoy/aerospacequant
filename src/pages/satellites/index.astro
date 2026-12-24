@@ -1,6 +1,4 @@
 ---
-import Follow from '../../components/Follow.astro'
-import {orbitView} from '../../lib/orbits.mjs'
 import orbit from '../../data/orbit-history.json'
 import OrbitHistory from '../../components/OrbitHistory.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -34,7 +32,6 @@ const css = satData.objects.find((o) => o.noradId===48274);
     </div>
   </div>
 
-  <Follow view={orbitView(orbit)}/>
   <OrbitHistory />
   <div class="table-wrap">
     <table>

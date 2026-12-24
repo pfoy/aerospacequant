@@ -20,7 +20,7 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
   const latest=m.events.at(-1)!
   const preGap=m.events.at(-2)?.report===null?m.events.at(-3):null
   const lastReported=m.events.filter(e=>e.report).at(-1)
-  return <section id={'mission-'+id}>
+  return <section id={'mission-'+id} data-mission={m.name.toLowerCase()} data-provider={m.provider} data-precision={m.events.map(e=>e.report?.precision).join('|')}>
     <h3><a href={'#mission-'+id}>{m.name}</a></h3>
     <p>{m.provider} · <strong>{pair?.change || 'First observation'}</strong> · Last checked {utc(latest.checked)}</p>
     <div class="observations">
@@ -43,20 +43,24 @@ const utc=(stamp:string)=>stamp.slice(0,19).replace('T',' ')
   </section>
 })}
 <script>
-  import {scopedView} from '../lib/saved.mjs'
+
   const form=document.querySelector<HTMLFormElement>('#schedule-search')!
-  const snapshot=JSON.parse(document.getElementById('snapshot')!.textContent!)
+  const rows=document.querySelectorAll<HTMLElement>('[data-mission]')
   const count=document.getElementById('schedule-count')!
   function show(){
-    const view=scopedView(snapshot,location)
-    const params=new URLSearchParams(location.search)
-    for(const field of form.querySelectorAll('input,select'))field.value=view.focus?'':params.get(field.name)||''
-    for(const id of Object.keys(snapshot.missions)){
-      document.getElementById('mission-'+id)!.hidden=!view.focus&&!Object.hasOwn(view.records,id)
+    const focus=location.hash.startsWith('#mission-') && document.getElementById(location.hash.slice(1))
+    const params=new URLSearchParams(focus?'':location.search)
+    for(const field of form.querySelectorAll('input,select'))field.value=params.get(field.name)||''
+    const term=params.get('mission')?.trim().toLowerCase()||''
+    const provider=params.get('provider'), precision=params.get('precision')
+    let n=0
+    for(const row of rows){
+      const data=row.dataset
+      row.hidden=!data.mission!.includes(term) || !!provider && data.provider!==provider ||
+        !!precision && !data.precision!.split('|').includes(precision)
+      if(!row.hidden)n++
     }
-    const n=Object.keys(view.records).length
-    count.textContent=view.focus?'Selected mission · Full history below':n?n+' of '+Object.keys(snapshot.missions).length+' missions · Precision matches any observation.':'No matching missions. Reset to see all.'
-    window.dispatchEvent(new Event('viewchange'))
+    count.textContent=focus?'Selected mission · Full history below':n?n+' of '+rows.length+' missions · Precision matches any observation.':'No matching missions. Reset to see all.'
   }
   function apply(reset=false){
     const params=new URLSearchParams()

@@ -2,7 +2,6 @@
 import {profilePaths} from '../../lib/directory'
 import FiscalPair from '../../components/FiscalPair.astro'
 import {margin,growth as annualGrowth} from '../../lib/fiscal.mjs'
-import Follow from '../../components/Follow.astro'
 import {outlookRecord} from '../../lib/outlooks.mjs'
 import outlooks from '../../data/outlooks.json'
 import Outlook from '../../components/Outlook.astro'
@@ -20,7 +19,6 @@ const cashGrowth=comparable.filter(r=>r.operatingCash!=null&&r.operatingCash>0&&
 const csv=[['ticker','CIK','fiscalYear','quarter','start','end','revenueUSD','growthPct','operatingIncomeUSD','marginPct','operatingCashUSD','cashUSD','checked','filings'],
  ...ledger.map(r=>[r.ticker,r.cik,r.year,r.quarter,r.start,r.end,r.revenue,growth(r),r.income,margin(r),r.operatingCash,r.cash,r.checked,
  [...new Set(Object.values(r.sources).flat().map(x=>x.url))].join(' ')])].map(r=>r.join(',')).join('\r\n')
-import {financialView} from '../../lib/comparisonSources'
 ---
 <BaseLayout title="Quarterly space and defense financials" description="Trace quarterly sales, operating margins, cash flow and balances to SEC filings.">
   <div class="page-header">
@@ -31,7 +29,6 @@ import {financialView} from '../../lib/comparisonSources'
     <p>{companies.map(t=><a href={'#'+t}>{t} · </a>)}<a download="financials.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download exact dollars</a></p>
   </div>
   <FiscalPair />
-  <Follow view={financialView}/>
   <p>Outlook histories · {companies.filter(t=>outlooks.some(r=>r.issuer===t)).map(t=><a href={'#outlook-'+t}>{t} · </a>)}<a href="/outlooks.csv" download>Download the disclosure history</a></p>
   <p>Backlog definitions differ across issuers. Each history uses the company’s own basis. A change in the forecast year, scope or measure starts a new comparison.</p>
   <h2>Latest quarter by issuer</h2>

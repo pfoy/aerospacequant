@@ -2,29 +2,83 @@
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import {directory} from '../../lib/directory'
 import {echoChange} from '../../lib/issuerDirectory.mjs'
+import {issuerNames} from '../../lib/storyIssuers.mjs'
 import issuers from '../../data/issuers.json'
 ---
 <BaseLayout title="Aerospace and defense company directory" description="Find quarterly results, annual profiles and SEC identifiers for listed aerospace, defense and satellite companies.">
   <div class="page-header">
     <a href="/defense/earnings/">Earnings calendar</a> ·
     <a href="/defense/">Annual scoreboard</a> · <a href="/defense/financials/">Quarterly comparisons</a>
-    <h1>Company directory</h1>
+    <h1>Aerospace and defense companies</h1>
     <p class="lead">Explore quarterly results for {directory.length} issuers. {directory.filter(e=>e.company).length} also have annual profiles. The dates below show the latest fiscal quarter covered for each company.</p>
   </div>
+  <form hidden role="search" id="company-search">
+    <label>Company, ticker or SEC CIK
+      <input type="search" name="q" placeholder="Boeing, RKLB or 12927" maxlength="100" />
+    </label>
+    <label>Coverage
+      <select name="coverage">
+        <option value="">All companies</option>
+        <option value="annual">With annual profiles</option>
+        <option value="quarterly">Quarterly only</option>
+      </select>
+    </label>
+    <button type="reset">Reset</button>
+  </form>
+  <p role="status" id="company-count"></p>
   <ul class="issuers">
-    {directory.map(({ticker,cik,name,path,latest,company})=><li data-cik={cik}>
+    {directory.map(({ticker,cik,name,path,latest,company})=><li data-cik={cik} data-ticker={ticker}
+      data-names={[name,issuerNames[ticker],cik===echoChange.cik?'SATS':''].join('|')}
+      data-coverage={company?'annual':'quarterly'}>
       <div><a class="identity" href={path}><strong>{ticker}</strong> {name}</a>
         <div class="detail">CIK {cik}{cik===echoChange.cik && <> · <a href={echoChange.notice}>Formerly SATS</a></>}</div>
       </div>
       <div><a href={'/defense/financials/#'+ticker}>FY{latest.year} Q{latest.quarter} results</a>
         <div class="detail">Ended {latest.end}</div>
       </div>
-      {company ? <a href={path}>FY{company.fiscalYear} annual profile</a> : <span class="detail">Quarterly coverage</span>}
+      <div>
+        {latest.sources.revenue.slice(-1).map(source=>
+          <a href={source.url}>SEC {source.form} filing ↗</a>)}
+        <div class="detail">{company?'FY'+company.fiscalYear+' annual profile':'Quarterly coverage'}</div>
+      </div>
     </li>)}
   </ul>
   <p>The SEC’s Central Index Key (CIK) identifies a company through a ticker change. <a href={issuers.source}>SEC ticker directory</a> checked {issuers.checked}.</p>
 </BaseLayout>
+<script>
+  const form=document.querySelector<HTMLFormElement>('#company-search')!
+  const input=form.querySelector('input')!
+  const select=form.querySelector('select')!
+  const rows=Array.from(document.querySelectorAll<HTMLElement>('.issuers li'))
+  const status=document.getElementById('company-count')!
+  const normalize=(text:string)=>text.toLowerCase().replace(/[^a-z0-9]/g,'')
+  function filter(){
+    const query=normalize(input.value)
+    const exact=rows.some(row=>normalize(row.dataset.ticker!)===query)
+    let matches=0
+    for(const row of rows){
+      const {ticker,cik,names,coverage}=row.dataset
+      const found=exact ? normalize(ticker!)===query :
+        /^\d+$/.test(query) ? cik===query.padStart(10,'0') :
+        normalize(ticker!).startsWith(query)||names!.split('|').some(name=>normalize(name).includes(query))
+      row.hidden=!found||!!select.value&&coverage!==select.value
+      if(!row.hidden)matches++
+    }
+    status.textContent=matches?matches+' of '+rows.length+' companies':'No matching companies. Try a ticker or reset the filters.'
+  }
+  form.hidden=false
+  form.oninput=filter
+  form.onchange=filter
+  form.onsubmit=e=>{e.preventDefault();filter()}
+  form.onreset=e=>{e.preventDefault();input.value='';select.value='';filter();input.focus()}
+  filter()
+</script>
 <style>
+  form:not([hidden]) {display:flex;align-items:end;flex-wrap:wrap;gap:1rem}
+  label {display:grid;gap:.4rem;font-weight:600;flex:1 1 14rem;min-width:0}
+  input,select,button {font:inherit;padding:.65rem;border:1px solid var(--border,#ced5df);border-radius:6px;min-width:0;width:100%}
+  button {width:auto;cursor:pointer}
+  .issuers li[hidden] {display:none}
   .issuers {list-style:none;padding:0}
   .issuers li {display:grid;grid-template-columns: minmax(0,2fr) 1fr 1fr;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px solid var(--border,#ced5df);overflow-wrap:anywhere}
   .identity strong {display:inline-block;min-width:4rem}

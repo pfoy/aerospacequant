@@ -25,19 +25,13 @@ import {dateLabel} from '../src/lib/manifest.mjs'
 assert.equal(dateLabel({net,precision:'Quarter 1'}),'2026 Q1')
 assert.equal(check([{...row,net:'2026-02-31T12:00:00Z'}]).scheduled.length,0)
 assert.equal(check([{...row,updatedAt:'2026-01-02'}],[{...row,status:'Hold',updatedAt:'2026-01-03'}]).other[0].state,'Hold')
-import {scheduleView,observationPair} from '../src/lib/schedule.mjs'
-import missions from '../src/data/schedules.json' with {type:'json'}
+import {observationPair} from '../src/lib/schedule.mjs'
 const event={first:'2026-03-01',checked:'2026-03-02',report:a}
 assert.equal(observationPair([event]).change,'Unchanged')
 assert.equal(observationPair([{...event,checked:event.first}]),null)
 const gap={first:'2026-03-03',checked:'2026-03-03',report:null}
 assert.equal(observationPair([event,gap]).change,'Outside sample')
 assert.equal(observationPair([event,{...gap,report:b}]).change,'+30 minutes')
-const view=scheduleView(missions)
-for(const id of Object.keys(missions)){
-  assert.equal(view.evidence[id],'#mission-'+id)
-  assert.ok(view.records[id].includes(' · '))
-}
 assert.equal(dateLabel({net:'2026-02-31T12:00:00Z',precision:'Day'}),'Unknown date')
 assert.equal(dateLabel({net:'2026-03-01T00:15:00+01:00',precision:'Minute'}),'2026-02-28 23:15')
 assert.equal(check([{...row,net:'2026-02-01T00:15:00+01:00',precision:'Minute'}]).other[0].state,'Awaiting update')

@@ -22,7 +22,7 @@ class Links(HTMLParser):
 
 dist=Path(sys.argv[1])
 pages={'/'+str(path.relative_to(dist)).removesuffix('index.html'):Links(path.read_text()) for path in dist.rglob('*.html')}
-prefixes=('/launches/','/defense/','/satellites/','/changes/')
+prefixes=('/launches/','/defense/','/satellites/')
 checked=0
 for route,page in pages.items():
     if route.startswith(prefixes):

@@ -14,19 +14,6 @@ export function reportText(report){
   if(!report)return 'Outside sample'
   return [dateLabel(report),report.precision||'Unknown precision',report.status].join(' · ')
 }
-export function scheduleView(history){
-  const entries=Object.entries(history)
-  return {
-    missions:Object.fromEntries(entries.map(([id,m])=>[id,{name:m.name,provider:m.provider||'Unknown',
-      precision:[...new Set(m.events.flatMap(e=>e.report?[e.report.precision]:[]))]}])),
-    vintage:entries.map(([,m])=>m.events.at(-1).checked).sort().at(-1),
-    transitions:Object.fromEntries(entries.map(([id,m])=>[id,m.events.slice(1).map((e,i)=>({
-      at:e.first,kind:shift(m.events[i].report,e.report),report:reportText(e.report)
-    }))])),
-    records:Object.fromEntries(entries.map(([id,m])=>[id,m.name+' · '+reportText(m.events.at(-1).report)])),
-    evidence:Object.fromEntries(entries.map(([id])=>[id,'#mission-'+id]))
-  }
-}
 export function observationPair(events){
   const last=events.at(-1)
   if(!last)return null

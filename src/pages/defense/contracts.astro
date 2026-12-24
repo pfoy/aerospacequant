@@ -1,6 +1,5 @@
 ---
 import SpendingComparison from '../../components/SpendingComparison.astro'
-import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import report from '../../data/prime-months.json'
 import orders from '../../data/obligations.json'
@@ -11,7 +10,6 @@ const vintage=report.sources.map(s=>s.checked).sort().at(-1)
 type Adjustment={prior:number,current:number,addedCount:number,removedCount:number,added:number,removed:number,revisions:number,changed:number,reassigned:number}
 type Revision=Adjustment & {month:string,byType?:Record<string,Adjustment>,reclassified:number,timestampOnly:number,movedIn:number,movedOut:number}
 const {previousSources=[],revisions=[]}=report as typeof report & {previousSources?:typeof report.sources,revisions?:Revision[]}
-import {contractView as view} from '../../lib/comparisonSources'
 ---
 <BaseLayout title="Defense contract obligations by recipient and service" description="Reconcile federal prime obligations across four contract types by recipient, service and action month.">
   <div class="page-header">
@@ -21,7 +19,6 @@ import {contractView as view} from '../../lib/comparisonSources'
     <p>Downloaded {vintage?.slice(0,10)} · <a href="#sources">Federal extracts</a> · <a href="/obligations.csv" download>All recipients, services and award types (CSV)</a></p>
   </div>
   <SpendingComparison />
-  <Follow view={view}/>
   <h2 id="recipients">Which recipients gained share?</h2>
   <p>The largest 30 recipients by combined net amount are sorted by change in share. Each share uses that month’s net total. We keep Unique Entity Identifiers (UEIs) separate even when names match. One parent may have several entities. Each ID uses the latest reported name in these files.</p>
   <div class="table-wrap" tabindex="0"><table>

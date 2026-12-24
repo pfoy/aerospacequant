@@ -1,5 +1,210 @@
 [
   {
+    "slug": "hubble-tracks-young-star-siphoning-exoplanet-gas-at-250-miles-a-second",
+    "title": "Hubble Tracks Young Star Siphoning Exoplanet Gas at 250 Miles a Second",
+    "excerpt": "NASA Hubble ultraviolet observations show the young Sun-like star DS Tuc A magnetically funneling hydrogen off exoplanet DS Tucanae A b at up to 250 miles per second.",
+    "category": "Launch & Exploration",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T11:51:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/hubble-ds-tucanae-atmosphere.jpg",
+    "imageAlt": "Artist concept of exoplanet DS Tucanae A b losing hydrogen gas along its host star's magnetic field lines",
+    "imageCredit": "NASA / ESA / STScI",
+    "tags": [
+      "NASA",
+      "Hubble",
+      "Exoplanets",
+      "STScI",
+      "TESS",
+      "Astrophysics",
+      "ESA"
+    ],
+    "keyTakeaways": [
+      "NASA's Hubble Space Telescope observed hydrogen streaming inward from warm Neptune-sized exoplanet DS Tucanae A b toward its young host star at 60 to 250 miles per second (100 to 400 km/s).",
+      "Researchers estimate the planet is losing atmospheric mass at more than four Earth masses per billion years, though the rate should slow as the star ages.",
+      "A follow-up Hubble survey led by STScI and Eureka Scientific scientists is already finding initial signs that magnetic atmospheric siphoning may be common across young planetary systems."
+    ],
+    "body": [
+      "NASA's Hubble Space Telescope has caught a young, Sun-like star actively siphoning the atmosphere off a closely orbiting exoplanet, pulling streams of hydrogen inward at speeds between 60 and 250 miles per second (100 to 400 kilometers per second). Detailed in a Dec. 24 NASA Goddard and Space Telescope Science Institute release, the ultraviolet spectroscopy observations show the host star's magnetic field lines trapping escaping planetary gas and funneling it directly into the star's poles.",
+      "The target world, DS Tucanae A b, is a warm, Neptune-sized planet with less than 15 times Earth's mass that circles its host star DS Tuc A every eight days at a distance of under 8 million miles (13 million kilometers). Located roughly 140 light-years from Earth, the planet was originally discovered in 2019 by NASA's Transiting Exoplanet Survey Satellite (TESS), making it a prime laboratory for studying how volatile young stars erode planetary atmospheres.",
+      "A research team led by STScI associate astronomer Leonardo dos Santos began observing DS Tuc A b with Hubble in 2020 to trace escaping hydrogen in ultraviolet light. Instead of finding gas pushed outward by stellar winds as standard escape models predicted, multiple transit observations revealed fast-moving hydrogen both preceding and trailing the planet and streaming inward toward the star.",
+      "Comparing the Hubble spectra against magnetohydrodynamic models built by co-author Andres Presa at Leiden University in the Netherlands, the team concluded that strong atmospheric outflow from the planet expands inward until it intersects the star's complex magnetic field loops, which split and channel the gas down onto the stellar surface. The researchers estimate DS Tuc A b is losing more than four Earth masses of material per billion years, though that rate is expected to decline as the star matures and the remaining atmosphere becomes heavier and more metal-rich.",
+      "The findings have prompted a broader Hubble observing campaign to measure how widespread magnetic siphoning is among young close-in exoplanets. Co-author Parke Loyd of Eureka Scientific noted that early results from the new Hubble survey indicate many young worlds exhibit similar escaping atmospheres, pointing to a major mechanism shaping the evolution of Neptune-sized planets into dense rocky cores."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "DS Tucanae A b Atmospheric Stripping Measurements (NASA Hubble)",
+          "headers": [
+            "Parameter",
+            "Observed Value"
+          ],
+          "rows": [
+            [
+              "Target System & Distance",
+              "DS Tucanae A b orbiting DS Tuc A (~140 light-years from Earth)"
+            ],
+            [
+              "Planet Class & Mass",
+              "Warm Neptune-sized exoplanet (<15 Earth masses)"
+            ],
+            [
+              "Orbital Period & Distance",
+              "8-day orbit at <8 million miles (13 million km)"
+            ],
+            [
+              "Discovery Mission",
+              "NASA TESS (Transiting Exoplanet Survey Satellite), 2019"
+            ],
+            [
+              "Measured Hydrogen Inflow Speed",
+              "60 to 250 miles/sec (100 to 400 km/sec) toward host star"
+            ],
+            [
+              "Estimated Mass-Loss Rate",
+              ">4 Earth masses per 1 billion years"
+            ],
+            [
+              "Observing Instrument & Band",
+              "NASA/ESA Hubble Space Telescope (ultraviolet spectroscopy)"
+            ],
+            [
+              "Lead Research Institutions",
+              "Space Telescope Science Institute (STScI), Leiden University, Eureka Scientific"
+            ]
+          ],
+          "source": "NASA Goddard Space Flight Center / STScI (Dec. 24, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "You need a strong atmospheric outflow from the planet to make its way inward until it intersects and is captured by the star's magnetic field.",
+          "attribution": "Leonardo dos Santos, Associate Astronomer, Space Telescope Science Institute"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA: Hubble Telescope Spots Host Star Stripping Planet's Atmosphere (Dec. 24, 2026)",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      }
+    ]
+  },
+  {
+    "slug": "lithuania-joins-nine-nation-cavs-program-to-build-936-patria-6x6-vehicles",
+    "title": "Lithuania Joins Nine-Nation CAVS Program to Build 936 Patria 6x6 Vehicles",
+    "excerpt": "Lithuania became the ninth member of the Finland-led Common Armoured Vehicle System program as Vilnius moves toward acquiring 936 Patria 6x6 armored vehicles with domestic production.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T11:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/lithuania-patria-6x6-cavs.jpg",
+    "imageAlt": "Patria 6x6 wheeled armored personnel carrier",
+    "imageCredit": "Wikimedia Commons (Patria 6x6)",
+    "tags": [
+      "Patria",
+      "Lithuania",
+      "CAVS",
+      "NATO",
+      "Armored Vehicles",
+      "European Defense",
+      "Defense Contracts"
+    ],
+    "keyTakeaways": [
+      "Lithuania formally joined the Finland-led Common Armoured Vehicle System (CAVS) program as its ninth participating nation, following Finland, Latvia, Sweden, Germany, Denmark, Norway, the United Kingdom, and the Netherlands.",
+      "The move advances Lithuania's May 2026 State Defence Council plan to procure 936 Patria 6x6 armored vehicles to replace legacy M113 fleets and equip its national division.",
+      "Patria has signed an industrial cooperation memorandum with Lithuanian firm KOVO Armor to establish local vehicle production, technology transfer, and security-of-supply maintenance."
+    ],
+    "body": [
+      "Lithuania has formally entered the Finland-led Common Armoured Vehicle System (CAVS) program as its ninth member nation, clearing the multinational framework behind Vilnius' plan to acquire 936 Patria 6x6 wheeled armored vehicles. Joining Finland, Latvia, Sweden, Germany, Denmark, Norway, the United Kingdom, and the Netherlands, Lithuania's accession represents one of the largest single fleet commitments inside the rapidly expanding European land-mobility alliance.",
+      "Vilnius first signaled its intent to buy 936 Patria 6x6 vehicles through a State Defence Council decision in May 2026, aiming to retire aging M113 tracked armored personnel carriers and outfit a full Lithuanian national division by 2030. Under the CAVS structure, participating nations pool requirements, technical upgrades, and joint lifecycle logistics around a common 6x6 chassis while retaining the flexibility to integrate national mission kits.",
+      "Domestic industrial participation is a central pillar of the Lithuanian entry. Patria confirmed it has spent more than a year negotiating local partnerships covering vehicle development, manufacturing, and sustainment, anchored by a memorandum of understanding with Lithuania-based KOVO Armor as the first member of its planned local technology-transfer network. The forthcoming procurement agreement is structured to establish local production lines and long-term security of supply for the Lithuanian Defence Forces.",
+      "Lithuania's accession caps a year of accelerating CAVS orders across northern and central Europe. In recent months, Germany exercised an option worth more than 500 million euros for 248 Patria 6x6 vehicles including Patria NEMO turreted mortar variants, Norway contracted for 20 command-and-control vehicles with Kongsberg PROTECTOR RS4 weapon stations and options for 40 more, and the Netherlands signed the CAVS Technical Arrangement to become the eighth member.",
+      "According to the Finnish Ministry of Defence, the CAVS program is structured to run well into the 2030s with joint lifecycle support extending at least through the 2060s. To absorb the growing multinational backlog, Patria has also expanded its multi-year manufacturing partnership with Valmet Automotive in Uusikaupunki, Finland, scaling annual armored vehicle capacity to hundreds of units per year."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Lithuania Patria 6x6 and Nine-Nation CAVS Program Profile",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "New Member Nation",
+              "Lithuania (9th CAVS participant)"
+            ],
+            [
+              "Existing CAVS Members",
+              "Finland, Latvia, Sweden, Germany, Denmark, Norway, UK, Netherlands"
+            ],
+            [
+              "Planned Lithuanian Fleet",
+              "936 Patria 6x6 armored vehicles (approved by State Defence Council, May 2026)"
+            ],
+            [
+              "Legacy Fleet Replaced",
+              "M113 armored personnel carriers (supports Lithuanian national division)"
+            ],
+            [
+              "Local Industrial Partner",
+              "KOVO Armor (initial MoU for domestic production & technology transfer)"
+            ],
+            [
+              "Program Horizon",
+              "Active procurement through 2030s; joint lifecycle support through 2060s"
+            ],
+            [
+              "Recent Peer CAVS Orders",
+              "Germany: 248 units (EUR 500M+ option); Norway: 20 C2 units + 40 options"
+            ]
+          ],
+          "source": "Patria Group (Cision) / Army Technology (Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Lithuania CAVS Accession and Buildout Timeline",
+          "items": [
+            {
+              "date": "May 2026",
+              "label": "Lithuania's State Defence Council approves intent to acquire 936 Patria 6x6 vehicles."
+            },
+            {
+              "date": "Mid-to-Late 2026",
+              "label": "Patria signs industrial cooperation MoU with Lithuania-based KOVO Armor for local assembly and skills transfer."
+            },
+            {
+              "date": "Dec. 2026",
+              "label": "Lithuania formally joins the Finland-led CAVS program as its ninth member nation."
+            },
+            {
+              "date": "2030s-2060s",
+              "label": "Domestic production, national division fielding, and joint multinational lifecycle support."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Army Technology: Lithuania Joins CAVS Programme With Plans for Local Patria 6x6 Production (Dec. 23, 2026)",
+        "url": "https://www.army-technology.com/news/lithuania-cavs-programmepatria/"
+      },
+      {
+        "label": "Patria Group Official Press Archive (Cision): Patria 6x6 and CAVS Industrial Releases",
+        "url": "https://news.cision.com/patria-group?k=Patria+6x6"
+      }
+    ]
+  },
+  {
     "slug": "space-force-names-erin-carper-first-chief-of-20b-satcom-and-pnt-portfolio",
     "title": "Space Force Names Erin Carper First Chief of $20B SATCOM and PNT Portfolio",
     "excerpt": "Space Systems Command elevated Erin Carper to the Senior Executive Service as the Space Force's first Portfolio Acquisition Executive overseeing a $20B+ SATCOM and GPS portfolio.",

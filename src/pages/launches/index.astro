@@ -1,7 +1,4 @@
 ---
-import Follow from '../../components/Follow.astro'
-import {scheduleView} from '../../lib/schedule.mjs'
-import history from '../../data/schedules.json'
 import {latestYear,releases} from '../../lib/releases'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import Schedules from '../../components/Schedules.astro'
@@ -15,7 +12,6 @@ import Manifest from '../../components/Manifest.astro'
   </div>
   <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital attempts by provider, location and vehicle →</a>
   <p>Earlier comparisons · {releases.filter(d=>d.year!==latestYear).map(d=><a href={'/launches/'+d.year+'/'}>{d.year-1} vs {d.year} </a>)}</p>
-  <Follow view={scheduleView(history)} />
   <Schedules />
   <Manifest />
 </BaseLayout>

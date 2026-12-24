@@ -1,10 +1,8 @@
 # AerospaceQuant Phase 2
 
-December 21, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
+December 24, 2026 · [Research](RESEARCH.md) · [Implementation briefs](BRIEFS.md) · [Phase 1 record](../README.md) · [Operations](../OPERATIONS.md)
 
-**Phase 2 complete.** All 30 sprints implemented. Checkpoint F is live. Checkpoint G is an offline measurement and business review. [Coverage is unavailable](BASELINE.md) and the [paid digest decision is stop](DECISION.md). Keep the free workflow running. Narrow-screen and physical keyboard checks remain open. Follow the [operating rules](#how-to-ship) for future changes. Keep the existing newsroom rotation independent. Work only in AerospaceQuant.
-
-The most useful return visit starts with a question. “I saved this comparison last week. Has the answer changed, and can I cite the reason?” Phase 2 gives the reader a dated answer, a chart they can reproduce and a way to follow the same question. The first release improves the evidence used by every later feature.
+**Phase 2 complete.** The [company directory](https://aerospacequant.com/defense/companies/) and [launch manifest](https://aerospacequant.com/launches/) are the starting points for public records. Preserve direct SEC and launch evidence, shareable filters and CSV downloads. The saved views, alerts, weekly digest and comparison snapshots described in the historical log were retired on December 24. No reader tracking or paid development. Keep newsroom rotation independent.
 
 ## Release sequence
 
@@ -186,3 +184,5 @@ The number in each row is permanent. A completed item has a dated log entry with
 - 2026-12-21 · 30 · Offline. [Analyst brief decision](DECISION.md) compares the free workflow and public sources with a weekly review. [Sensitivity tests](../../../tests/brief_cost.mjs) passed for three cost cases. Stop paid development pending direct repeat demand, measured labor, rights and delivery approval. No subscriber collection, payments or enrollment. Phase 2 closes here.
 
 - 2026-12-21 · Checkpoint G verified · Product a9fc201, local a930456. The 274-page release tree and 165-page dedicated product branch passed TypeScript, builds, tests, fact checks, all 26 reviews and the four duplicate audits. All 757 release fragment links resolved. The same 13 short pages remain. No public asset changed after F. Production remains 121da6e5. No reader tracking, paid delivery or additional deployment. Deferred checks are the narrow viewport and physical keyboard. Retention and paid demand remain unobserved.
+
+- 2026-12-24 · Final cleanup · Removed the saved-view interface and seven supporting JSON endpoints. Company search now covers issuer names, symbols, SATS, CIKs and coverage type with direct SEC links. Kept dated observations and removed the launch refresh warning. Static build and tests passed for 310 HTML pages, 250 local images, both sitemaps and RSS. Manual browser review remains waived.

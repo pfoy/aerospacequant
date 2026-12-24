@@ -23,7 +23,6 @@ const initial=selection(report,'')
     <a id="share-url" hidden href={initial.view.path}>Link to this comparison</a>
     <a href="#sources">Check source files</a>
   </div>
-  <script type="application/json" id="spending-view">null</script>
 </section>
 <script>
   import report from '../data/prime-months.json'
@@ -34,7 +33,6 @@ const initial=selection(report,'')
   const search=form.querySelector<HTMLInputElement>('input')!
   const count=document.getElementById('match-count')!
   const output=document.getElementById('spending-output')!
-  const snapshot=document.getElementById('spending-view')!
   const link=document.querySelector<HTMLAnchorElement>('#share-url')!
   const download=document.querySelector<HTMLAnchorElement>('#share-csv')!
   const entries={
@@ -59,7 +57,6 @@ const initial=selection(report,'')
     basis.value=model?.key||'uei'
     options(model?.id)
     link.hidden=download.hidden=!model
-    snapshot.textContent=JSON.stringify(model?.view??null)
     if(model){
       const mode=output.querySelector<HTMLInputElement>('input:checked')?.value
       output.innerHTML=spendingChart(model)
@@ -71,7 +68,6 @@ const initial=selection(report,'')
       link.removeAttribute('href')
       download.removeAttribute('href')
     }
-    window.dispatchEvent(new Event('viewchange'))
   }
   function navigate(query:string){
     history.pushState(null,'',location.pathname+query)

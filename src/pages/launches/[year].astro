@@ -1,6 +1,5 @@
 ---
 import '../../styles/comparison.css'
-import Follow from '../../components/Follow.astro'
 import BaseLayout from '../../layouts/BaseLayout.astro'
 import {latestYear,releases} from '../../lib/releases'
 import {dimensions,options,draw,closedMonths,familyOptions} from '../../lib/annual.mjs'
@@ -21,9 +20,9 @@ const unavailable='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').s
       {unavailable.length>0 && <p>Outside this comparison · {unavailable.join(', ')} in both years. These months are unavailable here and do not count as zero attempts.</p>}
       <nav aria-label="Other annual comparisons">{releases.filter(d=>d.year!==data.year).map(d=><a href={'/launches/'+d.year+'/'}>Compare {d.year-1} and {d.year} → </a>)}</nav>
       <p>Checked {data.observed.slice(0,10)} · <a href="https://thespacedevs.com/llapi">The Space Devs, Launch Library 2</a>
-      <strong id="lag">{data.failedAt?' · Refresh failed, showing last verified release':''}</strong></p>
+      </p>
     </div>
-    {data.year===latestYear && <p><a href="/changes/#launch-week">Weekly launch reports and newsroom coverage →</a> · <a href="/launches/">Civilian schedule changes →</a></p>}
+    {data.year===latestYear && <p><a href="/launches/">Civilian schedule changes →</a></p>}
     <form id="filters" hidden>
       {Object.entries(dimensions).map(([k,label])=><label>{label}<select name={k}><option value="">All</option>{options(data.rows,k).map(v=><option>{v}</option>)}</select></label>)}
       <label>LL2 family<select name="family"><option value="">All</option>{familyOptions(data.rows).map(v=><option>{v}</option>)}</select></label>
@@ -32,7 +31,6 @@ const unavailable='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').s
       <label><input name="exclude" type="checkbox" value="1"/> Exclude SpaceX</label>
       <button type="reset">Reset filters</button><a id="export" download={data.year+'-attempts.csv'}>Download CSV</a>
     </form>
-    <Follow />
     <div class="report-status" role="status" aria-atomic="true"></div>
     <div id="report" tabindex="-1" set:html={draw(data,new URLSearchParams(),false)}/>
     <h2>How to read this comparison</h2>
@@ -54,9 +52,6 @@ const unavailable='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').s
   const form=document.querySelector<HTMLFormElement>('#filters')!
   const output=document.getElementById('report')!
   const link=document.querySelector<HTMLAnchorElement>('#export')!
-  const now=new Date()
-  if(!data.failedAt && new Date(data.stop)<new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1)) && data.stop.slice(5,7)!=='01')
-    document.getElementById('lag')!.textContent=' · Newer closed months unavailable'
   function render(){
     const params=cohortParams(location.search)
     for(const input of form.querySelectorAll('select,input')){
@@ -72,7 +67,6 @@ const unavailable='Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ').s
         input.value=v||input.options[0].value
       }
     }
-    window.dispatchEvent(new Event('viewchange'))
     const views=Array.from(output.querySelectorAll<HTMLInputElement>('input:checked'),el=>[el.name,el.value])
     output.innerHTML=draw(data,params)
     for(const input of output.querySelectorAll<HTMLInputElement>('input[type=radio]')){

@@ -7,10 +7,10 @@ def rejected(route,baseline,changed):
     except ValueError:return
     raise AssertionError('Accepted obsolete public evidence')
 
-page=b'<link rel="canonical" href="https://aerospacequant.com/changes/"><main><a href="/news/">News</a><script id="snapshot">{"a":1}</script></main>'
-verify('/changes/',page,page)
-for old,new in [(b'/changes/',b'/wrong/'),(b'/news/',b'/old/'),(b'News',b'Old'),(b'":1',b'":2')]:
-    rejected('/changes/',page,page.replace(old,new))
+page=b'<link rel="canonical" href="https://aerospacequant.com/launches/"><main><a href="/news/">News</a><script id="snapshot">{"a":1}</script></main>'
+verify('/launches/',page,page)
+for old,new in [(b'/launches/',b'/wrong/'),(b'/news/',b'/old/'),(b'News',b'Old'),(b'":1',b'":2')]:
+    rejected('/launches/',page,page.replace(old,new))
 rejected('/outlooks.csv',b'one',b'two')
 if len(sys.argv)>1:
     from pathlib import Path
