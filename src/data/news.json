@@ -1,5 +1,120 @@
 [
   {
+    "slug": "aar-closes-4-0b-mro-holdings-deal-targets-3-0x-net-leverage",
+    "title": "AAR Closes $4.0B MRO Holdings Deal, Targets 3.0x Net Leverage in Two Years",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-24T09:12:56Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "AAR closed its 65% buy of MRO Holdings on Dec. 22 for about $945M cash and $780M of stock. Next: $75M of synergies, 3.0x net leverage in two years, and call options on the last 35%.",
+    "tags": [
+      "AAR",
+      "MRO Holdings",
+      "M&A",
+      "MRO",
+      "Heavy maintenance",
+      "SEC filings"
+    ],
+    "keyTakeaways": [
+      "AAR (NYSE: AIR) completed its purchase of a 65% stake in MRO Holdings on Dec. 22, 2026, at an implied enterprise value of $4.0 billion, paying about $945 million in cash and $780 million of AAR equity valued at $135 a share.",
+      "AAR now targets about $75 million of run-rate cost synergies by the end of fiscal 2030, adjusted EBITDA margins of 19% to 20% in three to four years, and net leverage of about 3.0x within two years.",
+      "AAR can buy 5% more at any time and the remaining 30% in three 10% tranches starting on the second, third and fourth anniversaries of closing, which fall in December 2028, 2029 and 2030."
+    ],
+    "body": [
+      "AAR CORP. (NYSE: AIR) said it completed the acquisition of a 65% controlling interest in MRO Holdings on Dec. 22, 2026, closing the deal it agreed on Sept. 28 at an implied enterprise value of $4.0 billion. The work now shifts to integration and debt reduction: AAR says it expects about $75 million of run-rate cost synergies by the end of its fiscal year ending May 31, 2030, adjusted EBITDA margins of 19% to 20% over the next three to four years, and net leverage of about 3.0x within two years, even while it adds hangar capacity.",
+      "Per AAR's closing release, the 65% stake cost about $1.7 billion: about $945 million in cash, subject to post-closing adjustments, plus about $780 million of AAR equity, valued at $135 per share, issued to the sellers. The 8-K shows that equity as 5,783.894 shares of new non-voting Series A Convertible Preferred Stock, each convertible into 1,000 common shares, with an agreed value of $780,825,690. The 8-K puts the estimated cash purchase price at $2,331.9 million; the gap to the $945 million in the release matches the roughly $1,386.2 million intercompany loan AAR made to MRO Holdings to repay its existing credit agreement in full (AerospaceQuant's reconciliation). $22.5 million went into escrow for price adjustments.",
+      "AAR paid for the cash with $955 million of 7.125% senior notes due 2031 and $960 million of 7.375% senior notes due 2034, issued Nov. 17, about $231.6 million of gross proceeds from an Oct. 1 private placement of 2,215,791 shares at $104.50, and about $285.1 million drawn on its revolving credit facility, which was enlarged to $1,375.0 million in October.",
+      "AAR's Dec. 23 8-K/A shows the financing's effect. Pro forma as of Aug. 31, 2026, long-term debt rises from $879.6 million to $2,995.6 million, goodwill reaches $3,445.6 million, and the sellers' 35% appears as an $881.5 million noncontrolling interest. For the year to May 31, 2026, pro forma sales would have been $4,234.9 million, but diluted EPS falls from $4.86 to $2.60, reflecting new interest and acquisition accounting charges and no synergies. In September AAR said the deal should add to adjusted EPS in the first full fiscal year after closing.",
+      "The rest of MRO Holdings comes in steps. AAR holds an initial option, exercisable at any time, on 5% more, and a further option in three 10% tranches beginning on the second, third and fourth anniversaries of closing, with any unexercised initial-option units folded into the third tranche. AAR says cash flow from the combined business should fund those purchases while leverage keeps falling.",
+      "MRO Holdings has about 10,000 employees and 115 lines of airframe maintenance capacity in El Salvador, Mexico, Colombia and the United States, with about 90% of revenue from U.S. customers. AAR expected about $1.0 billion of sales and $285 million of adjusted EBITDA from it in calendar 2026. In September, CEO John M. Holmes said the combination would be \"the largest heavy maintenance MRO in the world,\" servicing nearly 3,000 aircraft a year; that is AAR's claim, not independently checked.",
+      "Because AAR's fiscal year ends May 31, its fiscal third quarter, which ends Feb. 28, 2027, will be the first to include MRO Holdings. Other recent aftermarket deals: TAT Technologies' $264 million TurbineAero APU repair purchase (/news/tat-technologies-to-buy-turbineaero-apu-repair-business-for-264m/) and TransDigm unit Extant's $240 million Woodward actuation deal (/news/transdigm-extant-closes-240m-woodward-hydraulic-actuation-deal/)."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "the cash flow profile of the combined businesses is very strong, and we expect to be able to reach a target net leverage of approximately 3.0x within two years, even as we invest in planned capacity additions.",
+          "attribution": "John M. Holmes",
+          "role": "Chairman, President and CEO, AAR CORP."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "AAR's MRO Holdings deal terms at closing, Dec. 22, 2026 (AAR 8-K and Exhibit 99.1, Dec. 22; 8-K/A Exhibit 99.3, Dec. 23)",
+          "headers": [
+            "Item",
+            "Figure"
+          ],
+          "rows": [
+            [
+              "Stake acquired",
+              "65% of MRO Holdings"
+            ],
+            [
+              "Implied enterprise value",
+              "$4.0 billion"
+            ],
+            [
+              "Cash for the stake",
+              "About $945 million, subject to adjustment"
+            ],
+            [
+              "Stock consideration",
+              "$780.8 million in Series A convertible preferred (5,783,894 common shares at $135)"
+            ],
+            [
+              "Intercompany loan to repay MRO Holdings debt",
+              "About $1,386.2 million"
+            ],
+            [
+              "Senior notes",
+              "$955M at 7.125% due 2031; $960M at 7.375% due 2034"
+            ],
+            [
+              "Private placement (Oct. 1)",
+              "2,215,791 shares at $104.50, about $231.6 million gross"
+            ],
+            [
+              "Revolver draw at closing",
+              "About $285.1 million"
+            ],
+            [
+              "Call options on remaining 35%",
+              "5% at any time; 30% in three 10% tranches from 2nd, 3rd and 4th anniversaries"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AAR press release on closing, Exhibit 99.1 to 8-K (Dec. 22, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm"
+      },
+      {
+        "label": "AAR Form 8-K on completion of the MRO Holdings acquisition (Dec. 22, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_8k.htm"
+      },
+      {
+        "label": "AAR 8-K/A Exhibit 99.3, unaudited pro forma combined financial information (Dec. 23, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926140617/tm2632182d1_ex99-3.htm"
+      },
+      {
+        "label": "AAR press release announcing the agreement, Exhibit 99.1 to 8-K (Sept. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926111482/tm2626100d3_ex99-1.htm"
+      },
+      {
+        "label": "AAR Form S-3ASR resale registration for private placement shares (Dec. 23, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926140646/tm2632181-1_s3asr.htm"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide shot inside a vast heavy-maintenance aircraft hangar at night, three plain white narrowbody airliners with no markings parked nose to nose, engine cowlings open and tall yellow access stands and work platforms around the fuselages, bright overhead floodlights reflecting on a polished grey floor, a few distant small technicians out of focus, no text, no logos",
+    "imageAlt": "Illustration: three unmarked narrowbody airliners on access stands inside a large heavy-maintenance hangar at night",
+    "image": "/images/aar-closes-4-0b-mro-holdings-deal-targets-3-0x-net-leverage-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "ukraine-says-250-km-fp-7-ballistic-missile-hit-russian-drone-command-post",
     "title": "Ukraine's FP-7 Ballistic Missile Hit Russian Drone Post, Maker Says",
     "category": "Defense Programs & Contracts",
@@ -539,18 +654,20 @@
   },
   {
     "slug": "finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas",
-    "title": "Finnish Hornet Fires AIM-120 AMRAAM at Drone or Missile Near Pihtipudas",
+    "title": "Finnish Police Find Object Downed by Hornet AMRAAM Near Pihtipudas",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-23T14:42:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
-    "excerpt": "A Finnish Hornet downed a likely drone or missile with an AIM-120 AMRAAM on Dec. 23. Officials said it entered from Russia; its type and operator are still under investigation.",
+    "excerpt": "Police found the drone or missile a Finnish Hornet shot down with an AIM-120 AMRAAM on Dec. 23; the Border Guard says it will name the object's type and origin Dec. 24.",
     "keyTakeaways": [
+      "Oulu police found the downed object at 03:43 on December 24 in Pyhäjärvi; the Border Guard said the parts will be made safe, collected and analysed, with type and origin to be announced Thursday.",
       "The Finnish Air Force engaged the object with an AIM-120 AMRAAM radar-guided missile at 11:53 local time on December 23, 2026, in the Havukkamäki area about 20 km northeast of Pihtipudas, the Defence Forces said.",
       "The Defence Forces now say the target was likely an unmanned aerial vehicle or a missile; officials said at the 16:00 press conference that it entered from Russia across the eastern border at 11:18, Yle reported.",
       "Only one object was detected. Oulu police are leading the wreckage search, the Border Guard is investigating a suspected territorial violation, and who launched the object has not been confirmed."
     ],
     "body": [
+      "Update (Dec 24): Oulu police found the downed object at 03:43 local time on Thursday, December 24, in the Havukkamäki area of Pyhäjärvi where they had searched since Wednesday, Yle reported. The Border Guard said the pieces in the terrain will first be made safe, then collected and analysed, and that it will announce the object's type and origin on Thursday together with the police. Defence Minister Antti Häkkänen told Yle that no party can yet be ruled out and that a military-technical examination of the recovered parts will establish what the object was and which country it came from. The area around a nearby campsite remained cordoned off on Thursday morning.",
       "Update (Dec 23): The Finnish Defence Forces said in an updated release at 17:15 local time that the Air Force engaged the target with an AIM-120 AMRAAM radar-guided missile at 11:53, about 35 minutes after it crossed the eastern border at 11:18, and that it was likely an unmanned aerial vehicle or a missile; the type will be determined in the investigation. Only one target was detected in Finnish airspace. At the 16:00 press conference at the Air Force Academy in Tikkakoski, officials said the object entered Finnish airspace from Russia on a straight course from the southeast, Yle reported. Oulu police are leading the search for the wreckage with the Defence Forces and have told the public not to approach any parts. Officials have not said who launched the object.",
       "Finnish Air Force F/A-18 Hornets shot down a suspected drone, later described as a drone or a missile, over Finland on Wednesday, December 23, 2026, after following it from the country's eastern border, public broadcaster Yle reported, citing the Air Force and senior officials. Radar showed the object crossing the eastern border at 11:18 local time; Air Force Commander Timo Herranen gave the order to open fire at 11:43, and the object was brought down in the Havukkamäki area, about 20 km northeast of Pihtipudas. The Air Force's first bulletin gave the time as 11:55; the Defence Forces' updated release gives 11:53 (09:53 GMT).",
       "Yle's first English report placed the site in Central Finland, but the Defence Forces' release and Yle's later reporting put Havukkamäki in Pyhäjärvi municipality, North Ostrobothnia, just across the regional boundary, as Dronewatch Europe had noted. Authorities cordoned off the area and asked the public to stay away. The Air Force said it acted under Section 34 of the Territorial Surveillance Act.",
@@ -561,7 +678,7 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "table": {
           "caption": "Key facts as of Dec. 23, 2026 evening (sources: Finnish Defence Forces; Yle; Dronewatch Europe). All times Finnish local (GMT+2).",
           "headers": [
@@ -609,7 +726,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "quote": {
           "text": "Information about the situation was also shared immediately with our allies.",
           "attribution": "Antti Häkkänen",
@@ -619,16 +736,16 @@
     ],
     "sources": [
       {
+        "label": "Yle live blog: police find object shot down in Pyhäjärvi (Dec 24)",
+        "url": "https://yle.fi/a/74-20263911"
+      },
+      {
         "label": "Finnish Defence Forces: Air Force engaged a target in Finnish airspace (release updated Dec. 23, 2026, 17:15)",
         "url": "https://puolustusvoimat.fi/en/-/the-finnish-defence-forces-is-conducting-a-counter-uav-operation-in-the-pohjanmaa-or-ostrobothnia-region"
       },
       {
         "label": "Yle: Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta (What we know about the drone or missile shot down in Pyhäjärvi, Dec. 23, 2026)",
         "url": "https://yle.fi/a/74-20263933"
-      },
-      {
-        "label": "Yle live: Ilmavoimat: Pohjois-Pohjanmaalla alas ammuttu kohde oli drooni tai ohjus, joka tuli itärajan yli (Dec. 23, 2026)",
-        "url": "https://yle.fi/a/74-20263911"
       },
       {
         "label": "Yle: Air Force shoots down probable drone suspected of violating Finnish airspace (Dec. 23, 2026)",
@@ -651,7 +768,7 @@
     "imageAlt": "Illustration: a fighter jet banking over a snowy spruce forest at twilight with smoke rising from the treeline",
     "image": "/images/finnish-f-a-18-hornets-shoot-down-suspected-drone-near-pihtipudas-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-23T17:20:05Z"
+    "updatedAt": "2026-12-24T09:12:20Z"
   },
   {
     "slug": "transdigm-extant-closes-240m-woodward-hydraulic-actuation-deal",
