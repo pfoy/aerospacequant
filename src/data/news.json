@@ -1,5 +1,232 @@
 [
   {
+    "slug": "telesat-offers-geo-lenders-2-5-pct-equity-as-creditors-seek-22-5-pct-and-15-pct",
+    "title": "Telesat Lenders Seek 22.5% Stake and 15% Rates; Telesat Offers 2.5%",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-24T13:50:00Z",
+    "date": "2026-12-24",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A row of large geostationary satellite ground station dish antennas on a frosty Canadian field at dawn, pale pink sky, low mist over the snow, a chain-link fence in the foreground, photorealistic, no people, no text, no logos",
+    "imageAlt": "Illustration: large satellite ground station dish antennas on a frosty field at dawn with low mist over the snow",
+    "tags": [
+      "Telesat",
+      "Telesat GEO",
+      "Telesat Lightspeed",
+      "Debt Restructuring",
+      "CBCA"
+    ],
+    "excerpt": "Telesat's Nov. 18 offer gave GEO creditors $2.15B of 7.5% debt and 2.5% warrants; their Nov. 10 ask was $2.12B at 15% plus a 5% fee and 22.5% of the equity.",
+    "keyTakeaways": [
+      "Telesat's Nov. 18, 2026 proposal offered Telesat GEO creditors $1.073 billion each of senior and junior takeback debt at 7.50%, plus seven-year warrants for 2.5% of fully diluted TSAT equity struck at a $5 billion equity value.",
+      "The ad hoc lender group's Nov. 10 proposal asked for $1.061 billion in each tranche at 15%, a 5% upfront PIK fee, non-call for life, a pledge on 100% of Lightspeed equity and penny warrants for 22.5% of TSAT.",
+      "Telesat said on Dec. 21 that no agreement on material terms has been reached; the lenders' standstill on enforcement runs through Jan. 18, 2027."
+    ],
+    "body": [
+      "Telesat Corporation (Nasdaq and TSX: TSAT) and the creditors of its Telesat GEO unit are far apart on price, and the standstill that keeps the lenders from enforcing runs only through Jan. 18, 2027. A disclosure statement Telesat furnished to the SEC on Form 6-K on Dec. 21, 2026 made public the last offers each side exchanged in November, and said the parties \"have not reached an agreement on the material terms\" of any transaction.",
+      "The filing names Silver Point Finance, Sound Point Luna and GoldenTree Asset Management as the parties to Nov. 27 confidentiality agreements; they hold or manage holders of Telesat GEO's term loans, secured notes and unsecured notes, with Paul, Weiss as counsel. Both term sheets use the same structure: a CBCA exchange giving participating debtholders two tranches of new takeback debt plus an equity component.",
+      "The sizes are close; the price is not. Telesat's Nov. 18 offer (Exhibit A) put $1.073 billion in each tranche, $2.146 billion in total, at 7.50%: 3.00% cash and 4.50% PIK toggle on the senior piece, all PIK toggle on the junior piece, with no fees and seven-year maturities. The lenders' Nov. 10 proposal (Exhibit B) asked for $1.061 billion in each tranche, $2.122 billion in total, at 15%, plus a 5% upfront PIK fee added to principal. On equity, Telesat offered seven-year warrants for 2.5% of fully diluted TSAT parent equity struck at a $5 billion equity value; the lenders asked for penny warrants for 22.5%.",
+      "Collateral and call terms also diverge. Telesat offered liens on GEO assets including a first-priority pledge on the 38% of Lightspeed equity held by GEO, plus a parent guarantee backed by another 10%, for liens on 48% of the LEO equity, with par calls after two years. The lenders want a pledge on 100% of Lightspeed equity and non-call for life. By AerospaceQuant's simple first-year arithmetic, the lenders' terms carry about $334 million a year of interest on $2.228 billion after the fee, against about $161 million under Telesat's offer.",
+      "Telesat said on Nov. 16 that its term loans and certain secured notes mature Dec. 6, 2026, and that it agreed to keep paying interest during the standstill. Both filings list among Telesat's risks the outcome of litigation related to Telesat GEO's debt and \"the 62% equity distribution\"; the filings reviewed here do not describe that dispute further.",
+      "The stakes include the LEO business. Telesat said on Oct. 29 that Lightspeed is fully funded, now planned at 225 satellites, with high-latitude commercial service expected around the end of the first quarter of 2028. Third-quarter adjusted EBITDA absorbed C$25 million of debt refinancing costs."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Telesat GEO exchange terms: Telesat's Nov. 18, 2026 offer vs the ad hoc lender group's Nov. 10, 2026 proposal. Source: Telesat Form 6-K, Exhibit 99.2, Exhibits A and B (Dec. 21, 2026). US$.",
+          "headers": [
+            "Term",
+            "Telesat (Nov. 18)",
+            "Lenders (Nov. 10)"
+          ],
+          "rows": [
+            [
+              "Senior takeback debt",
+              "$1,073M, 7.50% (3.00% cash / 4.50% PIK toggle)",
+              "$1,061M, 15% (6% cash / 9% PIK to 2029; cash from 2030)"
+            ],
+            [
+              "Junior takeback debt",
+              "$1,073M, 7.50% PIK toggle",
+              "$1,061M, 15% PIK to 2030; cash from 2031"
+            ],
+            [
+              "Fees",
+              "None",
+              "5% upfront PIK fee on each tranche"
+            ],
+            [
+              "Maturity / call",
+              "7 years; non-call 2 years, par after",
+              "7 years; non-call for life"
+            ],
+            [
+              "Lightspeed collateral",
+              "38% held by GEO plus 10% via parent (48%)",
+              "100% of Lightspeed equity"
+            ],
+            [
+              "Equity",
+              "7-year warrants for 2.5% of TSAT at $5B equity value",
+              "Penny warrants for 22.5% of TSAT"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Telesat Form 6-K Exhibit 99.2: Disclosure Statement with Exhibits A and B (Dec. 21, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845840/000121390026131113/ea031605401ex99-2.htm"
+      },
+      {
+        "label": "Telesat Form 6-K Exhibit 99.1: press release on GEO lender negotiations (Dec. 21, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845840/000121390026131113/ea031605401ex99-1.htm"
+      },
+      {
+        "label": "Exhibit A image: Telesat's Nov. 18, 2026 term sheet",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845840/000121390026131113/ea031605401_ex99-2img1.jpg"
+      },
+      {
+        "label": "Exhibit B image: lender SteerCo proposal of Nov. 10, 2026",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845840/000121390026131113/ea031605401_ex99-2img2.jpg"
+      },
+      {
+        "label": "Telesat Form 6-K Exhibit 99.1: standstill arrangement with GEO lenders (Nov. 16, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845840/000121390026121821/ea031273301ex99-1.htm"
+      },
+      {
+        "label": "Telesat Form 6-K Exhibit 99.1: Q3 2026 results (Oct. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1845840/000121390026113528/ea030974901ex99-1.htm"
+      }
+    ],
+    "image": "/images/telesat-offers-geo-lenders-2-5-pct-equity-as-creditors-seek-22-5-pct-and-15-pct-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "mitsubishi-electric-invests-in-starlab-space-to-pursue-station-resupply",
+    "title": "Mitsubishi Electric Invests in Starlab Space to Pursue Station Resupply",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-24T13:50:00Z",
+    "date": "2026-12-24",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "An uncrewed cylindrical cargo spacecraft with solar array wings approaching a large white cylindrical space station module in low Earth orbit, blue Earth and cloud bands below, sunlight glinting off the hull, a robotic arm extended from the station, photorealistic, no people, no text, no logos",
+    "imageAlt": "Illustration: an uncrewed cargo spacecraft approaching a cylindrical commercial space station module above Earth",
+    "tags": [
+      "Mitsubishi Electric",
+      "Starlab Space",
+      "Voyager Technologies",
+      "Commercial Space Station",
+      "HTV-X",
+      "On-Orbit Servicing"
+    ],
+    "excerpt": "Mitsubishi Electric took an undisclosed stake in Starlab Space and became a strategic partner, aiming at post-ISS station resupply and on-orbit servicing.",
+    "keyTakeaways": [
+      "Mitsubishi Electric said on Dec. 23, 2026 it made an equity investment of undisclosed size in Starlab Space LLC and became a strategic partner.",
+      "The company aims to join commercial station resupply as a Japanese company, drawing on its HTV and HTV-X cargo spacecraft work, and to develop on-orbit servicing with Starlab's partners; no resupply contract was announced.",
+      "Voyager Technologies owned 61.1% of Starlab as of Sept. 30, 2026, per its 10-Q; other shareholders include Airbus, Mitsubishi Corporation, MDA Space, Palantir and Space Applications Services."
+    ],
+    "body": [
+      "Mitsubishi Electric has made an equity investment in Starlab Space LLC, the Houston-based joint venture developing a commercial space station to follow the International Space Station, and becomes a strategic partner, the Japanese company said in release DS No.2619 on Dec. 23, 2026. Neither company disclosed the amount.",
+      "Mitsubishi Electric said it aims to take part, as a Japanese company, in supplying cargo to commercial space stations after the ISS retires, which it said is planned for around 2030. It is drawing on its work developing and building the HTV (Kounotori) cargo spacecraft and the new HTV-X. The release describes this as a goal, not a contract: no resupply award was announced.",
+      "The company also plans to work with Starlab and Starlab's strategic partners on on-orbit servicing, including refueling, inspection, repair and parts replacement. It said it will apply results from its orbital transfer vehicle (OTV) development under Japan's Space Strategy Fund and work with partners in areas such as robotics to speed development of spacecraft that can offer a range of on-orbit services.",
+      "Starlab confirmed the deal in its own Dec. 23 release. \"Together with our longstanding partner Mitsubishi Corporation, their investment strengthens the global team building Starlab and expands opportunities for Japanese industry and researchers in low Earth orbit beyond the ISS,\" Starlab CEO Marshall Smith said. Masahiko Arai, group president of Defense and Space Systems at Mitsubishi Electric, said the company expects to contribute to commercial stations and related in-orbit services.",
+      "Starlab describes itself as a joint venture among Voyager Technologies (NYSE: VOYG), Airbus, Mitsubishi Corporation, MDA Space, Palantir Technologies and Space Applications Services, with strategic partners including Hilton, Journey, Northrop Grumman and The Ohio State University. Voyager's 10-Q for the quarter ended Sept. 30, 2026 puts its stake at 61.1%; Voyager controls three of the JV's five board seats and consolidates Starlab. Mitsubishi Electric's release says Starlab is one of four companies selected for Phase 1 of NASA's Commercial Low Earth Orbit Destinations program.",
+      "Voyager also won a NASA contract this week, an award of about $160 million to land a Northrop Grumman Moon Base demonstration payload by 2029 (/news/nasa-awards-voyager-160m-to-land-northrop-moon-base-demo-by-2029/). Track upcoming station cargo and crew flights in the AerospaceQuant launch manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Together with our longstanding partner Mitsubishi Corporation, their investment strengthens the global team building Starlab and expands opportunities for Japanese industry and researchers in low Earth orbit beyond the ISS.",
+          "attribution": "Marshall Smith",
+          "role": "CEO, Starlab Space"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mitsubishi Electric release DS No.2619: investment in Starlab Space (Dec. 23, 2026, Japanese)",
+        "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/1223_ds/"
+      },
+      {
+        "label": "Mitsubishi Electric release DS No.2619, full text PDF (Japanese)",
+        "url": "https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1223_ds.pdf"
+      },
+      {
+        "label": "Starlab Space: Starlab Announces Strategic Investment From Mitsubishi Electric (Dec. 23, 2026)",
+        "url": "https://starlab-space.com/press-releases/starlab-announces-strategic-investment-from-mitsubishi-electric/"
+      },
+      {
+        "label": "Voyager Technologies Form 10-Q for the quarter ended Sept. 30, 2026 (Note 16, Joint Venture)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1788060/000162828026069548/voyg-20260930.htm"
+      }
+    ],
+    "image": "/images/mitsubishi-electric-invests-in-starlab-space-to-pursue-station-resupply-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "trident-ii-d5-passes-200-successful-launches-in-pacific-test-flights",
+    "title": "Navy's Trident II D5 Passes 200 Successful Launches in Pacific Tests",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-24T13:45:00Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/trident-ii-d5-passes-200-successful-launches-in-pacific-test-flights.jpg",
+    "imageAlt": "An unarmed Trident II D5 Life Extension missile rises from the ocean after launch from an Ohio-class submarine off California",
+    "imageCredit": "U.S. Navy photo / PAE Strategic Systems Programs (public domain)",
+    "imageCreditUrl": "https://www.dvidshub.net/image/10176267/trident-ii-d5-surpasses-200-successful-launches-demonstrates-continued-readiness-nations-sea-based-deterrent",
+    "tags": [
+      "US Navy",
+      "Trident II D5",
+      "Strategic Systems Programs",
+      "SLBM",
+      "Nuclear Triad",
+      "Ohio-class"
+    ],
+    "excerpt": "Navy Strategic Systems Programs fired unarmed Trident II D5LE missiles from an Ohio-class submarine off California in December, taking the system to 201 successful launches.",
+    "keyTakeaways": [
+      "The Navy's PAE Strategic Systems Programs said on Dec. 22, 2026 that December test flights of unarmed Trident II D5 Life Extension missiles from an Ohio-class submarine off California took the system to 201 successful launches.",
+      "The flights were part of Follow-on Commander Evaluation Test-8 (FCET-8), a recurring scheduled test, and the Navy said they were not a response to world events; it did not say how many missiles flew or on which dates.",
+      "The count stood at 197 after four D5LE flights off Florida in September 2025; the D5's 2017 life extension keeps it in service into the 2040s."
+    ],
+    "body": [
+      "The U.S. Navy's Trident II D5 submarine-launched ballistic missile has passed 200 successful launches. The Navy's Portfolio Acquisition Executive (PAE) Strategic Systems Programs (SSP) said in a story posted on DVIDS on Dec. 22, 2026 that it conducted multiple scheduled test flights of unarmed Trident II D5 Life Extension (D5LE) missiles in December from an Ohio-class ballistic missile submarine off the coast of California, bringing the system's total to 201 successful launches.",
+      "The flights were part of Follow-on Commander Evaluation Test-8 (FCET-8). SSP said FCETs and other flight tests run on a recurring, scheduled basis to check the system's reliability and accuracy, and that these launches were not conducted in response to any ongoing world events. The Navy did not say how many missiles were fired or give launch dates. A Navy photo of one launch, released on DVIDS, lists Dec. 4 as the date it was taken.",
+      "Vice Adm. Douglas L. Williams, director of PAE SSP, credited the submarine force and SSP workforce, saying their work \"ensures that this most survivable leg of our nuclear triad is always ready.\"",
+      "The tally has moved since September 2025, when SSP said four unarmed D5LE missiles fired from an Ohio-class submarine off Florida's east coast from Sept. 17 to 21 brought the total to 197 successful flight test launches. By AerospaceQuant's arithmetic that leaves four successful launches between the two counts; the Navy has not said whether all of them came in the December series.",
+      "The D5 was developed in the 1980s, and a life-extension refresh completed in 2017 extended the system's service life into the 2040s, SSP said. It put submarine-launched ballistic missiles at about 70 percent of the U.S. deployed strategic nuclear capability, alongside the Air Force's ICBMs and nuclear-capable bombers in the triad.",
+      "What comes next was only sketched. In the September 2025 release, then-SSP director Vice Adm. Johnny R. Wolfe said the team was \"pushing ahead developing the next generation strategic weapon system to ensure the sea-based deterrence capability of tomorrow.\" Neither release named that system or gave a schedule. The other legs are in flux too: the Navy moved its ballistic missile submarines under a new U.S. 9th Fleet this month (/news/navy-stands-up-9th-fleet-with-6000-sailors-to-command-nuclear-deterrent/), and the Air Force's Sentinel ICBM now carries a $185 billion baseline estimate (/news/sentinel-icbm-cost-estimate-climbs-to-185-billion-air-force-targets-155b/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "The successful execution of this flight test effort is a testament to the U.S. Navy's unwavering commitment to national security and peace through strength.",
+          "attribution": "Vice Adm. Douglas L. Williams",
+          "role": "Director, PAE Strategic Systems Programs, U.S. Navy"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DVIDS: Trident II D5 Surpasses 200 Successful Launches, Demonstrates Continued Readiness of Nation's Sea-Based Deterrent (Shelby Thompson, PAE Strategic Systems Programs, Dec. 22, 2026)",
+        "url": "https://www.dvidshub.net/news/582056/trident-ii-d5-surpasses-200-successful-launches-demonstrates-continued-readiness-nations-sea-based-deterrent"
+      },
+      {
+        "label": "DVIDS: U.S. Navy photo of a Trident II D5LE launch off California during FCET-8 (Photo ID 10176267)",
+        "url": "https://www.dvidshub.net/image/10176267/trident-ii-d5-surpasses-200-successful-launches-demonstrates-continued-readiness-nations-sea-based-deterrent"
+      },
+      {
+        "label": "DVIDS: Successful Trident II D5 Life Extension (D5LE) Launches Demonstrate Continued Readiness of Nation's Sea-Based Deterrent (April Crew-Kelly, Strategic Systems Programs, Sept. 23, 2025)",
+        "url": "https://www.dvidshub.net/news/549038/successful-trident-ii-d5-life-extension-d5le-launches-demonstrate-continued-readiness-nations-sea-based-deterrent"
+      }
+    ]
+  },
+  {
     "slug": "hubble-tracks-young-star-siphoning-exoplanet-gas-at-250-miles-a-second",
     "title": "Hubble Tracks Young Star Siphoning Exoplanet Gas at 250 Miles a Second",
     "excerpt": "NASA Hubble ultraviolet observations show the young Sun-like star DS Tuc A magnetically funneling hydrogen off exoplanet DS Tucanae A b at up to 250 miles per second.",
