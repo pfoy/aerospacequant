@@ -1,5 +1,91 @@
 [
   {
+    "slug": "india-tells-parliament-starlink-met-security-rules-spectrum-still-pending",
+    "title": "India Tells Parliament Starlink Met Security Rules, Spectrum Still Pending",
+    "excerpt": "India's Ministry of Communications confirmed in a Dec. 24 written reply to the Rajya Sabha that Starlink, Jio Satellite, and OneWeb India demonstrated security compliance, while spectrum assignment remains pending.",
+    "category": "Space Business & Policy",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T08:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/india-starlink-parliament-spectrum.jpg",
+    "imageAlt": "SpaceX Starlink satellites deployed in low Earth orbit above the sunlit horizon",
+    "imageCredit": "Wikimedia Commons (Starlink / LEO satellite constellation)",
+    "tags": [
+      "Starlink",
+      "SpaceX",
+      "India",
+      "OneWeb",
+      "Jio Satellite",
+      "Satcom Regulation",
+      "Spectrum"
+    ],
+    "keyTakeaways": [
+      "Minister of State for Communications Pemmasani Chandra Sekhar told India's Rajya Sabha in a Dec. 24 written reply that Starlink Satellite Communications, OneWeb India, and Jio Satellite have demonstrated compliance with India's security and technical rules.",
+      "The Department of Telecommunications dismissed allegations of business obstruction, calling India's satellite authorization regime fair and non-discriminatory.",
+      "Commercial service launch remains on hold for all three nationwide Unified License (GMPCS) holders pending final licensing conditions and formal satellite spectrum assignment."
+    ],
+    "body": [
+      "India's Ministry of Communications confirmed to Parliament on Dec. 24, 2026, that SpaceX's Starlink has demonstrated its ability to meet the country's satellite security and technical compliance mandates, clearing a key regulatory hurdle even as commercial launch remains stalled awaiting spectrum allocation. In a written reply to the Rajya Sabha, India's upper house, Minister of State for Communications Pemmasani Chandra Sekhar stated that Starlink Satellite Communications Private Limited, OneWeb India Communications Private Limited, and Jio Satellite Communications Limited have all demonstrated compliance with prescribed requirements.",
+      "The parliamentary disclosure directly addressed lawmaker questions over whether domestic business interests were obstructing SpaceX's entry into the Indian broadband market. Sekhar reported that the Department of Telecommunications (DoT) reviewed the obstruction allegations and rejected them, maintaining that India's satellite authorization framework is fair and non-discriminatory across both domestic and foreign-backed applicants.",
+      "According to the ministry, all three operators were granted nationwide licenses to offer satellite communications across India after committing to foreign direct investment (FDI) rules as well as local security and technical mandates. An earlier parliamentary filing identified Starlink, OneWeb India, and Jio Satellite as holders of nationwide Unified Licenses carrying Global Mobile Personal Communication by Satellite (GMPCS) authorization.",
+      "While the Dec. 24 reply marks the government's formal parliamentary acknowledgment that Starlink's systems passed security demonstrations following SpaceX's Dec. 3 compliance disclosure, New Delhi stopped short of setting a commercial service start date. All three licensed providers must still satisfy remaining administrative licensing conditions and wait for formal satellite spectrum assignment before selling broadband plans to Indian consumers and enterprises.",
+      "The spectrum bottleneck remains the decisive gating item in one of the world's largest untapped satellite broadband markets. Starlink separately applied earlier this month for two-year experimental spectrum to test locally manufactured user terminals in India, underscoring SpaceX's push to align hardware localization with DoT's final spectrum allocation timetable."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "India Satellite Broadband Licensing & Compliance Status (Dec. 24, 2026)",
+          "headers": [
+            "Licensed Operator",
+            "License Status",
+            "Security Compliance",
+            "Commercial Launch Blocker"
+          ],
+          "rows": [
+            [
+              "Starlink Satellite Communications Pvt. Ltd.",
+              "Nationwide Unified License (GMPCS)",
+              "Demonstrated (confirmed Dec. 24)",
+              "Spectrum assignment & final conditions"
+            ],
+            [
+              "OneWeb India Communications Pvt. Ltd.",
+              "Nationwide Unified License (GMPCS)",
+              "Demonstrated (confirmed Dec. 24)",
+              "Spectrum assignment & final conditions"
+            ],
+            [
+              "Jio Satellite Communications Ltd.",
+              "Nationwide Unified License (GMPCS)",
+              "Demonstrated (confirmed Dec. 24)",
+              "Spectrum assignment & final conditions"
+            ]
+          ],
+          "source": "India Ministry of Communications Rajya Sabha Reply / The Tribune / TMC Insight (Dec. 24, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The Department of Telecommunications (DoT) has examined the allegations and clarified that India's regulatory framework for authorising satellite communication services is fair and non-discriminatory.",
+          "attribution": "India Ministry of Communications, Written Reply to the Rajya Sabha (Dec. 24, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Tribune: Govt Says Satellite Internet Rules Fair to All Amid Questions Over Starlink Entry (Dec. 24, 2026)",
+        "url": "https://www.tribuneindia.com/news/business/govt-says-satellite-internet-rules-fair-to-all-amid-questions-over-starlinks-entry/"
+      },
+      {
+        "label": "TMC Insight: India Confirms Starlink Can Meet Satellite Security Rules (Dec. 24, 2026)",
+        "url": "https://insight.tmcnet.com/insight/india-confirms-starlink-can-meet-satellite-security-rules-d42b2d"
+      }
+    ]
+  },
+  {
     "slug": "ana-to-equip-boeing-787-fleet-with-free-spacex-starlink-wi-fi-from-2028",
     "title": "ANA to Equip Boeing 787 Fleet With Free SpaceX Starlink Wi-Fi From 2028",
     "excerpt": "All Nippon Airways announced on Dec. 25 that it will install SpaceX Starlink LEO satellite Wi-Fi across its Boeing 787-8, 787-9, and 787-10 fleet starting in 2028, free across all cabin classes.",
