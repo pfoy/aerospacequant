@@ -1,5 +1,114 @@
 [
   {
+    "slug": "ana-to-equip-boeing-787-fleet-with-free-spacex-starlink-wi-fi-from-2028",
+    "title": "ANA to Equip Boeing 787 Fleet With Free SpaceX Starlink Wi-Fi From 2028",
+    "excerpt": "All Nippon Airways announced on Dec. 25 that it will install SpaceX Starlink LEO satellite Wi-Fi across its Boeing 787-8, 787-9, and 787-10 fleet starting in 2028, free across all cabin classes.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T05:50:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Desk",
+    "image": "/images/ana-boeing-787-starlink.jpg",
+    "imageAlt": "All Nippon Airways Boeing 787-9 Dreamliner (JA885A) taxiing on the runway",
+    "imageCredit": "Wikimedia Commons (ANA Boeing 787-9 JA885A)",
+    "tags": [
+      "ANA",
+      "SpaceX",
+      "Starlink",
+      "Boeing 787",
+      "Viasat",
+      "In-Flight Connectivity",
+      "LEO Satcom"
+    ],
+    "keyTakeaways": [
+      "All Nippon Airways (ANA) announced on Dec. 25, 2026, that it will begin installing SpaceX's Starlink LEO broadband across its domestic and international Boeing 787-8, 787-9, and 787-10 fleet starting in 2028.",
+      "Starlink connectivity will be offered free of charge across all cabin classes, supporting video streaming, online gaming, and gate-to-gate use where local regulations permit.",
+      "The rollout excludes 19 long-haul international 787-9s already assigned to Viasat under ANA's 43-aircraft multi-provider plan targeting free high-speed Wi-Fi on over 80% of its international fleet by end-2030."
+    ],
+    "body": [
+      "All Nippon Airways (ANA) announced on Dec. 25, 2026, that it will equip its flagship domestic and international Boeing 787 fleet with SpaceX's Starlink low-Earth-orbit satellite internet service starting sequentially in 2028. The rollout covers ANA's 787-8, 787-9, and 787-10 variants and will provide high-speed, low-latency connectivity free of charge across every cabin class.",
+      "Under the Starlink deployment, passengers will be able to stream video, play online games, and post in real time from boarding to disembarkation, subject to regulatory rules at destination airports that can require switching connectivity on five minutes after takeoff and off five minutes before landing. The upgrade marks a major step up from ANA's legacy Panasonic and Inmarsat international 787 systems, which restrict free full internet to First and Business Class, limit Economy and Premium Economy passengers to free texting, and do not support video streaming in any cabin.",
+      "ANA's decision formalizes a dual-vendor satellite connectivity strategy rather than a full displacement of geostationary rival Viasat. The Starlink installation explicitly excludes long-haul international Boeing 787-9 aircraft previously earmarked for Viasat hardware. In August 2025, ANA began offering free all-class Viasat streaming on international Boeing 767-300ER jets under a 43-aircraft Viasat program spanning six 767-300ERs, 18 new-build Boeing 777-9 (777X) widebodies, and 19 long-haul 787-9s.",
+      "Combining Starlink retrofits on the broader 787 fleet with Viasat installations on its 767, 777-9, and select long-haul 787-9 aircraft supports ANA's target of offering free, all-class high-speed Wi-Fi across more than 80% of its international fleet by the end of 2030. On domestic routes, ANA has offered free Wi-Fi since April 2018 and added video streaming support in June 2025.",
+      "For SpaceX, winning Japan's largest full-service carrier deepens Starlink Aviation's foothold in Asia-Pacific widebody fleets. Earlier in 2026, Japan Airlines' low-cost subsidiary ZIPAIR became Japan's first Starlink airline, launching service on Feb. 26 and completing installations across all eight of its Boeing 787-8 aircraft by May 5."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "title": "ANA Dual-Vendor Satellite Wi-Fi Fleet Strategy (Starlink vs. Viasat)",
+          "headers": [
+            "Program Element",
+            "SpaceX Starlink (Announced Dec. 25, 2026)",
+            "Viasat (Launched Aug. 2025)"
+          ],
+          "rows": [
+            [
+              "Target Aircraft",
+              "Domestic & international Boeing 787-8, 787-9, 787-10",
+              "43 jets: 6x 767-300ER, 18x 777-9, 19x long-haul 787-9"
+            ],
+            [
+              "Rollout Start",
+              "Sequential installations beginning 2028",
+              "Entered service Aug. 5, 2025 (767-300ER)"
+            ],
+            [
+              "Passenger Pricing",
+              "Free across all cabin classes",
+              "Free across all cabin classes"
+            ],
+            [
+              "Capabilities",
+              "Video streaming, online gaming, gate-to-gate (where permitted)",
+              "High-speed browsing & video streaming"
+            ],
+            [
+              "Fleet Target",
+              "Combined with Viasat to exceed 80% of international fleet by end-2030",
+              "Core long-haul widebody allocation excluded from Starlink"
+            ]
+          ],
+          "source": "Aviation Wire / Sky-Budget / ANA Announcement (Dec. 25, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Japan Widebody Starlink and ANA Wi-Fi Milestones",
+          "items": [
+            {
+              "date": "Aug. 5, 2025",
+              "label": "ANA launches free all-class Viasat streaming Wi-Fi on international Boeing 767-300ER aircraft."
+            },
+            {
+              "date": "Feb. 26 - May 5, 2026",
+              "label": "JAL subsidiary ZIPAIR launches Starlink and completes retrofits across all eight of its Boeing 787-8s."
+            },
+            {
+              "date": "Dec. 25, 2026",
+              "label": "ANA announces SpaceX Starlink rollout for its domestic and international Boeing 787-8, 787-9, and 787-10 fleet."
+            },
+            {
+              "date": "2028 - End-2030",
+              "label": "Sequential Starlink 787 installations begin in 2028 toward ANA's >80% free high-speed international fleet target."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviation Wire: ANA to Introduce Starlink on Boeing 787 Fleet Starting 2028 (Dec. 25, 2026)",
+        "url": "https://www.aviationwire.jp/archives/357291"
+      },
+      {
+        "label": "Sky-Budget: ANA to Roll Out SpaceX Starlink on Boeing 787 Aircraft From 2028 (Dec. 25, 2026)",
+        "url": "https://sky-budget.com/2026/12/25/ana-to-begin-rolling-out-spacexs-starlink-on-boeing-787-aircraft-starting-in-2028/"
+      }
+    ]
+  },
+  {
     "slug": "ukraine-launches-7-8m-turbojet-grants-and-600-kmh-interceptor-drone-bar",
     "title": "Ukraine Launches $7.8M Turbojet Grants and 600 km/h Interceptor Drone Bar",
     "excerpt": "Ukraine's Ministry of Defence and Brave1 cluster opened 70/30 co-financed grants up to UAH 350 million ($7.8M) for domestic turbojet engines while raising interceptor drone speed requirements to 600+ km/h.",
