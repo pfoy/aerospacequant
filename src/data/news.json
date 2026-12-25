@@ -1,5 +1,105 @@
 [
   {
+    "slug": "boeing-fourth-t-7a-reaches-randolph-10-jets-short-of-2027-ioc-goal",
+    "title": "Boeing's Fourth T-7A Reaches Randolph, 10 Jets Short of 2027 IOC Goal",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-25T23:20:34Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/boeing-fourth-t-7a-reaches-randolph-10-jets-short-of-2027-ioc-goal.jpg",
+    "imageAlt": "A white T-7A Red Hawk trainer with red tails lifts off the runway during a touch-and-go at Joint Base San Antonio-Randolph, Texas",
+    "excerpt": "The fourth T-7A Red Hawk reached JBSA-Randolph on Dec. 16 with AETC's commander aboard. The Air Force needs 14 there for an August 2027 IOC its commander calls at risk.",
+    "keyTakeaways": [
+      "Boeing delivered the fourth T-7A Red Hawk to Joint Base San Antonio-Randolph, Texas, on Dec. 16, 2026; AETC commander Lt. Gen. Clark Quinn flew the ferry flight from St. Louis, and Boeing announced it Dec. 18.",
+      "The Air Force is targeting initial operational capability in August 2027, which requires 14 aircraft and 14 qualified instructor pilots at Randolph; Quinn said in November there is risk to making that date.",
+      "The program of record is 351 T-7As and 46 ground-based training systems; the fiscal 2027 request buys 23 jets, and the T-38s they replace will fly until 2037 or 2038."
+    ],
+    "body": [
+      "The U.S. Air Force needs 14 T-7A Red Hawks at Joint Base San Antonio-Randolph, Texas, to declare initial operational capability (IOC) in August 2027, and it now has four. Boeing delivered the fourth on Wednesday, Dec. 16, 2026, when the jet was ferried from St. Louis with Lt. Gen. Clark Quinn, commander of Air Education and Training Command (AETC), and Lt. Col. Christopher McCool of the 99th Flying Training Squadron aboard, the company said in a Dec. 18 feature. That leaves 10 more jets to reach Randolph in about eight months, by AerospaceQuant's count.",
+      "The aircraft, known as APT-6, is the sixth T-7A delivered to the Air Force overall, because two engineering and manufacturing development jets went to Edwards Air Force Base, California, for flight testing, The Aviationist reported. Boeing said Quinn, a command pilot with more than 3,100 flight hours, praised the jet's ease of control. \"We are humbled Lt. Gen. Quinn commanded today's ferry flight from St. Louis,\" said Andy Adams, Boeing's T-7 programs vice president.",
+      "The first T-7A was delivered on Dec. 5, 2025 and inducted into service in January 2026, according to Boeing. The program passed Milestone C this year, and in May the Air Force awarded Boeing a $219 million contract for a first production lot of 14 aircraft with support equipment, spares and training systems, The Aviationist reported. Randolph is the first of five pilot training bases; Columbus Air Force Base, Mississippi, is next in fiscal 2027, followed by Laughlin, Vance and Sheppard between fiscal 2032 and 2035, The Aviationist reported at the first delivery.",
+      "Quinn has said the IOC date is not secure. On Nov. 16 he said \"there is risk to making that date,\" Air & Space Forces Magazine reported. AETC then had three T-7s, one of them not flying because it was being used to train maintainers, and eight pilots qualified to fly it, but no mission or instructor check yet. Besides 14 jets, IOC needs 14 qualified instructor pilots and enough testing to open the flight envelope, according to The Aviationist. The 99th's commander, Lt. Col. Michael Trott, said in December 2025 that the first Pilot Instructor Training students are projected for fall 2027.",
+      "Safety work continues. On Oct. 7, a high-speed sled test at Holloman Air Force Base, New Mexico, put the escape system through a 550-knot ejection scenario with a modified canopy-fracturing pattern and ejection-seat sequencer; further engineering analysis was still required, The Aviationist reported. The jet earlier needed a flight-control software fix for wing rock, a roll instability at high angles of attack.",
+      "The Air Force plans 351 T-7As and 46 ground-based training systems. Its fiscal 2027 request includes 23 jets, with projections ramping to 60 a year by 2030, Air & Space Forces Magazine reported. Until then the 490 T-38C Talons, which Quinn said are mission capable only half the time, will keep flying until 2037 or 2038.",
+      "Boeing's annual financials, including backlog, are on our Defense Primes tracker at /defense/ba/."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "T-7A Red Hawk milestones (Boeing, The Aviationist, Air & Space Forces Magazine)",
+          "headers": [
+            "Date",
+            "Milestone",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Dec 5, 2025",
+              "First T-7A delivered to Randolph",
+              "Assigned to the 99th Flying Training Squadron"
+            ],
+            [
+              "Jan 2026",
+              "First jet inducted into service",
+              "Per Boeing"
+            ],
+            [
+              "May 2026",
+              "Low-rate initial production; Lot 1 award",
+              "$219M for 14 aircraft plus support"
+            ],
+            [
+              "Oct 7, 2026",
+              "Escape-system sled test, Holloman AFB",
+              "550-knot ejection scenario"
+            ],
+            [
+              "Dec 16, 2026",
+              "Fourth jet (APT-6) reaches Randolph",
+              "Sixth T-7A delivered to the Air Force overall"
+            ],
+            [
+              "Aug 2027",
+              "IOC target",
+              "14 jets and 14 instructor pilots at Randolph"
+            ],
+            [
+              "FY2027",
+              "Deliveries to Columbus AFB begin",
+              "Second of five training bases"
+            ],
+            [
+              "Program of record",
+              "Planned fleet",
+              "351 T-7As, 46 ground-based training systems"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boeing: T-7A delivery takes flight with Air Force training commander in the cockpit (Dec. 18, 2026)",
+        "url": "https://www.boeing.com/features/2026/12/t-7a-delivery-takes-flight-with-air-force-training-commander-in-the-cockpit"
+      },
+      {
+        "label": "The Aviationist: Fourth T-7A Red Hawk arrives at Randolph as questions remain over training readiness (Dec. 21, 2026)",
+        "url": "https://theaviationist.com/2026/12/21/fourth-t-7a-red-hawk-arrives-at-randolph/"
+      },
+      {
+        "label": "Air & Space Forces Magazine: Trainees will fly T-38s another decade while T-7 matures (Nov. 16, 2026)",
+        "url": "https://www.airandspaceforces.com/aetc-boss-t-38-late-2030s-t-7/"
+      },
+      {
+        "label": "The Aviationist: First T-7 Red Hawk delivered to JB San Antonio-Randolph (Dec. 6, 2025)",
+        "url": "https://theaviationist.com/2025/12/06/first-t-7-red-hawk-delivered-jb-san-antonio-randolph/"
+      }
+    ],
+    "imageCredit": "U.S. Air Force photo by Benjamin Faske (public domain)",
+    "imageCreditUrl": "https://www.dvidshub.net/image/10168493"
+  },
+  {
     "slug": "fcc-bars-imports-of-nine-dji-white-label-drone-brands-and-xag",
     "title": "FCC Bars Imports and Sales of Nine DJI White-Label Drone Brands and XAG",
     "excerpt": "FCC Public Notice DA 26-1374 stops imports and marketing of DJI-linked drones and cameras from nine brands plus XAG, 60 days after Federal Register publication. Owners can keep flying.",
