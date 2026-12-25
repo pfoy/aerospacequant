@@ -2176,20 +2176,21 @@
   },
   {
     "slug": "air-force-museum-confirms-nasa-request-to-evaluate-sr-71-components",
-    "title": "Air Force Museum Confirms NASA Request to Evaluate SR-71 Components",
+    "title": "NASA Team Took SR-71 Support Gear From Castle Museum, Chairman Says",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-23T22:19:00Z",
-    "readTime": "2 min read",
+    "readTime": "3 min read",
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "A black Mach 3 reconnaissance jet with a long chined fuselage and twin canted tails parked on a polished concrete floor inside a dim museum hangar, soft overhead spotlights, a few inspection stands beside the engine nacelles, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no insignia, no flags, no people, no named landmarks.",
     "imageAlt": "Illustration: a black SR-71-style reconnaissance jet parked under spotlights in a museum hangar, with inspection stands beside its engines",
-    "excerpt": "The National Museum of the U.S. Air Force told The War Zone it is working with NASA on a request to evaluate SR-71 parts. NASA has not said what the parts are for.",
+    "excerpt": "Castle Air Museum's chairman says a NASA team inspected its SR-71 before Thanksgiving and took ground support equipment. NASA still has not said what the parts are for.",
     "keyTakeaways": [
-      "The National Museum of the U.S. Air Force told The War Zone it is coordinating with NASA on a NASA request to identify and evaluate selected SR-71 components and ground support equipment.",
-      "No NASA solicitation, letter or parts list has been published, and the article reports no NASA response to its request for comment.",
-      "The War Zone reads the request as more evidence of a Blackbird revival; NASA has not confirmed any plan to fly an SR-71 again."
+      "Castle Air Museum chairman Clay Garrison told The War Zone a NASA team visited before Thanksgiving and took some SR-71 ground support equipment, though nothing from the aircraft itself.",
+      "The National Museum of the U.S. Air Force had already confirmed it is coordinating with NASA on a request to identify and evaluate selected SR-71 components.",
+      "NASA has published no statement or parts list; Isaacman answered questions on X with a Star Wars line, per The War Zone, and Garrison said NASA will give details soon."
     ],
     "body": [
+      "Update (Dec. 25, 2026): A second museum has now described a NASA visit on the record. Retired Air Force Maj. Gen. Clay Garrison, chairman of the Castle Air Museum in California, told The War Zone in a reply published December 25 that a NASA team visited \"just prior to the Thanksgiving holiday,\" inspected the museum's SR-71 and its parts inventory, found \"nothing of interest on the aircraft,\" but \"did take some ground support equipment\" from its boxes of SR-71 parts. Castle's Blackbird is on loan from the National Museum of the U.S. Air Force, and Garrison said that museum told Castle after Isaacman's September visit to give the NASA team all the access it required. He said NASA \"will be providing details of the exact nature of these visits soon.\" The War Zone also reported that NASA Administrator Jared Isaacman, asked about its story on X, replied with the Star Wars line \"Everything is proceeding as I have foreseen.\" NASA has still published no statement, solicitation or parts list explaining the visits.",
       "NASA has asked the National Museum of the U.S. Air Force to help it look over SR-71 Blackbird parts, The War Zone reported on December 23, 2026. In a statement to the outlet, the museum said it \"is coordinating with NASA regarding its request to identify and evaluate selected SR-71 aircraft components,\" a request that also covers ground support equipment. The museum referred questions about NASA's project to NASA Public Affairs.",
       "That statement is the only on-record confirmation. The War Zone, in an article by editor-in-chief Tyler Rogoway, said it contacted every museum with an SR-71 on display to ask whether NASA had requested components and why, but it reported a reply only from the Air Force museum. No NASA solicitation, letter to museums or parts list has been made public, and AerospaceQuant found none. NASA has not said which parts it wants, how many, from which other museums, or what it plans to do with them. The War Zone said it asked NASA for comment; its article reports no response.",
       "The revival angle is The War Zone's reading, not a NASA statement. The outlet ties the request to several earlier signs: SR-71 tail number 844, which last flew for NASA in 1999 and was displayed at NASA's Armstrong Flight Research Center in Edwards, California, disappeared from display earlier this year; former Blackbird crews and staff say NASA has contacted key people about a possible return to flight; and NASA Administrator Jared Isaacman showed a rendering with an SR-71-like silhouette in a September presentation, which NASA re-shared in a year-end video now labeled \"generated content.\"",
@@ -2198,9 +2199,9 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
-          "caption": "SR-71 parts request: what is on record and what is not (as of Dec. 23, 2026)",
+          "caption": "SR-71 parts request: what is on record and what is not (as of Dec. 25, 2026)",
           "headers": [
             "Item",
             "Status",
@@ -2211,6 +2212,11 @@
               "NASA request to identify and evaluate selected SR-71 components and ground support equipment",
               "Confirmed by the Air Force museum",
               "Museum statement to The War Zone"
+            ],
+            [
+              "NASA team visit to Castle Air Museum before Thanksgiving; took some SR-71 ground support equipment",
+              "Confirmed by the museum's chairman",
+              "Castle Air Museum statement to The War Zone (Dec. 25)"
             ],
             [
               "Which parts, how many, from which other museums",
@@ -2224,7 +2230,7 @@
             ],
             [
               "NASA comment",
-              "None reported",
+              "No statement; Isaacman replied on X with a Star Wars quote, per The War Zone",
               "The War Zone"
             ],
             [
@@ -2238,12 +2244,17 @@
     ],
     "sources": [
       {
+        "label": "The War Zone: NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report (Dec. 25, 2026)",
+        "url": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report"
+      },
+      {
         "label": "The War Zone: NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow (Dec. 23, 2026)",
         "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request"
       }
     ],
     "image": "/images/air-force-museum-confirms-nasa-request-to-evaluate-sr-71-components-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-25T21:26:21Z"
   },
   {
     "slug": "saronic-prototyping-marine-narco-sub-drone-to-haul-18000-pounds",
