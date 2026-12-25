@@ -1,5 +1,119 @@
 [
   {
+    "slug": "fcc-bars-imports-of-nine-dji-white-label-drone-brands-and-xag",
+    "title": "FCC Bars Imports and Sales of Nine DJI White-Label Drone Brands and XAG",
+    "excerpt": "FCC Public Notice DA 26-1374 stops imports and marketing of DJI-linked drones and cameras from nine brands plus XAG, 60 days after Federal Register publication. Owners can keep flying.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-25T18:40:41Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "Illustration: stacked cardboard shipping cartons of small consumer drones on pallets in a dim customs warehouse",
+    "imagePrompt": "Photorealistic interior of a dim customs warehouse at night, stacked unmarked cardboard cartons and a few open boxes holding small gray folding quadcopter drones on wooden pallets, a yellow forklift parked to one side, cool overhead light, no people, no text, no logos.",
+    "tags": [
+      "FCC",
+      "DJI",
+      "XAG",
+      "Drones",
+      "UAS",
+      "Covered List",
+      "Department of War",
+      "FY2025 NDAA"
+    ],
+    "keyTakeaways": [
+      "FCC Public Notice DA 26-1374, released December 22, 2026 in PS Docket 26-184, bars importing and marketing previously authorized equipment from nine DJI white-label brands and foreign-made XAG drones and parts, 60 days after Federal Register publication.",
+      "The FCC found DJI has substantial responsibility or control over the nine brands' devices, citing DJI logos in their FCC filings, a shared FCC Registration Number, DJI code and a DJI staffer's name in Xtra's file data.",
+      "Federal government use, commercial testing and product development are exempt, and owners can keep flying and repairing drones they already bought; the FCC says it did not reassess the security risk and relied on the Department of War determination."
+    ],
+    "body": [
+      "Sixty days after it appears in the Federal Register, an FCC order will bar the import and marketing of previously authorized drones and cameras from nine brands the FCC calls DJI White-Label Entities, along with foreign-made drones and critical components from Chinese agricultural drone maker XAG. The FCC's Public Safety and Homeland Security Bureau and Office of Engineering and Technology released the order, Public Notice DA 26-1374 in PS Docket 26-184, on December 22, 2026, one year to the day after foreign-produced drones and DJI equipment were added to the Covered List. DroneXL reported the notice had not been published in the Federal Register as of December 23. The ban covers advertising, distribution and sale, including stock already in inventory.",
+      "The nine brands are Anzu Robotics, Cogito Tech, Fikaxo Technology, Lyno Dynamics, Skyhigh Tech, Spatial Hover, SZ Knowact Robot Technology, WaveGo Tech and Xtra Technology. The FCC found that their devices are \"produced by\" DJI because, under the totality of the circumstances, DJI exercises substantial responsibility or control over their design, development, manufacture or assembly. That makes them equipment listed in section 1709 of the FY2025 NDAA. Spatial Hover filed an antenna document titled \"DJI Antenna Datasheet\" with a June 2021 revision, before the company existed. Skyhigh Tech shares DJI's FCC Registration Number. A person who signs DJI's FCC letters from a dji.com address appears as the author in the file data of an Xtra attestation. Several footnotes cite DroneXL's 2025 reporting.",
+      "Federal government use, commercial testing and product development are exempt. Owners can keep flying already-purchased drones and repair them with identical parts where otherwise lawful, but the FCC said repair is not a license to import covered replacement components. Software and firmware fixes stay allowed under an OET waiver extended through at least January 1, 2029.",
+      "The bureaus had proposed a 30-day deadline in July and August. XAG and the Pennsylvania Drone Association asked for at least 180 days and Volitant Technologies for a 12-month sell-through, while Ceres Air, Elevon and Exedy urged 10 days for some agricultural drones. The FCC settled on 60.",
+      "XAG was the only named company to file comments, and the FCC rejected each of its arguments, including that it was singled out among foreign drone makers. The FCC said XAG's covered status rests on foreign production, which XAG conceded, and that its failure to keep a U.S. agent for service of process could justify singling it out anyway. XAG had sought more time to answer an FCC inquiry pending a ruling from China's Ministry of Commerce. Citing the eFlight Registry, the FCC counted 1,066 XAG aircraft as of December 15, about 9.0% of the 11,780 registered agricultural drones in that database, which covers only drones over 55 pounds or flown under FAA waivers. Distributor Airstrike Ag reported 1,755 installed drones and 1,000 unsold.",
+      "Only two commenters disputed the DJI link. Volitant challenged the case against Skyhigh's Talos T60X, and the FCC pointed to the shared registration number and photos from ADI of DJI-branded batteries and a charger shipped with the drone. Patrick Gardella challenged the Skyrover X1 finding; the FCC agreed look-alike design alone can reflect competition but cited reported DJI hardware, transmission signatures and software ties.",
+      "The FCC said it did not independently reassess the security risk. It relied on the December 2025 National Security Determination and a November 13, 2026 Department of War memorandum stating that DoW found the equipment an unacceptable risk. DJI's petition for reconsideration and Autel's application for review remain pending, and the FCC's power to restrict existing authorizations is under challenge in Hikvision USA v. FCC at the D.C. Circuit. The bureaus first used the procedure in PS Docket 26-72, whose prohibitions took effect July 16, 2026. A separate July 21 proposal on heavy, spray and thermal drones, which the FCC says covers all XAG models, is still open."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Companies covered by FCC DA 26-1374 and the evidence the FCC cites",
+          "headers": [
+            "Company",
+            "Products / FCC IDs named",
+            "Key evidence cited by the FCC"
+          ],
+          "rows": [
+            [
+              "Anzu Robotics",
+              "Raptor and Raptor T (2BBYS-RAPTOR, 2BBYS-RRC01)",
+              "DJI logo in internal photos; licenses DJI Mavic 3 Enterprise design; DJI firmware; report DJI is paid per drone (Anzu denies royalties)"
+            ],
+            [
+              "Cogito Tech",
+              "Specta drones (2BCHV-TQFDUB1, -TQFDUB2, -GL3323)",
+              "DJI logo in FCC filing; code lists DJI as maker; own site calls Specta Mini \"a licensed derivative of the DJI Mini 2 SE\""
+            ],
+            [
+              "Fikaxo Technology",
+              "2BRQB-FKABZF, 2BRQB-YZABFI",
+              "Reported DJI hardware, firmware and OcuSync signatures; E1 listing vanished and reappeared under Spatial Hover"
+            ],
+            [
+              "Lyno Dynamics",
+              "2BQ98-LD2202508, -LD220RC, -LD220RD",
+              "DJI logo in filings, some also referencing \"SKYHIGH\""
+            ],
+            [
+              "Skyhigh Tech",
+              "Talos T60X (2BLZI-T60X2411, -YKBP22411)",
+              "DJI logo; controllers labeled \"DJI RC Plus 2\"; shares DJI's FCC Registration Number; DJI-branded batteries shipped"
+            ],
+            [
+              "Spatial Hover",
+              "E and T Series (2BQAI-S3T, 2BQAI-NRC01)",
+              "Test photos show \"Customer DJI\"; \"DJI Antenna Datasheet\" revised June 2021, before the company was incorporated"
+            ],
+            [
+              "SZ Knowact",
+              "Skyrover X1 (2BMUV-ARDCF25, -AUDAFV25)",
+              "Reported DJI hardware and OcuSync signatures; SkyRover app held DJI code and URLs"
+            ],
+            [
+              "WaveGo Tech",
+              "2BPFE-DD001, 2BPFE-RC001",
+              "Reported OcuSync signatures; filings list applicant as both WaveGo and SZ Knowact"
+            ],
+            [
+              "Xtra Technology",
+              "Muse, Edge, Edge Pro cameras (seven 2BQH2-XCAM IDs)",
+              "DJI model nameplates, others removed or covered in test photos; DJI code in app; same signatories as DJI filings"
+            ],
+            [
+              "XAG",
+              "All UAS and parts under grantee code 2A46G",
+              "Foreign production, conceded by XAG; separate lapse in U.S. agent for service of process"
+            ]
+          ],
+          "source": "FCC Public Notice DA 26-1374, PS Docket 26-184 (Dec. 22, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCC Public Notice DA 26-1374, PS Docket 26-184: prohibition on importation and marketing of certain covered UAS and section 1709 equipment (PDF)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf"
+      },
+      {
+        "label": "DroneXL: FCC bans DJI white-label drones and XAG imports (Dec. 23, 2026)",
+        "url": "https://dronexl.co/2026/12/23/fcc-bans-dji-white-label-drones-xag-imports/"
+      }
+    ],
+    "image": "/images/fcc-bars-imports-of-nine-dji-white-label-drone-brands-and-xag-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "eu-joint-arms-grants-leveraged-eur-11b-in-defense-buys-across-18-nations",
     "title": "EU Joint Arms Grants Leveraged EUR 11B in Defense Buys Across 18 Nations",
     "category": "Space Business & Policy",
