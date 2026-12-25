@@ -16669,20 +16669,22 @@
   },
   {
     "slug": "trump-tells-erdogan-turkey-fully-qualifies-for-f-35s-after-s-400-pledge",
-    "title": "Trump Tells Erdogan Turkey 'Fully Qualifies' for F-35s After S-400 Pledge",
+    "title": "Ankara Begins S-400 Disposal Process to Clear CAATSA and F-35 Hurdle",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-15T18:51:00Z",
     "readTime": "4 min read",
     "author": "AerospaceQuant Defense Desk",
     "imageAlt": "Illustration: a long-range surface-to-air missile launcher truck with raised canisters on a gravel pad at dusk, an unmarked stealth fighter flying overhead",
     "imagePrompt": "An unmarked olive-drab long-range surface-to-air missile launcher truck with four tall canisters raised at an angle, parked on a gravel pad in rolling dry steppe hills at dusk, and a single unmarked gray stealth fighter jet passing high overhead against a violet and amber sky, photorealistic, 16:9 landscape. No text, no letters, no numbers, no logos, no flags, no national insignia, no people, no named landmarks.",
-    "excerpt": "Trump told Erdogan on Dec. 15 at the G20 that Turkey \"fully\" qualifies for F-35s after a pledge to give up its S-400s. U.S. law still requires certification to Congress first.",
+    "excerpt": "Turkey's Defense Ministry confirmed it has begun relinquishing its Russian S-400 air defense systems, with Turkish media reporting a 25-to-45-day shipment to Indonesia to clear CAATSA sanctions and F-35 legal blocks.",
     "keyTakeaways": [
-      "President Trump told Turkish President Erdogan on Dec. 15, 2026, at the G20 summit at Trump National Doral Miami, that Turkey's F-35s are \"all set to go\" and \"You fully qualify,\" CBS News and Reuters reported.",
-      "Trump said a day earlier that Turkey agreed to give up its Russian-made S-400 air defense systems, sending them to another country he declined to name; Bloomberg reported the buyer is Indonesia. Turkey has not publicly said what it will do with the systems.",
-      "A 2019 law bars F-35 sales while Turkey has the S-400s, and the Secretary of State must certify to Congress that Turkey no longer possesses them before a sale can proceed; Congress also controls lifting the CAATSA sanctions."
+      "Turkey's National Defense Ministry announced on Dec. 24, 2026, that it has formally started the process of giving up ownership of its Russian-made S-400 air defense systems.",
+      "Turkish media (Hurriyet and Haberturk, via Turkiye Today) reported that S-400 components at Murted Air Base were packed and moved toward a port for sea and air shipment to Indonesia over 25 to 45 days.",
+      "Ministry officials said lifting U.S. CAATSA sanctions and resolving statutory obstacles to Lockheed Martin F-35 procurement can proceed simultaneously once the S-400 transfer is complete.",
+      "President Trump previously told President Erdogan on Dec. 15 at the Miami G20 that Turkey \"fully\" qualifies for F-35s once it relinquishes the S-400s, though U.S. law still requires Secretary of State certification to Congress."
     ],
     "body": [
+      "Update (Dec 25): Turkey's National Defense Ministry confirmed on December 24, 2026, that Ankara has started the process of relinquishing ownership of its Russian-made S-400 air defense systems, a critical prerequisite to lifting U.S. CAATSA sanctions and restoring access to Lockheed Martin F-35 fighter jets, according to Hurriyet Daily News and Turkiye Today. While the ministry declined to name the recipient or give a schedule at its weekly briefing, Turkish media outlets Hurriyet and Haberturk reported that S-400 components at Murted Air Base were packed and moved by road to a port for sea shipment to Indonesia, with additional hardware to follow by air over a 25-to-45-day transfer window. Ministry officials stated that lifting CAATSA sanctions and overcoming legal barriers to F-35 procurement can proceed simultaneously once the transfer finishes; Indonesia had previously denied reports of a potential transfer, and Moscow's authorization is required to re-export the Russian hardware.",
       "President Donald Trump told Turkish President Recep Tayyip Erdogan on Tuesday, December 15, 2026, that Turkey now qualifies to buy Lockheed Martin F-35 fighters, CBS News and Reuters reported from the G20 summit at Trump National Doral Miami. Trump told Erdogan that \"your F-35s are all set to go,\" according to CBS News. \"You fully qualify,\" he added, saying the jets would be \"coming and delivered quickly.\" Reuters reported that Trump also said F-16s were set to go, speaking at a signing ceremony on the sidelines of the summit.",
       "The remarks followed Trump's statement to reporters at Doral on Monday that Turkey \"had to get rid of the S-400\" and that \"they've agreed to do that,\" CBS News reported. Asked where the Russian-made air defense systems would go, Trump said, \"it's going to another country. I don't want to say which country.\" On Tuesday, asked about the S-400s, he said, \"President Erdogan took care of that problem,\" Reuters reported. Bloomberg reported Monday, citing a source, that Turkey was transferring the systems to Indonesia; Trump did not confirm that.",
       "Turkey's side of the pledge is not on record. Ankara has said it is working to lift U.S. sanctions but has never publicly said what it would do with the S-400s, and Turkey's Presidency and Foreign Ministry did not immediately respond to Reuters' requests for comment. Trump first said on December 1 at the White House that Turkey had agreed to give up the systems so the U.S. could sell it F-35s, Al Jazeera reported.",
@@ -16694,13 +16696,53 @@
       {
         "after": 0,
         "quote": {
-          "text": "You fully qualify.",
-          "attribution": "Donald Trump",
-          "role": "President of the United States, to Turkish President Erdogan, Dec. 15, 2026 (via CBS News)"
+          "text": "After the transfer of the S-400 air defense systems is completed, the process to lift CAATSA sanctions and overcome legal obstacles to F-35 procurement can be carried out simultaneously.",
+          "attribution": "Turkish National Defense Ministry",
+          "role": "Weekly Defense Briefing Statement (Dec. 24, 2026, via Turkiye Today)"
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Turkey S-400 disposal and F-35 re-entry milestones (sources: Hurriyet Daily News; Turkiye Today; CBS News).",
+          "headers": [
+            "Date / Stage",
+            "Development"
+          ],
+          "rows": [
+            [
+              "2019",
+              "Turkey acquires Russian S-400s; U.S. removes Ankara from F-35 program and enacts CAATSA sanctions"
+            ],
+            [
+              "Dec. 14-15, 2026",
+              "Trump tells Erdogan at Miami G20 that Turkey 'fully qualifies' for F-35s after S-400 pledge"
+            ],
+            [
+              "Dec. 24, 2026",
+              "Turkish National Defense Ministry confirms disposal process has begun"
+            ],
+            [
+              "Dec. 24-25, 2026",
+              "Turkish media report S-400 units packed at Murted Air Base for 25-45 day sea/air move to Indonesia"
+            ],
+            [
+              "Post-transfer",
+              "U.S. Secretary of State must certify S-400 non-possession to Congress before F-35 sale and CAATSA relief"
+            ]
+          ]
         }
       }
     ],
     "sources": [
+      {
+        "label": "Hurriyet Daily News: Turkiye starts shipping S-400s to Indonesia, reports say (Dec. 25, 2026)",
+        "url": "https://www.hurriyetdailynews.com/turkiye-starts-shipping-s-400s-to-indonesia-reports-say-230990"
+      },
+      {
+        "label": "Turkiye Today: Turkiye's S-400s ship out to Indonesia, transfer to take up to 45 days (Dec. 25, 2026)",
+        "url": "https://www.turkiyetoday.com/nation/turkiyes-s-400s-ship-out-to-indonesia-transfer-to-take-up-to-45-days-turkish-media-3235218"
+      },
       {
         "label": "CBS News: U.S. will sell Turkey F-35 fighter jets, Trump says (Kathryn Watson, updated Dec. 15, 2026)",
         "url": "https://www.cbsnews.com/news/trump-turkey-f-35-fighter-jets/"
@@ -16719,7 +16761,8 @@
       }
     ],
     "image": "/images/trump-tells-erdogan-turkey-fully-qualifies-for-f-35s-after-s-400-pledge-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-25T17:48:00Z"
   },
   {
     "slug": "saudi-arabia-reportedly-signs-offer-letter-for-48-f-35as-worth-up-to-24-3b",
