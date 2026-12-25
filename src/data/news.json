@@ -20470,7 +20470,7 @@
   },
   {
     "slug": "1-million-spacex-starmind-satellites-approved-by-fcc-with-2040-deadline",
-    "title": "FCC Approves 1 Million SpaceX Starmind Satellites With a 2040 Deadline",
+    "title": "Environmental Groups Ask Full FCC to Reverse SpaceX Starmind Approval",
     "category": "Satellites & Orbital Ops",
     "publishedAt": "2026-12-13T13:52:00Z",
     "readTime": "6 min read",
@@ -20479,14 +20479,15 @@
     "imageAlt": "A SpaceX Starlink v1.5 satellite bus, shown without its solar array, on display at the California Science Center",
     "imageCredit": "Blervis (CC0, via Wikimedia Commons)",
     "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Starlink_v1.5_satellite_California_Science_Center.jpg",
-    "excerpt": "Environmental groups petitioned the FCC on Dec. 23 to reconsider DA 26-1273, which lets SpaceX fly up to 1,000,000 Starmind data center satellites, 10% by 2035 and all by 2040.",
+    "excerpt": "Three groups filed an Application for Review on Dec. 23 asking the full FCC to reverse DA 26-1273, the grant for up to 1,000,000 SpaceX Starmind satellites, and order NEPA and ESA review.",
     "keyTakeaways": [
-      "Update (Dec 24): DarkSky International, Environment America and PEER, represented by Earthjustice, petitioned the FCC on December 23 to reconsider the Starmind grant for lack of environmental review; that follows Frequency Forward's December 16 revocation request and calls for the incoming Congress to overturn it.",
+      "Update (Dec 25): DarkSky International, PEER and Environment America, represented by Earthjustice, filed an Application for Review on December 23 asking the full FCC to set aside DA 26-1273, reverse the Starmind grant and order NEPA environmental review and Endangered Species Act consultation; the filing also argues the grant violates the Communications Act and APA and exceeds the FCC's authority.",
       "The FCC Space Bureau granted SpaceX's Starmind orbital data center application in part on November 25, 2026 (DA 26-1273), for up to 1,000,000 satellites in six nominal shells between 550 and 1,002 km, and denied petitions to deny from Amazon's Kuiper Systems, Viasat and the American Astronomical Society.",
-      "The Bureau found SpaceX's debris plan compliant only for satellites below 600 km and deferred its request to dispose of higher satellites into disposal or heliocentric orbits instead of re-entry; SpaceX must file a modification with a final debris plan before deploying any Starmind satellite above 600 km."
+      "The Bureau found SpaceX's debris plan compliant only for satellites below 600 km and requires a modification with a final debris plan before any Starmind satellite flies above 600 km; Frequency Forward separately asked FCC Chairman Brendan Carr on December 16 to revoke the grant."
     ],
     "body": [
-      "Update (Dec 24): The approval now faces a formal challenge at the FCC itself. On December 23, 2026, DarkSky International, Environment America and Public Employees for Environmental Responsibility, represented by Earthjustice, petitioned the Commission to reconsider the Space Bureau's grant, arguing that the Bureau authorized up to one million satellites without analyzing their public health or environmental impacts. The groups say the constellation would increase the number of satellites in orbit roughly 60 times over, from about 17,000 today. \"We're asking the Commission to correct that mistake,\" said Scott W. Stern, a senior attorney at Earthjustice. A petition for reconsideration asks the full Commission to review a decision made at bureau level; the groups had earlier asked the FCC in July to pause all orbital data center licenses pending a programmatic environmental review.",
+      "Update (Dec. 25, 2026): The environmental groups' December 23 challenge is formally an Application for Review under Section 1.115 of the FCC's rules, which asks the full Commission to review and reverse an action its Space Bureau took under delegated authority, according to the filing Earthjustice posted. Filed in ICFS File No. SAT-LOA-20260108-00016 (call sign S00798) for DarkSky International, Public Employees for Environmental Responsibility and Environment America, and signed by Earthjustice attorneys Scott W. Stern and Jan E. Hasselman, it asks the Commission to set aside DA 26-1273, reverse the Starmind authorization, order a new public interest analysis, order an environmental assessment or environmental impact statement under the National Environmental Policy Act, and order consultation under the Endangered Species Act. It argues the grant violates the Communications Act's public interest standard, NEPA, the ESA and the Administrative Procedure Act, and that it exceeds the authority Congress gave the FCC, citing the Supreme Court's major questions holding in West Virginia v. EPA. On NEPA, the groups say the Bureau based its finding that licensed space operations are not a major federal action on the FCC's revised NEPA rules, which the filing says took effect December 17, 2026, three weeks after the order was released. The filing says the Bureau received roughly 1,500 comments but supported its grant with an analysis \"just over seven pages long,\" and that at SpaceX's estimated five-year satellite lifespan Starmind could mean as many as 200,000 satellites re-entering the atmosphere and another 200,000 launched each year. The same groups' application for review of the Bureau's July 2026 Reflect Orbital order is still pending before the Commission, the filing notes. As of December 25 the full Commission had not acted, and DA 26-1273 remains the grant of record.",
+      "Update (Dec 24): The approval now faces a formal challenge at the FCC itself. On December 23, 2026, DarkSky International, Environment America and Public Employees for Environmental Responsibility, represented by Earthjustice, asked the full Commission to overturn the Space Bureau's grant, arguing that the Bureau authorized up to one million satellites without analyzing their public health or environmental impacts. Earthjustice's release describes the filing as a petition to reconsider; the document itself is an application for review. The groups say the constellation would increase the number of satellites in orbit roughly 60 times over, from about 17,000 today. \"We're asking the Commission to correct that mistake,\" said Scott W. Stern, a senior attorney at Earthjustice. The groups had earlier asked the FCC in July to pause all orbital data center licenses pending a programmatic environmental review; the filing says the FCC has not responded to that petition.",
       "Update (Dec 17): The fight over the approval has moved toward Congress. SpaceNews reported on December 16 that public interest groups are calling on the incoming Congress, which Democrats will control from January, to overturn SpaceX's approval to deploy one million orbital data centers. Payload reported on December 17 that Frequency Forward, an FCC watchdog group, sent a letter on Wednesday, December 16, to FCC Chairman Brendan Carr urging the Commission to revoke the Starmind grant, saying it was \"alarmed\" that the project won approval before Congress could provide oversight. According to Payload, the letter says Congress \"should demand a comprehensive, transparent assessment\" of the proposal's environmental, economic, technical and national-security effects, and argues that \"moving a project beyond Earth's atmosphere should not place it beyond the reach of responsible oversight.\" Frequency Forward describes itself as a 501(c)(3) consumer advocacy watchdog focused on transparency and accountability at the FCC. On December 1 it joined the Ukrainian Congress Committee of America and the Ukrainian American Bar Association in a petition asking the FCC to hold SpaceX's $8 billion purchase of 800 MHz spectrum from Grain Management until Congress finishes its investigations of Starlink service restrictions in Ukraine. As of December 17 the Starmind letter itself was not posted on the group's website, and Payload reported no response from the FCC. DA 26-1273 remains the grant of record.",
       "The Federal Communications Commission's Space Bureau on November 25, 2026 authorized SpaceX to deploy and operate Starmind, a constellation of up to 1,000,000 non-geostationary satellites designed to work as orbital data centers. The Memorandum Opinion and Order and Authorization, DA 26-1273, was adopted and released the same day and signed by Space Bureau Chief Courtney Reinhard under delegated authority. It grants the application of Space Exploration Holdings, LLC in part and defers it in part, with conditions, and denies the petitions to deny filed by Kuiper Systems LLC (Amazon Leo), Viasat and the American Astronomical Society. FCC Chairman Brendan Carr announced the approval on X, calling the satellites orbital compute modules that would create \"data centers in space,\" SpacePolicyOnline.com reported.",
       "The grant places the satellites in orbital shells each spanning 50 km at altitudes from 500 to 1,002 km, in 30-degree and sun-synchronous inclinations, with six nominal operating shells that SpaceX listed in a May 29, 2026 letter. That ceiling is lower than SpaceX's January 30 application, which the Bureau's February 4 public notice (DA 26-113) described as covering altitudes from 500 to 2,000 km. The radio license itself is narrow: Starmind will rely on optical links to SpaceX's Starlink satellites, and the order authorizes Ka-band frequencies, 18.8-19.3 GHz space-to-Earth and 28.6-29.1 GHz Earth-to-space, only for backup and emergency telemetry, tracking and command on an unprotected, non-interference basis. The Bureau waived the U.S. Table of Frequency Allocations on its own motion for that use, requires SpaceX to coordinate with federal systems in both bands, and says SpaceX must immediately cease any operation that draws a documented report of harmful interference.",
@@ -20496,6 +20497,10 @@
       "Via Satellite reported that SpaceX President Gwynne Shotwell told investors in October the company plans to begin launching Starmind satellites in 2027, and that other orbital data center filings, including Starcloud's 88,000-satellite system and Blue Origin's 51,600-satellite Project Sunrise, remain pending. As of December 13, 2026, DA 26-1273 is the grant of record; under its terms SpaceX had 30 days from release, to December 25, to decline the conditioned grant, after which silence counts as acceptance. Orbit data for the stations and constellations already in low Earth orbit are on AerospaceQuant's Satellites tracker."
     ],
     "sources": [
+      {
+        "label": "Earthjustice for DarkSky International, PEER and Environment America: Application for Review of DA 26-1273, ICFS File No. SAT-LOA-20260108-00016 (Dec. 23, 2026)",
+        "url": "https://earthjustice.org/wp-content/uploads/2026/12/starmind-application-for-review.pdf"
+      },
       {
         "label": "Earthjustice: Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space (Dec. 23, 2026)",
         "url": "https://earthjustice.org/press/2026/groups-call-on-fcc-to-reconsider-approval-for-spacex-to-launch-one-million-data-centers-into-space"
@@ -20531,7 +20536,15 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 0,
+        "quote": {
+          "text": "Federal agencies don't get to ignore the law just because a project is happening miles above Earth.",
+          "attribution": "Scott W. Stern",
+          "role": "Senior Attorney, Earthjustice"
+        }
+      },
+      {
+        "after": 3,
         "embed": {
           "type": "x",
           "url": "https://x.com/BrendanCarrFCC/status/2125623026918002860",
@@ -20539,7 +20552,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "table": {
           "caption": "Starmind nominal operational shells authorized in DA 26-1273 (FCC Space Bureau, Nov. 25, 2026)",
           "headers": [
@@ -20575,7 +20588,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "agenda": {
           "title": "Starmind deployment milestones (DA 26-1273, condition 10)",
           "items": [
@@ -20603,7 +20616,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-24T01:40:21Z"
+    "updatedAt": "2026-12-25T17:17:40Z"
   },
   {
     "slug": "shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor",
