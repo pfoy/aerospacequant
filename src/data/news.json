@@ -4130,8 +4130,8 @@
   },
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
-    "title": "ISS Spacewalkers Free 2 of 4 Ammonia Lines on Failed Pump; More EVAs Needed",
-    "excerpt": "Menon and Kutryk ended a 6-hour, 20-minute Christmas Eve spacewalk with two of four ammonia lines off the failed ISS Loop B pump; a stuck clamp means more spacewalks, dates TBD.",
+    "title": "NASA Sets Dec. 27 ISS Spacewalk 103 After Stuck Clamp Halts Pump Removal",
+    "excerpt": "NASA scheduled U.S. Spacewalk 103 for no earlier than Sunday, Dec. 27 at 7:30 a.m. EST as ground engineers build procedures to free a stuck clamp on the failed ISS Loop B ammonia pump module.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
@@ -4154,6 +4154,7 @@
       "Loop B shut down Dec. 21 and restart attempts failed; NASA said the crew is safe and the station is stable on Loop A, with nonessential equipment in Harmony, Columbus and Kibo powered down."
     ],
     "body": [
+      "Update (Dec. 25, 2026): NASA scheduled U.S. Spacewalk 103 for no earlier than Sunday, Dec. 27 at 7:30 a.m. EST (12:30 UTC), with live coverage starting at 6:00 a.m. EST (11:00 UTC), pushing the follow-up repair one day past its earlier Dec. 26 target while ground engineers develop procedures to free a stuck spool positioning device clamp on the failed port-truss Loop B ammonia pump module. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will return outside to finish disconnecting the remaining two of four ammonia quick-disconnect lines, temporarily stow the failed pump, and install the spare unit already on the station; NASA said a third excursion, U.S. Spacewalk 104, will be scheduled if needed to complete installation and permanent stowage during the 288th and 289th EVAs in ISS history.",
       "Update (Dec. 24, 2026, later): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk finished U.S. Spacewalk 102 at 1:42 p.m. EST (18:42 UTC) after 6 hours, 20 minutes, having exited the Quest airlock at 7:22 a.m. EST (12:22 UTC). NASA said they removed two of the four quick disconnect fluid lines that carry ammonia from the failed Loop B pump module, but a stuck spool positioning device, a clamp that must come off before a quick disconnect can be uninstalled, held up the third, and the crew did not attempt the fourth. Both remaining lines must be removed before the spare can replace the failed unit, and ground engineers are using the crew's photos of the device to plan how to free it on the next spacewalk. Before heading in, Menon and Kutryk disconnected three of five electrical connectors on the failed module, loosened bolts on both the failed and spare pump modules, and moved an adjustable grapple bar that will help move both modules around the station. NASA said it plans one or more additional spacewalks to complete the swap and is re-evaluating their planning dates, so the Dec. 26 date it had set for U.S. Spacewalk 103 is no longer firm. It was Menon's sixth spacewalk, Kutryk's third, and the 287th in support of station assembly, maintenance and upgrades.",
       "Update (Dec 22): NASA has scheduled the repair. In a Dec. 22 media advisory, the agency said NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will begin U.S. spacewalk 102 at 7 a.m. EST (12:00 UTC) on Thursday, Dec. 24, to disconnect the failed Loop B pump module and prepare the spare. A second spacewalk, U.S. spacewalk 103, is planned for Saturday, Dec. 26, to remove the failed pump and install the spare, and a third, U.S. spacewalk 104, is possible on Tuesday, Dec. 29, to finish stowing the old unit. NASA said the crew is safe and Loop A is operating normally. The outings would be the 287th, 288th and, if needed, 289th spacewalks in support of the station.",
       "One of the International Space Station's two external ammonia thermal control loops shut down on Monday, December 21, forcing NASA flight controllers to power down nonessential hardware across three station modules and evaluate potential spacewalks to replace a faulty pump module.",
@@ -4207,6 +4208,10 @@
     ],
     "sources": [
       {
+        "label": "NASA ISS Blog: NASA Updates Spacewalk Dates to Replace Space Station Pump Module (Dec. 24, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+      },
+      {
         "label": "NASA ISS Blog: Astronauts Complete First Spacewalk for Thermal Repairs (Dec. 24, 2026)",
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
       },
@@ -4228,7 +4233,7 @@
       }
     ],
     "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
-    "updatedAt": "2026-12-24T19:40:00Z"
+    "updatedAt": "2026-12-25T02:50:00Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
