@@ -1,5 +1,97 @@
 [
   {
+    "slug": "royal-navy-type-26-frigate-hms-glasgow-takes-on-water-at-bae-scotstoun",
+    "title": "Royal Navy's First Type 26 Frigate HMS Glasgow Takes On Water at BAE Yard",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-26T17:22:13Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "HMS Glasgow took on water overnight at BAE Systems' Scotstoun yard on Dec. 26. The cause is not yet known, and the ship is due to start contractor sea trials in the second quarter of 2027.",
+    "keyTakeaways": [
+      "HMS Glasgow, the first of eight Type 26 frigates for the Royal Navy, took on water overnight into Dec. 26 at BAE Systems' Scotstoun yard; BAE said all personnel are safe and accounted for.",
+      "The cause and extent of the flooding have not been established. Navy Lookout reported no evidence of deliberate interference and said contractor sea trials are expected in the second quarter of 2027.",
+      "The Type 26 design also underpins Australia's Hunter class, Canada's River-class destroyers and Norway's August 2025 selection of at least five frigates."
+    ],
+    "body": [
+      "The cause of flooding aboard HMS Glasgow, the Royal Navy's first Type 26 frigate, has yet to be established after the ship took on water overnight at BAE Systems' Scotstoun yard in Glasgow, Navy Lookout reported on Dec. 26. The ship is afloat in dry dock at an advanced stage of fitting out and is expected to begin contractor sea trials in the second quarter of 2027, according to Navy Lookout.",
+      "The Scottish Fire and Rescue Service said it was alerted at 9.33am on Saturday, Dec. 26, to an incident at BAE Systems on South Street and sent two fire appliances, the Daily Record and the BBC reported. BAE said the ship \"has taken on some water overnight\" and that it was working to remove it with the fire service's support. \"All personnel are safe and accounted for,\" the company said.",
+      "Neither the source of the water nor the compartments affected have been disclosed. Navy Lookout said there is currently no evidence of deliberate interference and suggested a leaking pipe or valve could have let water build up slowly over the holiday period, when few staff were aboard. No Ministry of Defence statement on the cause appeared in the reports AerospaceQuant reviewed.",
+      "It is the second notable setback on board. In May 2023 about 60 cables were found deliberately cut during fit-out, and BAE temporarily paused work while it investigated. Navy Lookout said the program is already behind schedule. The UK government said at the ship's May 2025 naming ceremony that HMS Glasgow is expected to be operational by 2028, and the eight City-class ships are due to enter service between 2028 and 2035.",
+      "The incident matters beyond the Royal Navy because the Type 26 design is the basis of three export programs. The UK government lists up to six Australian Hunter-class frigates and up to 15 Canadian River-class destroyers, and Norway selected the design in August 2025 in a deal the UK valued at £10 billion, for at least five ships.",
+      "AerospaceQuant tracks listed defense contractors' SEC filings on its Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Navies building or buying Type 26-based warships (sources: GOV.UK, May 22, 2025 and Aug. 31, 2025).",
+          "headers": [
+            "Navy",
+            "Class",
+            "Planned ships",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Royal Navy (UK)",
+              "City class (Type 26)",
+              "8",
+              "HMS Glasgow operational expected by 2028"
+            ],
+            [
+              "Royal Australian Navy",
+              "Hunter class",
+              "Up to 6",
+              "Selected Type 26 design"
+            ],
+            [
+              "Royal Canadian Navy",
+              "River class destroyer",
+              "Up to 15",
+              "Selected Type 26 design"
+            ],
+            [
+              "Royal Norwegian Navy",
+              "Type 26",
+              "At least 5",
+              "Selected Aug. 31, 2025 (£10B deal)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Navy Lookout: HMS Glasgow suffers Boxing Day flooding incident (Dec. 26, 2026)",
+        "url": "https://www.navylookout.com/hms-glasgow-suffers-boxing-day-flooding-incident/"
+      },
+      {
+        "label": "Daily Record via Yahoo News UK: State-of-the-art warship HMS Glasgow takes on water (Dec. 26, 2026)",
+        "url": "https://uk.news.yahoo.com/state-art-warship-hms-glasgow-153610205.html"
+      },
+      {
+        "label": "BBC via Yahoo News: Fire crews called to Royal Navy warship (Dec. 26, 2026)",
+        "url": "https://www.yahoo.com/news/world/articles/fire-crews-called-royal-navy-170355248.html"
+      },
+      {
+        "label": "GOV.UK: HMS Glasgow naming ceremony marks milestone for UK security and economy (May 22, 2025)",
+        "url": "https://www.gov.uk/government/news/hms-glasgow-naming-ceremony-marks-milestone-for-uk-security-and-economy"
+      },
+      {
+        "label": "GOV.UK: Norway selects UK warships in £10 billion partnership (Aug. 31, 2025)",
+        "url": "https://www.gov.uk/government/news/boost-for-uk-growth-and-security-as-norway-selects-uk-warships-in-10-billion-partnership"
+      },
+      {
+        "label": "DE&S: HMS Glasgow diesel generators fire up for first time (Dec. 18, 2025)",
+        "url": "https://des.mod.uk/hms-glasgow-reaches-major-milestone-as-diesel-generators-fire-up-for-first-time/"
+      }
+    ],
+    "imagePrompt": "Photorealistic wide shot of a large grey modern naval frigate under construction, afloat in a covered shipyard dry dock beside cranes and scaffolding, overcast grey sky, wet concrete quayside, muted daylight; no text, no logos, no flags, no people.",
+    "imageAlt": "Illustration: a grey frigate afloat in a shipyard dry dock beneath cranes on an overcast day.",
+    "image": "/images/royal-navy-type-26-frigate-hms-glasgow-takes-on-water-at-bae-scotstoun-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "hii-deploys-first-physical-ai-robotic-blasting-system-at-ingalls-yard",
     "title": "HII Deploys First Physical AI Robotic Blasting System at Ingalls Yard",
     "category": "Defense Primes & Earnings",
