@@ -1,5 +1,135 @@
 [
   {
+    "slug": "chinas-zhu-yangzhu-tops-210-days-in-orbit-and-heads-for-a-full-year",
+    "title": "China's Zhu Yangzhu Tops 210 Days in Orbit and Heads for a Full Year",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-26T05:23:33Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/chinas-zhu-yangzhu-tops-210-days-in-orbit-and-heads-for-a-full-year-ai.jpg",
+    "imagePrompt": "Photorealistic wide shot of a modular T-shaped space station with long solar array wings orbiting high above Earth at dawn, a thin orange-blue sunrise line along the curved horizon, dark ocean and scattered clouds below, no text, no logos, no flags, no people",
+    "imageAlt": "Illustration: a modular T-shaped space station with long solar array wings orbiting above Earth as dawn light spreads along the horizon",
+    "excerpt": "Zhu Yangzhu passed 210 days in orbit on Dec. 20-21, a Chinese record, and is due to stay on Tiangong until about May 2027 to complete China's first one-year stay.",
+    "keyTakeaways": [
+      "Zhu Yangzhu, commander of Shenzhou-23, launched at 15:08 UTC on May 24, 2026 and is staying on Tiangong for China's first one-year in-orbit residency test, which runs to about May 2027, per CMSA and EFE.",
+      "He passed the 210-day Chinese single-flight record set by the Shenzhou-21 crew around December 20-21 and reaches 216 days at 15:08 UTC on December 26 (AerospaceQuant's calculation).",
+      "A full year puts him at 365 days around May 24, 2027, short of NASA's US record of 371 days (Frank Rubio) and the 437-day world mark held by Valery Polyakov on Mir."
+    ],
+    "body": [
+      "China's Zhu Yangzhu is now five months from finishing the country's first one-year spaceflight. The Shenzhou-23 commander, who has stayed aboard the Tiangong space station since his crewmates left in late November, is scheduled to remain until May 2027 if the plan holds, Spanish news agency EFE reported on December 21. At the Shenzhou-24 press briefing on November 24, the China Manned Space Agency (CMSA) said its mission headquarters had chosen Zhu to carry out the one-year in-orbit residency test.",
+      "That stay has already broken a national record. CMSA says a Long March 2F rocket launched Shenzhou-23 from Jiuquan at 23:08 Beijing time on May 24, 2026, which was 15:08 UTC. By AerospaceQuant's calculation from that launch time, Zhu completed 210 days in orbit at 15:08 UTC on December 20 and passed the record on December 21. He reaches 216 days at 15:08 UTC on December 26. EFE, using official data, reported on December 21 that he had topped 210 consecutive days. The previous mark belonged to the Shenzhou-21 crew of Zhang Lu, Wu Fei and Zhang Hongzhang, whose 210-day stay CMSA called the longest for a Chinese crew when they landed on May 29, 2026.",
+      "Zhu now shares the station with Tang Hongbo and Wu Yi, who arrived on Shenzhou-24 on November 25. CGTN reported that Zhu will stay through the Shenzhou-24 rotation and that both missions are planned at six months. CMSA spokesperson Zhang Jingbo said the year-long stay is \"by no means a simple accumulation of two six-month missions,\" according to CGTN, and is meant to study how the body adapts to spaceflight and to test whether the station can support one astronaut's health and work over a long period.",
+      "CMSA's call for 2027 mission emblems, published December 24, lists Shenzhou-25 and Shenzhou-26 among next year's flights. CMSA has not said which ship will bring Zhu home or when Shenzhou-25 will launch.",
+      "A full year would put Zhu at 365 days around May 24, 2027, AerospaceQuant's calculation. That still trails NASA astronaut Frank Rubio, whose 371-day flight ending September 27, 2023 is the longest by a US astronaut, NASA says. The world record of 437 days belongs to Russian cosmonaut Valery Polyakov, set aboard Mir from 1994 to 1995, CGTN and EFE reported.",
+      "Zhu first flew on Shenzhou-16 in 2023 as China's first spaceflight engineer, EFE said. For the crew rotation that left him in orbit, see our Shenzhou-24 report (/news/shenzhou-24-flies-pakistans-first-astronaut-tiangongs-first-foreign-visitor/), and for China's 2027 lunar flight plans, our Chang'e-7 story (/news/china-moves-change-7-lunar-south-pole-mission-to-2027-after-august-scrub/). The Orbit Tracker carries current NORAD elements for Tiangong."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Longest single spaceflights: China's records and world and US benchmarks",
+          "headers": [
+            "Flight",
+            "Duration",
+            "Year",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Shenzhou-5 (Yang Liwei)",
+              "21 hours 23 minutes",
+              "2003",
+              "CGTN"
+            ],
+            [
+              "Shenzhou-11 crew",
+              "33 days",
+              "2016",
+              "CGTN"
+            ],
+            [
+              "Shenzhou-12 crew",
+              "93 days",
+              "2021",
+              "CGTN"
+            ],
+            [
+              "Shenzhou-20 crew",
+              "204 days",
+              "2025",
+              "CGTN"
+            ],
+            [
+              "Shenzhou-21 crew",
+              "210 days",
+              "2025-26",
+              "CMSA"
+            ],
+            [
+              "Zhu Yangzhu (Shenzhou-23), in progress",
+              "216 days at 15:08 UTC Dec. 26, 2026",
+              "2026-27",
+              "AerospaceQuant calculation from CMSA launch time"
+            ],
+            [
+              "Frank Rubio, ISS (US record)",
+              "371 days",
+              "2022-23",
+              "NASA"
+            ],
+            [
+              "Oleg Kononenko and Nikolai Chub, ISS",
+              "374 days",
+              "2024",
+              "EFE"
+            ],
+            [
+              "Valery Polyakov, Mir (world record)",
+              "437 days",
+              "1994-95",
+              "CGTN; EFE"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EFE via Swissinfo: Astronaut Zhu Yangzhu breaks China's record for uninterrupted stay in space (Dec. 21, 2026, Spanish)",
+        "url": "https://www.swissinfo.ch/spa/el-astronauta-zhu-yangzhu-bate-el-r%c3%a9cord-chino-de-permanencia-ininterrumpida-en-el-espacio/92575922"
+      },
+      {
+        "label": "CGTN: China to extend its longest spaceflight record with a year-long stay (Nov. 24, 2026)",
+        "url": "https://news.cgtn.com/news/2026-11-24/China-to-extend-its-longest-spaceflight-record-with-a-year-long-stay-1SkQIkIG7Sw/p.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-23 launch a complete success (May 24, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202605/t20260525_57561.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-23 crew named, Zhu Yangzhu commander (May 22, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202605/t20260522_57535.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-24 mission press conference (Nov. 24, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202611/t20261124_57876.html"
+      },
+      {
+        "label": "CMSA: Shenzhou-22 capsule lands with Shenzhou-21 crew after 210 days (May 29, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202605/t20260529_57637.html"
+      },
+      {
+        "label": "CMSA: Call for 2027 crewed spaceflight mission emblems (Dec. 24, 2026, Chinese)",
+        "url": "https://www.cmse.gov.cn/xwzx/202612/t20261224_58017.html"
+      },
+      {
+        "label": "NASA: Frank Rubio biography",
+        "url": "https://www.nasa.gov/people/frank-rubio/"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "boeing-fourth-t-7a-reaches-randolph-10-jets-short-of-2027-ioc-goal",
     "title": "Boeing's Fourth T-7A Reaches Randolph, 10 Jets Short of 2027 IOC Goal",
     "category": "Defense Programs & Contracts",
@@ -20908,8 +21038,8 @@
       "The crew is commander Tang Hongbo, who flew on Shenzhou-12 and Shenzhou-17 and becomes the first astronaut to visit Tiangong three times; Wu Yi, from China's third astronaut group, on his first flight; and Muhammad Zeeshan Ali of Pakistan, flying as a payload specialist on a short-duration stay. CMSA spokesperson Zhang Jingbo told the pre-launch briefing on November 24 that Ali would be the first foreign astronaut to visit Tiangong. Al Jazeera described him as a 40-year-old Pakistan Air Force pilot.",
       "Shenzhou-24 docked autonomously at the forward port of the Tianhe core module at 11:56 Beijing time (03:56 UTC) after a fast rendezvous of about 3.5 hours. The Shenzhou-23 crew opened the hatch at 14:35 Beijing time (06:35 UTC), putting six people aboard the station. Ali's assignment, per the briefing, was to install experiment samples and run four joint China-Pakistan projects in biotechnology and materials, including a cyanobacteria photosynthesis experiment, within a mission plan of about 90 experiments and technology tests.",
       "The flight is also diplomatic. CMSA published congratulatory messages exchanged on November 25 by President Xi Jinping and Pakistani President Asif Ali Zardari, with Xi calling the two countries all-weather strategic partners. On November 28, Prime Minister Shehbaz Sharif and Field Marshal Syed Asim Munir spoke with Ali from the headquarters of Pakistan's space agency, SUPARCO, CMSA reported. The same day the two crews completed their in-orbit handover.",
-      "Ali came home on Shenzhou-23, not the ship he launched on. Shenzhou-23 undocked at 23:42 Beijing time on November 29 (15:42 UTC), and its capsule landed at the Dongfeng site at 05:21 Beijing time on November 30, which was 21:21 UTC on November 29. CMSA said Ali spent 5 days in orbit, while Shenzhou-23 commander Zhang Zhiyuan and Li Jiaying, the first astronaut from Hong Kong, spent 189 days, and that all three were in good condition.",
-      "Tang, Wu and Shenzhou-23 veteran Zhu Yangzhu now form the station crew, with Zhu assigned a one-year stay to study long-term health and life support. At the same briefing, Zhang said the Long March 10A rocket and Mengzhou crew ship will hold a combined rehearsal at the Wenchang launch site, to be followed by a Long March 10 technical verification flight, and that the Lanyue lander's first flight is progressing on schedule. He gave no dates.",
+      "Ali came home on Shenzhou-23, not the ship he launched on. Shenzhou-23 undocked at 23:42 Beijing time on November 29 (15:42 UTC), and its capsule landed at the Dongfeng site at 05:21 Beijing time on November 30, which was 21:21 UTC on November 29. CMSA said Ali spent 5 days in orbit, while Zhang Zhiyuan, who commanded the return flight, and Li Jiaying, the first astronaut from Hong Kong, spent 189 days, and that all three were in good condition.",
+      "Tang, Wu and Zhu Yangzhu, who launched as Shenzhou-23 commander, now form the station crew, with Zhu assigned a one-year stay to study long-term health and life support. At the same briefing, Zhang said the Long March 10A rocket and Mengzhou crew ship will hold a combined rehearsal at the Wenchang launch site, to be followed by a Long March 10 technical verification flight, and that the Lanyue lander's first flight is progressing on schedule. He gave no dates.",
       "As of December 13, CMSA's news listing showed no crew change since the Shenzhou-23 landing. Our Launch Tracker lists the Shenzhou-24 flight, and the Orbit Tracker carries current NORAD elements for Tiangong."
     ],
     "exhibits": [
