@@ -1,5 +1,687 @@
 [
   {
+    "slug": "presidential-panel-submits-us-space-academy-report-to-white-house",
+    "title": "Presidential Panel Submits U.S. Space Academy Report to White House",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-26T22:55:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/presidential-panel-submits-us-space-academy-report-to-white-house-ai.jpg",
+    "imageAlt": "Illustration: a modern glass and concrete aerospace engineering campus atrium with a suspended silvery orbital spacecraft scale model in warm morning light.",
+    "imagePrompt": "Modern glass and concrete aerospace engineering campus atrium with a suspended silvery orbital spacecraft scale model bathed in warm morning sunlight, wide architectural view. No text, no letters, no logos, no people.",
+    "excerpt": "NASA Administrator Jared Isaacman said the Presidential Commission on the U.S. Space Academy delivered its 120-day blueprint on governance, curriculum, and site selection.",
+    "keyTakeaways": [
+      "NASA Administrator Jared Isaacman confirmed on Dec. 26 that the Presidential Commission on the United States Space Academy submitted its report to the White House.",
+      "President Trump created the panel under Executive Order 14423 on Aug. 28, 2026, setting a 120-day deadline to detail governance, curriculum, service rules, and site selection.",
+      "Under EO 14423, NASA will implement approved recommendations following presidential sign-off and any required congressional legislation."
+    ],
+    "body": [
+      "The Presidential Commission on the United States Space Academy submitted its final recommendations to the White House on December 26, 2026, completing a 120-day review ordered by President Donald Trump to design a NASA-led federal space academy.",
+      "NASA Administrator Jared Isaacman, who chairs the commission, disclosed the submission in a post on X, saying the report addresses governance, curriculum, graduate service obligations, and an implementation strategy. \"The future we are building in space will require an awful lot of exceptional American talent,\" Isaacman wrote, thanking commission vice chairs Michael Kratsios and Kevin Hassett, Defense Secretary Pete Hegseth, Air Force Secretary Troy Meink, Domestic Policy Council Director Vince Haley, and NASA Deputy Administrator Matt Anderson, who served as executive director.",
+      "Trump established the panel on August 28, 2026, through Executive Order 14423, published in the Federal Register on September 3. The order instructed the commission to evaluate establishing the United States Space Academy as a NASA-led civilian federal institution combining technical degrees with leadership training and public service to prepare astronauts, engineers, scientists, operators, civil servants, and warfighters.",
+      "Section 3(b) of the executive order required recommendations across nine specific areas, ranging from whether graduates incur military or civilian federal service obligations to applicant security clearances and how a permanent campus location will be chosen. Under Section 3(d), the NASA Administrator is tasked with carrying out approved steps once the president signs off and Congress enacts any required statutory authorities.",
+      "Isaacman said NASA will release further details on the commission's work and next steps in the near future. AerospaceQuant readers tracking NASA's broader workforce, exploration, and budget posture can also review active mission schedules on the Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/NASAAdmin/status/2136873078047019261",
+          "caption": "NASA Administrator Jared Isaacman's Dec. 26 announcement confirming submission of the U.S. Space Academy commission report."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "With a rigorous technical education, an emphasis on leadership and a commitment to public service, the United States Space Academy would give generations of young Americans an opportunity to serve their country in pursuit of some of the most ambitious missions humankind has ever undertaken.",
+          "attribution": "Jared Isaacman",
+          "role": "Administrator, NASA (Chair, Presidential Commission on the U.S. Space Academy)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Nine mandated recommendation areas assigned to the Space Academy commission under Executive Order 14423 (Aug. 28, 2026).",
+          "headers": [
+            "EO Clause",
+            "Recommendation Area",
+            "Mandated Scope"
+          ],
+          "rows": [
+            [
+              "Sec. 3(b)(i)",
+              "Governance framework",
+              "Structure, accreditation, and option to house the academy within NASA"
+            ],
+            [
+              "Sec. 3(b)(ii)",
+              "Curriculum",
+              "Degree programs, experiential training, and leadership development"
+            ],
+            [
+              "Sec. 3(b)(iii)",
+              "Service obligations",
+              "Armed Forces and civilian federal service terms for graduates"
+            ],
+            [
+              "Sec. 3(b)(iv)",
+              "Applicant prerequisites",
+              "Citizenship, security clearances, and federal or military status"
+            ],
+            [
+              "Sec. 3(b)(v)",
+              "Permanent location",
+              "Site-selection process matching the chosen governance model"
+            ],
+            [
+              "Sec. 3(b)(vi)",
+              "Administrative actions",
+              "Pilot programs and partnerships usable under current law"
+            ],
+            [
+              "Sec. 3(b)(vii)-(ix)",
+              "Legislation & rollout",
+              "Required statutes, agency coordination, and sequenced timeline"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Watch: Presidential Commission Submits Space Academy Report (quoting @NASAAdmin, Dec. 26, 2026)",
+        "url": "https://nasawatch.com/2026/12/26/presidential-commission-submits-space-academy-report/"
+      },
+      {
+        "label": "Jared Isaacman (@NASAAdmin) on X: Space Academy Commission Report Submission (Dec. 26, 2026)",
+        "url": "https://x.com/NASAAdmin/status/2136873078047019261"
+      },
+      {
+        "label": "Federal Register: Executive Order 14423 Establishing the United States Space Academy (Aug. 28, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/09/03/2026-18141/establishing-the-united-states-space-academy"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "ondas-bird-aerosystems-wins-60m-nato-member-isr-aircraft-deal",
+    "title": "Ondas Unit BIRD Aerosystems Wins $60M NATO Member ISR Aircraft Deal",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-26T22:54:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/ondas-bird-aerosystems-wins-60m-nato-member-isr-aircraft-deal-ai.jpg",
+    "imageAlt": "Illustration: a twin-engine turboprop special-mission surveillance aircraft with an underbelly sensor turret and wingtip infrared countermeasure pods on a wet European military airfield apron at dusk.",
+    "imagePrompt": "Twin-engine turboprop special-mission surveillance aircraft with an underbelly electro-optical sensor turret and wingtip infrared countermeasure pods parked on a wet European military airfield apron under slate-blue twilight clouds. No text, no tail numbers, no logos, no people.",
+    "excerpt": "Ondas subsidiary BIRD Aerosystems won an approximately $60M (EUR 55M) contract from a European NATO nation for special-mission ISR aircraft with DIRCM protection.",
+    "keyTakeaways": [
+      "Ondas Inc. announced on Dec. 23 that subsidiary BIRD Aerosystems secured an approximately $60 million (EUR 55 million) contract from an unnamed European NATO member state.",
+      "The award covers special-mission aircraft integrating intelligence, surveillance, and reconnaissance sensors, ground command-and-control links, and DIRCM missile protection.",
+      "Scope spans full lifecycle delivery, including system design, installation, military certification, flight testing, operator training, and integrated logistics support."
+    ],
+    "body": [
+      "Ondas Inc. announced on December 23, 2026, that its subsidiary BIRD Aerosystems secured a contract valued at approximately $60 million (EUR 55 million) from a European NATO member state to deliver special-mission surveillance and aircraft-protection platforms.",
+      "Under the contract, BIRD Aerosystems will outfit special-mission aircraft with intelligence, surveillance, and reconnaissance (ISR) sensor suites, secure communications, and mission management software tied into ground-based command-and-control infrastructure, alongside BIRD's Airborne Missile Protection System (AMPS).",
+      "The survivability package uses Directional Infrared Countermeasures (DIRCM) technology designed to defeat ground-to-air missile threats, pairing Ondas' Aerial Security and ISR & Persistent Intelligence operating segments on a single airborne platform.",
+      "Work under the program extends beyond hardware delivery to cover system design, integration, installation, military-standard certification, flight testing, crew training, and integrated logistics support. Ondas did not identify the European NATO customer or disclose an aircraft delivery schedule.",
+      "The award follows a $500 million U.S. Army counter-drone IDIQ won earlier in December by Ondas unit DZYNE Technologies, expanding the West Palm Beach, Florida company's defense backlog across both U.S. and European allied buyers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Systems and lifecycle scope under BIRD Aerosystems' $60M European NATO contract (source: Ondas Inc.).",
+          "headers": [
+            "Package",
+            "Included Systems & Activities",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Airborne ISR Suite",
+              "Surveillance sensors, secure comms, mission management software",
+              "Links airborne collection to ground command and control"
+            ],
+            [
+              "Missile Protection",
+              "BIRD Airborne Missile Protection System (AMPS) with DIRCM",
+              "Countermeasures against ground-to-air missile threats"
+            ],
+            [
+              "Engineering & Cert",
+              "System design, integration, installation, military certification",
+              "Aircraft modification and airworthiness qualification"
+            ],
+            [
+              "Fielding & Support",
+              "Flight testing, operator training, integrated logistics support",
+              "Full lifecycle operational readiness"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This significant contract reflects the growing demand from government and defense customers for advanced, integrated defense and intelligence technologies. Europe continues to represent a major growth opportunity for Ondas as governments accelerate investments in defense modernization and national security capabilities.",
+          "attribution": "Eric Brock",
+          "role": "Chairman and CEO, Ondas Inc."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ondas Inc. via AccessNewswire: BIRD Aerosystems Secures ~$60M European NATO Member Contract (Dec. 23, 2026)",
+        "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/ondas-secures-approximately-60-million-contract-from-european-nat-1563839"
+      },
+      {
+        "label": "Airforce Technology: Ondas Wins $60M NATO Member Contract for Surveillance Aircraft (Dec. 26, 2026)",
+        "url": "https://www.airforce-technology.com/news/ondas-nato-contract-surveillance-aircraft/"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "us-army-advances-15-counter-drone-finalists-to-morocco-trials",
+    "title": "U.S. Army Advances 15 Counter-Drone Finalists to Morocco Trials",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-26T22:53:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/us-army-advances-15-counter-drone-finalists-to-morocco-trials-ai.jpg",
+    "imageAlt": "Illustration: a portable tripod-mounted optical drone-tracking turret and compact interceptor canister beside tactical cases on a North African desert proving ground at golden hour.",
+    "imagePrompt": "Portable tripod-mounted optical drone-tracking turret and compact interceptor launch canister set up beside rugged sand-colored tactical equipment cases on a rocky North African desert proving ground at golden hour. No text, no logos, no people.",
+    "excerpt": "The U.S. Army selected 15 finalists, including Ukraine's General Cherry, for February 2027 C-UAS Fly Away Kit live trials in Tan-Tan, Morocco backed by up to $6M in prizes and OTAs.",
+    "keyTakeaways": [
+      "The U.S. Army picked 15 finalists for its G-TEAD SETAF-AF ACE 27-01 C-UAS Fly Away Kit program, offering up to $1 million in cash prizes and up to $5 million in follow-on OTAs.",
+      "Practical soldier-led demonstrations are scheduled for February 15-26, 2027, in Tan-Tan, Morocco, with winners due to be announced on February 26.",
+      "Ukraine's General Cherry is the sole Ukrainian finalist, competing in kinetic defeat with its Bullet and AIR Speed interceptors alongside 14 U.S. and allied vendors."
+    ],
+    "body": [
+      "The U.S. Army has selected 15 finalists for its G-TEAD SETAF-AF ACE 27-01 C-UAS Fly Away Kit competition, advancing portable counter-drone hardware into live soldier-led field trials scheduled for February 2027 in Morocco.",
+      "Run jointly by the Global Tactical Edge Acquisition Directorate (G-TEAD) and U.S. Army Southern European Task Force, Africa (SETAF-AF) through the Army FUZE xTech initiative, the program offers up to $1 million in cash prizes and up to $5 million in prototype Other Transaction Agreements (OTAs), according to the Army's Pathway for Innovation and Technology (PIT) solicitation record.",
+      "Each finalist receives $25,000 and an invitation to demonstrate mobile detection, tracking, and defeat kits against small Group 1-3 drones in Tan-Tan, Morocco, from February 15 to 26, 2027, according to Ukrainian finalist General Cherry as reported by Militarnyi and United24 Media on December 24-25. Up to five winners will receive an additional $50,000 each and potential evaluation during the African Lion 27 exercise, with final selections scheduled for February 26.",
+      "General Cherry Corporation is the sole Ukrainian firm among the 15 contenders, entering its combat-tested Bullet and AIR Speed interceptors in the kinetic defeat category. Other finalists include U.S. and allied firms across five focus areas: DRS RADA Technologies, DarkSaber Labs, DefSecIntel, Hoverfly Technologies, MOS Equipment, MatrixSpace (teamed with CACI), Orion Edge Group, Powerus, Pvilion, Rebellion Industries, Regulus Cyber, Stryx AI, Theron Defense, and Tiami Networks.",
+      "The competition opened for submissions from November 6 to November 17, 2026, targeting expeditionary systems that troops can pack, transport rapidly, and deploy at austere outposts. Alongside this week's $100 million Army counter-UAS IDIQ award to CX2 Inc., the Morocco trials underscore the service's push to field lighter, rapid-buy drone defenses."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "G-TEAD SETAF-AF ACE 27-01 Competition Timeline",
+          "items": [
+            {
+              "date": "Nov. 6-17, 2026",
+              "title": "Submission Window",
+              "detail": "Industry proposals collected under Army FUZE xTech for C-UAS Fly Away Kits."
+            },
+            {
+              "date": "Dec. 24-25, 2026",
+              "title": "15 Finalists Disclosed",
+              "detail": "Army PIT lists 15 finalists across five focus areas; $25,000 initial prize per finalist."
+            },
+            {
+              "date": "Feb. 15-26, 2027",
+              "title": "Tan-Tan Morocco Trials",
+              "detail": "Soldier-led field evaluations of mobility, setup speed, and Group 1-3 drone defeat."
+            },
+            {
+              "date": "Feb. 26, 2027",
+              "title": "Winners Announced",
+              "detail": "Up to five winners ($50,000 each), up to $5M in OTAs, and African Lion 27 pathway."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "All 15 finalists in the U.S. Army G-TEAD SETAF-AF ACE 27-01 C-UAS competition (source: U.S. Army PIT).",
+          "headers": [
+            "Finalist",
+            "Focus Area",
+            "Submitted System / Scope"
+          ],
+          "rows": [
+            [
+              "General Cherry Corporation",
+              "Kinetic Defeat",
+              "Bullet and AIR Speed Group 1-3 drone interceptors"
+            ],
+            [
+              "Stryx AI",
+              "Kinetic Defeat",
+              "STRYX SHIELD FPV and ISR drone detection and defeat"
+            ],
+            [
+              "Theron Defense",
+              "Kinetic Defeat",
+              "Aimbot portable drone defeat system"
+            ],
+            [
+              "MatrixSpace / CACI",
+              "Non-Kinetic Defeat",
+              "MatrixSpace | CACI C-UAS Fly Away Kit"
+            ],
+            [
+              "Orion Edge Group",
+              "Non-Kinetic Defeat",
+              "Autonomous RF Control (ARC) Fly Away Kit"
+            ],
+            [
+              "Regulus Cyber, Inc.",
+              "Non-Kinetic Defeat",
+              "Regulus Ring low-collateral drone defeat"
+            ],
+            [
+              "DRS RADA Technologies",
+              "Detection & ID",
+              "Expeditionary radar sensing for fly-away protection"
+            ],
+            [
+              "DarkSaber Labs",
+              "Detection & ID",
+              "Passive RF and acoustic early warning"
+            ],
+            [
+              "Rebellion Industries",
+              "Detection & ID",
+              "ARGUS + Iris counter-UAS detection suite"
+            ],
+            [
+              "Tiami Networks",
+              "Detection & ID",
+              "QUIVER quiet UAS interception and RF response"
+            ],
+            [
+              "DefSecIntel",
+              "Consolidated",
+              "EIRSHIELD palletized C-UAS reporting to IBCS-M"
+            ],
+            [
+              "Powerus",
+              "Consolidated",
+              "Modular Integrated Fly Away Kit"
+            ],
+            [
+              "Hoverfly Technologies",
+              "Passive Protection",
+              "Spectre tethered UAS with AV Titan-SV passive RF"
+            ],
+            [
+              "MOS Equipment",
+              "Passive Protection",
+              "RF isolation from defeat through exploitation"
+            ],
+            [
+              "Pvilion",
+              "Passive Protection",
+              "Pvilion Protective Cover System (PCS)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Army PIT: G-TEAD SETAF-AF ACE 27-01 C-UAS Fly Away Kit Finalists",
+        "url": "https://pit.army.mil/opportunity/gtead-setaf-af-ace-27-01/"
+      },
+      {
+        "label": "U.S. Army PIT: U.S. Army Launches Inaugural SETAF-AF ACE to Scout Global C-UAS Innovations (Nov. 6, 2026)",
+        "url": "https://pit.army.mil/update/u-s-army-launches-inaugural-setaf-af-ace-to-scout-global-counter-uas-innovations/"
+      },
+      {
+        "label": "Militarnyi: General Cherry Makes Finals of U.S. Drone Countermeasures Program (Dec. 25, 2026)",
+        "url": "https://militarnyi.com/en/news/general-cherry-makes-it-to-the-finals-of-a-us-drone-countermeasures-program/"
+      },
+      {
+        "label": "United24 Media: Ukraine's General Cherry Makes US Army's Final 15 (Dec. 24, 2026)",
+        "url": "https://united24media.com/world/ukraines-general-cherry-makes-us-armys-final-15-in-counter-drone-competition-25548"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "india-backs-pramatra-space-with-inr-30-crore-in-23-firm-rdi-cohort",
+    "title": "India Backs Pramatra Space With INR 30 Crore in 23-Firm RDI Cohort",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-26T22:52:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/india-backs-pramatra-space-with-inr-30-crore-in-23-firm-rdi-cohort-ai.jpg",
+    "imageAlt": "Illustration: a precision optical bench inside a dark cleanroom laboratory with cyan and violet laser beams routed through fiber-optic couplers and a photonic wafer.",
+    "imagePrompt": "Precision optical bench inside a dark cleanroom laboratory with glowing cyan and violet laser beams routed through fiber-optic couplers and a silicon photonic wafer under microscope illumination. No text, no logos, no people.",
+    "excerpt": "India's Technology Development Board committed INR 1,214.33 crore across 23 RDI projects, including INR 30 crore for Bengaluru quantum-satcom startup Pramatra Space.",
+    "keyTakeaways": [
+      "India's Technology Development Board (TDB) announced Cohort 2 of its Research, Development and Innovation (RDI) Scheme on Dec. 24, committing INR 1,214.33 crore across 23 firms.",
+      "Bengaluru-based Pramatra Space disclosed on Dec. 26 that it received INR 30 crore in TDB backing, covering 50% of its INR 60 crore photonic quantum key distribution project.",
+      "Delhi-based Deeppropulse Aerospace was also among the 23 selected companies, after TDB approved 45 projects out of roughly 160 evaluated over 11 months."
+    ],
+    "body": [
+      "India's Technology Development Board (TDB), operating under the Department of Science and Technology, committed INR 1,214.33 crore across 23 private deep-tech companies on December 24, 2026, including INR 30 crore for Bengaluru satellite-quantum startup Pramatra Space Technology.",
+      "The Second Cohort under the government's Research, Development and Innovation (RDI) Scheme backs projects carrying a cumulative cost of INR 5,699.68 crore, according to a Press Information Bureau (PIB) release. It follows a December 18 agreement between TDB and the Anusandhan National Research Foundation (ANRF) adding INR 3,000 crore to the RDI program.",
+      "Pramatra Space announced on December 26 that TDB's INR 30 crore award covers half of its INR 60 crore program to commercialize a photonic integrated circuit (PIC) quantum key distribution (QKD) platform first validated at IIT Madras. Pramatra plans to supply the hardware and software to satellite communications providers, telecom operators, banks, and data centers, noting that space-based links scale quantum key distribution beyond terrestrial fiber limits.",
+      "Another aerospace entrant, Delhi-based Deeppropulse Aerospace Private Limited, also won selection in the 23-company cohort alongside robotics, artificial intelligence, battery, and rare-earth-free motor firms. TDB Secretary Rajesh Kumar Pathak said the board has evaluated around 160 proposals and approved 45 projects in the 11 months since the RDI Scheme's first call.",
+      "Pramatra co-founder and COO Vinay Hukumchand pointed to national deadlines from India's Department of Science and Technology targeting quantum-safe critical infrastructure migration by 2029, as well as a Reserve Bank of India committee roadmap calling for priority financial systems to migrate by 2028."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "India RDI Scheme Cohort 2 support vs. total project cost (INR Crore)",
+          "categories": [
+            "Cohort 2 (23 Firms)",
+            "Pramatra Space QKD"
+          ],
+          "series": [
+            {
+              "name": "TDB RDI Support",
+              "data": [
+                1214.33,
+                30.0
+              ]
+            },
+            {
+              "name": "Total Project Cost",
+              "data": [
+                5699.68,
+                60.0
+              ]
+            }
+          ],
+          "y_axis_format": "INR Cr",
+          "footnote": "Committed TDB support and total project cost from PIB India release PRID 2354715 (Dec. 24, 2026) and Pramatra Space announcement (Dec. 26, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "This support comes with a responsibility: to turn science-led research into a reliable commercial product from Bharat. The time to build the next generation of quantum-secure communications infrastructure is now.",
+          "attribution": "Richa Hukumchand",
+          "role": "Founder and CEO, Pramatra Space"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Press Information Bureau (India): TDB-DST Announces 23 Projects Under Second Cohort of RDI Scheme (Dec. 24, 2026)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354715&V=4&reg=48&lang=1"
+      },
+      {
+        "label": "Pramatra Space: Secures RDI Financing From Government of India (Dec. 26, 2026)",
+        "url": "https://pramatra.space/blogs/pramatra-space-secures-rdi-financing-from-government-of-india"
+      },
+      {
+        "label": "Quantum Zeitgeist: Government of India Funds Pramatra Space's Quantum Communications (Dec. 26, 2026)",
+        "url": "https://quantumzeitgeist.com/pramatra-space-qkd-chips-crore-india/"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "australia-targets-2032-entry-for-hunter-frigate-in-222b-naval-plan",
+    "title": "Australia Targets 2032 Entry for Hunter Frigate in A$222B Naval Plan",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-26T22:51:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/australia-targets-2032-entry-for-hunter-frigate-in-222b-naval-plan-ai.jpg",
+    "imageAlt": "Illustration: a modern coastal naval shipyard drydock at dawn with a large grey stealth anti-submarine frigate hull and towering gantry cranes reflected in calm harbor water.",
+    "imagePrompt": "Modern coastal naval shipyard drydock in South Australia at dawn with a large grey stealth anti-submarine frigate hull and towering gantry cranes reflected in calm harbor water. No text, no hull numbers, no flags, no logos, no people.",
+    "excerpt": "Canberra's 2026 Naval Shipbuilding and Sustainment Plan outlines up to A$222B over 10 years and ties 2032 directly to service entry for the lead Hunter-class frigate.",
+    "keyTakeaways": [
+      "Australia's 2026 Naval Shipbuilding and Sustainment Plan, released Dec. 22, projects up to A$222 billion in maritime acquisition and sustainment spending over the next decade.",
+      "The blueprint explicitly identifies 2032 as the planned service entry year for the first of six Hunter-class anti-submarine frigates, shifting terminology from earlier 2032 acceptance estimates.",
+      "Osborne Naval Shipyard in South Australia will build the six Hunter frigates before moving to Hobart-class destroyer replacements in the 2040s alongside AUKUS nuclear submarines."
+    ],
+    "body": [
+      "Australia set 2032 as the planned operational service entry year for the first of its six Hunter-class anti-submarine warfare frigates in its 2026 Naval Shipbuilding and Sustainment Plan, backing a broader decade-long maritime roadmap valued at up to A$222 billion.",
+      "Released by the Australian Department of Defence on December 22, 2026, and summarized on December 26 by the Australian Naval Institute and Army Recognition, the plan covers conventionally armed nuclear-powered submarines under AUKUS, major surface combatants, general-purpose frigates, and Army littoral manoeuvre craft across Australia's two main naval industrial hubs.",
+      "Army Recognition noted a subtle schedule shift in the December document compared with October 2026 Supplementary Budget Estimates, which had listed 2032 as the lead ship's anticipated vessel acceptance date while earlier projections placed operational entry around 2034. While the new plan links 2032 directly to entry into service, it does not specify a revised date for full operational capability.",
+      "Derived from BAE Systems' British Type 26 Global Combat Ship and modified with the U.S. Aegis combat management system and a Saab Australia interface, the 8,200-tonne Hunter-class fleet was trimmed from nine hulls to six in February 2024. BAE Systems Maritime Australia began building lead ship NUSHIP Hunter at Osborne Naval Shipyard in June 2024 and laid its keel on August 24, 2026, with 20 of 22 structural blocks already in fabrication.",
+      "Section 4.10 of the plan keeps frigate construction as Osborne's primary industrial line into the 2040s, transitioning afterward to replacements for the Hobart-class destroyers alongside future AUKUS submarines. In Western Australia, the new Henderson Defence Precinct will handle Army landing craft already under construction and future general-purpose frigates."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Core construction programs in Australia's 2026 Naval Shipbuilding and Sustainment Plan (sources: Australian Naval Institute; Army Recognition).",
+          "headers": [
+            "Program",
+            "Planned Scope",
+            "Primary Yard",
+            "Milestone / Horizon"
+          ],
+          "rows": [
+            [
+              "Hunter-class Frigates",
+              "6 ASW frigates (8,200t lightship, Aegis)",
+              "Osborne, South Australia",
+              "First ship service entry targeted 2032"
+            ],
+            [
+              "SSN-AUKUS Submarines",
+              "Conventionally armed nuclear-powered subs",
+              "Osborne, South Australia",
+              "Built under AUKUS decade A$222B plan"
+            ],
+            [
+              "Hobart-class Replacement",
+              "Next-generation air-warfare destroyers",
+              "Osborne, South Australia",
+              "Follow-on production from the 2040s"
+            ],
+            [
+              "General-Purpose Frigates & Landing Craft",
+              "Tier-2 surface ships and Army littoral craft",
+              "Henderson, Western Australia",
+              "Landing craft already in construction"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Hunter-Class Frigate Program Milestones",
+          "items": [
+            {
+              "date": "Dec. 14, 2018",
+              "title": "Initial Contract Signed",
+              "detail": "Australia contracted BAE Systems' ASC Shipbuilding under Project SEA 5000 Phase 1."
+            },
+            {
+              "date": "Feb.-June 2024",
+              "title": "Fleet Trimmed to Six Hulls",
+              "detail": "Surface fleet review cut order from 9 to 6; Batch 1 (3 hulls) approved and lead ship cut."
+            },
+            {
+              "date": "Aug. 24, 2026",
+              "title": "NUSHIP Hunter Keel Laid",
+              "detail": "Keel ceremony at Osborne with 20 of 22 major structural blocks in manufacturing."
+            },
+            {
+              "date": "Dec. 22, 2026",
+              "title": "2026 Shipbuilding Plan Issued",
+              "detail": "Explicitly sets 2032 target for lead ship entry into service within A$222B outlook."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Australian Naval Institute: $222bn Naval Build and Sustain Plan (Dec. 26, 2026)",
+        "url": "https://navalinstitute.com.au/222bn-naval-build-and-sustain-plan/"
+      },
+      {
+        "label": "Army Recognition: Australia Targets 2032 Service Entry for First Hunter-Class Anti-Submarine Warship (Dec. 26, 2026)",
+        "url": "https://www.armyrecognition.com/news/navy-news/2026/australia-targets-2032-service-entry-for-first-hunter-class-anti-submarine-warship"
+      },
+      {
+        "label": "Australian Department of Defence: 2026 Naval Shipbuilding and Sustainment Plan",
+        "url": "https://www.defence.gov.au/about/strategic-planning/2026-naval-shipbuilding-sustainment-plan"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "amazon-leo-flies-10-of-20-plus-planned-2026-launches-as-spacex-hits-140",
+    "title": "Amazon Leo Flies 10 of 20+ Planned 2026 Launches as SpaceX Hits 140",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-26T22:50:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/amazon-leo-flies-10-of-20-plus-planned-2026-launches-as-spacex-hits-140-ai.jpg",
+    "imageAlt": "Illustration: silver flat-panel broadband satellites with folded solar arrays separating from an upper-stage dispenser above Earth's curved blue twilight horizon.",
+    "imagePrompt": "Deployment of silver flat-panel broadband communications satellites with folded solar arrays separating from an orbital upper-stage dispenser above the curved blue twilight horizon of Earth. No text, no logos, no people.",
+    "excerpt": "Amazon Leo closed 2026 with 10 orbital launches across four rockets against an original plan of more than 20 flights, while SpaceX logged 140 successful launches including 88 Starlink missions.",
+    "keyTakeaways": [
+      "Amazon Leo closed its 2026 campaign on Dec. 19 with a Falcon 9 launch of 24 satellites, completing 10 total launches versus more than 20 planned for the year.",
+      "Launch Library 2 records show four Atlas V 551 flights, four Ariane 64 flights, one Falcon 9 flight, and one failed Vulcan VC6L flight that lost 40 satellites on Nov. 15.",
+      "Through Dec. 26, SpaceX completed 140 successful orbital launches in 2026, including 88 Starlink missions, widening its orbital deployment lead ahead of 2027."
+    ],
+    "body": [
+      "Amazon Leo finished its 2026 deployment campaign with 10 orbital launches, less than half the more than 20 flights Amazon originally targeted for the year, according to SatNews and Launch Library 2 records through December 26, 2026.",
+      "The constellation's final flight of the year, designated LF-04, lifted off on a SpaceX Falcon 9 from Cape Canaveral at 11:18 UTC on December 19 and placed 24 broadband satellites into a 465-kilometer orbit, SatNews reported on December 21. That mission marked the first of 10 additional Falcon 9 launches Amazon booked late last year and its fourth SpaceX flight overall.",
+      "Launch Library 2 data as of December 26 shows Amazon Leo relied heavily on legacy and European vehicles while waiting for heavy-lift replacements to reach cadence. Atlas V 551 flew four successful missions between April and July, and Arianespace's Ariane 64 flew four successful missions between February and November, but United Launch Alliance's November 15 Vulcan VC6L mission failed to reach orbit and destroyed 40 satellites.",
+      "Meanwhile, SpaceX recorded 140 successful orbital launches in 2026 through December 26, with a 141st launch carrying Starlink Group 15-21 lifting off at 22:28 UTC on Saturday, according to Launch Library 2. Eighty-eight of SpaceX's completed 2026 missions were dedicated Starlink flights, illustrating the cadence gap facing Amazon's planned 3,200-plus satellite network.",
+      "Amazon enters 2027 with nine contracted Falcon 9 launches remaining on its manifest as ULA investigates the Vulcan core-stage fuel-supply anomaly and Blue Origin works to scale New Glenn. Readers can follow upcoming 2027 missions and orbital station telemetry on AerospaceQuant's Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "2026 orbital launches: Amazon Leo by vehicle vs. SpaceX Starlink (through Dec. 26)",
+          "categories": [
+            "SpaceX Starlink (Success)",
+            "Atlas V 551 (Amazon Leo)",
+            "Ariane 64 (Amazon Leo)",
+            "Vulcan VC6L (Amazon Leo)",
+            "Falcon 9 (Amazon Leo)"
+          ],
+          "series": [
+            {
+              "name": "2026 Orbital Launches",
+              "data": [
+                88,
+                4,
+                4,
+                1,
+                1
+              ]
+            }
+          ],
+          "footnote": "Launch Library 2 records Jan. 1 through Dec. 26, 2026 (excludes Starlink Group 15-21 listed In Flight at 22:28 UTC Dec. 26). Vulcan VC6L (LV-01) failed Nov. 15."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "All 10 Amazon Leo orbital launch attempts in 2026 (source: Launch Library 2, as of Dec. 26, 2026).",
+          "headers": [
+            "Date (UTC)",
+            "Mission",
+            "Vehicle",
+            "Launch Pad",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "Feb. 12, 2026",
+              "Amazon Leo (LE-01)",
+              "Ariane 64",
+              "ELA-4, Kourou",
+              "Success"
+            ],
+            [
+              "Apr. 4, 2026",
+              "Amazon Leo (LA-05)",
+              "Atlas V 551",
+              "SLC-41, Cape Canaveral",
+              "Success"
+            ],
+            [
+              "Apr. 28, 2026",
+              "Amazon Leo (LA-06)",
+              "Atlas V 551",
+              "SLC-41, Cape Canaveral",
+              "Success"
+            ],
+            [
+              "Apr. 30, 2026",
+              "Amazon Leo (LE-02)",
+              "Ariane 64",
+              "ELA-4, Kourou",
+              "Success"
+            ],
+            [
+              "May 29, 2026",
+              "Amazon Leo (LA-07)",
+              "Atlas V 551",
+              "SLC-41, Cape Canaveral",
+              "Success"
+            ],
+            [
+              "Jun. 17, 2026",
+              "Amazon Leo (LE-03)",
+              "Ariane 64 Block 2",
+              "ELA-4, Kourou",
+              "Success"
+            ],
+            [
+              "Jul. 2, 2026",
+              "Amazon Leo (LA-08)",
+              "Atlas V 551",
+              "SLC-41, Cape Canaveral",
+              "Success"
+            ],
+            [
+              "Nov. 15, 2026",
+              "Amazon Leo (LV-01)",
+              "Vulcan VC6L",
+              "SLC-41, Cape Canaveral",
+              "Failure"
+            ],
+            [
+              "Nov. 24, 2026",
+              "Amazon Leo (LE-04)",
+              "Ariane 64 Block 2",
+              "ELA-4, Kourou",
+              "Success"
+            ],
+            [
+              "Dec. 19, 2026",
+              "Amazon Leo (LF-04)",
+              "Falcon 9 Block 5",
+              "SLC-40, Cape Canaveral",
+              "Success"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SatNews: SpaceX Falcon 9 Launches 24 Amazon Leo Satellites to Close 2026 Manifest (Dec. 21, 2026)",
+        "url": "https://satnews.com/2026/12/21/spacex-falcon-9-launches-24-amazon-leo-satellites-to-close-2026-manifest/"
+      },
+      {
+        "label": "Launch Library 2: Amazon Leo 2026 Launch Records",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/?window_start__gte=2026-01-01T00:00:00Z&window_end__lte=2026-12-31T23:59:59Z&search=Amazon+Leo"
+      },
+      {
+        "label": "Launch Library 2: SpaceX 2026 Orbital Launch Records",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/?window_start__gte=2026-01-01T00:00:00Z&window_end__lte=2026-12-31T23:59:59Z&lsp__name=SpaceX"
+      }
+    ],
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "boeing-sikorsky-913m-socom-deal-leads-1-68b-pentagon-contract-slate",
     "title": "Boeing Sikorsky $913M SOCOM Deal Leads $1.68B Pentagon Award Slate",
     "category": "Defense Programs & Contracts",
