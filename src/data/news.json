@@ -1,5 +1,87 @@
 [
   {
+    "slug": "avio-sets-vega-c-vv31-for-dec-28-with-six-iride-radar-satellites",
+    "title": "Avio Sets Vega C VV31 for Dec. 28 With Six IRIDE Radar Satellites",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-26T11:29:23Z",
+    "readTime": "2 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "Photorealistic wide shot of a slender white four-stage solid-fuel rocket standing on a tropical coastal launch pad at dawn, surrounded by a tall service tower and lightning masts, humid haze over dense green jungle and the Atlantic in the distance, soft pink and orange sky, no text, no logos, no flags, no people",
+    "imageAlt": "Illustration: a slender white rocket on a coastal launch pad beside a service tower at dawn, with jungle and ocean in the background",
+    "excerpt": "Vega C flight VV31 now targets 09:44 UTC on Dec. 28 with six Nimbus SAR satellites for Italy's IRIDE program, after an Ariane 6 reschedule pushed it off Dec. 23.",
+    "keyTakeaways": [
+      "Avio set Vega C flight VV31 for no earlier than 09:44 UTC on December 28, 2026 (06:44 in Kourou), and says the rocket and its six Nimbus SAR satellites are in safe and stable conditions.",
+      "The launch slipped from December 23 because Ariane 6 flight VA272 with Metop-SG B1 was rescheduled; ESA has since moved VA272 to early January 2027.",
+      "Built by Thales Alenia Space Italia for ASI's PNRR-funded IRIDE program, the satellites go to a roughly 550 km orbit on the ninth Vega C flight and Avio's third as operator."
+    ],
+    "body": [
+      "Avio's Vega C is now set to fly flight VV31 no earlier than 09:44 UTC on Monday, December 28, 2026 (06:44 in Kourou, 10:44 CET), carrying six Nimbus synthetic aperture radar (SAR) satellites for Italy's IRIDE Earth observation program. Avio announced the new date in a release from Colleferro on December 23 and said Vega C and its passengers are \"in safe and stable conditions.\" As of 11:30 UTC on December 26, the Launch Library 2 record lists the same time with status Go for Launch.",
+      "The launch was first set for 09:44 UTC on December 23. On December 22, Avio said it was postponing VV31 because Ariane 6 flight VA272, which carries EUMETSAT's Metop-SG B1 weather satellite, had been rescheduled, and that a new date would follow. Both rockets fly from the Guiana Space Centre. ESA later moved VA272 to early January 2027 after a problem with the launcher's ground support equipment.",
+      "Avio's December 15 release says Vega C will place the six satellites in low Earth orbit about 550 km up, with roughly 107 minutes from liftoff to separation of the last satellite. VV31 will be the ninth Vega C flight overall, the third Vega C launch of 2026 and the third flown with Avio as launch operator. It is also the first flight of a payload adapter built for IRIDE.",
+      "Thales Alenia Space Italia is prime contractor for the Nimbus satellites. ESA said in October 2024 that the company would supply six Nimbus SAR satellites as part of IRIDE's second batch, alongside 15 satellites from Argotec, under contracts worth more than €140 million combined. IRIDE is owned by the Italian Space Agency (ASI), with ESA coordinating development. It is funded through Italy's National Recovery and Resilience Plan (PNRR) and National Complementary Plan, with EU NextGenerationEU money. ESA says the program involves six satellite constellations. Eight Argotec-built satellites were already in orbit by June 2025, the Pathfinder in January and seven HEO satellites on a Falcon 9 on June 23. Launch Library 2 lists a second dedicated Vega C launch for IRIDE with no date yet.",
+      "The mission falls during a takeover fight over Avio. ICEYE has made a €2.05 billion offer for the company, and Leonardo's board has approved raising its stake to as much as 29.9%. AerospaceQuant covers that bid in \"ICEYE's €2.05B Bid for Avio Tests Italy as Leonardo Eyes 29.9% Stake\" (/news/2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake/), and the Ariane 6 slips in \"Ariane 6 Delays Metop-SG B1 Weather Satellite Launch to Early January\" (/news/ariane-6-targets-dec-18-launch-of-metop-sg-b1-weather-satellite/).",
+      "Follow VV31 and other upcoming flights on the AerospaceQuant launch tracker at /launches/, and see the Vega C vehicle page at /vehicles/vega-c/."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "VV31 schedule changes",
+          "items": [
+            {
+              "date": "Dec 15",
+              "title": "Launch set for Dec 23, 09:44 UTC",
+              "detail": "Avio release, Colleferro."
+            },
+            {
+              "date": "Dec 22",
+              "title": "VV31 postponed",
+              "detail": "Avio cites the rescheduling of Ariane 6 flight VA272; new date to follow."
+            },
+            {
+              "date": "Dec 23",
+              "title": "New date: Dec 28, 09:44 UTC",
+              "detail": "Avio release; 06:44 in Kourou, 10:44 CET."
+            },
+            {
+              "date": "Dec 28",
+              "title": "Liftoff NET 09:44 UTC",
+              "detail": "Six Nimbus SAR satellites to about 550 km; about 107 minutes to last separation."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Avio: New launch date for flight VV31 (Dec. 23, 2026)",
+        "url": "https://www.avio.com/press-release/new-launch-date-for-flight-vv-31"
+      },
+      {
+        "label": "Avio: Flight VV31: Launch postponement (Dec. 22, 2026)",
+        "url": "https://www.avio.com/press-release/flight-vv-31-launch-postponement"
+      },
+      {
+        "label": "Avio: Avio to launch six Nimbus SAR satellites for the IRIDE program on December 23rd 2026 on Vega C (Dec. 15, 2026)",
+        "url": "https://www.avio.com/press-release/avio-to-launch-six-nimbus-sar-satellites-for-the-iride-program-on-december-23rd-2026-on-vega-c"
+      },
+      {
+        "label": "Launch Library 2: Vega-C | IRIDE 1 record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/?search=IRIDE"
+      },
+      {
+        "label": "ESA: Moving ahead with Italy's constellation of Earth observation satellites (Oct. 16, 2024)",
+        "url": "https://www.esa.int/Applications/Observing_the_Earth/IRIDE/Moving_ahead_with_Italy_s_constellation_of_Earth_observation_satellites"
+      },
+      {
+        "label": "ESA: Italy's IRIDE programme marks major step with first satellite constellation (June 24, 2025)",
+        "url": "https://www.esa.int/Applications/Observing_the_Earth/IRIDE/Italy_s_IRIDE_programme_marks_major_step_with_first_satellite_constellation"
+      }
+    ],
+    "image": "/images/avio-sets-vega-c-vv31-for-dec-28-with-six-iride-radar-satellites-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "chinas-zhu-yangzhu-tops-210-days-in-orbit-and-heads-for-a-full-year",
     "title": "China's Zhu Yangzhu Tops 210 Days in Orbit and Heads for a Full Year",
     "category": "Launch & Exploration",
