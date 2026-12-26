@@ -1,5 +1,165 @@
 [
   {
+    "slug": "hii-deploys-first-physical-ai-robotic-blasting-system-at-ingalls-yard",
+    "title": "HII Deploys First Physical AI Robotic Blasting System at Ingalls Yard",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-26T16:46:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Primes Desk",
+    "excerpt": "Huntington Ingalls Industries completed site acceptance testing for a GrayMatter Robotics autonomous steel-blasting system at Ingalls Shipbuilding in under seven months, its first shipyard Physical AI deployment.",
+    "keyTakeaways": [
+      "HII (NYSE: HII) completed site acceptance testing for GrayMatter Robotics' Autonomous Blasting system at Ingalls Shipbuilding in Pascagoula, Mississippi, marking the company's first Physical AI deployment at any shipyard.",
+      "The pilot moved from initial concept to validated shipyard operation in less than seven months after passing factory acceptance testing at GrayMatter's Carson, California headquarters.",
+      "Powered by GrayMatter's Factory SuperIntelligence (FSI) platform, the robot scans high-mix steel warship parts and plans blasting paths without needing a pre-loaded CAD model.",
+      "Shipbuilders supervise the robot from outside the hazardous blast booth, expanding in-house surface preparation capacity under HII's High-Yield Production Robotics (HYPR) push."
+    ],
+    "body": [
+      "Huntington Ingalls Industries (NYSE: HII) has deployed its first Physical AI robotic system in a production shipyard, completing site acceptance testing for an autonomous abrasive-blasting cell built by GrayMatter Robotics at Ingalls Shipbuilding in Pascagoula, Mississippi. Reported on December 26, 2026, by Defence Industry Europe and Interesting Engineering, the pilot progressed from initial concept to validated defense-shipyard operation in less than seven months.",
+      "Abrasive blasting cleans and profiles raw steel components before fabrication and hull assembly, a labor-intensive, noisy, and dust-heavy bottleneck across naval shipyards. Installed inside an existing Ingalls blasting booth, GrayMatter's Autonomous Blasting system allows shipbuilders to supervise operations remotely from outside the blast zone while increasing Ingalls' in-house surface-preparation throughput.",
+      "Unlike conventional factory robots that require repetitive parts and fixed programming, the system runs on GrayMatter's Factory SuperIntelligence (FSI) software to handle shipbuilding's high-mix component geometries. It scans each incoming steel part in real time and autonomously computes blast trajectories for shapes it has never encountered before, without requiring a computer-aided design (CAD) model.",
+      "Before shipping to Mississippi, the cell cleared factory acceptance testing at GrayMatter Robotics' headquarters in Carson, California, validating performance across varied steel components. Ingalls manufacturing engineer Drew Jenne said the seven-month collaboration moved rapidly from scoping to yard validation and called site acceptance testing a \"historic milestone\" in bringing Physical AI to naval construction.",
+      "The rollout supports HII's broader High-Yield Production Robotics (HYPR) initiative as U.S. naval shipbuilders work to relieve skilled-trades bottlenecks and accelerate Arleigh Burke-class destroyer and amphibious warship schedules. HII generated $12.48 billion in FY2025 revenue according to AerospaceQuant's SEC EDGAR prime tracker (/defense/hii/), making labor productivity and throughput at Ingalls and Newport News key levers for defense shipbuilding margins.",
+      "Related coverage: HII financial fundamentals and SEC 10-K metrics (/defense/hii/) and U.S. Navy destroyer modernization updates (/news/uss-pinckney-first-flight-iia-destroyer-to-get-spy-6-v-4-radar/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "HII Ingalls Shipbuilding Physical AI pilot summary (sources: Defence Industry Europe; Interesting Engineering; AerospaceQuant SEC tracker).",
+          "headers": [
+            "Attribute",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Shipbuilder / Site",
+              "HII (NYSE: HII) - Ingalls Shipbuilding, Pascagoula, Mississippi"
+            ],
+            [
+              "Robotics Partner",
+              "GrayMatter Robotics (Carson, California)"
+            ],
+            [
+              "System & Software",
+              "Autonomous Blasting cell on Factory SuperIntelligence (FSI) platform"
+            ],
+            [
+              "Key Capability",
+              "Real-time 3D scanning and blasting of unseen steel parts without CAD models"
+            ],
+            [
+              "Concept-to-Validation",
+              "Under 7 months (factory acceptance in CA -> site acceptance at Ingalls)"
+            ],
+            [
+              "Program Context",
+              "HII High-Yield Production Robotics (HYPR) initiative; FY2025 HII revenue $12.48B"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The completion of site acceptance testing marks a historic milestone as we continue to bring Physical AI capabilities to shipbuilding operations.",
+          "attribution": "Drew Jenne",
+          "role": "Manufacturing Engineer, HII Ingalls Shipbuilding"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Industry Europe: HII deploys first physical AI capability at Ingalls Shipbuilding with GrayMatter robotic blasting system (Dec. 26, 2026)",
+        "url": "https://defence-industry.eu/hii-deploys-first-physical-ai-capability-at-ingalls-shipbuilding-with-graymatter-robotic-blasting-system/"
+      },
+      {
+        "label": "Interesting Engineering: US Navy shipbuilder deploys first physical AI robotic blasting system (Dec. 2026)",
+        "url": "https://interestingengineering.com/innovation/us-navy-deploys-first-physical-ai"
+      }
+    ],
+    "image": "/images/hii-ingalls-physical-ai-graymatter-blasting.jpg",
+    "imageAlt": "Ingalls-built Arleigh Burke-class Flight III guided-missile destroyer USS Jack H. Lucas at sea",
+    "imageCredit": "Image: U.S. Navy / Wikimedia Commons (Public Domain)"
+  },
+  {
+    "slug": "russia-launches-soyuz-2-1b-from-plesetsk-with-suspected-warning-satellite",
+    "title": "Russia Launches Soyuz-2.1b From Plesetsk With Suspected Warning Satellite",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-26T16:45:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Russian Aerospace Forces launched a Soyuz-2.1b rocket from Plesetsk Cosmodrome on Dec. 26 carrying a classified military spacecraft that independent analysts assess is the seventh Kupol missile early-warning satellite.",
+    "keyTakeaways": [
+      "Russian personnel at Plesetsk Cosmodrome launched a Soyuz-2.1b rocket with a Fregat upper stage on Dec. 26, 2026, carrying a classified payload for the Russian Ministry of Defense.",
+      "Independent space analysts including RussianSpaceWeb assess the spacecraft is the seventh Kupol (EKS / Tundra) missile early-warning satellite, the first replenishment to the network in four years.",
+      "Pre-launch navigational warnings issued Dec. 22 defined three Russian drop zones matching a 63-degree inclination ascent, plus a Pacific Ocean deorbit zone south of Australia.",
+      "The launch occurred four days after Ukraine announced its first successful strike using a domestic FP-7 ballistic missile against a Russian target."
+    ],
+    "body": [
+      "Russian Aerospace Forces launched a Soyuz-2.1b carrier rocket from Plesetsk Cosmodrome in northwest Russia on December 26, 2026, placing a classified military spacecraft into orbit for the Russian Ministry of Defense. Independent space analysts, including Anatoly Zak at RussianSpaceWeb and reporting by The Defense Post, assess the payload is the seventh Kupol (EKS / Tundra) missile early-warning satellite designed to detect global ballistic missile launches.",
+      "The flight marks Russia's first replenishment of its orbital missile-warning constellation in four years and took place four days after Ukraine announced a successful strike with its domestic ballistic missile against a Russian target. As is standard for Russian military launches, Moscow confirmed the liftoff and spacecraft deployment without disclosing the payload's identity or orbital parameters.",
+      "Pre-launch airspace and maritime hazard warnings first issued on December 22 for a December 22-27 window mapped out three impact zones across Russia for the Soyuz first-stage boosters, core stage, and payload fairing, including the Vashka drop zone in the Udorskiy Municipal District of the Komi Republic. Those drop zones match a northeastern ascent toward a 63-degree inclination orbit typically used by Kupol satellites riding atop a Fregat upper stage.",
+      "An additional restricted zone in the Pacific Ocean south of Australia matched the expected controlled deorbit corridor for the upper stage, RussianSpaceWeb noted. Local Russian authorities had also issued safety advisories on December 25 extending through December 31, suggesting planners retained margin in the late-December launch window.",
+      "The Kupol architecture replaces Russia's legacy Soviet-era Oko early-warning satellites, operating in highly elliptical Tundra-type orbits that provide prolonged dwell time over northern hemisphere missile launch corridors. Maintaining coverage across those orbital planes requires periodic replacements as earlier satellites age.",
+      "Related coverage: AerospaceQuant's vehicle profile for the Soyuz-2 launcher family (/vehicles/soyuz-2/) and orbital transfer modeling in our Orbital Mechanics Calculator (/calculators/orbital-mechanics/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Dec. 26, 2026 Plesetsk Soyuz-2.1b mission parameters (sources: RussianSpaceWeb; The Defense Post).",
+          "headers": [
+            "Parameter",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Launch date",
+              "Dec. 26, 2026"
+            ],
+            [
+              "Launch site",
+              "Plesetsk Cosmodrome, northwest Russia"
+            ],
+            [
+              "Launch vehicle",
+              "Soyuz-2.1b with Fregat upper stage"
+            ],
+            [
+              "Customer",
+              "Russian Ministry of Defense"
+            ],
+            [
+              "Assessed payload",
+              "Likely 7th Kupol (EKS / Tundra) missile early-warning satellite"
+            ],
+            [
+              "Assessed ascent inclination",
+              "~63 degrees (from Dec. 22 NOTAM/drop-zone geometry)"
+            ],
+            [
+              "Primary Russian drop zone",
+              "Vashka zone, Udorskiy Municipal District, Komi Republic"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "RussianSpaceWeb: Soyuz launches a likely early warning satellite (Dec. 26, 2026)",
+        "url": "https://russianspaceweb.com/eks7.html"
+      },
+      {
+        "label": "The Defense Post: Russia Launches Military Satellite on Soyuz-2.1b Rocket From Plesetsk (Dec. 26, 2026)",
+        "url": "https://thedefensepost.com/2026/12/26/russia-launches-military-satellite-on-soyuz-2-1b-rocket-from-plesetsk/"
+      }
+    ],
+    "image": "/images/russia-soyuz-2-1b-plesetsk-missile-warning-satellite.jpg",
+    "imageAlt": "Russian Soyuz-2.1b rocket lifting off from Plesetsk Cosmodrome",
+    "imageCredit": "Image: Wikimedia Commons (Russian Ministry of Defence Soyuz-2.1b launch)"
+  },
+  {
     "slug": "avio-sets-vega-c-vv31-for-dec-28-with-six-iride-radar-satellites",
     "title": "Avio Sets Vega C VV31 for Dec. 28 With Six IRIDE Radar Satellites",
     "category": "Launch & Exploration",
