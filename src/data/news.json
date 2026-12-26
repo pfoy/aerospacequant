@@ -1,5 +1,812 @@
 [
   {
+    "slug": "boeing-sikorsky-913m-socom-deal-leads-1-68b-pentagon-contract-slate",
+    "title": "Boeing Sikorsky $913M SOCOM Deal Leads $1.68B Pentagon Award Slate",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-26T20:05:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/boeing-sikorsky-913m-socom-deal-leads-1-68b-pentagon-contract-slate-ai.jpg",
+    "imageAlt": "Illustration: two heavy-lift twin-rotor helicopters and a stealth fighter parked inside a dimly lit military maintenance hangar at dusk.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "A $913.0M Boeing Sikorsky SOCOM logistics IDIQ and a $192.8M Lockheed Martin F-35 retrofit modification topped the Pentagon Dec. 22 contract slate.",
+    "keyTakeaways": [
+      "Boeing Sikorsky Aircraft Support received a $912,969,580 IDIQ contract for U.S. Special Operations Command contractor logistics support running from Jan. 1, 2027 through Dec. 31, 2030.",
+      "Lockheed Martin Aeronautics won a $192,786,905 modification for F-35 retrofit work and Block Four upgrade kits through June 2033, alongside $78.5 million in combined AEGIS awards.",
+      "Other aerospace and defense awards on the Dec. 22 slate included Precise Systems ($148.4M), Leonardo Helicopter U.S. ($73.9M for Bosnia AW-119 helicopters), Keysight ($40.3M), and GE ($20.1M)."
+    ],
+    "body": [
+      "Boeing Sikorsky Aircraft Support LLC won a $912,969,580 indefinite-delivery, indefinite-quantity contract to provide contractor logistics support for U.S. Special Operations Command, leading a $1.68 billion Pentagon contract slate announced on December 22, 2026, according to Defense Department award notices published verbatim by ClearanceJobs.",
+      "The joint venture, based in Fort Campbell, Kentucky, was awarded the contract on December 17 by U.S. Special Operations Command at MacDill Air Force Base, Florida, with performance running from January 1, 2027 through December 31, 2030. An initial task order obligates $11,754,016 in no-year Foreign Military Sales funds, with most of the work performed at Fort Campbell.",
+      "Fixed-wing sustainment accounted for the second-largest award on the December 22 list. Lockheed Martin Aeronautics in Fort Worth, Texas, received a $192,786,905 modification (P00010) through Naval Air Systems Command for F-35 Joint Strike Fighter retrofits, field and depot installations, laser shock peening support, and Life Limited and Block Four modification kits running through June 2033. Non-U.S. Defense Department partners supplied $80,857,706 of the obligated funding and Foreign Military Sales customers provided $27,477,887, alongside U.S. Air Force and Navy procurement accounts.",
+      "Naval Air Systems Command also awarded Precise Systems Inc. a $148,399,414 IDIQ contract through December 2031 to sustain and expand its Acquisition Management System software across Nashville, Tennessee (90%) and Patuxent River, Maryland (10%). Separately, Lockheed Martin Rotary and Mission Systems in Moorestown, New Jersey, won two AEGIS modifications totaling $78,499,629: a $58,395,623 option exercise for test site operations and a $20,104,006 Baseline 10 system integration order.",
+      "Additional aviation and electronics contracts rounded out the aviation-heavy slate. The U.S. Army awarded Leonardo Helicopter U.S. Corp. $73,853,171 (cumulative face value $74,890,140) under Foreign Military Sales funds for Bosnia and Herzegovina to deliver six AW-119 helicopters, spares, and training in Philadelphia. Keysight Technologies received a $40,250,722 Air Force contract for Versatile Diagnostic Analog Test Station kits, and General Electric Co. received a $20,092,131 Navy delivery order for T408 propulsion component improvements supporting F/A-18E/F/G and CH-53K aircraft.",
+      "SEC filings compiled on AerospaceQuant as of December 26, 2026 show Boeing with $89.46 billion, Lockheed Martin with $75.05 billion, and GE Aerospace with $45.85 billion in annual revenue. Readers can review full company profiles on our Defense Primes tracker (/defense/) and recent F-35 sustainment awards (/news/lockheed-gets-3-95b-navy-option-to-sustain-global-f-35-fleet-through-2027/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Major aerospace and defense awards from the Dec. 22, 2026 Pentagon contract slate (sources: DoD Contracts / ClearanceJobs).",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Program / Scope",
+            "Work Through",
+            "Contracting Office"
+          ],
+          "rows": [
+            [
+              "Boeing Sikorsky Aircraft Support",
+              "$912,969,580",
+              "USSOCOM contractor logistics support IDIQ",
+              "Dec. 31, 2030",
+              "USSOCOM, MacDill AFB"
+            ],
+            [
+              "Lockheed Martin Aeronautics",
+              "$192,786,905",
+              "F-35 retrofits and Block Four kits (P00010)",
+              "June 2033",
+              "NAVAIR Patuxent River"
+            ],
+            [
+              "Precise Systems Inc.",
+              "$148,399,414",
+              "NAVAIR Acquisition Management System IDIQ",
+              "Dec. 2031",
+              "NAWCAD Patuxent River"
+            ],
+            [
+              "Canadian Commercial Corp.",
+              "$81,195,242",
+              "Skin decontamination lotion option (P00009)",
+              "Dec. 26, 2027",
+              "DLA Troop Support"
+            ],
+            [
+              "Leonardo Helicopter U.S.",
+              "$73,853,171",
+              "Six AW-119 helicopters (Bosnia FMS)",
+              "N/A",
+              "Army Redstone Arsenal"
+            ],
+            [
+              "Lockheed Martin RMS",
+              "$78,499,629",
+              "AEGIS test sites ($58.4M) & Baseline 10 ($20.1M)",
+              "Jan. 2028",
+              "PAE Mission Systems"
+            ],
+            [
+              "Keysight Technologies Inc.",
+              "$40,250,722",
+              "Air Force VDATS test station kits",
+              "Dec. 10, 2031",
+              "AF Sustainment Center"
+            ],
+            [
+              "General Electric Co.",
+              "$20,092,131",
+              "T408 propulsion upgrades (F/A-18 & CH-53K)",
+              "Dec. 2027",
+              "NAVAIR Patuxent River"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "Top Dec. 22, 2026 Pentagon aerospace and aviation awards ($M)",
+          "categories": [
+            "Boeing Sikorsky (SOCOM CLS)",
+            "Lockheed (F-35 Retrofit)",
+            "Precise Systems (NAVAIR AMS)",
+            "Lockheed RMS (AEGIS)",
+            "Leonardo U.S. (AW-119 FMS)",
+            "Keysight (VDATS Kits)",
+            "General Electric (T408)"
+          ],
+          "series": [
+            {
+              "name": "Award value ($M)",
+              "data": [
+                912.97,
+                192.79,
+                148.4,
+                78.5,
+                73.85,
+                40.25,
+                20.09
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Award ceiling or modification face values from DoD Contracts for Dec. 22, 2026, published verbatim by ClearanceJobs; Lockheed RMS combines two separate AEGIS modifications ($58.40M + $20.10M)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ClearanceJobs: Lockheed Martin, Boeing Sikorsky and More in $1.68 Billion Defense Contract Roundup (Dec. 22, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/22/from-navy-vessels-to-domestic-chips-inside-a-5-5-billion-defense-contract-roundup-2/"
+      },
+      {
+        "label": "U.S. Department of Defense: Contracts for Dec. 22, 2026 (Article 4684469)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4684469/contracts-for-dec-22-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "army-awards-cx2-100m-counter-drone-idiq-in-76-bid-competition",
+    "title": "Army Awards CX2 $100M Counter-Drone IDIQ After 76-Bid Competition",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-26T20:04:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/army-awards-cx2-100m-counter-drone-idiq-in-76-bid-competition-ai.jpg",
+    "imageAlt": "Illustration: an olive-drab tactical vehicle equipped with an elevated counter-drone flat-panel radar and RF antennas scanning a desert sky at sunrise.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "El Segundo startup CX2 won a $100M U.S. Army counter-drone IDIQ out of 76 bids, leading a Dec. 23 Pentagon slate that also funded $87.6M in Navy atomic clocks.",
+    "keyTakeaways": [
+      "CX2 Inc. won a $100,000,000 firm-fixed-price Army IDIQ contract (W912CH-27-D-A023) for commercial counter-UAS systems after a 76-bid competition, running through Dec. 22, 2029.",
+      "Microchip Technology won an $87,607,130 sole-source Navy IDIQ ($95,245,774 ceiling with option) to supply hydrogen masers and cesium atomic clocks for the U.S. Naval Observatory.",
+      "Other Dec. 23 awards backed L3 Technologies undersea warfare ranges ($49.3M), Sikorsky logistics ($43.1M), ReconCraft patrol craft ($38.9M), and Hill AFB radiation testing ($10.1M)."
+    ],
+    "body": [
+      "The U.S. Army awarded El Segundo, California-based startup CX2 Inc. a $100,000,000 firm-fixed-price, indefinite-delivery, indefinite-quantity contract for commercial counter-unmanned aircraft systems and counter-small-UAS capabilities, according to Defense Department contract notices from December 23, 2026 published by ClearanceJobs and reported by The Defense Post.",
+      "Army Contracting Command at Detroit Arsenal, Michigan, issued contract W912CH-27-D-A023 after soliciting bids online and receiving 76 offers. Work locations and funding will be set with each individual delivery order, with an estimated completion date of December 22, 2029. The award follows the Army awarding Ondas subsidiary Dzyne a $500 million counter-drone IDIQ earlier in December under the same 76-bid solicitation, as AerospaceQuant reported (/news/army-awards-ondas-unit-dzyne-500m-counter-drone-idiq-through-2029/).",
+      "Naval timing and undersea instrumentation led the rest of the December 23 Pentagon slate. Microchip Technology Inc. of Chandler, Arizona, received an $87,607,130 sole-source Navy IDIQ (N0018927DL007) to supply hydrogen masers, cesium atomic clocks, auxiliary output generators, parts, and maintenance for the U.S. Naval Observatory. A six-month option could lift total contract value to $95,245,774 through July 2031, with 80% of performance in Washington, D.C. and 10% in Flagstaff, Arizona.",
+      "In maritime range and aviation support, L3 Technologies Inc. in Goleta, California, received a $49,300,726 modification (P00015) for shallow-water and deep-water trunk cables at Navy undersea warfare training ranges off Southern California through May 2031. Sikorsky Aircraft Corp. won a $43,100,201 delivery order for integrated logistics support, ReconCraft received $38,872,898 for two Combatant Craft Medium boats, and Hamilton Sundstrand Maastricht B.V. received a $32,462,943 requirements contract for T-64 fuel control turbine repairs.",
+      "Rounding out the aerospace actions, Bell Boeing Joint Project Office received a $17,596,816 modification and M.A. Mortenson Co. won a $10,056,041 Other Transaction Authority agreement through the Army Corps of Engineers to construct a Radiation Research Facility at Hill Air Force Base, Utah, by December 7, 2027. Compare federal obligations and prime contractor metrics on AerospaceQuant (/defense/contracts/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key aerospace and defense awards from the Dec. 23, 2026 Pentagon slate (sources: DoD Contracts / ClearanceJobs; The Defense Post).",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Program / Scope",
+            "Work Through",
+            "Contracting Office"
+          ],
+          "rows": [
+            [
+              "CX2 Inc.",
+              "$100,000,000",
+              "Commercial C-UAS / C-sUAS IDIQ (76 bids)",
+              "Dec. 22, 2029",
+              "ACC Detroit Arsenal"
+            ],
+            [
+              "Microchip Technology Inc.",
+              "$87,607,130",
+              "USNO atomic clocks & masers ($95.2M ceiling)",
+              "Jan. 2031",
+              "NAVSUP Norfolk"
+            ],
+            [
+              "L3 Technologies Inc.",
+              "$49,300,726",
+              "Undersea Warfare Training Range cables",
+              "May 2031",
+              "NAWCTSD Orlando"
+            ],
+            [
+              "Sikorsky Aircraft Corp.",
+              "$43,100,201",
+              "Integrated logistics support delivery order",
+              "N/A",
+              "NAVAIR"
+            ],
+            [
+              "ReconCraft",
+              "$38,872,898",
+              "Two Combatant Craft Medium vessels",
+              "N/A",
+              "NAVSEA"
+            ],
+            [
+              "Hamilton Sundstrand B.V.",
+              "$32,462,943",
+              "T-64 fuel control main turbine repairs",
+              "N/A",
+              "NAVSUP WSS"
+            ],
+            [
+              "Bell Boeing JPO",
+              "$17,596,816",
+              "Aircraft delivery order modification",
+              "N/A",
+              "NAVAIR"
+            ],
+            [
+              "M.A. Mortenson Co.",
+              "$10,056,041",
+              "Hill AFB Radiation Research Facility OTA",
+              "Dec. 7, 2027",
+              "USACE Sacramento"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Dec. 23, 2026 Pentagon aerospace and defense contract awards ($M)",
+          "categories": [
+            "CX2 (Army C-UAS)",
+            "Microchip (USNO Clocks)",
+            "L3 Tech (Undersea Range)",
+            "Sikorsky (Logistics)",
+            "ReconCraft (CCM Boats)",
+            "Hamilton Sundstrand (T-64)",
+            "Bell Boeing (Mod)",
+            "M.A. Mortenson (Hill AFB)"
+          ],
+          "series": [
+            {
+              "name": "Award value ($M)",
+              "data": [
+                100.0,
+                87.61,
+                49.3,
+                43.1,
+                38.87,
+                32.46,
+                17.6,
+                10.06
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Base contract or modification values reported in DoD Contracts for Dec. 23, 2026 via ClearanceJobs and The Defense Post; Microchip ceiling rises to $95.25M if option exercised."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: US Army Taps Radio-Hunting Startup CX2 for $100M Drone Defense Buys (Dec. 25, 2026)",
+        "url": "https://thedefensepost.com/2026/12/25/us-army-taps-radio-hunting-startup-cx2-for-100m-drone-defense-buys/"
+      },
+      {
+        "label": "ClearanceJobs: Dec. 23 Defense Contract Roundup (Dec. 23, 2026)",
+        "url": "https://news.clearancejobs.com/2026/12/23/from-navy-vessels-to-domestic-chips-inside-a-5-5-billion-defense-contract-roundup-2-2/"
+      },
+      {
+        "label": "U.S. Department of Defense: Contracts for Dec. 23, 2026 (Article 4685694)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4685694/contracts-for-dec-23-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "skyroot-breaks-ground-on-295-acre-xpanse-rocket-campus-in-tirupati",
+    "title": "Skyroot Breaks Ground on 295-Acre Rocket Campus for 40 Launches Yearly",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-26T20:03:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/skyroot-breaks-ground-on-295-acre-xpanse-rocket-campus-in-tirupati-ai.jpg",
+    "imageAlt": "Illustration: aerial twilight view of white aerospace assembly hangars and a vertical engine test stand on coastal red soil in southern India.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "Indian private launch firm Skyroot Aerospace broke ground on its Rs 400-crore, 294.67-acre Xpanse Campus in Tirupati to scale output to 40 Vikram rockets annually.",
+    "keyTakeaways": [
+      "Backed by a Rs 400-crore investment, Skyroot Aerospace broke ground Dec. 25, 2026 on the 294.67-acre Skyroot Xpanse Campus at Space City in Tirupati, Andhra Pradesh.",
+      "With over 2 million square feet of built-up area for stage production, integration, and cryogenic engine testing, Xpanse lifts Skyroot capacity to 40 Vikram-series rockets per year across four campuses.",
+      "Located near Sriharikota and expected to create about 300 direct jobs, the campus will also support testing of Skyroot's next-generation reusable launch vehicles."
+    ],
+    "body": [
+      "Skyroot Aerospace has broken ground on a 294.67-acre rocket manufacturing and testing complex in Tirupati, Andhra Pradesh, committing Rs 400 crore to scale commercial production to 40 Vikram-series rockets per year, according to India Today and Deccan Herald.",
+      "Andhra Pradesh Chief Minister N. Chandrababu Naidu attended the December 25 groundbreaking for the Skyroot Xpanse Campus at Space City in Tirupati. Planned with more than 2 million square feet of built-up area, the site combines rocket stage fabrication, vehicle integration, liquid engine test stands, and dedicated cryogenic propulsion infrastructure near India's primary orbital spaceport at Sriharikota.",
+      "Co-founder and Chief Executive Officer Pawan Kumar Chandana said the campus will also house test infrastructure for Skyroot's next-generation reusable launch vehicles, supporting propulsion, structural, and control-system trials. Positioning assembly and hot-fire testing next to Sriharikota is designed to shorten vehicle transport and pre-launch processing timelines while creating roughly 300 direct engineering and manufacturing jobs.",
+      "Co-founder and Chief Technology Officer Naga Bharath Daka noted that Skyroot's existing Max-Q and Infinity campuses already provided capacity for one rocket per month ahead of Vikram-1's maiden orbital launch in July 2026. Once operational, Xpanse will bring Skyroot's total footprint to four campuses capable of supporting 40 launches annually.",
+      "India's private launch sector has accelerated since Skyroot flew the suborbital Vikram-S in 2022 and placed Vikram-1 into orbit on its first attempt in July 2026. Track global launch providers and upcoming 2027 orbital missions on AerospaceQuant Launch Tracker (/launches/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "To establish a regular launch cadence, we have to manufacture, assemble and test rockets faster while maintaining the same level of reliability every time.",
+          "attribution": "Pawan Kumar Chandana",
+          "role": "Co-founder and CEO, Skyroot Aerospace"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Skyroot Xpanse Campus specifications and company milestones (sources: India Today; Deccan Herald).",
+          "headers": [
+            "Metric / Milestone",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Campus Location",
+              "Space City, Tirupati, Andhra Pradesh (near Sriharikota)"
+            ],
+            [
+              "Groundbreaking Date",
+              "December 25, 2026"
+            ],
+            [
+              "Site Area & Built-up Space",
+              "294.67 acres; >2 million sq. ft."
+            ],
+            [
+              "Committed Investment",
+              "Rs 400 crore"
+            ],
+            [
+              "Target Annual Output",
+              "40 Vikram-series rockets per year (across 4 campuses)"
+            ],
+            [
+              "Direct Employment",
+              "Approximately 300 direct jobs"
+            ],
+            [
+              "Flight Heritage",
+              "Vikram-S suborbital (2022); Vikram-1 first orbital flight (July 2026)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "India Today: Skyroot begins building Rs 400-crore facility to produce 40 Vikram rockets a year (Dec. 26, 2026)",
+        "url": "https://www.indiatoday.in/science/story/skyroot-xpanse-campus-rs-400-crore-tirupati-facility-to-produce-40-vikram-rockets-yearly-3069040-2026-12-26"
+      },
+      {
+        "label": "Deccan Herald: Skyroot to build around 300-acre Xpanse campus at Space City in Tirupati (Dec. 25, 2026)",
+        "url": "https://www.deccanherald.com/india/skyroot-to-build-around-300-acre-xpanse-campus-at-space-city-in-tirupati-4267714"
+      }
+    ]
+  },
+  {
+    "slug": "russia-targets-2028-completion-for-46-satellite-rassvet-constellation",
+    "title": "Moscow Targets 2028 Completion for 46-Satellite Rassvet Network",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-26T20:02:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/russia-targets-2028-completion-for-46-satellite-rassvet-constellation-ai.jpg",
+    "imageAlt": "Illustration: four compact silver communications satellites with dark blue solar wings orbiting above a snow-covered northern landmass.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "Russian Digital Development Minister Maksut Shadayev said 46 Bureau 1440 Rassvet broadband satellites are now in orbit, with full network completion targeted for 2028.",
+    "keyTakeaways": [
+      "Digital Development Minister Maksut Shadayev said Dec. 25, 2026 that Russia's Rassvet LEO broadband constellation now has 46 satellites in orbit and targets completion by 2028.",
+      "Independent tracking cited by Defence Blog shows three Soyuz-2.1b launches deployed 48 satellites in 2026 (16 each in March, July, and early December), with two re-entering in June and October.",
+      "Private developer Bureau 1440 plans commercial service starting in 2027 and more than 250 satellites for round-the-clock global coverage."
+    ],
+    "body": [
+      "Russia aims to finish deploying its Rassvet low-Earth-orbit broadband constellation and supporting ground infrastructure by 2028, Digital Development Minister Maksut Shadayev announced on December 25, 2026, according to Interfax.",
+      "Speaking at a meeting of his ministry's public council, Shadayev confirmed that 46 Rassvet spacecraft are currently in orbit and said ground infrastructure construction is underway alongside the orbital rollout. President Vladimir Putin had previously stated on December 10 that the constellation would expand sharply in 2027.",
+      "Independent orbital tracking reviewed by Defence Blog indicates that two spacecraft from the 2026 campaign have already been lost. Three Soyuz-2.1b launches carried 16 Rassvet satellites each into orbit in March, July, and early December 2026 for a total of 48 deployed spacecraft, before one re-entered in June and a second burned up in late October. As of December 6, 27 satellites had reached their operational altitude near 505 kilometers.",
+      "Built by private Russian aerospace firm Bureau 1440, Rassvet is designed as a domestic counterweight to SpaceX's Starlink network, which Russian forces previously accessed through unauthorized terminals before restrictions in February 2026. Ukrainian military intelligence reported in November and December that Russian forces have begun testing Rassvet links over Ukraine for drone communications during periodic overhead passes.",
+      "Bureau 1440 plans to launch commercial service in 2027 and requires more than 250 satellites for continuous 24-hour coverage. Follow active orbital station catalogs and constellation policy on AerospaceQuant Satellites tracker (/satellites/) and our Soyuz-2 vehicle profile (/vehicles/soyuz-2/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We already have 46 spacecraft in orbit. In the next two years we hope to complete formation of the constellation and provide access to high-speed internet services across the entire country and across the entire world.",
+          "attribution": "Maksut Shadayev",
+          "role": "Minister of Digital Development, Russia (via Interfax, Dec. 25, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Rassvet (Bureau 1440) 2026 deployment and target roadmap (sources: Interfax; Defence Blog).",
+          "headers": [
+            "Milestone / Metric",
+            "Figure / Date",
+            "Status / Note"
+          ],
+          "rows": [
+            [
+              "2026 Launches (Soyuz-2.1b)",
+              "3 launches x 16 satellites (48 total)",
+              "March, July, early December 2026"
+            ],
+            [
+              "Orbital Losses",
+              "2 re-entries",
+              "June 2026 and late October 2026"
+            ],
+            [
+              "Active Spacecraft in Orbit",
+              "46 satellites",
+              "Confirmed by Minister Shadayev Dec. 25"
+            ],
+            [
+              "Operational Altitude (~505 km)",
+              "27 satellites at altitude",
+              "As of Dec. 6, 2026 (Defence Blog)"
+            ],
+            [
+              "Commercial Pilot Target",
+              "2027",
+              "Bureau 1440 schedule"
+            ],
+            [
+              "Full Network & 24/7 Goal",
+              "2028 (>250 satellites)",
+              "Ministry target; ground network in build"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Interfax: Deployment of Rassvet LEO satellite constellation should finish by 2028 (Dec. 25, 2026)",
+        "url": "https://www.interfax.ru/russia/1138911"
+      },
+      {
+        "label": "Defence Blog: Russia plans to finish Rassvet, its Starlink rival, by 2028 (Dec. 25, 2026)",
+        "url": "https://defence-blog.com/russia-plans-to-finish-rassvet-its-starlink-rival-by-2028/"
+      }
+    ]
+  },
+  {
+    "slug": "trident-completes-ibeos-integration-into-space-electronic-systems",
+    "title": "Trident Integrates Ibeos Power Systems Into Space Electronics Unit",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-26T20:01:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Policy Desk",
+    "image": "/images/trident-completes-ibeos-integration-into-space-electronic-systems-ai.jpg",
+    "imageAlt": "Illustration: radiation-hardened satellite avionics board under testing probes beside kapton-wrapped spacecraft battery modules inside a cleanroom.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "ATL Partners-backed Trident completed integrating space power and battery supplier Ibeos into its Space Electronic Systems business on Dec. 24 after a March 2026 acquisition.",
+    "keyTakeaways": [
+      "Trident completed integrating Ibeos into its Space Electronic Systems (SES) unit on Dec. 24, 2026, nine months after acquiring the spacecraft power specialist in March.",
+      "The combined portfolio pairs Trident's on-orbit computing and networking (flight heritage since 2019) with Ibeos's space-qualified power systems and batteries across LEO, GEO, and deep space.",
+      "Ibeos products now transition to the Trident brand, with manufacturing concentrated in Chantilly and Sterling, Virginia to serve proliferated defense and commercial constellations."
+    ],
+    "body": [
+      "Defense electronics platform Trident has completed the operational integration of spacecraft power specialist Ibeos into its Space Electronic Systems business, the Fairfax, Virginia-based company announced on December 24, 2026.",
+      "Backed by private equity firm ATL Partners, Trident acquired Ibeos in March 2026 to combine its radiation-tolerant on-orbit computing and networking avionics with Ibeos's modular power distribution units and high-density batteries. Trident carries spaceflight processor heritage dating back to 2019, while Ibeos brings more than a decade of heritage across low Earth orbit, geosynchronous orbit, and deep-space missions.",
+      "Under the unified structure, spacecraft prime contractors and constellation builders can source flight computing, mission data processing, networking, power electronics, and batteries from a single engineering team. Trident said joint product roadmaps will co-design compute and power subsystems to tighten size, weight, and power budgets for national security and commercial spacecraft.",
+      "All Ibeos products will now be marketed under the Trident brand while retaining engineering support for existing customer programs. Production across Trident's Chantilly and Sterling, Virginia facilities is positioned to support higher-rate manufacturing for proliferated satellite constellations.",
+      "The consolidation follows a wave of U.S. defense and space avionics deals tracked on AerospaceQuant as contractors scale supply chains for multi-plane satellite architectures (/satellites/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "What attracted us to Ibeos was the strength of their engineering team and the quality of their products. By bringing our teams together, we can meet a broader range of customers’ spacecraft electronics needs faster and at the scale proliferated constellations demand.",
+          "attribution": "Ricardo Gonzalez",
+          "role": "CEO, Trident"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Trident Space Electronic Systems combined portfolio after Ibeos integration (sources: Trident; Pulse 2.0).",
+          "headers": [
+            "Element",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Parent / Sponsor",
+              "Trident (Fairfax, VA), backed by ATL Partners"
+            ],
+            [
+              "Transaction Timeline",
+              "Acquired March 2026; integration completed Dec. 24, 2026"
+            ],
+            [
+              "Trident Heritage",
+              "On-orbit computing, mission processing & networking (since 2019)"
+            ],
+            [
+              "Ibeos Heritage",
+              "10+ years in LEO, GEO & deep-space power systems and batteries"
+            ],
+            [
+              "Manufacturing Sites",
+              "Chantilly and Sterling, Virginia"
+            ],
+            [
+              "Branding",
+              "All Ibeos products offered under the Trident brand"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Trident: Trident Completes Integration of Ibeos into its Space Electronic Systems Business (Dec. 24, 2026)",
+        "url": "https://tridsys.com/2026/12/24/trident-completes-integration-of-ibeos/"
+      },
+      {
+        "label": "Pulse 2.0: Trident Completes Integration Of Ibeos Into Its Space Electronic Systems Business (Dec. 26, 2026)",
+        "url": "https://pulse2.com/trident-completes-integration-of-ibeos-into-its-space-electronic-systems-business/"
+      }
+    ]
+  },
+  {
+    "slug": "spacex-wins-patent-to-offload-starlink-phone-data-via-laser-relay",
+    "title": "SpaceX Wins Patent to Offload Starlink Phone Data via Laser Relay",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-26T20:00:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/spacex-wins-patent-to-offload-starlink-phone-data-via-laser-relay-ai.jpg",
+    "imageAlt": "Illustration: two flat-panel broadband satellites in low Earth orbit linked by a crisp blue-green optical laser beam above an illuminated coastline at night.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "USPTO granted SpaceX Patent 12,840,793 B1 on Dec. 22 for routing congested Direct-to-Cell smartphone traffic across laser crosslinks to broadband Starlink satellites.",
+    "keyTakeaways": [
+      "The USPTO granted SpaceX Patent US 12,840,793 B1 on Dec. 22, 2026 from a May 1, 2024 filing titled Satellite-based systems and methods for coordinating backhaul of cellular service data.",
+      "The architecture splits tasks between Direct-to-Cell (DTC) satellites carrying cellular phased arrays and Network-Only (N-O) broadband satellites connected to terrestrial ground gateways.",
+      "Using inter-satellite laser communication terminals, DTC satellites can offload congested smartphone traffic to nearby broadband spacecraft without modifying standard phones."
+    ],
+    "body": [
+      "Space Exploration Technologies Corp. received U.S. Patent 12,840,793 B1 on December 22, 2026, detailing a two-tier orbital relay architecture that routes direct-to-cell smartphone traffic over inter-satellite optical lasers onto standard broadband satellites, according to U.S. Patent and Trademark Office records.",
+      "Filed on May 1, 2024 by SpaceX inventors Douglas Tallmadge, Adam Svetec, and Daniel A. Dueri, the patent addresses backhaul bottlenecks that occur when a Direct-to-Cell (DTC) satellite serving standard mobile handsets runs short of local ground-gateway capacity. Under the granted claims, a DTC spacecraft receives radio access network (RAN) uplink signals from unmodified terrestrial phones via directional phased-array beams and converts them for optical transmission.",
+      "Instead of waiting to pass over an unobstructed cellular gateway, the DTC satellite transmits that traffic through an onboard laser communication terminal (LCT) to a nearby Network-Only (N-O) broadband satellite. The broadband satellite receives the optical crosslink via its own LCT and relays the data down through its high-capacity network antenna to terrestrial gateways linked to mobile carrier core networks.",
+      "The method works symmetrically on the downlink, enabling broadband satellites to ingest carrier data and route it over laser crosslinks to whichever DTC satellite illuminates the target phone footprint. That lets SpaceX balance cellular demand dynamically across orbital shells without adding terrestrial gateway antennas everywhere DTC beams operate.",
+      "The grant arrives days after the Federal Communications Commission opened public comment on expanding direct-to-device spectrum access across 11 frequency bands (/news/fcc-opens-comment-on-expanding-direct-to-device-spectrum-to-11-bands/). Compare SpaceX and rival satellite constellations on AerospaceQuant (/satellites/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "SpaceX Patent US 12,840,793 B1 two-tier cellular backhaul architecture (source: USPTO / Google Patents, Dec. 22, 2026).",
+          "headers": [
+            "Spacecraft Tier",
+            "Primary RF Link",
+            "Optical Crosslink",
+            "Role in Backhaul Flow"
+          ],
+          "rows": [
+            [
+              "Direct-to-Cell (DTC) Satellite",
+              "Phased-array RAN link to unmodified phones",
+              "DTC Laser Communication Terminal (LCT)",
+              "Captures mobile traffic; offloads via laser when gateway-constrained"
+            ],
+            [
+              "Network-Only (N-O) Satellite",
+              "High-capacity antenna to terrestrial gateways",
+              "N-O Laser Communication Terminal (LCT)",
+              "Receives laser crosslink and bridges traffic to mobile carrier cores"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "USPTO via Google Patents: US12840793B1 Satellite-based systems and methods for coordinating backhaul of cellular service data (Dec. 22, 2026)",
+        "url": "https://patents.google.com/patent/US12840793B1/en"
+      }
+    ]
+  },
+  {
+    "slug": "pld-space-completes-120-second-miura-5-engine-fire-and-stage-wet-dress",
+    "title": "PLD Space Finishes 120-Second MIURA 5 Engine Fire and Stage Wet Dress",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-26T19:59:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/pld-space-completes-120-second-miura-5-engine-fire-and-stage-wet-dress-ai.jpg",
+    "imageAlt": "Illustration: a white and black orbital rocket first stage mounted horizontally inside a steel test stand on a dry Spanish plateau with cryogenic vapor venting.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "Spanish launch startup PLD Space completed a 120-second TEPREL-C engine hot fire and its first integrated MIURA 5 first-stage wet dress rehearsal ahead of a 2027 debut.",
+    "keyTakeaways": [
+      "PLD Space completed a 120-second hot fire of its integrated TEPREL-C engine and plans a full-duration 147-second burn after the Christmas break.",
+      "The company finished its first wet dress rehearsal of an integrated MIURA 5 first-stage qualification article in Teruel, Spain, and will ship the stage to the Guiana Space Centre for static firing.",
+      "Both MIURA 5 second-stage propellant tanks are qualified and avionics EMC testing is complete, with a second-stage static fire scheduled in Teruel in Q1 2027."
+    ],
+    "body": [
+      "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C main engine and finished the first wet dress rehearsal of an integrated MIURA 5 first stage as it works toward an inaugural orbital flight in 2027, European Spaceflight reported on December 23, 2026, citing a December 22 company statement.",
+      "The 120-second TEPREL-C firing, disclosed December 16, marked the longest burn to date of a fully integrated engine. PLD Space said a full-duration 147-second hot fire will take place after the Christmas break, followed by months of testing across varied operating points and engine fatigue cycles.",
+      "At its test site in Teruel, Spain, PLD Space loaded propellants into a dedicated MIURA 5 first-stage qualification article and rehearsed pre-launch countdown procedures without ignition. That qualification stage will now ship to the Guiana Space Centre in French Guiana for an integrated first-stage static fire on the launch pad.",
+      "Upper-stage hardware is advancing in parallel. PLD Space completed qualification of both MIURA 5 second-stage propellant tanks and electromagnetic compatibility testing of the stage avionics, ahead of an integrated second-stage static fire in Teruel targeted for the first quarter of 2027.",
+      "PLD Space joins European commercial launch startups racing to field small orbital vehicles alongside ArianeGroup subsidiary Maiaspace and German rival Isar Aerospace. Track European orbital launch schedules on AerospaceQuant (/launches/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Testing will continue over the coming months, characterizing different operating points and conducting additional engine fatigue tests. Our goal is to extend qualification beyond the initial static-fire campaign and build margin on key components.",
+          "attribution": "PLD Space Spokesperson",
+          "role": "Statement to European Spaceflight (Dec. 22, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "MIURA 5 Qualification and Launch Roadmap",
+          "items": [
+            {
+              "date": "Dec. 16, 2026",
+              "title": "120-second TEPREL-C hot fire",
+              "detail": "Longest integrated engine burn completed at Teruel."
+            },
+            {
+              "date": "Dec. 2026",
+              "title": "First-stage wet dress rehearsal",
+              "detail": "Qualification stage loaded with propellant in Teruel."
+            },
+            {
+              "date": "Early 2027",
+              "title": "147-second full-duration firing",
+              "detail": "Scheduled after Christmas break, plus fatigue tests."
+            },
+            {
+              "date": "Q1 2027",
+              "title": "Second-stage static fire",
+              "detail": "Integrated upper-stage test in Teruel after tank & EMC qualification."
+            },
+            {
+              "date": "2027",
+              "title": "Guiana Stage 1 fire & debut flight",
+              "detail": "Integrated pad test at Guiana Space Centre ahead of inaugural launch."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Spaceflight: PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests (Dec. 23, 2026)",
+        "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/"
+      }
+    ]
+  },
+  {
+    "slug": "uk-confirms-no-plans-to-join-eus-15-6b-iris2-satellite-network",
+    "title": "Britain Confirms No Plans to Join EU's EUR 15.6B IRIS2 Satellite Network",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-26T19:58:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Policy Desk",
+    "image": "/images/uk-confirms-no-plans-to-join-eus-15-6b-iris2-satellite-network-ai.jpg",
+    "imageAlt": "Illustration: three white parabolic satellite ground station dish antennas overlooking an overcast British coastline.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "In Dec. 18 written parliamentary answers, UK Science Minister Chris McDonald confirmed Britain is not seeking to join the European Union's EUR 15.6B IRIS2 constellation.",
+    "keyTakeaways": [
+      "Science Minister Chris McDonald told Parliament on Dec. 18, 2026 that the UK is not seeking to participate in the EU's EUR 15.6 billion IRIS2 secure connectivity program.",
+      "London and Brussels held talks on IRIS2 as recently as September 2026 without reaching a participation agreement, while non-EU states Norway and Iceland signed on.",
+      "The UK Ministry of Defence already relies on SpaceX's Starshield for secure communications alongside Britain's stake in Eutelsat OneWeb."
+    ],
+    "body": [
+      "Britain has decided against joining the European Union's EUR 15.6 billion IRIS2 secure satellite communications program, Science, Innovation and Investment Minister Chris McDonald confirmed in December 18, 2026 written parliamentary answers reported by European Spaceflight.",
+      "Responding to parliamentary questions on December 18, McDonald stated that the government is not seeking to participate in the EU Secure Connectivity Programme, despite discussions between British officials and the European Commission as recently as the September 2026 International Space Summit. Two non-EU European nations, Norway and Iceland, have joined IRIS2 through bilateral participation agreements that grant access to governmental services.",
+      "McDonald said London lacked sufficient cost visibility from Brussels to justify entry, noting in a second December 18 written answer that the terms of Norway and Iceland's agreements are confidential and left the UK government without enough detail for a full assessment. Earlier House of Lords testimony in June 2025 from ESA connectivity director Laurent Jaffart had urged an early UK commitment so British firms could compete from the outset, while then-space minister Sir Chris Bryant cited budget constraints.",
+      "Meanwhile, European Spaceflight noted that the UK Ministry of Defence already uses SpaceX's Starshield service for sovereign military satellite communications, reducing urgency for an expensive secondary buy-in. The European Commission recently signed a letter of agreement with Arianespace for 22 Ariane 6 launches to deploy IRIS2 starting in 2029 (/news/eu-signs-letter-with-arianespace-for-22-ariane-6-launches-to-deploy-iris2/).",
+      "Track European launch contracts and sovereign satellite networks on AerospaceQuant (/satellites/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The Government recognises IRIS2 as an important initiative for improving European secure communications and resilience and welcomes UK companies exploring how they could contribute to this opportunity.",
+          "attribution": "Chris McDonald",
+          "role": "UK Minister for Science, Innovation and Investment (via European Spaceflight, Dec. 18, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "IRIS2 participation status across European governments (source: European Spaceflight / UK Parliament written answers, Dec. 18, 2026).",
+          "headers": [
+            "Jurisdiction",
+            "IRIS2 Status",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "European Union (27 states)",
+              "Core Program",
+              "EUR 15.6B multi-orbit secure connectivity constellation"
+            ],
+            [
+              "Norway & Iceland",
+              "Participating non-EU states",
+              "Bilateral agreements grant government service & industrial access"
+            ],
+            [
+              "United Kingdom",
+              "Not participating",
+              "Confirmed Dec. 18, 2026; MoD uses SpaceX Starshield"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Spaceflight: UK Government Confirms It Has No Plans to Join EU IRIS2 Programme (Dec. 22, 2026)",
+        "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/"
+      },
+      {
+        "label": "UK Parliament: Written Question 52829 on IRIS2 participation (Dec. 18, 2026)",
+        "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52829"
+      }
+    ]
+  },
+  {
+    "slug": "esa-extends-hera-planetary-defense-mission-for-2028-asteroid-flyby",
+    "title": "ESA Extends Hera Planetary Defense Mission for 2028 Asteroid Flyby",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-26T19:57:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/esa-extends-hera-planetary-defense-mission-for-2028-asteroid-flyby-ai.jpg",
+    "imageAlt": "Illustration: a box-shaped deep-space probe with twin solar arrays and a white high-gain dish flying above a cratered asteroid.",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "excerpt": "Surplus propellant allowed ESA's Space Safety Programme Board to extend Hera past June 2027 for a May 8, 2028 flyby of 12-km asteroid Benguella before returning to Didymos.",
+    "keyTakeaways": [
+      "ESA's Space Safety Programme Board approved extending the Hera planetary defense mission beyond its original June 2027 end due to surplus onboard propellant.",
+      "After wrapping up its Didymos and Dimorphos survey and extended proximity operations in Sept. 2027, Hera will cruise 11 months into the inner Asteroid Belt to fly past 12-km asteroid Benguella on May 8, 2028.",
+      "Hera will return to the 730-m Didymos and 151-m Dimorphos system at the end of 2028 to check how NASA's DART impact site evolved over time."
+    ],
+    "body": [
+      "The European Space Agency has approved an extended deep-space tour for its Hera planetary defense spacecraft, sending the probe on an 11-month detour to fly past the 12-kilometer asteroid Benguella on May 8, 2028 before returning to Didymos and Dimorphos, ESA announced on December 22, 2026.",
+      "Hera mission manager Ian Carnelli said ESA's Space Safety Programme Board approved the extension beyond the mission's original June 2027 completion date because the spacecraft has retained a substantial propellant surplus during current operations. Hera is conducting a six-month survey of the 730-meter asteroid Didymos and its 151-meter moonlet Dimorphos, whose orbit was measurably altered in 2022 by NASA's DART kinetic impactor.",
+      "Under the approved schedule, Hera will conclude its primary six-month survey in June 2027 with a month-long deep-space autonomy technology demonstration, followed by extended proximity operations through September 2027. An 11-month cruise into the inner Asteroid Belt will then set up a single-day flyby of Benguella, a little-studied body more than ten times larger than Didymos.",
+      "Principal investigator Patrick Michel of CNRS and Observatoire de la Côte d'Azur said Benguella sits in a rarely visited size range with unknown spectral type and rotation period. Hera project scientist Michael Kueppers added that returning to Didymos and Dimorphos at the end of 2028 will let scientists track short-term surface evolution at the DART crater site.",
+      "During the Benguella cruise, Hera operations engineers will also split time with ESA and JAXA's Ramses mission to asteroid Apophis and the Comet Interceptor spacecraft. Track deep-space exploration schedules on AerospaceQuant (/launches/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Hera has been performing phenomenally well and that performance means we still have a substantial surplus of propellant, so the option to go further was open.",
+          "attribution": "Ian Carnelli",
+          "role": "Hera Mission Manager, European Space Agency"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "ESA Hera Extended Mission Timeline",
+          "items": [
+            {
+              "date": "June 2027",
+              "title": "Primary survey & autonomy tech demo",
+              "detail": "Concludes 6-month survey of 730-m Didymos and 151-m Dimorphos."
+            },
+            {
+              "date": "Sept. 2027",
+              "title": "Extended proximity ops conclude",
+              "detail": "Spacecraft departs binary system for 11-month Asteroid Belt cruise."
+            },
+            {
+              "date": "May 8, 2028",
+              "title": "Asteroid Benguella flyby",
+              "detail": "One-day flyby of little-known 12-km inner-belt asteroid."
+            },
+            {
+              "date": "Late 2028",
+              "title": "Return to Didymos & Dimorphos",
+              "detail": "Re-surveys DART impact site to measure multi-year changes."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "European Space Agency: Extended Hera mission will go on to unknown asteroid (Dec. 22, 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid"
+      }
+    ]
+  },
+  {
     "slug": "royal-navy-type-26-frigate-hms-glasgow-takes-on-water-at-bae-scotstoun",
     "title": "Royal Navy's First Type 26 Frigate HMS Glasgow Takes On Water at BAE Yard",
     "category": "Defense Programs & Contracts",
@@ -22338,7 +23145,7 @@
       "The move follows a takeover bid that ICEYE, the Finnish synthetic aperture radar satellite operator, launched on November 17. Through Iris 2 S.p.A., an indirectly wholly owned Italian subsidiary, ICEYE offered €41.00 per share in cash for all Avio ordinary shares, with the aim of delisting the company from Euronext Milan. The offer notice puts the maximum outlay at €2,052,657,251 and the premium at 21.3% over Avio's official price of €33.79 on the last trading day before the notice.",
       "The offer only completes if ICEYE ends up with at least 66.67% of Avio's share capital and wins clearance from Italy's foreign direct investment authority under the so-called golden power law, from foreign investment regulators in France and the United Kingdom, from the European Commission under the EU foreign subsidies regulation, and from the Committee on Foreign Investment in the United States. If Leonardo reaches 29.9% and does not tender, ICEYE would need about 95% of the remaining 70.1% of shares to clear the 66.67% threshold, by AerospaceQuant's calculation. Defense News reported, citing a company source, that staying below 30% keeps Leonardo under the level that would trigger a mandatory takeover offer.",
       "The bid has drawn scrutiny in Rome. Prime Minister Giorgia Meloni said she does not agree with selling off strategic Italian companies, and the government's golden power committee is reviewing the deal, according to Defense News. ICEYE chief executive Rafal Modrzewski told the outlet that Avio's production is strategic for his company and central to guaranteeing European security and autonomy.",
-      "Avio is the prime contractor for Europe's Vega launchers, a subcontractor on Ariane, and a supplier of solid rocket motors for European tactical missile programs, with about 1,500 employees in Italy, France, the United States and French Guiana, according to the company. Its board took note of the offer on November 17 and began assessing it with Chiomenti as legal adviser and Jefferies as financial adviser. ICEYE says it has launched 84 satellites and raised capital at a valuation above €10 billion in June 2026. If the offer succeeds, ICEYE plans to invest an additional €1 billion in Italy over five years, creating up to 400 jobs, and to keep Avio's brand, workforce and management.",
+      "Avio is the prime contractor for Europe's Vega launchers, a subcontractor on Ariane, and a supplier of solid rocket motors for European tactical missile programs, with about 1,500 employees in Italy, France, the United States and French Guiana, according to the company. Its board took note of the offer on November 17 and began assessing it with Chiomenti as legal adviser and Jefferies as financial adviser. ICEYE says it has launched 87 satellites through the end of 2026 and raised capital at a valuation above €10 billion in June 2026. In a December 24 Defence24 interview, Modrzewski said ICEYE aims to reach 150 satellites in orbit in 2027 and hopes to lift Vega's cadence to roughly one launch every two weeks if the Avio acquisition closes. If the offer succeeds, ICEYE plans to invest an additional €1 billion in Italy over five years, creating up to 400 jobs, and to keep Avio's brand, workforce and management.",
       "Scheduled Vega, Vega-C and other European launches appear in AerospaceQuant's Global Launch Manifest."
     ],
     "sources": [
@@ -22373,6 +23180,10 @@
       {
         "label": "Defense News: Italy weighs sovereignty fallout of Iceye's bid for Avio; Leonardo to up its stake (Dec. 11, 2026)",
         "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/"
+      },
+      {
+        "label": "Defence24: ICEYE aims for launch autonomy with EUR 2bn Avio deal (Dec. 24, 2026)",
+        "url": "https://defence24.com/industry/iceye-aims-for-launch-autonomy-with-eur2bn-avio-deal"
       }
     ],
     "exhibits": [
@@ -22451,6 +23262,14 @@
           "text": "I do not agree with selling off strategic Italian companies.",
           "attribution": "Giorgia Meloni",
           "role": "Prime Minister of Italy (as reported by Defense News)"
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "We are ending the year with 87 satellites launched, and next year we want to increase that number to 150.",
+          "attribution": "Rafal Modrzewski",
+          "role": "Co-founder and CEO, ICEYE (via Defence24, Dec. 24, 2026)"
         }
       }
     ],
