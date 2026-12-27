@@ -1,5 +1,101 @@
 [
   {
+    "slug": "neros-ships-bandit-counter-drone-interceptor-to-socom-marines-and-ukraine",
+    "title": "Neros Ships Bandit Counter-Drone Interceptor to SOCOM, Marines and Ukraine",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T17:23:50Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Rows of small matte-grey fixed-wing interceptor drones with swept wings resting on steel factory racks beside open shipping crates inside a bright modern drone assembly hall, photorealistic wide shot, no markings",
+    "imageAlt": "Illustration: small grey interceptor drones on factory racks beside open shipping crates",
+    "tags": [
+      "Neros",
+      "Bandit",
+      "Counter-drone",
+      "SOCOM",
+      "US Marine Corps",
+      "Ukraine",
+      "Shahed"
+    ],
+    "excerpt": "Torrance-based Neros says its Bandit interceptor, rated by the company at 300+ km/h and 15 km reach, is shipping to SOCOM, the Marines and Ukraine. It gave no quantities or terms.",
+    "keyTakeaways": [
+      "Neros Technologies said on December 23 that it has begun shipping its Bandit counter-drone interceptor to US Special Operations Command, the US Marine Corps and forces in Ukraine, DroneXL and Interesting Engineering reported.",
+      "In a December 2 video update, Neros said Bandit exceeds 300 km/h, engages targets out to 15 km and can intercept Group 1 to 3 drones up to Shahed class; these are company claims, not tested figures.",
+      "The company disclosed no quantities, prices or contract terms. Bandit follows the Archer FPV strike drone, bought by the Marine Corps, and an August $250 million Series C at a $2.5 billion valuation."
+    ],
+    "body": [
+      "Neros Technologies, the Torrance, California drone maker, said on December 23, 2026 that it has begun shipping its Bandit counter-drone interceptor to US Special Operations Command, the US Marine Corps and warfighters in Ukraine, according to reports by DroneXL and Interesting Engineering on the company's announcement. Neros said it took Bandit, its second product, \"from a blank sheet exercise to end user hands in less than nine months\" and would now scale production.",
+      "Neros gave no quantities, prices, contract numbers or delivery schedule, and did not name the Ukrainian units receiving the interceptors. DroneXL noted that the shipping claim is the company's own and came without supporting figures. No US government release on the deliveries had appeared as of December 27.",
+      "The performance figures are also the company's. In a December 2 \"Update 003\" video on its YouTube channel, Neros said Bandit now exceeds 300 km/h (186 mph), engages targets out to 15 km (9.3 miles) and can intercept Group 1 to 3 drones, DroneXL reported. Neros pitches it against threats up to Shahed-class one-way attack drones. That Group 1 to 3 wording is broader than the \"Class 2 and 3\" threats the company cited in August.",
+      "Bandit was still a prototype on August 11, 2026, when Neros announced a $250 million Series C at a $2.5 billion post-money valuation, co-led by Sequoia Capital and the American Strategic Technology Fund. The company said then that Bandit and an autonomy-equipped version of its Archer FPV drone would deploy to combat theaters by the end of 2026. DroneXL said the December 23 announcement did not mention Archer AI.",
+      "Archer, Neros's first product, is a kinetic-strike FPV drone. In November 2025 Neros announced, as Tectonic Defense reported, a multi-million-dollar delivery order to supply Archer systems, operator training and support to Marine infantry units and Marine Expeditionary Units. The company did not give a value or quantity. CEO Soren Monroe-Anderson told Tectonic Defense at the time that Neros would deliver \"thousands of systems.\"",
+      "AerospaceQuant follows interceptor drone requirements, including Ukraine's move to a 600 km/h speed bar (/news/ukraine-launches-7-8m-turbojet-grants-and-600-kmh-interceptor-drone-bar/), and US counter-drone awards such as the Army's CX2 IDIQ (/news/army-awards-cx2-100m-counter-drone-idiq-in-76-bid-competition/). Listed contractor financials are on our Defense Primes tracker."
+    ],
+    "sources": [
+      {
+        "label": "DroneXL: Neros Bandit interceptor shipping to Ukraine, SOCOM and Marines (Dec. 24, 2026)",
+        "url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/"
+      },
+      {
+        "label": "Interesting Engineering: Bandit counter-drone interceptor (Dec. 24, 2026)",
+        "url": "https://interestingengineering.com/photo-story/bandit-counter-drone-interceptor"
+      },
+      {
+        "label": "Neros on YouTube: Scaling the Neros Bandit Interceptor | Rapid Development Program | Update 003",
+        "url": "https://www.youtube.com/watch?v=-w3ScoeI92o"
+      },
+      {
+        "label": "Neros: Neros Raises $250M Series C at $2.5B Valuation to Scale Autonomous and Interceptor Drone Programs (Aug. 11, 2026)",
+        "url": "https://www.neros.tech/articles/neros-raises-250m-series-c-at-2-5b-valuation-to-scale-autonomous-and-interceptor-drone-programs"
+      },
+      {
+        "label": "Tectonic Defense: Neros snags major Marine Corps contract for FPVs (Nov. 5, 2025)",
+        "url": "https://www.tectonicdefense.com/neros-snags-major-marine-corps-contract-for-fpvs/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We've taken our second product from a blank sheet exercise to end user hands in less than nine months",
+          "attribution": "Neros Technologies",
+          "role": "Company announcement, Dec. 23, 2026, as quoted by Interesting Engineering"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Bandit from prototype to shipping",
+          "items": [
+            {
+              "date": "Jul 9",
+              "title": "Bandit unveiled",
+              "detail": "Neros first shows Bandit in a YouTube video, per DroneXL."
+            },
+            {
+              "date": "Aug 11",
+              "title": "$250M Series C",
+              "detail": "$2.5B post-money valuation; Neros promises Bandit in combat theaters by end of 2026."
+            },
+            {
+              "date": "Dec 2",
+              "title": "Update 003",
+              "detail": "Neros claims 300+ km/h, 15 km reach, Group 1-3 targets."
+            },
+            {
+              "date": "Dec 23",
+              "title": "Shipping announced",
+              "detail": "To SOCOM, the Marine Corps and Ukraine; no quantities or terms."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/neros-ships-bandit-counter-drone-interceptor-to-socom-marines-and-ukraine-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "congress-clears-26-1b-nasa-bill-extending-iss-operations-through-2032",
     "title": "Congress Clears $26.1B NASA Bill Extending ISS Operations Through 2032",
     "category": "Space Business & Policy",
