@@ -1,5 +1,668 @@
 [
   {
+    "slug": "spacex-caps-3500-ukraine-lines-at-80-mph-before-q1-2027-sdn-rollout",
+    "title": "SpaceX Caps 3,500 Ukraine Lines at 80 mph Before Q1 2027 SDN Rollout",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:51:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A compact flat-panel satellite broadband terminal dish mounted on a rugged tripod beside a frosted rural highway guardrail at twilight under a clear starry sky, faint amber glow on the horizon, crisp cold-weather realism. No text, no letters, no logos, no people.",
+    "imageAlt": "Illustration: a flat-panel satellite terminal beside a frosted rural road at twilight",
+    "tags": [
+      "SpaceX",
+      "Starlink",
+      "Starshield",
+      "Space Data Network",
+      "Ukraine",
+      "Congress"
+    ],
+    "excerpt": "SpaceX disclosed that it imposed an 80 mph velocity limit on 3,500 Air Force-contracted Ukraine roaming lines in mid-October and expects the government-run SDN network live in Q1 2027.",
+    "keyTakeaways": [
+      "SpaceX's Dec. 23 statement and December congressional briefing say the Air Force CSCO contracted about 3,500 Starshield Roaming lines under the Ukraine Group Service Plan for land and sea use only.",
+      "In mid-October 2026, SpaceX capped all UGSP lines at 80 mph and adjusted civilian lines already limited to 35 mph after detecting drone use, later lifting the 80 mph cap inside Ukrainian-held areas.",
+      "SpaceX said Ukraine had whitelisted more than 350,000 commercial terminals through November 2026 and projected the U.S. government-controlled Space Data Network will be fully capable there by Q1 2027."
+    ],
+    "body": [
+      "SpaceX disclosed in a December 23 public statement and a two-page congressional briefing that it imposed an 80 mph physical velocity cap across roughly 3,500 U.S. Air Force-contracted satellite lines in Ukraine in mid-October 2026, saying the temporary speed-based restriction was consistent with contract rules barring aviation and drone use.",
+      "According to SpaceX's briefing document prepared for lawmakers, the Commercial Satellite Communications Office (CSCO) inside the Department of the Air Force contracted for approximately 3,500 \"Starshield Roaming\" service lines under the Ukraine Group Service Plan (UGSP) to bridge communications until the U.S. government-owned Space Data Network (SDN) is complete. SpaceX said the UGSP contract limits service to land and sea operations and states explicitly that service \"is not available for use on aircraft.\"",
+      "After learning in mid-October 2026 that UGSP lines might be supporting drone warfare, SpaceX set the default terminal movement limit on all UGSP lines in Ukraine to 80 mph, citing Ukraine's highest road speed limit, while making minor adjustments to regular civilian Starlink terminals already capped at 35 mph. SpaceX said the Air Force confirmed those measures complied with the contract and stressed that the velocity limits did not affect the separate, U.S. government-controlled SDN constellation.",
+      "SpaceX said it subsequently found extensive unauthorized drone activity running not only on UGSP lines but also on retail-purchased Starlink mini terminals outside the CSCO contract. Because some of those flights were defending Ukrainian-held territory, SpaceX said it voluntarily lifted the 80 mph guardrail on UGSP lines inside areas controlled by Kyiv while keeping the 80 mph cap in Russian-controlled parts of Ukraine.",
+      "The disclosure follows formal congressional inquiries led by Sen. Richard Blumenthal on the Senate Permanent Subcommittee on Investigations, opened October 22, and House Intelligence Committee ranking member Rep. Jim Himes, Ars Technica reported on December 23 ahead of Democrats taking control of Congress on January 3. Ars Technica noted that SpaceX's briefing did not address a second disruption reported by Ukrainian officials on November 12 or clarify whether U.S. officials approved the October speed cap beforehand.",
+      "SpaceX also reported that Ukraine's government had placed more than 350,000 commercial Starlink terminals on an authorized whitelist built in early 2026 to block Russian drone exploitation, with average terminal uptime exceeding 99 percent. To end reliance on Starshield Roaming, SpaceX said it accelerated dedicated Starshield launches for SDN, including Vandenberg missions covered in AerospaceQuant's USSF-491 launch report, and expects SDN to be fully capable in Ukraine no later than the first quarter of 2027. Readers can track active orbital constellations and station telemetry on AerospaceQuant's Satellite Telemetry Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SpaceX satellite service tiers operating in Ukraine (source: SpaceX Congressional Briefing, Dec. 2026).",
+          "headers": [
+            "Network Tier",
+            "Owner & Operator",
+            "Ukraine Scale",
+            "Velocity & Domain Rules"
+          ],
+          "rows": [
+            [
+              "Commercial Starlink",
+              "SpaceX (commercial)",
+              ">350,000 whitelisted terminals (Nov. 2026)",
+              "35 mph civilian velocity cap; military use prohibited"
+            ],
+            [
+              "Starshield Roaming (UGSP)",
+              "SpaceX network, Air Force CSCO contract",
+              "~3,500 contracted lines",
+              "Land/sea only; 80 mph cap set Oct. 2026, lifted in Kyiv-held areas"
+            ],
+            [
+              "Space Data Network (SDN)",
+              "U.S. Government (Starshield bus)",
+              "In deployment; full Ukraine capability by Q1 2027",
+              "Government-controlled; unaffected by Starlink speed limits"
+            ]
+          ],
+          "source": "SpaceX Briefing on Starshield and Starlink in Ukraine (Dec. 2026) & Ars Technica (Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Ukraine Starlink and Starshield milestones (2026-2027)",
+          "items": [
+            {
+              "date": "Early 2026",
+              "title": "Ukraine whitelist built",
+              "detail": "More than 350,000 commercial terminals whitelisted by Kyiv through Nov. 2026."
+            },
+            {
+              "date": "Mid-Oct 2026",
+              "title": "80 mph UGSP cap imposed",
+              "detail": "SpaceX sets 80 mph cap on ~3,500 Air Force lines; later lifts cap inside Kyiv-held territory."
+            },
+            {
+              "date": "Oct 22, 2026",
+              "title": "Senate PSI inquiry opens",
+              "detail": "Sen. Richard Blumenthal opens probe alongside House Intelligence inquiry."
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "SpaceX publishes briefing",
+              "detail": "Company releases Ukraine statement and two-page congressional briefing ahead of Jan. 3 Congress."
+            },
+            {
+              "date": "Q1 2027",
+              "title": "SDN full Ukraine target",
+              "detail": "SpaceX projects U.S. government-controlled Space Data Network will be fully capable in Ukraine."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceX: Briefing on Starshield and Starlink in Ukraine (Dec. 2026 PDF)",
+        "url": "https://content.spacex.com/cms-assets/assets/2026_Ukraine_Space_X_Briefing_509b51b920.pdf"
+      },
+      {
+        "label": "SpaceX: Starshield and Starlink in Ukraine (Dec. 23, 2026 update)",
+        "url": "https://www.spacex.com/updates#ukraine"
+      },
+      {
+        "label": "Ars Technica: Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine (Dec. 23, 2026)",
+        "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+      }
+    ],
+    "image": "/images/spacex-caps-3500-ukraine-lines-at-80-mph-before-q1-2027-sdn-rollout-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494",
+    "title": "Falcon 9 Targets Dec. 30 Vandenberg Liftoff for Space Force USSF-494",
+    "category": "Launch & Exploration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:50:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A tall sleek white two-stage orbital launch vehicle standing vertical in floodlights on a coastal California cliffside launch pad wrapped in low ocean fog at dusk, steel umbilical tower beside it, dark Pacific waters in the distance. No text, no letters, no logos, no flags, no people.",
+    "imageAlt": "Illustration: a two-stage orbital rocket on a coastal California launch pad in ocean fog at dusk",
+    "tags": [
+      "SpaceX",
+      "Falcon 9",
+      "USSF-494",
+      "Space Force",
+      "Vandenberg",
+      "Starshield"
+    ],
+    "excerpt": "SpaceX is targeting a four-hour window opening at 01:20 UTC on Dec. 30 (5:20 p.m. PT Dec. 29) from Vandenberg SFB for the classified USSF-494 Space Force mission.",
+    "keyTakeaways": [
+      "Falcon 9 is scheduled to launch USSF-494 from Space Launch Complex 4E at Vandenberg Space Force Base no earlier than 01:20 UTC on Dec. 30 (5:20 p.m. PT Dec. 29), with a four-hour window.",
+      "SpaceX says the first-stage booster will make its 16th flight before landing on the Of Course I Still Love You droneship in the Pacific Ocean roughly 8 minutes 23 seconds after liftoff.",
+      "Launch Library 2 lists USSF-494 as a classified U.S. Space Force flight carrying Starshield satellites for the Space Data Network Backbone; SpaceX has not disclosed payload details."
+    ],
+    "body": [
+      "SpaceX is targeting no earlier than 01:20 UTC on Wednesday, December 30 (5:20 p.m. PT on Tuesday, December 29) to launch the classified USSF-494 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California.",
+      "According to SpaceX's USSF-494 mission page, the primary launch window runs four hours from 5:20 p.m. PT, with a backup window opening at 01:06 UTC on December 31 (5:06 p.m. PT on December 30). Launch Library 2 lists the flight as Go for Launch at 01:20 UTC on December 30 after an update on December 24, and SpaceX plans to start its live webcast on X approximately 10 minutes before liftoff.",
+      "SpaceX's mission description does not identify the spacecraft aboard. Launch Library 2 classifies USSF-494 as a Government/Top Secret low Earth orbit mission carrying a batch of Starshield satellites for the Space Force's Space Data Network (SDN) Backbone, which operates alongside the Space Development Agency's Transport Layer to relay tactical military data over optical crosslinks.",
+      "The mission will mark the 16th flight for the assigned Falcon 9 first-stage booster. SpaceX said the booster previously flew Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136, NROL-53, and eight Starlink missions, and is scheduled to touch down on the Of Course I Still Love You droneship in the Pacific Ocean about 8 minutes 23 seconds after liftoff.",
+      "SpaceX cautioned that residents of Santa Barbara, San Luis Obispo, and Ventura counties could hear one or more sonic booms depending on upper-level winds and weather. USSF-494 follows SpaceX's December 17 launch of USSF-491 from the same Vandenberg pad, covered in AerospaceQuant's report on the eighth SDN Backbone flight, and readers can track upcoming countdown windows on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "USSF-494 countdown and ascent milestones (SpaceX mission timeline)",
+          "items": [
+            {
+              "date": "Dec 30 01:10Z",
+              "title": "Live webcast opens",
+              "detail": "Official SpaceX stream on X (@SpaceX) starts roughly 10 minutes before liftoff."
+            },
+            {
+              "date": "Dec 30 01:20Z",
+              "title": "Four-hour launch window opens",
+              "detail": "5:20 p.m. PT Dec. 29 from SLC-4E, Vandenberg SFB; backup window Dec. 31 at 01:06 UTC."
+            },
+            {
+              "date": "T+02:26 / 02:30",
+              "title": "MECO and stage separation",
+              "detail": "Approximate SpaceX flight timeline; payload fairing deployment follows at T+02:56."
+            },
+            {
+              "date": "T+08:23",
+              "title": "Droneship landing",
+              "detail": "Booster attempts 16th flight recovery on Of Course I Still Love You in the Pacific."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "USSF-494 mission summary (sources: SpaceX mission API & Launch Library 2, Dec. 27, 2026).",
+          "headers": [
+            "Mission Attribute",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Launch vehicle & pad",
+              "Falcon 9 Block 5, SLC-4E, Vandenberg SFB, California"
+            ],
+            [
+              "Primary window (NET)",
+              "Dec. 30, 2026, 01:20 to 05:20 UTC (Dec. 29, 5:20 p.m. PT)"
+            ],
+            [
+              "Backup window",
+              "Dec. 31, 2026, 01:06 UTC (Dec. 30, 5:06 p.m. PT)"
+            ],
+            [
+              "Booster history",
+              "16th flight (Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136, NROL-53, 8 Starlink)"
+            ],
+            [
+              "Recovery vessel",
+              "Of Course I Still Love You droneship (Pacific Ocean)"
+            ]
+          ],
+          "source": "SpaceX USSF-494 mission page & Launch Library 2"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceX: USSF-494 Mission Page",
+        "url": "https://www.spacex.com/launches/ussf494"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | USSF-494 Record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/"
+      }
+    ],
+    "image": "/images/falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "raytheon-invests-5-9m-in-japan-and-eyes-non-aegis-spy-6-warships",
+    "title": "Raytheon Invests $5.9M in Japan and Eyes Non-Aegis SPY-6 Warships",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:49:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A modern grey stealth naval frigate slicing through deep blue Pacific swells under crisp morning light, its angular integrated superstructure fitted with flat octagonal phased-array radar panels, clean horizon. No text, no hull numbers, no flags, no logos, no people.",
+    "imageAlt": "Illustration: a stealth naval frigate with phased-array radar panels steaming across Pacific swells",
+    "tags": [
+      "Raytheon",
+      "RTX",
+      "AN/SPY-6",
+      "Japan",
+      "JMSDF",
+      "Mogami-class"
+    ],
+    "excerpt": "Raytheon committed JPY 949 million ($5.9 million) to expand a Japanese SPY-6 supplier's facilities and told Naval News its radar could integrate with non-Aegis warships.",
+    "keyTakeaways": [
+      "Raytheon announced a JPY 949 million (~$5.9 million) investment on Dec. 1 to modernize Japanese supplier Sampa Kogyo's manufacturing and testing lines for SPY-1 and SPY-6 radar parts.",
+      "VP Camille Wilson told Naval News in Tokyo that SPY-6 is combat-system agnostic and could integrate with indigenous Japanese systems on Mogami-class and New FFM frigates, though Japan has not selected it.",
+      "Raytheon also sees backfit potential for the 24-module SPY-6(V)4 aboard Japan's newer Atago- and Maya-class Aegis destroyers alongside U.S. Navy Flight IIA upgrades."
+    ],
+    "body": [
+      "Raytheon has committed JPY 949 million (approximately $5.9 million) to modernize a Japanese supplier's radar production and testing facilities and disclosed in a Tokyo interview that its AN/SPY-6 radar family could be integrated aboard Japanese warships lacking the U.S. Aegis combat system.",
+      "Speaking to Naval News in a December 24 report, Camille Wilson, Raytheon's Vice President for Naval Power, Requirements and Capabilities, said the RTX unit's radar architecture is not tied solely to Aegis destroyers. The investment at Sampa Kogyo, announced in Japan on December 1, expands production and testing lines supporting both SPY-1 and SPY-6 components across U.S. and allied navies, including Germany's future F127 frigates.",
+      "Raytheon's pitch in Tokyo targets two distinct tiers of the Japan Maritime Self-Defense Force (JMSDF). For existing destroyers, Wilson pointed to backfitting the 24-module AN/SPY-6(V)4 variant onto Japan's two Atago-class and two Maya-class ships, which use Aegis Baseline 9 and the AN/SPY-1D(V) radar, closely matching U.S. Navy Flight IIA Arleigh Burke destroyers such as USS Pinckney, covered in AerospaceQuant's recent DDG 91 radar upgrade report.",
+      "Beyond Aegis destroyers, Raytheon is discussing potential integration of SPY-6 with indigenous Japanese combat management systems aboard platforms such as the Mogami-class and upgraded New FFM frigates, as well as potential export vessels, though Tokyo has selected no SPY-6 integration and continues funding Mitsubishi Electric's indigenous S-band radar under JPY 35.2 billion in 2025-2026 prototype awards.",
+      "Japan's revised Defense Buildup Program approved December 18 capped the future Aegis fleet at 10 hulls rather than 12, including two Lockheed Martin SPY-7-equipped Aegis System Equipped Vessels, increasing the weight of upgrades and non-Aegis platforms. Meanwhile, Raytheon reported on December 22 that SPY-6(V)1 completed more than 80 percent of operational testing aboard USS Jack H. Lucas toward a fall 2027 initial operational capability, supporting an RTX defense business that logged $88.6 billion in fiscal 2025 revenue per AerospaceQuant's Defense Primes financial tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "SPY-6 certainly works with the Aegis combat management system, but it's also agnostic. So it could work with any combat management system. You don't have to have Aegis.",
+          "attribution": "Camille Wilson",
+          "role": "VP, Naval Power, Requirements and Capabilities, Raytheon (via Naval News)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "JMSDF surface combatant radar baselines and Raytheon SPY-6 opportunities (source: Naval News, Dec. 24, 2026).",
+          "headers": [
+            "JMSDF Class",
+            "Hulls",
+            "Current / Planned Radar",
+            "SPY-6 Angle"
+          ],
+          "rows": [
+            [
+              "Kongo-class DDG",
+              "4",
+              "AN/SPY-1D (Aegis)",
+              "Aging fleet; replacement timing under review"
+            ],
+            [
+              "Atago & Maya DDG",
+              "4",
+              "AN/SPY-1D(V) (Aegis)",
+              "Primary candidate for 24-RMA SPY-6(V)4 backfit"
+            ],
+            [
+              "ASEV (CG)",
+              "2",
+              "Lockheed AN/SPY-7(V)1",
+              "Under construction; capped at 10 total Aegis ships"
+            ],
+            [
+              "Mogami & New FFM",
+              "Indigenous CMS",
+              "Domestic / MELCO S-band study",
+              "Early discussions on non-Aegis SPY-6 integration"
+            ]
+          ],
+          "source": "Naval News Tokyo interview with Raytheon (Dec. 24, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Naval News: Raytheon Eyes SPY-6 Integration on Japan's Aegis and Non-Aegis Warships (Dec. 24, 2026)",
+        "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/"
+      }
+    ],
+    "image": "/images/raytheon-invests-5-9m-in-japan-and-eyes-non-aegis-spy-6-warships-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "esa-advances-reprogrammable-payloads-for-16-galileo-second-gen-craft",
+    "title": "ESA Advances Reprogrammable Payloads for 16 Galileo Second-Gen Craft",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:48:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A multi-tonne navigation satellite wrapped in gold thermal foil mounted on a precision integration stand inside a bright white high-bay aerospace cleanroom, optical alignment targets and test harnesses nearby. No text, no letters, no logos, no flags, no people.",
+    "imageAlt": "Illustration: a gold-foil-wrapped navigation satellite on an integration stand inside a bright cleanroom",
+    "tags": [
+      "ESA",
+      "Galileo",
+      "Airbus Defence and Space",
+      "Thales Alenia Space",
+      "Navigation",
+      "Europe"
+    ],
+    "excerpt": "ESA said Airbus Defence and Space and Thales Alenia Space have hit signal-generator test milestones across 14 Galileo Second Generation satellites ahead of 2027 full integration.",
+    "keyTakeaways": [
+      "ESA reported Dec. 21 that Airbus and Thales Alenia Space completed key milestones on reprogrammable navigation signal generators for the 16-satellite Galileo Second Generation fleet.",
+      "Airbus's Friedrichshafen facility holds six satellites in integration after its first signal generator passed Toulouse testing and two navigation antennas underwent evaluation in Madrid.",
+      "Thales Alenia Space has eight satellites in integration at its Rome Space Smart Factory, where its first flight signal generator unit is in final assembly for early 2027 validation."
+    ],
+    "body": [
+      "The European Space Agency announced on December 21 that Airbus Defence and Space and Thales Alenia Space have passed major testing milestones on the reprogrammable digital navigation signal generators for Europe's 16 planned Galileo Second Generation satellites.",
+      "Acting as the spacecraft's navigation \"brain,\" the second-generation signal generator reads timing pulses from onboard atomic clocks and synthesizes Earth-bound navigation signals in real time. Unlike first-generation hardware, the new units can be reprogrammed in orbit to generate new waveforms, improve jamming resistance, speed receiver acquisition, and boost positioning accuracy over a constellation's 15-year replenishment cycle.",
+      "At Airbus Defence and Space in Friedrichshafen, Germany, six Galileo Second Generation satellites now occupy separate workstations along an open integration hall. ESA said Airbus's first signal generation module passed all qualification checks in Toulouse, France, and returned to Friedrichshafen to be mated with the radio frequency output module and platform next year, while two navigation antennas were recently evaluated in Madrid, Spain.",
+      "In Italy, eight Galileo Second Generation satellites have become the first spacecraft to enter the cleanroom at Thales Alenia Space's Space Smart Factory in Rome. ESA said the company integrated its first complete signal generator engineering model, developed across Rome, Milan, and L'Aquila, into a satellite model to verify payload and security interfaces, while the first flight unit is nearing final assembly for early 2027 testing alongside delivered navigation antennas.",
+      "The Galileo program is funded and managed by the European Commission under the EU Space Programme, with ESA leading system design and qualification and EUSPA operating the constellation. Readers can follow active satellite networks and orbital telemetry on AerospaceQuant's Satellite Telemetry Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "For over a decade, ESA has worked with European industry, guided by the European Commission and its Member States, to turn its vision for Galileo's future into reality. It takes 15 years to introduce new capabilities to satellite navigation systems - the time needed to replenish the constellation. Now, Galileo is on the verge of delivering these innovations to users worldwide, including flexible, reprogrammable satellite 'brains'.",
+          "attribution": "Miguel Manteiga Bautista",
+          "role": "Head of ESA's Galileo Programme"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Galileo Second Generation industrial integration milestones (source: ESA, Dec. 21, 2026).",
+          "headers": [
+            "Prime Contractor",
+            "Satellites in Integration",
+            "Primary Integration Site",
+            "Signal Generator Milestone"
+          ],
+          "rows": [
+            [
+              "Airbus Defence and Space",
+              "6",
+              "Friedrichshafen, Germany",
+              "First unit passed Toulouse tests; antennas evaluated in Madrid"
+            ],
+            [
+              "Thales Alenia Space",
+              "8",
+              "Rome (Space Smart Factory), Italy",
+              "Engineering model verified; first flight unit tests early 2027"
+            ]
+          ],
+          "source": "European Space Agency: New brain for Galileo (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESA: New brain for Galileo (Dec. 21, 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
+      }
+    ],
+    "image": "/images/esa-advances-reprogrammable-payloads-for-16-galileo-second-gen-craft-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "beyond-gravity-and-esa-qualify-upgraded-solar-drive-for-artemis-iv",
+    "title": "Beyond Gravity and ESA Qualify Upgraded Solar Drive for Artemis IV",
+    "category": "Launch & Exploration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:47:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A precision cylindrical spacecraft solar-array rotary drive mechanism mounted on an instrumentation pedestal inside a blue-foam-lined electromagnetic compatibility test chamber with pointed blue pyramidal RF absorbers lining the walls. No text, no letters, no logos, no people.",
+    "imageAlt": "Illustration: a spacecraft solar-array rotary drive mechanism inside a blue RF-absorber electromagnetic test chamber",
+    "tags": [
+      "ESA",
+      "NASA",
+      "Artemis IV",
+      "Orion",
+      "Beyond Gravity",
+      "Kongsberg"
+    ],
+    "excerpt": "ESA completed electromagnetic compatibility testing at ESTEC for an upgraded Beyond Gravity and Kongsberg solar array drive assembly bound for Orion's Artemis IV service module.",
+    "keyTakeaways": [
+      "ESA tested qualification models of two Beyond Gravity Solar Array Drive Mechanisms (SADMs) and one Kongsberg Defence & Aerospace SADE controller in the Maxwell EMC chamber at ESTEC in the Netherlands.",
+      "The upgraded Solar Array Drive Assembly (SADA) adds stronger motors and improved brakes to handle higher acceleration loads while rotating four 7-meter Airbus Netherlands solar wings.",
+      "All four flight SADMs are already integrated onto ESA's fourth European Service Module for Artemis IV at Kennedy Space Center, with two flight SADE units scheduled for installation in the coming weeks."
+    ],
+    "body": [
+      "The European Space Agency has nearly wrapped up qualification testing at its ESTEC technical center in the Netherlands on an upgraded Solar Array Drive Assembly (SADA) that will steer the power wings on NASA's Orion spacecraft beginning with Artemis IV.",
+      "In a December 22 update, ESA said engineers from ESA, Switzerland's Beyond Gravity, and Norway's Kongsberg Defence & Aerospace tested qualification models of two Solar Array Drive Mechanisms (SADMs) and one Solar Array Drive Electronics (SADE) controller inside ESTEC's Maxwell electromagnetic compatibility chamber. Each European Service Module carries four SADMs controlled in pairs by two SADE units to tilt and continuously rotate four seven-meter-long solar wings supplied by Airbus in the Netherlands.",
+      "Beyond Gravity upgraded the SADM units with stronger motors, improved brakes for higher acceleration loads, and slip rings manufactured in Nyon, Switzerland, to pass power from rotating wings into the spacecraft without twisting cables, while Kongsberg supplied the redesigned SADE electronics. Following earlier mechanical, functional, thermal, and vacuum tests, the one-off qualification campaign will finish with disassembly and final hardware inspection.",
+      "Separately, the flight hardware has already passed acceptance testing at Beyond Gravity and Kongsberg facilities. ESA confirmed that all four flight SADMs have been integrated onto the fourth European Service Module (ESM-4) inside the Neil Armstrong Operations and Checkout Building at NASA's Kennedy Space Center in Florida, with the two SADE electronics boxes scheduled for installation in the coming weeks ahead of Artemis IV, the program's first crewed lunar landing mission.",
+      "The milestone builds on ongoing European and NASA lunar hardware preparations alongside the December 28 Artemis III SLS rollout previewed on AerospaceQuant. Readers can follow upcoming Artemis flight windows on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The European Service Module's solar arrays are Orion's sole source of electricity in space, so the SADA that pivots them towards the Sun is critical for keeping the spacecraft powered throughout the mission.",
+          "attribution": "Yohann Roux",
+          "role": "European Service Module Avionics Lead Engineer, ESA"
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "src": "/images/news/fig/beyond-gravity-and-esa-qualify-upgraded-solar-drive-for-artemis-iv-1.jpg",
+          "alt": "Artemis IV European Service Module",
+          "caption": "ESA's fourth European Service Module for Artemis IV inside the Neil Armstrong Operations and Checkout Building at NASA's Kennedy Space Center in Florida.",
+          "source": "NASA/Amber Jean Notvest",
+          "sourceUrl": "https://images.nasa.gov/details/KSC-20260731-PH-AJN01_0019"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Upgraded Orion European Service Module SADA hardware (source: ESA, Dec. 22, 2026).",
+          "headers": [
+            "Subsystem",
+            "Supplier & Origin",
+            "Qty per ESM",
+            "Artemis IV Status"
+          ],
+          "rows": [
+            [
+              "Solar Array Drive Mechanism (SADM)",
+              "Beyond Gravity (Switzerland)",
+              "4",
+              "Flight units integrated on ESM-4 at KSC"
+            ],
+            [
+              "Solar Array Drive Electronics (SADE)",
+              "Kongsberg Defence & Aerospace (Norway)",
+              "2",
+              "Acceptance tested; installation in coming weeks"
+            ],
+            [
+              "7-meter Solar Wings",
+              "Airbus (Netherlands)",
+              "4",
+              "Sole electrical power source for Orion"
+            ]
+          ],
+          "source": "ESA: Artemis solar wing controller tested in Europe (Dec. 22, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ESA: Artemis solar wing controller tested in Europe (Dec. 22, 2026)",
+        "url": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe"
+      },
+      {
+        "label": "NASA Image Library: Artemis IV European Service Module at KSC (KSC-20260731-PH-AJN01_0019)",
+        "url": "https://images.nasa.gov/details/KSC-20260731-PH-AJN01_0019"
+      }
+    ],
+    "image": "/images/beyond-gravity-and-esa-qualify-upgraded-solar-drive-for-artemis-iv-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "airbus-completes-first-geo-sparkwing-solar-array-for-swissto12",
+    "title": "Airbus Completes First GEO Sparkwing Solar Array for SWISSto12",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:46:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A partially unfolded dark blue multi-panel spacecraft solar array wing suspended from a zero-gravity deployment test rig inside an aerospace cleanroom, crisp overhead LED lighting reflecting off photovoltaic cells. No text, no letters, no logos, no people.",
+    "imageAlt": "Illustration: a dark blue multi-panel spacecraft solar wing suspended from a cleanroom deployment test rig",
+    "tags": [
+      "Airbus",
+      "Sparkwing",
+      "SWISSto12",
+      "HummingSat",
+      "GEO",
+      "Solar Arrays"
+    ],
+    "excerpt": "Airbus Netherlands built and executed the initial deployment test on its first geostationary Sparkwing solar flight wing for SWISSto12's HummingSat telecom platform.",
+    "keyTakeaways": [
+      "Airbus Netherlands completed assembly and initial deployment testing of the first geostationary-qualified Sparkwing flight wing for Swiss manufacturer SWISSto12's HummingSat platform.",
+      "Adapted from Sparkwing's standardized low Earth orbit array line, the multi-panel GEO wing is built to survive 15-year missions, deep eclipses, and radiation during electric orbit-raising.",
+      "Final Design Verification Testing is wrapping up by year-end 2026 as the first of multiple flight sets slated for delivery to SWISSto12."
+    ],
+    "body": [
+      "Airbus Netherlands has completed its first geostationary flight solar wing under the standardized Sparkwing product line and carried out its initial deployment test for Swiss satellite maker SWISSto12's HummingSat telecommunications spacecraft, the company announced in a release distributed via SpaceNews on December 22.",
+      "Originally developed as a commercial-off-the-shelf solar array family for low Earth orbit small satellites, the Sparkwing architecture was expanded into a multi-panel configuration to qualify for 15-year geostationary orbit missions. Airbus Netherlands said the GEO variant is engineered to tolerate deep-eclipse thermal swings and prolonged radiation exposure during electric orbit-raising transfers.",
+      "The company said retaining standardized commercial manufacturing processes allows SWISSto12 to source flight wings with shorter lead times and lower integration costs than bespoke geostationary arrays, reflecting industry demand for smaller, lower-cost commercial telecom spacecraft in high orbit.",
+      "Final Design Verification Testing on the first flight wing is scheduled to wrap up by the end of 2026, Airbus said, calling the unit the first of multiple flight sets ordered for SWISSto12's HummingSat program. Readers can track active commercial and navigation spacecraft across orbital regimes on AerospaceQuant's Satellite Telemetry Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Taking Sparkwing to GEO for SWISSto12's HummingSat shows that our standardized commercial solar arrays can handle some of the toughest space environments. With a foundation in established prime-contractor engineering, our commitment to customers is simple: we deliver proven performance and reliability in orbit, while continuously evolving our product and supply chain for greater scalability and industrial efficiency.",
+          "attribution": "Daniel Hendrix",
+          "role": "Sales Director Solar Arrays, Airbus Netherlands"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Airbus Netherlands Sparkwing GEO flight wing qualification parameters (Dec. 2026).",
+          "headers": [
+            "Parameter",
+            "Program Detail"
+          ],
+          "rows": [
+            [
+              "Manufacturer",
+              "Airbus Netherlands (Sparkwing COTS solar array line)"
+            ],
+            [
+              "Customer & platform",
+              "SWISSto12 HummingSat (geostationary telecommunications)"
+            ],
+            [
+              "Design life & stress profile",
+              "15-year GEO missions, deep-eclipse temperatures, electric orbit-raising radiation"
+            ],
+            [
+              "Milestone status",
+              "First flight wing built and deployed; final Design Verification Testing ends late 2026"
+            ]
+          ],
+          "source": "Airbus Netherlands release via SpaceNews (Dec. 22, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceNews / Airbus: Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12's HummingSat (Dec. 22, 2026)",
+        "url": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/"
+      }
+    ],
+    "image": "/images/airbus-completes-first-geo-sparkwing-solar-array-for-swissto12-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "fincantieri-lays-keel-on-second-1-5b-italian-navy-fremm-evo-frigate",
+    "title": "Fincantieri Lays Keel on Second EUR 1.5B Italian Navy FREMM EVO Frigate",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T01:45:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A massive grey steel naval frigate hull block resting on keel blocks inside a towering sunlit Mediterranean shipyard assembly hall with yellow overhead gantry cranes and welding sparks in the background. No text, no hull numbers, no flags, no logos, no people.",
+    "imageAlt": "Illustration: a naval frigate hull block on keel blocks inside a Mediterranean shipyard hall",
+    "tags": [
+      "Fincantieri",
+      "Leonardo",
+      "FREMM EVO",
+      "Italian Navy",
+      "OCCAR",
+      "Naval Defense"
+    ],
+    "excerpt": "Fincantieri laid the keel on Dec. 22 for the second Italian Navy FREMM EVO frigate ahead of contractual schedule under a EUR 1.5 billion OCCAR contract with Orizzonte Sistemi Navali.",
+    "keyTakeaways": [
+      "Fincantieri held the keel-laying ceremony on Dec. 22 at its Riva Trigoso yard near Genoa for the second FREMM EVO frigate, reaching its first full hull block ahead of schedule.",
+      "The two-ship FREMM EVO batch carries a contract value of roughly EUR 1.5 billion under Amendment No. 26 signed July 31, 2024 between OCCAR and Fincantieri-Leonardo joint venture Orizzonte Sistemi Navali.",
+      "Slated for delivery in the 2029-2030 window, the ships add upgraded anti-drone systems, cybersecurity resilience, and unmanned system integration."
+    ],
+    "body": [
+      "Italian shipbuilder Fincantieri held the keel-laying ceremony on December 22 at its Riva Trigoso shipyard near Genoa for the second of two next-generation FREMM EVO frigates ordered for the Italian Navy, reaching its first full hull block ahead of the contractual schedule, Naval News reported on December 23.",
+      "The milestone follows European procurement agency OCCAR's December 22 announcement and comes roughly five months after Fincantieri cut first steel for the vessel on July 23, 2026. A rendering displayed at the July steel-cutting ceremony identified the second-of-class frigate as Aviere, following lead ship Bersagliere.",
+      "OCCAR and Orizzonte Sistemi Navali, the naval joint venture owned 51 percent by Fincantieri and 49 percent by defense prime Leonardo, signed the approximately EUR 1.5 billion contract for the two FREMM EVO ships on July 31, 2024, as Amendment No. 26 to the Italian-French FREMM program. Fincantieri said the ships will deliver in 2029 and 2030 equipped with upgraded anti-drone defenses and high-availability maintenance architectures.",
+      "The accelerated Italian yard milestone comes alongside broader European naval and shipbuilding spending tracked across AerospaceQuant's Defense Programs & Contracts desk, including the EU's EUR 11 billion SAFE joint procurement push and Britain's Type 26 frigate program."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Italian Navy FREMM EVO program milestones",
+          "items": [
+            {
+              "date": "Jul 31, 2024",
+              "title": "EUR 1.5B contract signed",
+              "detail": "OCCAR and Orizzonte Sistemi Navali (Fincantieri 51%, Leonardo 49%) sign Amendment No. 26."
+            },
+            {
+              "date": "Jul 23, 2026",
+              "title": "Second ship steel cut",
+              "detail": "First steel cut at Fincantieri for second FREMM EVO frigate (slated name Aviere)."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "Keel laid ahead of schedule",
+              "detail": "First full hull block placed at Riva Trigoso yard near Genoa."
+            },
+            {
+              "date": "2029-2030",
+              "title": "Planned fleet deliveries",
+              "detail": "Two-ship batch scheduled to enter Italian Navy service."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "FREMM EVO contract and industrial structure (source: Naval News, Dec. 23, 2026).",
+          "headers": [
+            "Program Element",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Contracting authority",
+              "OCCAR (HORIZON Programme Division)"
+            ],
+            [
+              "Prime joint venture",
+              "Orizzonte Sistemi Navali (51% Fincantieri, 49% Leonardo)"
+            ],
+            [
+              "Contract value",
+              "Approximately EUR 1.5 billion (Amendment No. 26, two ships)"
+            ],
+            [
+              "Shipyard",
+              "Fincantieri Integrated Shipyard (Riva Trigoso-Muggiano)"
+            ]
+          ],
+          "source": "Naval News (Dec. 23, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Naval News: Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate (Dec. 23, 2026)",
+        "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/"
+      }
+    ],
+    "image": "/images/fincantieri-lays-keel-on-second-1-5b-italian-navy-fremm-evo-frigate-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "presidential-panel-submits-us-space-academy-report-to-white-house",
     "title": "Presidential Panel Submits U.S. Space Academy Report to White House",
     "category": "Space Business & Policy",
@@ -6777,7 +7440,7 @@
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
     "title": "NASA Sets Dec. 27 ISS Spacewalk 103 After Stuck Clamp Halts Pump Removal",
-    "excerpt": "NASA scheduled U.S. Spacewalk 103 for no earlier than Sunday, Dec. 27 at 7:30 a.m. EST as ground engineers build procedures to free a stuck clamp on the failed ISS Loop B ammonia pump module.",
+    "excerpt": "NASA mission managers polled 'go' on Dec. 26 for U.S. Spacewalk 103 at 7:30 a.m. EST Sunday, Dec. 27, adding procedures to disassemble a stuck quick-disconnect bail handle on Loop B.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
@@ -6795,11 +7458,12 @@
       "Orbital Operations"
     ],
     "keyTakeaways": [
-      "U.S. Spacewalk 102 ended at 1:42 p.m. EST Dec. 24 after 6 h 20 min; Menon and Kutryk removed two of four ammonia quick disconnects on the failed Loop B pump module before a stuck spool positioning device stopped work on the rest.",
-      "The crew also disconnected three of five electrical connectors, loosened bolts on the failed and spare modules, and moved an adjustable grapple bar; NASA said one or more additional spacewalks are needed and their dates are being re-evaluated.",
-      "Loop B shut down Dec. 21 and restart attempts failed; NASA said the crew is safe and the station is stable on Loop A, with nonessential equipment in Harmony, Columbus and Kibo powered down."
+      "NASA polled 'go' on Dec. 26 for U.S. Spacewalk 103 starting at 7:30 a.m. EST (12:30 UTC) Sunday, Dec. 27, with live NASA+ coverage beginning at 6:00 a.m. EST (11:00 UTC).",
+      "Engineers built contingency steps including possible disassembly of the quick-disconnect bail handle interfering with removal of a stuck spool positioning device clamp on the failed Loop B pump module.",
+      "Loop B shut down Dec. 21 and restart attempts failed; NASA said the crew is safe and the station remains stable on Loop A, with U.S. Spacewalk 104 available if needed to finish installation and stowage."
     ],
     "body": [
+      "Update (Dec. 27, 2026): NASA mission managers and engineers polled \"go\" on Dec. 26 (23:25 UTC blog update) for U.S. Spacewalk 103, confirming a 7:30 a.m. EST (12:30 UTC) start on Sunday, Dec. 27, with NASA+ coverage beginning at 6:00 a.m. EST (11:00 UTC). Ground engineers developed multiple procedures to free the stuck quick-disconnect fluid line on the failed Loop B pump module, including possibly disassembling the bail handle (a pivoted lever on the quick disconnect) that interfered with removing the spool positioning device clamp. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will work to finish removing the remaining two of four quick-disconnect lines, move the failed unit to temporary stowage, and install the spare pump module if time permits, with U.S. Spacewalk 104 available if needed.",
       "Update (Dec. 25, 2026): NASA scheduled U.S. Spacewalk 103 for no earlier than Sunday, Dec. 27 at 7:30 a.m. EST (12:30 UTC), with live coverage starting at 6:00 a.m. EST (11:00 UTC), pushing the follow-up repair one day past its earlier Dec. 26 target while ground engineers develop procedures to free a stuck spool positioning device clamp on the failed port-truss Loop B ammonia pump module. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will return outside to finish disconnecting the remaining two of four ammonia quick-disconnect lines, temporarily stow the failed pump, and install the spare unit already on the station; NASA said a third excursion, U.S. Spacewalk 104, will be scheduled if needed to complete installation and permanent stowage during the 288th and 289th EVAs in ISS history.",
       "Update (Dec. 24, 2026, later): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk finished U.S. Spacewalk 102 at 1:42 p.m. EST (18:42 UTC) after 6 hours, 20 minutes, having exited the Quest airlock at 7:22 a.m. EST (12:22 UTC). NASA said they removed two of the four quick disconnect fluid lines that carry ammonia from the failed Loop B pump module, but a stuck spool positioning device, a clamp that must come off before a quick disconnect can be uninstalled, held up the third, and the crew did not attempt the fourth. Both remaining lines must be removed before the spare can replace the failed unit, and ground engineers are using the crew's photos of the device to plan how to free it on the next spacewalk. Before heading in, Menon and Kutryk disconnected three of five electrical connectors on the failed module, loosened bolts on both the failed and spare pump modules, and moved an adjustable grapple bar that will help move both modules around the station. NASA said it plans one or more additional spacewalks to complete the swap and is re-evaluating their planning dates, so the Dec. 26 date it had set for U.S. Spacewalk 103 is no longer firm. It was Menon's sixth spacewalk, Kutryk's third, and the 287th in support of station assembly, maintenance and upgrades.",
       "Update (Dec 22): NASA has scheduled the repair. In a Dec. 22 media advisory, the agency said NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will begin U.S. spacewalk 102 at 7 a.m. EST (12:00 UTC) on Thursday, Dec. 24, to disconnect the failed Loop B pump module and prepare the spare. A second spacewalk, U.S. spacewalk 103, is planned for Saturday, Dec. 26, to remove the failed pump and install the spare, and a third, U.S. spacewalk 104, is possible on Tuesday, Dec. 29, to finish stowing the old unit. NASA said the crew is safe and Loop A is operating normally. The outings would be the 287th, 288th and, if needed, 289th spacewalks in support of the station.",
@@ -6811,7 +7475,35 @@
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 0,
+        "agenda": {
+          "title": "ISS Loop B pump replacement timeline (UTC)",
+          "items": [
+            {
+              "date": "Dec 21",
+              "title": "Loop B shuts down (~14:30 UTC)",
+              "detail": "Port-truss pump fails restart; station stays stable on Loop A while nonessential loads shed."
+            },
+            {
+              "date": "Dec 24",
+              "title": "U.S. Spacewalk 102 (12:22-18:42 UTC)",
+              "detail": "Menon and Kutryk disconnect 2 of 4 ammonia lines before a stuck spool positioning device halts line 3."
+            },
+            {
+              "date": "Dec 26",
+              "title": "Mission managers poll 'Go' (23:25 UTC)",
+              "detail": "NASA approves EVA 103 with procedures to disassemble the quick-disconnect bail handle if needed."
+            },
+            {
+              "date": "Dec 27",
+              "title": "U.S. Spacewalk 103 (12:30 UTC target)",
+              "detail": "Coverage opens 11:00 UTC; crew aims to remove remaining 2 lines, stow failed pump, and install spare."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
         "table": {
           "caption": "International Space Station Cooling Loop B anomaly and mitigation status (Dec. 21, 2026)",
           "headers": [
@@ -6854,6 +7546,10 @@
     ],
     "sources": [
       {
+        "label": "NASA ISS Blog: NASA \"Go\" For US Spacewalk 103 to Replace Pump Module (Dec. 26, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+      },
+      {
         "label": "NASA ISS Blog: NASA Updates Spacewalk Dates to Replace Space Station Pump Module (Dec. 24, 2026)",
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
       },
@@ -6879,7 +7575,7 @@
       }
     ],
     "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
-    "updatedAt": "2026-12-25T02:50:00Z"
+    "updatedAt": "2026-12-27T01:45:00Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
