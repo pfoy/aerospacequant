@@ -1,5 +1,440 @@
 [
   {
+    "slug": "congress-clears-26-1b-nasa-bill-extending-iss-operations-through-2032",
+    "title": "Congress Clears $26.1B NASA Bill Extending ISS Operations Through 2032",
+    "category": "Space Business & Policy",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T07:55:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/congress-clears-26-1b-nasa-bill-extending-iss-operations-through-2032.jpg",
+    "imageAlt": "NASA photo of the International Space Station port solar arrays gleaming above Earth's blue limb in low Earth orbit.",
+    "imageCredit": "NASA/Andre Kuipers",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss031e081862",
+    "tags": [
+      "NASA",
+      "H.R. 7273",
+      "ISS",
+      "Artemis",
+      "Moon Base",
+      "Taiwan"
+    ],
+    "excerpt": "Congress cleared the $26.07 billion FY2027 NASA Authorization Act (H.R. 7273) on Dec. 18, extending ISS operations through Sept. 2032 and mandating a lunar outpost.",
+    "keyTakeaways": [
+      "The House passed H.R. 7273 by 413-10 on Dec. 16 (Clerk roll call 377) and the Senate cleared it by unanimous consent on Dec. 18, sending the first NASA authorization bill in nearly a decade to President Trump.",
+      "Section 101 authorizes $26.072 billion for FY2027, including $8.926 billion for Exploration, $7.430 billion for Science, and $4.403 billion for Space Operations, though appropriators set actual funding.",
+      "Sections 304 and 306 extend ISS operations and continuous U.S. human presence in LEO through Sept. 30, 2032, while Section 208 prioritizes initial Moon Base elements by Dec. 31, 2030."
+    ],
+    "body": [
+      "Congress cleared the bipartisan NASA Authorization Act of 2026 (H.R. 7273) on December 18, 2026 when the U.S. Senate passed the enrolled bill by unanimous consent, sending the measure to President Donald Trump for signature after a 413-10 House vote on December 16, according to House Clerk roll call 377, the enrolled bill text on GovInfo, and SpacePolicyOnline.",
+      "Section 101 of the enrolled statute authorizes $26,072,336,000 for NASA in fiscal year 2027, led by $8.926 billion for Exploration, $7.430 billion for Science, $4.403 billion for Space Operations, and $3.100 billion for Safety, Security, and Mission Services. SpacePolicyOnline noted that authorization acts set policy and funding ceilings rather than appropriating money, leaving NASA funded under a continuing resolution at FY2026 levels after Congress declined a White House request for an extra $2 billion for Artemis.",
+      "In low Earth orbit, Sections 304 and 306 extend statutory International Space Station operations by two years from September 30, 2030 to at least September 30, 2032 and direct NASA to maintain a continuous U.S. human presence in LEO through that date, subject to a safety waiver by the NASA Administrator. The statute requires NASA to plan the transition from the ISS to commercially operated orbital stations without interrupting crewed presence or research.",
+      "For deep space exploration, Section 208 amends Title 51 to direct NASA to prioritize establishing the initial elements of a United States lunar surface outpost, referred to as a Moon Base, by December 31, 2030 while leveraging Commercial Lunar Payload Services and Lunar Terrain Vehicle capabilities. The legislation also instructs NASA to maintain a balanced science cadence, keep the Planetary Defense Coordination Office permanent, and submit a Mars Sample Return plan and timeline before obligating mission funds, SpacePolicyOnline reported.",
+      "The enrolled bill also incorporates civilian Taiwan space cooperation language in Section 715, drawing on the Taiwan and American Space Assistance Act. Within 90 days of enactment, NASA, the National Oceanic and Atmospheric Administration, and the State Department must engage Taiwan on atmospheric research, satellite projects, and science education, followed by joint congressional briefings within 270 days, Taiwan's Ministry of Foreign Affairs noted on December 20. Readers can track station telemetry and upcoming exploration manifests on AerospaceQuant's Satellite Telemetry Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "FY2027 NASA Authorization Act (H.R. 7273 Sec. 101) Funding Breakdown ($M)",
+          "categories": [
+            "Exploration",
+            "Science",
+            "Space Operations",
+            "Safety, Security & Mission",
+            "Space Technology",
+            "Aeronautics",
+            "Construction & Env.",
+            "Education",
+            "Inspector General"
+          ],
+          "series": [
+            {
+              "name": "FY2027 Authorized ($M)",
+              "data": [
+                8925.6,
+                7430.0,
+                4403.24,
+                3100.0,
+                913.0,
+                910.0,
+                200.0,
+                144.0,
+                46.5
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Enrolled text of H.R. 7273 (119th Congress), Section 101, GovInfo. Total FY2027 authorization is $26,072,336,000; actual funding depends on appropriations."
+        }
+      },
+      {
+        "after": 0,
+        "quote": {
+          "text": "The NASA Authorization Act of 2026 gives NASA the direction and support needed to advance scientific discovery and expand human space exploration. This law will support our nation's innovation economy and ensure America will lead the way to the Moon and beyond.",
+          "attribution": "Sen. Maria Cantwell",
+          "role": "Ranking Member, Senate Commerce, Science, and Transportation Committee"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Key statutory mandates in the enrolled NASA Authorization Act of 2026 (H.R. 7273).",
+          "headers": [
+            "Section",
+            "Program / Scope",
+            "Mandate or Deadline"
+          ],
+          "rows": [
+            [
+              "Sec. 101",
+              "FY2027 authorization",
+              "$26.072B total across nine NASA accounts"
+            ],
+            [
+              "Sec. 208",
+              "Lunar surface outpost",
+              "Prioritize initial Moon Base elements by Dec. 31, 2030"
+            ],
+            [
+              "Sec. 304 & 306",
+              "ISS & LEO human presence",
+              "Extend ISS and continuous U.S. LEO presence through Sept. 30, 2032"
+            ],
+            [
+              "Sec. 715",
+              "U.S.-Taiwan cooperation",
+              "NASA, NOAA, and State engage Taiwan within 90 days; brief Congress in 270 days"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "GovInfo: H.R. 7273 Enrolled Bill Text, NASA Authorization Act of 2026",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273enr/html/BILLS-119hr7273enr.htm"
+      },
+      {
+        "label": "House Clerk Roll Call 377: H.R. 7273 Passed 413-10 (Dec. 16, 2026)",
+        "url": "https://clerk.house.gov/evs/2026/roll377.xml"
+      },
+      {
+        "label": "SpacePolicyOnline: Senate Clears NASA Authorization, Now to the President (Dec. 18, 2026)",
+        "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+      },
+      {
+        "label": "Taiwan MOFA: Minister Lin welcomes US Congress passage of NASA Authorization Act (Dec. 20, 2026)",
+        "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&sms=273&s=123654"
+      }
+    ]
+  },
+  {
+    "slug": "taiwan-receives-first-two-seat-f-16d-block-70-as-11-of-66-jets-arrive",
+    "title": "Taiwan Receives First Two-Seat F-16D Block 70 as 11 of 66 Jets Arrive",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T07:54:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/taiwan-receives-first-two-seat-f-16d-block-70-as-11-of-66-jets-arrive.jpg",
+    "imageAlt": "A U.S. Air Force F-16D two-seat Fighting Falcon parked on the runway apron in front of a military aircraft hangar.",
+    "imageCredit": "Image: U.S. Air Force / DVIDS (file F-16D reference photo)",
+    "imageCreditUrl": "https://www.dvidshub.net/image/9177685/fighters-storm-into-theater-resolute-force-pacific-2025",
+    "tags": [
+      "Taiwan",
+      "F-16V",
+      "Block 70",
+      "Lockheed Martin",
+      "Foreign Military Sales"
+    ],
+    "excerpt": "Three Lockheed Martin F-16V Block 70 fighters including Taiwan's first two-seat F-16D (6832) landed Dec. 21 at Chihhang Air Base, leaving 55 of 66 jets still owed past the 2026 target.",
+    "keyTakeaways": [
+      "Two single-seat F-16C jets (6730 and 6734) and Taiwan's first two-seat F-16D Block 70 (6832) landed at Chihhang Air Base on Dec. 21 after weather delayed their Dec. 18 crossing.",
+      "The arrival brings cumulative deliveries to 11 of 66 aircraft ordered under the roughly $8 billion (NT$247.23 billion) Project Feng Hsiang FMS deal, leaving 55 jets undelivered as 2026 closes.",
+      "Lockheed Martin's move of F-16 production to Greenville, South Carolina and supply bottlenecks pushed initial deliveries from 2023 to Oct. 2, 2026; Taiwan hopes to complete deliveries in 2027."
+    ],
+    "body": [
+      "Taiwan's air force received three more U.S.-built Lockheed Martin F-16V Block 70 fighters on December 21, 2026, including its first two-seat F-16D conversion trainer, lifting cumulative deliveries to 11 of 66 aircraft ordered as the original end-2026 completion deadline expires with 55 jets still in backlog.",
+      "Focus Taiwan (CNA) and the Taipei Times reported that single-seat F-16C aircraft bearing tail numbers 6730 and 6734 arrived alongside two-seat F-16D tail number 6832 at Chihhang Air Base in Taitung County around 12:30 p.m. local time on December 21. The trio formed the second wave of Taiwan's third delivery batch after weather delayed their transpacific ferry flight from December 18, when single-seaters 6724, 6726, and 6736 landed at the same base.",
+      "Taiwan approved the acquisition of 66 new-build F-16V Block 70 jets, including 56 single-seat and 10 two-seat aircraft, under a 2019 U.S. Foreign Military Sales package valued at approximately $8 billion, budgeted at NT$247.23 billion ($7.48 billion) from 2020 through 2026 under Project Feng Hsiang, the Taipei Times reported. Deliveries were originally scheduled to begin in 2023 and finish by the end of 2026.",
+      "Production line relocation from Fort Worth, Texas to Greenville, South Carolina and supplier bottlenecks pushed the first arrival to October 2, 2026, when single-seaters 6727 and 6728 reached Chihhang, followed by three jets on November 8, Aerospace Global News reported. The outlet noted Lockheed Martin delivered 16 F-16s globally in 2024 and 16 in 2025 across all customers, with output expected near 20 to 25 jets in 2026 and into the mid-20s or higher in 2027 and 2028.",
+      "Defense Minister Wellington Koo previously said six of Taiwan's 66 aircraft had completed factory acceptance by early October, and Taiwan has expressed hopes of receiving the remaining 55 fighters by the end of 2027 without a published month-by-month timetable, Aerospace Global News reported. Readers can compare Lockheed Martin's $75.05 billion FY2025 revenue and peer prime financials on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Taiwan F-16V Block 70 delivery waves in 2026 out of 66 ordered (sources: Focus Taiwan, Taipei Times, Aerospace Global News).",
+          "headers": [
+            "Delivery Date (2026)",
+            "Aircraft Delivered",
+            "Known Tail Numbers",
+            "Cumulative Total"
+          ],
+          "rows": [
+            [
+              "Oct. 2",
+              "2 single-seat F-16C",
+              "6727, 6728",
+              "2 of 66"
+            ],
+            [
+              "Nov. 8",
+              "3 F-16V Block 70",
+              "Not specified",
+              "5 of 66"
+            ],
+            [
+              "Dec. 18",
+              "3 single-seat F-16C",
+              "6724, 6726, 6736",
+              "8 of 66"
+            ],
+            [
+              "Dec. 21",
+              "2 F-16C + 1 two-seat F-16D",
+              "6730, 6734, 6832",
+              "11 of 66 (55 left)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Project Feng Hsiang F-16V Block 70 program timeline",
+          "items": [
+            {
+              "date": "2019",
+              "title": "U.S. clears ~$8B FMS sale",
+              "detail": "66 new-build F-16V Block 70 fighters (56 single-seat, 10 two-seat) approved; 2020-2026 budget set at NT$247.23B."
+            },
+            {
+              "date": "2023-2026",
+              "title": "Original delivery window missed",
+              "detail": "Greenville line transition and supplier issues delay first arrival until Oct. 2, 2026."
+            },
+            {
+              "date": "Dec. 21, 2026",
+              "title": "First two-seat F-16D arrives",
+              "detail": "Tail 6832 lands at Chihhang Air Base for pilot conversion training, bringing fleet to 11 jets."
+            },
+            {
+              "date": "2027 target",
+              "title": "55 aircraft still in backlog",
+              "detail": "Taipei seeks completion in 2027 as Lockheed ramps global F-16 output into the mid-20s annually."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Focus Taiwan (CNA): First U.S.-made two-seat F-16V Block 70 fighter delivered to Taiwan (Dec. 21, 2026)",
+        "url": "https://focustaiwan.tw/politics/202612210017"
+      },
+      {
+        "label": "Taipei Times: First two-seat F-16 Block 70 lands in Taitung (Dec. 22, 2026)",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/22/2003869898"
+      },
+      {
+        "label": "Aerospace Global News: Taiwan receives first two-seat F-16 Block 70, 55 jets remain (Dec. 22, 2026)",
+        "url": "https://aerospaceglobalnews.com/news/taiwan-first-two-seat-f-16-block-70/"
+      }
+    ]
+  },
+  {
+    "slug": "isro-validates-gaganyaan-crew-module-recovery-floats-ahead-of-g1-flight",
+    "title": "ISRO Validates Gaganyaan Crew Module Recovery Floats Ahead of G1 Flight",
+    "category": "Launch & Exploration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T07:53:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/isro-validates-gaganyaan-crew-module-recovery-floats-ahead-of-g1-flight.jpg",
+    "imageAlt": "ISRO simulated Gaganyaan Crew Module test hardware equipped with inflated orange recovery floats inside the Liquid Propulsion Systems Centre test bay.",
+    "imageCredit": "Image: Indian Space Research Organisation (ISRO)",
+    "imageCreditUrl": "https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
+    "tags": [
+      "ISRO",
+      "Gaganyaan",
+      "G1",
+      "Human Spaceflight",
+      "India"
+    ],
+    "excerpt": "ISRO completed primary pneumatic circuit tests on Dec. 24 and secondary 400-litre float tests on Dec. 18 for the 6-tonne Gaganyaan Crew Module Uprighting System.",
+    "keyTakeaways": [
+      "ISRO validated two customized pneumatic circuits for the Gaganyaan Crew Module Uprighting System (CMUS) primary floats on Dec. 24 at LPSC Thiruvananthapuram using 220-bar gas bottles.",
+      "An earlier Dec. 18 test reported Dec. 20 demonstrated simultaneous flight-sequence inflation of three 400-litre secondary floats sized to keep a 6-tonne crew module upright at sea.",
+      "ISRO plans follow-on trials testing simultaneous primary and secondary float deployment ahead of the uncrewed Gaganyaan G1 orbital flight."
+    ],
+    "body": [
+      "The Indian Space Research Organisation completed functional validation testing of the primary float pneumatic circuits for its Gaganyaan Crew Module Uprighting System on December 24, 2026, advancing sea-recovery readiness ahead of the uncrewed Gaganyaan G1 mission, ISRO announced.",
+      "Conducted at ISRO's Liquid Propulsion Systems Centre (LPSC) in Thiruvananthapuram, the December 24 trial simultaneously operated 220-bar high-pressure gas bottles through two customized pneumatic circuits connected to each primary float. ISRO reported that measured float inflation times and internal pressures met design specifications.",
+      "The primary circuit validation followed an end-to-end uprighting demonstration conducted on December 18 at LPSC in collaboration with the Vikram Sarabhai Space Centre and disclosed by ISRO on December 20. Using an instrumented simulated Crew Module, engineers triggered simultaneous flight-sequence inflation of three 400-litre secondary floats designed to keep the 6-tonne capsule upright after ocean splashdown.",
+      "CMUS combines stored high-pressure gas bottles, flow-control valves, and functionally redundant sets of three primary and three secondary floats to stabilize the capsule for crew egress and naval recovery. ISRO said additional tests are scheduled to validate combined, simultaneous operation of both primary and secondary floats across off-nominal operating conditions. Readers can track upcoming Indian and international human spaceflight manifests on AerospaceQuant's Launch Manifest Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Gaganyaan Crew Module Uprighting System (CMUS) architecture and December 2026 test parameters (source: ISRO).",
+          "headers": [
+            "Parameter",
+            "Verified Value / Configuration",
+            "ISRO Release"
+          ],
+          "rows": [
+            [
+              "Supported capsule mass",
+              "6-tonne Crew Module",
+              "Dec. 20, 2026"
+            ],
+            [
+              "Float redundancy",
+              "3 primary floats + 3 secondary floats (400 L capacity)",
+              "Dec. 20 & Dec. 24, 2026"
+            ],
+            [
+              "Pressurant source",
+              "220-bar high-pressure gas bottles with flow control valves",
+              "Dec. 24, 2026"
+            ],
+            [
+              "Test location",
+              "LPSC Thiruvananthapuram (with VSSC)",
+              "Dec. 18 & Dec. 24, 2026"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Gaganyaan CMUS test sequence (Dec. 2026)",
+          "items": [
+            {
+              "date": "Dec. 18",
+              "title": "Secondary floats validation",
+              "detail": "Simultaneous flight-sequence inflation of three 400-litre secondary floats on instrumented Crew Module mockup."
+            },
+            {
+              "date": "Dec. 20",
+              "title": "ISRO discloses CMUS milestone",
+              "detail": "Agency confirms secondary float inflation time met Gaganyaan G1 recovery requirements."
+            },
+            {
+              "date": "Dec. 24",
+              "title": "Primary float pneumatic test",
+              "detail": "Two customized pneumatic circuits fired simultaneously from 220-bar bottles; timing and pressure within spec."
+            },
+            {
+              "date": "Next",
+              "title": "Combined float trials",
+              "detail": "Simultaneous primary and secondary float testing planned under varied operating conditions."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISRO: Functional validation of Crew Module Uprighting System for Gaganyaan G1 Mission (Dec. 24, 2026 test)",
+        "url": "https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html"
+      },
+      {
+        "label": "ISRO: Successful Development of Crew Module Up-righting System (CMUS) for Gaganyaan G1 mission (Dec. 20, 2026)",
+        "url": "https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html"
+      }
+    ]
+  },
+  {
+    "slug": "astro-america-wins-army-subcontract-for-rock-island-rotorcraft-printing",
+    "title": "ASTRO America Wins Army Subcontract for Rock Island Rotorcraft Printing",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T07:52:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/astro-america-wins-army-subcontract-for-rock-island-rotorcraft-printing.jpg",
+    "imageAlt": "Engineers at NASA Marshall Space Flight Center inspect metal additive-manufactured aerospace components inside a laboratory powder-bed system.",
+    "imageCredit": "NASA/EMMETT GIVEN",
+    "imageCreditUrl": "https://images.nasa.gov/details/MSFC-1500692",
+    "tags": [
+      "ASTRO America",
+      "U.S. Army",
+      "Rock Island Arsenal",
+      "Additive Manufacturing",
+      "Rotorcraft"
+    ],
+    "excerpt": "ASTRO America received an NCDMM IDIQ subcontract on Dec. 21 for Army DEVCOM AvMC to qualify large-scale metal 3D-printed helicopter sustainment parts at Rock Island Arsenal.",
+    "keyTakeaways": [
+      "ASTRO America announced on Dec. 21 a subcontract under an NCDMM-administered IDIQ for U.S. Army DEVCOM Aviation & Missile Center; contract dollar value and part types were not disclosed.",
+      "Work at Rock Island Arsenal's Jointless Hull printer (20 by 30 by 12 ft AFSD build volume) and ASTRO's Moline metrology labs shifts large-format metal printing toward helicopter sustainment.",
+      "The team will print candidate rotorcraft parts under production-like conditions, test materials, build qualification data packages, and launch an ASTRO-run public-private partnership."
+    ],
+    "body": [
+      "The Applied Science and Technology Research Organization of America (ASTRO America) announced on December 21, 2026 that it won a subcontract under an Indefinite Delivery, Indefinite Quantity contract administered by the National Center for Defense Manufacturing and Machining (NCDMM) for the U.S. Army Combat Capabilities Development Command Aviation & Missile Center (DEVCOM AvMC) to qualify large-scale metal additive manufacturing for helicopter sustainment.",
+      "ASTRO America did not disclose the dollar value of the subcontract, specific helicopter platforms, or delivery schedule, saying additional details on participants, scope, and milestones will follow. Work will split between the Army's Advanced Manufacturing Center of Excellence at Rock Island Arsenal Joint Manufacturing and Technology Center (RIA-JMTC) and ASTRO's engineering and metrology laboratories in Moline, Illinois.",
+      "The aviation effort builds on a 2020 DEVCOM initiative in which ASTRO helped select providers for Rock Island Arsenal's 20-by-30-by-12-foot Jointless Hull machine, which uses solid-state Additive Friction Stir Deposition (AFSD) rather than melting metal powder, according to ASTRO America and TCT Magazine. Whereas earlier Army work concentrated on combat ground vehicle hulls, the new subcontract extends the process to rotorcraft spare-parts supply chains.",
+      "Under the DEVCOM AvMC tasking, ASTRO engineers, RIA-JMTC technicians, and Army and NCDMM specialists will print candidate aviation parts under production-like conditions, inspect initial builds, characterize material properties, and compile qualification-readiness documentation. ASTRO will also administer a new public-private partnership linking defense primes with Rock Island Arsenal; readers can track major U.S. rotorcraft primes on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "This award marks a pivotal next step in ASTRO's work to move advanced manufacturing from demonstration to reality. With this project, we're establishing the Quad Cities as an innovation hub for Army aviation production and sustainment.",
+          "attribution": "Neal Orringer",
+          "role": "President and CEO, ASTRO America"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Army DEVCOM AvMC rotorcraft additive manufacturing program details (sources: ASTRO America Dec. 21 release, TCT Magazine).",
+          "headers": [
+            "Program Element",
+            "Disclosed Details"
+          ],
+          "rows": [
+            [
+              "Contracting Structure",
+              "Subcontract to ASTRO America under NCDMM IDIQ for Army DEVCOM AvMC (value undisclosed)"
+            ],
+            [
+              "Facilities",
+              "RIA-JMTC AMCOE (Rock Island Arsenal, Ill.) and ASTRO metrology labs (Moline, Ill.)"
+            ],
+            [
+              "Core Hardware & Process",
+              "20 x 30 x 12 ft Jointless Hull system using Additive Friction Stir Deposition (AFSD)"
+            ],
+            [
+              "Technical Deliverables",
+              "Production-like test builds, material characterization, qualification data, public-private partnership"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTRO America: Subcontract Award for U.S. Army DEVCOM AvMC Large-Scale Additive Manufacturing (Dec. 21, 2026)",
+        "url": "https://astroa.org/press-release-sen-dick-durbin-rep-eric-sorensen-join-astro-america-to-celebrate-quad-cities-growing-role-in-advanced-defense-manufacturing-copy/"
+      },
+      {
+        "label": "TCT Magazine: ASTRO America awarded contract to support US Army adoption of large-scale additive manufacturing (Dec. 2026)",
+        "url": "https://www.tctmagazine.com/astro-america-awarded-contract-to-support-us-army-adoption-of-large-scale-additive-manufacturing/"
+      },
+      {
+        "label": "Manufactur3D: ASTRO America Brings Large-Scale Metal 3D Printing to U.S. Army Helicopters (Dec. 27, 2026)",
+        "url": "https://manufactur3dmag.com/astro-america-large-scale-metal-3d-printing-army-helicopters/"
+      }
+    ]
+  },
+  {
     "slug": "hongxin-unit-and-zhejiang-lab-plan-11-satellite-space-ai-network",
     "title": "Hongxin Unit and Zhejiang Lab Plan 11-Satellite Space AI Network",
     "category": "Satellites & Orbital Ops",
@@ -11758,24 +12193,58 @@
     "author": "AerospaceQuant Defense Desk",
     "imagePrompt": "Photorealistic night photograph of an empty wood-paneled legislative hearing room, rows of empty leather chairs facing a raised dais, a single brass desk lamp left on over scattered papers and a closed binder, a wall clock in soft shadow, no people, no text, no flags, no seals, no recognizable landmark",
     "imageAlt": "Illustration: an empty wood-paneled hearing room at night with a single desk lamp lit over scattered papers.",
-    "excerpt": "Senate Democrats blocked the $1.15 trillion FY2027 NDAA early Dec. 20 over Iran, Fox News reported, breaking a 65-year streak and leaving the bill, and a troop pay raise, to the next Congress.",
+    "excerpt": "Update Dec. 27: The Senate blocked the $1.15T FY2027 NDAA 56-42 on Dec. 20, leaving 30+ military bonus and special pay authorities facing Dec. 31 expiration and $28.5B in milcon stalled.",
     "keyTakeaways": [
-      "Senate Democrats blocked the $1.15 trillion fiscal 2027 NDAA early on Sunday, December 20, Fox News reported, breaking a 65-year streak of passing the annual defense policy bill.",
-      "The block delays an up to 6% pay raise and military construction contracts until at least next year, Fox News reported; MS NOW said troops would default to a 3.8% raise, and Stars and Stripes said more than 30 special payments expire December 31.",
-      "The current Congress ends January 3. Democrats wanted limits on offensive action in Iran; a narrower \"skinny NDAA\" floated by Rep. Adam Smith was rejected by Senate Armed Services Chairman Roger Wicker."
+      "The Senate voted 56-42 on Dec. 20 (51 Republicans, 4 Democrats, and 1 independent in favor; 41 Democrats and 1 independent opposed), four votes shy of 60, breaking a 65-year NDAA streak.",
+      "Ahead of a Dec. 31 expiration cited by DFAS, more than 30 bonus and special pay authorities lapse Jan. 1, blocking new enlistment bonuses up to $50,000 and aviation bonuses up to $50,000 a year, Newsweek reported.",
+      "A Dec. 17 House Armed Services Committee memo also warned that failure to enact H.R. 11244 blocks $28.5B in appropriated military construction, including over $2B for barracks, family housing, schools, and daycare."
     ],
     "body": [
-      "Senate Democrats blocked the $1.15 trillion fiscal 2027 National Defense Authorization Act in the early hours of Sunday, December 20, Fox News reported, pushing the annual defense policy bill to a new Democratic-controlled Congress. The current Congress ends at noon on January 3, as Speaker Mike Johnson has noted, per CBS News. Fox News reported that the block breaks a 65-year streak of passing the NDAA and delays several Pentagon funding streams until at least next year, including an up to 6% pay raise for service members and numerous military construction contracts. It came in the final hours of the Senate's Republican majority, after the House failed three times this month to pass the bill.",
+      "Update (Dec. 27): With Congress adjourned until the new 120th Congress convenes on January 3, more than 30 military bonus and special pay authorities are set to expire December 31 unless lawmakers enact a retroactive extension in January, Newsweek reported on December 27 citing Defense Finance and Accounting Service (DFAS) schedules and a December 17 House Armed Services Committee consequences memo. Under Title 37 authorities flagged by DFAS and the Congressional Research Service, the services will lose authority on January 1 to sign new enlistment bonus contracts advertised up to $50,000 by the Army or aviation officer retention bonuses up to $50,000 per year, while hostile-fire pay ($450 a month) and imminent-danger pay ($275 a month) face statutory cutoff without renewal. The House Armed Services Committee memo separately warned that failing to enact H.R. 11244 stalls $28.5 billion in appropriated military construction, including over $2 billion for barracks, family housing, schools, and daycare centers, while letting Cybersecurity Act of 2015 threat-sharing liability protections and research restrictions with China, Russia, Iran, and North Korea lapse.",
+      "Senate Democrats blocked the $1.15 trillion fiscal 2027 National Defense Authorization Act in a 56-42 cloture vote in the early hours of Sunday, December 20, Al Jazeera/Reuters and Fox News reported, pushing the annual defense policy bill to a new Democratic-controlled Congress. Al Jazeera reported that 51 Republicans, four Democrats, and one independent voted to advance the bill while 41 Democrats and one independent opposed it, leaving it four votes shy of the 60 needed. The current Congress ends at noon on January 3, as Speaker Mike Johnson has noted, per CBS News. Fox News reported that the block breaks a 65-year streak of passing the NDAA and delays several Pentagon funding streams until at least next year, including an up to 6% pay raise for service members and numerous military construction contracts.",
       "What comes next is unsettled. Senate Majority Leader John Thune told Fox News Digital, \"It needs to be a priority, and I think there are enough Democrats over there right now who care about it,\" but after the vote he was unsure whether the bill would be rewritten once Democrats take formal control, Fox News reported. Thune called the original bill \"a really good foundation.\" Fox News said the outcome puts congressional Democrats in a position to write a new version, which could put President Trump's Golden Dome missile defense program at risk. One fallback is narrower: Rep. Adam Smith (D-Wash.), the top Democrat on the House Armed Services Committee, proposed a \"skinny NDAA\" on December 16 covering essential items such as military pay, MS NOW reported, and Senate Armed Services Chairman Roger Wicker rejected that idea the next day.",
       "Pay and bonuses are the near-term stakes. Failing to pass the NDAA before January would delay a 5% to 6% military pay raise, and service members would default to a 3.8% raise at least temporarily, MS NOW reported on December 18. Stars and Stripes reported that more than 30 types of special payments, including reenlistment bonuses and extra combat-zone pay, are set to expire December 31, and that without extensions the Pentagon can lose the legal authority to award certain bonuses. Sen. Jack Reed (D-R.I.) said failure means \"important authorities expire that our service members depend on,\" the outlet reported.",
       "Iran was the dividing line. Senate Democrats wanted restrictions on future offensive action in Iran and were willing to accept at least $100 billion in emergency supplemental spending for the war if it was paired with an equal amount of non-defense spending for programs Republicans cut, Fox News reported; the two sides never agreed on emergency spending. \"There is no supplemental,\" said Sen. Patty Murray (D-Wash.), the incoming chair of the Senate Appropriations Committee, according to Fox News. President Trump said on December 13 that he may veto the bill if it restricts military action against Iran, as covered in our story \"Trump Says He May Veto $1.14 Trillion NDAA Over Iran War Funding Limits.\"",
-      "The House record this month shows three defeats. On December 10 the combined NDAA and FISA rule failed 197 to 224 (House Clerk roll call 351). On December 15 the separate NDAA rule failed 212 to 216 (roll call 359). On December 16 the bill itself, H.R. 11244, failed 205 to 216 under suspension of the rules, which needs two-thirds (roll call 366), as covered in our story \"House Rejects $1.15 Trillion NDAA 205-216, Third Failure This Month.\" We could not confirm the Senate's vote tally from a readable official record, so it is not reported here.",
+      "The House record this month shows three defeats. On December 10 the combined NDAA and FISA rule failed 197 to 224 (House Clerk roll call 351). On December 15 the separate NDAA rule failed 212 to 216 (roll call 359). On December 16 the bill itself, H.R. 11244, failed 205 to 216 under suspension of the rules, which needs two-thirds (roll call 366), as covered in our story \"House Rejects $1.15 Trillion NDAA 205-216, Third Failure This Month.\"",
       "The same overnight session moved other measures, Fox News reported: a six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act, which had lapsed for the first time in the program's history, a revised college sports bill from Sens. Ted Cruz and Maria Cantwell, and a package of 103 executive-branch nominees.",
       "For space programs, the blocked bill carried the provisions covered in our story \"FY27 NDAA Moves to Dissolve Space Development Agency and Space RCO\": Section 1601 of H.R. 11244 repeals the statutes behind the Space Development Agency and the Space Rapid Capabilities Office. None of it takes effect unless an NDAA is enacted, and a version written by the next Congress could differ. Compare audited financials for the primes that build Space Force and missile defense systems on AerospaceQuant's SEC Defense Primes Scoreboard."
     ],
     "exhibits": [
       {
-        "after": 4,
+        "after": 0,
+        "table": {
+          "caption": "Authorities and funding cited at risk after FY27 NDAA stall (sources: House Armed Services Committee Dec. 17 memo, DFAS/Newsweek Dec. 27).",
+          "headers": [
+            "Category",
+            "Exposure / Cap",
+            "Effective Date or Risk"
+          ],
+          "rows": [
+            [
+              "Blocked military construction",
+              "$28.5B appropriated (incl. >$2B housing/barracks/schools)",
+              "Cannot be executed without FY27 NDAA authorization"
+            ],
+            [
+              "Enlistment & aviation bonuses",
+              "Up to $50,000 Army enlistment; up to $50,000/yr aviation",
+              "New agreements barred after Dec. 31 expiration"
+            ],
+            [
+              "Hostile-fire & imminent-danger pay",
+              "Up to $450/mo hostile fire; up to $275/mo imminent danger",
+              "Statutory sunset Dec. 31 without extension"
+            ],
+            [
+              "CISA 2015 & research limits",
+              "Cyber threat-sharing liability & foreign research bans",
+              "Expire without NDAA renewal"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
         "agenda": {
           "title": "FY2027 NDAA, December 2026",
           "items": [
@@ -11801,18 +12270,18 @@
             },
             {
               "date": "Dec 17",
-              "title": "Wicker rejects a skinny NDAA",
-              "detail": "Per MS NOW."
+              "title": "HASC warns of $28.5B milcon halt; Wicker rejects skinny NDAA",
+              "detail": "HASC memo flags Dec. 31 bonus expirations and $28.5B blocked construction."
             },
             {
               "date": "Dec 20",
-              "title": "Senate Democrats block the NDAA",
-              "detail": "Early Sunday, as the GOP majority ends (Fox News)."
+              "title": "Senate blocks the NDAA 56-42",
+              "detail": "51 Republicans, 4 Democrats, 1 independent for; 41 Democrats, 1 independent against (Al Jazeera/Reuters)."
             },
             {
               "date": "Dec 31",
               "title": "30+ special payments set to expire",
-              "detail": "Including reenlistment bonuses and combat-zone pay (Stars and Stripes)."
+              "detail": "DFAS lists statutory sunset for enlistment, retention, and hazardous-duty pay."
             },
             {
               "date": "Jan 3",
@@ -11824,6 +12293,18 @@
       }
     ],
     "sources": [
+      {
+        "label": "House Armed Services Committee: Consequences of Not Passing the FY27 NDAA (Dec. 17, 2026 PDF)",
+        "url": "https://armedservices.house.gov/uploadedfiles/consequences_of_not_passing_the_fy27_ndaa.pdf"
+      },
+      {
+        "label": "Newsweek: Military Bonuses in Limbo After Congress Fails to Pass Defense Bill (Dec. 27, 2026)",
+        "url": "https://www.newsweek.com/military-bonuses-in-limbo-after-congress-fails-to-pass-defense-bill-12876395"
+      },
+      {
+        "label": "Al Jazeera / Reuters: US Senate fails to pass defence policy budget, maybe breaking 65-year streak (Dec. 20, 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak"
+      },
       {
         "label": "Fox News: Senate GOP exits majority as NDAA blocked, breaking 65-year streak (Alex Miller, Dec. 20, 2026)",
         "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump"
@@ -11858,7 +12339,8 @@
       }
     ],
     "image": "/images/senate-democrats-block-1-15-trillion-ndaa-breaking-65-year-streak-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-27T07:56:00Z"
   },
   {
     "slug": "nasa-obligates-27-8m-to-astrobotic-and-max-space-for-lunar-surface-work",
