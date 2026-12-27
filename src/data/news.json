@@ -1,5 +1,253 @@
 [
   {
+    "slug": "rand-air-force-study-warns-iran-munitions-burn-takes-up-to-10-years-to-rebuild",
+    "title": "RAND Air Force Study Warns Iran Munitions Burn Takes 5-10 Years to Rebuild",
+    "excerpt": "A classified RAND study for Air Combat Command found the Air Force burned double CENTCOM's munitions forecast in the first 40 days of Operation Epic Fury.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:32:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/rand-air-force-study-warns-iran-munitions-burn-takes-up-to-10-years-to-rebuild.jpg",
+    "imageAlt": "Twin-engine fighter jets parked on a desert airbase tarmac at dusk with staged cruise missile munitions carts on the concrete apron",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "tags": [
+      "U.S. Air Force",
+      "RAND",
+      "Munitions",
+      "JASSM",
+      "F-15E",
+      "China"
+    ],
+    "keyTakeaways": [
+      "A classified RAND Corporation study for Air Combat Command found the U.S. Air Force expended twice as many munitions as CENTCOM projected during the first 40 days of Operation Epic Fury.",
+      "Analysts warned that rebuilding offensive stocks, including long-range JASSM cruise missiles and air-to-air missiles, for a high-end China conflict could take five to 10 years.",
+      "Secure network outages lasting up to 24 hours forced officers onto Signal and ChatSurfer for targeting, which RAND cited as a contributing factor in the friendly-fire loss of three U.S. F-15E jets."
+    ],
+    "body": [
+      "A classified study commissioned by U.S. Air Force Air Combat Command found that the service burned through twice as many munitions as U.S. Central Command had projected during the first 40 days of the Iran war, The New York Times reported Sunday, Dec. 27, citing people familiar with the document. Completed in late June by RAND Corporation analysts under the title Lessons Learned from Operation Epic Fury, the assessment warned that replenishing offensive weapons stocks for a potential conflict with China could take five to 10 years.",
+      "According to reporting by Anadolu Agency and The Independent summarizing the New York Times account, the munitions drawdown included long-range Joint Air-to-Surface Standoff Missiles (JASSM) and air-to-air missiles. RAND analysts wrote that current warfighting processes showed the service was unable to meet major combat operations and cautioned that without fixing those gaps, the U.S. military would not be able to execute a China fight at the speed, scope, and scale required for success.",
+      "The Air Force carried out most of the more than 12,000 strikes conducted against Iran in the opening weeks of the campaign that began in late February, The Independent reported, citing the Times. RAND found the service lacked enough personnel to vet targets and plan operations quickly, and that battle-damage assessments after strikes on Iranian missile bases took two to three days, giving Iranian forces time to dig out and reuse struck facilities.",
+      "Communications resilience emerged as a parallel vulnerability. Early in the conflict, Iranian actions disabled secure U.S. military email and phone systems, leaving officers short of Deployed Intelligence Combat Element backup units during blackouts lasting up to 24 hours. Personnel resorted to the commercial messaging app Signal and the military platform ChatSurfer to coordinate targeting, a breakdown RAND cited as a contributing factor when Kuwaiti forces accidentally shot down three U.S. F-15E jets two days into the war.",
+      "The Air Force declined to comment and RAND refused to comment on the authenticity of the study, while the administration pushed back on its implications. Chief Pentagon Spokesman Sean Parnell did not confirm or deny the document in a statement to The Independent, saying U.S. forces in the Middle East had achieved historic success in fulfilling the president's military objectives. President Donald Trump previously wrote on Truth Social in September that the military held virtually unlimited mid- to high-grade ammunition and was producing munitions at record levels.",
+      "For defense industrial base planners and investors tracking munitions replenishment across Lockheed Martin (JASSM), RTX (air-to-air missiles), and Boeing (F-15E), the five-to-10-year restocking estimate highlights the long lead times built into high-end precision weapons production. Readers can compare prime backlogs and revenue exposure in the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Reported findings from RAND's Lessons Learned from Operation Epic Fury (first 40 days)",
+          "headers": [
+            "Operational Area",
+            "Reported Finding",
+            "Stated Impact"
+          ],
+          "rows": [
+            [
+              "Munitions expenditure",
+              "2x CENTCOM forecast in under six weeks",
+              "5 to 10 years to rebuild JASSM and air-to-air stocks for China"
+            ],
+            [
+              "Early strike volume",
+              "Majority of 12,000+ strikes flown by U.S. Air Force",
+              "Repeated strikes needed on dug-out Iranian missile bases"
+            ],
+            [
+              "Battle-damage assessment",
+              "2 to 3 days to assess struck missile facilities",
+              "Shortage of targeting and planning personnel slowed tempo"
+            ],
+            [
+              "Secure communications",
+              "Outages lasting up to 24 hours on military email and phone",
+              "Officers used Signal and ChatSurfer; linked to 3 F-15E friendly-fire losses"
+            ]
+          ],
+          "source": "The Independent and Anadolu Agency citing The New York Times (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "U.S. forces supporting ongoing operations in the Middle East have achieved historic success in fulfilling the President's military objectives, despite constant attempts by media outlets to undermine their efforts.",
+          "attribution": "Sean Parnell",
+          "role": "Chief Pentagon Spokesman (statement to The Independent)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Independent: Secret Air Force study finds US vulnerable to a China war and unprepared for Trump's Iran foray (Dec. 27, 2026)",
+        "url": "https://www.independent.co.uk/news/world/americas/us-politics/air-force-iran-china-study-munitions-b3108876.html"
+      },
+      {
+        "label": "Anadolu Agency: Secret study finds major planning, communications failures left US unprepared for Iran war (Dec. 27, 2026)",
+        "url": "https://www.aa.com.tr/en/middle-east/secret-study-finds-major-planning-communications-failures-left-us-unprepared-for-iran-war-report/4172702"
+      }
+    ]
+  },
+  {
+    "slug": "south-korea-starts-jang-bogo-n-nuclear-submarine-work-as-us-fuel-talks-continue",
+    "title": "Seoul Launches Jang Bogo N Nuclear Submarine Work as U.S. Fuel Talks Lag",
+    "excerpt": "President Lee Jae Myung said South Korea has begun budget and detailed design work on its domestic nuclear-powered attack submarine while U.S. enriched uranium talks continue.",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:31:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/south-korea-starts-jang-bogo-n-nuclear-submarine-work-as-us-fuel-talks-continue.jpg",
+    "imageAlt": "Modern dark-hull attack submarine inside a covered shipyard graving dock framed by yellow gantry cranes at dawn",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "tags": [
+      "South Korea",
+      "Nuclear Submarine",
+      "Jang Bogo N",
+      "Naval Defense",
+      "U.S.-ROK Alliance"
+    ],
+    "keyTakeaways": [
+      "President Lee Jae Myung announced on Dec. 26 that South Korea has begun securing funding and detailed design work for its domestically built Jang Bogo N nuclear-powered attack submarine.",
+      "An 11-agency task force met at the Ministry of National Defense on Dec. 23 to prepare for detailed design and shipbuilding phases targeted to start in 2027, with first launch in the mid-2030s.",
+      "Although Washington approved the program in late 2025, working-level talks on importing U.S. enriched uranium fuel remain unresolved and are slated to resume early next year."
+    ],
+    "body": [
+      "South Korea has begun budget and detailed design preparations for its first domestically built nuclear-powered attack submarine, President Lee Jae Myung announced on Saturday, Dec. 26, even as working-level negotiations with Washington over enriched uranium fuel remain unresolved. Writing on X, Lee said the country possesses the homegrown technology to build the vessels and is moving into the funding and design stage.",
+      "The announcement followed the third meeting of South Korea's interagency submarine task force at the Ministry of National Defense headquarters in Seoul on Dec. 23, according to The Korea Times and Yonhap News Agency. The task force, formed in December 2025, brings together representatives from 11 agencies including the foreign ministry and the Republic of Korea Navy.",
+      "Defense officials said they aim to launch detailed design and begin the shipbuilding phase in 2027 under the program dubbed Jang Bogo N, which Seoul unveiled in May 2026. The project calls for nuclear-propelled, conventionally armed attack submarines, with the first boat targeted for launch in the mid-2030s and operational fielding after the late 2030s. Task force members also reviewed a submarine project bill pending before the National Assembly and discussed consultations with the International Atomic Energy Agency.",
+      "The key external bottleneck remains naval nuclear fuel. Under the October 2025 agreement between Lee and U.S. President Donald Trump in Gyeongju and a November 2025 U.S. joint fact sheet, Washington approved Seoul's plan to build nuclear-powered attack submarines and pledged to help arrange fuel supply. However, South Korea must import enriched uranium from the United States, and working-level talks had stalled since June amid diplomatic friction, Yonhap reported.",
+      "Lee and Trump revisited the program during their Dec. 18 summit at Mar-a-Lago in Florida. Cheong Wa Dae said after the meeting that Seoul and Washington aim to resume working-level consultations on the submarine project and bilateral nuclear cooperation early in 2027, with both governments considering an exchange of expert delegations.",
+      "For allied naval shipbuilding and undersea deterrence in the Indo-Pacific, the Jang Bogo N schedule puts South Korea on a decade-long acquisition path alongside Australia's AUKUS submarine buildup. Readers can follow allied defense industrial programs and shipyard awards across the AerospaceQuant Defense Primes section."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We can build nuclear-powered submarines with homegrown technology and have already begun the process. We are now securing the budget as part of that process and beginning detailed design work.",
+          "attribution": "Lee Jae Myung",
+          "role": "President of South Korea (via X, reported by Yonhap)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "South Korea Jang Bogo N nuclear submarine milestones",
+          "items": [
+            {
+              "date": "Oct-Nov 2025",
+              "title": "U.S. political approval secured",
+              "detail": "Lee-Trump Gyeongju agreement and Nov. 2025 U.S. joint fact sheet back Seoul's nuclear attack submarine plan."
+            },
+            {
+              "date": "May 2026",
+              "title": "Jang Bogo N program unveiled",
+              "detail": "Seoul outlines domestic nuclear-propelled, conventionally armed attack submarine plan."
+            },
+            {
+              "date": "Dec 18-26, 2026",
+              "title": "Mar-a-Lago talks and task force review",
+              "detail": "Allies agree to speed fuel talks; 11-agency task force meets Dec. 23 before Lee announces work underway Dec. 26."
+            },
+            {
+              "date": "2027",
+              "title": "Detailed design and shipbuilding start",
+              "detail": "Task force targets formal design and build start alongside resumed U.S. enriched uranium supply talks."
+            },
+            {
+              "date": "Mid- to late 2030s",
+              "title": "First vessel launch and fielding",
+              "detail": "First submarine slated to launch in the mid-2030s and enter operational service after the late 2030s."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yonhap News Agency: Lee says S. Korea began process to build nuclear-powered submarines (Dec. 26, 2026)",
+        "url": "https://en.yna.co.kr/view/AEN20261226001400315"
+      },
+      {
+        "label": "The Korea Times: Lee says nuclear-powered submarine project underway, US fuel talks continue (Dec. 26, 2026)",
+        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261226/lee-says-nuclear-powered-submarine-project-underway-us-fuel-talks-continue"
+      }
+    ]
+  },
+  {
+    "slug": "taiwan-removes-47-geodnet-satellite-positioning-antennas-over-beidou-risk",
+    "title": "Taipei Removes 47 GEODNET Satellite Positioning Antennas Over BeiDou Risk",
+    "excerpt": "Taiwan's National Security Bureau said all 47 GEODNET GNSS reference antennas were dismantled by Dec. 25 over concerns they could support China's BeiDou network.",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T20:30:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/taiwan-removes-47-geodnet-satellite-positioning-antennas-over-beidou-risk.jpg",
+    "imageAlt": "White dome GNSS satellite positioning reference antenna mounted on a steel mast atop an urban rooftop overlooking a misty East Asian coastal skyline",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "tags": [
+      "Taiwan",
+      "GNSS",
+      "BeiDou",
+      "GEODNET",
+      "Satellite Navigation",
+      "Orbital Security"
+    ],
+    "keyTakeaways": [
+      "Taiwan's National Security Bureau announced on Dec. 27 that authorities removed all 47 satellite positioning antennas deployed nationwide under overseas network GEODNET by Dec. 25.",
+      "Officials warned the Global Navigation Satellite System (GNSS) reference stations collect high-precision positioning data that could support China's BeiDou Navigation Satellite System.",
+      "Five Taiwanese agencies established a joint screening mechanism to restrict unauthorized satellite positioning imports and investigate possible illicit Chinese funding networks."
+    ],
+    "body": [
+      "Taiwan has dismantled all 47 satellite positioning antennas installed nationwide as part of a Global Navigation Satellite System (GNSS) network promoted by overseas firm GEODNET, the island's National Security Bureau (NSB) announced on Sunday, Dec. 27. In a press release carried by Taiwan's Central News Agency (Focus Taiwan), the bureau said the equipment raised national security and cybersecurity concerns because it could support China's BeiDou Navigation Satellite System.",
+      "According to the NSB, GEODNET recruited local residents through social media to host the compact rooftop reference stations, which collect high-precision satellite positioning correction data. Following NSB intelligence identification of the 47 sites, the National Communications Commission (NCC) and the National Police Agency inspected every location and carried out enforcement under Taiwan's Telecommunications Management Act, completing all removals by Dec. 25.",
+      "Beyond removing the existing hardware, Taipei established a five-agency coordination framework linking the NSB, NCC, National Police Agency, Customs Administration, and the Investigation Bureau. The interagency mechanism is tasked with screening the importation, installation, and data transmission of ground-based satellite navigation augmentation hardware.",
+      "Authorities will compile a restricted equipment list covering devices capable of supporting Chinese satellite positioning systems and block imports of unauthorized receivers and reference antennas, the NSB said. Officials will also audit past imports of similar GNSS equipment and investigate companies and individuals involved in bringing the hardware into Taiwan, while the Investigation Bureau examines whether illicit Chinese funding or networks facilitated the rollout.",
+      "The enforcement action underscores growing scrutiny over crowdsourced decentralized GNSS reference networks, where commercial rooftop receivers can augment satellite navigation accuracy over sensitive territory. Readers can track orbital navigation and station telemetry on the AerospaceQuant Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Taiwan's five-agency enforcement response to the 47 GEODNET GNSS antennas (Dec. 2026)",
+          "headers": [
+            "Agency",
+            "Assigned Role"
+          ],
+          "rows": [
+            [
+              "National Security Bureau (NSB)",
+              "Identified all 47 sites and assessed BeiDou and cybersecurity risks"
+            ],
+            [
+              "National Communications Commission (NCC)",
+              "Inspected sites and enforced removals under Telecommunications Management Act"
+            ],
+            [
+              "National Police Agency",
+              "Conducted joint site inspections and completed removals by Dec. 25"
+            ],
+            [
+              "Customs Administration",
+              "Restricts unauthorized imports of restricted satellite positioning hardware"
+            ],
+            [
+              "Investigation Bureau",
+              "Audits past imports and probes potential illicit Chinese funding networks"
+            ]
+          ],
+          "source": "Taiwan National Security Bureau via Focus Taiwan / CNA (Dec. 27, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Focus Taiwan (CNA): Taiwan removes all 47 satellite positioning antennas over China concerns (Dec. 27, 2026)",
+        "url": "https://focustaiwan.tw/sci-tech/202612270006"
+      }
+    ]
+  },
+  {
     "slug": "rocket-lab-completes-105th-electron-launch-closing-2026-at-26-flights",
     "title": "Rocket Lab Completes 105th Electron Launch, Closing 2026 at 26 Flights",
     "category": "Launch & Exploration",
@@ -9094,12 +9342,12 @@
   },
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
-    "title": "Spacewalkers Free Jammed Ammonia Line and Remove Failed ISS Pump",
-    "excerpt": "NASA's Anil Menon and CSA's Joshua Kutryk began U.S. Spacewalk 103 at 12:14 UTC Dec. 27, disassembled the stuck bail handle, and removed the failed 780-lb Loop B pump.",
+    "title": "Spacewalkers Install Spare ISS Cooling Pump as Third EVA Set for Dec. 29",
+    "excerpt": "Menon and Kutryk completed 6h 9m U.S. Spacewalk 103 at 18:23 UTC Dec. 27, installing the spare Loop B pump and passing a motor test ahead of EVA 104 NET Dec. 29.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review.jpg",
     "imageAlt": "Exterior flyaround view of the International Space Station showing its main truss, solar arrays, and external thermal radiators",
@@ -9113,11 +9361,12 @@
       "Orbital Operations"
     ],
     "keyTakeaways": [
-      "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk began U.S. Spacewalk 103 at 7:14 a.m. EST (12:14 UTC) on Sunday, Dec. 27, to continue ISS Loop B cooling repairs.",
-      "Using vice grips, a small wrench, and an L-shaped Allen wrench, Menon unbolted the stuck quick-disconnect bail handle and freed the jammed ammonia line into a pressure-regulating jumper box.",
-      "The spacewalkers disconnected the final two electrical lines and removed the failed 780-pound port-truss coolant pump module, clearing the way for spare pump installation."
+      "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed U.S. Spacewalk 103 at 1:23 p.m. EST (18:23 UTC) on Dec. 27 after 6 hours and 9 minutes.",
+      "The crew removed the failed port-truss Loop B pump, bolted the spare module into place, connected five electrical cables, and ground teams verified motor spin-up.",
+      "U.S. Spacewalk 104 is scheduled no earlier than Dec. 29 at 7:30 a.m. EST (12:30 UTC) to connect four ammonia fluid lines and permanently stow the failed pump."
     ],
     "body": [
+      "Update (Dec. 27, 2026, 20:30 UTC): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk concluded U.S. Spacewalk 103 at 1:23 p.m. EST (18:23 UTC) after six hours and nine minutes, successfully installing the spare Loop B coolant pump module on the International Space Station port truss, according to NASA's space station blog. After bolting the replacement unit into place and connecting five electrical cables, ground flight controllers performed a successful aliveness test with a short spin-up of the spare pump's motors as the crew re-entered the Quest airlock. The excursion was the seventh spacewalk for Menon, the fourth for Kutryk, and the 288th in ISS history. NASA said U.S. Spacewalk 104 will be scheduled no earlier than Tuesday, Dec. 29 at 7:30 a.m. EST (12:30 UTC), with live coverage beginning at 6:00 a.m. EST (11:00 UTC), to connect the four ammonia fluid lines and move the failed pump module from temporary stowage to a permanent external spare parts platform.",
       "Update (Dec. 27, 2026, later): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk exited the Quest airlock at 7:14 a.m. EST (12:14 UTC) on Sunday, Dec. 27, to begin U.S. Spacewalk 103, according to NASA's International Space Station blog. Using a contingency procedure built by Johnson Space Center engineers over the Christmas holiday, Menon used a small wrench and vice grips to remove two nuts from the stuck bail handle on the jammed ammonia quick-disconnect fitting, inserted an L-shaped Allen wrench as an impromptu lever to unlock the detent button, and freed the fluid line after flight controllers depressurized it, CBS News reported from NASA's live coverage. The pair plugged the line into an insulated jumper box to regulate ammonia pressure, disconnected the final two electrical connectors, and removed the failed 780-pound Loop B pump module from the port truss to clear the bay for the replacement spare.",
       "Update (Dec. 27, 2026): NASA mission managers and engineers polled \"go\" on Dec. 26 (23:25 UTC blog update) for U.S. Spacewalk 103, confirming a 7:30 a.m. EST (12:30 UTC) start on Sunday, Dec. 27, with NASA+ coverage beginning at 6:00 a.m. EST (11:00 UTC). Ground engineers developed multiple procedures to free the stuck quick-disconnect fluid line on the failed Loop B pump module, including possibly disassembling the bail handle (a pivoted lever on the quick disconnect) that interfered with removing the spool positioning device clamp. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will work to finish removing the remaining two of four quick-disconnect lines, move the failed unit to temporary stowage, and install the spare pump module if time permits, with U.S. Spacewalk 104 available if needed.",
       "Update (Dec. 25, 2026): NASA scheduled U.S. Spacewalk 103 for no earlier than Sunday, Dec. 27 at 7:30 a.m. EST (12:30 UTC), with live coverage starting at 6:00 a.m. EST (11:00 UTC), pushing the follow-up repair one day past its earlier Dec. 26 target while ground engineers develop procedures to free a stuck spool positioning device clamp on the failed port-truss Loop B ammonia pump module. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will return outside to finish disconnecting the remaining two of four ammonia quick-disconnect lines, temporarily stow the failed pump, and install the spare unit already on the station; NASA said a third excursion, U.S. Spacewalk 104, will be scheduled if needed to complete installation and permanent stowage during the 288th and 289th EVAs in ISS history.",
@@ -9152,14 +9401,19 @@
             },
             {
               "date": "Dec 27",
-              "title": "U.S. Spacewalk 103 begins (12:14 UTC)",
-              "detail": "Crew disassembles stuck bail handle, frees jammed ammonia line into jumper box, and removes failed 780-lb pump."
+              "title": "U.S. Spacewalk 103 completed (12:14-18:23 UTC)",
+              "detail": "6h 9m EVA: bail handle disassembled, failed pump removed, spare pump bolted in, 5 power cables linked, motor aliveness test passed."
+            },
+            {
+              "date": "NET Dec 29",
+              "title": "U.S. Spacewalk 104 (12:30 UTC)",
+              "detail": "Crew to connect 4 ammonia fluid lines to the spare pump and permanently stow the failed module on the port-truss platform."
             }
           ]
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "table": {
           "caption": "International Space Station Cooling Loop B anomaly and mitigation status (Dec. 21, 2026)",
           "headers": [
@@ -9202,6 +9456,10 @@
     ],
     "sources": [
       {
+        "label": "NASA ISS Blog: Astronauts Complete Second Spacewalk for Pump Module Replacement (Dec. 27, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+      },
+      {
         "label": "NASA ISS Blog: Second Spacewalk Begins to Replace Failed Pump Module (Dec. 27, 2026)",
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
       },
@@ -9239,7 +9497,7 @@
       }
     ],
     "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
-    "updatedAt": "2026-12-27T17:35:00Z"
+    "updatedAt": "2026-12-27T20:33:00Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
