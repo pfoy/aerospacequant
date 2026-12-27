@@ -1,5 +1,705 @@
 [
   {
+    "slug": "hongxin-unit-and-zhejiang-lab-plan-11-satellite-space-ai-network",
+    "title": "Hongxin Unit and Zhejiang Lab Plan 11-Satellite Space AI Network",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:56:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "A sleek rectangular Earth-observation computing satellite with twin golden flexible solar array wings and an optical telescope aperture gliding in low Earth orbit above sunlit blue oceans and swirling white clouds, crisp sunlight, photorealistic orbital photography. No text, no letters, no logos, no flags, no people.",
+    "imageAlt": "Illustration: an optical computing satellite with twin solar wings orbiting above Earth",
+    "tags": [
+      "Space AI",
+      "Zhejiang Lab",
+      "Hongxin Electronics",
+      "Satellites",
+      "China"
+    ],
+    "excerpt": "Hongxin Electronics' computing unit, Xiamen Tianwei Technology, and Zhejiang Lab agreed Dec. 24 to build 11 optical computing satellites, launch six in 2027, and link with 23 orbital nodes.",
+    "keyTakeaways": [
+      "Jiangsu Suihong Huachuang Technology, Xiamen Tianwei Technology, and Zhejiang Lab signed a Dec. 24 agreement in Xiamen to link the planned Zhimo constellation with the Three-Body Computing Constellation.",
+      "Development has started on 11 remote-sensing optical computing satellites, with the first six in design for 2027 launch carrying Zhejiang Lab computing payloads and 021-derived AI models.",
+      "Zhejiang Lab's Three-Body Computing Constellation now has 23 satellites in orbit with 31 AI models verified, while Tianwei targets 108 first-phase satellites over three years and 1,080 over five years."
+    ],
+    "body": [
+      "A computing subsidiary of Shenzhen-listed Hongxin Electronics signed a strategic cooperation agreement on December 24, 2026 with Xiamen Tianwei Technology and Zhejiang Lab to develop 11 remote-sensing optical computing satellites and link their planned constellation with Zhejiang Lab's orbital Three-Body Computing Constellation, according to PR Newswire Asia, Securities Times, and Pandaily.",
+      "Under the pact signed in Xiamen, Hongxin unit Jiangsu Suihong Huachuang Technology will lead modular flexible-satellite design, computing-hardware integration, and payload development, while operating an orbital-ground 'space token factory' tied to its Qingyang ground computing base. Partners did not disclose a contract value.",
+      "Development has begun on 11 optical computing satellites under Tianwei's Zhimo constellation, with the first six in the design phase and targeted for launch in 2027. Those spacecraft will carry Zhejiang Lab space computing hardware and a space AI foundation model built on the 021 scientific foundation model to schedule and process Earth-observation imagery directly in orbit rather than downlinking raw datasets.",
+      "Xiamen Tianwei Chair You Qin announced at the December 24 ceremony that the company is initiating public-listing preparations and plans to deploy 108 first-phase satellites within three years using already-approved orbital slots, scaling toward 1,080 satellites over five years after launching four remote-sensing satellites since 2022. Zhejiang Lab's Three-Body Computing Constellation currently operates 23 satellites in orbit with 31 AI models verified, and the three partners plan to market space computing services across BRICS and ASEAN nations.",
+      "Readers can follow active orbital constellations and station telemetry on AerospaceQuant's Satellite Telemetry Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Linked Chinese orbital AI constellations under the Dec. 24, 2026 Xiamen agreement (sources: PR Newswire Asia, Securities Times, Pandaily).",
+          "headers": [
+            "Constellation",
+            "Lead Operator",
+            "Current & Planned Scale",
+            "Role in Pact"
+          ],
+          "rows": [
+            [
+              "Zhimo Constellation",
+              "Xiamen Tianwei Technology + Hongxin unit",
+              "4 launched since 2022; 11 in build (6 for 2027); 108 slots approved",
+              "Optical/SAR sensing, space token factory, BRICS/ASEAN service"
+            ],
+            [
+              "Three-Body Computing Constellation",
+              "Zhejiang Lab",
+              "23 satellites in orbit; 31 AI models verified",
+              "On-orbit compute modules, 021 space AI model, inter-constellation link"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "PR Newswire Asia: Suihong Huachuang, Tianwei Technology and Zhejiang Lab build Space AI (Dec. 24, 2026)",
+        "url": "https://www.prnasia.com/story/561783-1.shtml"
+      },
+      {
+        "label": "Securities Times: Suihong Huachuang, Tianwei Technology and Zhejiang Lab sign space AI agreement (Dec. 24, 2026)",
+        "url": "https://www.stcn.com/article/detail/4394451.html"
+      },
+      {
+        "label": "Pandaily: Hongxin Electronics Unit, Zhejiang Lab and Partner Plan Linked Space AI Constellations (Dec. 27, 2026)",
+        "url": "https://pandaily.com/hongxin-electronics-space-ai-computing-constellation-cooperation"
+      }
+    ],
+    "image": "/images/hongxin-unit-and-zhejiang-lab-plan-11-satellite-space-ai-network-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "sabena-blames-engine-shortage-for-ukrainian-f-16-repair-delays-in-belgium",
+    "title": "Sabena Blames Engine Shortage for Ukrainian F-16 Repair Delays in Belgium",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:55:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A gray single-engine supersonic fighter aircraft parked inside a bright European aerospace maintenance hangar with aft fuselage inspection panels open and hydraulic maintenance stands around the tail bay, engine missing from the rear bay, photorealistic. No text, no letters, no tail codes, no insignia, no logos, no people.",
+    "imageAlt": "Illustration: a single-engine fighter jet inside a maintenance hangar with open rear fuselage inspection panels",
+    "tags": [
+      "F-16",
+      "Sabena Engineering",
+      "Ukraine",
+      "Belgium",
+      "MRO"
+    ],
+    "excerpt": "Belgian depot Sabena Engineering told De Telegraaf that roughly half the Ukrainian F-16s in its hangars are ready to fly except for missing engines and discontinued legacy parts.",
+    "keyTakeaways": [
+      "Sabena Engineering CEO Stephane Burton told Dutch newspaper De Telegraaf that roughly half of the Ukrainian F-16s at its Belgian facility lack engines to return to service.",
+      "Earlier reports cited by Kyiv Post said more than 20 Ukrainian F-16s are queued at Sabena; Ukraine agreed to pull engines from non-combat Belgian and Dutch jets to sustain front-line aircraft.",
+      "Sabena cited discontinued legacy F-16 spare parts, hidden damage from Russian drone debris ingestion, and opposed Dutch plans to split repair work across separate sites."
+    ],
+    "body": [
+      "Belgian aerospace maintenance firm Sabena Engineering rejected accusations that it is stalling repairs on Ukraine's F-16 fighter fleet, blaming an acute shortage of engines and discontinued legacy spare parts in an interview with Dutch newspaper De Telegraaf reported on December 26 by Militarnyi and Kyiv Post.",
+      "Sabena CEO Stephane Burton said roughly half of the Ukrainian F-16 jets currently undergoing maintenance at its Belgian hangars are nearly ready to return to combat duty but cannot depart without powerplants. Kyiv Post noted earlier reporting that more than 20 Ukrainian F-16s are queued at Sabena, while senior executive Gautier Hucorne said technicians are scavenging parts from other airframes to finish jets closest to delivery.",
+      "To keep active fighters flying, Ukraine has agreed to remove engines from Belgian and Dutch F-16 aircraft that are not assigned to combat missions. Sabena noted that many components for older F-16 variants have been out of production for years, forcing depot teams to locate alternative supply channels.",
+      "Combat operations have compounded depot turnaround times. Militarnyi reported that routine inspections frequently expand into major structural and propulsion overhauls once fuselage panels are opened, in part because Ukrainian F-16s flying air-defense sorties ingest debris from destroyed Russian drones into engines and airframes.",
+      "Burton also pushed back against Dutch proposals to transfer part of Ukraine's F-16 maintenance workload to separate sites, arguing that dispersing mechanics, tooling, and scarce spares would dilute repair throughput and spark competition between facilities. Readers can compare fighter production and propulsion suppliers on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "If we get the engines tomorrow, these aircraft can fly out.",
+          "attribution": "Stephane Burton",
+          "role": "CEO, Sabena Engineering (to De Telegraaf via Kyiv Post)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Key bottlenecks cited by Sabena Engineering in Ukrainian F-16 depot repairs (Dec. 2026).",
+          "headers": [
+            "Bottleneck Factor",
+            "Operational Impact Reported"
+          ],
+          "rows": [
+            [
+              "Engine shortage",
+              "Roughly half of queued Ukrainian F-16s at Sabena await engines; donors pulling spares from non-combat jets"
+            ],
+            [
+              "Discontinued legacy spares",
+              "Components out of production for years; technicians strip parts from other airframes ('playing Tetris')"
+            ],
+            [
+              "Drone debris ingestion",
+              "Air-defense intercepts cause debris damage to engines and airframes, turning routine checks into major repairs"
+            ],
+            [
+              "Proposed Dutch workload split",
+              "Sabena warns splitting mechanics, tooling, and spares across sites would dilute repair capacity"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Militarnyi: Ukraine's F-16s Stuck in Belgium for Repairs Due to Engine Shortage (Dec. 26, 2026)",
+        "url": "https://militarnyi.com/en/news/ukraines-f-16s-stuck-in-belgium-for-repairs-due-to-engine-shortage/"
+      },
+      {
+        "label": "Kyiv Post: Sabena Denies F-16 Repair Delays, Blames Engine Shortages (Dec. 26, 2026)",
+        "url": "https://www.kyivpost.com/post/93942"
+      }
+    ],
+    "image": "/images/sabena-blames-engine-shortage-for-ukrainian-f-16-repair-delays-in-belgium-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "trump-pledges-nato-funded-us-patriot-interceptors-for-ukraine",
+    "title": "Trump Pledges NATO-Funded U.S. Patriot Interceptors to Aid Ukraine",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:54:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "An olive-green four-tube surface-to-air missile launcher trailer deployed on a snow-dusted Eastern European airfield perimeter under slate-gray winter clouds, pine treeline in the background, crisp documentary photography style. No text, no letters, no numbers, no logos, no flags, no people.",
+    "imageAlt": "Illustration: a four-tube surface-to-air missile launcher deployed on a snow-dusted airfield perimeter",
+    "tags": [
+      "Patriot",
+      "Ukraine",
+      "NATO",
+      "Air Defense",
+      "RTX"
+    ],
+    "excerpt": "President Donald Trump told Bloomberg at Mar-a-Lago that the U.S. will supply Ukraine additional Patriot interceptors routed through Europe and paid for by NATO allies.",
+    "keyTakeaways": [
+      "Trump told Bloomberg on Dec. 25 at Mar-a-Lago that Washington will send Patriot missiles to Europe and NATO, with NATO paying for them, though he gave no quantity or delivery date.",
+      "Ukrainian President Volodymyr Zelenskyy previously said Kyiv received an average of 12 U.S. Patriot missiles per month in 2026 and none since September.",
+      "Ukrainian Air Force spokesperson Yurii Ihnat warned on Dec. 23 that available PAC-3 interceptors were insufficient amid large-scale pre-Christmas Russian ballistic and drone strikes."
+    ],
+    "body": [
+      "U.S. President Donald Trump pledged to supply Ukraine with additional U.S.-made Patriot air defense interceptors financed by European NATO allies, Bloomberg reported on December 25 from Mar-a-Lago, though Trump did not disclose how many missiles will be shipped or when deliveries will occur.",
+      "Speaking to reporters in Palm Beach, Florida, Trump acknowledged Kyiv's acute interceptor shortage and outlined an allied-funded transfer channel routed through Europe. He confirmed the United States would provide Patriot hardware while shifting the financial cost onto NATO members.",
+      "The remarks follow a December 22 phone call between Trump and Ukrainian President Volodymyr Zelenskyy, after which Zelenskyy said Ukraine expected fresh air defense interceptors soon. Patriot batteries remain Ukraine's primary defense against Russian ballistic missiles, which Ukrainian officials said Russia fired in heavy pre-Christmas barrages including December 23 strikes targeting infrastructure around the Kyiv Hydroelectric Power Plant dam.",
+      "Supply constraints have tightened throughout the fall. On December 23, Ukrainian Air Force spokesperson Yurii Ihnat confirmed that available PAC-3 interceptor stocks were insufficient to repel massed attacks, while Zelenskyy stated earlier in December that Ukraine had received no U.S. PAC-2 or PAC-3 deliveries since September after averaging 12 Patriot interceptors per month across 2026 against more than 100 Russian ballistic missiles launched at the Kyiv region in October alone.",
+      "The Kyiv Independent noted that global Patriot interceptor stocks have been strained further by U.S. operations against Iran. Readers can track Patriot prime contractor RTX and Lockheed Martin production metrics on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We're sending them to Europe. We're sending them to NATO. NATO pays for them, but we're going to get them some Patriots. Yes, they need them desperately.",
+          "attribution": "Donald Trump",
+          "role": "President of the United States (remarks to Bloomberg at Mar-a-Lago)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Ukraine Patriot interceptor supply timeline (2026)",
+          "items": [
+            {
+              "date": "Sept 2026",
+              "title": "Last U.S. PAC-2/PAC-3 batch",
+              "detail": "Zelenskyy said Ukraine received no U.S. Patriot interceptors after September following a 12/month 2026 average."
+            },
+            {
+              "date": "Dec 22",
+              "title": "Trump-Zelenskyy call",
+              "detail": "Ukrainian president reports progress and says additional interceptors are expected soon."
+            },
+            {
+              "date": "Dec 23",
+              "title": "PAC-3 shortage flagged",
+              "detail": "Air Force spokesperson Yurii Ihnat says PAC-3 supplies are insufficient amid strikes near Kyiv HPP dam."
+            },
+            {
+              "date": "Dec 25",
+              "title": "Mar-a-Lago pledge reported",
+              "detail": "Trump tells Bloomberg U.S. will route Patriots via NATO with alliance funding; count and date undisclosed."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Kyiv Independent: Trump says Ukraine 'desperately' needs Patriot missiles, Bloomberg reports (Dec. 25, 2026)",
+        "url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/"
+      },
+      {
+        "label": "UNITED24 Media: Trump Pledges More Patriot Missiles for Ukraine Via NATO (Dec. 25, 2026)",
+        "url": "https://united24media.com/war-in-ukraine/trump-pledges-more-patriot-missiles-for-ukraine-via-nato-after-heavy-russian-pre-christmas-attacks-25564"
+      }
+    ],
+    "image": "/images/trump-pledges-nato-funded-us-patriot-interceptors-for-ukraine-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "rep-casar-probes-texas-permits-for-spacex-starbase-gas-turbine-plants",
+    "title": "Rep. Casar Challenges Texas Over SpaceX Permits for 43 Starbase Turbines",
+    "category": "Space Business & Policy",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:53:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imagePrompt": "Rows of silver industrial natural-gas power generation turbine enclosures and exhaust stacks inside a fenced coastal marshland compound at golden-hour dusk, glowing warm work lights against flat coastal scrubland, photorealistic. No text, no letters, no signs, no logos, no recognizable landmarks, no people.",
+    "imageAlt": "Illustration: industrial gas-turbine power enclosures inside a coastal plain compound at dusk",
+    "tags": [
+      "SpaceX",
+      "Starbase",
+      "TCEQ",
+      "Clean Air Act",
+      "Data Centers"
+    ],
+    "excerpt": "Rep. Greg Casar asked Texas regulators by Jan. 4 why SpaceX received a Nov. 16 permit for 43 gas turbines despite an unpermitted-construction complaint and combined emissions above 250 tpy.",
+    "keyTakeaways": [
+      "Rep. Greg Casar sent a Dec. 22 oversight letter to TCEQ requesting written answers by Jan. 4, 2027 on permits tied to SpaceX's $24 billion Starbase data center power build.",
+      "Approved Cameron County registration 185303 (248.86 tpy NOx) and pending registration 186012 together total 305.36 tpy NOx, 449.57 tpy CO, and 264.45 tpy VOCs, exceeding 250-tpy major source limits.",
+      "Casar also challenged a Kleberg County application for 129 portable gas turbines where SpaceX paid the fee, plus TCEQ's continued reviews while its permit portal remains offline after a Dec. 2 cyber incident."
+    ],
+    "body": [
+      "U.S. Rep. Greg Casar (D-Texas) sent an oversight letter on December 22, 2026 demanding answers from the Texas Commission on Environmental Quality (TCEQ) by January 4, 2027 over air permits linked to SpaceX's $24 billion data center power build in South Texas, questioning whether split applications allowed the site to bypass federal Clean Air Act major-source review.",
+      "According to Casar's letter to TCEQ Commissioners Brooke Paup, Catarina Gonzales, and Tonya Miller, Trinity Consultants filed standard permit registration 185303 on September 8, 2026 for up to 43 natural gas-powered turbines near Boca Chica east of Brownsville. On November 13, FracTracker Alliance filed a complaint alleging unpermitted construction, including crane installation of turbines, had begun as early as October 9; three days later, on November 16, TCEQ approved registration 185303 without any publicly disclosed investigation.",
+      "Casar detailed that SpaceX filed two minor-source applications on the same tract under common ownership that individually stay below the 250-ton-per-year (tpy) federal Prevention of Significant Deterioration threshold but exceed it when summed across all three criteria pollutants listed. Approved registration 185303 covers 248.86 tpy of nitrogen oxide (NOx), 204.77 tpy of carbon monoxide (CO), and 76.15 tpy of volatile organic compounds (VOCs), while pending registration 186012 filed November 13 adds 56.5 tpy of NOx, 244.8 tpy of CO, and 188.3 tpy of VOCs, for combined totals of 305.36 tpy NOx, 449.57 tpy CO, and 264.45 tpy VOCs.",
+      "The lawmaker also raised a second application filed by Trinity Consultants for Recycled Resources LLC near Bishop in Kleberg County seeking PSD permits PSDTX1728 and GHGPSDTX281 for up to 129 gas turbines classified as portable, noting SpaceX paid the application fee. Under Texas rules, portable facilities cannot exceed major-source thresholds or hold PSD permits, yet portable status lets equipment relocate to new sites without public notice unless TCEQ intervenes within 12 business days.",
+      "Casar pressed TCEQ to pause permitting and extend public comment periods while its online permit portal remains offline following a December 2 cyber incident, after the agency suspended Public Information Act compliance from December 2 to December 16 and scheduled three public meetings between December 21 and January 4. The South Texas Environmental Justice Network, represented by Earthjustice, filed a December 9 motion to overturn the permit decision, while SpaceX's published supercomputer principles state that it monitors campus air quality and meets all federal and state standards, the San Antonio Express-News reported on December 24. Readers can follow space infrastructure and launch policy updates on AerospaceQuant's Launch Manifest Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "SpaceX Cameron County Air Permit Filings vs. 250-tpy Major Source Limit",
+          "categories": [
+            "NOx",
+            "CO",
+            "VOCs"
+          ],
+          "series": [
+            {
+              "name": "Reg 185303 (Approved)",
+              "data": [
+                248.86,
+                204.77,
+                76.15
+              ]
+            },
+            {
+              "name": "Reg 186012 (Pending)",
+              "data": [
+                56.5,
+                244.8,
+                188.3
+              ]
+            },
+            {
+              "name": "Combined",
+              "data": [
+                305.36,
+                449.57,
+                264.45
+              ]
+            },
+            {
+              "name": "Major Source Limit",
+              "data": [
+                250,
+                250,
+                250
+              ]
+            }
+          ],
+          "y_axis_format": "tpy",
+          "footnote": "Tons per year (tpy) cited in Rep. Greg Casar's Dec. 22, 2026 oversight letter to TCEQ; 250 tpy is the federal PSD major source threshold cited in the letter."
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "Starting construction without a permit is illegal, yet there have been no publicly available investigations into these allegations… The lack of transparency surrounding TCEQ's recent behavior is unacceptable.",
+          "attribution": "Rep. Greg Casar",
+          "role": "U.S. House of Representatives (D-Texas)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "South Texas power permitting actions questioned in Rep. Casar's Dec. 22 letter to TCEQ.",
+          "headers": [
+            "Site / Applicant",
+            "Permit IDs",
+            "Equipment Scope",
+            "Key Issue Raised"
+          ],
+          "rows": [
+            [
+              "SpaceX Cameron County (Boca Chica)",
+              "Reg 185303 (approved Nov. 16); Reg 186012 (pending)",
+              "Up to 43 gas turbines (Reg 185303) plus second minor filing",
+              "Nov. 13 unpermitted-work complaint; combined 305-450 tpy exceeds 250 tpy"
+            ],
+            [
+              "Recycled Resources LLC (Kleberg County)",
+              "PSDTX1728 / GHGPSDTX281 (NORI Dec. 1)",
+              "Up to 129 gas turbines",
+              "SpaceX paid fee; seeks 'portable' status alongside PSD major-source permits"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rep. Greg Casar: Demands Answers on Texas Permits for SpaceX Gas Plant (Dec. 22, 2026)",
+        "url": "https://casar.house.gov/media/press-releases/news-casar-demands-answers-texas-permits-spacex-gas-plant"
+      },
+      {
+        "label": "Rep. Greg Casar: Oversight Letter to TCEQ Commissioners (Dec. 22, 2026 PDF)",
+        "url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/casar_tceq.pdf"
+      },
+      {
+        "label": "San Antonio Express-News: SpaceX's Texas data center faces scrutiny over air permits (Dec. 24, 2026)",
+        "url": "https://www.expressnews.com/business/article/spacex-texas-data-center-pollution-permits-22595548.php"
+      },
+      {
+        "label": "Earthjustice: South Texas Environmental Justice Network Motion to Overturn (Dec. 9, 2026 PDF)",
+        "url": "https://earthjustice.org/wp-content/uploads/2026/12/2026_12_09-motion-to-overturn.pdf"
+      }
+    ],
+    "image": "/images/rep-casar-probes-texas-permits-for-spacex-starbase-gas-turbine-plants-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "colombian-army-rejects-leonardo-bid-in-496m-helicopter-tender",
+    "title": "Colombian Army Rejects Sole Leonardo Bid in $496M Helicopter Tender",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:52:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "A matte olive-green twin-engine medium utility military helicopter parked on a wet concrete mountain-valley airfield tarmac under overcast Andean cloud cover, misty green mountain ridges in the background, photorealistic. No text, no letters, no tail numbers, no logos, no insignia, no people.",
+    "imageAlt": "Illustration: a twin-engine military utility helicopter parked on a wet tarmac with misty green mountains behind",
+    "tags": [
+      "Colombia",
+      "Leonardo",
+      "Bell Textron",
+      "Helicopters",
+      "Defense Procurement"
+    ],
+    "excerpt": "Colombia's army rejected Italy's Leonardo AW139M offer on legal and financial grounds in a 1.7-trillion-peso ($496 million) 16-helicopter tender after U.S. and European rivals exited.",
+    "keyTakeaways": [
+      "Three Dec. 23 internal army documents cited by El Tiempo rejected Leonardo's AW139M offer, the sole remaining bid in a 1.7-trillion-peso ($496 million) tender for 16 helicopters.",
+      "U.S.-built contenders Bell Textron 412EPX and Ace Aero UH-60L Black Hawk and Europe's Airbus H145M had originally submitted bids before Airbus withdrew.",
+      "Colombia's Inspector General warned on Dec. 16 and Dec. 23 over 32-versus-16-aircraft pricing requests; contracting committees recommended voiding the tender ahead of a Dec. 29 decision."
+    ],
+    "body": [
+      "Colombia's army has rejected the sole remaining bid in its planned 1.7-trillion-peso ($496 million) acquisition of 16 helicopters, El Tiempo reported on December 26, citing internal army procurement documents.",
+      "According to three official memos dated December 23 and addressed to project chief Col. Omar Pardo, Italy's Leonardo failed to meet the tender's preliminary legal and financial requirements with its AW139M proposal, Infobae and The Defense Post reported from El Tiempo's documents. The competition had originally drawn four proposals: Leonardo's AW139M, Airbus's H145M, U.S.-based Bell Textron's 412EPX, and Ace Aero's UH-60L Black Hawk.",
+      "Airbus later withdrew from the process, leaving Leonardo as the only remaining bidder ahead of a scheduled December 29 contract award covering 16 helicopters, crew training, logistics support, and associated equipment. Industry sources cited by El Tiempo said the three days remaining before the award date would not allow Leonardo to cure the evaluation deficiencies, and Semana reported that armed forces contracting committees recommended declaring the tender void.",
+      "The procurement has also drawn two formal preventive warnings from Colombia's Inspector General's Office, on December 16 and December 23. Watchdog officials flagged that the army asked vendors to quote 32 aircraft while seeking 16, distorting the budget estimate, and noted that only two of four initial quotes met tender requirements; the army replied on December 23 that its market study followed sector rules and saw no grounds to suspend.",
+      "Separately, army acquisitions director Lt. Col. Hector Fabian Dominguez Ledesma had been removed by order of President Abelardo De La Espriella following separate drone procurement scrutiny. An official outcome on the helicopter tender is expected on December 29, and readers can compare U.S. prime rotorcraft backlogs on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Initial contenders in Colombia's 1.7-trillion-peso ($496M) 16-helicopter tender (sources: El Tiempo, Infobae, The Defense Post).",
+          "headers": [
+            "Bidder",
+            "Aircraft",
+            "Tender Status"
+          ],
+          "rows": [
+            [
+              "Leonardo (Italy)",
+              "AW139M",
+              "Sole remaining bid; rejected Dec. 23 on legal and financial criteria"
+            ],
+            [
+              "Airbus (Europe)",
+              "H145M",
+              "Passed initial screen; later withdrew"
+            ],
+            [
+              "Bell Textron (U.S.)",
+              "412EPX",
+              "Eliminated in earlier stage"
+            ],
+            [
+              "Ace Aero (U.S.)",
+              "UH-60L Black Hawk",
+              "Eliminated in earlier stage"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Colombian Army helicopter tender milestones (Dec. 2026)",
+          "items": [
+            {
+              "date": "Dec 16",
+              "title": "First Inspector General warning",
+              "detail": "Watchdog flags pricing request for 32 aircraft against a 16-aircraft requirement."
+            },
+            {
+              "date": "Dec 23",
+              "title": "Leonardo bid rejected; second warning",
+              "detail": "Internal memos reject AW139M offer on legal/financial criteria; army rejects suspension call."
+            },
+            {
+              "date": "Dec 29",
+              "title": "Scheduled award or void declaration",
+              "detail": "Official procurement decision expected after committees recommend voiding the tender."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "El Tiempo: Ejercito rechaza oferta para compra de helicopteros por $1,7 billones (Dec. 2026)",
+        "url": "https://www.eltiempo.com/unidad-investigativa/exclusivo-ejercito-rechaza-oferta-para-compra-de-helicopteros-por-1-7-billones-que-iba-a-adjudicar-el-29-de-diciembre-el-tiempo-revela-oficios-3611969"
+      },
+      {
+        "label": "Infobae: Ejercito de Colombia frenaria compra de helicopteros por $1,7 billones tras rechazar la unica oferta (Dec. 26, 2026)",
+        "url": "https://www.infobae.com/colombia/2026/12/26/ejercito-de-colombia-frenaria-compra-de-helicopteros-por-17-billones-tras-rechazar-la-unica-oferta/"
+      },
+      {
+        "label": "The Defense Post: Colombian Army Rejects Sole Bid in $496M Helicopter Purchase: Report (Dec. 26, 2026)",
+        "url": "https://thedefensepost.com/2026/12/26/colombian-army-rejects-sole-bid-in-496m-helicopter-purchase-report/"
+      }
+    ],
+    "image": "/images/colombian-army-rejects-leonardo-bid-in-496m-helicopter-tender-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "general-dynamics-wins-141m-canadian-sole-source-ammunition-contracts",
+    "title": "General Dynamics Wins $141M in Canadian Sole-Source Ammunition Orders",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:51:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imagePrompt": "Rows of olive-drab 155mm artillery shells and brass propellant canisters arranged on wooden pallets inside a clean, brightly lit industrial defense munitions factory hall, cool overhead LED lighting, shallow depth of field, photorealistic. No text, no letters, no stencils, no serial numbers, no logos, no people.",
+    "imageAlt": "Illustration: 155mm artillery shells and propellant canisters arranged on pallets inside a munitions facility",
+    "tags": [
+      "General Dynamics",
+      "Canada",
+      "Ammunition",
+      "Artillery",
+      "Defense Contracts"
+    ],
+    "excerpt": "Canada issued 18 sole-source ammunition contracts worth CAD 202.7 million ($141.1 million USD) to General Dynamics' Quebec munitions unit through early 2033.",
+    "keyTakeaways": [
+      "Public Services and Procurement Canada issued 18 non-competitive contracts between Dec. 8 and Dec. 16 totaling CAD 202.7 million ($141.1 million USD) to General Dynamics Ordnance and Tactical Systems-Canada.",
+      "Orders span 84mm anti-armor rounds, 5.56mm rifle cartridges, 120mm tank training rounds, 81mm mortar and decoy rounds, 155mm artillery shells and charges, and 40mm grenades.",
+      "Deliveries run between July 2029 and February 2033 as Ottawa addresses strategic stockpile shortfalls flagged in an October Auditor General audit."
+    ],
+    "body": [
+      "Canada has awarded 18 non-competitive ammunition contracts totaling CAD 202.7 million ($141.1 million USD) to General Dynamics Ordnance and Tactical Systems-Canada in Repentigny, Quebec, according to federal CanadaBuys procurement notices published December 22 through December 24 and tallied by Vanguard Defence and The Defense Post.",
+      "Public Services and Procurement Canada issued the awards between December 8 and December 16 without a public ministerial news release. Nine of the 18 notices cited exclusive intellectual-property or production rights to bypass competition, while nine listed no limited-tendering justification in the open procurement dataset, Vanguard Defence reported; two notices for 25mm and 105mm rounds were logged as December 22 contract amendments carrying December 2026 award dates.",
+      "The largest caliber allocation covers 84mm anti-armor and high-explosive dual-purpose cartridges at CAD 33.9 million across two awards, led by a single CAD 20.0 million ($13.9 million USD) contract running through February 2033. Three 5.56mm rifle ammunition awards total CAD 33.6 million, followed by CAD 29.5 million for 120mm tank training rounds across two contracts and CAD 27.9 million for 81mm high-explosive mortar and infrared decoy rounds.",
+      "Artillery and medium-caliber buys round out the slate. Canada ordered CAD 23.5 million in 155mm artillery munitions split between M107 high-explosive projectiles (CAD 12.7 million) and M4A2 propelling charges with primers (CAD 10.7 million) due by mid-2030, alongside CAD 22.1 million for 40mm grenades and CAD 32.2 million combined across 25mm, 105mm, 57mm, and 12.7mm rounds. Delivery schedules across the 18 awards run from July 2029 to February 2033.",
+      "The sole-source cluster follows an October Canadian Auditor General report finding that National Defence failed to manage ammunition to meet regular-use and strategic stockpile requirements, with CAD 695 million ($483.8 million USD) in 2025-26 commitments still undelivered as of March 31, 2026 and eight of 15 contracts delivered between April 2024 and March 2026 arriving late. Ottawa is pairing the Repentigny orders with a CAD 305.4 million 155mm shell plant with IMT Precision in St. Thomas, Ontario, and expects a new ammunition inventory tracking system online by March 2027. Readers can track General Dynamics' broader revenue and backlog profile on AerospaceQuant's GD Defense Prime Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Canada-General Dynamics December 2026 Ammunition Awards by Caliber (CAD Millions)",
+          "categories": [
+            "84mm Anti-Armor",
+            "5.56mm Rifle",
+            "Other Calibers",
+            "120mm Tank",
+            "81mm Mortar/IR",
+            "155mm Artillery",
+            "40mm Grenade"
+          ],
+          "series": [
+            {
+              "name": "Award Value (CAD M)",
+              "data": [
+                33.9,
+                33.6,
+                32.2,
+                29.5,
+                27.9,
+                23.5,
+                22.1
+              ]
+            }
+          ],
+          "y_axis_format": "M CAD",
+          "footnote": "Counts all 18 CanadaBuys notices published Dec. 22-24, 2026 totaling CAD 202.7M ($141.1M USD), per Vanguard Defence tally. Other Calibers combines 25mm (16.7M), 105mm (8.3M), 57mm (6.0M), and 12.7mm (1.2M)."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Breakdown of the 18 sole-source ammunition contracts to General Dynamics-Canada (CAD millions).",
+          "headers": [
+            "Caliber Group",
+            "Contracts",
+            "Value (CAD)",
+            "Selected Details"
+          ],
+          "rows": [
+            [
+              "84mm anti-armor / HEDP",
+              "2",
+              "CAD 33.9M",
+              "Includes CAD 20.0M (CW2476320) to Feb. 2033; CAD 13.9M HEAT"
+            ],
+            [
+              "5.56mm rifle",
+              "3",
+              "CAD 33.6M",
+              "Linked ball, tracer, and blank cartridges"
+            ],
+            [
+              "120mm tank training",
+              "2",
+              "CAD 29.5M",
+              "Training rounds across two awards"
+            ],
+            [
+              "81mm mortar and decoy",
+              "2",
+              "CAD 27.9M",
+              "CAD 16.8M HE mortar; CAD 11.1M infrared decoy rounds"
+            ],
+            [
+              "155mm artillery",
+              "2",
+              "CAD 23.5M",
+              "CAD 12.7M M107 HE shells; CAD 10.7M M4A2 charges (to mid-2030)"
+            ],
+            [
+              "40mm grenade",
+              "3",
+              "CAD 22.1M",
+              "Three non-competitive grenade cartridge contracts"
+            ],
+            [
+              "25mm / 105mm / 57mm / 12.7mm",
+              "4",
+              "CAD 32.2M",
+              "25mm CAD 16.7M; 105mm CAD 8.3M; 57mm CAD 6.0M; 12.7mm CAD 1.2M"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vanguard Defence: National Defence awards $202.7 million in sole-source ammunition contracts to General Dynamics in Quebec (Dec. 2026)",
+        "url": "https://www.vanguarddefence.ca/p/national-defence-awards-202-7-million-in-sole-source-ammunition-contracts-to-general-dynamics-in-que"
+      },
+      {
+        "label": "The Defense Post: Canada Awards $141M in Ammunition Contracts to General Dynamics (Dec. 26, 2026)",
+        "url": "https://thedefensepost.com/2026/12/26/canada-awards-141m-in-ammunition-contracts-to-general-dynamics/"
+      },
+      {
+        "label": "Government of Canada Open Data: CanadaBuys Contract Award Notices",
+        "url": "https://open.canada.ca/data/dataset/a1acb126-9ce8-40a9-b889-5da2b1dd20cb/resource/643c2420-0944-4a76-a455-e20da6493b4c"
+      }
+    ],
+    "image": "/images/general-dynamics-wins-141m-canadian-sole-source-ammunition-contracts-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "china-launches-12-geely-07-satellites-on-13th-smart-dragon-3-sea-flight",
+    "title": "China Launches 12 Geely-07 Satellites on 13th Smart Dragon-3 Sea Flight",
+    "category": "Launch & Exploration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T04:50:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imagePrompt": "A white solid-fuel orbital rocket lifting off from an offshore steel launch barge in calm coastal waters at morning light, bright orange exhaust plume and thick steam cloud billowing over the sea, soft coastal mist on the horizon, telephoto lens, photorealistic. No text, no letters, no numbers, no logos, no flags, no people.",
+    "imageAlt": "Illustration: a solid-fuel orbital rocket lifting off from an offshore sea launch barge at morning light",
+    "tags": [
+      "Smart Dragon-3",
+      "Geely",
+      "Geespace",
+      "China",
+      "Sea Launch",
+      "LEO"
+    ],
+    "excerpt": "A Smart Dragon-3 solid rocket lifted off from a sea platform off Haiyang at 00:51 UTC on Dec. 27, deploying 12 Geely-07 IoT and remote-sensing satellites for Geespace.",
+    "keyTakeaways": [
+      "Smart Dragon-3 lifted off at 00:51 UTC on December 27, 2026 from an offshore platform near Haiyang, Shandong, on the rocket's 13th flight.",
+      "The Taiyuan Satellite Launch Center-conducted mission placed 12 Geely-07 constellation satellites for Geely Holding Group subsidiary Geespace into planned orbit.",
+      "Geely-07 satellites support satellite IoT, inter-satellite links for connected vehicles, low-altitude transport, emergency communications, and ecological monitoring."
+    ],
+    "body": [
+      "A Smart Dragon-3 solid rocket lifted off from an offshore sea platform near Haiyang in China's Shandong Province at 00:51 UTC (8:51 a.m. Beijing Time) on December 27, 2026, successfully placing the 12-satellite Geely-07 constellation into planned low Earth orbit, Xinhua reported.",
+      "Conducted by the Taiyuan Satellite Launch Center, the mission marked the 13th flight of the Smart Dragon-3 (SD-3) vehicle, which Launch Library 2 tracks under launch provider China Rocket Co. Ltd. Unlike China's state Long March fleet, the commercial Dragon series was developed specifically for small low-orbit satellite batches and constellation replenishment.",
+      "Owned and operated by Geespace, a private Hangzhou-based satellite manufacturer backed by Geely Holding Group, the Geely constellation provides satellite Internet of Things connectivity and inter-satellite link trials. State media reported the spacecraft target intelligent connected vehicles, marine fisheries, low-altitude transport, and emergency communications.",
+      "In addition to communications payloads, Xinhua reported that the Geely-07 spacecraft carry Earth-observation remote-sensing instruments for ecological and environmental monitoring. Launch Library 2 updated the mission status to Launch Successful at 01:44 UTC following orbital insertion.",
+      "Readers can follow upcoming Chinese and commercial orbital launches, pad manifests, and historical mission counts on AerospaceQuant's Launch Manifest Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Smart Dragon-3 Geely-07 mission profile (sources: Xinhua, Launch Library 2).",
+          "headers": [
+            "Parameter",
+            "Verified Value"
+          ],
+          "rows": [
+            [
+              "Launch Vehicle",
+              "Smart Dragon-3 (SD-3), 13th flight"
+            ],
+            [
+              "Liftoff Time",
+              "Dec. 27, 2026, 00:51 UTC (08:51 Beijing Time)"
+            ],
+            [
+              "Launch Site",
+              "Offshore sea platform near Haiyang, Shandong"
+            ],
+            [
+              "Payload & Operator",
+              "12 Geely-07 satellites (Geespace / Geely Holding Group)"
+            ],
+            [
+              "Mission Control",
+              "Taiyuan Satellite Launch Center; China Rocket Co. Ltd."
+            ],
+            [
+              "Outcome",
+              "Launch Successful (confirmed Dec. 27, 01:44 UTC)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Xinhua: China's Smart Dragon-3 rocket launches satellite group from sea (Dec. 27, 2026)",
+        "url": "https://english.news.cn/20261227/42c6f11adf00486eb41d3a717e9f5409/c.html"
+      },
+      {
+        "label": "China Daily: China launches satellites from sea (Dec. 27, 2026)",
+        "url": "https://www.chinadaily.com.cn/a/202612/27/WS6b306fefe4b03ebf851a4944.html"
+      },
+      {
+        "label": "Launch Library 2: Smart Dragon 3 | Geely Constellation Group 07",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
+      }
+    ],
+    "image": "/images/china-launches-12-geely-07-satellites-on-13th-smart-dragon-3-sea-flight-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "spacex-caps-3500-ukraine-lines-at-80-mph-before-q1-2027-sdn-rollout",
     "title": "SpaceX Caps 3,500 Ukraine Lines at 80 mph Before Q1 2027 SDN Rollout",
     "category": "Satellites & Orbital Ops",
@@ -24,6 +724,7 @@
       "SpaceX said Ukraine had whitelisted more than 350,000 commercial terminals through November 2026 and projected the U.S. government-controlled Space Data Network will be fully capable there by Q1 2027."
     ],
     "body": [
+      "Update (Dec. 27): Ukrainian front-line units reported new operational cutoffs on Starshield terminals on December 26, with volunteer Serhii Sternenko stating on Telegram that moving terminals shut down when their tilt angle changes, UNN reported early Sunday. Ukrainian presidential defense technology adviser Serhii Beskrestnov ('Flash') said specialists from the Armed Forces General Staff are verifying whether the disruptions stem from a technical glitch, false alarm, or a new SpaceX restriction, noting no new restriction has been confirmed.",
       "SpaceX disclosed in a December 23 public statement and a two-page congressional briefing that it imposed an 80 mph physical velocity cap across roughly 3,500 U.S. Air Force-contracted satellite lines in Ukraine in mid-October 2026, saying the temporary speed-based restriction was consistent with contract rules barring aviation and drone use.",
       "According to SpaceX's briefing document prepared for lawmakers, the Commercial Satellite Communications Office (CSCO) inside the Department of the Air Force contracted for approximately 3,500 \"Starshield Roaming\" service lines under the Ukraine Group Service Plan (UGSP) to bridge communications until the U.S. government-owned Space Data Network (SDN) is complete. SpaceX said the UGSP contract limits service to land and sea operations and states explicitly that service \"is not available for use on aircraft.\"",
       "After learning in mid-October 2026 that UGSP lines might be supporting drone warfare, SpaceX set the default terminal movement limit on all UGSP lines in Ukraine to 80 mph, citing Ukraine's highest road speed limit, while making minor adjustments to regular civilian Starlink terminals already capped at 35 mph. SpaceX said the Air Force confirmed those measures complied with the contract and stressed that the velocity limits did not affect the separate, U.S. government-controlled SDN constellation.",
@@ -33,7 +734,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
           "caption": "SpaceX satellite service tiers operating in Ukraine (source: SpaceX Congressional Briefing, Dec. 2026).",
           "headers": [
@@ -66,7 +767,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "agenda": {
           "title": "Ukraine Starlink and Starshield milestones (2026-2027)",
           "items": [
@@ -91,6 +792,11 @@
               "detail": "Company releases Ukraine statement and two-page congressional briefing ahead of Jan. 3 Congress."
             },
             {
+              "date": "Dec 26, 2026",
+              "title": "Tilt-angle cutoffs reported",
+              "detail": "General Staff checks Starshield shutdown reports tied to tilt changes while moving."
+            },
+            {
               "date": "Q1 2027",
               "title": "SDN full Ukraine target",
               "detail": "SpaceX projects U.S. government-controlled Space Data Network will be fully capable in Ukraine."
@@ -111,10 +817,15 @@
       {
         "label": "Ars Technica: Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine (Dec. 23, 2026)",
         "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+      },
+      {
+        "label": "UNN: Ukrainian military personnel have encountered new problems with Starlink (Dec. 27, 2026)",
+        "url": "https://unn.ua/en/news/ukrainian-military-personnel-have-encountered-new-problems-with-starlink-the-general-staff-is-already-checking-the-information"
       }
     ],
     "image": "/images/spacex-caps-3500-ukraine-lines-at-80-mph-before-q1-2027-sdn-rollout-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-27T04:57:00Z"
   },
   {
     "slug": "falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494",
