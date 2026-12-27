@@ -1,5 +1,344 @@
 [
   {
+    "slug": "lockheed-martin-grows-australia-aegis-team-to-180-for-hobart-upgrades",
+    "title": "Lockheed Martin Grows Australia Aegis Team to 180 for Hobart Upgrades",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T23:33:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Lockheed Martin Australia reached 180+ Aegis specialists and 179,000 sustainment hours as Adelaide teams integrate enhanced baselines for Hobart-class destroyers.",
+    "keyTakeaways": [
+      "Lockheed Martin Australia marked 10 years of local Aegis Combat System sustainment on December 27, 2026, growing its workforce from two personnel in 2016 to more than 180 specialists.",
+      "The Sydney sustainment team at Fleet Base East has delivered over 179,000 hours of support to the Royal Australian Navy's Hobart-class destroyers since 2018.",
+      "In Adelaide, engineers are integrating an enhanced Aegis Baseline under the Hobart-class Destroyer Capability Enhancement program to keep the fleet aligned with U.S. Navy warships."
+    ],
+    "sources": [
+      {
+        "label": "Asia-Pacific Defence Reporter: Lockheed Martin Australia marks Aegis support milestone (Dec. 27, 2026)",
+        "url": "https://asiapacificdefencereporter.com/posts/lockheed-martin-australia-marks-aegis-support-milestone/"
+      },
+      {
+        "label": "Defence Industry Europe: Lockheed Martin says Aegis system upgrades will keep Australia's destroyers in step with U.S. Navy (Dec. 27, 2026)",
+        "url": "https://defence-industry.eu/lockheed-martin-says-aegis-system-upgrades-will-keep-australias-destroyers-in-step-with-u-s-navy/"
+      },
+      {
+        "label": "Manufacturers' Monthly: Lockheed Martin marks Aegis milestone (Dec. 2026)",
+        "url": "https://www.manmonthly.com.au/lockheed-martin-marks-aegis-milestone/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Lockheed Martin Australia sovereign Aegis Combat System footprint (as of Dec. 2026)",
+          "headers": [
+            "Site or Team",
+            "Headcount or Output",
+            "Primary Mission"
+          ],
+          "rows": [
+            [
+              "Total Australia Aegis workforce",
+              "180+ specialists (up from 2 in 2016)",
+              "One of the largest sovereign Aegis teams outside the U.S."
+            ],
+            [
+              "Engineering and technical staff",
+              "150 specialists",
+              "Systems engineering, baseline alignment, integration, and testing"
+            ],
+            [
+              "Fleet Base East, Garden Island (Sydney)",
+              "~30 shipboard staff; 179,000+ hours since 2018",
+              "Deep-level maintenance, certifications, and USN-aligned updates"
+            ],
+            [
+              "Adelaide Integration Team",
+              "Hobart-class Capability Enhancement",
+              "Introducing enhanced Aegis Baseline for air and missile defense"
+            ]
+          ],
+          "source": "Lockheed Martin Australia via Asia-Pacific Defence Reporter and Defence Industry Europe (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "For more than a decade, Lockheed Martin Australia has been proud to serve as the custodian of Aegis in Australia, working alongside the Royal Australian Navy to sustain this crucial system and support the evolution of the fleet.",
+          "attribution": "Jeremy King",
+          "role": "Chief Executive, Lockheed Martin Australia and New Zealand"
+        }
+      }
+    ],
+    "body": [
+      "Lockheed Martin Australia marked 10 years of sovereign Aegis Combat System sustainment on December 27, 2026, announcing that its local workforce has grown from two personnel in 2016 to more than 180 specialists supporting the Royal Australian Navy's Hobart-class guided-missile destroyers.",
+      "The workforce comprises 150 engineering and technical specialists alongside roughly 30 personnel embedded at Fleet Base East, Garden Island in Sydney, making it one of the largest sovereign Aegis support teams outside the United States. Since being selected for the sustainment role in 2018, the Sydney unit has logged more than 179,000 hours of shipboard maintenance, baseline alignment, testing, and certification work.",
+      "In Adelaide, Lockheed Martin Australia's Maritime Combat System Integration team is executing the Hobart-class Destroyer Capability Enhancement program, introducing an enhanced Aegis Baseline designed to expand air and missile defense lethality and keep the three-ship fleet interoperable with U.S. Navy surface combatants.",
+      "Beyond domestic piers, the Australian sustainment group conducts maintenance on deployed Royal Australian Navy destroyers in overseas ports and supports visiting allied Aegis warships in Australia, including joint installation and testing updates with U.S. Navy teams.",
+      "Lockheed Martin Australia said it plans to expand the workforce further as additional Aegis-equipped surface combatants join the Royal Australian Navy fleet. Readers can review Lockheed Martin's latest SEC financial filings and defense backlog on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/lockheed-martin-grows-australia-aegis-team-to-180-for-hobart-upgrades.jpg",
+    "imageAlt": "Grey guided-missile naval destroyer with octagonal phased-array radar panels cutting through blue ocean swells off the Australian coast",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "foundry-robotics-raises-40m-from-erebor-bank-to-scale-defense-factory",
+    "title": "Foundry Robotics Raises $40M From Erebor Bank to Scale Defense Factory",
+    "category": "Space Business & Policy",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T23:32:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "excerpt": "Foundry Robotics secured $40 million in debt from Erebor Bank on Dec. 23 to expand its 130,000-sq-ft Emeryville plant and hire 100 staff in 2027 for defense and satellite assembly.",
+    "keyTakeaways": [
+      "Foundry Robotics closed a $40 million debt facility from Erebor Bank on December 23, 2026, two months after its $100 million Series A led by Marlinspike Partners.",
+      "The Emeryville, California startup plans to add robotic assembly cells across its 130,000-square-foot facility and hire 100 people in 2027, more than doubling headcount.",
+      "Coordinated by its FoundryOS software, the plant already assembles drones, underwater vehicles, and satellite subsystems for at least five paying customers, including shipbuilder HII."
+    ],
+    "sources": [
+      {
+        "label": "Business Wire via Morningstar: Foundry Robotics Secures $40 Million from Erebor Bank for its Autonomous Factory (Dec. 23, 2026)",
+        "url": "https://www.morningstar.com/news/business-wire/20261223127802/foundry-robotics-secures-40-million-from-erebor-bank-for-its-autonomous-factory"
+      },
+      {
+        "label": "Tectonic Defense: Exclusive: Foundry Robotics Secures $40M from Palmer Luckey's Erebor (Dec. 23, 2026)",
+        "url": "https://www.tectonicdefense.com/exclusive-foundry-robotics-secures-40m-from-palmer-luckeys-erebor/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Foundry Robotics 2026 financing and Emeryville manufacturing expansion",
+          "headers": [
+            "Metric",
+            "Disclosed Figure",
+            "Details"
+          ],
+          "rows": [
+            [
+              "December 2026 debt facility",
+              "$40 million",
+              "Provided by Erebor Bank, N.A."
+            ],
+            [
+              "October 2026 Series A equity",
+              "$100 million",
+              "Led by Marlinspike Partners with Khosla Ventures"
+            ],
+            [
+              "Factory footprint",
+              "130,000 sq ft",
+              "Emeryville, CA; expanded from 8,000 sq ft R&D office"
+            ],
+            [
+              "2027 hiring plan",
+              "100 new roles",
+              "More than doubles headcount across robotics, QA, and technicians"
+            ],
+            [
+              "Active production scope",
+              "5+ paying customers",
+              "Includes HII; drones, satellites, and underwater vehicles"
+            ]
+          ],
+          "source": "Foundry Robotics Business Wire release and Tectonic Defense (Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Defense, energy, and the AI buildout all need hardware America hasn't built at scale in decades, and meeting that demand starts with building the factories to make it. This financing will help us continue to scale our factory operations in 2027, bring more customers to market faster, and grow our Emeryville team.",
+          "attribution": "Adarsh Kulkarni",
+          "role": "Founder and CEO, Foundry Robotics"
+        }
+      }
+    ],
+    "body": [
+      "Autonomous contract manufacturer Foundry Robotics announced on December 23, 2026 that it secured $40 million in debt financing from Erebor Bank to expand its California assembly floor and add robotic production cells for aerospace, satellite, and defense hardware.",
+      "The credit facility follows a $100 million Series A equity round announced in October 2026 led by Marlinspike Partners with participation from Khosla Ventures, lifting Foundry's disclosed 2026 capital raised to $140 million. Since making its first hire in January 2026, the company has scaled from an 8,000-square-foot San Francisco office into a 130,000-square-foot factory in Emeryville.",
+      "Rather than selling industrial robots to legacy plants, Foundry owns and operates automated contract-manufacturing lines driven by its FoundryOS software platform. According to Tectonic Defense, the Emeryville plant is already building quadcopters, unmanned underwater vehicles, robotic dogs, and satellite subsystems for at least five paying customers, including naval shipbuilder HII.",
+      "Foundry plans to use the Erebor capital in 2027 to bring additional robotic cells online, advance in-house end-effector and assembly software development, and hire 100 employees across robotics research, technician, and quality assurance roles, more than doubling its current staff.",
+      "For Erebor Bank, N.A., the OCC-chartered lender co-founded by Palmer Luckey and CEO Owen Rapaport, the deal extends a rapid push into domestic defense and industrial lending. Erebor said it has surpassed $10 billion in assets and committed more than $1.25 billion in loans across 43 states since opening in early 2026."
+    ],
+    "image": "/images/foundry-robotics-raises-40m-from-erebor-bank-to-scale-defense-factory.jpg",
+    "imageAlt": "High-bay autonomous aerospace factory floor with articulated robotic arms assembling aluminum satellite and drone structures along an automated cell",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "uk-expands-anti-drone-zones-to-155-more-defence-sites-under-470m-plan",
+    "title": "UK Expands Anti-Drone Zones to 155 More Defence Sites Under £470M Plan",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T23:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "The UK Ministry of Defence activated restricted airspace over 155 more military and industry sites on Dec. 24, letting guards disable hostile drones under a £470M plan.",
+    "keyTakeaways": [
+      "Restricted anti-drone airspace took effect on December 24, 2026 over 155 additional UK Ministry of Defence and defence-industry sites, building on 44 sites designated in February.",
+      "New authorities under the Armed Forces Act and National Security Act allow regular guarding personnel to disable or destroy unauthorised drones without waiting for police support.",
+      "The Defence Investment Plan commits £470 million over four years to UK base protection, including £240 million for Project Presagium counter-drone systems and Directed Energy Weapons."
+    ],
+    "sources": [
+      {
+        "label": "UK Ministry of Defence (GOV.UK): Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures (Dec. 24, 2026)",
+        "url": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UK Ministry of Defence counter-drone rollout and Defence Investment Plan funding",
+          "headers": [
+            "Measure or Program",
+            "Scale or Value",
+            "Effective Date or Window",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "Initial restricted airspace wave",
+              "44 sites",
+              "February 2026",
+              "Most sensitive UK military installations"
+            ],
+            [
+              "Second restricted airspace wave",
+              "155 additional sites",
+              "December 24, 2026",
+              "Mixture of MOD military bases and defence-industry facilities"
+            ],
+            [
+              "Defence Investment Plan base security",
+              "£470 million",
+              "Next four years",
+              "UK military site protection, Directed Energy Weapons, short-range C-UAS"
+            ],
+            [
+              "Project Presagium",
+              "£240 million",
+              "Defence Investment Plan",
+              "Enhanced counter-drone detection and defeat capability"
+            ]
+          ],
+          "source": "UK Ministry of Defence release (Dec. 24, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Rogue and potentially hostile drones are posing an increasing threat to the security of our defence sites throughout the UK. These measures will respond to that threat, providing clarity for personnel defending our bases and giving them power to rapidly take action.",
+          "attribution": "Louise Sandher-Jones MP",
+          "role": "Minister for the Armed Forces, UK Ministry of Defence"
+        }
+      }
+    ],
+    "body": [
+      "The UK Ministry of Defence activated restricted airspace over 155 additional military bases and defence-industry sites on December 24, 2026, authorizing guarding personnel to take immediate action against unauthorised drones under a £470 million four-year base protection push.",
+      "Under the new zones, any drone entering restricted airspace without permission commits an offence under the National Security Act. Combined with powers enacted in December through the Armed Forces Act, regular personnel guarding sites at all sensitivity levels can now disable or destroy threatening drones with force without waiting for police support.",
+      "The December 24 expansion builds on 44 sensitive locations placed under restricted airspace in February 2026, bringing total covered installations to 199 across the United Kingdom. Previously, specialist units such as the RAF Regiment handled counter-drone defense at the highest-priority installations using equipment including the Rapid Sentry system.",
+      "Through the Defence Investment Plan, London is committing an additional £470 million over four years to harden UK military sites. The funding covers £240 million for the enhanced counter-drone system known as Project Presagium, additional short-range counter-drone units, and further investment in Directed Energy Weapons designed to defeat unmanned aircraft.",
+      "The Ministry of Defence said planning is underway to extend restricted airspace to further military and defence-industry sites in 2027, alongside new statutory powers covering hostile land, surface, and underwater unmanned systems. Readers can follow allied counter-drone and defense procurement coverage on AerospaceQuant's Defense Desk."
+    ],
+    "image": "/images/uk-expands-anti-drone-zones-to-155-more-defence-sites-under-470m-plan.jpg",
+    "imageAlt": "Military airbase perimeter at dusk with a mobile counter-drone radar dome and optical sensor mast scanning a grey sky above hangars",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "gao-finds-navy-virginia-subs-3-years-late-as-columbia-slips-18-months",
+    "title": "GAO Finds Navy Virginia Subs 3 Years Late as Columbia Slips 18 Months",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T23:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "excerpt": "A December 21 GAO review found the first 10 Block V Virginia-class attack submarines average 3 years late while the lead Columbia-class boat lags by at least 18 months.",
+    "keyTakeaways": [
+      "Delivery dates for the first 10 Block V Virginia-class submarines have slipped an average of 3 years, ranging from 34 to 47 months late, as shipyards build at roughly half the two-per-year goal.",
+      "The lead Columbia-class ballistic missile submarine lags its contracted delivery date by at least 18 months, with total acquisition costs up $11.7 billion, or 9%, as of July 2026.",
+      "Despite more than $10 billion invested in the submarine industrial base since fiscal 2018, GAO said performance trends have not improved across General Dynamics Electric Boat and HII Newport News."
+    ],
+    "sources": [
+      {
+        "label": "Military Times: US Navy's Virginia-class submarines are 3 years behind schedule (Dec. 22, 2026)",
+        "url": "https://www.militarytimes.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/"
+      },
+      {
+        "label": "The Defense Post: US Navy's Virginia-Class Submarines Running Three Years Late, GAO Says (Dec. 23, 2026)",
+        "url": "https://thedefensepost.com/2026/12/23/virginia-class-submarines-late-gao/"
+      },
+      {
+        "label": "Asia Times: US submarine delays colliding with China, Russia fleet surges (Dec. 24, 2026)",
+        "url": "https://asiatimes.com/2026/12/us-submarine-delays-colliding-with-china-russia-fleet-surges/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "GAO December 2026 findings across U.S. Navy nuclear submarine programs",
+          "headers": [
+            "Program",
+            "Reported Delay",
+            "Output or Cost Impact",
+            "Primary Shipbuilders"
+          ],
+          "rows": [
+            [
+              "Virginia-class (Block V, SSNs 802-811)",
+              "Average 3 years late (34 to 47 months)",
+              "Building at ~half the 2-per-year goal",
+              "GD Electric Boat, HII Newport News"
+            ],
+            [
+              "Columbia-class (Lead boat, SSBN 826)",
+              "18 months or more behind contract",
+              "+$11.7B (+9%) acquisition cost as of July 2026",
+              "GD Electric Boat, HII Newport News"
+            ],
+            [
+              "Submarine Industrial Base",
+              "5 GAO reports, 16 recommendations since 2024",
+              "$10B+ spent since FY 2018; no turnaround yet",
+              "Tier-2/3 casting, forging, and trades base"
+            ],
+            [
+              "Combined Acquisition Scope",
+              "Ohio-class retirements begin 2027",
+              "$276B+ projected across both classes",
+              "Target: 2.33 Virginias/yr by 2034 (AUKUS)"
+            ]
+          ],
+          "source": "Military Times, The Defense Post, and Asia Times citing GAO report (Dec. 21, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The program has tried to mitigate some of the causes of schedule slips and cost increases, such as late materials, for years. Through July 2026, however, cost and schedule performance have not improved. Further, risks related to completing complex tasks during final assembly and tests for the lead submarine will likely add to the current cost and schedule growth.",
+          "attribution": "Shelby Oakley",
+          "role": "Director, Contracting and National Security Acquisitions, U.S. Government Accountability Office (to Defense News / Military Times)"
+        }
+      }
+    ],
+    "body": [
+      "Construction schedules for the U.S. Navy's newest Block V Virginia-class attack submarines are slipping by an average of three years, with individual hulls delayed between 34 and 47 months, according to a Government Accountability Office report published on December 21, 2026 and reported by Military Times and The Defense Post.",
+      "Nine years after the Navy set an annual production goal of two Virginia-class attack submarines, shipbuilders General Dynamics Electric Boat and HII's Newport News Shipbuilding are completing boats at roughly half that rate. The watchdog found the service's top acquisition priority, the Columbia-class ballistic missile submarine program, is also slipping, with the lead boat SSBN 826 running at least 18 months behind its contracted delivery date and total acquisition costs up $11.7 billion, or 9 percent, as of July 2026.",
+      "Together, the two nuclear submarine classes represent more than $276 billion in projected Navy spending. The lead Columbia-class submarine is scheduled for delivery in 2029 and must be ready for its first strategic deterrent patrol in fiscal 2031 to avoid a capability gap as legacy Ohio-class boats begin retiring in 2027.",
+      "GAO attributed the persistent slips to skilled trades shortages such as welder turnover, aging shipyard facilities, limited construction space, and sub-tier supply bottlenecks in large castings and forgings. Although the Pentagon has invested more than $10 billion in the submarine industrial base since fiscal 2018, GAO reported that many of its 16 recommendations across five submarine reports since 2024 remain unimplemented.",
+      "Pressure on both yards is set to intensify under the AUKUS agreement, which calls for selling three to five Virginia-class boats to Australia starting in the 2030s subject to readiness conditions. GAO recommended a detailed plan showing how U.S. and Australian shipyard investments can realistically raise Virginia-class output to 2.33 submarines per year by 2034, while tracking the Pentagon's Submarine Direct Reporting Portfolio Manager created in August 2025. Readers can compare General Dynamics and HII financial disclosures on AerospaceQuant's Defense Primes tracker."
+    ],
+    "image": "/images/gao-finds-navy-virginia-subs-3-years-late-as-columbia-slips-18-months.jpg",
+    "imageAlt": "Dark-hull nuclear submarine resting on keel blocks inside a covered shipyard dry dock surrounded by steel scaffolding and gantry cranes",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
     "slug": "rand-air-force-study-warns-iran-munitions-burn-takes-up-to-10-years-to-rebuild",
     "title": "RAND Air Force Study Warns Iran Munitions Burn Takes 5-10 Years to Rebuild",
     "excerpt": "A classified RAND study for Air Combat Command found the Air Force burned double CENTCOM's munitions forecast in the first 40 days of Operation Epic Fury.",
