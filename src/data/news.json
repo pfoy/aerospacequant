@@ -1,5 +1,418 @@
 [
   {
+    "slug": "rocket-lab-completes-105th-electron-launch-closing-2026-at-26-flights",
+    "title": "Rocket Lab Completes 105th Electron Launch, Closing 2026 at 26 Flights",
+    "category": "Launch & Exploration",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T17:34:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/rocket-lab-completes-105th-electron-launch-closing-2026-at-26-flights-ai.jpg",
+    "imageAlt": "Illustration: sleek black small orbital rocket lifting off at night from a coastal New Zealand launch pad",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "tags": [
+      "Rocket Lab",
+      "Electron",
+      "BlackSky",
+      "Small Launch",
+      "New Zealand",
+      "LEO"
+    ],
+    "excerpt": "Rocket Lab flew its 105th Electron mission on Dec. 27 from Mahia Peninsula, deploying an Earth observation satellite to 470 km LEO to finish 2026 at 26-for-26.",
+    "keyTakeaways": [
+      "Electron lifted off Dec. 27 at 13:56 UTC (Dec. 28 at 2:56 a.m. NZDT) from Launch Complex 1A in New Zealand, deploying an Earth observation satellite to a 470 km low Earth orbit.",
+      "The flight marked Rocket Lab's 105th mission overall and 26th launch of 2026, delivering a 100% annual mission success rate across Electron and HASTE and a fifth consecutive annual launch record.",
+      "Rocket Lab enters 2027 with more than 100 launches in backlog, plans to open operations at Kodiak, Alaska, higher HASTE hypersonic cadence, and the debut of its medium-lift Neutron rocket."
+    ],
+    "body": [
+      "Rocket Lab Corporation successfully launched its 105th Electron mission overall and 26th flight of 2026 on Dec. 27 at 13:56 UTC (Dec. 28 at 2:56 a.m. NZDT), closing the calendar year with a 100% mission success rate across its Electron and HASTE vehicles. The mission, named \"The Fast And The Curious,\" lifted off from Rocket Lab Launch Complex 1A on New Zealand's Mahia Peninsula and deployed a single Earth observation satellite to a 470-kilometer low Earth orbit.",
+      "Rocket Lab said the flight served a confidential commercial customer under a multi-year, multi-launch agreement and represented the second Electron launch for that same customer in less than two weeks. While Rocket Lab did not publicly disclose the customer's identity, Launch Library 2 cataloged the payload as the seventh BlackSky Gen-3 high-resolution Earth-imaging satellite.",
+      "With 26 successful missions in 2026, Rocket Lab broke its annual launch record for the fifth consecutive year, extending Electron's lead in dedicated small-satellite launches. Returning customers accounted for the majority of Electron and HASTE flights during the year, the company said in its Dec. 28 New Zealand release.",
+      "Looking into 2027, Rocket Lab said it carries a multi-year backlog of more than 100 launches. Management plans to break its annual launch record again in 2027, begin operations at a new launch site in Kodiak, Alaska, increase HASTE launch cadence for U.S. and allied hypersonic and missile defense testing, and debut its reusable medium-lift Neutron rocket.",
+      "Readers can track upcoming Electron, Neutron, and global orbital missions on the AerospaceQuant Launch Manifest and compare dedicated small-launcher specifications on the Launch Vehicles index."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Rocket Lab 'The Fast And The Curious' mission profile and 2026 year-end tally",
+          "headers": [
+            "Parameter",
+            "Verified Value"
+          ],
+          "rows": [
+            [
+              "Liftoff time (UTC)",
+              "Dec. 27, 2026 at 13:56 UTC (Dec. 28, 02:56 NZDT)"
+            ],
+            [
+              "Launch site",
+              "Rocket Lab Launch Complex 1A, Mahia Peninsula, New Zealand"
+            ],
+            [
+              "Target orbit",
+              "470 km low Earth orbit (Earth observation satellite)"
+            ],
+            [
+              "Customer disclosure",
+              "Confidential commercial customer (LL2 lists BlackSky Gen-3 7)"
+            ],
+            [
+              "Mission milestone",
+              "105th Electron overall; 26th launch of 2026 (100% success)"
+            ],
+            [
+              "2027 launch backlog",
+              "More than 100 launches (Electron, HASTE, and Neutron)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Rocket Lab 2027 operational priorities",
+          "items": [
+            {
+              "date": "2027",
+              "title": "Exceed 26 annual launches",
+              "detail": "Company targets a sixth consecutive annual launch record from a 100+ mission backlog."
+            },
+            {
+              "date": "2027",
+              "title": "Begin Kodiak, Alaska site operations",
+              "detail": "Adds a new high-latitude launch site alongside Mahia Peninsula and Wallops."
+            },
+            {
+              "date": "2027",
+              "title": "Expand HASTE hypersonic cadence",
+              "detail": "Higher suborbital test flight tempo for U.S. and allied missile defense programs."
+            },
+            {
+              "date": "2027",
+              "title": "Neutron medium-lift debut",
+              "detail": "First flight of Rocket Lab's reusable medium-lift vehicle for constellations and national security."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rocket Lab: Mission Success: Rocket Lab Closes Out Record-Breaking 2026 With 105th Electron Launch (Dec. 28, 2026 NZDT)",
+        "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-closes-out-record-breaking-2026-with-105th-electron-launch-and-nbsp/"
+      },
+      {
+        "label": "Launch Library 2: Electron | The Fast And The Curious (BlackSky Gen-3 7) launch record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/"
+      }
+    ]
+  },
+  {
+    "slug": "japan-budgets-1-33b-for-eight-f-35a-fighters-as-fleet-goal-hits-154",
+    "title": "Japan Budgets $1.33B for Eight F-35A Fighters as Fleet Goal Hits 154",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T17:33:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/japan-budgets-1-33b-for-eight-f-35a-fighters-as-fleet-goal-hits-154-ai.jpg",
+    "imageAlt": "Illustration: two matte-grey stealth fighter jets parked on a rain-slicked airbase tarmac at dusk",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "tags": [
+      "Japan",
+      "Lockheed Martin",
+      "F-35A",
+      "F-35B",
+      "Defense Budget",
+      "Indo-Pacific"
+    ],
+    "excerpt": "Japan's cabinet approved 214.5 billion yen ($1.33B) on Dec. 25 for eight F-35A fighters in FY2027, up 43.7% in yen from FY2026, after raising its fleet goal to 154.",
+    "keyTakeaways": [
+      "Japan's cabinet approved a FY2027 draft defense budget on Dec. 25 allocating 214.5 billion yen ($1.33 billion) for eight Lockheed Martin F-35A fighters, subject to parliamentary approval.",
+      "Although the eight-aircraft F-35A quantity matches FY2026, the yen allocation rose 43.7% from 149.3 billion yen, and FY2027 includes zero new F-35B purchases compared with three in FY2026.",
+      "On Dec. 18, Japan expanded its long-term F-35 fleet goal from 147 to 154 aircraft (110 F-35As and 44 F-35Bs), planning 34 additional jets across FY2027-2031 for an estimated 1.2 trillion yen ($7.42 billion)."
+    ],
+    "body": [
+      "Japan's cabinet approved a draft fiscal year 2027 defense budget on Dec. 25, 2026 that allocates 214.5 billion yen ($1.33 billion) to purchase eight additional Lockheed Martin F-35A stealth fighters, according to Air Data News and Army Recognition. The funding request, which still requires parliamentary approval, comes one week after Tokyo raised its long-term fifth-generation fighter target from 147 to 154 aircraft.",
+      "While the eight-jet F-35A quantity matches Japan's fiscal 2026 order, the budget allocation jumped 43.7% in local currency from 149.3 billion yen a year earlier. Budget documents did not break out how much of the 65.2 billion yen increase stems from aircraft unit pricing, foreign exchange rates, or associated support equipment and services. Unlike fiscal 2026, which funded eight F-35As and three short-takeoff-and-vertical-landing F-35Bs, the fiscal 2027 proposal includes no new F-35B purchases.",
+      "Under the updated five-year defense buildup plan approved on Dec. 18, Japan lifted its planned F-35 inventory to 110 F-35As and 44 F-35Bs, up from the 105 F-35As and 42 F-35Bs set in December 2018 and well above the initial 42-aircraft selection made in 2011 to replace Mitsubishi F-4 Phantom II jets. Across fiscal years 2027 through 2031, Tokyo plans to procure 34 additional F-35s, comprising 23 F-35As and 11 F-35Bs, at an estimated cost of 1.2 trillion yen ($7.42 billion).",
+      "Japan operated 54 F-35s as of March 2026, including 46 conventional F-35As and eight F-35Bs intended to fly from the Japan Maritime Self-Defense Force's modified Izumo-class ships, Izumo and Kaga. The fleet expansion proceeds despite November reports that Japan's Ministry of Finance had weighed curbs on future military aircraft purchases amid broader fiscal pressures.",
+      "Readers can review Lockheed Martin's latest SEC-filed defense revenue and backlog metrics on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Japan F-35A budget allocation for 8 aircraft (billion yen)",
+          "categories": [
+            "FY2026 (8 F-35A)",
+            "FY2027 Draft (8 F-35A)"
+          ],
+          "series": [
+            {
+              "name": "Allocation (JPY billions)",
+              "data": [
+                149.3,
+                214.5
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: Japan FY2026 and FY2027 draft defense budget figures reported by Air Data News and Army Recognition (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Japan F-35 fleet expansion milestones and FY2027-2031 procurement plan",
+          "headers": [
+            "Milestone / Plan",
+            "F-35A",
+            "F-35B",
+            "Total Jets"
+          ],
+          "rows": [
+            [
+              "2011 initial selection",
+              "42",
+              "0",
+              "42"
+            ],
+            [
+              "Dec. 2018 defense plan",
+              "105",
+              "42",
+              "147"
+            ],
+            [
+              "Inventory (as of March 2026)",
+              "46",
+              "8",
+              "54"
+            ],
+            [
+              "Dec. 18, 2026 revised target",
+              "110",
+              "44",
+              "154"
+            ],
+            [
+              "FY2027-2031 5-year buy (1.2T yen)",
+              "23",
+              "11",
+              "34"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Data News: Japan plans to buy eight more F-35As after raising fleet target to 154 fighters (Dec. 27, 2026)",
+        "url": "https://www.airdatanews.com/japan-plans-to-buy-eight-more-f-35-as-after-raising-fleet-target-to-154-fighters/"
+      },
+      {
+        "label": "Army Recognition: Japan Plans $1.33B Buy of Eight More U.S. F-35A Stealth Fighter Jets in 2027 Defense Budget (Dec. 2026)",
+        "url": "https://www.armyrecognition.com/news/aerospace-news/2026/japan-plans-1-33b-buy-of-eight-more-u-s-f-35a-stealth-fighter-jets-in-2027-defense-budget"
+      }
+    ]
+  },
+  {
+    "slug": "us-army-awards-leonardo-74-9m-contract-for-six-bosnian-aw119-helicopters",
+    "title": "U.S. Army Awards Leonardo $74.9M Deal for Six Bosnian AW119 Helicopters",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T17:32:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/us-army-awards-leonardo-74-9m-contract-for-six-bosnian-aw119-helicopters-ai.jpg",
+    "imageAlt": "Illustration: single-engine military utility helicopter hovering above a misty pine-forested mountain valley at dawn",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "tags": [
+      "Leonardo",
+      "AW119Kx",
+      "U.S. Army",
+      "Foreign Military Sales",
+      "Bosnia and Herzegovina",
+      "Helicopters"
+    ],
+    "excerpt": "The U.S. Army awarded Leonardo Helicopter U.S. a $73.9M firm-fixed-price FMS contract ($74.9M face value) to build six AW119Kx helicopters in Philadelphia for Bosnia.",
+    "keyTakeaways": [
+      "The U.S. Army awarded Leonardo Helicopter U.S. Corp. a firm-fixed-price Foreign Military Sales contract with $73.9 million obligated and a $74.9 million cumulative face value for six AW119Kx helicopters.",
+      "Manufacturing will take place in Philadelphia, Pennsylvania, paid entirely with Bosnia and Herzegovina's fiscal 2027 FMS funds, covering aircraft, initial spares, ground support equipment, and pilot training.",
+      "Deliveries are targeted to begin as early as late 2027 or during 2028, marking the first brand-new military helicopters ever procured by Bosnia as it retires Soviet-designed Mi-8s."
+    ],
+    "body": [
+      "The U.S. Army has awarded Leonardo Helicopter U.S. Corp. a firm-fixed-price Foreign Military Sales contract worth $73.9 million in obligated funds and up to $74.9 million in total cumulative face value to build six AW119Kx light utility helicopters for Bosnia and Herzegovina, according to Defence Blog and The Defense Post. Production work will be performed at Leonardo's facility in Philadelphia, Pennsylvania.",
+      "The contract covers delivery of the six single-engine aircraft along with initial spare parts, ground support equipment, and training, funded entirely through Bosnia and Herzegovina's fiscal 2027 Foreign Military Sales funds obligated at award. The purchase follows a May 2025 U.S. State Department clearance of the potential sale, which had been estimated at $100 million.",
+      "Brigadier Radenko Prerad, commander of Bosnia's air force and air defense brigade, said in a defense ministry podcast that the earliest deliveries could arrive at the end of 2027 or during 2028. Twelve Bosnian pilots are scheduled to train in the United States, with three qualifying as instructors to train additional crews domestically.",
+      "The AW119Kx helicopters will be outfitted with rescue equipment for both military utility and emergency response missions across Bosnia's mountainous terrain. According to Leonardo specifications cited by Defence Blog, the single-engine aircraft carries up to six passengers with one or two crew members, cruises at up to 241 km/h (150 mph), and achieves up to 945 km (587 miles) of range with auxiliary fuel tanks. They will modernize a fleet currently anchored by three UH-1H II helicopters as Bosnia retires Soviet-era Mi-8s that can no longer be overhauled.",
+      "Readers can track U.S. defense contractor programs and Foreign Military Sales trends across the AerospaceQuant Defense Primes dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Bosnia and Herzegovina AW119Kx Foreign Military Sales contract summary",
+          "headers": [
+            "Contract Detail",
+            "Verified Terms"
+          ],
+          "rows": [
+            [
+              "Prime contractor",
+              "Leonardo Helicopter U.S. Corp. (Philadelphia, PA)"
+            ],
+            [
+              "Contract value",
+              "$73.9M obligated; $74.9M total cumulative face value"
+            ],
+            [
+              "Contract type & funding",
+              "Firm-fixed-price; 100% Bosnia FY2027 FMS funds"
+            ],
+            [
+              "Deliverables",
+              "6 AW119Kx helicopters, spares, ground support, training"
+            ],
+            [
+              "Prior State Dept. approval",
+              "May 2025 clearance (estimated up to $100M)"
+            ],
+            [
+              "Expected deliveries",
+              "Late 2027 at earliest or during 2028 (12 U.S.-trained pilots)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "For the first time in our history, we are procuring brand-new helicopters.",
+          "attribution": "Zukan Helez",
+          "role": "Defense Minister of Bosnia and Herzegovina"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Blog: Bosnia to get six new U.S.-built helicopters for $74.9 million (Dec. 23, 2026)",
+        "url": "https://defence-blog.com/bosnia-to-get-six-new-u-s-built-helicopters-for-74-9-million/"
+      },
+      {
+        "label": "The Defense Post: Bosnia Orders Six Leonardo Helicopters Through US Arms Sale Program (Dec. 23, 2026)",
+        "url": "https://thedefensepost.com/2026/12/23/bosnia-leonardo-helicopters/"
+      }
+    ]
+  },
+  {
+    "slug": "csbc-completes-first-deep-dive-trial-of-taiwan-submarine-hai-kun",
+    "title": "CSBC Completes First Deep-Dive Trial of Taiwan's Hai Kun Submarine",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-27",
+    "publishedAt": "2026-12-27T17:31:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/csbc-completes-first-deep-dive-trial-of-taiwan-submarine-hai-kun-ai.jpg",
+    "imageAlt": "Illustration: dark-hull conventional attack submarine running surfaced in choppy blue ocean waters",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "tags": [
+      "Taiwan",
+      "CSBC",
+      "Hai Kun",
+      "Submarines",
+      "Naval Defense",
+      "Indo-Pacific"
+    ],
+    "excerpt": "Taiwan's prototype indigenous attack submarine Hai Kun (SS-711) completed its first deep-sea diving trial on Dec. 24, marking its 21st submerged test and 27th sea trial.",
+    "keyTakeaways": [
+      "CSBC Corp., Taiwan announced that prototype attack submarine Hai Kun (SS-711) completed its first deep-sea diving test on Dec. 24, 2026.",
+      "The outing marked the boat's 21st submergence test and 27th sea trial overall, returning to sea after a gap of more than a month tied to foreign export-permit negotiations.",
+      "Taiwan plans an eight-submarine fleet by 2038 with three more boats in the first flight, though legislative funding uncertainty and U.S. Mark 48 torpedo deliveries now expected in 2028 complicate production cadence."
+    ],
+    "body": [
+      "CSBC Corp., Taiwan announced that Taiwan's first domestically built prototype attack submarine, the Hai Kun (SS-711), completed its first deep-sea diving trial on Thursday, Dec. 24, 2026, according to Taipei Times and The Defense Post. The shipbuilder said the milestone marked the vessel's 21st submerged test and 27th sea trial overall.",
+      "The Dec. 24 test returned Hai Kun to sea after a gap of more than a month, which Taiwanese media attributed to difficulties foreign contractors faced in securing export permits for components and technologies. CSBC said development of the indigenous defense submarine continues under a policy of no compromise on safety and quality as the prototype transitions beyond shallow-water testing into deeper diving evaluations.",
+      "Taiwan's broader indigenous submarine program envisages eight boats by 2038, with CSBC chairman Chen Cheng-hung telling The Economist that Taiwan plans to build three additional submarines in the first flight before introducing more substantial design changes on follow-on vessels. The Republic of China Navy is expected to spend roughly the next year conducting sea trials and crew training focused on quiet underwater operations.",
+      "Industrial and supply-chain hurdles remain for the follow-on production line. Taipei Times noted that uncertainty over legislative funding for additional hulls and delays in U.S. deliveries of heavyweight Mark 48 torpedoes, now expected in 2028, have made it harder for CSBC to maintain a steady submarine build schedule.",
+      "Readers can follow Indo-Pacific naval and aerospace procurement developments on the AerospaceQuant Defense Programs desk."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Taiwan indigenous submarine Hai Kun (SS-711) trial and fleet status",
+          "headers": [
+            "Program Metric",
+            "Verified Status (Dec. 2026)"
+          ],
+          "rows": [
+            [
+              "Lead vessel",
+              "Hai Kun (SS-711), built by CSBC Corp., Taiwan"
+            ],
+            [
+              "Latest milestone",
+              "First deep-sea diving trial completed Dec. 24, 2026"
+            ],
+            [
+              "Cumulative trials",
+              "27th sea trial overall; 21st submerged test"
+            ],
+            [
+              "Planned fleet size",
+              "8 indigenous submarines targeted by 2038"
+            ],
+            [
+              "First-flight follow-on",
+              "3 additional boats planned before major block upgrades"
+            ],
+            [
+              "U.S. weapon timeline",
+              "Mark 48 heavyweight torpedo deliveries now expected in 2028"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Hai Kun program next steps",
+          "items": [
+            {
+              "date": "2027",
+              "title": "Deep-dive completion and crew training",
+              "detail": "Navy expected to spend roughly one year on ongoing sea trials and acoustic quietness training."
+            },
+            {
+              "date": "2028",
+              "title": "U.S. Mark 48 torpedo deliveries",
+              "detail": "Delayed heavyweight torpedo deliveries scheduled to arm the indigenous fleet."
+            },
+            {
+              "date": "By 2038",
+              "title": "Eight-boat fleet completion target",
+              "detail": "Three additional first-flight hulls followed by modified second-flight boats, pending legislative funding."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Taipei Times: Sub undergoes first deep-sea diving test (Dec. 26, 2026)",
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/26/2003870120"
+      },
+      {
+        "label": "The Defense Post: Taiwan's Homebuilt Submarine Moves to Deep-Water Trials (Dec. 25, 2026)",
+        "url": "https://thedefensepost.com/2026/12/25/taiwans-homebuilt-submarine-moves-to-deep-water-trials/"
+      }
+    ]
+  },
+  {
     "slug": "neros-ships-bandit-counter-drone-interceptor-to-socom-marines-and-ukraine",
     "title": "Neros Ships Bandit Counter-Drone Interceptor to SOCOM, Marines and Ukraine",
     "category": "Defense Programs & Contracts",
@@ -8681,8 +9094,8 @@
   },
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
-    "title": "NASA Sets Dec. 27 ISS Spacewalk 103 After Stuck Clamp Halts Pump Removal",
-    "excerpt": "NASA mission managers polled 'go' on Dec. 26 for U.S. Spacewalk 103 at 7:30 a.m. EST Sunday, Dec. 27, adding procedures to disassemble a stuck quick-disconnect bail handle on Loop B.",
+    "title": "Spacewalkers Free Jammed Ammonia Line and Remove Failed ISS Pump",
+    "excerpt": "NASA's Anil Menon and CSA's Joshua Kutryk began U.S. Spacewalk 103 at 12:14 UTC Dec. 27, disassembled the stuck bail handle, and removed the failed 780-lb Loop B pump.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
@@ -8700,11 +9113,12 @@
       "Orbital Operations"
     ],
     "keyTakeaways": [
-      "NASA polled 'go' on Dec. 26 for U.S. Spacewalk 103 starting at 7:30 a.m. EST (12:30 UTC) Sunday, Dec. 27, with live NASA+ coverage beginning at 6:00 a.m. EST (11:00 UTC).",
-      "Engineers built contingency steps including possible disassembly of the quick-disconnect bail handle interfering with removal of a stuck spool positioning device clamp on the failed Loop B pump module.",
-      "Loop B shut down Dec. 21 and restart attempts failed; NASA said the crew is safe and the station remains stable on Loop A, with U.S. Spacewalk 104 available if needed to finish installation and stowage."
+      "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk began U.S. Spacewalk 103 at 7:14 a.m. EST (12:14 UTC) on Sunday, Dec. 27, to continue ISS Loop B cooling repairs.",
+      "Using vice grips, a small wrench, and an L-shaped Allen wrench, Menon unbolted the stuck quick-disconnect bail handle and freed the jammed ammonia line into a pressure-regulating jumper box.",
+      "The spacewalkers disconnected the final two electrical lines and removed the failed 780-pound port-truss coolant pump module, clearing the way for spare pump installation."
     ],
     "body": [
+      "Update (Dec. 27, 2026, later): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk exited the Quest airlock at 7:14 a.m. EST (12:14 UTC) on Sunday, Dec. 27, to begin U.S. Spacewalk 103, according to NASA's International Space Station blog. Using a contingency procedure built by Johnson Space Center engineers over the Christmas holiday, Menon used a small wrench and vice grips to remove two nuts from the stuck bail handle on the jammed ammonia quick-disconnect fitting, inserted an L-shaped Allen wrench as an impromptu lever to unlock the detent button, and freed the fluid line after flight controllers depressurized it, CBS News reported from NASA's live coverage. The pair plugged the line into an insulated jumper box to regulate ammonia pressure, disconnected the final two electrical connectors, and removed the failed 780-pound Loop B pump module from the port truss to clear the bay for the replacement spare.",
       "Update (Dec. 27, 2026): NASA mission managers and engineers polled \"go\" on Dec. 26 (23:25 UTC blog update) for U.S. Spacewalk 103, confirming a 7:30 a.m. EST (12:30 UTC) start on Sunday, Dec. 27, with NASA+ coverage beginning at 6:00 a.m. EST (11:00 UTC). Ground engineers developed multiple procedures to free the stuck quick-disconnect fluid line on the failed Loop B pump module, including possibly disassembling the bail handle (a pivoted lever on the quick disconnect) that interfered with removing the spool positioning device clamp. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will work to finish removing the remaining two of four quick-disconnect lines, move the failed unit to temporary stowage, and install the spare pump module if time permits, with U.S. Spacewalk 104 available if needed.",
       "Update (Dec. 25, 2026): NASA scheduled U.S. Spacewalk 103 for no earlier than Sunday, Dec. 27 at 7:30 a.m. EST (12:30 UTC), with live coverage starting at 6:00 a.m. EST (11:00 UTC), pushing the follow-up repair one day past its earlier Dec. 26 target while ground engineers develop procedures to free a stuck spool positioning device clamp on the failed port-truss Loop B ammonia pump module. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will return outside to finish disconnecting the remaining two of four ammonia quick-disconnect lines, temporarily stow the failed pump, and install the spare unit already on the station; NASA said a third excursion, U.S. Spacewalk 104, will be scheduled if needed to complete installation and permanent stowage during the 288th and 289th EVAs in ISS history.",
       "Update (Dec. 24, 2026, later): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk finished U.S. Spacewalk 102 at 1:42 p.m. EST (18:42 UTC) after 6 hours, 20 minutes, having exited the Quest airlock at 7:22 a.m. EST (12:22 UTC). NASA said they removed two of the four quick disconnect fluid lines that carry ammonia from the failed Loop B pump module, but a stuck spool positioning device, a clamp that must come off before a quick disconnect can be uninstalled, held up the third, and the crew did not attempt the fourth. Both remaining lines must be removed before the spare can replace the failed unit, and ground engineers are using the crew's photos of the device to plan how to free it on the next spacewalk. Before heading in, Menon and Kutryk disconnected three of five electrical connectors on the failed module, loosened bolts on both the failed and spare pump modules, and moved an adjustable grapple bar that will help move both modules around the station. NASA said it plans one or more additional spacewalks to complete the swap and is re-evaluating their planning dates, so the Dec. 26 date it had set for U.S. Spacewalk 103 is no longer firm. It was Menon's sixth spacewalk, Kutryk's third, and the 287th in support of station assembly, maintenance and upgrades.",
@@ -8738,14 +9152,14 @@
             },
             {
               "date": "Dec 27",
-              "title": "U.S. Spacewalk 103 (12:30 UTC target)",
-              "detail": "Coverage opens 11:00 UTC; crew aims to remove remaining 2 lines, stow failed pump, and install spare."
+              "title": "U.S. Spacewalk 103 begins (12:14 UTC)",
+              "detail": "Crew disassembles stuck bail handle, frees jammed ammonia line into jumper box, and removes failed 780-lb pump."
             }
           ]
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "table": {
           "caption": "International Space Station Cooling Loop B anomaly and mitigation status (Dec. 21, 2026)",
           "headers": [
@@ -8788,6 +9202,14 @@
     ],
     "sources": [
       {
+        "label": "NASA ISS Blog: Second Spacewalk Begins to Replace Failed Pump Module (Dec. 27, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
+      },
+      {
+        "label": "CBS News: Spacewalkers free jammed ammonia line, successfully remove failed coolant pump (Dec. 27, 2026)",
+        "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+      },
+      {
         "label": "NASA ISS Blog: NASA \"Go\" For US Spacewalk 103 to Replace Pump Module (Dec. 26, 2026)",
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
       },
@@ -8817,7 +9239,7 @@
       }
     ],
     "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
-    "updatedAt": "2026-12-27T01:45:00Z"
+    "updatedAt": "2026-12-27T17:35:00Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
