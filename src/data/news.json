@@ -1,5 +1,359 @@
 [
   {
+    "slug": "faa-bars-us-flights-from-cuban-airspace-through-dec-29-after-strike",
+    "title": "FAA Bars U.S. Flights From Cuban Airspace Through Dec. 29 After Strike",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T17:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "FAA",
+      "Cuba",
+      "Airspace",
+      "EASA",
+      "American Airlines"
+    ],
+    "image": "/images/faa-bars-us-flights-from-cuban-airspace-through-dec-29-after-strike.jpg",
+    "imageCredit": "NASA",
+    "imageAlt": "Orbital view from the International Space Station looking across Cuba and the Caribbean at dawn",
+    "excerpt": "FAA NOTAM A0060/26 bars U.S. carriers from the Havana Flight Information Region through 14:00 UTC Dec. 29, forcing 24 American Airlines cancellations and EASA conflict-zone warnings.",
+    "keyTakeaways": [
+      "FAA emergency order A0060/26 prohibits U.S. airlines, FAA-certificated pilots, and U.S.-registered civil aircraft from operating at any altitude in the Havana FIR (MUFH) from 14:35 UTC Dec. 28 through 14:00 UTC Dec. 29, 2026.",
+      "EASA issued Conflict Zone Information Bulletin CZIB-2026-10 through Jan. 4, 2027, joined by UK, Canadian, French, and Mexican aviation advisories warning of air-defense and misidentification risks.",
+      "American Airlines canceled 24 Cuba flights, Delta scrapped its daily Miami-Havana round trip, and FlightAware logged 188 cancellations and 200 delays at Miami International Airport by 11:40 a.m. ET."
+    ],
+    "body": [
+      "The Federal Aviation Administration prohibited U.S. commercial operators and U.S.-registered civil aircraft from entering Cuban airspace at any altitude on Monday, Dec. 28, hours after U.S. military airstrikes targeted naval and drone facilities in Havana. The emergency order, published as NOTAM A0060/26 replacing an earlier notice A0059/26, covers the entire Havana Flight Information Region (MUFH) from surface to unlimited altitude between 14:35 UTC on Dec. 28 and 14:00 UTC on Dec. 29.",
+      "Issued under 49 U.S.C. 40113(a), 44701(a)(5), and 46105(c), the FAA notice cites safety-of-flight risks tied to ongoing military activity. Flightradar24 reported that Cuban authorities had not closed their own airspace, but aviation regulators across North America and Europe moved quickly to keep commercial traffic out. The European Union Aviation Safety Agency published Conflict Zone Information Bulletin CZIB-2026-10 valid through Jan. 4, 2027, warning that heightened Cuban air-defense alerts create a high risk of miscalculation or misidentification.",
+      "National aviation authorities in the United Kingdom, Canada, France, and Mexico issued parallel notices on Dec. 28. UK NOTAM V0040/26 and French NOTAM F2654/26 advise operators to stay out of FIR Havana through Jan. 4, while Canadian NOTAM H8300/26 runs through Dec. 31. German flag carrier Lufthansa suspended overflights through Havana airspace for at least 24 hours as a precaution, CBS News reported citing Reuters.",
+      "The sudden closure disrupted Caribbean and South Florida airline schedules during a broader U.S. winter storm. American Airlines canceled 24 flights to and from Cuba, rerouted airborne aircraft around the restricted zone, and waived rebooking fees for Cuba as well as Caracas, Venezuela, Ocho Rios, Jamaica, and Tulum, Mexico. Delta Air Lines canceled its daily Miami-Havana round trip and warned passengers of longer flight times and delays on Caribbean routes, while Southwest Airlines said it was complying with the restrictions for its daily Tampa-Cuba service.",
+      "At Miami International Airport, FlightAware recorded roughly 188 canceled flights and 200 delays as of 11:40 a.m. ET, while 14 flights headed into Havana's Jose Marti International Airport, or nearly 80 percent of scheduled arrivals, were canceled. Airport officials said the airspace limits also slowed baggage delivery and stretched passenger rebooking queues. Nationwide, FlightAware tracked 934 U.S. flight cancellations and nearly 2,700 delays by 11:50 a.m. ET as the airspace reroutes compounded storm disruptions. Readers tracking defense operations behind the closure can follow our Defense Programs coverage for updates on the Havana strike."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "International airspace restrictions covering Havana FIR (MUFH) issued Dec. 28, 2026 (Flightradar24)",
+          "headers": [
+            "Authority",
+            "Notice ID",
+            "Validity (UTC)",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "U.S. FAA",
+              "NOTAM A0060/26",
+              "Dec. 28 14:35 to Dec. 29 14:00",
+              "Prohibits U.S. carriers and aircraft at all altitudes (SFC-UNL)"
+            ],
+            [
+              "EU EASA",
+              "CZIB-2026-10",
+              "Dec. 28 to Jan. 4, 2027",
+              "Recommends EU operators avoid MUFH at all flight levels"
+            ],
+            [
+              "UK CAA",
+              "NOTAM V0040/26",
+              "Dec. 28 09:00 to Jan. 4 09:00",
+              "Recommends UK operators not enter MUFH (anti-aircraft risk)"
+            ],
+            [
+              "Transport Canada",
+              "NOTAM H8300/26",
+              "Dec. 28 09:09 to Dec. 31 23:59",
+              "Recommends Canadian operators stay out of MUFH"
+            ],
+            [
+              "France DGAC",
+              "NOTAM F2654/26",
+              "Dec. 28 11:45 to Jan. 4 23:59",
+              "Requests French carriers not enter MUFH (incl. codeshares)"
+            ],
+            [
+              "Mexico AFAC",
+              "NOTAM B6241/26",
+              "Dec. 28 13:01 to Dec. 28 19:00",
+              "Advisory referencing FAA NOTAM A0059/26 for risk assessment"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Considering the US strikes and the overall high level of tensions, Cuba is likely to maintain elevated alert levels for its air force and air defence units nationwide, particularly in light of the potential for further ad hoc military actions. Consequently, the risk of miscalculation and/or misidentification is assessed as high within FIR Habana (MUFH).",
+          "attribution": "European Union Aviation Safety Agency (EASA)",
+          "role": "Conflict Zone Information Bulletin CZIB-2026-10, Dec. 28, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Flightradar24 Blog: Airspace restrictions in place following US strikes on Cuba (Dec. 28, 2026)",
+        "url": "https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/"
+      },
+      {
+        "label": "CBS News: American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes (Dec. 28, 2026)",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/iss072e420661"
+  },
+  {
+    "slug": "northstar-pulls-c41m-forecast-as-canada-halts-space-tracking-orders",
+    "title": "NorthStar Pulls C$41M Forecast as Canada Halts Space-Tracking Orders",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T17:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "NorthStar",
+      "Space Domain Awareness",
+      "Canada",
+      "DND",
+      "Satellites"
+    ],
+    "image": "/images/northstar-pulls-c41m-forecast-as-canada-halts-space-tracking-orders.jpg",
+    "imageCredit": "NASA/Alex Gerst",
+    "imageAlt": "Earth observation photograph from the International Space Station showing cloud formations and horizon in low Earth orbit",
+    "excerpt": "Montreal space-tracking firm NorthStar Earth & Space withdrew its C$41M revenue forecast and issued a going-concern warning after Canada's 3 CSD halted call-ups with C$25.5M unpaid.",
+    "keyTakeaways": [
+      "Public Services and Procurement Canada notified NorthStar that the Royal Canadian Air Force's 3 Canadian Space Division will issue no further call-ups in the fiscal year ending March 31, 2027.",
+      "NorthStar disclosed C$25.5 million in unpaid 3 CSD invoices as of Dec. 17, withdrew its C$41 million (US$30 million) FY2026 revenue forecast, and warned it may not continue as a going concern.",
+      "NorthStar shares fell 76.4 percent on the Toronto Stock Exchange to C$0.465 on Dec. 21, cutting its market value to roughly C$19 million just two months after going public."
+    ],
+    "body": [
+      "NorthStar Earth & Space Enterprises has withdrawn its C$41 million (US$30 million) full-year 2026 revenue guidance and issued a going-concern warning after Canada's defense department halted new orders for its orbital tracking services. In a Dec. 21 disclosure, the Montreal-based space domain awareness company (TSX and NYSE American: NSTR) said Public Services and Procurement Canada informed it that the Royal Canadian Air Force's 3 Canadian Space Division (3 CSD) does not intend to issue further call-ups under its National Master Standing Offer during the federal fiscal year ending March 31, 2027.",
+      "The freeze exposes extreme customer concentration for the newly public satellite tracking firm. According to NorthStar's release and SpaceQ reporting, 3 CSD accounted for substantially all of the company's revenue in the third quarter ended Sept. 30, 2026, representing roughly 98 percent of its C$17.2 million quarterly top line, and was expected to drive nearly all fourth-quarter revenue. Non-Canadian work for customers including the U.S. Space Force's Joint Commercial Operations and the European Space Agency generated about C$356,000 in the third quarter.",
+      "NorthStar also reported that approximately C$25.5 million for services already delivered to 3 CSD remained unpaid as of Dec. 17, net of a C$5.3 million payment received in October. Roughly C$13.5 million of the unpaid balance sat in accounts receivable as of Sept. 30, implying about C$12 million in additional unpaid fourth-quarter work. By comparison, NorthStar booked C$25.6 million in total revenue across the first nine months of 2026, meaning the overdue Canadian defense balance equals nearly its entire nine-month revenue and 62.2 percent of the full-year forecast it just withdrew.",
+      "Investors reacted sharply to the material-change announcement. SpaceQ reported that NorthStar shares closed Dec. 21 at C$0.465 on the Toronto Stock Exchange, down 76.4 percent from the prior Friday's close of C$1.97, valuing the company at roughly C$19 million on trading volume of 87,800 shares versus a daily average of about 870. The drop came barely six weeks after management stated in Nov. 12 third-quarter filings that existing cash, including October public-listing proceeds, would fund operations for at least 12 months.",
+      "Under the National Master Standing Offer running from Sept. 1, 2025 through Aug. 31, 2027, federal agencies set pre-negotiated terms but commit zero funding until individual call-ups are issued. NorthStar said it is assessing its legal and contractual rights to recover the C$25.5 million balance while pursuing talks with Ottawa, replacement revenue, and emergency financing. Readers monitoring orbital congestion and active spacecraft catalogs can inspect live station telemetry on our Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "NorthStar Earth & Space financial exposure to 3 Canadian Space Division (Dec. 21, 2026 release & SpaceQ)",
+          "headers": [
+            "Metric",
+            "Figure",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Withdrawn FY2026 revenue forecast",
+              "C$41.0M (US$30M)",
+              "Pulled Dec. 21 after 3 CSD halted FY26-27 call-ups"
+            ],
+            [
+              "Unpaid 3 CSD invoices (as of Dec. 17)",
+              "C$25.5M",
+              "C$13.5M in Q3 AR plus ~C$12M Q4; net of C$5.3M paid Oct."
+            ],
+            [
+              "9M 2026 total revenue",
+              "C$25.6M",
+              "Q3 revenue was C$17.2M (~98% from 3 CSD)"
+            ],
+            [
+              "Q3 non-Canadian revenue",
+              "~C$356,000",
+              "Includes U.S. Space Force JCO and ESA work"
+            ],
+            [
+              "TSX share close (Dec. 21)",
+              "C$0.465 (-76.4%)",
+              "Down from C$1.97; implied market cap ~C$19M"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Unless the Company is able, in the near term, to collect amounts owing for services delivered, secure replacement revenue or obtain additional financing, it may not have sufficient liquidity to meet its obligations as they become due, may be required to significantly curtail its operations and may not be able to continue its activities as a going concern.",
+          "attribution": "NorthStar Earth & Space Enterprises, Inc.",
+          "role": "Corporate disclosure, Dec. 21, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NorthStar Earth & Space: Provides Update on Call-Ups from 3 Canadian Space Division (Dec. 21, 2026)",
+        "url": "https://northstar-data.com/northstar-earth-space-provides-update-on-call-ups-from-3-canadian-space-division/"
+      },
+      {
+        "label": "SpaceQ: NorthStar issues cash warning as Canadian defence orders stop (Dec. 21, 2026)",
+        "url": "https://spaceq.ca/northstar-canadian-defence-orders-stop/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/iss040e017398"
+  },
+  {
+    "slug": "navair-awards-general-atomics-sole-source-fy27-fy32-mq-9-support-deal",
+    "title": "NAVAIR Awards General Atomics Sole-Source FY27-FY32 MQ-9 Support Deal",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T17:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "General Atomics",
+      "MQ-9 Reaper",
+      "NAVAIR",
+      "USMC",
+      "USAF"
+    ],
+    "image": "/images/navair-awards-general-atomics-sole-source-fy27-fy32-mq-9-support-deal.jpg",
+    "imageCredit": "NASA/Ken Ulbrich",
+    "imageAlt": "General Atomics MQ-9 Predator B aircraft taking off during a NASA Armstrong flight test",
+    "excerpt": "NAVAIR PMA-266 awarded General Atomics sole-source BOA/IDIQ N0001927G1005 spanning FY2027 through FY2032 to sustain U.S. Marine Corps and Air Force MQ-9 Reaper fleets.",
+    "keyTakeaways": [
+      "NAVAIR's Multi-Mission Tactical Unmanned Air Systems Program Office (PMA-266) awarded sole-source BOA and IDIQ contract N0001927G1005 to General Atomics Aeronautical Systems on Dec. 22, 2026.",
+      "The six-year vehicle covers FY2027 through FY2032 for both the U.S. Marine Corps MUX MALE program and U.S. Air Force MQ-9 Reaper air vehicles, payloads, and ground control stations.",
+      "NAVAIR did not publish a dollar ceiling in the award notice, citing 10 U.S.C. 2304(c)(1) and FAR 6.302-1 because General Atomics owns the MQ-9 design and technical data."
+    ],
+    "body": [
+      "Naval Air Systems Command has awarded General Atomics Aeronautical Systems a sole-source Basic Ordering Agreement and indefinite-delivery, indefinite-quantity contract covering six fiscal years of MQ-9 Reaper sustainment and modifications. According to a Dec. 22 federal award notice (N0001927G1005) issued by NAVAIR's Multi-Mission Tactical Unmanned Air Systems Program Office (PMA-266) at Patuxent River, Maryland, the vehicle spans FY2027 through FY2032 and supports both U.S. Marine Corps and U.S. Air Force requirements.",
+      "The agreement anchors ongoing support for the Marine Air Ground Task Force Unmanned Aircraft Systems Expeditionary Medium Altitude Long Endurance (MUX MALE) family of systems alongside Air Force MQ-9 operations. Work will be performed out of General Atomics' Poway, California headquarters under NAICS code 336411 for aircraft manufacturing. NAVAIR did not disclose a ceiling dollar value in the public BOA notice, which establishes pre-negotiated ordering terms for subsequent task orders.",
+      "Scope under the BOA covers materials, spares, support equipment, training, engineering change orders and proposals, integrated logistics support, and diminishing manufacturing sources and material shortages (DMSMS) management. It also encompasses air vehicle, payload, and ground control station modifications, software and networking updates, and flight services including mishap reach-back, field support, and airworthiness flight clearances.",
+      "NAVAIR justified the non-competitive award under 10 U.S.C. 2304(c)(1) and FAR 6.302-1, which permit sole-source contracting when only one responsible source can satisfy agency requirements. Because General Atomics designed, developed, and integrates the MQ-9 airframe and mission systems, the Navy concluded no competing vendor holds the proprietary technical data needed to maintain fleet readiness on schedule.",
+      "The multi-year sustainment framework follows General Atomics' mid-December move to reopen its MQ-9 production line with roughly $600 million in orders and Block 10 upgrade plans, even as the Air Force and Defense Innovation Unit evaluate seven firms for a next-generation MQ-9 successor. Readers can compare unmanned-systems and prime contractor spending on our Defense Primes dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "NAVAIR FY27-FY32 MQ-9 Reaper BOA/IDIQ award summary (HigherGov / SAM.gov notice N00019-26-RFPREQ-WPM266-0065)",
+          "headers": [
+            "Field",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Awardee",
+              "General Atomics Aeronautical Systems, Inc. (Poway, CA)"
+            ],
+            [
+              "Award ID",
+              "N0001927G1005 (posted Dec. 22, 2026)"
+            ],
+            [
+              "Contracting Office",
+              "NAVAIR DPAE Marine Corps Aviation, PMA-266 (Patuxent River, MD)"
+            ],
+            [
+              "Vehicle & Period",
+              "Sole-source BOA / IDIQ spanning FY2027-FY2032 (ceiling undisclosed)"
+            ],
+            [
+              "Supported Services",
+              "U.S. Marine Corps (MUX MALE) and U.S. Air Force MQ-9 Reaper fleets"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "GA-ASI is the sole designer, developer, manufacturer, and integrator of the MQ-9 Reaper Unmanned Aircraft System (UAS), and therefore is the only contractor with the requisite knowledge, experience, and technical data that can meet the Government's requirements on a timely basis and in a cost-effective manner.",
+          "attribution": "Naval Air Systems Command (PMA-266)",
+          "role": "Award Notice N00019-26-RFPREQ-WPM266-0065, Dec. 22, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HigherGov / SAM.gov: FY27-FY32 Basic Ordering Agreement (BOA) for MQ-9 Reaper Support, Award N0001927G1005 (Dec. 22, 2026)",
+        "url": "https://www.highergov.com/contract-opportunity/fy27-fy32-basic-orde-n00019-26-rfpreq-wpm266-0065-award-n0001927g1005-general-atomics-aeronautical-systems-inc-378b1/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/AFRC2018-0127-12"
+  },
+  {
+    "slug": "pakistan-clears-265m-for-paksat-2-comsat-and-5-ton-satellite-plant",
+    "title": "Pakistan Clears $265M for PakSat-2 Comsat and 5-Ton Satellite Plant",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T17:28:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Pakistan",
+      "SUPARCO",
+      "PakSat-2",
+      "Satellites",
+      "GEO"
+    ],
+    "image": "/images/pakistan-clears-265m-for-paksat-2-comsat-and-5-ton-satellite-plant.jpg",
+    "imageCredit": "NASA/Debora McCallum",
+    "imageAlt": "Engineers working on spacecraft hardware inside a NASA Goddard Space Flight Center cleanroom",
+    "excerpt": "Pakistan's ECNEC approved Rs 73.35 billion ($265M) for SUPARCO's 2029 PakSat-2 geostationary communications satellite and a domestic assembly plant for spacecraft up to 5 metric tons.",
+    "keyTakeaways": [
+      "Pakistan's Executive Committee of the National Economic Council (ECNEC) approved Rs 73.35 billion (about $265 million) on Dec. 24 for two SUPARCO space infrastructure programs.",
+      "PakSat-2 receives Rs 36.60 billion (98 percent foreign-exchange component) for a 2029 geostationary launch with a 15-year design life to replace PakSat-1R and back up PakSat-MM1.",
+      "The revised Pakistan Space Centre gets Rs 36.75 billion in domestic funding for completion by June 2030 to assemble, integrate, and test satellites up to 5 metric tons after Chinese loan talks stalled."
+    ],
+    "body": [
+      "Pakistan's Executive Committee of the National Economic Council (ECNEC), chaired by Deputy Prime Minister Ishaq Dar, has approved Rs 73.35 billion (approximately $265 million) for two flagship space programs managed by the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO). Announced in a Dec. 24 government statement and detailed by Arab News Pakistan and defense outlet Quwa, the package funds a replacement geostationary communications satellite and a domestic satellite manufacturing center.",
+      "Under the first project, ECNEC cleared Rs 36.60 billion for the PakSat-2 satellite system, slated for launch in 2029 with a 15-year operational lifespan. PakSat-2 will replace the aging PakSat-1R spacecraft in geostationary orbit and serve as an in-orbit backup to PakSat-MM1, supported by a primary ground station in Lahore and a secondary station in Karachi. Islamabad will fund the program through its federal Public Sector Development Programme, with Rs 35.77 billion, or nearly 98 percent of the total, allocated to foreign-exchange procurement.",
+      "The second approval directs Rs 36.75 billion to the revised Pakistan Space Centre (PSC), scheduled for completion by June 2030. Once operational, the facility is intended to give SUPARCO indigenous capability to develop, manufacture, assemble, integrate, and test satellites weighing up to five metric tons, as well as qualify individual spacecraft components and materials for spaceflight conditions.",
+      "The revised financing structure marks a shift away from external debt. Quwa, citing The Express Tribune, reported that work on the center's technical infrastructure had previously stalled because Islamabad was unable to finalize a Chinese concessional loan intended to cover 85 percent of contracts with Chinese suppliers. ECNEC has now authorized the project to proceed without foreign financial assistance.",
+      "The dual approvals extend Pakistan's broader orbital expansion following its first astronaut mission in November 2026 and its stated plans to deploy a Pakistani-built lunar rover around 2028. Readers following global geostationary and low-Earth-orbit spacecraft deployments can monitor upcoming flights on our Launches tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Pakistan ECNEC space project approvals (Dec. 24, 2026 government statement via Arab News & Quwa)",
+          "headers": [
+            "Program",
+            "Approved Budget",
+            "Target Date",
+            "Key Specifications & Financing"
+          ],
+          "rows": [
+            [
+              "PakSat-2 Satellite System",
+              "Rs 36.60B (~$132M)",
+              "2029 launch",
+              "GEO comsat, 15-yr life, replaces PakSat-1R; 98% FX component (Rs 35.77B); Lahore/Karachi ground stations"
+            ],
+            [
+              "Pakistan Space Centre (PSC)",
+              "Rs 36.75B (~$133M)",
+              "June 2030",
+              "Indigenous AIT & component testing for satellites up to 5 metric tons; domestically financed via PSDP"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The project envisages the establishment of a state-of-the-art satellite development and manufacturing facility to strengthen Pakistan's indigenous capabilities in satellite manufacturing, assembly, integration and testing.",
+          "attribution": "Government of Pakistan (ECNEC)",
+          "role": "Official project approval statement, Dec. 24, 2026 (via Arab News Pakistan)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Arab News Pakistan: Pakistan approves new space projects to expand domestic satellite capabilities (Dec. 24, 2026)",
+        "url": "https://www.arabnews.pk/pakistan/pakistan-approves-new-space-projects-to-expand-domestic-satellite-capabilities-3010948"
+      },
+      {
+        "label": "Quwa: Pakistan Approves Rs73.35 Billion for PakSat-2 and a Satellite Manufacturing Facility (Dec. 2026)",
+        "url": "https://quwa.org/pakistan-defence-news/pakistan-approves-rs73-35-billion-for-paksat-2-and-a-satellite-manufacturing-facility/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/GSFC_20170915_2017-26239_040"
+  },
+  {
     "slug": "tu-wien-students-hack-starlink-dish-remotely-spacex-paid-100000-bounty",
     "title": "TU Wien Students Hack Starlink Dish Remotely, Win $100,000 SpaceX Bounty",
     "category": "Satellites & Orbital Ops",
