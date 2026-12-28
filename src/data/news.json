@@ -1,5 +1,390 @@
 [
   {
+    "slug": "south-korea-starts-nuclear-submarine-design-ahead-of-us-fuel-talks",
+    "title": "South Korea Starts Nuclear Submarine Design Ahead of U.S. Fuel Talks",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T23:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "South Korea",
+      "Nuclear Submarine",
+      "Jang Bogo N",
+      "U.S. Alliance",
+      "Naval Defense"
+    ],
+    "image": "/images/south-korea-starts-nuclear-submarine-design-ahead-of-us-fuel-talks.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Dark steel attack submarine hull under construction inside a modern dry dock facility at twilight",
+    "excerpt": "President Lee Jae Myung says South Korea is securing funding and starting detailed design work for its Jang Bogo N nuclear-powered submarine while negotiating U.S. uranium fuel supply.",
+    "keyTakeaways": [
+      "South Korean President Lee Jae Myung announced on Dec. 26 that Seoul has begun securing funding and detailed design work for a domestically built nuclear-powered submarine.",
+      "South Korea must obtain enriched uranium from the United States under a bilateral nuclear agreement, and working-level talks between Seoul and Washington are set to resume.",
+      "Unveiled in May 2026 as the Jang Bogo N program, the effort targets launching the first submarine in the mid-2030s and entering operational service in the late 2030s."
+    ],
+    "body": [
+      "South Korea has begun securing funding and initiating detailed design work for its first domestically built nuclear-powered submarine, President Lee Jae Myung announced in a Dec. 26 social media post, as Seoul prepares to resume working-level talks with Washington over enriched uranium fuel supplies. Reported by Reuters and Anadolu Agency, the move advances the Jang Bogo N program unveiled in May 2026 to counter North Korea's development of nuclear-powered submarines and submarine-launched ballistic missiles.",
+      "Because South Korea's bilateral nuclear cooperation agreement with the United States restricts domestic enrichment for naval propulsion, Seoul must secure enriched uranium fuel from Washington to operate the class. Lee and U.S. President Donald Trump agreed in October 2025 under a broader trade and security framework for South Korea to proceed with the nuclear-powered submarine project. Following a leaders' meeting earlier in December 2026, both governments agreed to restart working-level technical consultations on fuel supply procedures.",
+      "Lee emphasized that South Korean shipbuilders possess the domestic industrial base and engineering capability required to construct the hull and non-nuclear systems independently, while framing the submarine program as a cornerstone of allied burden-sharing. Under the government's current roadmap, South Korea aims to launch the lead Jang Bogo N hull in the mid-2030s and bring the vessel into operational service by the late 2030s.",
+      "The program builds on South Korea's existing KSS-III conventional diesel-electric submarine industrial base, led by domestic yards such as Hanwha Ocean and HD Hyundai Heavy Industries, which have scaled vertical-launch ballistic missile integration and high-capacity submarine hull fabrication. Moving into detailed design signals that Seoul is committing multi-year defense budget allocations ahead of formal reactor fuel clearances from Washington.",
+      "Negotiations over fuel enrichment levels, nonproliferation safeguards, and International Atomic Energy Agency oversight will set the pace for reactor integration in 2027. Readers can track allied naval prime contractors and defense budgets in AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "South Korea Jang Bogo N Nuclear Submarine Roadmap",
+          "items": [
+            {
+              "date": "Oct. 2025",
+              "title": "U.S.-South Korea Framework Agreement",
+              "detail": "President Lee Jae Myung and President Donald Trump agree for Seoul to proceed with a nuclear-powered submarine under a trade and security pact."
+            },
+            {
+              "date": "May 2026",
+              "title": "Jang Bogo N Program Unveiled",
+              "detail": "South Korea formally introduces the Jang Bogo N initiative to develop domestically built nuclear-powered attack submarines."
+            },
+            {
+              "date": "Dec. 26, 2026",
+              "title": "Budgeting and Detailed Design Begin",
+              "detail": "Lee confirms Seoul has started securing funding and detailed design work while resuming working-level U.S. enriched uranium talks."
+            },
+            {
+              "date": "Mid-2030s",
+              "title": "Target Lead Hull Launch",
+              "detail": "Seoul targets launching its first domestically constructed nuclear-powered submarine."
+            },
+            {
+              "date": "Late 2030s",
+              "title": "Target Operational Deployment",
+              "detail": "First Jang Bogo N submarine planned to enter active Republic of Korea Navy service."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We have already begun the construction process. We are now securing the budget and beginning detailed design work as part of that process.",
+          "attribution": "Lee Jae Myung",
+          "role": "President of South Korea (Dec. 26, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baird Maritime (via Reuters)",
+        "url": "https://www.bairdmaritime.com/security/naval/naval-submersibles/south-korea-kicks-off-design-work-for-nuclear-powered-submarine"
+      },
+      {
+        "label": "Anadolu Agency",
+        "url": "https://www.aa.com.tr/en/asia-pacific/south-korea-begins-process-of-building-nuclear-powered-submarine-president/4171555"
+      }
+    ]
+  },
+  {
+    "slug": "us-navy-awards-reconcraft-38-87m-deal-for-two-danish-patrol-craft",
+    "title": "U.S. Navy Awards ReconCraft $38.87M Deal for Two Danish Patrol Craft",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T23:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "U.S. Navy",
+      "ReconCraft",
+      "Denmark",
+      "FMS",
+      "NATO",
+      "Special Operations"
+    ],
+    "image": "/images/us-navy-awards-reconcraft-38-87m-deal-for-two-danish-patrol-craft.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Stealthy matte-gray maritime special operations combatant craft slicing through cold North Atlantic waters at dawn",
+    "excerpt": "Oregon shipbuilder ReconCraft wins a $38.87 million U.S. Navy FMS modification to build two Combatant Craft Medium vessels for Denmark, with a third-hull option raising value to $45.43 million.",
+    "keyTakeaways": [
+      "The U.S. Navy awarded Oregon-based ReconCraft a $38,872,898 firm-fixed-price Foreign Military Sales modification on Dec. 21 for two Combatant Craft Medium (CCM) vessels for Denmark.",
+      "An option for a third CCM vessel would increase the cumulative contract ceiling to $45,426,620, with 98.8% of the work performed in Clackamas, Oregon, through December 2030.",
+      "The acquisition follows Denmark assuming command of NATO's Special Operations Component Command North West at Aalborg Air Base in July 2026 for Arctic and North Atlantic operations."
+    ],
+    "body": [
+      "The U.S. Navy has awarded Oregon shipbuilder ReconCraft a $38,872,898 firm-fixed-price Foreign Military Sales (FMS) contract modification to build and deliver two Combatant Craft Medium (CCM) special operations vessels for Denmark, according to contract details reported on Dec. 28 by Baird Maritime and Army Recognition. The Dec. 21 modification covers the two high-speed craft alongside associated mission equipment, crew training, engineering services, and logistics support.",
+      "The contract includes a priced option for a third Combatant Craft Medium vessel that, if exercised, would lift the cumulative award value to $45,426,620, expanding Denmark's planned fleet by 50% for roughly $6.55 million in incremental funding. Under the Navy's workshare breakdown, 98.8% of contract work will be performed at ReconCraft's recently expanded shipyard in Clackamas, Oregon, with the remaining 1.2% executed in Denmark. Completion is scheduled for December 2030.",
+      "Operated by U.S. Naval Special Warfare forces and previously procured by Norway, the semi-enclosed CCM is built to insert and extract platoon-sized special operations teams over extended distances in contested coastal and littoral waters. According to U.S. Special Operations Command's 2026 Fact Book, primary mission profiles include maritime mobility, assured access, heavy payload delivery, and intelligence, surveillance, and reconnaissance (ISR). Published Norwegian defense specifications cite an operational range of roughly 600 nautical miles (1,111 km), seating for up to 23 personnel, and a payload capacity near five metric tons.",
+      "Copenhagen's procurement aligns with a broader expansion of Danish maritime security commitments across NATO's northern flank. In July 2026, Denmark assumed leadership of NATO's Special Operations Component Command North West from Norway, operating from Aalborg Air Base to plan and coordinate allied special operations across the Arctic and North Atlantic. Denmark also announced plans in October 2025 to establish a dedicated Arctic incident-response unit under Danish Special Operations Command.",
+      "By standardizing on the same U.S.-built CCM platform already fielded by U.S. Navy SEALs and Norway, Denmark gains shared logistics, tactics, and interoperability across allied northern maritime commands through the 2030s. Readers can follow U.S. naval defense contractors and FMS programs in AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Navy FMS Contract Modification for Denmark CCM Vessels",
+          "headers": [
+            "Contract Field",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Prime Contractor",
+              "ReconCraft (Clackamas, Oregon)"
+            ],
+            [
+              "Contract Type",
+              "Firm-fixed-price FMS modification (awarded Dec. 21, 2026)"
+            ],
+            [
+              "Base Award Value",
+              "$38,872,898 (2 CCM vessels, equipment, training, logistics)"
+            ],
+            [
+              "Ceiling With Option",
+              "$45,426,620 (adds 3rd CCM vessel for ~$6.55M)"
+            ],
+            [
+              "Workshare & Completion",
+              "98.8% Clackamas, OR / 1.2% Denmark; completion Dec. 2030"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Combatant Craft Medium (CCM) Baseline Profile",
+          "headers": [
+            "Parameter",
+            "Specification / Role"
+          ],
+          "rows": [
+            [
+              "Core Missions (USSOCOM)",
+              "Maritime mobility, assured access, payload delivery, ISR"
+            ],
+            [
+              "Estimated Range",
+              "~600 nautical miles (1,111 km)"
+            ],
+            [
+              "Personnel Capacity",
+              "Up to 23 special operations personnel"
+            ],
+            [
+              "Payload Capacity",
+              "Approximately 5 metric tons"
+            ],
+            [
+              "Allied Operators",
+              "United States, Norway, Denmark (on order)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baird Maritime",
+        "url": "https://www.bairdmaritime.com/security/naval/naval-ships/reconcraft-denmark-special-operations-craft"
+      },
+      {
+        "label": "Army Recognition",
+        "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-awards-reconcraft-38-87-million-to-supply-denmark-with-two-combatant-craft-medium-vessels"
+      }
+    ]
+  },
+  {
+    "slug": "indramind-buys-four-graphext-ai-software-products-for-defense-analytics",
+    "title": "IndraMind Buys Four Graphext AI Software Products for Defense Analytics",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T23:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Indra",
+      "IndraMind",
+      "Graphext",
+      "Defense AI",
+      "M&A",
+      "Europe"
+    ],
+    "image": "/images/indramind-buys-four-graphext-ai-software-products-for-defense-analytics.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "High-security European defense operations center showing dark illuminated network graph visualizations on wide glass monitors",
+    "excerpt": "Spanish defense and space group Indra's sovereign AI unit IndraMind agrees to acquire four software products, IP, and engineering staff from Madrid startup Graphext for defense intelligence.",
+    "keyTakeaways": [
+      "IndraMind, the sovereign AI subsidiary of Spanish defense and space prime Indra Group, announced on Dec. 28 an agreement to acquire the technology assets and IP of Madrid startup Graphext.",
+      "The undisclosed asset purchase covers four software products (Graphext, Datoflow, Datocat, and Achent) plus specialized engineering staff, while leaving Graphext's corporate entity separate.",
+      "Indra launched IndraMind in October 2025 with over EUR 300 million in revenue and 3,000 staff as part of a broader defense, cyber, and space push alongside Hispasat's EUR 1.6 billion IRIS2 role."
+    ],
+    "body": [
+      "IndraMind, the sovereign artificial intelligence subsidiary of Spanish defense and space group Indra, has agreed to acquire the technology assets, intellectual property, and specialized product engineering staff of Madrid data-analytics startup Graphext, the company announced on Dec. 28. Neither side disclosed the purchase price. Structured as an asset acquisition rather than a corporate buyout, the deal folds four software platforms into IndraMind's national security, intelligence, and defense portfolio.",
+      "According to Indra's announcement and reporting from Europa Press and The Next Web, the transaction transfers full ownership of four products: Graphext, Datoflow, Datocat, and Achent, along with associated codebases, documentation, and industrial property rights. Founded by Victoriano Izquierdo and Miguel Canton, Graphext raised a $4.6 million seed round in 2023 and built no-code visual analytics software that combines graph analytics, natural language processing, generative AI, and agentic AI architectures to map relationships across structured and unstructured datasets.",
+      "Indra stated that integrating Graphext's visual mapping and agentic workflows will accelerate IndraMind's roadmap for cognitive superiority, allowing analysts to parse fragmented multi-source intelligence faster during critical infrastructure, homeland security, and military operations. The capabilities will be deployed both inside IndraMind's core sovereign AI platform and as standalone intelligence applications for governments and large enterprises.",
+      "Indra formally launched IndraMind in October 2025 as a dedicated European sovereign AI business, starting with more than EUR 300 million in baseline revenue and 3,000 staff focused on defense, cybersecurity, and cyber-resilient command environments. The Graphext deal follows Indra's recent industrial partnerships across European defense and space, including a Dec. 18 land-defense partnership expansion with Rheinmetall and a EUR 1.6 billion role for its satellite arm Hispasat in the European Union's IRIS2 multi-orbit constellation.",
+      "European defense primes have stepped up targeted acquisitions of domestic AI and software startups throughout 2026 to keep sensitive intelligence processing inside sovereign European clouds. Readers can track global defense prime revenues and consolidation trends in AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "IndraMind Acquisition of Graphext Technology Assets",
+          "headers": [
+            "Deal Component",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Buyer",
+              "IndraMind (sovereign AI subsidiary of Indra Group)"
+            ],
+            [
+              "Transaction Type",
+              "Technology asset, IP, and specialized staff purchase (price undisclosed)"
+            ],
+            [
+              "Software Products Acquired",
+              "Graphext, Datoflow, Datocat, Achent"
+            ],
+            [
+              "IndraMind Scale (Oct. 2025)",
+              "Over EUR 300M initial revenue; 3,000 staff"
+            ],
+            [
+              "Indra Space Footprint",
+              "Hispasat holds EUR 1.6B role in EU IRIS2 constellation"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "At IndraMind we have the ambition and scale to incorporate this work into the most critical decisions made by governments, institutions, and large organizations.",
+          "attribution": "Victoriano Izquierdo",
+          "role": "Co-Founder and CEO, Graphext"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Indra Group Official Release",
+        "url": "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics"
+      },
+      {
+        "label": "The Next Web",
+        "url": "https://thenextweb.com/news/indramind-acquires-graphext-assets-agentic-ai-analytics"
+      },
+      {
+        "label": "Europa Press",
+        "url": "https://www.europapress.es/economia/noticia-indramind-adquiere-activos-graphext-ampliar-capacidades-ia-agentica-analisis-datos-20261228114130.html"
+      }
+    ]
+  },
+  {
+    "slug": "hj-shipbuilding-launches-four-chamsuri-patrol-ships-after-117m-order",
+    "title": "HJ Shipbuilding Launches Four Chamsuri Patrol Ships After $117M Order",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T23:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "South Korea",
+      "HJ Shipbuilding",
+      "DAPA",
+      "Chamsuri",
+      "Naval Defense"
+    ],
+    "image": "/images/hj-shipbuilding-launches-four-chamsuri-patrol-ships-after-117m-order.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Four sleek gray high-speed coastal missile patrol ships moored beside a Busan shipyard quay under overcast coastal skies",
+    "excerpt": "South Korea's Navy and DAPA launch four upgraded 230-ton Chamsuri-class Batch-II patrol boats in Busan days after HJ Shipbuilding locked in a KRW 170.7 billion ($117M) contract for the final two hulls.",
+    "keyTakeaways": [
+      "The Republic of Korea Navy and DAPA held a launch ceremony on Dec. 28 at HJ Shipbuilding & Construction's Busan yard for four upgraded Chamsuri-class Batch-II patrol ships.",
+      "The launch follows HJ Shipbuilding's Dec. 15 contract worth KRW 170.7 billion (about $117 million) for Batch-II hulls 17 and 18, giving the yard all 18 Batch-II and all 16 Batch-I vessels.",
+      "South Korea allocated KRW 372.4 billion ($278 million) for the program in 2027, up roughly KRW 60 billion year over year, with the four newly launched ships set for delivery between July and October 2027."
+    ],
+    "body": [
+      "The Republic of Korea Navy and South Korea's Defense Acquisition Program Administration (DAPA) held a joint launch ceremony on Dec. 28 at HJ Shipbuilding & Construction's Yeongdo shipyard in Busan for four additional Chamsuri-class Batch-II high-speed patrol boats, according to Korea JoongAng Daily and Yonhap. The four 230-ton vessels are scheduled for phased delivery to the Navy between July and October 2027 following sea trials and commissioning tests.",
+      "The Busan launch comes less than two weeks after HJ Shipbuilding disclosed on Dec. 15 that it had won a KRW 170.7 billion (approximately $117 million) DAPA contract to build hulls 17 and 18, the final two ships in the PKX-B Batch-II series. That award gave HJ Shipbuilding all 18 Batch-II hulls alongside the 16 Batch-I vessels ordered between 2014 and 2019, cementing a 34-ship domestic production run for the frontline coastal defense fleet.",
+      "Tasked with guarding South Korea's contested Northern Limit Line maritime boundary, the waterjet-propelled PKX-B Batch-II patrol craft carry a 130-millimeter guided rocket launcher, a 76-millimeter naval gun, and a remote-controlled weapon station that lets crews conduct reconnaissance and engage targets from under armor. Compared with the earlier Batch-I hulls, the Batch-II configuration adds upgraded electronic warfare suites and improved anti-jamming protection to operate in contested electromagnetic environments.",
+      "Seoul has allocated KRW 372.4 billion ($278 million) for the patrol boat program in 2027, an increase of roughly KRW 60 billion from the prior year, underscoring sustained spending on littoral deterrence even as South Korea advances larger blue-water programs including its Jang Bogo N nuclear-powered submarine. Over the past five decades, HJ Shipbuilding has delivered eight guided-missile fast attack craft and 34 new high-speed patrol boats, and is now expanding from newbuild hulls into naval maintenance, repair, and overhaul (MRO) work.",
+      "The four ships launched on Dec. 28 follow the first four Batch-II vessels launched in December 2025, keeping DAPA's multi-hull annual delivery cadence on schedule through late 2027. Readers can compare global naval and aerospace contractors in AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "South Korea PKX-B (Chamsuri-Class) Patrol Boat Program Summary",
+          "headers": [
+            "Program Metric",
+            "Figure / Status"
+          ],
+          "rows": [
+            [
+              "Shipbuilder",
+              "HJ Shipbuilding & Construction (Busan)"
+            ],
+            [
+              "Batch-I Production (2014-2019)",
+              "16 vessels (all built by HJSC)"
+            ],
+            [
+              "Batch-II Total Orders",
+              "18 vessels (all built by HJSC; 34 PKX-B total)"
+            ],
+            [
+              "Final Two Hulls (17 & 18) Value",
+              "KRW 170.7 billion (~$117M; signed Dec. 15, 2026)"
+            ],
+            [
+              "2027 Government Allocation",
+              "KRW 372.4 billion ($278M), up ~KRW 60B YoY"
+            ],
+            [
+              "Dec. 28 Launch Delivery Window",
+              "4 Batch-II hulls due July to October 2027"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "HJ Shipbuilding PKX-B Chamsuri-Class Hulls Ordered by Batch",
+          "categories": [
+            "Batch-I (2014-2019)",
+            "Batch-II (Follow-On)"
+          ],
+          "series": [
+            {
+              "name": "Vessels Ordered",
+              "data": [
+                16,
+                18
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: DAPA / HJ Shipbuilding disclosures via Maeil Business Newspaper and Korea JoongAng Daily, Dec. 2026. Total PKX-B orders: 34 hulls."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Korea JoongAng Daily (via Yonhap)",
+        "url": "https://www.koreajoongangdaily.com/korea/navy-to-launch-four-more-chamsuriclass-patrol-ships-mounted-with-advanced-combat-capabilities/13042581"
+      },
+      {
+        "label": "Maeil Business Newspaper",
+        "url": "https://www.mk.co.kr/en/business/12234378"
+      }
+    ]
+  },
+  {
     "slug": "diu-offers-300000-prizes-and-2500-unit-awards-for-jet-drone-interceptors",
     "title": "DIU Launches $300,000 Prize Challenge for 600 km/h Jet-Drone Interceptors",
     "category": "Defense Programs & Contracts",
