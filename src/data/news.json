@@ -1,5 +1,248 @@
 [
   {
+    "slug": "diu-offers-300000-prizes-and-2500-unit-awards-for-jet-drone-interceptors",
+    "title": "DIU Launches $300,000 Prize Challenge for 600 km/h Jet-Drone Interceptors",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T20:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "DIU",
+      "Drone Dominance",
+      "Counter-UAS",
+      "Pentagon",
+      "Interceptors"
+    ],
+    "image": "/images/diu-offers-300000-prizes-and-2500-unit-awards-for-jet-drone-interceptors.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Compact surface-to-air interceptor launching from a portable test-range canister launcher at dusk",
+    "excerpt": "DIU opens Drone Dominance High Speed Intercept (PROJ00723), offering up to $300,000 per solution and follow-on orders for 2,500 interceptors against 600 km/h jet drones.",
+    "keyTakeaways": [
+      "DIU solicitation PROJ00723 offers up to $300,000 per selected solution that completes all live-fire test cards at Gauntlet 1, with follow-on Prototype OT awards covering up to 2,500 all-up-rounds.",
+      "Interceptors must defeat Group 3 turbojet-powered one-way attack drones flying at 500 to 600+ km/h and altitudes from 600 to 30,000 feet AGL using automated terminal guidance.",
+      "Solution submissions are due Jan. 22, 2027 at 23:59 ET, with cost-per-kill modeled at a sustained 100-unit-per-month production rate reachable within two months of award."
+    ],
+    "body": [
+      "The Defense Innovation Unit has opened the first round of its Drone Dominance High Speed Intercept Prize Challenge (PROJ00723), offering cash prizes of up to $300,000 per solution and follow-on Prototype Other Transaction awards for up to 2,500 interceptor rounds. Run by DIU alongside the Defense Research and Prototyping Manager for Unmanned Systems (DRPM UxS), Joint Interagency Task Force 401, U.S. Army Program Executive Office Fires, the U.S. Air Force, and combatant commands, the solicitation targets mature, Technology Readiness Level 7-plus surface-to-air kinetic interceptors. Responses are due no later than Jan. 22, 2027, at 23:59 Eastern time.",
+      "The solicitation addresses a rapid shift in one-way attack drone threats away from propeller-driven systems like the 185 km/h Shahed-136 toward low-cost, turbojet-powered Group 3 drones cruising at 500 to more than 600 km/h (310 to 373 mph) and altitudes up to 30,000 feet above ground level. According to DIU's published requirements, competing systems must engage targets across an altitude envelope from 600 feet to 30,000 feet AGL, operate in low-visibility weather including cloud cover, fog, and precipitation, and defeat low-signature targets with reduced thermal and radar cross-sections. Defence Blog reported on Dec. 28 that allied and partner-nation firms, including Ukrainian developers with combat experience against Russian Geran-3, Geran-4, and Geran-5 jet drones, may enter directly or team with U.S. contractors.",
+      "Affordability and production scale sit at the center of the evaluation. DIU will score entries on cost-per-kill and total operational efficiency, requiring vendors to submit both current and National Defense Authorization Act-compliant fully burdened flyaway unit costs at a sustained production rate of 100 units per month. Competitive teams must demonstrate they can hit 100 interceptors per month within two months of contract award and comply with the Drone Dominance Supply Chain Framework Version 2 (dated July 23, 2026) as well as a forthcoming High Speed Intercept Supply Chain Framework.",
+      "To speed fielding onto existing U.S. air-defense hardware, DIU listed physical and electrical compatibility with government launchers as desirable though not mandatory. Target form factors include the Coyote M-LIDS and FS-LIDS launcher (under 145 cm in length and 25 kg launch mass), standard 70 mm Hydra 70 rocket pods used by APKWS II, VAMPIRE, EAGLS, and LAND-LGR4 (70 mm diameter and 1.95 m pod limit), and the Stinger Vehicle Universal Launcher (under 1.5 m length in 2-box or 4-box enclosures). Standalone launchers must hold multiple ready-to-fire rounds and be reloadable by a two-soldier crew without heavy machinery.",
+      "Interceptors must provide automated terminal guidance and survive contested electromagnetic and GNSS-denied environments using anti-jam datalinks and assured position, navigation, and timing backups. At the live-fire Gauntlet 1 event, systems must ingest external radar cues via standard Cursor-on-Target (CoT) or ASTERIX protocols, while software-defined radios must adhere to SOSA and MHAL open-architecture standards to prevent vendor lock. Government-furnished support at the range will include external search radar cues, tactical launcher power, and threat-emulating jammers.",
+      "According to Defence Blog, DIU expects to notify selected entrants in early February 2027 ahead of Gauntlet 1 live-fire trials in April at a government test range, with follow-on Prototype OT awards planned for May. Those OT agreements will qualify, integrate, and deliver test rounds alongside launch and fire-control kits, with priced options for continuous lot deliveries. Readers can track Pentagon prime contractors and defense budgets in AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "DIU Drone Dominance High Speed Intercept (PROJ00723) Key Requirements",
+          "headers": [
+            "Parameter",
+            "DIU Requirement",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Target Threat",
+              "500 to 600+ km/h Group 3 turbojet OWA",
+              "Includes low-RCS and reduced-thermal targets"
+            ],
+            [
+              "Altitude Envelope",
+              "600 ft to 30,000 ft AGL",
+              "Must operate in cloud cover, fog, and precipitation"
+            ],
+            [
+              "Gauntlet 1 Cash Prize",
+              "Up to $300,000 per solution",
+              "Requires completing all Gauntlet 1 live-fire test cards"
+            ],
+            [
+              "Follow-On OT Scale",
+              "Up to 2,500 all-up-rounds (AUR)",
+              "Includes launch and fire-control kits plus priced options"
+            ],
+            [
+              "Production Rate",
+              "100 units/month within 2 months",
+              "Cost-per-kill modeled at 100/month NDAA-compliant rate"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Desirable U.S. Government Launcher Fit Envelopes (PROJ00723)",
+          "headers": [
+            "Launcher Family",
+            "Max Length / Diameter",
+            "Mass / Interface"
+          ],
+          "rows": [
+            [
+              "Coyote (M-LIDS / FS-LIDS)",
+              "Length under 145 cm",
+              "Total launch mass under 25 kg; pneumatic or canister rail"
+            ],
+            [
+              "70 mm Pods (APKWS II / VAMPIRE / EAGLS / LAND-LGR4)",
+              "70 mm diameter; 1.95 m pod limit",
+              "Hydra 70 tube and electrical firing interface; folding fins"
+            ],
+            [
+              "Stinger Vehicle Universal Launcher (SVUL)",
+              "Length under 1.5 m",
+              "Standard 4-box or 2-box SVUL enclosure"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Drone Dominance High Speed Intercept Schedule",
+          "items": [
+            {
+              "date": "Jan. 22, 2027",
+              "title": "Solution Submissions Close (23:59 ET)",
+              "detail": "Complete interceptor PDFs due via DIU PROJ00723 portal."
+            },
+            {
+              "date": "Early Feb. 2027",
+              "title": "Entrant Selection Notices",
+              "detail": "Selected teams notified ahead of range integration (per Defence Blog)."
+            },
+            {
+              "date": "April 2027",
+              "title": "Gauntlet 1 Live-Fire Trials",
+              "detail": "Surface-to-air kinetic tests at a U.S. government test range for $300,000 prizes."
+            },
+            {
+              "date": "May 2027",
+              "title": "Follow-On Prototype OT Awards",
+              "detail": "Top performers eligible for Prototype OT orders of up to 2,500 all-up-rounds."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense Innovation Unit (PROJ00723)",
+        "url": "https://www.diu.mil/work-with-us/submit-solution/PROJ00723"
+      },
+      {
+        "label": "Defence Blog",
+        "url": "https://defence-blog.com/u-s-offers-300000-prizes-for-killing-jet-powered-drones/"
+      }
+    ]
+  },
+  {
+    "slug": "ukraine-codifies-edrone-baton-superstar-starlink-drone-with-80-km-range",
+    "title": "Ukraine Codifies Edrone Baton Superstar Starlink Drone With 80 km Range",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T20:29:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Starlink",
+      "Ukraine",
+      "Edrone",
+      "Satcom",
+      "Drones"
+    ],
+    "image": "/images/ukraine-codifies-edrone-baton-superstar-starlink-drone-with-80-km-range.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Tactical unmanned aerial vehicle with a flat satellite communications panel hovering over a winter steppe at dawn",
+    "excerpt": "Ukraine's Defense Ministry codifies Edrone's Starlink-equipped Baton Superstar drone with an 80 km flight range, 40 km tactical radius, and 55-minute endurance.",
+    "keyTakeaways": [
+      "Ukraine's Ministry of Defense codified Edrone's Baton Superstar unmanned aerial vehicle, clearing it for official military supply through Brave1 Market and DOT-Chain Defense.",
+      "Equipped with a SpaceX Starlink satellite communications terminal, the drone delivers an 80 km flight range, a 40 km tactical operating radius, 55-minute endurance, and a 1.5 kg payload.",
+      "Baton Superstar more than doubles the 35 km stated range of Edrone's smaller Baton Star model while relying on in-house frames, motors, propellers, and initiation boards."
+    ],
+    "body": [
+      "Ukraine has officially codified the Baton Superstar, a Starlink-equipped tactical unmanned aerial vehicle built by Ukrainian defense manufacturer Edrone, clearing the system for formal procurement and supply to the Defense Forces of Ukraine. Defender Media and UNITED24 Media reported the approval on Dec. 28, with UNITED24 Media citing Ukrainian defense outlet Militarnyi on the Ministry of Defense codification.",
+      "According to technical specifications provided by Edrone to Defender Media, the Baton Superstar achieves a maximum flight range of 80 kilometers and a tactical operating radius of 40 kilometers. The airframe can stay airborne for up to 55 minutes while carrying a payload of up to 1.5 kilograms, routing command, telemetry, and video links through an onboard SpaceX Starlink satellite communications terminal rather than line-of-sight radio links vulnerable to terrain masking and local jamming.",
+      "The new platform is a scaled-up evolution of Edrone's Baton Star drone, itself derived from the company's Baton Opto 30 base model. Company founder Viktor Yevpak told Defender Media that the earlier Baton Star kept the Baton Opto 30 frame and motors while adding a Starlink terminal, reaching a stated range of 35 kilometers. At 80 kilometers, the codified Baton Superstar more than doubles that reach by 45 kilometers, an increase of 129 percent (AerospaceQuant calculation).",
+      "Edrone builds both the Baton Star and Baton Superstar largely from components designed and manufactured in-house, including airframes, electric motors, propellers, and initiation boards. Yevpak told Defender Media that the company also plans to begin manufacturing its own flight controllers, reducing external supply-chain bottlenecks as domestic production scales.",
+      "Following Ministry of Defense codification, UNITED24 Media reported that the Baton Superstar is expected to be listed on Ukraine's Brave1 Market and DOT-Chain Defense procurement platforms so frontline units can order the system directly. The approval underscores the accelerating shift toward low Earth orbit satellite terminals on tactical unmanned systems operating well beyond conventional radio horizons. Readers can monitor low Earth orbit satellite telemetry and orbital parameters in AerospaceQuant's Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Edrone Baton Superstar vs. Baton Star Specifications",
+          "headers": [
+            "Specification",
+            "Baton Superstar",
+            "Baton Star"
+          ],
+          "rows": [
+            [
+              "Max Flight Range",
+              "80 km",
+              "35 km"
+            ],
+            [
+              "Tactical Operating Radius",
+              "40 km",
+              "Not disclosed"
+            ],
+            [
+              "Flight Endurance",
+              "Up to 55 minutes",
+              "Not disclosed"
+            ],
+            [
+              "Payload Capacity",
+              "Up to 1.5 kg",
+              "Not disclosed"
+            ],
+            [
+              "Communications Link",
+              "Starlink satcom terminal",
+              "Starlink satcom terminal"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Edrone Starlink-Equipped Drone Flight Range (km)",
+          "categories": [
+            "Baton Superstar (codified Dec. 2026)",
+            "Baton Star (prior model)"
+          ],
+          "series": [
+            {
+              "name": "Max Flight Range (km)",
+              "data": [
+                80,
+                35
+              ]
+            }
+          ],
+          "y_axis_format": "0 km",
+          "footnote": "Manufacturer-stated maximum flight ranges reported by Defender Media and UNITED24 Media, Dec. 28, 2026."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defender Media",
+        "url": "https://thedefender.media/en/2026/12/baton-superstar/"
+      },
+      {
+        "label": "UNITED24 Media",
+        "url": "https://united24media.com/defense-tech/ukraine-approves-the-baton-superstar-drone-with-starlink-and-a-40-km-tactical-radius-25634"
+      }
+    ]
+  },
+  {
     "slug": "faa-bars-us-flights-from-cuban-airspace-through-dec-29-after-strike",
     "title": "FAA Bars U.S. Flights From Cuban Airspace Through Dec. 29 After Strike",
     "category": "Space Business & Policy",
