@@ -1,5 +1,452 @@
 [
   {
+    "slug": "fcc-exempts-windracers-ultra-cargo-drones-from-foreign-uas-ban",
+    "title": "FCC Exempts Windracers ULTRA Cargo Drones From Foreign UAS Ban",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T05:35:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "FCC Public Notice DA 26-1382 removes Windracers' ULTRA MK1 and MK2 heavy-lift drones from the Covered List under a Department of War conditional approval tied to U.S. onshoring.",
+    "keyTakeaways": [
+      "The FCC Public Safety and Homeland Security Bureau issued Public Notice DA 26-1382 on December 23, 2026, exempting Windracers Limited's ULTRA MK1 and MK2 drones from the Covered List.",
+      "The Department of War conditional approval remains active indefinitely only while Windracers complies with its U.S. onshoring plan and updated product vetting.",
+      "Windracers joins 25 UAS platforms granted conditional exemptions since the FCC added all foreign-made drones and critical components to the Covered List on December 22, 2025."
+    ],
+    "sources": [
+      {
+        "label": "FCC Public Safety and Homeland Security Bureau: Public Notice DA 26-1382 (Dec. 23, 2026)",
+        "url": "https://docs.fcc.gov/public/attachments/DA-26-1382A1.txt"
+      },
+      {
+        "label": "Drone Front: US Exempts British Windracers Cargo Drones From Foreign Drone Ban (Dec. 26, 2026)",
+        "url": "https://dronefront.com/us-exempts-british-windracers-cargo-drones-from-foreign-drone-ban/"
+      },
+      {
+        "label": "The Defense Post: US Exempts British Windracers Cargo Drones From Foreign Drone Ban (Dec. 27, 2026)",
+        "url": "https://thedefensepost.com/2026/12/27/us-exempts-british-windracers-cargo-drones-from-foreign-drone-ban/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FCC Covered List UAS and robotics regulatory timeline (as of Dec. 23, 2026)",
+          "headers": [
+            "Date",
+            "FCC Action",
+            "Scope and Key Terms"
+          ],
+          "rows": [
+            [
+              "Dec. 22, 2025",
+              "DA 25-1086",
+              "Added all foreign-produced UAS and critical UAS components to the Covered List"
+            ],
+            [
+              "Jul. 21, 2026",
+              "DA 26-761",
+              "Extended Blue UAS Cleared List and Buy American exemptions to Jan. 1, 2028; removed Dec. 31, 2026 sunset for compliant Conditional Approvals"
+            ],
+            [
+              "Jul. 28, 2026",
+              "DA 26-786",
+              "Added foreign-produced power inverters and advanced robotic devices to the Covered List"
+            ],
+            [
+              "Dec. 23, 2026",
+              "DA 26-1382",
+              "Exempted Windracers ULTRA MK1/MK2, Meanwhile SAS XuP-Stacker, and Rainbow Robotics RB-Y1 under DoW Conditional Approvals"
+            ]
+          ],
+          "source": "FCC Public Notice DA 26-1382 (Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Conditional Approvals that do not reflect termination dates will remain effective indefinitely, so long as the entity that received Conditional Approval abides by the onshoring plan outlined in its Conditional Approval application and pursuant to updated vetting of the products.",
+          "attribution": "Public Safety and Homeland Security Bureau",
+          "role": "Federal Communications Commission, Public Notice DA 26-1382"
+        }
+      }
+    ],
+    "body": [
+      "The Federal Communications Commission has exempted British manufacturer Windracers Limited's ULTRA heavy-lift uncrewed aircraft systems from its Covered List restrictions on foreign-made drones, clearing both the ULTRA MK1 and ULTRA MK2 models for U.S. equipment authorization. In Public Notice DA 26-1382, released December 23, 2026 under WC Docket No. 18-89, the FCC Public Safety and Homeland Security Bureau updated the register after receiving a specific National Security Determination and Conditional Approval from the Department of War.",
+      "The December 23 update also granted conditional exemptions to two foreign-produced advanced robotic systems, Meanwhile SAS's XuP-Stacker autonomous mobile robots and Rainbow Robotics' RB-Y1 platform. All foreign-made drones and critical drone components were placed on the Covered List on December 22, 2025 under DA 25-1086, effectively blocking new FCC equipment authorizations unless the Department of War or Department of Homeland Security determines that a specific system does not pose unacceptable national security risks.",
+      "Under DA 26-1382, Windracers' exemption carries no fixed expiration date, following an earlier July 21, 2026 policy update (DA 26-761) that removed a December 31, 2026 sunset for compliant conditional approvals while extending Blue UAS Cleared List and Buy American exemptions through January 1, 2028. However, the FCC warned that any failure to comply with the U.S. onshoring plan submitted in the application, or any false statement discovered during updated vetting, could terminate the approval and return the aircraft to the Covered List. The agency did not publish details of Windracers' onshoring schedule.",
+      "According to Drone Front, Windracers' twin-engine ULTRA MK2 cargo drone carries a 200-kilogram (441-pound) payload over distances of up to 2,000 kilometers (1,243 miles). Dozens of the aircraft have been supplied to Ukraine under an agreement with the UK Ministry of Defence for resupply, intelligence collection, electronic warfare, and munition drops. Windracers stated in January 2026 that it planned to manufacture more than 100 ULTRA MK2 airframes this year at its Fareham facility in southern England, up from slightly more than 60 aircraft in 2025.",
+      "With the December 23 notice, the FCC's published appendix now lists 25 uncrewed aircraft systems and related component families holding active Conditional Approvals granted between March and December 2026. Readers can follow defense autonomy programs and contractor filings on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/fcc-exempts-windracers-ultra-cargo-drones-from-foreign-uas-ban.jpg",
+    "imageAlt": "White and gray twin-engine autonomous cargo drone with twin tail booms parked on a misty coastal airfield tarmac at dawn",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "shield-hivemind-flies-l3harris-green-wolf-ew-drones-in-live-radar-hunt",
+    "title": "Shield Hivemind Flies L3Harris Green Wolf EW Drones in Live Radar Hunt",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T05:34:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Shield disclosed that its Hivemind autonomy software flew two L3Harris Green Wolf electronic warfare drones in live air-sea trials, replanning search routes in under one second.",
+    "keyTakeaways": [
+      "Shield and L3Harris integrated Hivemind mission autonomy onto two Green Wolf launched effects and flew multiple one-hour live flights during a June 2026 air-sea exercise.",
+      "When operators shifted the search zone mid-flight, Hivemind generated a new flight route in under one second while feeding L3Harris Deceptor RF detections into the cloud-based DiSCO system.",
+      "A separate hardware-in-the-loop simulation tested four Green Wolves across two waves with a relay aircraft in a jammed environment, paving the way for joint Green Wolf and Red Wolf teams."
+    ],
+    "sources": [
+      {
+        "label": "Shield: Autonomy Meets Electronic Warfare: Hivemind on Green Wolf (Case Study)",
+        "url": "https://shield.ai/autonomy-meets-electronic-warfare-hivemind-on-green-wolf/"
+      },
+      {
+        "label": "Military AI: Shield's Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar (Dec. 27, 2026)",
+        "url": "https://militaryai.ai/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/"
+      },
+      {
+        "label": "The Defense Post: Shield's Hivemind AI Pilot Flew Green Wolf Drones in Hunt for Mock Enemy Radar (Dec. 27, 2026)",
+        "url": "https://thedefensepost.com/2026/12/27/shields-hivemind-ai-pilot-flew-green-wolf-drones-in-hunt-for-mock-enemy-radar/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Shield Hivemind and L3Harris Green Wolf test campaign summary",
+          "headers": [
+            "Test Phase",
+            "Aircraft and Architecture",
+            "Verified Outcome"
+          ],
+          "rows": [
+            [
+              "Live air-sea exercise (June 2026)",
+              "2 L3Harris Green Wolf drones with Deceptor RF payload and DiSCO cloud link",
+              "Multiple 1-hour flights locating a boat-mounted emitter; route replanned in under 1 second after mid-flight zone shift"
+            ],
+            [
+              "Hardware-in-the-loop simulation",
+              "4 Green Wolf drones in 2 waves plus 1 loitering relay aircraft in jammed airspace",
+              "Divided search zone across Wave 1, fused tracks in DiSCO, and tasked Wave 2 to unresolved emitters"
+            ],
+            [
+              "Planned next step",
+              "Green Wolf (electronic attack) paired with Red Wolf (kinetic strike) under Hivemind",
+              "Autonomous jamming route planning while keeping human operators in charge of use-of-force decisions"
+            ]
+          ],
+          "source": "Shield case study and Military AI (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Live tests with jamming require a controlled government range, and access to those ranges is limited.",
+          "attribution": "Shield",
+          "role": "Hivemind on Green Wolf Case Study"
+        }
+      }
+    ],
+    "body": [
+      "Shield, formerly known as Shield AI, disclosed in a technical case study reported by Military AI on December 27, 2026 that its Hivemind mission autonomy software flew two L3Harris Green Wolf electronic warfare drones in live search flights against a simulated enemy air-defense radar. The two companies integrated Hivemind onto Green Wolf in June 2026 and conducted multiple one-hour live flights later that month during a multi-domain air-and-sea military exercise, though Shield did not identify the exercise name or participating military unit.",
+      "Green Wolf is an electronic warfare launched effect in L3Harris's Wolf Pack family designed to detect, locate, and disrupt enemy air-defense radars ahead of crewed strike aircraft. During the live trial, soldiers launched the aircraft from an expeditionary airfield toward an ocean surface boat carrying a radio-frequency emitter. L3Harris flight software guided each drone into the operating area before handing control to Hivemind, which steered the vehicles while L3Harris's Deceptor RF payload measured signals from multiple angles and transmitted data to the cloud-hosted Distributed Spectrum Collaboration and Operations (DiSCO) battle management network.",
+      "When ground operators relocated the search area during live flight, Hivemind computed and began flying a new search route in less than a second, allowing personnel at the airfield and commanders in the operations center to watch emitter tracks update in real time. Once the search concluded, L3Harris flight software resumed control to recover both drones at the airfield.",
+      "To evaluate larger formations under electronic attack, the team ran a separate hardware-in-the-loop simulation featuring four Green Wolves organized into two waves alongside a loitering relay aircraft linking the drones to DiSCO in a jammed environment. After the first wave mapped emitters and DiSCO fused overlapping detections, the system automatically directed the second wave to investigate unidentified or imprecisely located signals. Shield noted that the jammed four-drone scenario stayed in simulation because controlled government ranges for live jamming tests have limited availability.",
+      "Shield and L3Harris said their next phase focuses on teaching Hivemind to plan routes optimized for active radar jamming, with a longer-term goal of commanding mixed teams of Green Wolf electronic-attack vehicles and Red Wolf kinetic-strike drones while keeping human operators responsible for use-of-force decisions. Readers can review L3Harris's financial profile and defense backlog on AerospaceQuant's L3Harris (LHX) tracker page."
+    ],
+    "image": "/images/shield-hivemind-flies-l3harris-green-wolf-ew-drones-in-live-radar-hunt.jpg",
+    "imageAlt": "Two matte-gray jet-powered unmanned electronic warfare drones flying low over dark ocean water at twilight toward a coastal horizon",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "south-korea-space-and-aerospace-sales-rise-19-9-percent-to-10-1b-in-2025",
+    "title": "South Korea Space and Aerospace Sales Rise 19.9% to $10.1B in 2025",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T05:33:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "excerpt": "KASA's annual survey shows South Korea's space and aerospace revenue reached 13.43 trillion won in 2025, led by a 169.9% jump in launch vehicle sales and 33% export growth.",
+    "keyTakeaways": [
+      "Combined sales across South Korea's space and aircraft manufacturing sectors rose 19.9% in 2025 to 13.43 trillion won ($10.1 billion), according to KASA data released December 28, 2026.",
+      "Launch vehicle manufacturing surged 169.9% to 486.1 billion won and satellite manufacturing rose 65.9% to 1.02 trillion won, while aircraft parts climbed 38.3% to 3.94 trillion won.",
+      "Exports jumped 33% to nearly 5 trillion won (37.2% of total sales), widening the sector's trade surplus by 14.1% to 2.37 trillion won as industry employment reached 31,620."
+    ],
+    "sources": [
+      {
+        "label": "The Korea Times: Korea's aerospace industry sales soar 20% on export growth (Dec. 28, 2026)",
+        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261228/koreas-aerospace-industry-sales-soar-20-on-export-growth"
+      },
+      {
+        "label": "Korea JoongAng Daily: Sales at Korea's space and aerospace companies grew nearly 20 percent in 2025 (Dec. 28, 2026)",
+        "url": "https://www.koreajoongangdaily.com/business/sales-at-koreas-space-and-aerospace-companies-grew-nearly-20-percent-in-2025/13042546"
+      },
+      {
+        "label": "The Korea Herald: S. Korea's space, aerospace industry sales in 2025 up nearly 20% on-year (Dec. 28, 2026)",
+        "url": "https://www.koreaherald.com/article/10981704"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "South Korea 2025 Aerospace and Space Revenue Growth by Segment (% YoY)",
+          "categories": [
+            "Launch vehicles",
+            "Satellites",
+            "Aircraft parts",
+            "Aircraft mfg total",
+            "Space industry total"
+          ],
+          "series": [
+            {
+              "name": "2025 YoY growth (%)",
+              "data": [
+                169.9,
+                65.9,
+                38.3,
+                22.3,
+                14.7
+              ]
+            }
+          ],
+          "y_axis_format": "0.0'%'",
+          "footnote": "Source: Korea AeroSpace Administration (KASA) annual industry survey reported by The Korea Times on Dec. 28, 2026. Finished aircraft (-3.2%) and satellite navigation (-28.5%) declined."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "South Korea space and aerospace industry 2025 survey results (KASA)",
+          "headers": [
+            "Metric",
+            "2025 Value",
+            "YoY Change"
+          ],
+          "rows": [
+            [
+              "Combined industry sales",
+              "13.43 trillion won ($10.1B)",
+              "+19.9% (up from 11.2T won)"
+            ],
+            [
+              "Aircraft manufacturing sales",
+              "9.38 trillion won",
+              "+22.3%"
+            ],
+            [
+              "Space industry sales",
+              "4.05 trillion won",
+              "+14.7%"
+            ],
+            [
+              "Exports (37.2% of sales)",
+              "4.9 trillion won (nearly 5T won)",
+              "+33.0%"
+            ],
+            [
+              "Trade surplus",
+              "2.37 trillion won",
+              "+14.1%"
+            ],
+            [
+              "Workforce / Corporate investment",
+              "31,620 workers / 803.2B won",
+              "+5.9% / +13.4%"
+            ]
+          ],
+          "source": "KASA annual survey via The Korea Times and Yonhap / Korea JoongAng Daily (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We will improve conditions for companies to grow and support their entry into global markets so this growth can continue.",
+          "attribution": "Oh Tae-seog",
+          "role": "Administrator, Korea AeroSpace Administration (KASA)"
+        }
+      }
+    ],
+    "body": [
+      "Combined sales across South Korea's space and aircraft manufacturing industries jumped 19.9 percent in 2025 to 13.43 trillion won ($10.1 billion), up from 11.2 trillion won in 2024, according to annual survey data released by the Korea AeroSpace Administration (KASA) on December 28, 2026. The agency attributed the expansion to stronger revenue at established contractors as well as the addition of new survey respondents.",
+      "Segment figures published by The Korea Times showed aircraft manufacturing sales rising 22.3 percent to 9.38 trillion won and space industry sales climbing 14.7 percent to 4.05 trillion won, summing to the 13.43 trillion won headline total. Launch vehicle manufacturing posted the sharpest gain across all categories, increasing 169.9 percent to 486.1 billion won, followed by satellite manufacturing at 65.9 percent to 1.02 trillion won and aircraft parts at 38.3 percent to 3.94 trillion won. Two subsectors contracted: satellite navigation revenue fell 28.5 percent to 514.7 billion won, and finished aircraft sales slipped 3.2 percent to 2.77 trillion won.",
+      "International demand accounted for a growing share of the industry's revenue. Exports climbed 33 percent to 4.9 trillion won (nearly 5 trillion won), representing 37.2 percent of total sales compared with 33.5 percent in 2024. Although imports grew faster at 56.3 percent to 2.63 trillion won, the industry's trade surplus widened 14.1 percent to 2.37 trillion won.",
+      "Corporate capital spending and hiring expanded alongside order volumes. Total industry employment rose 5.9 percent to 31,620 workers, while corporate investment increased 13.4 percent to 803.2 billion won, led by a 25.3 percent jump in facilities and equipment spending. Geographically, South Gyeongsang Province, where KASA is headquartered, generated 51.6 percent of national sales, while Seoul and its surrounding metropolitan area accounted for 27.5 percent.",
+      "The 2025 figures provide a baseline for South Korea's commercial space buildout as local firms scale Nuri rocket production, military and commercial satellites, and aerostructures exports for Western airframers. Readers can track upcoming Asian orbital flights on AerospaceQuant's Launch Manifest page."
+    ],
+    "image": "/images/south-korea-space-and-aerospace-sales-rise-19-9-percent-to-10-1b-in-2025.jpg",
+    "imageAlt": "Modern high-bay aerospace cleanroom with metallic satellite hardware and composite rocket fairing sections under bright overhead LED lighting",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "baykar-akinci-drone-scores-direct-hit-in-first-som-b1-cruise-missile-test",
+    "title": "Baykar AKINCI Drone Scores Direct Hit in First SOM-B1 Cruise Missile Test",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T05:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Baykar's AKINCI combat drone launched the Turkish-built Sahin-SOM-B1 standoff cruise missile for the first time at Konya's Karapinar range, scoring a direct hit on December 25.",
+    "keyTakeaways": [
+      "Baykar's AKINCI unmanned combat aerial vehicle fired the Sahin-SOM-B1 cruise missile for the first time on December 25, 2026 at the Karapinar Firing Test Range in Konya, scoring a direct hit.",
+      "Co-developed by TUBITAK SAGE and Roketsan, the standoff cruise missile lets AKINCI strike fortified targets from outside enemy air-defense engagement envelopes.",
+      "Baykar reported a record $2.2 billion in 2025 UAV exports, representing 90% of its revenue, with export contracts covering 41 countries including 17 operators of the AKINCI."
+    ],
+    "sources": [
+      {
+        "label": "Baykar Technologies: AKINCI Scores a Direct Hit With the Sahin-SOM-B1 Cruise Missile (Dec. 26, 2026)",
+        "url": "https://baykartech.com/en/press/akinci-scores-a-direct-hit-with-the-sahin-som-b1-cruise-missile"
+      },
+      {
+        "label": "Defence Industry Europe: Turkiye's Baykar Technologies says Akinci drone hits target with Sahin-SOM-B1 cruise missile (Dec. 27, 2026)",
+        "url": "https://defence-industry.eu/turkiyes-baykar-technologies-says-akinci-drone-hits-target-with-sahin-som-b1-cruise-missile/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "youtube",
+          "url": "https://www.youtube.com/watch?v=-kd9rs_rcTw",
+          "caption": "Baykar Technologies official footage of the AKINCI UCAV first firing test with the Sahin-SOM-B1 cruise missile."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "AKINCI Sahin-SOM-B1 firing test and Baykar export baseline (as of Dec. 2026)",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Test date and route",
+              "Dec. 25, 2026; takeoff and return at Corlu (Tekirdag), live firing at Karapinar range (Konya)"
+            ],
+            [
+              "Munition developers",
+              "TUBITAK SAGE and Roketsan (Sahin-SOM-B1 air-launched cruise missile)"
+            ],
+            [
+              "Other AKINCI cruise/supersonic weapons",
+              "CAKIR cruise missile, IHA-300/230/122 supersonic missiles, KEMANKES mini cruise missiles, ORKA torpedo"
+            ],
+            [
+              "Baykar 2025 export volume",
+              "$2.2 billion (90% of company revenue; self-financed development)"
+            ],
+            [
+              "Total export agreements",
+              "41 countries total (38 for Bayraktar TB2, 17 for AKINCI)"
+            ]
+          ],
+          "source": "Baykar Technologies press release (Dec. 26, 2026)"
+        }
+      }
+    ],
+    "body": [
+      "Turkish drone manufacturer Baykar Technologies announced on December 26, 2026 that its Bayraktar AKINCI unmanned combat aerial vehicle completed its first live firing of the Sahin-SOM-B1 cruise missile on December 25, scoring a direct hit on the designated target. The standoff missile was developed jointly by Turkey's state defense research institute TUBITAK SAGE and missile manufacturer Roketsan.",
+      "According to Baykar's release, the AKINCI prototype departed from the Corlu Flight Training and Test Center in Tekirdag, transited to the Karapinar Firing Test Range in Konya for the live launch, and returned safely to Corlu after impact. Baykar said integrating the cruise missile allows the uncrewed aircraft to strike high-value targets with precision while remaining outside the effective range of hostile air-defense systems.",
+      "The Sahin-SOM-B1 joins an expanding catalog of Turkish-made standoff and precision weapons already qualified on AKINCI. Baykar's disclosed integration list includes the CAKIR cruise missile, the IHA-300, IHA-230, and IHA-122 supersonic missiles, the KEMANKES AI-assisted mini cruise missile family, the EREN loitering munition, the SUNGUR air-defense missile, and the ORKA lightweight torpedo, alongside the MAM, TOLUN, TEBER, and LGK/HGK guided bomb families.",
+      "Alongside the weapons milestone, Baykar highlighted its global commercial footprint, reporting a record $2.2 billion in unmanned aerial vehicle exports in 2025. The company stated that exports have generated 90 percent of its revenue in recent years and that it has signed export agreements with 41 countries in total, covering 38 nations for the Bayraktar TB2 and 17 nations for the heavier AKINCI.",
+      "Baykar did not disclose the firing distance, flight profile, or entry-into-service schedule for the Sahin-SOM-B1 on operational AKINCI fleets. Readers can compare global aerospace and defense contractors on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/baykar-akinci-drone-scores-direct-hit-in-first-som-b1-cruise-missile-test.jpg",
+    "imageAlt": "Twin-turboprop high-altitude combat drone with an inverted gull wing banking over an arid desert test range at golden hour carrying a standoff cruise missile",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "india-clears-boeing-unit-and-sagar-defence-to-build-wave-glider-drones",
+    "title": "India Clears Boeing Unit and Sagar Defence to Build Wave Glider Drones",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T05:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "New Delhi approved a strategic technology partnership between Sagar Defence Engineering and Boeing's Liquid Robotics to co-produce Wave Glider autonomous surface vessels in Pune.",
+    "keyTakeaways": [
+      "The Government of India approved a strategic technology partnership between Sagar Defence Engineering and Boeing subsidiary Liquid Robotics to co-develop and build Wave Glider autonomous surface vessels.",
+      "Sagar Defence's facility in Pune will serve as a core hub for domestic and export manufacturing, ocean testing, and maintenance under the U.S.-India defense industrial roadmap.",
+      "The clearance builds on a March 2025 MoU and follows the December 14, 2026 announcement of substantial conclusion of U.S.-India Interim Bilateral Trade Agreement talks."
+    ],
+    "sources": [
+      {
+        "label": "Times Now: Make In India Push As Centre Approves Partnership For Autonomous Maritime Systems (Dec. 24, 2026)",
+        "url": "https://www.timesnownews.com/india/make-in-india-push-as-centre-approves-partnership-for-autonomous-maritime-systems-article-156721455"
+      },
+      {
+        "label": "Free Press Journal: India Approves Strategic Maritime Technology Partnership Between Sagar Defence Engineering & US-Based Liquid Robotics (Dec. 25, 2026)",
+        "url": "https://www.freepressjournal.in/uttar-pradesh/india-approves-strategic-maritime-technology-partnership-between-sagar-defence-engineering-us-based-liquid-robotics"
+      },
+      {
+        "label": "Liquid Robotics (Boeing): Liquid Robotics and Sagar Defence Engineering Sign MoU to Strengthen Maritime Security (Mar. 19, 2025)",
+        "url": "https://www.liquid-robotics.com/resource/liquid-robotics-and-sagar-defence-engineering-sign-mou-to-strengthen-maritime-security/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Sagar Defence and Liquid Robotics Wave Glider partnership baseline",
+          "headers": [
+            "Element",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Partners",
+              "Sagar Defence Engineering Limited (India) and Liquid Robotics (wholly owned Boeing subsidiary)"
+            ],
+            [
+              "Platform",
+              "Wave Glider autonomous surface vessel (wave- and solar-powered, multi-month endurance)"
+            ],
+            [
+              "Production hub",
+              "Sagar Defence manufacturing facility in Pune, India (manufacturing, ocean testing, MRO)"
+            ],
+            [
+              "Bilateral context",
+              "March 19, 2025 MoU; Dec. 14, 2026 U.S.-India Interim Bilateral Trade Agreement milestone ($500B 2030 trade goal)"
+            ],
+            [
+              "Boeing India footprint",
+              "Over $1.25B annual local sourcing across 300+ Indian suppliers; ~7,000 direct employees"
+            ]
+          ],
+          "source": "Times Now (Dec. 24, 2026), Free Press Journal (Dec. 25, 2026), and Liquid Robotics (Mar. 19, 2025)"
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The Wave Glider is a key platform for U.S.-India collaboration, strengthening tactical readiness in the Indo-Pacific. Partnering with Sagar Defence advances bilateral defense cooperation and supports the ASIA initiative to expand industry partnerships and production across the region.",
+          "attribution": "Shane Goodenough",
+          "role": "CEO, Liquid Robotics (March 19, 2025 MoU statement)"
+        }
+      }
+    ],
+    "body": [
+      "The Government of India has formally approved a strategic technology partnership between Indian uncrewed systems developer Sagar Defence Engineering Limited and Liquid Robotics, a wholly owned subsidiary of Boeing, to co-develop and co-produce autonomous maritime systems in India, according to reports published December 24 and 25, 2026 by Times Now and the Free Press Journal.",
+      "The clearance advances a March 19, 2025 memorandum of understanding signed under the U.S.-India Roadmap for Defense Industrial Cooperation. Under the approved program, the partners will build domestic and export manufacturing, engineering, ocean testing, and maintenance, repair, and overhaul capabilities for Liquid Robotics' Wave Glider autonomous surface vessel. Powered exclusively by wave and solar energy, the Wave Glider operates continuously for months at a time to support maritime surveillance and undersea domain awareness.",
+      "Sagar Defence's manufacturing facility in Pune will anchor local production and open pathways for Indian component vendors to enter global defense supply chains. Liquid Robotics described the collaboration at the March 2025 MoU signing as the first project by a U.S. company partnering with an Indian startup on autonomous surface vessels, supporting the Indo-Pacific Autonomous Systems Industry Alliance (ASIA).",
+      "New Delhi's approval arrives days after India and the United States announced on December 14, 2026 the substantial conclusion of negotiations for an Interim Bilateral Trade Agreement aimed at expanding high-technology industrial ties and lifting bilateral trade to $500 billion by 2030. Boeing already sources more than $1.25 billion annually from over 300 suppliers in India and employs nearly 7,000 people locally, alongside joint ventures producing Apache helicopter fuselages and 737 vertical fin structures.",
+      "Neither the Indian government nor the companies disclosed contract values, initial Wave Glider unit counts, or delivery timelines from the Pune line. Readers can track Boeing's defense backlog and revenue filings on AerospaceQuant's Boeing (BA) tracker page."
+    ],
+    "image": "/images/india-clears-boeing-unit-and-sagar-defence-to-build-wave-glider-drones.jpg",
+    "imageAlt": "Low-profile yellow and gray solar-powered autonomous surface vessel gliding across deep teal ocean swells under a bright sky",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
     "slug": "sweden-joins-germany-in-occar-taurus-neo-cruise-missile-program",
     "title": "Sweden Joins Germany in OCCAR Taurus Neo Cruise Missile Program",
     "category": "Defense Programs & Contracts",
