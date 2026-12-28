@@ -1,5 +1,528 @@
 [
   {
+    "slug": "rafael-in-talks-with-anduril-to-join-usaf-yfq-44a-fury-cca-program",
+    "title": "Rafael Negotiates With Anduril to Join $30M-Cap USAF Fury Drone Program",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T14:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Anduril",
+      "Rafael",
+      "YFQ-44A Fury",
+      "Collaborative Combat Aircraft",
+      "U.S. Air Force"
+    ],
+    "excerpt": "Israeli defense firm Rafael and Anduril are in advanced talks on a multi-billion-dollar partnership tied to the U.S. Air Force Collaborative Combat Aircraft program, Globes reported.",
+    "keyTakeaways": [
+      "Globes reported on Dec. 28, 2026, citing sources, that Rafael Advanced Defense Systems and Anduril are in advanced negotiations to bring Rafael into the U.S. Air Force Collaborative Combat Aircraft (CCA) effort.",
+      "The U.S. Air Force caps CCA unit costs at $30 million, requested $1.4 billion for CCA development and $1 billion for procurement in its updated draft FY2027 budget, and targets roughly 150 operational aircraft by 2030.",
+      "Neither Rafael nor Anduril commented on the reported talks, and the exact workshare structure between Rafael and its drone subsidiary Aeronautics has not been disclosed."
+    ],
+    "sources": [
+      {
+        "label": "Globes: Rafael in talks on huge Anduril deal to produce drones in US (Dec. 28, 2026)",
+        "url": "https://en.globes.co.il/en/article-1001569194"
+      },
+      {
+        "label": "The Jerusalem Post: Rafael in talks to join Anduril's Loyal Wingman program (Dec. 28, 2026)",
+        "url": "https://www.jpost.com/defense-and-tech/article-919556"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Air Force Collaborative Combat Aircraft (CCA) program figures reported by Globes (Dec. 28, 2026)",
+          "headers": [
+            "Program Parameter",
+            "Reported Figure / Status",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Unit cost ceiling",
+              "Up to $30 million",
+              "Compared with roughly $80 million per F-35 supplied to Israel"
+            ],
+            [
+              "Draft FY2027 USAF request",
+              "$2.4 billion total",
+              "$1.4 billion for development and $1.0 billion for procurement"
+            ],
+            [
+              "Selected airframe builders",
+              "Anduril and General Atomics",
+              "FQ-44 Fury (Anduril) and FQ-42 Vengeance (General Atomics)"
+            ],
+            [
+              "Operational fleet targets",
+              "150 by 2030; 500 by 2032",
+              "Long-term target of roughly 1,000, with 2,000 hoped for by 2035"
+            ],
+            [
+              "Autonomy software finalists",
+              "Anduril, Shield AI, RTX Collins",
+              "Next screening round due by mid-2027 with one winner slated for summer 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "body": [
+      "Israeli defense contractor Rafael Advanced Defense Systems and U.S. defense technology firm Anduril Industries are in advanced negotiations over a multi-billion-dollar partnership that would bring Rafael into the U.S. Air Force Collaborative Combat Aircraft program, Israeli business daily Globes reported on Dec. 28, 2026, citing people familiar with the talks. The Jerusalem Post also reported the discussions on Dec. 28, noting that neither Rafael nor Anduril commented on the report and that the exact scope of Rafael's potential role remains unconfirmed.",
+      "According to Globes, a completed agreement could generate billions of dollars for Rafael over several decades because the Collaborative Combat Aircraft, or Loyal Wingman, architecture is designed to pair semi-autonomous uncrewed fighters with both fifth-generation F-35 jets and the planned sixth-generation F-47. The Air Force is using the program to add electronic warfare, scouting, and strike capacity at lower cost, capping each uncrewed aircraft at $30 million compared with roughly $80 million for an F-35 supplied to Israel. In its updated draft 2027 defense budget, the service requested $1.4 billion for CCA development and $1 billion for procurement.",
+      "The Air Force selected Anduril's YFQ-44A Fury and General Atomics' YFQ-42 Vengeance airframes in June 2026 to lead initial CCA manufacturing. Earlier in December 2026, an Air Force F-15EX directed an Anduril YFQ-44A Fury running Shield AI's Hivemind software to fire an AIM-120 AMRAAM missile at a live target drone during a combat exercise. Globes reported that the Air Force aims to field roughly 150 operational CCA aircraft by 2030 and 500 by 2032, with longer-term goals reaching 1,000 units and as many as 2,000 systems by 2035.",
+      "In parallel, Anduril, Shield AI, and RTX subsidiary Collins Aerospace remain in an advanced phase of the separate CCA autonomy software competition after eliminating Lockheed Martin, Northrop Grumman, and General Atomics from that track, according to Globes. The three finalists face another screening round by mid-2027 ahead of a single software winner selection slated for summer 2027.",
+      "While Rafael builds the short-range Spike Firefly loitering munition, Globes noted that long-range unmanned aircraft expertise could draw on Rafael subsidiary Aeronautics, whose Dominator medium-altitude long-endurance drone carries a 1,900-kilogram maximum takeoff weight, flies for 20 hours, and reaches up to 1,500 kilometers in its Dominator XP configuration. Both companies have declined to confirm whether a U.S. joint venture or co-production structure will be finalized. Readers can track prime defense contractor financial exposure and backlogs on the AerospaceQuant Defense Primes dashboard."
+    ],
+    "image": "/images/rafael-in-talks-with-anduril-to-join-usaf-yfq-44a-fury-cca-program.jpg",
+    "imageAlt": "Matte-gray autonomous unmanned combat fighter drone flying in formation alongside a twin-tail stealth fighter jet above sunlit clouds at dusk",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "moog-wins-up-to-91m-navair-contract-for-us-navy-zerofod-runway-network",
+    "title": "Moog Captures Up to $91M NAVAIR Award for Navy ZeroFOD Runway Network",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T14:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Moog",
+      "U.S. Navy",
+      "NAVAIR",
+      "Runway Radar",
+      "Defense Contracts"
+    ],
+    "excerpt": "Naval Air Systems Command awarded Moog an initial $17.8 million contract with options up to $91 million to integrate millimeter-wave radar and sensor data for the Navy ZeroFOD program.",
+    "keyTakeaways": [
+      "Naval Air Systems Command (NAVAIR) awarded Moog Inc. an initial $17.8 million contract (rounded to $18 million in Moog's Dec. 22 release) with options up to $91 million for the U.S. Navy Zero Foreign Object Debris (ZeroFOD) initiative.",
+      "As prime contractor, Moog will integrate its Tarsier millimeter-wave radar and Moog Airfield Data System (MADS) software with runway surface measurement tools, aircraft-mounted sensors, and ground support equipment.",
+      "The contract covers research, development, test, and evaluation services, including systems engineering, software enhancements, and prototype integration to prevent jet engine debris damage."
+    ],
+    "sources": [
+      {
+        "label": "Moog Inc.: Moog Awarded Initial $18M NAVAIR Contract With Options Up to $91M for U.S. Navy ZeroFOD (Dec. 22, 2026)",
+        "url": "https://www.moog.com/news/operating-group-news/2026/moog-awarded-initial-18-million-navair-contract-including-options-up-to-91-million-to-support-us-navy-zerofod-initiative.html"
+      },
+      {
+        "label": "The Defense Post: US Navy Taps Moog for Automated Runway Debris Detection Network (Dec. 28, 2026)",
+        "url": "https://thedefensepost.com/2026/12/28/moog-us-navy-runway-debris-detection/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Navy ZeroFOD NAVAIR contract baseline (Moog release Dec. 22, 2026; The Defense Post Dec. 28, 2026)",
+          "headers": [
+            "Contract Element",
+            "Detail",
+            "Operational Role"
+          ],
+          "rows": [
+            [
+              "Prime contractor",
+              "Moog Inc. (NYSE: MOG.A, MOG.B)",
+              "Systems engineering, software updates, prototype integration"
+            ],
+            [
+              "Contracting office",
+              "Naval Air Systems Command (NAVAIR)",
+              "U.S. Navy Zero Foreign Object Debris (ZeroFOD) initiative"
+            ],
+            [
+              "Initial / ceiling value",
+              "$17.8M initial / up to $91M",
+              "Options expand RDT&E and automated network integration"
+            ],
+            [
+              "Core Moog hardware",
+              "Tarsier FOD millimeter-wave radar",
+              "Continuous high-resolution scanning of runway surfaces"
+            ],
+            [
+              "Core Moog software",
+              "Moog Airfield Data System (MADS)",
+              "Fuses radar, runway, aircraft-sensor, and GSE data"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We are pleased to support NAVAIR's ZeroFOD initiative through this award. We look forward to helping support aircraft availability.",
+          "attribution": "Guy Berry (Ret. Lt Col USMC)",
+          "role": "Business Unit Director, Moog"
+        }
+      }
+    ],
+    "body": [
+      "Naval Air Systems Command has awarded Moog Inc. an initial $17.8 million contract with options worth up to $91 million to build an automated runway debris detection network under the U.S. Navy Zero Foreign Object Debris, or ZeroFOD, initiative. Moog announced the award on Dec. 22, 2026, rounding the initial value to $18 million, and The Defense Post reported the $17.8 million base figure on Dec. 28.",
+      "Under the contract, Moog serves as prime contractor for research, development, test, and evaluation work covering systems engineering, software enhancements, and prototype integration. Rather than operating airfield sensors in isolation, the effort connects runway radar, runway surface measurement equipment, aircraft-mounted sensors, and ground support equipment into one automated monitoring network backed by predictive analytics.",
+      "The integrated architecture pairs Moog's Tarsier Foreign Object Detection system with its Moog Airfield Data System, or MADS, software and mobile pavement scanning tools. Tarsier uses high-resolution millimeter-wave radar to scan runway surfaces continuously for loose hardware, tools, metal fragments, and other hazards capable of damaging jet engines or airframes during takeoff and landing.",
+      "Foreign object debris remains a recurring readiness and maintenance cost across military flightlines, where a single ingested fastener or metal shard can ground an aircraft and force an engine overhaul. By automating hazard tracking across fixed runway towers and ground support feeds, NAVAIR aims to improve detection speed and raise naval aircraft availability.",
+      "Moog, headquartered in Elma, New York, supplies flight-control, actuation, and propulsion hardware across military aircraft, missiles, launch vehicles, and satellites. Readers can follow defense prime contract revenue and backlog metrics on the AerospaceQuant Defense Primes tracker."
+    ],
+    "image": "/images/moog-wins-up-to-91m-navair-contract-for-us-navy-zerofod-runway-network.jpg",
+    "imageAlt": "Naval airfield runway at dawn with a compact millimeter-wave radar tower scanning a wet concrete flightline and fighter jets parked in the distance",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "fcc-bars-non-reciprocal-foreign-rf-test-labs-starting-dec-2028",
+    "title": "FCC Bars Non-Reciprocal Foreign RF Test Labs Starting Dec. 1, 2028",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T14:28:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "FCC",
+      "Federal Register",
+      "Equipment Authorization",
+      "Supply Chain",
+      "Satcom Regulation"
+    ],
+    "excerpt": "A final rule published in the Federal Register on Dec. 28, 2026, restricts FCC-recognized RF test labs and certification bodies to the U.S. or reciprocal economies after a Nov. 30, 2028 cutoff.",
+    "keyTakeaways": [
+      "The FCC published Final Rule 2026-26331 (91 FR 86069, FCC 26-73) on Dec. 28, 2026, taking effect Feb. 26, 2027, with OMB and OIRA concurring that it qualifies as a major rule under the Congressional Review Act.",
+      "Starting Dec. 1, 2028, FCC-recognized test laboratories, telecommunications certification bodies (TCBs), and lab accreditation bodies cannot be located in or conduct covered testing from non-reciprocal economies.",
+      "Existing equipment authorizations granted before the transition date remain valid, giving drone, satellite terminal, and wireless hardware makers nearly two years to qualify eligible labs."
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: FCC Final Rule 2026-26331, 91 FR 86069 (ET Docket No. 24-136, Dec. 28, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26331/promoting-the-integrity-and-security-of-telecommunications-certification-bodies-measurement"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "FCC Equipment Authorization Integrity Rule Timeline (91 FR 86069)",
+          "items": [
+            {
+              "date": "Oct. 29, 2026",
+              "title": "Third Report and Order adopted",
+              "detail": "FCC adopts FCC 26-73 in ET Docket No. 24-136; released Oct. 30, 2026."
+            },
+            {
+              "date": "Dec. 28, 2026",
+              "title": "Published in the Federal Register",
+              "detail": "Codified under 47 CFR Part 2 (91 FR 86069) as a CRA major rule."
+            },
+            {
+              "date": "Feb. 26, 2027",
+              "title": "Final rule effective date",
+              "detail": "Part 2 definitions and recognition standards take effect 60 days after publication."
+            },
+            {
+              "date": "Nov. 30, 2028",
+              "title": "Transition period expires",
+              "detail": "Final day non-reciprocal measurement facilities remain eligible under 47 CFR 2.950(f)."
+            },
+            {
+              "date": "Dec. 1, 2028",
+              "title": "Full restriction begins",
+              "detail": "Labs, TCBs, and accreditation bodies in non-reciprocal economies lose FCC recognition."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Covered activities restricted to the U.S. or Reciprocal Economies under amended 47 CFR 2.902",
+          "headers": [
+            "Entity Type",
+            "CFR Section",
+            "Restricted Covered Activities"
+          ],
+          "rows": [
+            [
+              "Test laboratories",
+              "47 CFR 2.951",
+              "Test setup and operation, required RF measurements, technical analysis, certification test report approval"
+            ],
+            [
+              "Certification bodies (TCBs)",
+              "47 CFR 2.960",
+              "Application evaluation, technical review, certification grant or dismissal, post-market surveillance"
+            ],
+            [
+              "Accreditation bodies",
+              "47 CFR 2.949",
+              "Assessment, technical evaluation, and accreditation decisions for FCC-recognized lab scopes"
+            ],
+            [
+              "Exempt activities",
+              "47 CFR 2.902(4)",
+              "Non-FCC pre-compliance R&D, equipment calibration, payroll/IT admin, segregated global facilities"
+            ]
+          ]
+        }
+      }
+    ],
+    "body": [
+      "The Federal Communications Commission published a final rule in the Federal Register on Dec. 28, 2026, barring FCC recognition of radio-frequency test laboratories, telecommunications certification bodies, and laboratory accreditation bodies located in or operating from countries that lack a reciprocal equipment-authorization agreement with the United States. Issued as Third Report and Order FCC 26-73 in ET Docket No. 24-136 (91 FR 86069), the rule takes effect Feb. 26, 2027, with a transition cutoff of Nov. 30, 2028, for affected test facilities.",
+      "Both the FCC and the White House Office of Information and Regulatory Affairs concurred that the rule qualifies as a major rule under the Congressional Review Act, meaning the commission must transmit the order to Congress and the Government Accountability Office. The agency adopted the order on Oct. 29, 2026, and released it Oct. 30, citing national security, oversight, intellectual property protection, and supply-chain resilience risks from concentrated RF testing in non-reciprocal jurisdictions.",
+      "Under amended 47 CFR 2.902, a Reciprocal Economy is defined as a jurisdiction that maintains a mutual recognition agreement or comparable government-to-government reciprocity arrangement with the United States, such as a free trade agreement or agreement on reciprocal trade. While the FCC noted that no currently recognized telecommunications certification bodies or accreditation bodies sit in non-reciprocal economies, codifying the restriction across all three tiers closes off future offshoring of compliance work.",
+      "The location ban applies both to an organization's headquarters and to where substantive covered activities occur, including RF measurement, technical analysis, test report approval, and certification grant decisions. Pre-compliance R&D testing not submitted for FCC certification, test-gear calibration, routine administrative support, and wholly segregated foreign facilities of global firms are explicitly excluded from covered activities. Equipment authorizations granted prior to the Dec. 1, 2028 cutoff remain valid.",
+      "Because every commercial satellite user terminal, unmanned aircraft radio link, and wireless aerospace device marketed in the United States requires FCC equipment authorization under Part 2, manufacturers relying on test labs in non-reciprocal countries now face a fixed 23-month window to requalify compliance pipelines in the United States or partner economies. Readers can track regulatory and orbital policy developments across the AerospaceQuant Satellites and Space Business desks."
+    ],
+    "image": "/images/fcc-bars-non-reciprocal-foreign-rf-test-labs-starting-dec-2028.jpg",
+    "imageAlt": "Electromagnetic RF testing anechoic chamber lined with blue pyramidal foam cones with a satellite communications dish on a precision turntable",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "fcc-sets-18770-ngso-satellite-application-fee-effective-jan-27",
+    "title": "New FCC Space Fee Schedule Sets $18,770 NGSO Filing Rate From Jan. 27",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T14:27:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "FCC",
+      "Satellite Licensing",
+      "NGSO",
+      "Earth Stations",
+      "Federal Register"
+    ],
+    "excerpt": "The FCC published its CPI-adjusted Schedule of Application Fees on Dec. 28, 2026, setting NGSO constellation filings at $18,770, GSO satellites at $4,435, and small satellites at $2,710 from Jan. 27.",
+    "keyTakeaways": [
+      "FCC Final Rule 2026-26317 (91 FR 86060, FCC 26-85) was published Dec. 28, 2026, and takes effect Jan. 27, 2027, updating 47 CFR 1.1107 application fees for Consumer Price Index increases.",
+      "Non-geostationary orbit (NGSO) satellite system applications and foreign-licensed NGSO U.S. market-access petitions are set at $18,770 per call sign, while geostationary (GSO) satellite filings are $4,435.",
+      "Small satellite applications are set at $2,710 per call sign, space station modifications at $3,110, amendments at $2,020, special temporary authority at $1,790, and blanket earth station filings at $1,015."
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: FCC Schedule of Application Fees, 91 FR 86060 (MD Docket No. 20-270, Dec. 28, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26317/schedule-of-application-fees"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "2027 FCC Space Station and Earth Station application fees under 47 CFR 1.1107 (effective Jan. 27, 2027)",
+          "headers": [
+            "Filing Category",
+            "Payment Code",
+            "Fee Amount (USD)"
+          ],
+          "rows": [
+            [
+              "NGSO satellite system (construct, deploy, operate)",
+              "CLW / CLY",
+              "$18,770"
+            ],
+            [
+              "Foreign-licensed NGSO U.S. market access petition",
+              "FAC",
+              "$18,770"
+            ],
+            [
+              "GSO satellite (construct, deploy, operate)",
+              "BNY / BNZ",
+              "$4,435"
+            ],
+            [
+              "Space station modification (per call sign)",
+              "FAG",
+              "$3,110"
+            ],
+            [
+              "Small satellite or small spacecraft (per call sign)",
+              "FAE / FAD",
+              "$2,710"
+            ],
+            [
+              "Space station amendment (per call sign)",
+              "FAF",
+              "$2,020"
+            ],
+            [
+              "Space station special temporary authority (STA)",
+              "FAL",
+              "$1,790"
+            ],
+            [
+              "Earth station blanket authorization (per system)",
+              "BGB",
+              "$1,015"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "FCC Space Station Application Fees Effective Jan. 27, 2027 (USD)",
+          "categories": [
+            "NGSO Constellation",
+            "GSO Satellite",
+            "Space Modification",
+            "Small Satellite",
+            "Space Amendment",
+            "Space STA"
+          ],
+          "series": [
+            {
+              "name": "Fee (USD)",
+              "data": [
+                18770,
+                4435,
+                3110,
+                2710,
+                2020,
+                1790
+              ]
+            }
+          ],
+          "y_axis_format": "${value}",
+          "footnote": "Source: Federal Register 91 FR 86060 (FCC 26-85, 47 CFR 1.1107), published Dec. 28, 2026; effective Jan. 27, 2027."
+        }
+      }
+    ],
+    "body": [
+      "The Federal Communications Commission published its updated Schedule of Application Fees in the Federal Register on Dec. 28, 2026, setting inflation-adjusted filing charges across space stations, earth stations, and wireless licenses starting Jan. 27, 2027. Adopted as Order FCC 26-85 in MD Docket No. 20-270 on Dec. 2 and released Dec. 3, the rule revises 47 CFR 1.1102 through 1.1107 to reflect increases in the Consumer Price Index.",
+      "Under revised 47 CFR 1.1107, non-geostationary orbit (NGSO) satellite constellation operators applying for authority to construct, deploy, and operate a system of technically identical satellites will pay $18,770 per call sign, matching the $18,770 fee for foreign-licensed NGSO petitions seeking U.S. market access. Geostationary orbit (GSO) satellite applications and foreign GSO market-access petitions are set at $4,435 per satellite or call sign, while streamlined small satellite and small spacecraft filings are set at $2,710.",
+      "Ongoing orbital fleet management filings also carry revised rates starting Jan. 27. Space station modifications cost $3,110 per call sign, amendments cost $2,020, and special temporary authority requests cost $1,790. Assignments or transfers of control are priced at $930 for the first call sign and $500 for each additional call sign, while pro forma transfers are $500 per transaction.",
+      "For ground infrastructure, initial blanket earth station authorizations are set at $1,015 per system, earth station modifications at $680, and special temporary authority at $245. Single-site earth station amendments cost $535 compared with $785 for multi-site filings, while license renewals are $145 for single sites and $180 for multiple sites. Operators submitting unified space and earth station filings on FCC Form 312 with Schedules B and S pay the sum of the applicable space and earth station fees.",
+      "While application fees remain a small share of overall constellation capital budgets, the updated schedule takes effect just ahead of expected 2027 NGSO constellation modifications, direct-to-device filings, and small-satellite licensing waves. Readers can monitor active orbital telemetry and station parameters on the AerospaceQuant Satellites tracker."
+    ],
+    "image": "/images/fcc-sets-18770-ngso-satellite-application-fee-effective-jan-27.jpg",
+    "imageAlt": "Array of white parabolic satellite earth station dishes at a ground teleport facility pointing skyward at twilight",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "norway-logs-91-nato-fighter-scrambles-in-2026-more-than-doubling-2025",
+    "title": "Norway Logs 91 NATO Fighter Scrambles in 2026, More Than Doubling 2025",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T14:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Norway",
+      "NATO",
+      "Air Defense",
+      "Russia",
+      "Arctic Security"
+    ],
+    "excerpt": "Norwegian Armed Forces figures published by Forsvarets forum show 91 NATO quick-reaction fighter scrambles and 122 aircraft identified through Dec. 17, 2026, up from 41 scrambles in all of 2025.",
+    "keyTakeaways": [
+      "Through Dec. 17, 2026, Norwegian fighter jets on NATO Quick Reaction Alert scrambled 91 times and identified 122 aircraft, more than doubling the 41 scrambles and 53 aircraft logged across all of 2025.",
+      "Norway recorded two Russian airspace violations in 2026, west of Andoya in July and east of Vardo in December, bringing its total to five incursions in under two years after a 10-year stretch with none.",
+      "Defense Minister Tore O. Sandvik said Norway and its Nordic neighbors are expanding early warning, information sharing, and joint air defense as Norway installs new air surveillance radars."
+    ],
+    "sources": [
+      {
+        "label": "Forsvarets forum: Norsk luftrom krenket to ganger i 2026 (Dec. 2026)",
+        "url": "https://www.forsvaretsforum.no/forsvarets-operative-hovedkvarter-luftforsvaret-nato/norsk-luftrom-krenket-to-ganger-i-2026/540357"
+      },
+      {
+        "label": "The Defense Post: Norway Logs Two Russian Airspace Violations as Jet Scrambles More Than Double (Dec. 28, 2026)",
+        "url": "https://thedefensepost.com/2026/12/28/norway-russian-airspace-violations/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Norwegian NATO QRA Fighter Scrambles and Identified Aircraft (2025 vs. 2026)",
+          "categories": [
+            "QRA Scrambles",
+            "Aircraft Identified"
+          ],
+          "series": [
+            {
+              "name": "Full Year 2025",
+              "data": [
+                41,
+                53
+              ]
+            },
+            {
+              "name": "2026 (through Dec. 17)",
+              "data": [
+                91,
+                122
+              ]
+            }
+          ],
+          "y_axis_format": "{value}",
+          "footnote": "Source: Norwegian Armed Forces operational headquarters figures published by Forsvarets forum and reported by The Defense Post (Dec. 28, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Russian violations of Norwegian airspace logged in 2025 and 2026",
+          "headers": [
+            "Date",
+            "Aircraft Type",
+            "Location / Duration",
+            "Assessment"
+          ],
+          "rows": [
+            [
+              "April 2025",
+              "Russian Su-24",
+              "Approx. 4 minutes",
+              "Disclosed 2025 incursion"
+            ],
+            [
+              "July 2025",
+              "Russian L-410 transport",
+              "Approx. 3 minutes",
+              "Disclosed 2025 incursion"
+            ],
+            [
+              "August 2025",
+              "Russian Su-33",
+              "Approx. 1 minute",
+              "Disclosed 2025 incursion"
+            ],
+            [
+              "July 2026",
+              "Russian maritime patrol aircraft",
+              "West of Andoya",
+              "Assessed as likely pilot navigation error"
+            ],
+            [
+              "December 2026",
+              "Russian border guard transport",
+              "East of Vardo",
+              "Assessed as likely pilot navigation error"
+            ]
+          ]
+        }
+      }
+    ],
+    "body": [
+      "Norwegian fighter jets assigned to NATO Quick Reaction Alert scrambled 91 times and identified 122 aircraft between Jan. 1 and Dec. 17, 2026, more than doubling the 41 scrambles and 53 aircraft recorded across all of 2025, according to Norwegian Armed Forces operational headquarters figures published by Forsvarets forum and reported by The Defense Post on Dec. 28. Military officials noted that most alert launches involve intercepting and identifying Russian military aircraft operating in international airspace near Norway rather than sovereign airspace breaches.",
+      "Alongside the surge in intercept missions, Norway logged two violations of its national airspace by Russian aircraft in 2026: a Russian maritime patrol aircraft west of Andoya in July and a Russian border guard service transport aircraft east of Vardo in December. The operational headquarters assessed both flights as likely pilot navigation errors, did not disclose exact dates, and recorded zero drone airspace violations in 2026.",
+      "Those two incidents follow three Russian incursions disclosed in 2025 involving a Su-24 in April, an L-410 transport in July, and a Su-33 in August. Norwegian Defense Minister Tore O. Sandvik told Norwegian outlet VG that Russian violations are unacceptable and irresponsible regardless of intent, pointing out that Norway went 10 years without such breaches before logging five in under two years.",
+      "Vice Adm. Rune Andersen, head of Norway's operational headquarters, told Forsvarets forum that the jump in NATO alert missions is tied to the war in Ukraine and Russia's effort to protect military assets on the Kola Peninsula. Andersen said the increased flight tempo does not necessarily represent a direct threat to Norway and emphasized that Norwegian fighters operate predictably to prevent miscalculation.",
+      "Oslo has requested an explanation from Moscow and is expanding early warning, information sharing, and joint air defense with its Nordic neighbors while deploying new air surveillance radars. The figures arrive days after Finnish F/A-18 Hornets downed a suspected Russian Kh-101 cruise missile that crossed into Finnish airspace on Dec. 23, and ahead of Norway's joint annual intelligence threat assessment scheduled for Feb. 9, 2027. Readers can track allied air-defense and radar procurement programs on the AerospaceQuant Defense Programs desk."
+    ],
+    "image": "/images/norway-logs-91-nato-fighter-scrambles-in-2026-more-than-doubling-2025.jpg",
+    "imageAlt": "Stealth fighter jet scrambling off a snow-dusted Arctic airfield runway at blue hour with glowing runway edge lights and fjords in the background",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
     "slug": "army-geospatial-center-issues-draft-solicitation-for-1-6b-3d-mapping-contract",
     "title": "Army Geospatial Center Floats $1.6B Draft Solicitation for 3D Mapping",
     "category": "Defense Programs & Contracts",
