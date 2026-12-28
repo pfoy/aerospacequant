@@ -1,5 +1,106 @@
 [
   {
+    "slug": "pentagon-drops-chipmaker-cxmt-from-1260h-chinese-military-company-list",
+    "title": "Pentagon Drops Chipmaker CXMT From Its Chinese Military Company List",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T15:40:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "CXMT",
+      "Section 1260H",
+      "Pentagon",
+      "China",
+      "Semiconductors"
+    ],
+    "excerpt": "A DoD notice due in the Dec. 29 Federal Register delists memory maker CXMT from the Section 1260H list, citing an August appeals ruling in Hesai's case.",
+    "keyTakeaways": [
+      "Deputy Secretary of Defense delisted ChangXin Memory Technologies (CXMT) from the Section 1260H list of Chinese military companies, in a notice filed for public inspection Dec. 28 and set for the Dec. 29 Federal Register.",
+      "The Pentagon said it acted to comply with the D.C. Circuit's Aug. 18, 2026 ruling in Hesai Technology v. Department of Defense, which found Hesai's designation violated due process; removal is without prejudice to relisting.",
+      "CXMT, the world's fourth-largest DRAM maker, was first listed in January 2025, briefly dropped in a February 2026 version that was withdrawn, kept on in June, and sued the Pentagon in late August."
+    ],
+    "body": [
+      "The Pentagon has removed Chinese memory chipmaker ChangXin Memory Technologies (CXMT) from its Section 1260H list of \"Chinese military companies\" operating in the United States. The Office of the Under Secretary of Defense for Acquisition and Sustainment filed the notice for public inspection on Dec. 28, and it is scheduled to be published in the Federal Register on Dec. 29 (docket DOD-2026-OS-2740).",
+      "The notice says the Deputy Secretary of Defense decided to remove CXMT from the most recent list, published on June 10, 2026, \"in compliance with\" the U.S. Court of Appeals for the D.C. Circuit's Aug. 18 decision in Hesai Technology Co. v. Department of Defense. The delisting is \"without prejudice to relisting\" CXMT on additional or supplementary grounds, so the Pentagon could list the company again on a new record.",
+      "In the Hesai case, a three-judge panel reversed a district court ruling that had upheld lidar maker Hesai's designation. The panel held that the company's due process claim succeeded and that the error was not harmless, and it sent the case back so the department could revisit the designation.",
+      "Section 1260H of the fiscal 2021 defense authorization act requires the Defense Secretary to publish the list every year through 2030. Being listed bars a company from defense contracts but does not restrict its commercial sales. It also serves as a warning to investors and is widely read as a step toward tighter trade controls.",
+      "CXMT has fought the label all year. The Pentagon first listed it in January 2025. A February 2026 update that dropped CXMT and fellow memory maker YMTC was pulled from the Federal Register twice in two days, Caixin reported, and the June list kept CXMT on. The company sued the department in Washington in late August, saying it makes DRAM for civilian and commercial use, The Next Web reported. CXMT is the world's fourth-largest DRAM maker, and its value has climbed as memory prices surged on AI data-center demand.",
+      "What's next: the notice takes effect when it is published on Dec. 29. The notice does not say whether CXMT's lawsuit will be dropped, and it does not address YMTC, DJI or the other companies on the list that are suing the department. Any new listing of CXMT would come with a later list update."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "CXMT and the Pentagon's Section 1260H list (DoD notice, D.C. Circuit, Caixin, The Next Web)",
+          "headers": [
+            "Date",
+            "Event",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Jan. 2025",
+              "CXMT added to the 1260H list",
+              "The Next Web"
+            ],
+            [
+              "Feb. 13-14, 2026",
+              "Update dropping CXMT and YMTC withdrawn from Federal Register twice",
+              "Caixin"
+            ],
+            [
+              "Jun. 10, 2026",
+              "Latest 1260H list published; CXMT stays on",
+              "DoD notice"
+            ],
+            [
+              "Aug. 18, 2026",
+              "D.C. Circuit reverses in Hesai v. DoD on due process grounds",
+              "D.C. Circuit No. 25-5256"
+            ],
+            [
+              "Late Aug. 2026",
+              "CXMT sues the Pentagon in Washington",
+              "The Next Web"
+            ],
+            [
+              "Dec. 28, 2026",
+              "Delisting notice filed for public inspection",
+              "Federal Register 2026-26493"
+            ],
+            [
+              "Dec. 29, 2026",
+              "Notice published in the Federal Register",
+              "Federal Register"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register (public inspection): DoD Notice of Removal of Designated Chinese Military Company, 2026-26493 (filed Dec. 28, 2026)",
+        "url": "https://www.federalregister.gov/public-inspection/2026-26493/removal-of-designated-chinese-military-company"
+      },
+      {
+        "label": "U.S. Court of Appeals for the D.C. Circuit: Hesai Technology Co. v. Department of Defense, No. 25-5256 (Aug. 18, 2026)",
+        "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/08/25-5256-2188737.pdf"
+      },
+      {
+        "label": "Caixin Global: Pentagon Retracts Chinese Military Companies List Twice in Two Days (Feb. 16, 2026)",
+        "url": "https://www.caixinglobal.com/2026-02-16/pentagon-retracts-chinese-military-companies-list-twice-in-two-days-102415332.html"
+      },
+      {
+        "label": "The Next Web: CXMT sues Pentagon to get off 1260H list",
+        "url": "https://thenextweb.com/news/cxmt-sues-pentagon-1260h-list-europe-memory-dram"
+      }
+    ],
+    "image": "/images/pentagon-drops-chipmaker-cxmt-from-1260h-chinese-military-company-list-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "imageAlt": "Illustration: pentagon Drops Chipmaker CXMT From Its Chinese Military Company List"
+  },
+  {
     "slug": "rafael-in-talks-with-anduril-to-join-usaf-yfq-44a-fury-cca-program",
     "title": "Rafael Negotiates With Anduril to Join $30M-Cap USAF Fury Drone Program",
     "category": "Defense Programs & Contracts",
