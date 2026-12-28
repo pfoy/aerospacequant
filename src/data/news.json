@@ -1661,7 +1661,7 @@
   },
   {
     "slug": "us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones",
-    "title": "DNI Says Spies Flagged Cuban Drone Buys Before US F-35 Havana Strike",
+    "title": "Four F-35As Hit Havana With Small Diameter Bombs, Gen. Caine Says",
     "category": "Defense Programs & Contracts",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T11:12:00Z",
@@ -1674,13 +1674,21 @@
       "Drones",
       "War Powers"
     ],
-    "excerpt": "DNI Jay Clayton said US intelligence tracked Cuba's global drone purchases before F-35s hit a Havana naval shipyard; Gen. Caine credited Space Command and TRANSCOM.",
+    "excerpt": "Gen. Dan Caine said four F-35As dropped Small Diameter Bombs on Havana at 1:57 a.m. ET as Guantanamo was reinforced; Democrats vowed war powers votes after Jan. 3.",
     "keyTakeaways": [
-      "DNI Jay Clayton said at a Dec. 28 Mar-a-Lago news conference that US intelligence had flagged Cuba's overseas drone purchases before the strike; Trump said there was no intelligence of an imminent attack.",
-      "Gen. Dan Caine said surveillance aircraft tracked the Havana site and credited Space Command and Transportation Command; Hegseth said F-35s delivered the strikes, which Trump said used 32 precision-guided bombs.",
-      "Cuba's president denied having offensive weapons aimed at the US and its UN ambassador called the strike illegal; US officials told CBS News no further strikes were planned."
+      "Gen. Dan Caine said four F-35As dropped Small Diameter Bombs on the Havana shipyard at 1:57 a.m. ET, 32 minutes after Trump's execute order, with tankers and intelligence aircraft launching first.",
+      "Extra defensive forces, including a Joint Task Force Western Hemisphere command element, went to Guantanamo Bay before the strike; A-10s and F-15Es stayed overhead Monday.",
+      "DNI Jay Clayton said spies flagged Cuba's overseas drone purchases; Cuba denies having offensive weapons, and Sens. Reed and Kaine pledged war powers and funding votes after Jan. 3."
     ],
     "sources": [
+      {
+        "label": "DefenseScoop: Joint Chiefs chairman provides new details about attack on alleged Cuban drone facility",
+        "url": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine/"
+      },
+      {
+        "label": "Defense News: Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
+        "url": "https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/"
+      },
       {
         "label": "Defense One: US intelligence flagged Cuba's drone program before Havana strike, DNI says (Dec. 28, 2026)",
         "url": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
@@ -1716,7 +1724,7 @@
     ],
     "exhibits": [
       {
-        "after": 3,
+        "after": 4,
         "quote": {
           "text": "If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.",
           "attribution": "Donald Trump",
@@ -1724,7 +1732,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "agenda": {
           "title": "US-Cuba escalation, December 2026",
           "items": [
@@ -1758,6 +1766,7 @@
       }
     ],
     "body": [
+      "Update (Dec 28, 2026): Four F-35A stealth fighters dropped Small Diameter Bombs on the Havana facility at 1:57 a.m. Eastern time, 32 minutes after Trump gave Southern Command chief Gen. Francis Donovan the order to execute at 1:25 a.m., Joint Chiefs Chairman Gen. Dan Caine told reporters at Mar-a-Lago, DefenseScoop reported. Caine said KC-135 and KC-46 tankers and intelligence aircraft launched first, the weapons were released \"outside of any threat parameters,\" no shots were fired at US aircraft or ships, and A-10s and F-15Es remained overhead Monday morning. He said the military had also sent extra defensive forces to Naval Station Guantanamo Bay before the strike, including a command-and-control element from Joint Task Force Western Hemisphere; Defense News noted about 3,000 US personnel are stationed there and Caine did not say how many were added. Sen. Jack Reed, who is set to chair the Senate Armed Services Committee next month, called the strikes \"unwarranted and unauthorized,\" and Sen. Tim Kaine said Democrats will move to pass War Powers Resolutions and cut off funding for unauthorized wars after the new Congress is sworn in on January 3.",
       "Update (Dec 28, 2026): At a Mar-a-Lago news conference on Monday, Director of National Intelligence Jay Clayton said US spy agencies had flagged overseas purchases tied to Cuba's drone program before the strike. \"We had activity on the ground, 90 miles from the homeland,\" Clayton said, citing \"procurement from around the globe,\" Defense One reported. Trump said afterward that the US had no intelligence of an imminent Cuban attack, but that he believed \"something would have happened at some point.\" Gen. Dan Caine, chairman of the Joint Chiefs of Staff, said surveillance aircraft tracked the facility and credited US Space Command and US Transportation Command with supporting the strike; he did not mention US Cyber Command, which Defense One noted he had named in earlier operations. Cuban President Miguel Díaz-Canel denied that Cuba had acquired or developed offensive weapons to attack US territory.",
       "The United States struck military targets in Havana early Monday, December 28. President Donald Trump said US Southern Command hit a military facility and naval shipyard in the Port of Havana that he said was used to build, assemble and test amphibious and aerial attack drones, with the aim to \"eliminate its offensive drone and missile program.\" US officials told CBS News the operation began at 2 a.m. Eastern time and hit four warehouse units that they said housed Cuban underwater and aerial drones.",
       "Secretary of War Pete Hegseth said on X that Southern Command led the strikes and that US F-35 fighter jets delivered them, The War Zone and ABC News reported. \"We know Cuba has been covertly procuring, assembling, storing and testing these attack drones,\" Hegseth said, adding that \"any retaliation will be met with overwhelming force.\" Officials told CBS News the jets operated from positions outside Cuban airspace, and Trump told Fox News the aircraft dropped 32 precision-guided bombs and met no fire. The F-35 variant, unit and base have not been disclosed.",
@@ -1771,7 +1780,7 @@
     "imageAlt": "Illustration: two stealth fighter jet silhouettes flying low over open sea at dusk under an orange and violet sky",
     "image": "/images/us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-28T17:16:00Z"
+    "updatedAt": "2026-12-28T18:39:00Z"
   },
   {
     "slug": "satvu-signs-over-25m-gbp-in-nato-and-allied-thermal-satellite-deals",
