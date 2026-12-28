@@ -1,5 +1,237 @@
 [
   {
+    "slug": "china-ends-2026-with-record-99-orbital-launch-attempts-up-from-92",
+    "title": "China Ends 2026 With a Record 99 Orbital Launch Attempts, Up From 92",
+    "category": "Launch & Exploration",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:13:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "China",
+      "CASC",
+      "Long March",
+      "Commercial Launch",
+      "Guowang",
+      "Qianfan",
+      "Launch Statistics"
+    ],
+    "excerpt": "China closed 2026 with 99 orbital launch attempts, a national record. CASC flew 67 of them, four missions failed, and Guowang and Qianfan deployment took 26 flights.",
+    "keyTakeaways": [
+      "China finished 2026 with a record 99 orbital launch attempts, SpaceNews reported Dec. 28, up from 92 in 2025 and 68 in 2024 according to Flight Atlas data cited by Global Times.",
+      "Launch Library 2 credits 67 of the 99 to state-owned CASC and lists four failures: two CASC Long March rockets and debut flights of Galactic Energy's Ceres-2 and Space Pioneer's Tianlong-3.",
+      "SpaceX alone logged 141 successful launches in 2026 as of Dec. 28, per Launch Library 2, while China's manned space agency has lined up eight missions for 2027, including Chang'e-7 and Mengzhou-1."
+    ],
+    "body": [
+      "China wrapped up its orbital launch activity for 2026 with a series of Long March and solid rocket missions, reaching a new national record of 99 launches, Andrew Jones reported for SpaceNews on Dec. 28. Global Times, citing the tracking site Flight Atlas, said the total surpassed the previous annual record of 92 in 2025 and 68 in 2024, and noted that Chinese authorities had not yet released official 2026 launch statistics.",
+      "Launch Library 2 lists 99 orbital launch attempts from Chinese pads and sea platforms in 2026, matching the SpaceNews figure. The database credits 67 to China Aerospace Science and Technology Corporation (CASC), the state prime behind the Long March family, down from 69 in 2025. The other 32 came from smaller providers: CAS Space with nine, and Galactic Energy, China Rocket Co., ExPace and LandSpace with five each. Global Times noted that China Rocket Co.'s Smart Dragon-3 was developed by the China Academy of Launch Vehicle Technology, part of CASC.",
+      "Four of the 99 attempts failed, according to Launch Library 2. CASC lost a Long March 3B carrying Shijian-32 on Jan. 16 and a Long March 7A carrying ChinaSat-4B on Aug. 10. The debut flights of Galactic Energy's Ceres-2 on Jan. 17 and Space Pioneer's Tianlong-3 on April 3 also failed. In 2025, three of 93 entries in the database failed.",
+      "The two state megaconstellations took up much of the manifest. Launch Library 2 records 15 Guowang (SatNet LEO group) deployment launches and 11 Qianfan (SpaceSail Polar) launches, or 26 of the 99 by AerospaceQuant's count. New vehicles also flew for the first time, including the Long March 12B on June 1, the Long March 10B on July 10, LandSpace's Zhuque-3 on Aug. 18 and Galactic Energy's Pallas-1 on Sept. 1. The year's last Chinese mission, a Smart Dragon-3 sea launch of 12 Geely satellites on Dec. 27, closed the count (/news/china-launches-12-geely-07-satellites-on-13th-smart-dragon-3-sea-flight/).",
+      "The record still leaves China well behind the leading US launcher. SpaceX had 141 successful launches in 2026 as of Dec. 28, including five Starship flights, according to Launch Library 2, with a Falcon 9 for USSF-494 set for no earlier than Dec. 30 at 01:20 UTC (/news/amazon-leo-flies-10-of-20-plus-planned-2026-launches-as-spacex-hits-140/).",
+      "For 2027, the China Manned Space Agency has asked the public for mission logo designs for seven flights: Shenzhou-25 and Shenzhou-26, Tianzhou-11, a Qingzhou-1 cargo test, a Long March 10 verification flight, Chang'e-7 and the Lanyue-1 lander test, Global Times reported. It said the Mengzhou-1 flight test has also been moved to 2027, which brings the list to eight. Chang'e-7 stood down from its 2026 window in August (/news/china-moves-change-7-lunar-south-pole-mission-to-2027-after-august-scrub/).",
+      "Readers can follow upcoming Long March, Chinese commercial and global missions on the AerospaceQuant Launch Manifest (/launches/). As of Dec. 28, Launch Library 2 lists China's next Guowang flight on a Long March 12 for no earlier than Jan. 16, 2027, a date not yet confirmed."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Chinese orbital launch attempts by provider, 2025 vs 2026 (Launch Library 2 provider labels; failures in brackets)",
+          "headers": [
+            "Provider",
+            "2025 attempts",
+            "2026 attempts"
+          ],
+          "rows": [
+            [
+              "CASC (Long March)",
+              "69 [0]",
+              "67 [2]"
+            ],
+            [
+              "CAS Space (Kinetica)",
+              "5 [0]",
+              "9 [0]"
+            ],
+            [
+              "Galactic Energy (Ceres, Pallas)",
+              "6 [1]",
+              "5 [1]"
+            ],
+            [
+              "China Rocket Co. (Smart Dragon)",
+              "4 [0]",
+              "5 [0]"
+            ],
+            [
+              "ExPace (Kuaizhou)",
+              "4 [1]",
+              "5 [0]"
+            ],
+            [
+              "LandSpace (Zhuque)",
+              "3 [1]",
+              "5 [0]"
+            ],
+            [
+              "Orienspace (Gravity-1)",
+              "1 [0]",
+              "2 [0]"
+            ],
+            [
+              "Space Pioneer (Tianlong-3)",
+              "0",
+              "1 [1]"
+            ],
+            [
+              "i-Space",
+              "1 [0]",
+              "0"
+            ],
+            [
+              "Total",
+              "93 [3]",
+              "99 [4]"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceNews (Andrew Jones): China closes out 2026 with record 99 orbital launch attempts (Dec. 28, 2026)",
+        "url": "https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/"
+      },
+      {
+        "label": "Global Times: China approaches 100 orbital launches in 2026, setting new annual record: tracking data (Dec. 27, 2026)",
+        "url": "https://www.globaltimes.cn/page/202612/1376969.shtml"
+      },
+      {
+        "label": "Launch Library 2: all launches Jan. 1 to Dec. 31, 2026 (queried Dec. 28, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/?limit=100&mode=detailed&net__gte=2026-01-01T00%3A00%3A00Z&net__lte=2026-12-31T23%3A59%3A59Z"
+      },
+      {
+        "label": "Launch Library 2: all launches Jan. 1 to Dec. 31, 2025 (queried Dec. 28, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/?limit=100&mode=detailed&net__gte=2025-01-01T00%3A00%3A00Z&net__lte=2025-12-31T23%3A59%3A59Z"
+      },
+      {
+        "label": "Launch Library 2: upcoming launches (checked Dec. 28, 2026)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/upcoming/"
+      }
+    ],
+    "imagePrompt": "A white Long March style rocket lifting off at dusk from a coastal launch pad on a tropical shoreline, bright exhaust plume reflecting on the sea, steel umbilical tower beside it, photorealistic wide shot, no text, no logos, no flags, no people",
+    "imageAlt": "Illustration: a white rocket lifting off at dusk from a coastal launch pad, its exhaust plume reflecting on the sea",
+    "image": "/images/china-ends-2026-with-record-99-orbital-launch-attempts-up-from-92-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones",
+    "title": "Trump Says US F-35s Destroyed Cuban Drone Site at Havana Naval Shipyard",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:12:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Cuba",
+      "SOUTHCOM",
+      "F-35",
+      "Drones",
+      "War Powers"
+    ],
+    "excerpt": "Trump said Southern Command hit a military facility and naval shipyard in the Port of Havana early Monday. Hegseth said F-35s delivered the strikes. Damage is not independently verified.",
+    "keyTakeaways": [
+      "President Trump said US Southern Command struck a military facility and naval shipyard in the Port of Havana that he said built, assembled and tested amphibious and aerial attack drones; US officials told CBS News the operation began at 2 a.m. ET on Dec. 28.",
+      "Secretary of War Pete Hegseth said US F-35 fighters delivered the strikes; officials told CBS News the aircraft operated from outside Cuban airspace, and Trump told Fox News 32 precision-guided bombs were used.",
+      "Trump warned of \"a much more powerful and severe attack\" if Cuba retaliates, while Cuba's UN ambassador called the strike a flagrant violation of international law and Rep. Pramila Jayapal called for a War Powers Resolution."
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: U.S. Executes Strikes On Cuba (Joseph Trevithick, Dec. 28, 2026)",
+        "url": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
+      },
+      {
+        "label": "The Defense Post: US Strikes Havana Port Facility It Says Built Cuban Attack Drones (Dec. 28, 2026)",
+        "url": "https://thedefensepost.com/2026/12/28/us-cuba-havana-strike/"
+      },
+      {
+        "label": "ABC News: US launches 'precision strike' against Cuba, Trump says (Dec. 28, 2026)",
+        "url": "https://abcnews.com/International/us-launches-precision-strike-cuba-trump/story?id=139204908"
+      },
+      {
+        "label": "CBS News Miami: Live updates on U.S. military action in Cuba (Dec. 28, 2026)",
+        "url": "https://cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions"
+      },
+      {
+        "label": "Baird Maritime: US says its airstrikes destroyed attack drones at Cuban naval shipyard (Dec. 28, 2026)",
+        "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/f-35-strikes-havana-drones"
+      },
+      {
+        "label": "The Defense Post: US Moves 22 Tanker Planes to Florida Amid Cuba Tensions (Dec. 27, 2026)",
+        "url": "https://thedefensepost.com/2026/12/26/us-moves-22-tanker-planes-to-florida-amid-cuba-tensions-report/"
+      },
+      {
+        "label": "The Defense Post: Caribbean Bloc Offers to Mediate Between US and Cuba (Dec. 28, 2026)",
+        "url": "https://thedefensepost.com/2026/12/27/caribbean-bloc-offers-to-mediate-between-us-and-cuba-to-avert-military-clash/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.",
+          "attribution": "Donald Trump",
+          "role": "President of the United States, as quoted by ABC News"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "US-Cuba escalation, December 2026",
+          "items": [
+            {
+              "date": "Dec. 24",
+              "title": "Trump sets a decision window",
+              "detail": "Trump said he would decide \"within weeks\" whether military action against Cuba was necessary (The Defense Post)."
+            },
+            {
+              "date": "Week of Dec. 26",
+              "title": "Tankers surge to Florida",
+              "detail": "At least 22 KC-135 and KC-46A tankers moved to MacDill AFB and Cecil Airport in a single day, per an AFP review of flight data cited by The Defense Post; the expeditionary sea base USS Hershel \"Woody\" Williams was filmed off Cuba."
+            },
+            {
+              "date": "Dec. 27",
+              "title": "Warnings and a mediation offer",
+              "detail": "Trump told Fox News the US had a chance to free Cuba; Diaz-Canel said a US attack would be illegal; CARICOM offered to mediate (The Defense Post)."
+            },
+            {
+              "date": "Dec. 28, 2 a.m. ET",
+              "title": "Strikes on the Port of Havana",
+              "detail": "US officials told CBS News the operation began at 2 a.m. ET; Trump announced it on Truth Social shortly after."
+            },
+            {
+              "date": "Dec. 28",
+              "title": "Airspace closed",
+              "detail": "An FAA notice barred US airlines from Cuban airspace until 2 p.m. ET Monday (ABC News)."
+            }
+          ]
+        }
+      }
+    ],
+    "body": [
+      "The United States struck military targets in Havana early Monday, December 28. President Donald Trump said US Southern Command hit a military facility and naval shipyard in the Port of Havana that he said was used to build, assemble and test amphibious and aerial attack drones, with the aim to \"eliminate its offensive drone and missile program.\" US officials told CBS News the operation began at 2 a.m. Eastern time and hit four warehouse units that they said housed Cuban underwater and aerial drones.",
+      "Secretary of War Pete Hegseth said on X that Southern Command led the strikes and that US F-35 fighter jets delivered them, The War Zone and ABC News reported. \"We know Cuba has been covertly procuring, assembling, storing and testing these attack drones,\" Hegseth said, adding that \"any retaliation will be met with overwhelming force.\" Officials told CBS News the jets operated from positions outside Cuban airspace, and Trump told Fox News the aircraft dropped 32 precision-guided bombs and met no fire. The F-35 variant, unit and base have not been disclosed.",
+      "Trump said all offensive weapons at the site were destroyed. That claim has not been independently verified, and no casualty figures have been released, The Defense Post reported. Satellite images Trump posted on Truth Social, which The War Zone said appear to show uncrewed underwater and surface vessels at the shipyard, carry no date or location and are unverified. An AFP reporter in Havana heard six explosions, Baird Maritime reported.",
+      "The strikes followed weeks of US moves around the island. The Defense Post reported, citing an AFP review of flight data, that at least 22 Air Force tankers moved to Florida in a single day, while the expeditionary sea base USS Hershel \"Woody\" Williams was filmed off Cuba's coast. On December 27, Trump told Fox News the US had a chance to free Cuba, and the Caribbean Community offered to mediate.",
+      "Cuba's UN ambassador, Ernesto Soberon Guzman, called the attack \"an unjustified act of aggression and a flagrant violation of international law and the Charter of the UN,\" ABC News reported. Cuba's Ministry of Communications demanded respect for Cuban sovereignty, according to Baird Maritime, and Deputy Foreign Minister Carlos Fernandez de Cossio posted \"Homeland or death, we shall overcome.\"",
+      "Two US officials told CBS News the operation was limited and that no further strikes were planned, and the administration told Cuban officials the strikes were localized. Trump warned that any Cuban \"offensive moves\" would bring a far heavier attack. The administration notified the congressional Gang of Eight before the strikes, ABC News reported. Rep. Pramila Jayapal called the strike an \"illegal, dangerous escalation\" and called for a War Powers Resolution, while Republican Sen. Mike Lee asked why no authorization for use of military force was sought. Florida Republicans Carlos Gimenez and Mario Diaz-Balart backed the strikes.",
+      "For context on the F-35 fleet behind the strikes, see AerospaceQuant's coverage of recent F-35 sustainment awards (/news/lockheed-gets-3-95b-navy-option-to-sustain-global-f-35-fleet-through-2027/) and the defense primes tracker (/defense/)."
+    ],
+    "imagePrompt": "Photorealistic wide shot of two stealth fighter jet silhouettes flying low over a dark open sea at dusk, orange and violet sky on the horizon, faint distant coastline haze, no text, no logos, no markings, no people",
+    "imageAlt": "Illustration: two stealth fighter jet silhouettes flying low over open sea at dusk under an orange and violet sky",
+    "image": "/images/us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "satvu-signs-over-25m-gbp-in-nato-and-allied-thermal-satellite-deals",
     "title": "SatVu Signs Over £25M in NATO and Allied Thermal Satellite Deals",
     "category": "Satellites & Orbital Ops",
