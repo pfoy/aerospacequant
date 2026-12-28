@@ -1,5 +1,296 @@
 [
   {
+    "slug": "satvu-signs-over-25m-gbp-in-nato-and-allied-thermal-satellite-deals",
+    "title": "SatVu Signs Over £25M in NATO and Allied Thermal Satellite Deals",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T08:32:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "SatVu",
+      "NATO",
+      "Thermal Imagery",
+      "HotSat",
+      "GEOINT"
+    ],
+    "excerpt": "British thermal satellite operator SatVu signed more than £25 million in multi-year HotSat data contracts across NATO and allied nations including the UK, Norway, and Germany.",
+    "keyTakeaways": [
+      "SatVu signed multi-year mid-wave infrared data supply contracts worth over £25 million with defense and intelligence customers in NATO and allied nations, including the UK, Norway, and Germany.",
+      "HotSat-2 entered commercial service in June 2026 at 3.5-meter native thermal resolution; HotSat-3 launched in October 2026 and will double capacity to a 24-hour global revisit in 2027.",
+      "Since June 2026, SatVu has published more than 5,000 thermal images, built a 48-partner reseller network, and released night-time captures of Russia's sanctioned Vysotsk LNG terminal."
+    ],
+    "sources": [
+      {
+        "label": "UK Defence Journal: British thermal satellite firm SatVu signs NATO defence deals (Dec. 28, 2026)",
+        "url": "https://ukdefencejournal.org.uk/british-thermal-satellite-firm-satvu-signs-nato-defence-deals/"
+      },
+      {
+        "label": "ADS Advance: SatVu signs deals with NATO allies (Dec. 2026)",
+        "url": "https://www.adsadvance.co.uk/satvu-signs-thermal-data-deals-nato-allies/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SatVu HotSat constellation and NATO defense contract milestones (as of Dec. 28, 2026)",
+          "headers": [
+            "Metric / Asset",
+            "Status / Value",
+            "Operational Detail"
+          ],
+          "rows": [
+            [
+              "Defense & intelligence contracts",
+              "Over £25M",
+              "Multi-year data supply across NATO and allies (UK, Norway, Germany)"
+            ],
+            [
+              "Native MWIR resolution",
+              "3.5 meters",
+              "About 9x sharper than next best commercial thermal imagery"
+            ],
+            [
+              "HotSat-2",
+              "Operational (June 2026)",
+              "Commercial service; over 5,000 images published across 48 resellers"
+            ],
+            [
+              "HotSat-3",
+              "Commissioning (2027)",
+              "Built in Guildford, launched Oct. 2026; doubles capacity to 24h revisit"
+            ],
+            [
+              "HotSat-4 & HotSat-5",
+              "Planned (Mid-2028)",
+              "Dual launch expanding persistent global thermal coverage"
+            ]
+          ],
+          "source": "SatVu via UK Defence Journal and ADS Advance (Dec. 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "These contracts show how quickly defence and intelligence organisations across NATO and allied nations are adopting thermal intelligence. SatVu's data is highly complementary to optical, SAR and other sources, providing an activity layer that hasn't been available at the fidelity and precision of HotSat.",
+          "attribution": "Anthony Baker",
+          "role": "CEO and Co-Founder, SatVu"
+        }
+      }
+    ],
+    "body": [
+      "British thermal imaging satellite operator SatVu has signed multi-year data supply contracts worth more than £25 million with defense and intelligence customers and partners across NATO and allied nations, including the United Kingdom, Norway, and Germany, according to company announcements reported on December 28 by UK Defence Journal and ADS Advance.",
+      "Under the agreements, sovereign defense and intelligence agencies will integrate mid-wave infrared (MWIR) capacity from SatVu's HotSat constellation directly into existing geospatial intelligence workflows. SatVu says its 3.5-meter native thermal resolution is roughly nine times sharper than the next best commercial thermal imagery, allowing analysts to track subcomponent-level activity day and night rather than relying solely on optical or synthetic aperture radar (SAR) snapshots.",
+      "To demonstrate the operational value of thermal monitoring, SatVu released four night-time HotSat captures collected between September 7 and October 31, 2026 over the Russian port of Vysotsk in the Gulf of Finland, about 170 kilometers northwest of St. Petersburg. The imagery detected active thermal signatures and strong flaring on two of the four nights at the U.S.- and U.K.-sanctioned Vysotsk LNG plant, which had been reported idle with no exports since February 2025, alongside renewed rail yard and shipping jetty activity by September 7 at the neighboring Lukoil-II terminal after Ukrainian drone strikes in April and July 2026.",
+      "HotSat-2 entered commercial operations in June 2026, and SatVu has since published more than 5,000 images while assembling a reseller network of 48 partners. HotSat-3, built in Guildford and launched in October 2026, is undergoing orbital commissioning ahead of commercial service in 2027, which will double collection capacity and enable 24-hour revisit rates over most of Earth's landmass. SatVu plans to launch HotSat-4 and HotSat-5 together in mid-2028.",
+      "SatVu has raised more than £60 million in equity from backers including the NATO Innovation Fund, Molten Ventures, the British Business Bank, Lockheed Martin, and Seraphim Space, and participates in NATO's Alliance Persistent Surveillance from Space (APSS) initiative. Readers can track active orbital platforms and constellation telemetry on AerospaceQuant's Satellites Dashboard."
+    ],
+    "image": "/images/satvu-signs-over-25m-gbp-in-nato-and-allied-thermal-satellite-deals.jpg",
+    "imageAlt": "Compact Earth observation thermal imaging satellite with gold thermal foil and dark solar arrays orbiting above a dark curved Earth horizon with faint coastal port lights",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "white-house-ai-memo-lists-pentagon-powers-to-police-defense-contractors",
+    "title": "White House AI Memo Lists Pentagon Powers Over Defense Contractors",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T08:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Pentagon",
+      "Defense Contractors",
+      "White House",
+      "Artificial Intelligence",
+      "Supply Chain"
+    ],
+    "excerpt": "An 18-page White House Super Intelligence Force memo outlines Pentagon supply-chain risk exclusions, contractor debarment, and Defense Production Act tools for policing AI.",
+    "keyTakeaways": [
+      "An 18-page memorandum from President Donald Trump's Super Intelligence Force directs federal agencies to use existing criminal, civil, and regulatory statutes to police AI misuse.",
+      "For the Pentagon, the memo highlights supply-chain risk exclusion authorities previously used against Anthropic, alongside contractor suspension, debarment, default termination, and Defense Production Act powers.",
+      "The guidance notes that the FCC Cyber Trust Mark for IoT devices becomes mandatory for federal procurements in January 2027 and could be extended to AI cybersecurity."
+    ],
+    "sources": [
+      {
+        "label": "FedScoop: Trump's AI task force tells agencies to address risks with existing laws (Dec. 2026)",
+        "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/"
+      },
+      {
+        "label": "Military AI: White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains (Dec. 27, 2026)",
+        "url": "https://militaryai.ai/white-house-ai-memo-lists-pentagon-powers-to-police-contractors-supply-chains/"
+      },
+      {
+        "label": "The Defense Post: White House AI Memo Lists Pentagon Powers to Police Contractors, Supply Chains (Dec. 27, 2026)",
+        "url": "https://thedefensepost.com/2026/12/27/white-house-ai-memo-lists-pentagon-powers-to-police-contractors-supply-chains/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Pentagon AI oversight and enforcement tools cited in the White House Super Intelligence Force memo",
+          "headers": [
+            "Authority / Tool",
+            "Target Scope",
+            "Enforcement Action"
+          ],
+          "rows": [
+            [
+              "Supply-chain risk statutes",
+              "Covered defense systems and suppliers",
+              "Qualification rules, risk assessments, exclusions, contractual safeguards"
+            ],
+            [
+              "Acquisition & contract remedies",
+              "Defense contractors and vendors",
+              "Cure or show-cause notices, default termination, suspension, debarment"
+            ],
+            [
+              "Defense cyber rules",
+              "Cleared and commercial suppliers",
+              "Safeguarding covered defense information and mandatory incident reporting"
+            ],
+            [
+              "Defense Production Act",
+              "Domestic AI industrial base",
+              "Delegated authorities for national-defense priorities and trusted supply chains"
+            ],
+            [
+              "Uniform Code of Military Justice",
+              "Uniformed service members",
+              "Articles covering failure to obey orders and false official statements"
+            ]
+          ],
+          "source": "White House Super Intelligence Force memo via FedScoop and Military AI (Dec. 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The government should not unnecessarily impede SI development with poorly conceived or unduly burdensome regulation.",
+          "attribution": "White House Super Intelligence Force",
+          "role": "18-page Memorandum to Heads of Federal Agencies (via FedScoop)"
+        }
+      }
+    ],
+    "body": [
+      "The White House has cataloged the supply-chain, procurement, and counterintelligence authorities the Pentagon can deploy against unlawful artificial intelligence conduct involving military personnel, weapons systems, and defense suppliers. The enforcement roadmap appears in an undated 18-page memorandum from President Donald Trump's Super Intelligence Force to the heads of all federal agencies, posted publicly by a White House communications account on X and reported by FedScoop, Military AI, and The Defense Post on December 27, 2026.",
+      "Using the administration's preferred label of Super Intelligence (SI) for AI and referring to the Department of Defense as the Department of War, the memo divides enforcement across four risk categories: cyberattacks and critical infrastructure threats, national security and U.S. AI leadership, harms to children and families, and fraud and financial crime. The Pentagon is named among the lead agencies for the first two categories, which cover espionage, theft of frontier AI models and trade secrets, and the illicit transfer of advanced chips or AI technology to foreign adversaries.",
+      "Under existing supply-chain risk statutes, the memo states the Pentagon may set qualification requirements, conduct supplier risk assessments, invoke exclusion procedures, and impose contractual safeguards on covered systems. FedScoop reported that two of those supply-chain authorities are the same legal tools the department used earlier in 2026 to designate Anthropic as a supply-chain risk, designations that remain in litigation. The memo also reminds contracting officers they can issue cure or show-cause notices, terminate contracts for default, pursue contractor suspension or debarment, and enforce cyber incident reporting rules.",
+      "Beyond punitive remedies, the guidance says the department may invoke delegated Defense Production Act authorities to support national-defense priorities, maintenance, and industrial-base expansion for trusted domestic AI supply chains. For uniformed personnel, AI-related misconduct can be prosecuted under Uniform Code of Military Justice articles covering failure to obey orders or regulations and false official statements.",
+      "Across broader federal acquisition, the memo notes that the Federal Communications Commission's Cyber Trust Mark for internet-of-things devices becomes mandatory for federal procurements in January 2027 and could be extended to address AI cybersecurity concerns, while a separate rule nearing finalization would require critical infrastructure operators to report cyber incidents within 72 hours. Readers can monitor major defense contractors and SEC filings on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/white-house-ai-memo-lists-pentagon-powers-to-police-defense-contractors.jpg",
+    "imageAlt": "Aerial dusk view of a high-security defense aerospace electronics and server manufacturing facility with illuminated clean-room glass bays and amber perimeter lights",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "space-force-slips-800m-to-900m-maneuverable-geo-award-to-september-2027",
+    "title": "Space Force Slips $800M-$900M Maneuverable GEO Award to Sept. 2027",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T08:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Space Force",
+      "Space Systems Command",
+      "MGEO",
+      "GEO Satellites",
+      "Dynamic Space Operations"
+    ],
+    "excerpt": "A December 2026 Space Systems Command Commercial Space Office forecast pushes the $800M-$900M Maneuverable GEO satellite services contract award to September 2027.",
+    "keyTakeaways": [
+      "A December 2026 planning forecast signed by SSC Commercial Space Office Director Clare Hopper pushes the Maneuverable GEO (MGEO) contract award to September 2027.",
+      "The commercial satellite communications competition is now estimated at $800 million to $900 million over a five-year base period plus five one-year options, with no incumbent listed.",
+      "MGEO previously topped CSCO's January 2025 forecast at $895 million to $905 million for an award later in 2025, underscoring persistent commercial integration friction."
+    ],
+    "sources": [
+      {
+        "label": "SatNews: U.S. Space Force Again Delays $800M-$900M Maneuverable GEO Satellite Services Competition (Dec. 27, 2026)",
+        "url": "https://satnews.com/2026/12/27/u-s-space-force-again-delays-800m-900m-maneuverable-geo-satellite-services-competition/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Space Force Maneuverable GEO (MGEO) procurement forecast comparison (Jan. 2025 vs. Dec. 2026)",
+          "headers": [
+            "Procurement Parameter",
+            "January 2025 CSCO Forecast",
+            "December 2026 CSCO Forecast"
+          ],
+          "rows": [
+            [
+              "Estimated value",
+              "$895M to $905M",
+              "$800M to $900M"
+            ],
+            [
+              "Projected award date",
+              "Later in 2025",
+              "September 2027"
+            ],
+            [
+              "Contract structure",
+              "IDIQ commercial services",
+              "5-year base + five 1-year options"
+            ],
+            [
+              "Incumbent contractor",
+              "New requirement",
+              "None listed"
+            ],
+            [
+              "Contracting office",
+              "SSC Commercial Space Office (CSCO)",
+              "SSC Commercial Space Office (CSCO)"
+            ]
+          ],
+          "source": "SSC Commercial Space Office planning forecasts via SatNews (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Maneuverable GEO (MGEO) Acquisition Timeline",
+          "items": [
+            {
+              "date": "Jan. 2025",
+              "title": "Initial CSCO Forecast",
+              "detail": "MGEO topped CSCO's procurement list at $895M-$905M with a projected 2025 IDIQ award."
+            },
+            {
+              "date": "Dec. 2026",
+              "title": "Revised Forecast Signed",
+              "detail": "CSCO Director Clare Hopper signs updated planning forecast estimating $800M-$900M with no incumbent."
+            },
+            {
+              "date": "Sept. 2027",
+              "title": "Target Contract Award",
+              "detail": "Anticipated award date for 5-year base period plus five 1-year options (up to 10 years total)."
+            }
+          ]
+        }
+      }
+    ],
+    "body": [
+      "The U.S. Space Force has again pushed back its planned competition to buy commercial satellite communications services from maneuverable spacecraft in geosynchronous orbit, shifting the anticipated award date to September 2027, SatNews reported on December 27, 2026. The updated schedule appears in a December 2026 planning forecast signed by Clare Hopper, director of Space Systems Command's Commercial Space Office (CSCO).",
+      "The Maneuverable GEO (MGEO) contracting opportunity is now valued at $800 million to $900 million and structured around a five-year base period followed by five one-year option periods, spanning up to 10 years of service. No incumbent contractor is listed on the forecast.",
+      "The December 2026 slip extends a procurement timeline that has already stretched nearly two years past initial targets. In CSCO's January 2025 forecast, military planners listed the maneuverable GEO effort as a top commercial acquisition valued at $895 million to $905 million and projected an indefinite-delivery, indefinite-quantity award later in 2025.",
+      "Operationally, MGEO is designed to support the Pentagon's transition toward Dynamic Space Operations by replacing reliance on static, single-use GEO satellites with agile commercial platforms able to relocate between orbital slots, optimize regional coverage, and maneuver in contested space regimes. While commercial satellite operators have criticized the pace of Space Force integration relative to private hardware cycles, Space Systems Command officials have maintained that mission assurance, supply-chain validation, and cybersecurity certifications remain prerequisites before linking commercial spacecraft to military command networks.",
+      "Readers can track active orbital assets, launch schedules, and defense space contractors across AerospaceQuant's Satellites Dashboard and Defense Primes tracker."
+    ],
+    "image": "/images/space-force-slips-800m-to-900m-maneuverable-geo-award-to-september-2027.jpg",
+    "imageAlt": "Modular geosynchronous communications satellite with twin dark solar arrays, parabolic dish antennas, and a faint blue-violet ion thruster plume firing in high Earth orbit",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
     "slug": "fcc-exempts-windracers-ultra-cargo-drones-from-foreign-uas-ban",
     "title": "FCC Exempts Windracers ULTRA Cargo Drones From Foreign UAS Ban",
     "category": "Space Business & Policy",
@@ -2423,6 +2714,7 @@
       "Sabena cited discontinued legacy F-16 spare parts, hidden damage from Russian drone debris ingestion, and opposed Dutch plans to split repair work across separate sites."
     ],
     "body": [
+      "Update (Dec. 28): Belgian Defense Minister Theo Francken proposed on December 27 that European NATO allies jointly purchase retired Pratt & Whitney F100-PW-220 engines from decommissioned U.S. F-16 and F-15 fighters stored at Davis-Monthan Air Force Base in Arizona to break the repair bottleneck at Sabena Engineering, according to UNITED24 Media and RBC-Ukraine. Defending Sabena against criticism over turnaround times, Francken noted that production of the Block 15 variant ended in 1996 and that close-range cannon intercepts of Russian drones have damaged Ukrainian engines through debris ingestion; tapping the Arizona storage facility would require U.S. government and Congressional approval. RBC-Ukraine also reported that Belgium signed an agreement on December 24 to transfer 10 F-16s to Ukraine, some of which will be used for spare parts.",
       "Belgian aerospace maintenance firm Sabena Engineering rejected accusations that it is stalling repairs on Ukraine's F-16 fighter fleet, blaming an acute shortage of engines and discontinued legacy spare parts in an interview with Dutch newspaper De Telegraaf reported on December 26 by Militarnyi and Kyiv Post.",
       "Sabena CEO Stephane Burton said roughly half of the Ukrainian F-16 jets currently undergoing maintenance at its Belgian hangars are nearly ready to return to combat duty but cannot depart without powerplants. Kyiv Post noted earlier reporting that more than 20 Ukrainian F-16s are queued at Sabena, while senior executive Gautier Hucorne said technicians are scavenging parts from other airframes to finish jets closest to delivery.",
       "To keep active fighters flying, Ukraine has agreed to remove engines from Belgian and Dutch F-16 aircraft that are not assigned to combat missions. Sabena noted that many components for older F-16 variants have been out of production for years, forcing depot teams to locate alternative supply channels.",
@@ -2475,10 +2767,19 @@
       {
         "label": "Kyiv Post: Sabena Denies F-16 Repair Delays, Blames Engine Shortages (Dec. 26, 2026)",
         "url": "https://www.kyivpost.com/post/93942"
+      },
+      {
+        "label": "UNITED24 Media: The Key to Getting Ukraine's F-16s Back in the Fight May Be Sitting in the Arizona Desert (Dec. 27, 2026)",
+        "url": "https://united24media.com/war-in-ukraine/the-key-to-getting-ukraines-f-16s-back-in-the-fight-may-be-sitting-in-the-arizona-desert-25595"
+      },
+      {
+        "label": "RBC-Ukraine: Parts from US aircraft boneyard to speed up repairs of Ukrainian F-16s (Dec. 27, 2026)",
+        "url": "https://newsukraine.rbc.ua/news/parts-from-us-aircraft-boneyard-to-speed-1798384841.html"
       }
     ],
     "image": "/images/sabena-blames-engine-shortage-for-ukrainian-f-16-repair-delays-in-belgium-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-28T08:33:00Z"
   },
   {
     "slug": "trump-pledges-nato-funded-us-patriot-interceptors-for-ukraine",
