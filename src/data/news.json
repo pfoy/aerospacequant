@@ -1,5 +1,98 @@
 [
   {
+    "slug": "tu-wien-students-hack-starlink-dish-remotely-spacex-paid-100000-bounty",
+    "title": "TU Wien Students Hack Starlink Dish Remotely, Win $100,000 SpaceX Bounty",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T17:17:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "SpaceX",
+      "Starlink",
+      "Cybersecurity",
+      "TU Wien",
+      "40C3"
+    ],
+    "image": "/images/tu-wien-students-hack-starlink-dish-remotely-spacex-paid-100000-bounty.jpg",
+    "imageCredit": "CySec / TU Wien",
+    "imageAlt": "TU Wien students Johannes Berndorfer and Georg Felber stand beside a Starlink dish on a Vienna rooftop",
+    "excerpt": "Two TU Wien students showed the first software-only full takeover of a Starlink dish at 40C3; SpaceX fixed the flaw the day it was reported and paid $100,000.",
+    "keyTakeaways": [
+      "TU Wien students Georg Felber and Johannes Berndorfer presented a remote full-chain exploit of the Starlink user terminal at the Chaos Communication Congress in Hamburg on Dec. 27.",
+      "The attack chains a stack overflow in SpaceX's sxtftpd service (CVE-2026-90478) with a known kernel flaw for root access, but needs direct network access via Ethernet or the router in bypass mode.",
+      "They reported it in March and SpaceX patched it the same day (firmware 2026.02.25); TNW, citing the students' group Gerfalk, said SpaceX paid $100,000, its top Starlink hardware bounty."
+    ],
+    "body": [
+      "Two students at TU Wien in Vienna have shown what they describe as the first remote, software-only takeover of a Starlink dish. Georg Felber and Johannes Berndorfer presented the work on Dec. 27 at the 40th Chaos Communication Congress (40C3) in Hamburg, the university said. Earlier attacks on the terminal required opening it up and tampering with the hardware.",
+      "The attack needs only direct network access to the dish: an Ethernet connection, or the Starlink router running in bypass mode. According to a technical brief from Gerfalk, the students' research group, a stack overflow in SpaceX's sxtftpd service, now tracked as CVE-2026-90478, lets an attacker run code on the terminal. The students then adapted a previously known Linux kernel flaw, CVE-2025-40364, to escape SpaceX's AppArmor sandbox and gain full root access. The Next Web reported that they tested it on three devices with two generations of Starlink chips.",
+      "\"We had found a serious security flaw, one that gave us full control over the Starlink terminal,\" Felber said in TU Wien's statement. The pair reported the flaw privately to Starlink in March 2026. \"They fixed it the very same day,\" Berndorfer said, adding that flaws colleagues reported to other companies \"stayed open for months.\" Gerfalk says firmware 2026.02.25, dated March 1, is patched.",
+      "TU Wien said Starlink paid a \"substantial\" bug bounty, sent the students research hardware, and invited them to Redmond, Washington, in late August to brief its software engineers. The Next Web, citing Gerfalk, put the payment at $100,000, the most SpaceX offers for a Starlink hardware flaw. Neither the university nor the brief says whether anyone exploited the bug before it was fixed, or that the students reached other customers or the satellites.",
+      "The dish matters because it is the gateway into the constellation. SpaceX uses hardware-backed credentials so only approved terminals can connect, which makes control of a terminal valuable to researchers and attackers alike. Militaries, including Ukraine's, depend on Starlink, and TU Wien said the network has become a major target for nation-state attackers. The project began as a satellite-hacking teaching exercise with the European Space Agency and became a bachelor's thesis supervised by Marco Squarcina of TU Wien's Cybersecurity Center.",
+      "What's next: Felber and Berndorfer now work with Starlink on device security, TU Wien said. Starlink owners on current firmware are already protected, and the full talk, \"A SpaceX Odyssey: Hacking the Starlink User Terminal,\" is in the 40C3 program."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How the Starlink terminal exploit works (Gerfalk brief, TU Wien, The Next Web)",
+          "headers": [
+            "Step",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Access needed",
+              "Direct network link to the dish: Ethernet or Starlink router in bypass mode"
+            ],
+            [
+              "Entry bug",
+              "Stack overflow in SpaceX's sxtftpd service, CVE-2026-90478, gives remote code execution"
+            ],
+            [
+              "Sandbox escape",
+              "Adapted Linux kernel flaw CVE-2025-40364 bypasses AppArmor for root"
+            ],
+            [
+              "Result",
+              "Full root control of the user terminal; tested on 3 dishes, 2 chip generations"
+            ],
+            [
+              "Disclosure and fix",
+              "Reported March 2026; patched same day; firmware 2026.02.25 (Mar. 1) is safe"
+            ],
+            [
+              "Reward",
+              "$100,000 bounty per Gerfalk via TNW; researcher hardware; Redmond briefing in August"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "They fixed it the very same day. That's not normal. Colleagues of ours have reported flaws to other companies, and those flaws stayed open for months.",
+          "attribution": "Johannes Berndorfer",
+          "role": "Student researcher, TU Wien"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TU Wien: Starlink hacked: TU Wien students take full control of the satellite dish (Dec. 2026)",
+        "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne"
+      },
+      {
+        "label": "Gerfalk: Hacking the Starlink User Terminal (research brief)",
+        "url": "https://gerfalk.com/briefs/hacking-the-starlink-user-terminal/"
+      },
+      {
+        "label": "The Next Web: SpaceX paid 2 students $100,000 for a Starlink flaw it fixed in a day (Dec. 28, 2026)",
+        "url": "https://thenextweb.com/news/starlink-dish-hack-tu-wien-students-spacex-bounty"
+      }
+    ]
+  },
+  {
     "slug": "pentagon-drops-chipmaker-cxmt-from-1260h-chinese-military-company-list",
     "title": "Pentagon Drops Chipmaker CXMT From Its Chinese Military Company List",
     "category": "Defense Programs & Contracts",
@@ -1214,7 +1307,7 @@
   },
   {
     "slug": "us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones",
-    "title": "Trump Says US F-35s Destroyed Cuban Drone Site at Havana Naval Shipyard",
+    "title": "DNI Says Spies Flagged Cuban Drone Buys Before US F-35 Havana Strike",
     "category": "Defense Programs & Contracts",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T11:12:00Z",
@@ -1227,13 +1320,17 @@
       "Drones",
       "War Powers"
     ],
-    "excerpt": "Trump said Southern Command hit a military facility and naval shipyard in the Port of Havana early Monday. Hegseth said F-35s delivered the strikes. Damage is not independently verified.",
+    "excerpt": "DNI Jay Clayton said US intelligence tracked Cuba's global drone purchases before F-35s hit a Havana naval shipyard; Gen. Caine credited Space Command and TRANSCOM.",
     "keyTakeaways": [
-      "President Trump said US Southern Command struck a military facility and naval shipyard in the Port of Havana that he said built, assembled and tested amphibious and aerial attack drones; US officials told CBS News the operation began at 2 a.m. ET on Dec. 28.",
-      "Secretary of War Pete Hegseth said US F-35 fighters delivered the strikes; officials told CBS News the aircraft operated from outside Cuban airspace, and Trump told Fox News 32 precision-guided bombs were used.",
-      "Trump warned of \"a much more powerful and severe attack\" if Cuba retaliates, while Cuba's UN ambassador called the strike a flagrant violation of international law and Rep. Pramila Jayapal called for a War Powers Resolution."
+      "DNI Jay Clayton said at a Dec. 28 Mar-a-Lago news conference that US intelligence had flagged Cuba's overseas drone purchases before the strike; Trump said there was no intelligence of an imminent attack.",
+      "Gen. Dan Caine said surveillance aircraft tracked the Havana site and credited Space Command and Transportation Command; Hegseth said F-35s delivered the strikes, which Trump said used 32 precision-guided bombs.",
+      "Cuba's president denied having offensive weapons aimed at the US and its UN ambassador called the strike illegal; US officials told CBS News no further strikes were planned."
     ],
     "sources": [
+      {
+        "label": "Defense One: US intelligence flagged Cuba's drone program before Havana strike, DNI says (Dec. 28, 2026)",
+        "url": "https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/"
+      },
       {
         "label": "The War Zone: U.S. Executes Strikes On Cuba (Joseph Trevithick, Dec. 28, 2026)",
         "url": "https://www.twz.com/news-features/u-s-executes-unprecedented-strikes-on-cuba"
@@ -1265,7 +1362,7 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 3,
         "quote": {
           "text": "If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them.",
           "attribution": "Donald Trump",
@@ -1273,7 +1370,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "agenda": {
           "title": "US-Cuba escalation, December 2026",
           "items": [
@@ -1307,6 +1404,7 @@
       }
     ],
     "body": [
+      "Update (Dec 28, 2026): At a Mar-a-Lago news conference on Monday, Director of National Intelligence Jay Clayton said US spy agencies had flagged overseas purchases tied to Cuba's drone program before the strike. \"We had activity on the ground, 90 miles from the homeland,\" Clayton said, citing \"procurement from around the globe,\" Defense One reported. Trump said afterward that the US had no intelligence of an imminent Cuban attack, but that he believed \"something would have happened at some point.\" Gen. Dan Caine, chairman of the Joint Chiefs of Staff, said surveillance aircraft tracked the facility and credited US Space Command and US Transportation Command with supporting the strike; he did not mention US Cyber Command, which Defense One noted he had named in earlier operations. Cuban President Miguel Díaz-Canel denied that Cuba had acquired or developed offensive weapons to attack US territory.",
       "The United States struck military targets in Havana early Monday, December 28. President Donald Trump said US Southern Command hit a military facility and naval shipyard in the Port of Havana that he said was used to build, assemble and test amphibious and aerial attack drones, with the aim to \"eliminate its offensive drone and missile program.\" US officials told CBS News the operation began at 2 a.m. Eastern time and hit four warehouse units that they said housed Cuban underwater and aerial drones.",
       "Secretary of War Pete Hegseth said on X that Southern Command led the strikes and that US F-35 fighter jets delivered them, The War Zone and ABC News reported. \"We know Cuba has been covertly procuring, assembling, storing and testing these attack drones,\" Hegseth said, adding that \"any retaliation will be met with overwhelming force.\" Officials told CBS News the jets operated from positions outside Cuban airspace, and Trump told Fox News the aircraft dropped 32 precision-guided bombs and met no fire. The F-35 variant, unit and base have not been disclosed.",
       "Trump said all offensive weapons at the site were destroyed. That claim has not been independently verified, and no casualty figures have been released, The Defense Post reported. Satellite images Trump posted on Truth Social, which The War Zone said appear to show uncrewed underwater and surface vessels at the shipyard, carry no date or location and are unverified. An AFP reporter in Havana heard six explosions, Baird Maritime reported.",
@@ -1318,7 +1416,8 @@
     "imagePrompt": "Photorealistic wide shot of two stealth fighter jet silhouettes flying low over a dark open sea at dusk, orange and violet sky on the horizon, faint distant coastline haze, no text, no logos, no markings, no people",
     "imageAlt": "Illustration: two stealth fighter jet silhouettes flying low over open sea at dusk under an orange and violet sky",
     "image": "/images/us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-28T17:16:00Z"
   },
   {
     "slug": "satvu-signs-over-25m-gbp-in-nato-and-allied-thermal-satellite-deals",
