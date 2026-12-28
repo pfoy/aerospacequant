@@ -1,5 +1,352 @@
 [
   {
+    "slug": "sweden-joins-germany-in-occar-taurus-neo-cruise-missile-program",
+    "title": "Sweden Joins Germany in OCCAR Taurus Neo Cruise Missile Program",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T02:35:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Sweden's FMV signed an OCCAR MoU with Germany to co-develop and buy the 700 km+ Taurus Neo cruise missile after Berlin approved over €2.2B for the first batch.",
+    "keyTakeaways": [
+      "Sweden's Defence Materiel Administration (FMV) signed a Memorandum of Understanding with Germany to co-develop and procure the next-generation Taurus Neo cruise missile via OCCAR.",
+      "Germany's Bundestag budget committee approved more than €2.2 billion on December 16, 2026 for the initial Taurus Neo batch and an ITAR-free European propulsion study, with Spain also joining.",
+      "To bridge the gap before Taurus Neo enters service, Sweden acquired Taurus KEPD 350 missiles from German stocks and completed its first live JAS 39C Gripen drop in August 2026, a year ahead of schedule."
+    ],
+    "sources": [
+      {
+        "label": "Swedish Defence Materiel Administration (FMV): FMV ingår avtal med Tyskland om TAURUS NEO (Dec. 22, 2026)",
+        "url": "https://www.fmv.se/aktuellt--press/aktuella-handelser/fmv-ingar-avtal-med-tyskland-om-taurus-neo/"
+      },
+      {
+        "label": "Defence Industry Europe: Sweden bets on Taurus Neo for long-range strike as Germany approves over €2.2 billion for first missile batch (Dec. 27, 2026)",
+        "url": "https://defence-industry.eu/sweden-bets-on-taurus-neo-for-long-range-strike-as-germany-approves-over-e2-2-billion-for-first-missile-batch/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Taurus KEPD 350 and Taurus Neo cruise missile program comparison (as of Dec. 2026)",
+          "headers": [
+            "Parameter",
+            "Taurus KEPD 350 (Interim)",
+            "Taurus Neo (Next-Gen)"
+          ],
+          "rows": [
+            [
+              "Procurement framework",
+              "Acquired by Sweden from German Bundeswehr stocks",
+              "Joint Sweden-Germany-Spain program via OCCAR"
+            ],
+            [
+              "Published funding",
+              "Undisclosed (includes Taurus Systems maintenance)",
+              "Over €2.2B cleared by Bundestag on Dec. 16, 2026"
+            ],
+            [
+              "Dimensions and weight",
+              "Subsonic standoff missile (production ended)",
+              "1,400 kg total, 480 kg warhead, ~5 m length"
+            ],
+            [
+              "Operational range",
+              "Exceeds 500 km",
+              "More than 700 km with new ITAR-free engine study"
+            ],
+            [
+              "Swedish Gripen milestone",
+              "First live JAS 39C drop Aug. 2026; Gripen C/D integration due 2028",
+              "Development and joint procurement MoU signed Dec. 2026"
+            ]
+          ],
+          "source": "FMV (Dec. 22, 2026) and Defence Industry Europe (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "With the initial capability and the planned procurement of NEO, we are creating a capability that NATO is in great need of and that not many countries possess. The successful procurement also consolidates Sweden's continued good cooperation with German defence authorities.",
+          "attribution": "Magnus Wallén",
+          "role": "Project Manager, FMV Combat Aircraft"
+        }
+      }
+    ],
+    "body": [
+      "Sweden's Defence Materiel Administration (FMV) announced on December 22, 2026 that it has signed a Memorandum of Understanding with Germany to jointly develop and procure the next-generation Taurus Neo air-launched cruise missile through the European armaments agency OCCAR.",
+      "The Swedish agreement follows the German Bundestag budget committee's December 16 approval of more than €2.2 billion for an initial production batch of Taurus Neo missiles. Part of that German funding will finance development of a new European propulsion system designed to free the missile from U.S. International Traffic in Arms Regulations (ITAR) export controls, with committee documents showing Spain will also join the trilateral procurement.",
+      "According to program specifications reported by Defence Industry Europe, the subsonic Taurus Neo will weigh about 1,400 kilograms, carry a 480-kilogram warhead, and measure roughly five meters in length, similar to the legacy KEPD 350. Its range will expand to more than 700 kilometers alongside upgraded mission planning, a new data link, and multi-mode guidance combining satellite and inertial navigation with an infrared sensor and radar altimeter.",
+      "In parallel, FMV, Saab, and the Swedish Armed Forces have accelerated integration of the current Taurus KEPD 350 onto JAS 39C/D Gripen fighters to provide an interim deep-strike capability. Sweden bought an undisclosed quantity of KEPD 350 missiles from German government stocks, with a first batch arriving from the Bundeswehr in November 2026. In August 2026, a JAS 39C dropped a live KEPD 350 for the first time at FMV's Vidsel test range a year ahead of schedule, scoring a direct hit. Because KEPD 350 production has ended, manufacturer Taurus Systems GmbH is handling maintenance and modifications while Saab completes Gripen C/D integration by 2028.",
+      "FMV did not disclose Sweden's financial contribution, missile quantities, or delivery dates for Taurus Neo. Readers can track European and U.S. defense prime programs and financial disclosures on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/sweden-joins-germany-in-occar-taurus-neo-cruise-missile-program.jpg",
+    "imageAlt": "Nordic delta-wing fighter jet with a stealthy rectangular air-launched cruise missile mounted under its wing on a wet air base tarmac at dusk",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "australia-and-us-sign-15-year-mk-54-lightweight-torpedo-pact",
+    "title": "Australia and U.S. Sign 15-Year MK 54 Lightweight Torpedo Pact",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T02:34:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Australia and the United States signed a 15-year MoU to co-develop and produce the MK 54 lightweight torpedo, adding local upkeep capacity at HMAS Stirling.",
+    "keyTakeaways": [
+      "Australia and the United States signed a 15-year Memorandum of Understanding on December 23, 2026 for joint development and production of the MK 54 lightweight torpedo.",
+      "Australia will establish domestic lightweight torpedo maintenance capacity at the Torpedo Maintenance Facility at HMAS Stirling in Western Australia, where it already builds MK 48 heavyweight torpedoes.",
+      "The pact builds on earlier bilateral work that produced the first major lightweight torpedo redesign in more than 60 years and expands industrial integration with U.S. defense suppliers."
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: Australia, US Sign 15-Year Deal to Develop and Produce MK-54 Torpedoes (Dec. 23, 2026)",
+        "url": "https://thedefensepost.com/2026/12/23/australia-us-mk-54-torpedoes/"
+      },
+      {
+        "label": "Defence Industry Europe: Australia and U.S. deepen undersea warfare ties with new 15-year MK 54 lightweight torpedo partnership (Dec. 28, 2026)",
+        "url": "https://defence-industry.eu/australia-and-u-s-deepen-undersea-warfare-ties-with-new-15-year-mk-54-lightweight-torpedo-partnership/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Australia-U.S. MK 54 lightweight torpedo partnership and program baseline (as of Dec. 2026)",
+          "headers": [
+            "Program Element",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Agreement scope",
+              "15-year bilateral MoU signed Dec. 23, 2026 for joint development and production"
+            ],
+            [
+              "Australian sustainment hub",
+              "Torpedo Maintenance Facility, HMAS Stirling, Western Australia (co-located with MK 48 production)"
+            ],
+            [
+              "Launch platforms",
+              "RAN and U.S. Navy surface ships, MH-60R helicopters, and RAAF/USN P-8A Poseidon aircraft"
+            ],
+            [
+              "Baseline variants",
+              "MK 54 MOD 0 (IOC 2004), VLA variant (2010), MK 54 MOD 1 upgraded sonar and electronics (IOC 2023)"
+            ],
+            [
+              "Testing and software",
+              "25,000+ high-fidelity simulation runs at NUWC Newport; Torpedo Advanced Processor Build updates"
+            ]
+          ],
+          "source": "Australian Department of Defence via The Defense Post (Dec. 23, 2026) and Defence Industry Europe (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "It creates opportunities for Australian industry to integrate into advanced supply chains and partner with US industry, in turn strengthening our ability to develop, produce and sustain complex weapons and technologies on home soil.",
+          "attribution": "Pat Conroy",
+          "role": "Minister for Defence Industry, Australia"
+        }
+      }
+    ],
+    "body": [
+      "Australia and the United States signed a 15-year Memorandum of Understanding on December 23, 2026 to jointly develop and produce the MK 54 lightweight anti-submarine torpedo, expanding their undersea weapons cooperation alongside a long-standing heavyweight torpedo program.",
+      "Under the arrangement, Australia will establish an in-country lightweight torpedo upkeep and sustainment capability at the Torpedo Maintenance Facility at HMAS Stirling in Western Australia. The base already manufactures MK 48 heavyweight torpedoes and is preparing to host rotating U.S. and British nuclear-powered submarines from late 2027, when Australian technicians are scheduled to begin routine maintenance on U.S. Virginia-class attack boats. Australian officials did not disclose the cost or opening date for the new MK 54 maintenance line.",
+      "The 15-year agreement builds on earlier bilateral work that delivered the first major redesign of the lightweight torpedo in more than 60 years. Both the Royal Australian Navy and Royal Australian Air Force deploy the MK 54 from surface combatants, helicopters, and maritime patrol aircraft to counter modern submarines and uncrewed underwater vehicles.",
+      "Originally developed by Raytheon and the U.S. Navy as the Lightweight Hybrid Torpedo, the MK 54 pairs the MK 50 sonar transceiver with the warhead and propulsion section of the MK 46, using commercial off-the-shelf signal processors to cut lifecycle costs and improve shallow-water tracking against countermeasures. The baseline MOD 0 reached initial operational capability in 2004, followed by a Vertical Launch Anti-Submarine Rocket version in 2010 and the upgraded MK 54 MOD 1 in 2023. Software upgrades flow through the Torpedo Advanced Processor Build process, supported by more than 25,000 high-fidelity simulation runs at the Naval Undersea Warfare Center in Newport, Rhode Island.",
+      "The MK 54 pact continues Canberra's broader domestic munitions push, following its decision to accelerate local Precision Strike Missile production to 2028. Readers can review RTX (Raytheon) SEC financials and defense backlog on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/australia-and-us-sign-15-year-mk-54-lightweight-torpedo-pact.jpg",
+    "imageAlt": "Matte-grey lightweight anti-submarine torpedo resting on a steel maintenance cradle inside a coastal naval workshop bay overlooking a blue harbor",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "hyundai-rotem-wins-372-9b-won-contract-for-marine-corps-k2-tanks",
+    "title": "Hyundai Rotem Wins 372.9B Won Contract for Marine Corps K2 Tanks",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T02:33:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Hyundai Rotem signed a 372.874 billion won DAPA contract through Dec. 31, 2030 to mass-produce K2 main battle tanks for South Korea's Marine Corps.",
+    "keyTakeaways": [
+      "Hyundai Rotem disclosed in a December 28, 2026 regulatory filing that it signed a 372.874 billion won contract with South Korea's Defense Acquisition Program Administration (DAPA).",
+      "The award equals 6.4% of Hyundai Rotem's prior-year consolidated sales and runs through December 31, 2030, with 11.6 billion won ($8.6 million) allocated in the 2027 budget.",
+      "The K2 main battle tanks will replace aging Marine Corps armor for amphibious landings and island defense as Seoul reorganizes the Marines into a quasi-fourth military branch."
+    ],
+    "sources": [
+      {
+        "label": "ChosunBiz: Hyundai Rotem wins contract to supply K2 tanks to Korean Marine Corps (Dec. 28, 2026)",
+        "url": "https://biz.chosun.com/en/en-industry/2026/12/28/R4NVM3YEGRFEXOEIC53LBXKDBU/"
+      },
+      {
+        "label": "The Korea Herald (Yonhap): State arms agency inks deal with Hyundai Rotem to develop K2 tanks for Marine Corps (Dec. 28, 2026)",
+        "url": "https://www.koreaherald.com/article/10981423"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ROK Marine Corps K2 main battle tank contract terms (Dec. 28, 2026 filing)",
+          "headers": [
+            "Item",
+            "Contract Specification"
+          ],
+          "rows": [
+            [
+              "Prime contractor",
+              "Hyundai Rotem Co."
+            ],
+            [
+              "Contracting agency",
+              "Defense Acquisition Program Administration (DAPA)"
+            ],
+            [
+              "Total contract value",
+              "372.874 billion won (6.4% of prior-year consolidated sales)"
+            ],
+            [
+              "2027 budget allocation",
+              "11.6 billion won ($8.6 million)"
+            ],
+            [
+              "Performance period",
+              "Dec. 28, 2026 through Dec. 31, 2030"
+            ]
+          ],
+          "source": "Hyundai Rotem regulatory filing via ChosunBiz and The Korea Herald / Yonhap (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "This K2 tank production contract is an important milestone in modernizing the key maneuver forces that will support the Marine Corps' reorganization into a quasi-fourth military branch.",
+          "attribution": "Ko Hyeong-seok",
+          "role": "Head of Maneuver Systems Program Division, DAPA"
+        }
+      }
+    ],
+    "body": [
+      "Hyundai Rotem disclosed in a December 28, 2026 regulatory filing that it signed a 372.874 billion won contract with South Korea's Defense Acquisition Program Administration (DAPA) to mass-produce K2 main battle tanks for the Republic of Korea Marine Corps.",
+      "The four-year award equals 6.4% of Hyundai Rotem's prior-year consolidated revenue and runs through December 31, 2030. South Korea's government has earmarked 11.6 billion won ($8.6 million) in its 2027 budget to kick off mass production, with full fielding to Marine Corps units targeted by 2030. Neither DAPA nor Hyundai Rotem disclosed the exact number of hulls covered by the order.",
+      "DAPA said the new K2 tanks will replace aging Marine Corps armor and expand mobility, firepower, and joint-operation interoperability for amphibious landing missions and island defense. The contract also locks in multi-year production work for South Korea's domestic armored-vehicle supply chain.",
+      "The procurement directly supports Seoul's defense restructuring plan to elevate the Marine Corps into a quasi-fourth military branch alongside the Army, Navy, and Air Force. Under that overhaul, the government plans to restore operational control over two Marine divisions currently governed by the Army while keeping the Corps administratively affiliated with the Navy.",
+      "The domestic Marine Corps order adds to Hyundai Rotem's multi-year K2 production backlog through 2030. Readers can compare global defense contractor backlogs and SEC filings on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/hyundai-rotem-wins-372-9b-won-contract-for-marine-corps-k2-tanks.jpg",
+    "imageAlt": "Modern angular main battle tank in woodland camouflage moving across a misty coastal sandy training range near rocky cliffs",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "portugal-commits-20m-euro-to-embraer-a-29n-super-tucano-plant-in-beja",
+    "title": "Portugal Commits €20M to Embraer A-29N Super Tucano Plant in Beja",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T02:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Portugal's Council of Ministers approved up to €20 million for Air Base No. 11 in Beja to host Embraer's European A-29N Super Tucano final assembly line.",
+    "keyTakeaways": [
+      "Portugal's Council of Ministers approved up to €20 million on December 21, 2026 to adapt military infrastructure at Air Base No. 11 in Beja from 2027 through 2030.",
+      "The Embraer A-29N Super Tucano final assembly line is projected to create about 600 jobs in southern Portugal and begin production around 2029 to 2030.",
+      "Lisbon ordered 12 NATO-configured A-29Ns in December 2024 for roughly €200 million and aims to make Beja Embraer's European hub for trainers, light attack, and counter-drone missions."
+    ],
+    "sources": [
+      {
+        "label": "Defence Industry Europe: Super Tucanos to be assembled in Europe as Portugal commits up to €20 million to Embraer plant in Beja (Dec. 27, 2026)",
+        "url": "https://defence-industry.eu/super-tucanos-to-be-assembled-in-europe-as-portugal-commits-up-to-e20-million-to-embraer-plant-in-beja/"
+      },
+      {
+        "label": "Air Data News: Portugal approves €20 million investment for Super Tucano factory in Beja (Dec. 22, 2026)",
+        "url": "https://www.airdatanews.com/portugal-approves-e20-million-investment-for-super-tucano-factory-in-beja/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Portugal A-29N Super Tucano Fleet and Beja Assembly Timeline",
+          "items": [
+            {
+              "date": "Dec. 2024",
+              "title": "Launch customer order signed",
+              "detail": "Portugal orders 12 NATO-configured A-29N Super Tucanos in a deal valued at about €200 million."
+            },
+            {
+              "date": "Dec. 17, 2025",
+              "title": "LOI signed and first five aircraft delivered",
+              "detail": "Defense Minister Nuno Melo and Embraer sign the Beja assembly line LOI at OGMA in Alverca as Portugal receives its first five A-29Ns."
+            },
+            {
+              "date": "Feb. 2026",
+              "title": "Portuguese Air Force training begins",
+              "detail": "Crews from the 101st Squadron (Roncos) start flying NATO-equipped A-29Ns at Beja."
+            },
+            {
+              "date": "Dec. 21, 2026",
+              "title": "€20M infrastructure funding cleared",
+              "detail": "Portugal's Council of Ministers approves up to €20 million ($21.4 million) to adapt Air Base No. 11 from 2027 to 2030."
+            },
+            {
+              "date": "2027-2030",
+              "title": "Site preparation and local production start",
+              "detail": "Base adaptation starts in 2027; local assembly is targeted for 2029 to 2030, creating roughly 600 jobs."
+            }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Portugal-Embraer A-29N Super Tucano industrial footprint (as of Dec. 2026)",
+          "headers": [
+            "Component",
+            "Scale or Role"
+          ],
+          "rows": [
+            [
+              "Government base funding",
+              "Up to €20 million ($21.4 million) for Air Base No. 11 adaptation (2027-2030)"
+            ],
+            [
+              "Projected employment",
+              "About 600 skilled jobs in Beja, Alentejo region"
+            ],
+            [
+              "Portuguese Air Force order",
+              "12 A-29N aircraft (~€200M); 5 formally handed over in Dec. 2025"
+            ],
+            [
+              "Existing local partner",
+              "OGMA in Alverca (Embraer majority-owned MRO and aerostructures facility)"
+            ],
+            [
+              "Counter-UAS upgrade",
+              "Valkyrie Aero Gunslinger AI software integration; 60,000+ combat flight hours on type"
+            ]
+          ],
+          "source": "Defence Industry Europe (Dec. 27, 2026) and Air Data News (Dec. 22, 2026)"
+        }
+      }
+    ],
+    "body": [
+      "Portugal's Council of Ministers approved up to €20 million ($21.4 million) on December 21, 2026 to adapt military infrastructure at Air Base No. 11 in Beja, clearing the way for Embraer to establish a European final assembly line for its A-29N Super Tucano aircraft.",
+      "State funding will run from 2027 through 2030 to renovate existing airfield facilities next to the Portuguese Air Force's 101st Squadron, which already operates the aircraft. Construction is scheduled to begin in 2027, with Beja Mayor Nuno Palma Ferro telling Portuguese news agency Lusa on December 22 that he expects local production to start in 2029, while Defence Industry Europe noted production could begin around 2030. The plant is projected to create roughly 600 skilled jobs in southern Portugal.",
+      "The €20 million authorization covers only military base adaptation; Embraer has not yet disclosed its own capital outlay for tooling and assembly equipment. The project builds on a December 17, 2025 letter of intent signed by Defense Minister Nuno Melo and Embraer at OGMA in Alverca, the Embraer majority-owned maintenance and aerostructures subsidiary that outfitted Portugal's initial aircraft with NATO communications and data-sharing gear.",
+      "Portugal became the launch customer for the NATO-standard A-29N in December 2024 with a 12-aircraft order worth about €200 million, formally receiving the first five aircraft in December 2025 before flight training began in February 2026. Embraer intends to use Beja as a European export hub for allied buyers seeking lower-cost trainers, light attack planes, and manned counter-drone aircraft. The Brazilian manufacturer has partnered with U.S. firm Valkyrie Aero to integrate Gunslinger AI software onto the turboprop's existing sensors and weapons, marketing the platform's low speed and more than 60,000 combat flight hours as a cost-effective alternative to fighter jets against one-way attack drones.",
+      "Expanding final assembly inside Europe positions Embraer alongside European and U.S. defense primes competing for NATO air-defense and trainer budgets. Readers can review aerospace and defense prime financials on AerospaceQuant's Defense Primes page."
+    ],
+    "image": "/images/portugal-commits-20m-euro-to-embraer-a-29n-super-tucano-plant-in-beja.jpg",
+    "imageAlt": "Matte-grey turboprop light attack aircraft with a five-blade propeller inside a sunlit southern European final assembly hangar",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
     "slug": "lockheed-martin-grows-australia-aegis-team-to-180-for-hobart-upgrades",
     "title": "Lockheed Martin Grows Australia Aegis Team to 180 for Hobart Upgrades",
     "category": "Defense Programs & Contracts",
