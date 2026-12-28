@@ -1,5 +1,470 @@
 [
   {
+    "slug": "army-geospatial-center-issues-draft-solicitation-for-1-6b-3d-mapping-contract",
+    "title": "Army Geospatial Center Floats $1.6B Draft Solicitation for 3D Mapping",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:34:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "U.S. Army",
+      "Army Geospatial Center",
+      "3D Mapping",
+      "LiDAR",
+      "Defense Contracts"
+    ],
+    "excerpt": "The U.S. Army Geospatial Center posted a draft solicitation on SAM.gov for a 10-year, $1.6 billion single-award IDIQ to combine aircraft, LiDAR sensors, and AI for 3D terrain mapping.",
+    "keyTakeaways": [
+      "The U.S. Army Geospatial Center posted a SAM.gov draft solicitation for the Three-Dimensional High Speed-High Altitude Mapping Operations and Technology Integration (3DH2-M O&TI) single-award IDIQ worth an estimated $1.6 billion over 10 years.",
+      "The winning contractor will operate up to five turboprop aircraft and two jets with government-furnished sensors, including overseas deployments in Australia, South Korea, and Camp Lemonnier in Djibouti.",
+      "Industry questions on the draft solicitation are due Jan. 22, 2027, with an estimated award date of Sept. 30, 2027, at least 50% small business participation, and a 120-day post-award ramp to full operations."
+    ],
+    "sources": [
+      {
+        "label": "SAM.gov: 3DH2-M O&TI Draft Solicitation Notice (Dec. 2026)",
+        "url": "https://sam.gov/workspace/contract/opp/2e1feb07bca44d87ab23e36f11f15e49/view"
+      },
+      {
+        "label": "GovCon Wire: Army Issues Draft Solicitation for $1.6B 3D Mapping Contract (Dec. 28, 2026)",
+        "url": "https://www.govconwire.com/articles/army-geospatial-center-3d-mapping-idiq-draft-solicitation"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Army Geospatial Center 3DH2-M O&TI draft solicitation specifications (as of Dec. 28, 2026)",
+          "headers": [
+            "Parameter",
+            "Requirement / Value",
+            "Operational Detail"
+          ],
+          "rows": [
+            [
+              "Estimated ceiling",
+              "$1.6 billion",
+              "Single-award IDIQ (SATOC); 5-year base plus five 1-year options"
+            ],
+            [
+              "Manned aircraft fleet",
+              "Up to 5 turboprops, 2 jets",
+              "Turboprops >= 300 sq km/flight; jets >= 2,000 sq km/flight"
+            ],
+            [
+              "Overseas basing",
+              "3 forward locations",
+              "1 turboprop each in Australia and South Korea; 1 jet at Camp Lemonnier, Djibouti"
+            ],
+            [
+              "Data & turnaround",
+              "LiDAR, EO, SAR, FMV",
+              "24-hour average LiDAR processing; 72-hour electro-optical processing"
+            ],
+            [
+              "Acquisition rules",
+              "Full & open competition",
+              "At least 50% small business participation; CMMC Level 2; no exclusive teaming"
+            ]
+          ],
+          "source": "U.S. Army Geospatial Center SAM.gov notice via GovCon Wire (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "3DH2-M O&TI Draft Procurement Schedule",
+          "items": [
+            {
+              "date": "Dec. 23, 2026",
+              "title": "Draft solicitation posted on SAM.gov",
+              "detail": "AGC releases technical and security requirements for early industry review."
+            },
+            {
+              "date": "Jan. 22, 2027",
+              "title": "Industry questions deadline",
+              "detail": "Deadline for prospective bidders to submit feedback on the draft solicitation."
+            },
+            {
+              "date": "Sept. 30, 2027",
+              "title": "Estimated contract award",
+              "detail": "Target award date for the base SATOC and concurrent first task order."
+            },
+            {
+              "date": "Award + 120 days",
+              "title": "Full operational capability",
+              "detail": "Contractor must reach full operational status for airborne mapping operations."
+            }
+          ]
+        }
+      }
+    ],
+    "body": [
+      "The U.S. Army Geospatial Center, part of the U.S. Army Corps of Engineers, has issued a draft solicitation on SAM.gov for a potential 10-year, $1.6 billion single-award indefinite-delivery/indefinite-quantity contract to deliver high-altitude 3D terrain mapping across global operating theaters. Known as Three-Dimensional High Speed-High Altitude Mapping Operations and Technology Integration, or 3DH2-M O&TI, the planned vehicle would pair contractor-operated aircraft with government-furnished sensors and artificial intelligence processing tools.",
+      "According to the draft notice reported by GovCon Wire on Dec. 28, one prime contractor will hold the single-award task order contract and receive all task orders over a five-year base period and five one-year options. The Army plans to run a full and open competition, award the first task order concurrently with the base contract, and allow fixed-price, cost-plus-fixed-fee, cost-reimbursable, or hybrid pricing structures. Technical approach will carry the highest weight in evaluations, followed by past performance and small business participation, with non-cost factors outweighing price.",
+      "Under the draft performance work statement, the contractor will provide and maintain up to five turboprop aircraft and two jets equipped with government-furnished payloads, alongside unmanned aircraft and ground-based sensors. Each turboprop must map at least 300 square kilometers per flight, while each jet must cover at least 2,000 square kilometers. Collected products span LiDAR, electro-optical imagery, synthetic aperture radar, hyperspectral imaging, and full-motion video, with target turnaround averages of 24 hours for LiDAR processing and 72 hours for electro-optical imagery.",
+      "Most flight operations will take place outside the United States. The draft calls for one turboprop system each in Australia and South Korea, plus a jet system positioned at Camp Lemonnier in Djibouti, with the winning vendor required to reach full operational capability within 120 days of award. Bidders must also meet Cybersecurity Maturity Model Certification Level 2 self-assessment rules, target at least 50 percent small business participation, and refrain from exclusive teaming arrangements.",
+      "The center is not yet accepting proposals and noted it could revise or cancel the requirement before releasing a final solicitation. Industry questions on the draft are due Jan. 22, 2027, and the notice lists Sept. 30, 2027, as the estimated award date. The effort builds on earlier Army 3D terrain awards, including a 2021 $600 million High-Resolution Three-Dimensional Geospatial Information contract to Leidos and a $499 million eight-vendor geospatial R&D award in May 2025. Readers can track major prime defense backlogs and contract exposure on the AerospaceQuant Defense Primes dashboard."
+    ],
+    "image": "/images/army-geospatial-center-issues-draft-solicitation-for-1-6b-3d-mapping-contract.jpg",
+    "imageAlt": "High-altitude twin-engine turboprop reconnaissance aircraft with an underbelly multi-sensor LiDAR and optical pod flying over rugged mountain terrain at golden hour",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "taiwan-ships-second-formosat-8-satellite-to-us-for-february-falcon-9-launch",
+    "title": "Taiwan Ships Second Formosat-8 Satellite to U.S. for Feb. 2027 Launch",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:33:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Taiwan",
+      "TASA",
+      "Formosat-8",
+      "SpaceX",
+      "Earth Observation"
+    ],
+    "excerpt": "Taiwan's space agency dispatched its second Formosat-8 optical satellite, FS-8B, for a U.S. cargo flight ahead of a SpaceX Falcon 9 Transporter-19 launch as early as February 2027.",
+    "keyTakeaways": [
+      "The Taiwan Space Agency (TASA) moved its second domestically built Formosat-8 satellite (FS-8B) from Hsinchu to Taoyuan International Airport on Dec. 28 for a Dec. 29 China Airlines cargo flight to Los Angeles.",
+      "FS-8B will undergo launch preparations at Vandenberg Space Force Base in California ahead of a SpaceX Falcon 9 Transporter-19 rideshare launch no earlier than February 2027 into a 561 km sun-synchronous orbit.",
+      "TASA modified FS-8B's power system, GPS receiver testing for weak-signal environments, and added a backup domestically built star tracker ahead of the eight-satellite constellation's full deployment by 2031."
+    ],
+    "sources": [
+      {
+        "label": "Focus Taiwan (CNA): New Formosat-8 satellite heading to U.S.; eyes February launch (Dec. 28, 2026)",
+        "url": "https://focustaiwan.tw/sci-tech/202612280017"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Taiwan Formosat-8 optical remote-sensing constellation rollout (as of Dec. 28, 2026)",
+          "headers": [
+            "Spacecraft",
+            "Launch Vehicle & Site",
+            "Status / Schedule",
+            "Key Technical Detail"
+          ],
+          "rows": [
+            [
+              "FS-8A (Chi Po-lin)",
+              "Vandenberg SFB, California",
+              "Launched Nov. 29, 2025",
+              "1.0 m native resolution; 0.7 m post-processed"
+            ],
+            [
+              "FS-8B",
+              "SpaceX Falcon 9 (Transporter-19), Vandenberg",
+              "Shipping Dec. 29, 2026; NET Feb. 2027",
+              "561 km SSO; upgraded power system, GPS test, backup star tracker"
+            ],
+            [
+              "FS-8C",
+              "Avio Vega-C, French Guiana (planned)",
+              "Targeted Q1 2028",
+              "Diversifies launch access beyond U.S. rideshare"
+            ],
+            [
+              "Full Constellation (8 sats)",
+              "Multi-launch phased deployment",
+              "Target completion 2031",
+              "Up to 3 daily revisits over Taiwan and surrounding areas"
+            ]
+          ],
+          "source": "Taiwan Space Agency (TASA) via Central News Agency / Focus Taiwan (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Formosat-8B Shipment and Launch Timeline",
+          "items": [
+            {
+              "date": "Dec. 28, 2026",
+              "title": "Departure from TASA Hsinchu facility",
+              "detail": "FS-8B transported by flatbed truck to Taoyuan International Airport."
+            },
+            {
+              "date": "Dec. 29, 2026",
+              "title": "Trans-Pacific cargo flight to Los Angeles",
+              "detail": "China Airlines freighter carries spacecraft to U.S. for transfer to Vandenberg SFB."
+            },
+            {
+              "date": "NET Feb. 2027",
+              "title": "Falcon 9 Transporter-19 liftoff",
+              "detail": "Deployment into 561 km sun-synchronous orbit for daily site revisits."
+            },
+            {
+              "date": "Q1 2028",
+              "title": "FS-8C targeted launch",
+              "detail": "Third spacecraft eyed for Avio Vega-C flight from French Guiana."
+            }
+          ]
+        }
+      }
+    ],
+    "body": [
+      "Taiwan's second domestically developed Formosat-8 optical remote-sensing satellite, designated FS-8B, departed the Taiwan Space Agency facility in Hsinchu City on Dec. 28 for Taoyuan International Airport ahead of shipment to the United States, the Central News Agency reported citing a TASA statement. The spacecraft is scheduled to board a China Airlines cargo flight early Dec. 29 bound for Los Angeles before moving by road to Vandenberg Space Force Base in California for final prelaunch integration.",
+      "TASA expects FS-8B to lift off no earlier than February 2027 aboard a SpaceX Falcon 9 rocket on the Transporter-19 rideshare mission. Once deployed into a 561-kilometer sun-synchronous orbit, the spacecraft will join the first satellite in the series, FS-8A, to increase revisit frequency over Taiwan and nearby maritime zones. FS-8A launched from Vandenberg on Nov. 29, 2025 (Taipei time) and has delivered a native ground resolution of 1 meter, enhanced to 0.7 meters through post-processing, exceeding initial expectations during its first year on orbit.",
+      "TASA Director-General Wu Jong-shinn said the FS-8B mission is meant to prove Taiwan can replicate an indigenous Earth-observation spacecraft within a single year while building toward persistent regional coverage. Operating multiple Formosat-8 spacecraft in tandem will allow the constellation to image the same area up to three times per day for environmental monitoring, disaster response, agriculture, and national security applications. TASA plans to finish deploying all eight satellites in the constellation by 2031.",
+      "Formosat-8 project leader Cynthia Liu said the staged rollout allowed engineers to incorporate lessons from FS-8A directly into FS-8B. The team modified FS-8B's power system, revised testing procedures for its GPS receiver so the unit maintains performance under weak signal conditions, and added an extra domestically developed star tracker for in-orbit testing as a backup attitude sensor. TASA also indicated that the third spacecraft, FS-8C, could fly aboard Italian launch provider Avio's Vega-C rocket from French Guiana in the first quarter of 2028.",
+      "For upcoming Vandenberg Space Force Base missions and orbital constellation tracking, readers can follow the AerospaceQuant Launch Manifest and Satellite Tracker."
+    ],
+    "image": "/images/taiwan-ships-second-formosat-8-satellite-to-us-for-february-falcon-9-launch.jpg",
+    "imageAlt": "Compact optical Earth observation satellite wrapped in gold thermal insulation with folded solar arrays mounted on a stand inside an aerospace cleanroom",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "intuitive-machines-adds-former-northrop-cfo-david-keffer-to-board",
+    "title": "Intuitive Machines Adds Former Northrop CFO David Keffer to Board",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:32:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Intuitive Machines",
+      "LUNR",
+      "Northrop Grumman",
+      "Board Appointment",
+      "Space Infrastructure"
+    ],
+    "excerpt": "Intuitive Machines expanded its board from six to seven directors by appointing former Northrop Grumman CFO David Keffer to its Audit, Strategic Review, and Compensation committees.",
+    "keyTakeaways": [
+      "Intuitive Machines expanded its Board of Directors from six to seven members effective Dec. 22, 2026, appointing former Northrop Grumman CFO David Keffer as a Class III director through its 2029 annual meeting.",
+      "Keffer joined three key oversight panels at once: the Audit Committee, the Strategic Review Committee, and the Compensation Committee, according to the company's Dec. 23 SEC Form 8-K.",
+      "Keffer served as Northrop Grumman's CFO from 2020 to 2024 and previously led the merger creating CSRA and its subsequent sale to General Dynamics, bringing large-prime M&A and capital markets experience."
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: Intuitive Machines Form 8-K (Filed Dec. 23, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526507104/d193663d8k.htm"
+      },
+      {
+        "label": "SEC EDGAR: Intuitive Machines Exhibit 99.1 Press Release (Dec. 22, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1844452/000119312526507104/d193663dex991.htm"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "David brings extensive financial and strategic leadership experience within some of the nation's leading aerospace, defense, and national security companies. His expertise in driving disciplined growth, executing strategic acquisitions, and managing complex global businesses will be invaluable as Intuitive Machines continues to scale its space infrastructure, build a strategic national asset, and accelerate the global space economy.",
+          "attribution": "Kam Ghaffarian",
+          "role": "Chairman of the Board, Intuitive Machines"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Intuitive Machines board expansion and David Keffer appointment terms (SEC Form 8-K, Dec. 23, 2026)",
+          "headers": [
+            "Governance Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Effective date",
+              "December 22, 2026 (Form 8-K filed December 23, 2026)"
+            ],
+            [
+              "Board size",
+              "Expanded from 6 to 7 directors"
+            ],
+            [
+              "Director class & term",
+              "Class III director; initial term expires at 2029 annual stockholders meeting"
+            ],
+            [
+              "Committee assignments",
+              "Audit Committee, Strategic Review Committee, Compensation Committee"
+            ],
+            [
+              "Prior defense prime role",
+              "CFO, Northrop Grumman Corp. (2020-2024); current CACI International board member"
+            ]
+          ],
+          "source": "Intuitive Machines Form 8-K and Exhibit 99.1 filed with the U.S. SEC (Dec. 23, 2026)"
+        }
+      }
+    ],
+    "body": [
+      "Intuitive Machines (Nasdaq: LUNR) has expanded its Board of Directors from six to seven seats and appointed former Northrop Grumman Chief Financial Officer David Keffer as a Class III director, according to a Form 8-K filed with the Securities and Exchange Commission on Dec. 23. The appointment took effect Dec. 22 and runs for an initial term expiring at the company's 2029 annual stockholders meeting.",
+      "The board immediately assigned Keffer to three standing panels: the Audit Committee, the Strategic Review Committee, and the Compensation Committee. His placement on both Audit and Strategic Review puts a veteran Tier-1 defense prime financial chief at the center of Intuitive Machines' capital allocation, contract scaling, and acquisition oversight as the Houston-based company expands across Earth orbit, cislunar space, and deep space.",
+      "Keffer brings more than two decades of aerospace, defense, and national security finance leadership. From 2020 to 2024, he served as chief financial officer of Northrop Grumman, overseeing financial strategy and operations for the $40 billion Fortune 100 defense prime. Before Northrop Grumman, he served as a general partner at Blue Delta Capital Partners and rose to executive vice president and CFO at SRA International, where he led the merger that formed CSRA and its later sale to General Dynamics.",
+      "Keffer also sits on the Board of Directors of national security technology contractor CACI International. Under the SEC filing, he is eligible for Intuitive Machines' standard Non-Employee Director Compensation Program and indemnification agreement. The governance addition follows a rapid operational expansion for Intuitive Machines as it pursues larger civil and national security space infrastructure contracts alongside established primes. Readers can compare Tier-1 defense prime financial metrics and margins on the AerospaceQuant Defense Primes tracker."
+    ],
+    "image": "/images/intuitive-machines-adds-former-northrop-cfo-david-keffer-to-board.jpg",
+    "imageAlt": "Commercial robotic lunar lander spacecraft with metallic landing legs, gold thermal blankets, and dish antennas on a cratered lunar plain with Earth visible in the black sky",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "unmannd-raises-5m-seed-round-led-by-accel-for-fury-drone-interceptor",
+    "title": "UNMANND Raises $5M Seed Round Led by Accel for FURY Drone Interceptor",
+    "category": "Space Business & Policy",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "UNMANND",
+      "Counter-Drone",
+      "Accel",
+      "Defense Startups",
+      "Autonomous UAV"
+    ],
+    "excerpt": "Bengaluru defense-tech startup Unmannd raised $5 million in seed funding led by Accel and Speciale Invest to move its Fury hard-kill counter-drone interceptor into deployment.",
+    "keyTakeaways": [
+      "Bengaluru-based defense startup Unmannd raised $5 million in a seed round led by Accel with participation from Speciale Invest, bringing total capital raised to roughly $7 million.",
+      "The company will use the proceeds to transition its Fury hard-kill aerial interceptor from proof of concept to active deployments in India and international markets while doubling engineering and R&D staff.",
+      "Unmannd has already fielded its Titan heavy-lift tactical drone with enterprise customers and is running internal trials on Fury-LM, a medium-range loitering munition built on the same proprietary autonomy stack."
+    ],
+    "sources": [
+      {
+        "label": "The Economic Times (ETtech): Defence tech startup Unmannd raises $5 million in seed round led by Accel (Dec. 28, 2026)",
+        "url": "https://economictimes.indiatimes.com/tech/startups/defence-tech-startup-unmannd-raises-5-million-in-seed-round-led-by-accel/articleshow/137104869.cms?from=mdr"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Our ambition is to build the world's best aerial interceptors from India and deploy them both at home and internationally.",
+          "attribution": "Yeshwanth Reddy",
+          "role": "Co-Founder and CEO, Unmannd"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Unmannd funding history and autonomous defense platform lineup (as of Dec. 28, 2026)",
+          "headers": [
+            "Category / System",
+            "Status / Figure",
+            "Role & Technical Detail"
+          ],
+          "rows": [
+            [
+              "Seed round (Dec. 2026)",
+              "$5 million",
+              "Led by Accel with Speciale Invest; total raised now ~$7 million"
+            ],
+            [
+              "Pre-seed round (Sept. 2025)",
+              "$2 million",
+              "Co-led by Speciale Invest and Accel; company founded Feb. 2025"
+            ],
+            [
+              "Fury",
+              "Proof of concept to deployment",
+              "Hard-kill counter-drone interceptor for environments where jammers fail"
+            ],
+            [
+              "Fury-LM",
+              "Internal trials",
+              "Medium-range loitering munition sharing the Fury autonomy stack"
+            ],
+            [
+              "Titan",
+              "Deployed with enterprise users",
+              "Tactical heavy-lift drone (cargo, ammo, SIGINT) with 40% smaller transport footprint"
+            ]
+          ],
+          "source": "Unmannd company statement via The Economic Times (Dec. 28, 2026)"
+        }
+      }
+    ],
+    "body": [
+      "Bengaluru-based defense technology startup Unmannd has raised $5 million in a seed round led by existing backer Accel with participation from Speciale Invest, The Economic Times reported on Dec. 28 citing a company announcement. Founded in February 2025 by Yeshwanth Reddy and Hemaditya Prasad, the company has now raised roughly $7 million in total following a $2 million pre-seed round in September 2025.",
+      "Unmannd will direct the new capital toward moving Fury, its flagship autonomous counter-drone aerial interceptor, from proof of concept into customer deployments across India and export markets. The startup also plans to double its engineering and research staff and expand its manufacturing facility to fulfill orders as its defense and enterprise pipeline converts.",
+      "Fury is engineered as a hard-kill interceptor meant to hunt and neutralize hostile drones in contested electromagnetic environments where conventional jamming fails. Unmannd said its autonomy stack is fully proprietary, combining in-house flight controllers, software-defined radio, and computer vision, with raw materials sourced domestically outside semiconductor components. A medium-range loitering munition derivative, Fury-LM, is currently undergoing internal trials.",
+      "Alongside its interceptor line, Unmannd has fielded its Titan tactical heavy-lift drone with enterprise customers. Built for cargo resupply, ammunition delivery, and signals-intelligence payloads, Titan features a transport footprint 40 percent smaller than comparable heavy-lift platforms, according to the company. Accel partner Prashanth Prakash said countering drones has become a matter of sovereign capability requiring domestic IP ownership and local manufacturing, while Speciale Invest founding partner Vishesh Rajaram pointed to the startup's clear path from development to operational deployment."
+    ],
+    "image": "/images/unmannd-raises-5m-seed-round-led-by-accel-for-fury-drone-interceptor.jpg",
+    "imageAlt": "Matte-charcoal autonomous counter-drone interceptor UAV launching steeply from a portable rail launcher across an arid open test range at dawn",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
+    "slug": "arcfield-wins-111-5m-nrl-high-performance-computing-idiq-contract",
+    "title": "Arcfield Wins $111.5M Navy Lab High-Performance Computing Contract",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-28",
+    "publishedAt": "2026-12-28T11:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Arcfield",
+      "Naval Research Laboratory",
+      "High Performance Computing",
+      "U.S. Navy",
+      "Defense Contracts"
+    ],
+    "excerpt": "Analex Corp., doing business as Arcfield, won a five-year, $111.5 million IDIQ from the Naval Research Laboratory to support high-performance computing and defense networking R&D.",
+    "keyTakeaways": [
+      "Analex Corp., doing business as Arcfield, won a five-year Naval Research Laboratory IDIQ contract worth up to $111.5 million on Dec. 18, 2026, running through December 2031.",
+      "The laboratory plans an initial cost-plus-fixed-fee task order valued at up to $42.6 million through December 2029, backed by an initial obligation of approximately $1.7 million.",
+      "Work in Washington, D.C. supports NRL's Center for High Performance Computing and Information Technology Division across supercomputing, tactical-edge networking, and secure data access."
+    ],
+    "sources": [
+      {
+        "label": "HigherGov: Arcfield Wins $112 Million NRL High Performance Computing R&D Contract (Dec. 21, 2026)",
+        "url": "https://www.highergov.com/news/arcfield-wins-112-million-nrl-high-performance-co-6506286/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Naval Research Laboratory high-performance computing contract award to Arcfield (awarded Dec. 18, 2026)",
+          "headers": [
+            "Contract Field",
+            "Award Detail"
+          ],
+          "rows": [
+            [
+              "Contractor",
+              "Analex Corp. (d/b/a Arcfield)"
+            ],
+            [
+              "Contracting Office",
+              "U.S. Naval Research Laboratory (NRL)"
+            ],
+            [
+              "Contract Type & Ceiling",
+              "$111.5 million IDIQ (5-year ordering period through Dec. 2031)"
+            ],
+            [
+              "Initial Task Order",
+              "Up to $42.6 million CPFF through Dec. 2029 (~$1.7M initial obligation)"
+            ],
+            [
+              "Place of Performance",
+              "Washington, D.C. (Center for High Performance Computing & IT Division)"
+            ]
+          ],
+          "source": "Naval Research Laboratory award data via HigherGov (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "body": [
+      "Analex Corp., doing business as Arcfield, has won an indefinite-delivery/indefinite-quantity contract worth up to $111.5 million from the U.S. Naval Research Laboratory for high-performance computing research and development, according to federal contract award reporting published by HigherGov. Awarded Dec. 18, 2026, the contract covers work in Washington, D.C., across a five-year ordering period expected to run through December 2031.",
+      "Alongside the master IDIQ ceiling, the laboratory plans to issue an initial cost-plus-fixed-fee task order worth up to $42.6 million with performance extending through December 2029. The award carries an initial obligation of roughly $1.7 million, with the $111.5 million ceiling representing the maximum value of task orders that can be issued over the five-year ordering window.",
+      "Arcfield will deliver research, development, engineering, and technical support for NRL's Center for High Performance Computing and Information Technology Division. According to NRL program descriptions cited by HigherGov, the center focuses on integrating high-performance computing with distributed networks and data systems, developing innovative computer architectures, enabling secure data access, and building software engineering environments for defense supercomputing.",
+      "The Center for Computational Science at NRL serves as an affiliated resource center within the Defense Department's High Performance Computing Modernization Program, supplying advanced computing and network infrastructure to Navy and broader Pentagon partners. A prior July 2026 NRL notice covering Arcfield's existing work detailed end-to-end network performance research from the tactical edge to the high-performance networking center, spanning protocols, storage, security, and modeling and simulation. Readers can review broader Pentagon prime contracting benchmarks on the AerospaceQuant Defense Primes page."
+    ],
+    "image": "/images/arcfield-wins-111-5m-nrl-high-performance-computing-idiq-contract.jpg",
+    "imageAlt": "Symmetrical aisle of high-density liquid-cooled supercomputer server racks with cool blue and amber status lights inside a darkened defense research computing hall",
+    "imageCredit": "AerospaceQuant / AI illustration",
+    "imageCreditUrl": null
+  },
+  {
     "slug": "china-ends-2026-with-record-99-orbital-launch-attempts-up-from-92",
     "title": "China Ends 2026 With a Record 99 Orbital Launch Attempts, Up From 92",
     "category": "Launch & Exploration",
