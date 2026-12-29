@@ -38,7 +38,9 @@ export const GET: APIRoute = () => {
     })),
     { type: 'Database', title: 'Orbital Launch Vehicle Spec & Economics Database', url: '/vehicles/', excerpt: 'Compare payload to LEO/GTO, vacuum Isp, $/kg launch cost, thrust, and reusability across 14 global orbital rockets.' },
     { type: 'Tracker', title: 'Aerospace, Defense & Space Primes SEC 10-K Scoreboard', url: '/defense/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 defense and space primes.' },
-    { type: 'Tracker', title: 'NORAD Space Stations & Orbital Ephemeris', url: '/satellites/', excerpt: 'Dated CelesTrak NORAD GP altitude, inclination, velocity, and period for ISS, Tiangong, and visiting modules.' },
+    { type: 'Tracker', title: 'Live Satellite Constellations & NORAD Space Stations', url: '/satellites/', excerpt: 'CelesTrak NORAD GP active satellite counts and altitude shells across Starlink, OneWeb, Kuiper, Planet, Iridium, GPS, Galileo, GLONASS, and stations.' },
+    { type: 'Tracker', title: 'International Space Station (ISS) Live Telemetry & Humans in Space', url: '/iss/', excerpt: 'Live NORAD 25544 ISS altitude, speed, inclination, Tiangong comparison, and current roster of humans in orbit.' },
+    { type: 'Tracker', title: 'NASA JPL Near-Earth Asteroid Close-Approach Tracker', url: '/asteroids/', excerpt: 'Live 60-day NASA JPL CNEOS catalog of Near-Earth Objects passing within 0.05 AU (Lunar Distances, km, velocity, diameter).' },
     ...LAUNCH_VEHICLES.filter(v=>hasDeep("vehicles",v.slug)).map((v) => ({
       type: 'Launch Vehicle',
       title: `${v.name} (${v.operator}) Specs & $/kg Economics`,

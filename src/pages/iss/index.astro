@@ -1,0 +1,146 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import issData from '../../data/iss.json';
+
+const iss = issData.iss;
+const css = issData.tiangong;
+const people = issData.people || [];
+const issCrew = people.filter((p: any) => !p.craft.toLowerCase().includes('tiangong'));
+const tiangongCrew = people.filter((p: any) => p.craft.toLowerCase().includes('tiangong'));
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'International Space Station (ISS) Live Orbital Telemetry & Humans in Space Roster',
+  description: `Live CelesTrak NORAD 25544 orbital telemetry for the ISS (${iss?.perigeeKm} x ${iss?.apogeeKm} km, ${iss?.velocityKms} km/s) and ${issData.humansInSpaceCount} humans currently in orbit.`,
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/iss.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="Live ISS Orbital Telemetry & Current Humans in Space Tracker"
+  description={`Real-time International Space Station (NORAD 25544) altitude (${iss?.perigeeKm} x ${iss?.apogeeKm} km), velocity (${iss?.velocityKms} km/s), inclination (${iss?.inclinationDeg} deg), and all ${issData.humansInSpaceCount} humans currently in space.`}
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/satellites/">Orbital Telemetry</a> / NORAD 25544 &middot; COSPAR {iss?.objectId}</p>
+    <h1>International Space Station (ISS) &amp; Humans in Space</h1>
+    <p class="lead">
+      Keplerian orbital elements for the International Space Station and Tiangong computed from CelesTrak NORAD GP telemetry, paired with the live roster of {issData.humansInSpaceCount} humans currently in orbit. Public JSON feed at <a href="/api/v1/iss.json">/api/v1/iss.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">ISS Altitude (Perigee x Apogee)</div>
+      <div class="kpi-value" style="color:var(--teal);">{iss ? `${iss.perigeeKm} x ${iss.apogeeKm} km` : 'N/A'}</div>
+      <div class="kpi-sub">Epoch {iss?.epoch} UTC</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Orbital Speed &amp; Period</div>
+      <div class="kpi-value">{iss?.velocityKms} km/s</div>
+      <div class="kpi-sub">{iss?.periodMin} min ({iss?.meanMotion.toFixed(2)} rev/day)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Inclination &amp; Eccentricity</div>
+      <div class="kpi-value">{iss?.inclinationDeg.toFixed(2)}&deg;</div>
+      <div class="kpi-sub">Eccentricity {iss?.eccentricity}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Humans Currently in Space</div>
+      <div class="kpi-value" style="color:var(--indigo);">{issData.humansInSpaceCount}</div>
+      <div class="kpi-sub">ISS: {issCrew.length} &middot; Tiangong: {tiangongCrew.length}</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Current Humans in Space ({issData.humansInSpaceCount} Crew Members)</h2>
+    <span class="badge badge-teal">Source: {issData.crewSource}</span>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Astronaut / Cosmonaut / Taikonaut</th>
+          <th>Station / Craft</th>
+          <th>Agency</th>
+          <th>Country</th>
+          <th>Role</th>
+          <th class="num">Launched</th>
+        </tr>
+      </thead>
+      <tbody>
+        {people.map((p: any) => (
+          <tr>
+            <td style="font-weight:700;">{p.name}</td>
+            <td><span class="badge badge-indigo">{p.craft}</span></td>
+            <td>{p.agency || 'Partner Agency'}</td>
+            <td>{p.country || 'INTL'}</td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{p.position}</td>
+            <td class="num">{p.launched || 'Active'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">ISS vs. Tiangong (CSS) Orbital Comparison</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Parameter</th>
+              <th class="num">ISS (25544)</th>
+              <th class="num">Tiangong (48274)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="font-weight:700;">Perigee x Apogee</td>
+              <td class="num">{iss?.perigeeKm} x {iss?.apogeeKm} km</td>
+              <td class="num">{css?.perigeeKm} x {css?.apogeeKm} km</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;">Orbital Inclination</td>
+              <td class="num">{iss?.inclinationDeg.toFixed(2)}&deg;</td>
+              <td class="num">{css?.inclinationDeg.toFixed(2)}&deg;</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;">Orbital Velocity</td>
+              <td class="num">{iss?.velocityKms} km/s</td>
+              <td class="num">{css?.velocityKms} km/s</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;">Orbital Period</td>
+              <td class="num">{iss?.periodMin} min</td>
+              <td class="num">{css?.periodMin} min</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;">Daily Revolutions</td>
+              <td class="num">{iss?.meanMotion.toFixed(2)} rev/day</td>
+              <td class="num">{css?.meanMotion.toFixed(2)} rev/day</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Related Orbital Tools &amp; Launch Ports</h2>
+      <ul style="margin:0;padding-left:20px;font-size:14.5px;color:var(--ink-secondary);">
+        <li style="margin-bottom:8px;"><a href="/satellites/" style="font-weight:600;">Full 12,602-Satellite Constellation Catalog</a>: Starlink, OneWeb, Kuiper, GPS, Galileo, GLONASS, Iridium, and Planet.</li>
+        <li style="margin-bottom:8px;"><a href="/spaceports/kennedy-space-center/" style="font-weight:600;">Kennedy Space Center LC-39A</a> &amp; <a href="/spaceports/baikonur/" style="font-weight:600;">Baikonur Cosmodrome</a>: Primary Crew Dragon and Soyuz ISS departure pads.</li>
+        <li style="margin-bottom:8px;"><a href="/calculators/orbital-mechanics/" style="font-weight:600;">Orbital Mechanics Calculator</a>: Model ISS speed, eclipse duty cycle, and horizon slant range.</li>
+        <li style="margin-bottom:0;"><a href="/asteroids/" style="font-weight:600;">NASA JPL Near-Earth Asteroid Tracker</a>: Live close-approach monitoring within 0.05 AU.</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>

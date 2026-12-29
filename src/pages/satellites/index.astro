@@ -1,38 +1,112 @@
 ---
-import orbit from '../../data/orbit-history.json'
-import OrbitHistory from '../../components/OrbitHistory.astro'
+import OrbitHistory from '../../components/OrbitHistory.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
 import satData from '../../data/satellites.json';
 
-const iss = satData.objects.find((o) => o.noradId===25544);
-const css = satData.objects.find((o) => o.noradId===48274);
+const iss = satData.objects.find((o) => o.noradId === 25544);
+const css = satData.objects.find((o) => o.noradId === 48274);
+const constellations = satData.constellations || [];
+const totalCatalog = satData.totalTrackedCatalogObjects || satData.objectCount;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'CelesTrak NORAD GP Active Satellite Constellations & Space Stations Catalog',
+  description: `Active orbital satellite counts and altitude shells across ${totalCatalog.toLocaleString()} tracked objects in Starlink, OneWeb, Amazon Kuiper, Planet, Iridium, GPS, Galileo, GLONASS, and active space stations.`,
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/constellations.json`,
+  },
+};
 ---
 
 <BaseLayout
-  title="NORAD Space Stations & Orbital Ephemeris Tracker"
-  description="Dated CelesTrak NORAD General Perturbations orbital telemetry for the International Space Station (ISS), Tiangong (CSS), and active Low Earth Orbit station modules."
+  title="Live Satellite Constellations, Altitude Shells & NORAD Space Stations"
+  description={`Exact CelesTrak NORAD GP orbital counts across ${totalCatalog.toLocaleString()} active satellites: Starlink, OneWeb, Amazon Kuiper, Planet, Iridium, GPS, Galileo, GLONASS, ISS, and Tiangong.`}
+  jsonLd={datasetSchema}
 >
   <div class="page-header">
-    <p class="eyebrow">Dated CelesTrak NORAD GP Ephemeris Feed</p>
-    <h1>Active Space Stations &amp; Orbital Telemetry</h1>
+    <p class="eyebrow">CelesTrak NORAD General Perturbations Catalog</p>
+    <h1>Live Satellite Constellations &amp; Orbital Telemetry</h1>
     <p class="lead">
-      Keplerian orbital parameters for {satData.objectCount} tracked space stations and visiting vehicles in Low Earth Orbit, computed directly from CelesTrak NORAD GP elements checked {satData.fetchedAt}.
+      Exact active orbital counts and altitude shells across {totalCatalog.toLocaleString()} satellites in {constellations.length} major CelesTrak GP groups, alongside Keplerian telemetry for {satData.objectCount} space station modules. JSON feed at <a href="/api/v1/constellations.json">/api/v1/constellations.json</a>.
     </p>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
-    {[[25544,'ISS',iss],[48274,'Tiangong',css]].map(([id,name,obj]:any)=>
-      <div class="kpi-card"><div class="kpi-label">{name} · {id}</div>
-      <div class="kpi-value">{obj?`${obj.perigeeKm} × ${obj.apogeeKm} km`:'Unavailable'}</div>
-      <div class="kpi-sub">{obj?'Epoch '+obj.epoch+' UTC':'Missing from this snapshot'}</div></div>)}
     <div class="kpi-card">
-      <div class="kpi-label">Tracked Station Objects</div>
-      <div class="kpi-value">{satData.objectCount}</div>
-      <div class="kpi-sub">CelesTrak NORAD GP catalog</div>
+      <div class="kpi-label">Active Catalog Tracked</div>
+      <div class="kpi-value" style="color:var(--teal);">{totalCatalog.toLocaleString()}</div>
+      <div class="kpi-sub">Across {constellations.length} CelesTrak GP groups</div>
+    </div>
+    {[[25544, 'ISS', iss], [48274, 'Tiangong', css]].map(([id, name, obj]: any) => (
+      <div class="kpi-card">
+        <div class="kpi-label">{name} &middot; {id}</div>
+        <div class="kpi-value">{obj ? `${obj.perigeeKm} x ${obj.apogeeKm} km` : 'Unavailable'}</div>
+        <div class="kpi-sub">{obj ? `Epoch ${obj.epoch} UTC` : 'Missing from this snapshot'}</div>
+      </div>
+    ))}
+    <div class="kpi-card">
+      <div class="kpi-label">Orbital Trackers</div>
+      <div class="kpi-value" style="font-size:1.15rem;line-height:1.5;">
+        <a href="/iss/">ISS &amp; Crew &rarr;</a><br />
+        <a href="/asteroids/">JPL Asteroids &rarr;</a>
+      </div>
+      <div class="kpi-sub">Live humans in space &amp; NEO approaches</div>
     </div>
   </div>
 
+  <div class="section-head">
+    <h2>Active Satellite Constellations &amp; Altitude Shells ({totalCatalog.toLocaleString()} Objects)</h2>
+    <a href="/api/v1/constellations.json" class="section-link">JSON Feed &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Constellation</th>
+          <th>Operator</th>
+          <th>Regime</th>
+          <th class="num">Active Sats</th>
+          <th class="num">Median Alt</th>
+          <th class="num">Median Inc</th>
+          <th class="num">Period</th>
+          <th>Primary Altitude Shells</th>
+        </tr>
+      </thead>
+      <tbody>
+        {constellations.map((c: any) => (
+          <tr>
+            <td>
+              <div style="font-weight:700;">{c.name}</div>
+              <div style="font-size:12px;color:var(--ink-muted);">{c.mission}</div>
+            </td>
+            <td style="font-size:13.5px;">{c.operator}</td>
+            <td><span class="badge badge-indigo">{c.regime}</span></td>
+            <td class="num" style="font-weight:700;color:var(--teal);">{c.activeCount.toLocaleString()}</td>
+            <td class="num">{c.medianAltKm.toLocaleString()} km</td>
+            <td class="num">{c.medianInclinationDeg.toFixed(1)}&deg;</td>
+            <td class="num">{c.medianPeriodMin.toFixed(1)} min</td>
+            <td style="font-size:12.5px;">
+              {(c.altitudeShells || []).slice(0, 3).map((s: any) => (
+                <span class="badge badge-teal" style="margin:2px 4px 2px 0;">{s.shell}: {s.count.toLocaleString()}</span>
+              ))}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
   <OrbitHistory />
+
+  <div class="section-head">
+    <h2>Active Space Stations &amp; Visiting Modules ({satData.objectCount} Objects)</h2>
+    <a href="/iss/" class="section-link">Dedicated ISS &amp; Crew Tracker &rarr;</a>
+  </div>
   <div class="table-wrap">
     <table>
       <thead>

@@ -1,0 +1,317 @@
+{
+  "fetchedAt": "2026-12-29T13:14:35.482501+00:00",
+  "source": "CelesTrak NORAD General Perturbations Catalog (celestrak.org)",
+  "totalTrackedCatalogObjects": 12602,
+  "constellationCount": 9,
+  "constellations": [
+    {
+      "slug": "starlink",
+      "name": "SpaceX Starlink",
+      "operator": "SpaceX",
+      "mission": "LEO Broadband & Direct-to-Cell",
+      "regime": "LEO",
+      "celestrakGroups": [
+        "starlink"
+      ],
+      "activeCount": 11148,
+      "medianAltKm": 465.5,
+      "minAltKm": 144.1,
+      "maxAltKm": 574.6,
+      "medianInclinationDeg": 53.16,
+      "medianPeriodMin": 93.91,
+      "medianVelocityKms": 7.63,
+      "latestEpoch": "2026-12-29T10:03:42",
+      "altitudeShells": [
+        {
+          "shell": "450-500 km",
+          "count": 9267
+        },
+        {
+          "shell": "350-400 km",
+          "count": 1097
+        },
+        {
+          "shell": "300-350 km",
+          "count": 357
+        },
+        {
+          "shell": "400-450 km",
+          "count": 235
+        },
+        {
+          "shell": "250-300 km",
+          "count": 91
+        }
+      ]
+    },
+    {
+      "slug": "oneweb",
+      "name": "Eutelsat OneWeb",
+      "operator": "Eutelsat Group",
+      "mission": "Polar LEO Broadband",
+      "regime": "LEO",
+      "celestrakGroups": [
+        "oneweb"
+      ],
+      "activeCount": 683,
+      "medianAltKm": 1197.8,
+      "minAltKm": 522.2,
+      "maxAltKm": 1221.7,
+      "medianInclinationDeg": 87.91,
+      "medianPeriodMin": 109.37,
+      "medianVelocityKms": 7.25,
+      "latestEpoch": "2026-12-29T08:00:03",
+      "altitudeShells": [
+        {
+          "shell": "1200-1250 km",
+          "count": 332
+        },
+        {
+          "shell": "1150-1200 km",
+          "count": 316
+        },
+        {
+          "shell": "600-650 km",
+          "count": 32
+        },
+        {
+          "shell": "550-600 km",
+          "count": 1
+        },
+        {
+          "shell": "650-700 km",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "kuiper",
+      "name": "Amazon Project Kuiper",
+      "operator": "Amazon",
+      "mission": "LEO Broadband Constellation",
+      "regime": "LEO",
+      "celestrakGroups": [
+        "kuiper"
+      ],
+      "activeCount": 451,
+      "medianAltKm": 629.5,
+      "minAltKm": 430.1,
+      "maxAltKm": 639.7,
+      "medianInclinationDeg": 51.9,
+      "medianPeriodMin": 97.3,
+      "medianVelocityKms": 7.54,
+      "latestEpoch": "2026-12-29T07:36:30",
+      "altitudeShells": [
+        {
+          "shell": "600-650 km",
+          "count": 387
+        },
+        {
+          "shell": "450-500 km",
+          "count": 48
+        },
+        {
+          "shell": "400-450 km",
+          "count": 10
+        },
+        {
+          "shell": "500-550 km",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "slug": "planet",
+      "name": "Planet Labs (Flock / SkySat / Pelican)",
+      "operator": "Planet Labs PBC (NYSE: PL)",
+      "mission": "Daily Earth Observation & Imaging",
+      "regime": "LEO / SSO",
+      "celestrakGroups": [
+        "planet"
+      ],
+      "activeCount": 130,
+      "medianAltKm": 467.2,
+      "minAltKm": 354.7,
+      "maxAltKm": 602.8,
+      "medianInclinationDeg": 97.39,
+      "medianPeriodMin": 93.94,
+      "medianVelocityKms": 7.63,
+      "latestEpoch": "2026-12-29T07:20:08",
+      "altitudeShells": [
+        {
+          "shell": "450-500 km",
+          "count": 56
+        },
+        {
+          "shell": "400-450 km",
+          "count": 39
+        },
+        {
+          "shell": "500-550 km",
+          "count": 28
+        },
+        {
+          "shell": "350-400 km",
+          "count": 6
+        },
+        {
+          "shell": "600-650 km",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "slug": "iridium",
+      "name": "Iridium / Iridium NEXT",
+      "operator": "Iridium Communications (NASDAQ: IRDM)",
+      "mission": "Global L-Band Voice, IoT & Defense",
+      "regime": "LEO",
+      "celestrakGroups": [
+        "iridium-NEXT",
+        "iridium"
+      ],
+      "activeCount": 80,
+      "medianAltKm": 777.7,
+      "minAltKm": 629.2,
+      "maxAltKm": 777.7,
+      "medianInclinationDeg": 86.4,
+      "medianPeriodMin": 100.4,
+      "medianVelocityKms": 7.46,
+      "latestEpoch": "2026-12-29T07:32:22",
+      "altitudeShells": [
+        {
+          "shell": "750-800 km",
+          "count": 68
+        },
+        {
+          "shell": "700-750 km",
+          "count": 7
+        },
+        {
+          "shell": "650-700 km",
+          "count": 3
+        },
+        {
+          "shell": "600-650 km",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "slug": "gps",
+      "name": "GPS Operational (Navstar)",
+      "operator": "U.S. Space Force",
+      "mission": "Global PNT Navigation (MEO)",
+      "regime": "MEO",
+      "celestrakGroups": [
+        "gps-ops"
+      ],
+      "activeCount": 32,
+      "medianAltKm": 20182.2,
+      "minAltKm": 20180.9,
+      "maxAltKm": 20183.4,
+      "medianInclinationDeg": 54.9,
+      "medianPeriodMin": 717.98,
+      "medianVelocityKms": 3.87,
+      "latestEpoch": "2026-12-29T06:32:06",
+      "altitudeShells": [
+        {
+          "shell": "20000-20200 km",
+          "count": 32
+        }
+      ]
+    },
+    {
+      "slug": "galileo",
+      "name": "Galileo GNSS",
+      "operator": "European Union / ESA",
+      "mission": "Global PNT Navigation (MEO)",
+      "regime": "MEO",
+      "celestrakGroups": [
+        "galileo"
+      ],
+      "activeCount": 32,
+      "medianAltKm": 23222.1,
+      "minAltKm": 21599.3,
+      "maxAltKm": 23222.3,
+      "medianInclinationDeg": 55.63,
+      "medianPeriodMin": 844.7,
+      "medianVelocityKms": 3.67,
+      "latestEpoch": "2026-12-29T06:16:05",
+      "altitudeShells": [
+        {
+          "shell": "23200-23400 km",
+          "count": 30
+        },
+        {
+          "shell": "21400-21600 km",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "slug": "glonass",
+      "name": "GLONASS Operational",
+      "operator": "Roscosmos",
+      "mission": "Global PNT Navigation (MEO)",
+      "regime": "MEO",
+      "celestrakGroups": [
+        "glo-ops"
+      ],
+      "activeCount": 29,
+      "medianAltKm": 19129.9,
+      "minAltKm": 19129.7,
+      "maxAltKm": 19130.1,
+      "medianInclinationDeg": 64.9,
+      "medianPeriodMin": 675.73,
+      "medianVelocityKms": 3.95,
+      "latestEpoch": "2026-12-29T08:21:17",
+      "altitudeShells": [
+        {
+          "shell": "19000-19200 km",
+          "count": 29
+        }
+      ]
+    },
+    {
+      "slug": "stations",
+      "name": "Active Space Stations",
+      "operator": "NASA / Roscosmos / CMSA / Partners",
+      "mission": "Crewed Orbital Research Stations",
+      "regime": "LEO",
+      "celestrakGroups": [
+        "stations"
+      ],
+      "activeCount": 17,
+      "medianAltKm": 416.6,
+      "minAltKm": 213.8,
+      "maxAltKm": 416.6,
+      "medianInclinationDeg": 51.63,
+      "medianPeriodMin": 92.9,
+      "medianVelocityKms": 7.66,
+      "latestEpoch": "2026-12-29T07:22:16",
+      "altitudeShells": [
+        {
+          "shell": "400-425 km",
+          "count": 9
+        },
+        {
+          "shell": "375-400 km",
+          "count": 5
+        },
+        {
+          "shell": "200-225 km",
+          "count": 1
+        },
+        {
+          "shell": "300-325 km",
+          "count": 1
+        },
+        {
+          "shell": "275-300 km",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

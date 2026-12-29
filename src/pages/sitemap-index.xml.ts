@@ -26,6 +26,8 @@ export const GET: APIRoute = () => {
     '/defense/contracts/',
     '/defense/financials/',
     '/satellites/',
+    '/iss/',
+    '/asteroids/',
     '/calculators/',
     '/news/',
     '/guides/',

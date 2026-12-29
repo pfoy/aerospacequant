@@ -1,0 +1,136 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import astData from '../../data/asteroids.json';
+
+const approaches = astData.approaches || [];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'NASA JPL CNEOS Near-Earth Object (NEO) Close-Approach Tracker',
+  description: `Upcoming ${astData.approachCount} Near-Earth Asteroid close approaches within ${astData.maxDistAu} AU over the next ${astData.windowDays} days from NASA JPL Center for Near-Earth Object Studies.`,
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/asteroids.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="NASA JPL Near-Earth Asteroid Close-Approach Tracker (Live CNEOS Feed)"
+  description={`Track ${astData.approachCount} upcoming Near-Earth Asteroids passing within 0.05 AU (~19.5 Lunar Distances) over the next ${astData.windowDays} days from NASA JPL CNEOS: miss distance in LD and km, relative velocity, and estimated diameter.`}
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow">NASA JPL Center for Near-Earth Object Studies (CNEOS)</p>
+    <h1>Near-Earth Asteroid Close-Approach Tracker</h1>
+    <p class="lead">
+      Live 60-day catalog of Near-Earth Objects passing within 0.05 AU (~19.5 Lunar Distances / 7.48 million km) of Earth, synced directly from the NASA JPL Small-Body Close-Approach API. Public JSON feed at <a href="/api/v1/asteroids.json">/api/v1/asteroids.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Approaches (Next 60 Days)</div>
+      <div class="kpi-value">{astData.approachCount}</div>
+      <div class="kpi-sub">Within 0.05 AU (~19.5 Lunar Distances)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Close Passes (&le; 5 LD)</div>
+      <div class="kpi-value" style="color:var(--crimson);">{astData.within5LdCount}</div>
+      <div class="kpi-sub">1 LD = 384,400 km (Earth-Moon avg)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Closest Approach</div>
+      <div class="kpi-value" style="color:var(--teal);">{astData.closest ? `${astData.closest.distLd} LD` : 'N/A'}</div>
+      <div class="kpi-sub">{astData.closest ? `${astData.closest.des} (${astData.closest.distKm.toLocaleString()} km)` : ''}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Fastest Relative Speed</div>
+      <div class="kpi-value" style="color:var(--indigo);">{astData.fastest ? `${astData.fastest.vRelKms} km/s` : 'N/A'}</div>
+      <div class="kpi-sub">{astData.fastest ? astData.fastest.des : ''}</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="neo-search" type="search" placeholder="Filter by asteroid designation (e.g., 2026, 2024)..." />
+    <select id="neo-dist">
+      <option value="">All Close Approaches (&le; 19.5 LD)</option>
+      <option value="5">Close Passes Only (&le; 5.0 LD)</option>
+      <option value="10">Within 10.0 Lunar Distances</option>
+    </select>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="neo-table">
+      <thead>
+        <tr>
+          <th>Close Approach (UTC)</th>
+          <th>Object Designation</th>
+          <th class="num">Miss Dist (LD)</th>
+          <th class="num">Miss Dist (km)</th>
+          <th class="num">Rel Velocity</th>
+          <th class="num">Abs Mag (H)</th>
+          <th class="num">Est. Diameter (m)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {approaches.map((a: any) => (
+          <tr
+            data-text={`${a.des} ${a.fullname} ${a.closeApproachDate}`.toLowerCase()}
+            data-ld={a.distLd}
+          >
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{a.closeApproachDate}</td>
+            <td style="font-weight:700;">
+              {a.fullname}
+              {a.within5Ld && <span class="badge badge-crimson" style="margin-left:6px;">&le;5 LD</span>}
+            </td>
+            <td class="num" style={a.within5Ld ? 'color:var(--crimson);font-weight:700;' : 'color:var(--teal);font-weight:700;'}>
+              {a.distLd.toFixed(2)} LD
+            </td>
+            <td class="num">{a.distKm.toLocaleString()} km</td>
+            <td class="num">{a.vRelKms.toFixed(2)} km/s</td>
+            <td class="num">{a.hMag !== null ? a.hMag.toFixed(2) : 'N/A'}</td>
+            <td class="num">
+              {a.estDiameterMinM !== null
+                ? a.estDiameterMinM === a.estDiameterMaxM
+                  ? `${a.estDiameterMinM.toLocaleString()} m`
+                  : `${a.estDiameterMinM.toLocaleString()}-${a.estDiameterMaxM.toLocaleString()} m`
+                : 'N/A'}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2 style="font-size:1.15rem;margin-bottom:8px;">NASA JPL CNEOS Methodology &amp; Diameter Estimates</h2>
+    <p style="margin:0;font-size:14.5px;color:var(--ink-secondary);">
+      All close-approach vectors are pulled directly from NASA Jet Propulsion Laboratory's <a href="https://ssd-api.jpl.nasa.gov/doc/cad.html" target="_blank" rel="noopener noreferrer">Small-Body Close-Approach Data (CAD) API</a>. One Lunar Distance (LD) equals the mean Earth-Moon center-to-center distance of 384,400 km (0.002569 AU). When direct radar or thermal-infrared diameter measurements are unavailable, diameter bounds are derived from absolute magnitude (H) using standard NASA CNEOS geometric albedo bounds (0.25 bright stony to 0.05 dark carbonaceous).
+    </p>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('neo-search');
+    const dEl = document.getElementById('neo-dist');
+    const rows = Array.from(document.querySelectorAll('#neo-table tbody tr'));
+
+    function filterNeos() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const maxLd = parseFloat(dEl.value) || 999;
+      for (const r of rows) {
+        const ld = parseFloat(r.dataset.ld || '999');
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const okD = ld <= maxLd;
+        r.style.display = okQ && okD ? '' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', filterNeos);
+    dEl.addEventListener('change', filterNeos);
+  </script>
+</BaseLayout>
