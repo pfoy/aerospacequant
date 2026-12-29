@@ -1,5 +1,90 @@
 [
   {
+    "slug": "space-eyes-spac-value-rises-to-292m-on-kms-buy-as-pipe-is-scrapped",
+    "title": "Space-Eyes SPAC Deal Value Rises to $292M on KMS Buy as PIPE Is Scrapped",
+    "category": "Space Business & Policy",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T23:10:00Z",
+    "updatedAt": "2026-12-29T23:10:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Space-Eyes",
+      "McKinley Acquisition",
+      "SPAC",
+      "Geospatial Intelligence",
+      "SEC Filings"
+    ],
+    "excerpt": "McKinley Acquisition amended its Space-Eyes merger: equity value rises to $292M if Space-Eyes buys Navy contractor KMS Solutions, and the PIPE was ended for $1M plus 6M warrants.",
+    "keyTakeaways": [
+      "An 8-K filed Dec. 29 says McKinley Acquisition (Nasdaq: MKLY) and Space-Eyes signed Amendment No. 1 on Dec. 21, lifting Space-Eyes' equity value from $275M to $292M if it closes the KMS Solutions buy first.",
+      "That would raise the deal consideration from 27.5 million to 29.2 million SPAC shares at $10.00 each; KMS is a systems engineering firm supporting the U.S. Navy.",
+      "The PIPE financing was terminated Dec. 15 for a $1M cash payment plus 6 million warrants at $12.00, and a bonus of up to $3.6M is tied to six straight months of GAAP profit."
+    ],
+    "body": [
+      "McKinley Acquisition Corp (Nasdaq: MKLY), the blank-check company merging with geospatial intelligence firm Space-Eyes, Inc., has amended the deal to raise Space-Eyes' valuation if it first buys a U.S. Navy engineering contractor, and has scrapped the planned PIPE financing, according to a Form 8-K filed with the SEC on Dec. 29, 2026.",
+      "The companies signed the original business combination agreement on July 30, 2026, and entered into Amendment No. 1 on Dec. 21, the filing says. Under the amendment, the Company Equity Value rises from $275 million to $292 million if Space-Eyes completes its acquisition of KMS Solutions, LLC at or before the merger closes.",
+      "Because the deal consideration equals the equity value divided by $10.00, Space-Eyes holders would receive 29.2 million shares of the combined company instead of 27.5 million if the KMS deal closes in time. Space-Eyes signed a purchase option on Aug. 13 giving it the exclusive right, through Dec. 31, 2026, to buy 100% of KMS, which the filing describes as a systems engineering services company supporting the U.S. Navy. Space-Eyes may pay with stock, debt, or deferred or earnout payments.",
+      "The amendment also removes all PIPE financing provisions. On Dec. 15, McKinley, Space-Eyes and the PIPE buyer signed a termination agreement under which the two companies paid the buyer $1 million in cash and Space-Eyes issued warrants for 6 million shares of the combined company, exercisable for five years after the merger at $12.00 a share. Space-Eyes can repurchase all of those warrants before the merger for $1 million plus up to $300,000 of the buyer's legal expenses.",
+      "A new profitability bonus requires McKinley or its successor to pay $1.2 million in cash to each of three people, up to $3.6 million in total, within 30 days after Space-Eyes and its subsidiaries first post positive consolidated GAAP net income for six consecutive calendar months after closing.",
+      "Space-Eyes describes itself in its S-4 registration statement, amended Dec. 28, as running a geospatial intelligence platform that fuses radio-frequency, electro-optical, synthetic-aperture radar, acoustic and AIS ship-tracking data for defense, intelligence and disaster-security customers. It was founded in March 2001 as a research firm serving the U.S. national security community."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "McKinley/Space-Eyes deal terms after Amendment No. 1 (source: McKinley Form 8-K, Dec. 29, 2026)",
+          "headers": [
+            "Term",
+            "Before",
+            "After amendment"
+          ],
+          "rows": [
+            [
+              "Space-Eyes equity value",
+              "$275M",
+              "$292M if KMS deal closes first (else $275M)"
+            ],
+            [
+              "Consideration (at $10.00/share)",
+              "27.5M shares",
+              "29.2M shares if KMS closes"
+            ],
+            [
+              "PIPE financing",
+              "HBC note/warrant purchase agreement",
+              "Terminated Dec. 15: $1M cash + 6M warrants at $12.00"
+            ],
+            [
+              "Warrant buyback option",
+              "n/a",
+              "$1M + up to $300K expenses, before merger"
+            ],
+            [
+              "Profitability bonus",
+              "None",
+              "$1.2M each to 3 people ($3.6M) after 6 months of GAAP profit"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC: McKinley Acquisition Corp Form 8-K (Dec. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133627/ea0316910-8k425_mckinley.htm"
+      },
+      {
+        "label": "SEC: McKinley Acquisition / Space-Eyes Form S-4/A (Dec. 28, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026132693/ea0300852-04.htm"
+      }
+    ],
+    "imageAlt": "Illustration of a geospatial intelligence analysis center with satellite imagery of a naval port",
+    "imagePrompt": "Editorial illustration, wide 16:9: a dark geospatial intelligence analysis room with large screens showing satellite radar imagery of a naval harbor and ship tracking overlays, a small satellite model on a desk, cool teal lighting",
+    "image": "/images/space-eyes-spac-value-rises-to-292m-on-kms-buy-as-pipe-is-scrapped-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "nasa-picks-x3m-systems-for-495m-paac-vi-program-support-contract",
     "title": "NASA Picks X3M Systems for $495M PAAC VI Program Support Contract",
     "category": "Space Business & Policy",
