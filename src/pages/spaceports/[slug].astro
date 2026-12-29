@@ -1,0 +1,238 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import archiveData from '../../data/launch_archive.json';
+
+type SpaceportRecord = (typeof archiveData.spaceports)[number];
+
+export function getStaticPaths() {
+  return archiveData.spaceports.map((sp) => ({
+    params: { slug: sp.slug },
+    props: { sp },
+  }));
+}
+
+interface Props {
+  sp: SpaceportRecord;
+}
+
+const { sp } = Astro.props;
+const a = sp.archive2024_2026;
+const peers = archiveData.spaceports
+  .filter((x) => x.slug !== sp.slug)
+  .sort((x, y) => y.archive2024_2026.attempts - x.archive2024_2026.attempts)
+  .slice(0, 4);
+
+const pageTitle = `${sp.name} Launch Schedule, Pads & 2024-2026 Orbital Archive`;
+const pageDesc = `${sp.name} (${sp.region}) live launch schedule (${sp.upcomingCount} upcoming), 2024-2026 orbital archive (${a.attempts} launches, ${a.successRatePct}% success), active pads, coordinates (${sp.lat.toFixed(2)}, ${sp.lon.toFixed(2)}), and ${sp.earthRotationBoostMs} m/s Earth-rotation velocity boost.`;
+
+const placeSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Place',
+  name: sp.name,
+  description: sp.notes,
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: sp.lat,
+    longitude: sp.lon,
+  },
+  url: `${SITE_URL}/spaceports/${sp.slug}/`,
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={placeSchema}>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/spaceports/">Spaceports</a> / {sp.country} &middot; {sp.region}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+      <span class="badge badge-indigo">{sp.countryCode}</span>
+      <span class="badge badge-teal">{sp.lat.toFixed(3)}&deg; N, {sp.lon.toFixed(3)}&deg; E</span>
+      <span class="badge badge-teal">+{sp.earthRotationBoostMs} m/s Eastward Boost</span>
+    </div>
+    <h1>{sp.name} Launch Schedule &amp; Telemetry</h1>
+    <p class="lead">{sp.notes}</p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">2024-2026 Orbital Launches</div>
+      <div class="kpi-value">{a.attempts}</div>
+      <div class="kpi-sub">2024: {a.byYear['2024'].attempts} &middot; 2025: {a.byYear['2025'].attempts} &middot; 2026: {a.byYear['2026'].attempts}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Orbital Success Rate</div>
+      <div class="kpi-value" style="color:var(--teal);">{a.successRatePct.toFixed(1)}%</div>
+      <div class="kpi-sub">{a.success} successes / {a.failure} failures (2024-2026)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Upcoming Scheduled</div>
+      <div class="kpi-value" style="color:var(--indigo);">{sp.upcomingCount}</div>
+      <div class="kpi-sub">From live 200-launch LL2 manifest</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Earth Rotation Assist</div>
+      <div class="kpi-value">{sp.earthRotationBoostMs} m/s</div>
+      <div class="kpi-sub">465.1 &times; cos({Math.abs(sp.lat).toFixed(1)}&deg;) due east</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Spaceport Technical Profile &amp; Active Pads</h2>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table>
+          <tbody>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Operator</td>
+              <td class="num">{sp.operator}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Coordinates</td>
+              <td class="num">{sp.lat.toFixed(4)}&deg;, {sp.lon.toFixed(4)}&deg;</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Orbital Corridors</td>
+              <td class="num">{sp.orbitsSupported}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">JSON Data Feed</td>
+              <td class="num"><a href="/api/v1/spaceports.json">/api/v1/spaceports.json</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 style="margin-bottom:8px;">Active Launch Complexes</h3>
+      <ul style="margin:0;padding-left:20px;font-size:14px;color:var(--ink-secondary);">
+        {sp.activePads.map((pad) => (
+          <li style="margin-bottom:5px;">{pad}</li>
+        ))}
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">2024-2026 Annual Cadence &amp; Top Vehicles</h2>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th class="num">Attempts</th>
+              <th class="num">Success</th>
+              <th class="num">Success Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(['2024', '2025', '2026'] as const).map((yr) => (
+              <tr>
+                <td style="font-weight:700;">{yr}</td>
+                <td class="num">{a.byYear[yr].attempts}</td>
+                <td class="num">{a.byYear[yr].success}</td>
+                <td class="num" style="color:var(--teal);font-weight:700;">{a.byYear[yr].successRatePct.toFixed(1)}%</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {sp.topVehicles.length > 0 && (
+        <>
+          <h3 style="margin-bottom:8px;">Most Active Vehicles (2024-2026)</h3>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            {sp.topVehicles.map((v) => (
+              <span class="badge badge-indigo">{v.name}: {v.launches}</span>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Upcoming Launch Schedule at {sp.shortName}</h2>
+    <a href="/launches/" class="section-link">Full Global Manifest &rarr;</a>
+  </div>
+  {sp.upcomingLaunches.length > 0 ? (
+    <div class="table-wrap" style="margin-bottom:28px;">
+      <table>
+        <thead>
+          <tr>
+            <th>NET (UTC)</th>
+            <th>Mission</th>
+            <th>Provider</th>
+            <th>Vehicle</th>
+            <th>Orbit</th>
+            <th>Pad</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {sp.upcomingLaunches.map((l) => (
+            <tr>
+              <td class="mono" style="white-space:nowrap;font-size:13px;">{l.net.slice(0, 16).replace('T', ' ')}</td>
+              <td style="font-weight:700;">{l.name}</td>
+              <td>{l.provider}</td>
+              <td>{l.vehicle}</td>
+              <td><span class="badge badge-indigo">{l.orbit}</span></td>
+              <td style="font-size:13px;">{l.pad}</td>
+              <td><span class="badge badge-teal">{l.status}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : (
+    <div class="card" style="margin-bottom:28px;">
+      <p style="margin:0;font-size:14.5px;color:var(--ink-secondary);">
+        No launches at {sp.shortName} currently appear inside the next 200 scheduled global Launch Library 2 manifest entries. Check the recent completed orbital flights below or view the <a href="/launches/">full global launch manifest</a>.
+      </p>
+    </div>
+  )}
+
+  <div class="section-head">
+    <h2>Recent Orbital Launches from {sp.shortName}</h2>
+    <span class="badge badge-teal">Latest {sp.recentLaunches.length} Records</span>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Date (UTC)</th>
+          <th>Mission / Vehicle</th>
+          <th>Provider</th>
+          <th>Orbit</th>
+          <th>Outcome</th>
+        </tr>
+      </thead>
+      <tbody>
+        {sp.recentLaunches.map((l) => (
+          <tr>
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{l.net.slice(0, 10)}</td>
+            <td style="font-weight:700;">{l.name}</td>
+            <td>{l.provider}</td>
+            <td><span class="badge badge-indigo">{l.orbit || 'Orbital'}</span></td>
+            <td>
+              <span class:list={['badge', l.status === 'Success' ? 'badge-teal' : 'badge-crimson']}>
+                {l.status}
+              </span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Compare Other Major World Spaceports</h2>
+    <a href="/spaceports/" class="section-link">All 15 Spaceports &rarr;</a>
+  </div>
+  <div class="grid-4">
+    {peers.map((p) => (
+      <a href={`/spaceports/${p.slug}/`} class="card" style="display:block;color:inherit;text-decoration:none;padding:14px 16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+          <span class="badge badge-indigo">{p.countryCode}</span>
+          <span class="mono" style="font-size:12px;font-weight:700;color:var(--teal);">{p.archive2024_2026.attempts} flights</span>
+        </div>
+        <div style="font-weight:700;font-size:14.5px;color:var(--ink);margin-bottom:3px;">{p.shortName}</div>
+        <div style="font-size:12.5px;color:var(--ink-muted);">{p.archive2024_2026.successRatePct}% success &middot; {p.upcomingCount} upcoming</div>
+      </a>
+    ))}
+  </div>
+</BaseLayout>

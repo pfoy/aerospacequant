@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import starshipData from '../../data/starship.json';
+
+const successRate = starshipData.completedCount
+  ? ((starshipData.successCount / starshipData.completedCount) * 100).toFixed(1)
+  : '0.0';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'SpaceX Starship & Super Heavy Flight Log and Upcoming Manifest',
+  description:
+    'Complete Launch Library 2 flight log of SpaceX Starship / Super Heavy integrated flight tests, upcoming orbital missions, launch pads, and flight outcomes.',
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/starship.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="SpaceX Starship Flight Tracker: Live Manifest, Flight Log & Starbase Telemetry"
+  description={`Track every SpaceX Starship / Super Heavy mission from Launch Library 2: ${starshipData.completedCount} completed flights (${starshipData.successCount} successes) and ${starshipData.upcomingCount} upcoming missions across Starbase and Kennedy Space Center LC-39A.`}
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/providers/spacex/">SpaceX</a> / Super Heavy-Lift Program Tracker</p>
+    <h1>SpaceX Starship Mission Tracker</h1>
+    <p class="lead">
+      Complete Launch Library 2 flight archive and upcoming manifest for SpaceX's fully reusable Starship / Super Heavy launch system. Public JSON feed at <a href="/api/v1/starship.json">/api/v1/starship.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Total Tracked Flights</div>
+      <div class="kpi-value">{starshipData.totalMissions}</div>
+      <div class="kpi-sub">Suborbital prototypes + IFT + orbital</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Completed Flights</div>
+      <div class="kpi-value" style="color:var(--teal);">{starshipData.completedCount}</div>
+      <div class="kpi-sub">{starshipData.successCount} successful ({successRate}%)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Upcoming Manifest</div>
+      <div class="kpi-value" style="color:var(--indigo);">{starshipData.upcomingCount}</div>
+      <div class="kpi-sub">Starlink V3, HLS LEO Demo, commercial</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Liftoff Thrust / LEO Lift</div>
+      <div class="kpi-value">74.4 MN</div>
+      <div class="kpi-sub">33x Raptor &middot; 100+ t reusable LEO</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Upcoming Starship Missions</h2>
+    <a href="/vehicles/starship/" class="section-link">Full Starship Vehicle Specs &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>NET (UTC)</th>
+          <th>Mission</th>
+          <th>Orbit</th>
+          <th>Launch Site / Pad</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        {starshipData.upcoming.map((m) => (
+          <tr>
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{m.net.slice(0, 10)}</td>
+            <td style="font-weight:700;">{m.name}</td>
+            <td><span class="badge badge-indigo">{m.orbit}</span></td>
+            <td style="font-size:13.5px;">{m.location} ({m.pad})</td>
+            <td><span class="badge badge-teal">{m.status}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Completed Starship Flight Log ({starshipData.completedCount} Flights)</h2>
+    <a href="/spaceports/starbase/" class="section-link">Starbase Texas Spaceport &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Date (UTC)</th>
+          <th>Flight / Mission</th>
+          <th>Orbit</th>
+          <th>Pad</th>
+          <th>Outcome</th>
+        </tr>
+      </thead>
+      <tbody>
+        {starshipData.completed.map((m) => (
+          <tr>
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{m.net.slice(0, 10)}</td>
+            <td style="font-weight:700;">{m.name}</td>
+            <td><span class="badge badge-indigo">{m.orbit}</span></td>
+            <td style="font-size:13px;">{m.pad}</td>
+            <td>
+              <span class:list={['badge', m.status === 'Success' ? 'badge-teal' : 'badge-crimson']}>
+                {m.status}
+              </span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <h3><a href="/spaceports/starbase/" style="color:var(--ink);">SpaceX Starbase (Boca Chica)</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Pads, coordinates, and orbital launch telemetry from Texas.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/spaceports/kennedy-space-center/" style="color:var(--ink);">Kennedy Space Center LC-39A</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Florida Starship orbital launch tower and Artemis HLS departures.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/artemis/" style="color:var(--ink);">NASA Artemis Lunar Tracker</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Track Starship HLS alongside SLS and Orion Artemis III+ missions.</p>
+    </div>
+  </div>
+</BaseLayout>

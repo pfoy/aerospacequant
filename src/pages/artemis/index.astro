@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import artemisData from '../../data/artemis.json';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'NASA Artemis Lunar Program Mission Tracker & Manifest',
+  description:
+    'Live Launch Library 2 schedule and flight history for NASA Artemis SLS/Orion human lunar missions, Gateway elements, and lunar logistics.',
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/artemis.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="NASA Artemis Mission Tracker: SLS, Orion, Gateway & Lunar Landing Schedule"
+  description={`Live NASA Artemis lunar program manifest from Launch Library 2: ${artemisData.completedCount} completed flights and ${artemisData.upcomingCount} upcoming SLS, Orion, Gateway, and lunar landing missions.`}
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/spaceports/kennedy-space-center/">Kennedy Space Center LC-39B</a> / Deep Space Human Exploration</p>
+    <h1>NASA Artemis Lunar Mission Tracker</h1>
+    <p class="lead">
+      Live Launch Library 2 manifest and completed flight record for NASA's Artemis lunar campaign spanning Space Launch System (SLS), Orion, Lunar Gateway, and Starship HLS. Public JSON feed at <a href="/api/v1/artemis.json">/api/v1/artemis.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Tracked Artemis Missions</div>
+      <div class="kpi-value">{artemisData.totalMissions}</div>
+      <div class="kpi-sub">Synced from Launch Library 2</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Completed Missions</div>
+      <div class="kpi-value" style="color:var(--teal);">{artemisData.completedCount}</div>
+      <div class="kpi-sub">Artemis I &amp; precursor milestones</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Upcoming Manifest</div>
+      <div class="kpi-value" style="color:var(--indigo);">{artemisData.upcomingCount}</div>
+      <div class="kpi-sub">Crewed lunar landings &amp; Gateway</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">SLS Block 1 TLI Lift</div>
+      <div class="kpi-value">27,000 kg</div>
+      <div class="kpi-sub">95,000 kg LEO &middot; LC-39B KSC</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Upcoming Artemis Program Manifest</h2>
+    <a href="/vehicles/sls/" class="section-link">SLS Vehicle Specs &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>NET (UTC)</th>
+          <th>Mission</th>
+          <th>Vehicle</th>
+          <th>Orbit / Target</th>
+          <th>Pad / Site</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        {artemisData.upcoming.map((m) => (
+          <tr>
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{m.net.slice(0, 10)}</td>
+            <td style="font-weight:700;">{m.name}</td>
+            <td>{m.vehicle}</td>
+            <td><span class="badge badge-indigo">{m.orbit}</span></td>
+            <td style="font-size:13px;">{m.location} ({m.pad})</td>
+            <td><span class="badge badge-teal">{m.status}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Completed Artemis Missions</h2>
+    <span class="badge badge-teal">{artemisData.completedCount} Completed</span>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Date (UTC)</th>
+          <th>Mission</th>
+          <th>Vehicle</th>
+          <th>Orbit</th>
+          <th>Outcome</th>
+        </tr>
+      </thead>
+      <tbody>
+        {artemisData.completed.map((m) => (
+          <tr>
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{m.net.slice(0, 10)}</td>
+            <td style="font-weight:700;">{m.name}</td>
+            <td>{m.vehicle}</td>
+            <td><span class="badge badge-indigo">{m.orbit}</span></td>
+            <td>
+              <span class:list={['badge', m.status === 'Success' ? 'badge-teal' : 'badge-crimson']}>
+                {m.status}
+              </span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <h3><a href="/defense/ba/" style="color:var(--ink);">Boeing (BA) SEC 10-K</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">SLS Core Stage &amp; Exploration Upper Stage prime contractor.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/defense/lmt/" style="color:var(--ink);">Lockheed Martin (LMT) SEC 10-K</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Orion deep-space crew capsule prime contractor.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/starship/" style="color:var(--ink);">SpaceX Starship Tracker</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Artemis III &amp; IV Human Landing System (HLS) lunar lander.</p>
+    </div>
+  </div>
+</BaseLayout>

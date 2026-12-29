@@ -6,6 +6,7 @@ import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
+import archiveData from '../data/launch_archive.json';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -14,6 +15,10 @@ export const GET: APIRoute = () => {
     '/',
     '/launches/',
     ...releases.map(d=>'/launches/'+d.year+'/'),
+    '/spaceports/',
+    '/providers/',
+    '/starship/',
+    '/artemis/',
     '/vehicles/',
     '/defense/',
     '/defense/companies/',
@@ -35,6 +40,14 @@ export const GET: APIRoute = () => {
 
   const entries = [
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
+    ...archiveData.spaceports.map((sp) => ({
+      path: `/spaceports/${sp.slug}/`,
+      lastmod: today,
+    })),
+    ...archiveData.providers.map((pr) => ({
+      path: `/providers/${pr.slug}/`,
+      lastmod: today,
+    })),
     ...LAUNCH_VEHICLES.filter(v=>hasDeep("vehicles",v.slug)).map((v) => ({
       path: `/vehicles/${v.slug}/`,
       lastmod: getDeep("vehicles",v.slug)!.updated,

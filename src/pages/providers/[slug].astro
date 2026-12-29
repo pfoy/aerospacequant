@@ -1,0 +1,199 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import archiveData from '../../data/launch_archive.json';
+import { LAUNCH_VEHICLES } from '../../data/launch_vehicles';
+
+type ProviderRecord = (typeof archiveData.providers)[number];
+
+export function getStaticPaths() {
+  return archiveData.providers.map((pr) => ({
+    params: { slug: pr.slug },
+    props: { pr },
+  }));
+}
+
+interface Props {
+  pr: ProviderRecord;
+}
+
+const { pr } = Astro.props;
+const a = pr.archive2024_2026;
+const fleet = pr.vehicleSlugs
+  .map((s) => LAUNCH_VEHICLES.find((v) => v.slug === s))
+  .filter((v): v is NonNullable<typeof v> => Boolean(v));
+const linkedSpaceports = pr.spaceportSlugs
+  .map((s) => archiveData.spaceports.find((sp) => sp.slug === s))
+  .filter((sp): sp is NonNullable<typeof sp> => Boolean(sp));
+
+const globalSharePct = ((a.attempts / archiveData.totalArchiveLaunches) * 100).toFixed(1);
+
+const pageTitle = `${pr.name} Launch Schedule, 2024-2026 Cadence & Rocket Fleet`;
+const pageDesc = `${pr.fullName} live launch manifest (${pr.upcomingCount} upcoming), 2024-2026 orbital archive (${a.attempts} attempts, ${a.successRatePct}% success, ${globalSharePct}% global share), active launch vehicles, and spaceport pads.`;
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: pr.fullName,
+  foundingDate: String(pr.founded),
+  description: pr.summary,
+  url: `${SITE_URL}/providers/${pr.slug}/`,
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={orgSchema}>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/providers/">Launch Providers</a> / {pr.country} &middot; Founded {pr.founded}</p>
+    <h1>{pr.name} Launch Cadence &amp; Mission Hub</h1>
+    <p class="lead">{pr.summary}</p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">2024-2026 Orbital Flights</div>
+      <div class="kpi-value">{a.attempts}</div>
+      <div class="kpi-sub">{globalSharePct}% of global orbital attempts</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Orbital Success Rate</div>
+      <div class="kpi-value" style="color:var(--teal);">{a.successRatePct.toFixed(1)}%</div>
+      <div class="kpi-sub">{a.success} successes / {a.failure} failures</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Upcoming Scheduled</div>
+      <div class="kpi-value" style="color:var(--indigo);">{pr.upcomingCount}</div>
+      <div class="kpi-sub">In live 200-launch LL2 manifest</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Active Spaceports</div>
+      <div class="kpi-value">{linkedSpaceports.length}</div>
+      <div class="kpi-sub">{pr.headquarters}</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">2024-2026 Annual Launch Cadence</h2>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th class="num">Orbital Attempts</th>
+              <th class="num">Full Success</th>
+              <th class="num">Success Rate</th>
+            </tr>
+          </thead>
+          <tbody>
+            {(['2024', '2025', '2026'] as const).map((yr) => (
+              <tr>
+                <td style="font-weight:700;">{yr}</td>
+                <td class="num">{a.byYear[yr].attempts}</td>
+                <td class="num">{a.byYear[yr].success}</td>
+                <td class="num" style="color:var(--teal);font-weight:700;">{a.byYear[yr].successRatePct.toFixed(1)}%</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {'ticker' in pr && pr.ticker && (
+        <p style="margin:0;font-size:14px;">
+          <strong>SEC EDGAR Financials:</strong> Inspect audited Form 10-K revenue, R&amp;D, and operating cash flow on the <a href={`/defense/${pr.ticker.toLowerCase()}/`}>{pr.ticker} Defense &amp; Space Prime Profile &rarr;</a>
+        </p>
+      )}
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Active Rocket Fleet &amp; Launch Sites</h2>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:14px;">
+        {fleet.map((v) => (
+          <a href={`/vehicles/${v.slug}/`} style="display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border:1px solid var(--border);border-radius:6px;color:inherit;text-decoration:none;">
+            <div>
+              <div style="font-weight:700;color:var(--ink);">{v.name}</div>
+              <div style="font-size:12.5px;color:var(--ink-muted);">{v.classTier} &middot; {v.reusability}</div>
+            </div>
+            <div class="mono" style="font-size:12.5px;font-weight:700;color:var(--teal);">
+              {v.payloadLeoKg.toLocaleString()} kg LEO
+            </div>
+          </a>
+        ))}
+      </div>
+      <h3 style="margin-bottom:8px;">Spaceports Operated From</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        {linkedSpaceports.map((sp) => (
+          <a href={`/spaceports/${sp.slug}/`} class="badge badge-indigo" style="text-decoration:none;">{sp.shortName} &rarr;</a>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Upcoming {pr.name} Launch Schedule</h2>
+    <a href="/api/v1/providers.json" class="section-link">JSON Feed &rarr;</a>
+  </div>
+  {pr.upcomingLaunches.length > 0 ? (
+    <div class="table-wrap" style="margin-bottom:28px;">
+      <table>
+        <thead>
+          <tr>
+            <th>NET (UTC)</th>
+            <th>Mission</th>
+            <th>Vehicle</th>
+            <th>Orbit</th>
+            <th>Spaceport / Pad</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          {pr.upcomingLaunches.map((l) => (
+            <tr>
+              <td class="mono" style="white-space:nowrap;font-size:13px;">{l.net.slice(0, 16).replace('T', ' ')}</td>
+              <td style="font-weight:700;">{l.name}</td>
+              <td>{l.vehicle}</td>
+              <td><span class="badge badge-indigo">{l.orbit}</span></td>
+              <td style="font-size:13px;">{l.location} ({l.pad})</td>
+              <td><span class="badge badge-teal">{l.status}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  ) : (
+    <div class="card" style="margin-bottom:28px;">
+      <p style="margin:0;font-size:14.5px;color:var(--ink-secondary);">No upcoming flights currently scheduled in the next 200 global manifest rows.</p>
+    </div>
+  )}
+
+  <div class="section-head">
+    <h2>Recent Completed {pr.name} Orbital Launches</h2>
+    <span class="badge badge-teal">Latest {pr.recentLaunches.length} Missions</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Date (UTC)</th>
+          <th>Mission / Vehicle</th>
+          <th>Location</th>
+          <th>Orbit</th>
+          <th>Outcome</th>
+        </tr>
+      </thead>
+      <tbody>
+        {pr.recentLaunches.map((l) => (
+          <tr>
+            <td class="mono" style="white-space:nowrap;font-size:13px;">{l.net.slice(0, 10)}</td>
+            <td style="font-weight:700;">{l.name}</td>
+            <td style="font-size:13.5px;">{l.location}</td>
+            <td><span class="badge badge-indigo">{l.orbit || 'Orbital'}</span></td>
+            <td>
+              <span class:list={['badge', l.status === 'Success' ? 'badge-teal' : 'badge-crimson']}>
+                {l.status}
+              </span>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</BaseLayout>

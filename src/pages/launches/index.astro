@@ -12,6 +12,9 @@ import Manifest from '../../components/Manifest.astro'
   </div>
   <a href={`/launches/${latestYear}/`}>Compare {latestYear} orbital attempts by provider, location and vehicle →</a>
   <p>Earlier comparisons · {releases.filter(d=>d.year!==latestYear).map(d=><a href={'/launches/'+d.year+'/'}>{d.year-1} vs {d.year} </a>)}</p>
+  <p style="font-size:14px;margin-bottom:18px;">
+    <strong>Mission Hubs:</strong> <a href="/spaceports/">15 World Spaceports</a> &middot; <a href="/providers/">Launch Providers (SpaceX, Rocket Lab, Blue Origin, ULA)</a> &middot; <a href="/starship/">Starship Tracker</a> &middot; <a href="/artemis/">Artemis Lunar Tracker</a> &middot; <a href="/api/v1/launches.json">JSON API</a>
+  </p>
   <Schedules />
   <Manifest />
 </BaseLayout>

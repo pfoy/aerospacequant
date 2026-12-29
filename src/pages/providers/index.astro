@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import archiveData from '../../data/launch_archive.json';
+
+const providers = [...archiveData.providers].sort(
+  (a, b) => b.archive2024_2026.attempts - a.archive2024_2026.attempts
+);
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Major Orbital Launch Providers Cadence & Reliability Hub (2024-2026)',
+  description:
+    '2024-2026 orbital launch cadence, success rates, active vehicle fleets, spaceports, and upcoming schedules for SpaceX, Rocket Lab, Blue Origin, and United Launch Alliance (ULA).',
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/providers.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="Orbital Launch Provider Hubs: SpaceX, Rocket Lab, Blue Origin & ULA"
+  description="Track 2024-2026 orbital launch counts, success rates, vehicle fleets, spaceport pads, and live upcoming manifests for SpaceX, Rocket Lab, Blue Origin, and ULA."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Launch Library 2 Operator Telemetry</p>
+    <h1>Orbital Launch Provider Hubs</h1>
+    <p class="lead">
+      2024-2026 orbital launch cadence, reliability metrics, active vehicle fleets, and upcoming schedules across the four flagship Western commercial and national security launch providers. JSON feed at <a href="/api/v1/providers.json">/api/v1/providers.json</a>.
+    </p>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Launch Provider</th>
+          <th>Headquarters</th>
+          <th class="num">2024</th>
+          <th class="num">2025</th>
+          <th class="num">2026</th>
+          <th class="num">24-26 Total</th>
+          <th class="num">Success %</th>
+          <th class="num">Upcoming</th>
+        </tr>
+      </thead>
+      <tbody>
+        {providers.map((p) => (
+          <tr>
+            <td style="font-weight:700;">
+              <a href={`/providers/${p.slug}/`} style="color:var(--ink);">{p.name}</a>
+            </td>
+            <td style="font-size:13.5px;">{p.headquarters}</td>
+            <td class="num">{p.archive2024_2026.byYear['2024'].attempts}</td>
+            <td class="num">{p.archive2024_2026.byYear['2025'].attempts}</td>
+            <td class="num">{p.archive2024_2026.byYear['2026'].attempts}</td>
+            <td class="num" style="font-weight:700;">{p.archive2024_2026.attempts}</td>
+            <td class="num" style="color:var(--teal);font-weight:700;">{p.archive2024_2026.successRatePct.toFixed(1)}%</td>
+            <td class="num" style="color:var(--indigo);font-weight:700;">{p.upcomingCount}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    {providers.map((p) => (
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="badge badge-indigo">{p.country}</span>
+            <span class="mono" style="font-size:12.5px;font-weight:700;color:var(--teal);">
+              {p.archive2024_2026.attempts} orbital flights (2024-2026)
+            </span>
+          </div>
+          <h3><a href={`/providers/${p.slug}/`} style="color:var(--ink);">{p.name}</a></h3>
+          <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">{p.summary}</p>
+        </div>
+        <a href={`/providers/${p.slug}/`} class="section-link">Open {p.name} Hub &rarr;</a>
+      </div>
+    ))}
+  </div>
+</BaseLayout>

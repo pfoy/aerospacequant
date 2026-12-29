@@ -7,6 +7,7 @@ import { CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
+import archiveData from '../data/launch_archive.json';
 
 export const GET: APIRoute = () => {
   const aliases = (ticker:string) => [ticker, ...issuerNames[ticker as keyof typeof issuerNames].split('|'), ...(ticker==='ECHO'?['SATS']:[])]
@@ -19,6 +20,22 @@ export const GET: APIRoute = () => {
     {type:'Tracker',title:'Quarterly financials',url:'/defense/financials/',excerpt:'Revenue, operating margin, cash flow and outlook.'},
     {type:'Tracker',title:'Defense contract obligations',url:'/defense/contracts/',excerpt:'Signed prime obligations by recipient and service.'},
     { type: 'Tracker', title: 'Launch manifest (Launch Library 2)', url: '/launches/', excerpt: 'A dated sample of schedules, uncertain reports and outcomes.' },
+    { type: 'Directory', title: 'World Orbital Spaceports Directory (15 Major Ports)', url: '/spaceports/', excerpt: 'Live launch schedules, active pads, and 2024-2026 orbital launch cadence across 15 global spaceports.' },
+    { type: 'Directory', title: 'Orbital Launch Provider Hubs (SpaceX, Rocket Lab, Blue Origin, ULA)', url: '/providers/', excerpt: '2024-2026 orbital launch counts, success rates, rocket fleets, and upcoming manifests.' },
+    { type: 'Tracker', title: 'SpaceX Starship Mission Tracker & Flight Log', url: '/starship/', excerpt: 'Complete Launch Library 2 Starship / Super Heavy flight history, outcomes, and upcoming missions.' },
+    { type: 'Tracker', title: 'NASA Artemis Lunar Program Mission Tracker', url: '/artemis/', excerpt: 'Live SLS, Orion, Gateway, and Starship HLS lunar landing schedule from Launch Library 2.' },
+    ...archiveData.spaceports.map((sp) => ({
+      type: 'Spaceport',
+      title: `${sp.name} Launch Schedule & 2024-2026 Archive`,
+      url: `/spaceports/${sp.slug}/`,
+      excerpt: `${sp.region}: ${sp.archive2024_2026.attempts} orbital flights (2024-2026, ${sp.archive2024_2026.successRatePct}% success), ${sp.upcomingCount} upcoming, +${sp.earthRotationBoostMs} m/s east boost.`,
+    })),
+    ...archiveData.providers.map((pr) => ({
+      type: 'Provider',
+      title: `${pr.name} Launch Schedule & Rocket Fleet`,
+      url: `/providers/${pr.slug}/`,
+      excerpt: `${pr.fullName}: ${pr.archive2024_2026.attempts} orbital flights (2024-2026, ${pr.archive2024_2026.successRatePct}% success), ${pr.upcomingCount} upcoming.`,
+    })),
     { type: 'Database', title: 'Orbital Launch Vehicle Spec & Economics Database', url: '/vehicles/', excerpt: 'Compare payload to LEO/GTO, vacuum Isp, $/kg launch cost, thrust, and reusability across 14 global orbital rockets.' },
     { type: 'Tracker', title: 'Aerospace, Defense & Space Primes SEC 10-K Scoreboard', url: '/defense/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 defense and space primes.' },
     { type: 'Tracker', title: 'NORAD Space Stations & Orbital Ephemeris', url: '/satellites/', excerpt: 'Dated CelesTrak NORAD GP altitude, inclination, velocity, and period for ISS, Tiangong, and visiting modules.' },
