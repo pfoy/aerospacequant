@@ -1,5 +1,447 @@
 [
   {
+    "slug": "arizona-residents-appeal-spacexs-50b-cochise-county-data-center-vote",
+    "title": "Arizona Residents Appeal SpaceX's $50B Cochise County Data Center Vote",
+    "excerpt": "Local opponents appealed Cochise County's 7-2 approval of SpaceX's $50B, 6-gigawatt Colossus 3 campus over 24/7 construction and an expanded 1,351-acre plan.",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-29T11:34:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "image": "/images/arizona-residents-appeal-spacexs-50b-cochise-county-data-center-vote.jpg",
+    "imageAlt": "Freshly graded desert land and industrial utility infrastructure in a southeastern Arizona valley against distant mountain ranges at golden hour.",
+    "imageCredit": "AerospaceQuant illustration",
+    "keyTakeaways": [
+      "Residents filed appeals before the late-December deadline challenging Cochise County's Dec. 9 7-2 vote approving SpaceX's $50 billion, 6-gigawatt Colossus 3 data center campus.",
+      "Appellants cite a waiver allowing 24/7 construction instead of normal 6 a.m. to 7 p.m. weekday limits, plus a site footprint that grew from 747 acres to about 1,351 acres.",
+      "The Cochise County Board of Supervisors must now review the appeals and vote to affirm, modify, remand, or overturn the Planning and Zoning Commission's authorization."
+    ],
+    "body": [
+      "Local residents and opponents have filed appeals challenging Cochise County's 7-2 approval of SpaceX's proposed $50 billion, 6-gigawatt Colossus 3 AI data center campus in southeastern Arizona, pushing the high-profile land-use dispute to the elected Cochise County Board of Supervisors. KTAR News reported Dec. 23 and Dec. 24 that Douglas residents Diana LaMar and licensed architect Steven Helffrich submitted an appeal on Dec. 22, followed by a separate appeal from Michael Zascirinskis of New Haven, Connecticut on Dec. 23.",
+      "The Cochise County Planning and Zoning Commission voted 7-2 on Dec. 9 to grant special-use authorization after a nearly 10-hour public hearing marked by vocal resident opposition over water, power, noise, and wildlife impacts, according to KTAR News and Tom's Hardware. LaMar wrote in her filing that she wants the county to apply its land-use standards carefully and consistently before authorizing a project of extraordinary scale in a rural district.",
+      "Central to the challenge is the expansion of the site footprint and construction hours. Neighbors were originally noticed on a 747-acre project, whereas SpaceX's updated plan spans roughly 1,351 acres, an 81% increase by AerospaceQuant's calculation. While county rules normally restrict data center construction to 6 a.m. through 7 p.m. on weekdays, SpaceX received permission to build 24 hours a day, seven days a week, even after county staff noted that some dust and noise impacts cannot be fully mitigated.",
+      "Helffrich also argued in the filing that at least one planned building could sit inside a floodplain and that submitted site plans do not clearly show locations for backup generators or stormwater retention basins. County staff had recommended approving the special-use permit with conditions, including restricting the loudest activities such as blasting to daytime hours unless specifically waived, and stated that any future land additions would not be automatically approved.",
+      "Under county procedure, the Board of Supervisors can uphold, modify, remand, or overturn the planning commission's authorization. Even if the zoning permit survives the appeal, the project still faces downstream development agreements and state utility permitting before vertical construction can begin. Readers following SpaceX's capital expansion across launch, Starlink, and terrestrial AI infrastructure can explore our Space Business coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Colossus 3 Site Footprint: Initial Public Notice vs. Updated Plan (Acres)",
+          "categories": [
+            "Initial Neighbor Notice",
+            "Updated SpaceX Site Plan"
+          ],
+          "series": [
+            {
+              "name": "Acreage",
+              "data": [
+                747,
+                1351
+              ]
+            }
+          ],
+          "footnote": "Source: KTAR News reporting on Cochise County Planning and Zoning filings (Dec. 23-24, 2026). Updated plan represents an 81% footprint increase (AerospaceQuant calculation)."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Key Disputed Terms in SpaceX's Cochise County Special-Use Approval",
+          "headers": [
+            "Review Factor",
+            "Standard / Initial Basis",
+            "Approved Dec. 9 Plan"
+          ],
+          "rows": [
+            [
+              "Project Scale",
+              "$50B proposed AI campus",
+              "6-gigawatt Colossus 3 facility"
+            ],
+            [
+              "Site Footprint",
+              "747 acres in initial notice",
+              "~1,351 acres (extra land not auto-approved)"
+            ],
+            [
+              "Construction Hours",
+              "6 a.m.-7 p.m. weekdays",
+              "24/7 work allowed; blasting daytime-only"
+            ],
+            [
+              "Commission Vote",
+              "Staff recommended with conditions",
+              "7-2 approval; now appealed to Supervisors"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ktar.com/arizona-technology-news/spacex-data-center-cochise-county-appeals",
+        "label": "KTAR News: SpaceX data center in Cochise County faces appeals over noise, dust and size (updated Dec. 24, 2026)"
+      },
+      {
+        "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+        "label": "Tom's Hardware: SpaceX wins vote for $50B, 6-GW Colossus 3 AI data center in Arizona (Dec. 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "neuralsat-picks-endurosat-for-16u-neuron-0-orbital-compute-pathfinder",
+    "title": "NeuralSat Picks EnduroSat for 16U Neuron-0 Orbital Compute Pathfinder",
+    "excerpt": "German startup NeuralSat contracted EnduroSat to fly its 16U Neuron-0 relay and compute demonstrator on SpaceX's Transporter-22 in Q4 2027.",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-29T11:33:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "image": "/images/neuralsat-picks-endurosat-for-16u-neuron-0-orbital-compute-pathfinder.jpg",
+    "imageAlt": "A 16U CubeSat orbital compute satellite with deployed solar arrays and an optical laser link terminal orbiting above sunlit clouds in low Earth orbit.",
+    "imageCredit": "AerospaceQuant illustration",
+    "keyTakeaways": [
+      "Bavaria-based NeuralSat contracted Bulgaria's EnduroSat to build and operate its Neuron-0 demonstrator on a standardized 16U CubeSat platform.",
+      "Neuron-0 is scheduled to launch in Q4 2027 aboard SpaceX's Transporter-22 rideshare mission, funded by NeuralSat's €2.9 million pre-seed round.",
+      "The mission will test optical and RF relay links plus distributed orbital compute software ahead of operational satellites from 2028 and a 72-satellite network by 2032."
+    ],
+    "body": [
+      "Bavaria-based space startup NeuralSat has contracted Bulgarian satellite builder EnduroSat to fly Neuron-0, the first in-orbit demonstrator for its planned orbital data relay and distributed computing network. Announced by EnduroSat on Dec. 23, 2026 and reported Dec. 29 by SeeNews, the mission will fly on a standardized EnduroSat 16U CubeSat platform scheduled for launch in Q4 2027 aboard SpaceX's Transporter-22 rideshare flight.",
+      "NeuralSat is targeting a growing downlink bottleneck across Earth-observation and commercial satellite fleets, where onboard sensors collect far more imagery and telemetry than spacecraft can transmit to ground stations in real time. Rather than forcing every satellite operator to carry expensive edge-compute processors and high-throughput antennas, NeuralSat plans to offer shared orbital nodes that ingest data over optical and RF links, process and prioritize it in space, and relay finished outputs faster.",
+      "Under the end-to-end mission service agreement, EnduroSat will supply the 16U bus, payload integration, and launch logistics, drawing on its heritage of more than 100 satellites placed in orbit. That structure lets NeuralSat, a member of ESA's Business Incubation Centre and the NVIDIA Inception Program, focus engineering resources on its compute payload and distributed orchestration software.",
+      "Neuron-0 is financed by NeuralSat's €2.9 million pre-seed round alongside core development work. Following in-orbit validation of the relay links and compute software on the pathfinder, the company plans to begin deploying its first operational satellites in 2028 and scale toward a full 72-satellite orbital relay and compute constellation by 2032.",
+      "The contract adds another European entrant to the emerging orbital compute and optical-relay segment, where startups are pairing standardized commercial CubeSat buses with SpaceX Transporter rideshares to compress demonstration timelines. Readers modeling orbital link budgets and satellite constellations can use our Link Budget Calculator and Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "Speed matters enormously at this stage, but speed without reliable execution is worth very little. Having seen EnduroSat deliver on other missions, we knew we could count on them. The reliability of their platform gives us the confidence to focus our efforts on what will truly differentiate NeuralSat: our payloads and the orchestration of distributed computing in orbit.",
+          "attribution": "Aurélie Bressollette",
+          "role": "Founding CEO, NeuralSat (EnduroSat release, Dec. 23, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "NeuralSat Neuron-0 Pathfinder and Constellation Roadmap",
+          "headers": [
+            "Milestone / Parameter",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Pathfinder Spacecraft",
+              "Neuron-0 on EnduroSat standardized 16U CubeSat bus"
+            ],
+            [
+              "Launch Manifest",
+              "Q4 2027 via SpaceX Transporter-22 rideshare"
+            ],
+            [
+              "Demonstrator Funding",
+              "€2.9 million pre-seed round"
+            ],
+            [
+              "Core Payload Test",
+              "Optical and RF data relay plus distributed orbital compute software"
+            ],
+            [
+              "Commercial Scale-Up",
+              "First operational satellites from 2028; 72-satellite network by 2032"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.endurosat.com/news/neuralsat-contracts-endurosat-to-fly-neuron-0-its-first-orbital-compute-node/",
+        "label": "EnduroSat: NeuralSat Contracts EnduroSat for Neuron-0, the First Node of Its Orbital Relay and Compute Network (Dec. 23, 2026)"
+      },
+      {
+        "url": "https://seenews.com/news/bulgarias-endurosat-to-fly-neuralsat-mission-1307511",
+        "label": "SeeNews: Bulgaria's EnduroSat to fly NeuralSat mission (Dec. 29, 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "western-isles-picks-spaceport-1-operator-opens-1m-final-build-tender",
+    "title": "Western Isles Picks Spaceport 1 Operator, Opens £1M Final Build Tender",
+    "excerpt": "Scotland's Western Isles council chose a preferred bidder for a 30-year Spaceport 1 operating deal and opened a £1M Phase 2 construction tender.",
+    "category": "Launch & Exploration",
+    "publishedAt": "2026-12-29T11:32:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "3 min read",
+    "image": "/images/western-isles-picks-spaceport-1-operator-opens-1m-final-build-tender.jpg",
+    "imageAlt": "A coastal suborbital launch pad with a small rocket on windswept Scottish Outer Hebrides moorland overlooking the North Atlantic at dusk.",
+    "imageCredit": "AerospaceQuant illustration",
+    "keyTakeaways": [
+      "Comhairle nan Eilean Siar selected a preferred bidder to manage and operate Spaceport 1 on North Uist under a 30-year contract estimated at £2.55 million.",
+      "The council also issued a £1 million construction tender on Dec. 22 for the second and final phase of site infrastructure works.",
+      "Spaceport 1 holds planning permission for up to 10 suborbital launches per year, though no revised inaugural launch date or UK CAA spaceport license has been issued yet."
+    ],
+    "body": [
+      "Comhairle nan Eilean Siar, the local council governing Scotland's Western Isles, has selected a preferred bidder to manage, operate, and develop the Spaceport 1 suborbital launch site on the island of North Uist. Announced on Dec. 22, 2026 and reported Dec. 29 by European Spaceflight, the council withheld the winning company's identity pending conclusion of the formal procurement process.",
+      "Alongside the operator selection, the council published a £1 million construction tender on Dec. 22 for the second and final phase of physical infrastructure works needed to bring Spaceport 1 to operational readiness. According to a Sept. 14 tender notice cited by European Spaceflight, the operating agreement runs for 30 years and carries an estimated value of £2.55 million.",
+      "Spaceport 1 is Scotland's third commercial vertical launch project, alongside Sutherland Spaceport in Melness and SaxaVord Spaceport on Unst in Shetland. Unlike those orbital-class sites, Spaceport 1 is designed specifically for commercial suborbital flights across multiple launch providers, having received planning permission in July 2023 for up to 10 suborbital launches per year.",
+      "The milestones come more than a year behind earlier projections. Under the Islands Growth Deal's 2024/25 annual performance report, an operator appointment had been targeted for November 2025, and when Phase 1 roads, parking, and fiber infrastructure broke ground in November 2024, planners had eyed an inaugural launch as early as autumn 2025. The council's latest release did not set a new first-flight target, and Spaceport 1 is not yet listed on the UK Civil Aviation Authority's register of licensed spaceports.",
+      "Development funding comes from Comhairle nan Eilean Siar, Highlands and Islands Enterprise, and the Islands Growth Deal, which is backed by £50 million each from the Scottish and UK governments across Shetland, Orkney, and the Outer Hebrides. Readers following upcoming European and global launch manifests can check live launch schedules on our Launches tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Together, these milestones mark a major step forward in positioning the Outer Hebrides as a key player in the commercial space industry. Our focus for 2027 will be to work closely with the preferred bidder and our project partners to turn our investment and ambitions into real opportunities for local businesses and communities.",
+          "attribution": "Councillor Paul Steele",
+          "role": "Leader, Comhairle nan Eilean Siar (Dec. 22, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Spaceport 1 North Uist Development Milestones",
+          "items": [
+            {
+              "date": "July 2023",
+              "title": "Planning permission granted",
+              "detail": "Site cleared to host up to 10 commercial suborbital vertical launches per year."
+            },
+            {
+              "date": "Nov. 2024",
+              "title": "Phase 1 infrastructure begins",
+              "detail": "Access road upgrades, parking facilities, and fiber-optic installation commence on North Uist."
+            },
+            {
+              "date": "Dec. 22, 2026",
+              "title": "Preferred operator chosen and £1M tender opened",
+              "detail": "Council picks preferred bidder for 30-year, £2.55M est. operating contract and launches Phase 2 build call."
+            },
+            {
+              "date": "2027",
+              "title": "Operator appointment and Phase 2 construction",
+              "detail": "Formal operator contract award, final site buildout, and UK CAA spaceport licensing ahead of first flight."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cne-siar.gov.uk/gd/node/2727",
+        "label": "Comhairle nan Eilean Siar: Spaceport 1 Preferred Bidder and Final Phase Construction Tender (Dec. 22, 2026)"
+      },
+      {
+        "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+        "label": "European Spaceflight: Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility (Dec. 29, 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "sda-seeks-18-month-prototype-for-leo-missile-tracking-ground-software",
+    "title": "SDA Seeks 18-Month Prototype for LEO Missile-Tracking Ground Software",
+    "excerpt": "Space Development Agency updated its PEREGRINE Sentry solicitation for an 18-month fixed-price prototype, extending industry proposals to Jan. 15, 2027.",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-29T11:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "image": "/images/sda-seeks-18-month-prototype-for-leo-missile-tracking-ground-software.jpg",
+    "imageAlt": "Military satellite ground-segment radomes and parabolic telemetry antennas beneath a twilight sky in the Rocky Mountains.",
+    "imageCredit": "AerospaceQuant illustration",
+    "keyTakeaways": [
+      "The Space Development Agency and Space Force Missile Warning and Tracking office updated the PEREGRINE Sentry solicitation on Dec. 22, pushing proposals to Jan. 15, 2027.",
+      "The 18-month fixed-price Other Transaction Authority prototype will build a FORGE-aligned ground framework and shared developer workspace for LEO missile-tracking satellites.",
+      "Prime contractors must hold active Secret and TS/SCI personnel and JWICS-capable facility clearances at contract start, with a potential follow-on production award."
+    ],
+    "body": [
+      "The U.S. Space Force's Portfolio Acquisition Executive for Missile Warning and Tracking (PAE MWT), supported by the Space Development Agency (SDA), is soliciting industry proposals for an 18-month ground software prototype called PEREGRINE Sentry. According to an SDA solicitation updated Dec. 22, 2026 and reported Dec. 29 by Defence Blog, industry responses are now due Jan. 15, 2027, a one-week extension from the earlier Jan. 8 deadline.",
+      "PEREGRINE, short for Performance Enhanced Real-time Ground Environment, is designed to modernize the terrestrial software layer that converts infrared sensor data from proliferated low Earth orbit (LEO) missile-tracking satellites into real-time warnings for military operators. The solicitation pairs two core elements: a Future Operationally Resilient Ground Evolution (FORGE)-aligned ground segment framework and a multi-tenant common development environment where multiple vendors can write, integrate, test, and field mission applications.",
+      "SDA structured the effort as a fixed-price, milestone-based Other Transaction Authority (OTA) prototype agreement aimed at reducing technical, integration, schedule, and architecture-evolution risk across the broader Space Force missile warning and tracking enterprise. The agency noted that LEO, medium Earth orbit, geostationary, and highly elliptical orbit tracking activities are aligning under the PAE MWT portfolio, and said the Department of Defense may issue a follow-on production contract or OTA to successful prototype participants without recompeting.",
+      "Strict security baselines apply from day one. Under the solicitation terms published by SDA, the prime performer must hold active Secret and Top Secret/Sensitive Compartmented Information (TS/SCI) clearances for sufficient staff at contract award, along with facility clearance supporting Joint Worldwide Intelligence Communications System (JWICS) network access to process and store classified material.",
+      "The prototype call underscores how ground software remains a pacing item as SDA scales its Proliferated Warfighter Space Architecture Tracking Layer in orbit. Readers monitoring Space Force satellite architectures and defense prime backlogs can track orbital telemetry on our Satellites page and contractor financials on our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "PEREGRINE Sentry Prototype Solicitation Summary (SDA, Dec. 2026)",
+          "headers": [
+            "Parameter",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Sponsoring Offices",
+              "U.S. Space Force PAE MWT, supported by SDA"
+            ],
+            [
+              "Contract Vehicle",
+              "Fixed-price, milestone-based OTA (follow-on production eligible)"
+            ],
+            [
+              "Period of Performance",
+              "18 months (design, build, demonstrate, transition)"
+            ],
+            [
+              "Proposal Deadline",
+              "Jan. 15, 2027 (extended from Jan. 8, 2027)"
+            ],
+            [
+              "Security Baseline",
+              "Active Secret, TS/SCI staff and JWICS-capable facility at start"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "PEREGRINE Sentry Acquisition Schedule",
+          "items": [
+            {
+              "date": "Dec. 22, 2026",
+              "title": "Solicitation updated on sda.mil",
+              "detail": "SDA posted updated prototype terms and extended the submission window by one week."
+            },
+            {
+              "date": "Jan. 15, 2027",
+              "title": "Industry proposals due",
+              "detail": "Deadline for teams to submit fixed-price prototype proposals for the FORGE-aligned framework and CDE."
+            },
+            {
+              "date": "2027-2028",
+              "title": "18-month OTA prototype execution",
+              "detail": "Selected performer designs, builds, demonstrates, and transitions the multi-vendor LEO ground software."
+            },
+            {
+              "date": "Post-prototype",
+              "title": "Potential production OTA",
+              "detail": "Department of Defense retains option to award a follow-on production contract or OTA."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sda.mil/sda-requests-proposals-for-performance-enhanced-real-time-ground-environment-peregrine-sentry-prototype/",
+        "label": "Space Development Agency: SDA Requests Proposals for PEREGRINE Sentry Prototype (updated Dec. 22, 2026)"
+      },
+      {
+        "url": "https://defence-blog.com/u-s-space-force-advances-peregrine-research-program/",
+        "label": "Defence Blog: U.S. Space Force advances PEREGRINE research program (Dec. 29, 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "bangladesh-signs-deal-with-turkey-for-six-t129-atak-attack-helicopters",
+    "title": "Bangladesh Signs Deal With Turkey for Six T129 ATAK Attack Helicopters",
+    "excerpt": "Bangladesh signed a Dec. 29 government-to-government deal with Turkish Aerospace for six T129 ATAK helicopters, with deliveries slated to begin in 2027.",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-29T11:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "image": "/images/bangladesh-signs-deal-with-turkey-for-six-t129-atak-attack-helicopters.jpg",
+    "imageAlt": "Two twin-engine tandem-cockpit military attack helicopters hovering low over a misty green South Asian airfield at dawn.",
+    "imageCredit": "AerospaceQuant illustration",
+    "keyTakeaways": [
+      "Bangladesh and Turkish Aerospace signed a government-to-government contract in Dhaka on Dec. 29 for six T129 ATAK helicopters, with deliveries starting in 2027.",
+      "The order gives the Bangladesh Air Force its first dedicated attack helicopter fleet and makes Bangladesh the fourth export customer for the platform.",
+      "The deal follows Bangladesh's recent fighter agreement with China for Chengdu J-10CE jets and a Turkish-assisted drone assembly facility at Bogura."
+    ],
+    "body": [
+      "Bangladesh signed a government-to-government contract with Turkish Aerospace Industries on Dec. 29, 2026 to acquire six T129 ATAK attack helicopters, giving the Bangladesh Air Force its first dedicated combat rotorcraft fleet. The agreement was signed at Bangladesh Air Force headquarters in Dhaka, with initial deliveries scheduled to begin in 2027, according to Air Data News and TurDef.",
+      "Neither Dhaka nor Turkish Aerospace disclosed the contract value or the exact weapons and avionics configuration of the six aircraft. The purchase makes Bangladesh the fourth export buyer for the T129 ATAK, joining the Philippines, Nigeria, and Somalia. Both the Philippines and Nigeria previously received six helicopters each, while Bangladesh Air Force rotary-wing units have until now operated transport, utility, and training helicopters rather than purpose-built gunships.",
+      "Developed by Turkish Aerospace in partnership with AgustaWestland, now part of Leonardo, from the Italian A129 Mangusta airframe, the five-tonne-class T129 made its maiden flight in August 2011 and entered Turkish Army service in April 2014. The aircraft combines Turkish-built avionics, sensors, and weapons with LHTEC CTS800 turboshaft engines produced by a joint venture between Honeywell and Rolls-Royce.",
+      "That U.S.-linked propulsion supply chain has previously shaped T129 export campaigns. Pakistan ordered 30 T129 helicopters in 2018, but the contract stalled after the United States withheld engine export authorization, prompting Islamabad to pivot to China's Z-10ME attack helicopter. Moving forward with Bangladesh indicates Turkish Aerospace expects export clearance to support its 2027 delivery start.",
+      "The rotorcraft order caps a rapid December expansion in Dhaka's air-power procurement. Earlier in December, Bangladesh broke ground on an unmanned aircraft manufacturing and assembly facility at Erulia Airfield in Bogura with Turkish technical support, and it recently signed a separate government-to-government deal with China for Chengdu J-10CE fighters. Readers tracking international defense procurements and U.S. prime propulsion suppliers can explore our Defense Programs and Defense Primes pages."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Confirmed and Stalled Export Campaigns for Turkish Aerospace's T129 ATAK",
+          "headers": [
+            "Customer",
+            "Quantity",
+            "Contract Basis",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Philippines",
+              "6 aircraft",
+              "Export purchase",
+              "Delivered"
+            ],
+            [
+              "Nigeria",
+              "6 aircraft",
+              "Export purchase",
+              "Delivered"
+            ],
+            [
+              "Somalia",
+              "Undisclosed",
+              "Export agreement",
+              "Confirmed export customer"
+            ],
+            [
+              "Bangladesh",
+              "6 aircraft",
+              "G2G deal (Dec. 29, 2026)",
+              "Deliveries set to start in 2027"
+            ],
+            [
+              "Pakistan",
+              "30 aircraft",
+              "2018 contract",
+              "Stalled on U.S. CTS800 engine export approval"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Bangladesh Air Force Modernization Milestones (Dec. 2026-2027)",
+          "items": [
+            {
+              "date": "Early Dec. 2026",
+              "title": "Bogura UAV plant groundbreaking",
+              "detail": "Construction launched at Erulia Airfield for an unmanned aircraft assembly facility with Turkish technical assistance."
+            },
+            {
+              "date": "Late Dec. 2026",
+              "title": "China J-10CE fighter G2G agreement",
+              "detail": "Dhaka concluded a separate government-to-government agreement for Chinese Chengdu J-10CE combat jets."
+            },
+            {
+              "date": "Dec. 29, 2026",
+              "title": "T129 ATAK contract signed in Dhaka",
+              "detail": "Government-to-government order for six dedicated attack helicopters signed at BAF headquarters."
+            },
+            {
+              "date": "2027",
+              "title": "Initial T129 deliveries",
+              "detail": "First Turkish-built attack helicopters scheduled to begin arriving in Bangladesh."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.airdatanews.com/bangladesh-orders-six-turkish-t129-atak-attack-helicopters/",
+        "label": "Air Data News: Bangladesh orders six Turkish T129 ATAK attack helicopters (Dec. 29, 2026)"
+      },
+      {
+        "url": "https://turdef.com/article/bangladesh-becomes-the-fourth-export-customer-of-t129-atak-turdef",
+        "label": "TurDef: Bangladesh Becomes the Fourth Export Customer of T129 ATAK (Dec. 29, 2026)"
+      }
+    ]
+  },
+  {
     "slug": "chinas-micro-jet-curbs-limit-ukraine-drone-makers-to-20-unit-orders",
     "title": "China's Micro Jet Curbs Limit Ukraine Drone Makers to 20-Unit Orders",
     "category": "Space Business & Policy",
