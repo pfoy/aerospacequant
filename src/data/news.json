@@ -1,5 +1,438 @@
 [
   {
+    "slug": "white-house-releases-2026-national-space-security-strategy",
+    "title": "White House Releases Space Security Strategy With 90-Day Agency Deadline",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-29T17:32:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imageAlt": "Crescent Earth photographed over the lunar horizon by NASA Artemis II astronauts, illustrating the U.S. cislunar and orbital domain",
+    "excerpt": "The White House published its 13-page National Space Security Strategy on Dec. 29, giving federal agencies 90 days to submit implementation plans across eight lines of effort.",
+    "keyTakeaways": [
+      "OSTP Director Michael Kratsios and National Security Advisor Marco Rubio released the 2026 National Space Security Strategy on Dec. 29, giving relevant federal agencies 90 days to submit implementation plans.",
+      "The 13-page document implements Executive Order 14369 across eight lines of effort, spanning very low-Earth orbit through cislunar space, a 2028 Artemis lunar return, and initial lunar outpost elements by 2030.",
+      "The strategy directs the Department of War to build an automated, super intelligence-enabled global C5ISRT network and prioritize capabilities to detect and counter threats including nuclear weapons in space."
+    ],
+    "body": [
+      "The White House published its 2026 National Space Security Strategy on December 29, giving every relevant federal agency 90 days to deliver an implementation plan to National Security Advisor Marco Rubio and White House Office of Science and Technology Policy Director Michael Kratsios. Issued under President Donald Trump's Executive Order 14369, Ensuring American Space Superiority, the 13-page document defines U.S. space security priorities from very low-Earth orbit through cislunar space and beyond.",
+      "In a joint preface, Rubio and Kratsios framed space as both a commercial engine and a contested warfighting arena, citing cyber, electronic warfare, kinetic, directed energy, and orbital threats developed by China and Russia. The strategy explicitly rejects unverifiable space arms control proposals while committing federal agencies to maintain spaceflight safety channels and expand capabilities to predict, warn of, and attribute hostile orbital activity, including any potential or actual placement of nuclear weapons in space.",
+      "The document organizes federal action around eight lines of effort, ranging from shaping orbital norms and streamlining spaceport regulations to defeating aggression in, from, and to space if deterrence fails. Under the freedom-of-access pillar, agencies are directed to support returning Americans to the Moon by 2028 through the Artemis program, establish initial elements of a permanent lunar outpost by 2030, and build enabling cislunar infrastructure including power, communications relays, positioning, navigation, and timing, and an active presence at Earth-Moon Lagrange points.",
+      "On the military side, the strategy directs the Department of War to establish and maintain an automated, super intelligence-enabled global command, control, communications, computers, cyber, intelligence, surveillance, reconnaissance, and targeting (C5ISRT) network. It calls for space forces and architectures postured to defend the U.S. homeland and military forces against ballistic, hypersonic, and advanced cruise missiles as well as space-based weapons systems, while reserving the right to respond to purposeful interference or attacks at a time, place, manner, and domain of Washington's choosing.",
+      "To sustain the industrial base, the strategy instructs agencies to align the government's roles as consumer, investor, and regulator of commercial space firms. It prioritizes near-term utilization of space nuclear power, quantum technology, directed energy, advanced propulsion, and cost-effective 'one vs. many' offensive and defensive systems, alongside foreign military sales of space hardware and tighter cybersecurity standards across domestic supply chains.",
+      "Agency implementation plans are due to Rubio and Kratsios within 90 days of the December 29 release, setting up a late-March 2027 checkpoint for civil, military, and intelligence space offices. Readers can track upcoming Artemis and national security spaceflights on the AerospaceQuant Launch Manifest and monitor active orbital stations in the Satellite Telemetry tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/mkratsios47/status/2137949677303599494",
+          "caption": "OSTP Director Michael Kratsios announcing the release of the 2026 National Space Security Strategy on December 29, 2026."
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "First and foremost, America will use its space power to protect the American people and defend U.S. territory. We will assure freedom of space access and operations for the U.S. Government, allies, partners, and civilians.",
+          "attribution": "Marco Rubio and Michael J. Kratsios",
+          "role": "National Security Advisor and Assistant to the President for Science and Technology"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key pillars and directives in the 2026 National Space Security Strategy. Source: White House National Space Security Strategy (Dec. 2026).",
+          "headers": [
+            "Line of Effort",
+            "Primary Focus",
+            "Concrete Targets and Directives"
+          ],
+          "rows": [
+            [
+              "Shape the Domain",
+              "Norms, export controls, debris",
+              "Extend national security missions and infrastructure to cislunar space"
+            ],
+            [
+              "Assure Space Access",
+              "Launch cadence and lunar return",
+              "Artemis Moon return by 2028; initial permanent lunar outpost by 2030"
+            ],
+            [
+              "Terrestrial Defense",
+              "Joint warfighting integration",
+              "Department of War automated global C5ISRT network; NC3 resilience"
+            ],
+            [
+              "Predict and Warn",
+              "VLEO-to-cislunar awareness",
+              "Detect and track threats including nuclear weapons in space"
+            ],
+            [
+              "Deter and Defeat",
+              "Homeland and orbital defense",
+              "Defend against ballistic, hypersonic, cruise, and space-based weapons"
+            ],
+            [
+              "Industrial Base",
+              "Tech edge and commercial scale",
+              "Space nuclear power, quantum, 'one vs. many' systems, and space FMS"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "National Space Security Strategy Implementation Timeline",
+          "items": [
+            {
+              "date": "Dec. 29, 2026",
+              "title": "White House releases 2026 strategy",
+              "detail": "13-page document issued under Executive Order 14369 by Marco Rubio and Michael Kratsios."
+            },
+            {
+              "date": "Late March 2027",
+              "title": "90-day agency implementation plans due",
+              "detail": "Each relevant federal department and agency must submit an execution plan to the NSA and APST."
+            },
+            {
+              "date": "2028",
+              "title": "Artemis crewed lunar return target",
+              "detail": "Strategy reaffirms returning Americans to the Moon through the Artemis program."
+            },
+            {
+              "date": "2030",
+              "title": "Initial permanent lunar outpost elements",
+              "detail": "Establish enabling cislunar power, communications, PNT, and Lagrange-point presence."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The White House: National Space Security Strategy (PDF, Dec. 2026)",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/National-Space-Security-Strategy-2026.pdf"
+      },
+      {
+        "label": "NASA Watch: National Space Security Strategy Released (Dec. 29, 2026)",
+        "url": "https://nasawatch.com/2026/12/29/national-space-security-strategy-released/"
+      }
+    ],
+    "image": "/images/white-house-releases-2026-national-space-security-strategy.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/art002e015231"
+  },
+  {
+    "slug": "us-army-opens-m-shorad-increment-4-drone-defense-solicitation",
+    "title": "U.S. Army Opens M-SHORAD Increment 4 Drone-Defense Bid Due Feb. 5",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-29T17:31:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/us-army-opens-m-shorad-increment-4-drone-defense-solicitation.jpg",
+    "imageAlt": "U.S. Army M-SHORAD Stryker short-range air defense vehicle deployed during field operations",
+    "imageCredit": "U.S. Army / Wikimedia Commons (Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:M-SHORAD_Stryker.jpg",
+    "excerpt": "The U.S. Army issued a Call for Solutions for M-SHORAD Increment 4, seeking a pallet-based, vehicle-agnostic counter-drone system with industry briefs due Feb. 5, 2027.",
+    "keyTakeaways": [
+      "The U.S. Army issued a Call for Solutions for Maneuver-Short Range Air Defense (M-SHORAD) Increment 4 via Other Transaction Authority, with industry solution briefs due Feb. 5, 2027.",
+      "The solicitation seeks a vehicle-agnostic, pallet-based payload that can operate from light tactical vehicles such as Infantry Squad Vehicles and Robotic Combat Vehicles without full vehicle integration.",
+      "Army officials require modular open systems architecture, IBCS-M compatibility, C-130 air-drop and sling-load transportability, and government IP and source-code rights to enable field right-to-repair."
+    ],
+    "body": [
+      "The U.S. Army has issued a solicitation for its Maneuver-Short Range Air Defense (M-SHORAD) Increment 4 program, seeking a vehicle-agnostic, pallet-based counter-drone and air defense system with industry solution briefs due February 5, 2027, DefenseScoop reported on December 29. The service plans to use Other Transaction Authority to award one or more prototype projects aimed at protecting light maneuver forces against small unmanned aerial systems and low-flying rotary-wing and fixed-wing aircraft.",
+      "In the solicitation and accompanying statement of objectives, Army officials wrote that mounted and dismounted light maneuver forces currently lack a dedicated, mobile air defense capability, leaving troops exposed during rapid deployments and joint forcible entry operations. Existing M-SHORAD systems are tightly integrated onto heavier platforms such as Stryker armored vehicles, which creates mobility and logistical constraints for light infantry and special operations units.",
+      "To close that gap, the Army is pursuing a modular 'sled' or pallet-based payload capable of riding on light tactical platforms, including Infantry Squad Vehicles (ISV) and Robotic Combat Vehicles (RCV), while retaining independent operation without full integration into the host vehicle. The service specified that the capability must be transportable on C-130 aircraft, air-droppable, and sling-load capable so air defenders can move at the pace of light maneuver units.",
+      "Technically, M-SHORAD Increment 4 must follow a modular open systems architecture for hardware and software so third-party upgrades can be added over time, combining mission-tailorable active and passive sensors, kinetic and non-kinetic effectors, and electronic warfare tools. The Army wants the system to connect seamlessly with the Integrated Air and Missile Defense Battle Command System for Maneuver (IBCS-M) for early warning and cueing, and to use artificial intelligence and machine learning aids to reduce operator workload.",
+      "The solicitation also places explicit emphasis on avoiding vendor lock through government intellectual property and data rights covering both hardware technical data packages and software source code. Officials wrote that securing diagnostic tools, manuals, and technical data will enable soldiers and organic Army depots to troubleshoot, maintain, and repair the systems independently in the field and at maintenance facilities.",
+      "With solution briefs due February 5, 2027, the Increment 4 competition opens another prototyping lane for prime contractors and nontraditional counter-UAS vendors competing across the Pentagon's short-range air defense portfolio. Readers can compare the revenue and backlog profiles of major U.S. defense primes on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "The objective system is capable of operating from light tactical vehicles (for example, ISV, RCV) as a pallet-based payload, without requiring full integration into the vehicle systems. The pallet may be carried by the vehicle, but it must maintain independent functionality.",
+          "attribution": "U.S. Army M-SHORAD Increment 4 Statement of Objectives",
+          "role": "Cited by DefenseScoop, December 29, 2026"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Core requirements in the U.S. Army M-SHORAD Increment 4 solicitation. Source: DefenseScoop review of Army Statement of Objectives (Dec. 29, 2026).",
+          "headers": [
+            "Requirement Area",
+            "Solicitation Specification",
+            "Operational Purpose"
+          ],
+          "rows": [
+            [
+              "Platform Integration",
+              "Pallet-based payload for ISV, RCV, light tactical vehicles",
+              "Independent operation without heavy-vehicle integration"
+            ],
+            [
+              "Payloads & Architecture",
+              "MOSA: active/passive sensors, kinetic, non-kinetic, EW",
+              "Mission-tailorable counter-UAS and third-party upgrades"
+            ],
+            [
+              "Command & Control",
+              "IBCS-M compatible; AI/ML operator defense aids",
+              "Automated cueing and lower crew workload"
+            ],
+            [
+              "Strategic Mobility",
+              "C-130 transportable, air-droppable, sling-load capable",
+              "Supports joint forcible entry and light infantry ops"
+            ],
+            [
+              "IP & Sustainment",
+              "Government hardware TDP, source code, right-to-repair",
+              "Prevents vendor lock; enables organic depot repair"
+            ],
+            [
+              "Contract Mechanism",
+              "Other Transaction Authority (OTA) prototype awards",
+              "Rapid fielding of one or more prototype systems"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "M-SHORAD Increment 4 Acquisition Milestones",
+          "items": [
+            {
+              "date": "Dec. 29, 2026",
+              "title": "Army Call for Solutions reported",
+              "detail": "Solicitation and statement of objectives posted for vehicle-agnostic counter-UAS pallet payload."
+            },
+            {
+              "date": "Feb. 5, 2027",
+              "title": "Industry solution briefs due",
+              "detail": "Deadline for prime and nontraditional defense vendors to submit prototype proposals."
+            },
+            {
+              "date": "2027",
+              "title": "OTA prototype awards planned",
+              "detail": "Army plans one or more Other Transaction Authority prototype projects for light maneuver forces."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DefenseScoop: Army issues solicitation for drone-killing M-SHORAD Increment 4 capability (Dec. 29, 2026)",
+        "url": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/"
+      }
+    ]
+  },
+  {
+    "slug": "south-korea-adds-aerospace-to-national-growth-fund-priority-sectors",
+    "title": "South Korea Adds Aerospace to National Growth Fund's 14 Priority Sectors",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-29T17:30:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imageAlt": "Seoul and the Korean Peninsula photographed at night from the International Space Station by NASA astronauts",
+    "excerpt": "South Korea's Cabinet approved a Korea Development Bank Act decree revision on Dec. 29 adding aerospace and quantum to the National Growth Fund, expanding eligible sectors from 12 to 14 in January 2027.",
+    "keyTakeaways": [
+      "South Korea's Cabinet passed a revision to the Korea Development Bank Act enforcement decree on Dec. 29, adding aerospace and quantum to the National Growth Fund's Advanced Strategic Industry Fund.",
+      "The change expands the fund's eligible strategic industries from 12 to 14 when it takes effect in early January 2027, covering aircraft, launch vehicles, satellites, components, and applied space services.",
+      "The Financial Services Commission cited forecasts showing the global aerospace market expanding from 1,730 trillion won ($1.19 trillion) in 2024 to more than 2,500 trillion won ($1.71 trillion) by 2035."
+    ],
+    "body": [
+      "South Korea's Cabinet approved a revision to the enforcement decree of the Korea Development Bank Act on December 29, formally adding the aerospace and quantum sectors to the list of industries eligible for financing from the National Growth Fund's Advanced Strategic Industry Fund. Announced by the Financial Services Commission (FSC) and reported by BusinessKorea, the amended decree will be promulgated and take effect in early January 2027.",
+      "The update widens the fund's mandate from 12 to 14 advanced strategic sectors, placing aerospace and quantum alongside established national priorities such as artificial intelligence, semiconductors, and displays. Both newly added sectors are part of Seoul's 'seven SEED projects' initiative designed to cultivate long-term industrial growth engines over the next 10 to 20 years.",
+      "Under the revised decree, eligibility extends to companies operating under South Korea's Aerospace Industry Development Promotion Act. That brings manufacturers of aircraft, launch vehicles, satellites, and related materials, parts, and equipment, as well as downstream applied service providers, into the pool of firms that can tap state-backed growth financing.",
+      "In explaining the expansion, the FSC pointed to the shift in space technology development and commercialization from public agencies toward private companies, saying the fund is meant to help South Korea establish a private-led aerospace ecosystem early. Regulators cited market projections estimating that the global aerospace sector will grow from 1,730 trillion won ($1.19 trillion) in 2024 to more than 2,500 trillion won ($1.71 trillion) by 2035.",
+      "Alongside aerospace, the Cabinet added quantum computing, quantum communications, and quantum sensing hardware, component, and software firms covered by the Quantum Science and Technology and Quantum Industry Promotion Act. The FSC noted that the global quantum market is forecast to rise from $5.2 billion in 2024 to $97 billion by 2035, underscoring the urgency of funding post-quantum cryptography and commercial demonstrations.",
+      "With the decree taking effect in early January 2027, Korean launch vehicle developers, satellite builders, and aerospace suppliers gain direct access to state-backed capital as competition intensifies across Asian and global space markets. Readers can track international launch activity and vehicle capabilities on the AerospaceQuant Launch Manifest and Launch Vehicles pages."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "New sectors added to South Korea's National Growth Fund under the Dec. 29, 2026 KDB Act decree revision. Source: Financial Services Commission via BusinessKorea.",
+          "headers": [
+            "Added Sector",
+            "Statutory Basis",
+            "Eligible Companies",
+            "2024 Global Market",
+            "2035 Forecast"
+          ],
+          "rows": [
+            [
+              "Aerospace",
+              "Aerospace Industry Development Promotion Act",
+              "Aircraft, launch vehicles, satellites, parts/materials, applied services",
+              "$1.19T (KRW 1,730T)",
+              "$1.71T+ (KRW 2,500T+)"
+            ],
+            [
+              "Quantum",
+              "Quantum Science & Industry Promotion Act",
+              "Quantum computing, comms, sensing hardware, parts, software",
+              "$5.2B",
+              "$97.0B"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "Global Aerospace Market Forecast Cited by South Korea's FSC ($ Trillions)",
+          "categories": [
+            "2024",
+            "2035 Forecast"
+          ],
+          "series": [
+            {
+              "name": "Global Aerospace Market ($T)",
+              "data": [
+                1.19,
+                1.71
+              ]
+            }
+          ],
+          "y_axis_format": "${value}T",
+          "footnote": "USD figures cited by South Korea's Financial Services Commission (1,730 trillion won in 2024 to more than 2,500 trillion won by 2035), reported by BusinessKorea on Dec. 29, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "National Growth Fund Aerospace Expansion Timeline",
+          "items": [
+            {
+              "date": "Dec. 29, 2026",
+              "title": "Cabinet approves KDB Act decree revision",
+              "detail": "Adds aerospace and quantum to the Advanced Strategic Industry Fund, widening scope from 12 to 14 sectors."
+            },
+            {
+              "date": "Early Jan. 2027",
+              "title": "Revised enforcement decree takes effect",
+              "detail": "Korean launch, satellite, aircraft, and quantum firms become eligible for National Growth Fund financing."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "BusinessKorea: National Growth Fund to Expand Investments into Aerospace and Quantum Sectors in 2027 (Dec. 29, 2026)",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284905"
+      }
+    ],
+    "image": "/images/south-korea-adds-aerospace-to-national-growth-fund-priority-sectors.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss073e0003716"
+  },
+  {
+    "slug": "belgium-clears-first-10-f-16-fighter-jets-for-ukraine-transfer",
+    "title": "Belgium Clears First 10 F-16 Fighter Jets for Ukraine After U.S. Sign-Off",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-29T17:29:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/belgium-clears-first-10-f-16-fighter-jets-for-ukraine-transfer.jpg",
+    "imageAlt": "Belgian Air Force F-16 Fighting Falcon aircraft in flight during an international air show",
+    "imageCredit": "Wikimedia Commons (CC BY 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Belgian_Air_Force_General_Dynamics_F-16BM_Fighting_Falcon_FB-24_Royal_International_Air_Tattoo_2025_01.jpg",
+    "excerpt": "Belgian Defense Minister Theo Francken approved the transfer of 10 F-16 fighter jets to Ukraine, including six flyable aircraft and four for spare parts, after Washington cleared 12 jets.",
+    "keyTakeaways": [
+      "Belgian Defense Minister Theo Francken signed off on transferring Belgium's first 10 F-16 fighter jets to Ukraine, with six aircraft airworthy and four designated to be stripped for spare parts.",
+      "The move follows U.S. authorization in early December clearing Belgium to transfer 12 F-16s, with the final two aircraft from that batch scheduled for delivery in 2027.",
+      "Belgium initially pledged 30 F-16s in May 2024 and later committed all 53 jets as it transitions to Lockheed Martin F-35s, with deliveries expected to conclude by the end of 2029."
+    ],
+    "body": [
+      "Belgium has formally approved the transfer of its first 10 F-16 fighter jets to Ukraine after securing U.S. re-export clearance, Defence Industry Europe reported on December 28. Defense Minister Theo Francken signed off on the 10-aircraft batch, which includes six flyable fighters and four airframes that will be dismantled for spare parts to sustain Ukraine's active F-16 fleet.",
+      "The approval marks Belgium's first actual handover more than two years after Brussels initially pledged 30 F-16s in May 2024 and later committed to transfer all 53 of its retiring jets. Because the fighters are U.S.-built Lockheed Martin aircraft, the handover required Washington's sign-off, which cleared Belgium in early December to send 12 F-16s; the remaining two aircraft from that U.S.-approved tranche are scheduled to head to Ukraine in 2027.",
+      "Belgium's transfers are paced by its own fleet transition from aging F-16s to new F-35A Lightning II fighters, with the broader handover of Belgian F-16s projected to wrap up by the end of 2029. The four non-flyable airframes in the initial 10-jet tranche address an acute sustainment bottleneck across Ukraine's F-16 force.",
+      "Alongside donating aircraft, Belgium serves as a primary maintenance hub for Ukraine's Western fighters, with around 20 Ukrainian F-16s undergoing repair at Belgian aerospace firm Sabena Engineering. Ukrainian President Volodymyr Zelensky has said roughly half of Ukraine's F-16 fleet is abroad for maintenance and repairs at any given time, as global shortages of older F-16 spare parts and engines slow turnaround times.",
+      "Belgium is the fourth European NATO member to commit F-16s to Kyiv, joining the Netherlands, Denmark, and Norway. The Netherlands completed delivery of its 24 pledged jets across 2024 and 2025, Norway delivered its six promised aircraft over the same period, and Denmark pledged 19 jets with its first deliveries arriving in February 2025.",
+      "As European allies retire legacy fourth-generation fleets in favor of F-35 production lines, spare-parts cannibalization and depot capacity have become central constraints for Ukraine's air defense operations. Readers can track Lockheed Martin's defense backlog and revenue figures on the AerospaceQuant Defense Primes page."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "European F-16 pledges and delivery status for Ukraine. Source: Defence Industry Europe (Dec. 28, 2026).",
+          "headers": [
+            "Donor Nation",
+            "Total Pledged",
+            "Current Status",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Belgium",
+              "53 (up from 30)",
+              "10 approved (6 flyable, 4 spares)",
+              "U.S. cleared 12; 2 due in 2027; full handover by end-2029"
+            ],
+            [
+              "Netherlands",
+              "24",
+              "24 delivered",
+              "Deliveries completed in 2024 and 2025"
+            ],
+            [
+              "Denmark",
+              "19",
+              "Deliveries underway since Feb. 2025",
+              "Exact count arrived not publicly confirmed"
+            ],
+            [
+              "Norway",
+              "6",
+              "6 delivered",
+              "Delivered in 2024 and 2025; operational status mixed"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "European NATO F-16 Fighter Jet Pledges to Ukraine (Aircraft)",
+          "categories": [
+            "Belgium",
+            "Netherlands",
+            "Denmark",
+            "Norway"
+          ],
+          "series": [
+            {
+              "name": "Pledged F-16 Aircraft",
+              "data": [
+                53,
+                24,
+                19,
+                6
+              ]
+            }
+          ],
+          "footnote": "Total aircraft pledged by each European F-16 coalition donor as reported by Defence Industry Europe on Dec. 28, 2026. Belgium's initial 10-jet transfer includes 6 flyable aircraft and 4 for spare parts."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Industry Europe: Belgium will send its first 10 F-16 fighter jets to Ukraine after getting U.S. approval (Dec. 28, 2026)",
+        "url": "https://defence-industry.eu/belgium-will-send-its-first-10-f-16-fighter-jets-to-ukraine-after-getting-u-s-approval/"
+      }
+    ]
+  },
+  {
     "slug": "spacex-drops-fcc-delay-request-on-telesat-295-satellite-lightspeed",
     "title": "SpaceX Drops FCC Objection to Telesat's 295-Satellite Lightspeed Plan",
     "category": "Satellites & Orbital Ops",
