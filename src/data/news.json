@@ -1,5 +1,89 @@
 [
   {
+    "slug": "spacex-files-fcc-application-for-605-satellite-lunarlink-moon-network",
+    "title": "SpaceX Files FCC Application for 605-Satellite Lunarlink Moon Network",
+    "category": "Satellites & Orbital Ops",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "excerpt": "SpaceX asked the FCC on Dec. 28 to license Lunarlink, 288 satellites in lunar orbit and 317 in cislunar space. The filing is not yet accepted and was listed as Pending Payment.",
+    "keyTakeaways": [
+      "SpaceX filed FCC application SAT-LOA-20261228-00510 on Monday, Dec. 28, 2026, for Lunarlink, a 605-satellite network with 288 satellites in lunar orbit and 317 in cislunar space.",
+      "The FCC has yet to accept the application for filing and open it to public comment; on Tuesday evening its site listed the status as Pending Payment, The Next Web reported.",
+      "Each satellite would weigh about 2.5 tonnes, last five years and need Starship to launch; SpaceX has disclosed no launch date or cost."
+    ],
+    "body": [
+      "SpaceX asked the Federal Communications Commission on Monday, December 28, 2026, for permission to launch Lunarlink, a 605-satellite network to connect people, rovers and spacecraft on the Moon and on the way there, according to the filing, as reported by The Next Web, which checked the FCC docket. The application, file number SAT-LOA-20261228-00510 in the FCC's International Communications Filing System, has not yet been accepted for filing. The FCC still has to accept it and open it to public comment before it can rule, and on Tuesday evening the docket listed its status as \"Pending Payment,\" The Next Web reported.",
+      "The network has two parts. 288 satellites would circle the Moon to serve the surface. Excerpts of the application published by the Behind the Black blog say SpaceX plans up to ten shells in circular lunar orbits between 300 and 1,800 km, at 50 to 90 degrees inclination, plus one shell below 300 km with up to ten satellites used only for high-resolution imaging.",
+      "The other 317 satellites would fly in cislunar space, including Earth-Moon cycler orbits, distant retrograde orbits around the Moon and the Earth-Moon Lagrange points L1, L2, L4 and L5. They would keep crews on Starship and other spacecraft connected in transit, with lasers carrying most traffic to Starlink satellites already in Earth orbit. The satellites would also carry cameras for near-live surface imagery and offer a positioning service similar to GPS.",
+      "SpaceX told the FCC it would work with NASA so that Lunarlink fits with other planned lunar missions, The Next Web reported. The company has pitched a shared network as a way to cut the cost of operating on the Moon.",
+      "Lunarlink would dwarf the lunar networks now planned. ESA's Moonlight program has five satellites, one for communications and four for navigation, and when ESA launched it in 2024 it expected initial operations by the end of 2028 and full operations by 2030. Intuitive Machines is building a five-satellite network under a NASA contract. By AerospaceQuant's calculation, Lunarlink's 605 satellites are 121 times either count.",
+      "The filing leaves large gaps. SpaceX has given no launch date and no cost. Each satellite would weigh about 2.5 tonnes and last about five years, so the network would need regular replacement, and every satellite would need Starship, which is still in testing even after SpaceX caught both stages on Flight 16 earlier this month. The filing follows the FCC Space Bureau's November 25 approval of SpaceX's Starmind system of up to one million orbital data center satellites, which environmental groups have asked the full Commission to overturn.",
+      "The next step is procedural. Once the FCC accepts the application, it would place it on public notice and open a comment period. The FCC's updated fee schedule, published December 28, sets non-geostationary constellation applications at $18,770 from January 27, 2027; the docket does not show which fee applies to this filing."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Planned lunar communications networks (sources: SpaceX FCC filing via The Next Web; ESA Moonlight release, 2024)",
+          "headers": [
+            "Network",
+            "Operator",
+            "Satellites",
+            "Roles",
+            "Timeline"
+          ],
+          "rows": [
+            [
+              "Lunarlink",
+              "SpaceX",
+              "605 (288 lunar orbit, 317 cislunar)",
+              "Comms, positioning, surface imagery",
+              "Not disclosed"
+            ],
+            [
+              "Moonlight",
+              "ESA",
+              "5 (1 comms, 4 navigation)",
+              "Comms and navigation",
+              "Initial ops end-2028, full 2030"
+            ],
+            [
+              "Lunar data relay",
+              "Intuitive Machines (NASA contract)",
+              "5",
+              "Data relay",
+              "Not stated in sources"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FCC ICFS application summary, SpaceX Lunarlink, SAT-LOA-20261228-00510 (filed Dec. 28, 2026)",
+        "url": "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261228-00510"
+      },
+      {
+        "label": "The Next Web: SpaceX wants to build a 605-satellite Starlink for the Moon (Dec. 29, 2026)",
+        "url": "https://thenextweb.com/news/spacex-lunarlink-moon-satellite-network-605-fcc"
+      },
+      {
+        "label": "Behind the Black: SpaceX submits FCC application to build Lunarlink (application excerpts, Dec. 29, 2026)",
+        "url": "https://behindtheblack.com/behind-the-black/points-of-information/spacex-submits-fcc-application-to-build-lunarlink-a-605-satellite-constellation-circling-the-moon/"
+      },
+      {
+        "label": "ESA: ESA launches Moonlight to establish lunar communications and navigation infrastructure (N 60-2024)",
+        "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_launches_Moonlight_to_establish_lunar_communications_and_navigation_infrastructure"
+      }
+    ],
+    "imagePrompt": "Photorealistic view from deep space of a ring of small boxy communications satellites with flat solar panels orbiting the gray cratered Moon, faint thin laser beams linking them, distant blue Earth crescent in the black background, no text, no logos",
+    "imageAlt": "Illustration of a constellation of communications satellites orbiting the Moon with laser links and Earth in the distance",
+    "publishedAt": "2026-12-29T18:42:00Z",
+    "updatedAt": "2026-12-29T18:42:00Z",
+    "image": "/images/spacex-files-fcc-application-for-605-satellite-lunarlink-moon-network-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "white-house-releases-2026-national-space-security-strategy",
     "title": "White House Releases Space Security Strategy With 90-Day Agency Deadline",
     "category": "Space Business & Policy",
