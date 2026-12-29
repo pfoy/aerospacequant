@@ -1,5 +1,385 @@
 [
   {
+    "slug": "chinas-micro-jet-curbs-limit-ukraine-drone-makers-to-20-unit-orders",
+    "title": "China's Micro Jet Curbs Limit Ukraine Drone Makers to 20-Unit Orders",
+    "category": "Space Business & Policy",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T08:33:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Export Controls",
+      "China",
+      "Ukraine",
+      "Micro Jet Engines",
+      "Interceptor Drones",
+      "Defense Supply Chain"
+    ],
+    "image": "/images/chinas-micro-jet-curbs-limit-ukraine-drone-makers-to-20-unit-orders.jpg",
+    "imageCredit": "Hunini / Wikimedia Commons (CC BY-SA 4.0)",
+    "imageAlt": "Cutaway detail of a compact Kawasaki KJ14 miniature turbojet engine showing internal compressor and turbine stages",
+    "excerpt": "China's Nov. 18 export controls on miniature turbojet engines have capped Ukrainian drone makers at 3-to-20-unit batches while Russian buyers still secure larger volumes, FT reported.",
+    "keyTakeaways": [
+      "China's Nov. 18 Commerce Ministry export controls on miniature jet engines have restricted Ukrainian drone makers to batches of three to 20 units, the Financial Times reported Dec. 24.",
+      "TAF Industries founder Oleksandr Yakovenko said Chinese customs halts 1,000-unit Ukrainian orders and suppliers increasingly reject European payments, while Russia accesses larger volumes.",
+      "Jet-powered strike drones such as Russia's Geran-4 and Geran-5 fly at 400 to 600 km/h versus 180 to 260 km/h for propeller drones, forcing Ukraine to seek thousands of micro turbines for interceptors."
+    ],
+    "body": [
+      "China's November export controls on miniature jet engines have left Ukrainian defense manufacturers able to buy only small batches of three to 20 units while Russian buyers continue receiving much larger quantities, the Financial Times reported on Dec. 24, as cited by Meduza and Clash Report. The reporting drew on two senior executives at Ukrainian defense manufacturers and several Ukrainian officials.",
+      "China's Ministry of Commerce put the tightened dual-use licensing rules into effect on Nov. 18, 2026, covering micro turbojet engines originally designed for model aircraft alongside UAV radio modules, heavy brushless motors, and speed controllers, the Kyiv Independent reported on Nov. 19. Oleksandr Yakovenko, founder of Ukrainian drone maker TAF Industries, told the Financial Times that Chinese customs stops bulk 1,000-unit orders from Ukrainian buyers while enforcement appears looser along the long China-Russia land border.",
+      "Ukrainian firms attempting to source engines through foreign trading companies also face growing payment friction. According to the Financial Times account carried by Clash Report, Chinese suppliers increasingly refuse orders paid from European countries including Poland, the United Kingdom, and Germany, while remaining more willing to accept payments routed through the United Arab Emirates. Yakovenko said Ukraine needs thousands of micro jet engines for high-speed interceptor drones, but alternative manufacturers in Europe and Taiwan do not yet have sufficient mass-production capacity.",
+      "The bottleneck lands as jet-powered unmanned systems reshape air defense economics. Miniature turbojets power Russian cruise missiles and jet-driven Geran-4 and Geran-5 strike drones, which cruise at 400 to 600 km/h compared with 180 to 260 km/h for older propeller-driven drones, outrunning slower interceptors. Earlier, Ukrainian Prime Minister Serhii Koretskyi told Radio Free Europe/Radio Liberty on Nov. 16 that Russia's capacity to launch jet-powered Shahed-type drones had climbed to up to 6,500 in November, roughly a 12-fold jump from 530 in August.",
+      "Kyiv had initially welcomed Beijing's rules: Ukraine's Presidential Commissioner for Sanctions Policy, Vladyslav Vlasiuk, publicly thanked China in November after sharing intelligence on Chinese components recovered from Russian weapons. China's Foreign Ministry said Beijing strictly regulates dual-use goods to prevent non-peaceful use, denied supplying lethal weapons to either side, and opposed using war-related information to smear China. Readers tracking Western counter-drone and interceptor procurement can follow our Defense Programs coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "For us it's different. Of course we can buy too, but could only get three, five, 10, or 20 pieces. But if we plan to buy 1,000 pieces, Chinese customs will say 'hold on.'",
+          "attribution": "Oleksandr Yakovenko",
+          "role": "Founder, TAF Industries (Financial Times via Meduza, Dec. 24, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Reported Cruise Speed Envelope: Propeller vs. Jet Strike Drones (km/h)",
+          "categories": [
+            "Propeller strike drones (min)",
+            "Propeller strike drones (max)",
+            "Jet-powered drones (min)",
+            "Jet-powered drones (max)"
+          ],
+          "series": [
+            {
+              "name": "Speed (km/h)",
+              "data": [
+                180,
+                260,
+                400,
+                600
+              ]
+            }
+          ],
+          "footnote": "Source: Financial Times reporting via Clash Report (Dec. 25, 2026), comparing propeller-driven strike drones (180-260 km/h) with jet-powered Geran-4 and Geran-5 models (400-600 km/h)."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Reported Impact of China's Nov. 18 Micro Jet Export Controls",
+          "headers": [
+            "Factor",
+            "Ukraine Impact",
+            "Russia Impact"
+          ],
+          "rows": [
+            [
+              "Order volume",
+              "Small batches of 3, 5, 10, or 20 units",
+              "Larger quantities via land border and intermediaries"
+            ],
+            [
+              "Customs scrutiny",
+              "1,000-unit orders halted by Chinese customs",
+              "Industry cites looser enforcement on cross-border flows"
+            ],
+            [
+              "Payment routing",
+              "Suppliers refuse Poland, UK, Germany payments; UAE preferred",
+              "Alternative intermediary networks and disguised shipments"
+            ],
+            [
+              "Primary platforms",
+              "Fast interceptor drones (400-600 km/h class)",
+              "Geran-4, Geran-5 jet drones and cruise missiles"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://meduza.io/en/news/2026/12/24/china-s-jet-engine-curbs-backfire-on-ukraine-financial-times-reports",
+        "label": "Meduza: China's jet engine curbs backfire on Ukraine, Financial Times reports (Dec. 24, 2026)"
+      },
+      {
+        "url": "https://clashreport.com/world/articles/china-s-mini-jet-engine-curbs-hit-ukraine-s-drone-makers-harder-ft-says-9w67uirbvh4",
+        "label": "Clash Report: China's Mini Jet Engine Curbs Hit Ukraine's Drone Makers Harder, FT Says (Dec. 25, 2026)"
+      },
+      {
+        "url": "https://kyivindependent.com/china-tightens-export-controls-on-components-for-russian-drones/",
+        "label": "The Kyiv Independent: China tightens export controls on components for Russian drones (Nov. 19, 2026)"
+      }
+    ],
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Detail_of_Kawasaki_KJ14_turbojet_engine_(cutaway_model)_in_KHI_booth_of_JA2024_at_Tokyo_Big_Sight_October_19,_2024_01.jpg"
+  },
+  {
+    "slug": "turkey-targets-four-of-ten-foreign-built-warships-in-us-navy-talks",
+    "title": "Turkey Targets Four of Ten Foreign-Built Warships in U.S. Navy Talks",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T08:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "U.S. Navy",
+      "Turkey",
+      "Naval Shipbuilding",
+      "DESAN Shipyard",
+      "Frigates",
+      "Defense Industry"
+    ],
+    "image": "/images/turkey-targets-four-of-ten-foreign-built-warships-in-us-navy-talks.jpg",
+    "imageCredit": "U.S. Navy (Public Domain via Wikimedia Commons)",
+    "imageAlt": "U.S. Navy guided-missile destroyer USS Arleigh Burke (DDG 51) underway in the Mediterranean Sea",
+    "excerpt": "Ankara is in ministry-to-ministry talks with the Pentagon to build at least four of 10 warships the U.S. plans to order abroad under its Aug. 13 shipbuilding memorandum.",
+    "keyTakeaways": [
+      "Turkey aims to construct at least four of the 10 warships the United States plans to order from foreign shipyards as bilateral defense talks continue, Türkiye Today reported Dec. 29.",
+      "Under President Donald Trump's Aug. 13, 2026 memorandum addressing U.S. Navy yard bottlenecks, foreign shipbuilders may build the first two ships of a class abroad if they invest in U.S. yards for follow-on hulls.",
+      "Istanbul-based DESAN Shipyard and U.S. partner East Coast Repair are jointly pursuing a U.S. Navy frigate contract with the first two hulls built in Turkey and subsequent vessels in the United States."
+    ],
+    "body": [
+      "Turkey aims to build at least four of the 10 warships the United States plans to have constructed abroad, with Ankara's National Defense Ministry and the Pentagon holding talks to turn the proposal into concrete naval projects, Türkiye Today reported on Dec. 29.",
+      "The ministry-level discussions follow a Nov. 30, 2026 meeting at the Pentagon between Turkish Defense Minister Yasar Guler and U.S. Defense Secretary Pete Hegseth, Turkish Minute reported on Dec. 24, citing the ANKA news agency. Guler told Turkey's parliament on Dec. 8 that Washington had responded positively to Ankara's shipbuilding proposal, and Turkey's defense ministry confirmed last week that talks with U.S. counterparts would continue.",
+      "Washington's opening to allied yards stems from an Aug. 13, 2026 presidential memorandum issued by President Donald Trump to tackle delays and capacity shortages across U.S. naval shipyards. Under that policy framework, foreign shipbuilders may construct the first two vessels of a warship class abroad provided they invest in U.S. shipyards and shift subsequent hull construction to the United States.",
+      "Under the concept outlined by Türkiye Today, Turkish shipyards would fabricate the hulls and core platforms while Turkish defense companies supply selected equipment and subsystems, with private yards participating under National Defense Ministry coordination. On the commercial side, Istanbul-based DESAN Shipyard and U.S.-based East Coast Repair have already announced a joint bid for a U.S. Navy frigate contract proposing to build the first two frigates in Turkey and follow-on ships in the United States.",
+      "No formal U.S. contract has been signed, and the Pentagon is still evaluating the proposal and its regulatory requirements. Turkey has expanded its naval export footprint in recent years with warship programs for Pakistan, Ukraine, Malaysia, and Portugal. Readers comparing major U.S. shipbuilders such as HII and General Dynamics can review our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We believe that the cooperation developed towards this end will make significant contributions to Türkiye's shipbuilding industry and the advancement of Türkiye-U.S. defense industry relations.",
+          "attribution": "Turkish Ministry of National Defense",
+          "role": "Official Statement (Türkiye Today, Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "U.S.-Turkey Foreign Warship Construction Talks Overview",
+          "headers": [
+            "Element",
+            "Reported Scope / Status"
+          ],
+          "rows": [
+            [
+              "Ankara's target",
+              "At least 4 of 10 warships the U.S. plans to order abroad"
+            ],
+            [
+              "U.S. policy basis",
+              "Aug. 13, 2026 presidential memo allowing first 2 hulls of a class abroad"
+            ],
+            [
+              "Key diplomatic milestone",
+              "Nov. 30 Pentagon talks (Guler-Hegseth); Dec. 24 ministry confirmation"
+            ],
+            [
+              "Named industry bid",
+              "DESAN Shipyard + East Coast Repair (first 2 frigates in Turkey, rest in U.S.)"
+            ],
+            [
+              "Current status",
+              "Under Pentagon assessment; no formal contract awarded yet"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.turkiyetoday.com/nation/turkiye-aims-to-build-4-of-10-warships-us-plans-to-order-abroad-3235474",
+        "label": "Türkiye Today: Türkiye aims to build 4 of 10 warships US plans to order abroad (Dec. 29, 2026)"
+      },
+      {
+        "url": "https://www.turkishminute.com/2026/12/24/turkey-says-defense-ministries-will-pursue-talks-on-building-us-warships/",
+        "label": "Turkish Minute: Turkey says defense ministries will pursue talks on building US warships (Dec. 24, 2026)"
+      }
+    ],
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:USS_Arleigh_Burke_(DDG_51)_steams_through_the_Mediterranean_Sea.jpg"
+  },
+  {
+    "slug": "air-force-reactivates-394th-bomb-squadron-for-b-21-raider-training",
+    "title": "Air Force Reactivates 394th Bomb Squadron for B-21 Raider Training",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T08:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "B-21 Raider",
+      "U.S. Air Force",
+      "Northrop Grumman",
+      "Ellsworth AFB",
+      "394th Bomb Squadron",
+      "Stealth Bomber"
+    ],
+    "image": "/images/air-force-reactivates-394th-bomb-squadron-for-b-21-raider-training.jpg",
+    "imageCredit": "U.S. Air Force (Public Domain via Wikimedia Commons)",
+    "imageAlt": "U.S. Air Force B-21 Raider stealth bomber flying in formation during aerial refueling operations",
+    "excerpt": "The U.S. Air Force stood up the 394th Bomb Squadron under the 28th Bomb Wing at Ellsworth AFB to build formal crew and maintainer training ahead of 2027 B-21 deliveries.",
+    "keyTakeaways": [
+      "The U.S. Air Force reactivated the 394th Bomb Squadron at Ellsworth Air Force Base, South Dakota, under the 28th Bomb Wing to serve as the B-21 Raider Formal Training Unit.",
+      "Lt. Col. Matthew Small assumed command during a Dec. 11 ceremony announced on Dec. 23, with Northrop Grumman tracking the first operational B-21 arrival at Ellsworth in 2027.",
+      "The standup follows two major fall 2026 milestones: a new Plant 42 final assembly line projected to boost annual B-21 output 25% and the bomber's first conventional weapon release in November."
+    ],
+    "body": [
+      "The U.S. Air Force has reactivated the 394th Bomb Squadron at Ellsworth Air Force Base, South Dakota, to serve as the Formal Training Unit for the Northrop Grumman B-21 Raider stealth bomber ahead of the aircraft's planned 2027 operational arrival, The Defense Post and The Aviationist reported, citing an official Dec. 23 release from the 28th Bomb Wing.",
+      "During an activation and assumption of command ceremony on Dec. 11 overseen by 28th Bomb Wing commander Col. Erick Lord, Lt. Col. Matthew Small took command of the revived squadron. Ellsworth AFB is designated as both the Air Force's first B-21 main operating base and the home of the bomber's formal training school, which will establish training standards for pilots, maintainers, and support airmen while the base continues flying B-1B Lancer bombers.",
+      "The Air Force said it is pairing the squadron standup with new training technology intended to improve readiness while lowering training costs for Raider aircrews and maintenance teams. According to The Aviationist, the service is also evaluating a two-person crew split of one pilot and one Weapons System Operator rather than the two-pilot cockpit used on the B-2 Spirit.",
+      "The training milestone caps an active autumn for the B-21 test and production enterprise. In October 2026, the Air Force and prime contractor Northrop Grumman opened a new final assembly line at Air Force Plant 42 in Palmdale, California, projected to support a 25% increase in annual B-21 production. In November, the bomber demonstrated its first conventional weapon release during a test sortie from Edwards Air Force Base, California, where two B-21 test aircraft now fly with the Raider Combined Test Force.",
+      "Originally formed in May 1917 as the 4th Aero Squadron, the 394th flew B-17 and B-24 heavy bombers across the Pacific during World War II and later served as the 394th Combat Training Squadron at Whiteman Air Force Base, Missouri, training B-2 Spirit aircrews from 1996 until its inactivation in April 2018. Under the Air Force's long-term bomber roadmap, the sixth-generation B-21 and the modernized B-52J will form a two-bomber fleet as the B-1B and B-2 retire. Readers tracking Northrop Grumman's defense revenue and backlog can review our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "It will be the unit's core role as the focal point of training that will provide America with the foundation of B-21 combat power.",
+          "attribution": "Lt. Col. Matthew Small",
+          "role": "Commander, 394th Bomb Squadron (The Defense Post, Dec. 24, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "B-21 Raider Test, Production, and Training Milestones",
+          "items": [
+            {
+              "date": "Sept. 11, 2025",
+              "title": "Second B-21 test aircraft reaches Edwards AFB",
+              "detail": "Second flight-test bomber joined the Raider Combined Test Force to expand mission-systems and weapons testing."
+            },
+            {
+              "date": "Oct. 2026",
+              "title": "New Palmdale final assembly line opens",
+              "detail": "USAF and Northrop Grumman inaugurated a Plant 42 line projected to support a 25% increase in annual production."
+            },
+            {
+              "date": "Nov. 2026",
+              "title": "First conventional weapon release demonstrated",
+              "detail": "B-21 test fleet completed its first conventional weapon release sortie from Edwards AFB, California."
+            },
+            {
+              "date": "Dec. 11, 2026",
+              "title": "394th Bomb Squadron reactivated at Ellsworth",
+              "detail": "Lt. Col. Matthew Small assumed command of the B-21 Formal Training Unit under the 28th Bomb Wing (announced Dec. 23)."
+            },
+            {
+              "date": "2027 Target",
+              "title": "First operational B-21 arrival at Ellsworth AFB",
+              "detail": "Northrop Grumman says the first operational Raider remains on track for delivery to Ellsworth in 2027."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://thedefensepost.com/2026/12/24/us-bomb-squadron-b-21/",
+        "label": "The Defense Post: US Air Force Revives Bomb Squadron to Train B-21 Raider Crews (Dec. 24, 2026)"
+      },
+      {
+        "url": "https://theaviationist.com/2026/12/27/394th-bomb-squadron-b-21-training/",
+        "label": "The Aviationist: USAF Reactivates 394th Bomb Squadron at Ellsworth AFB to Support B-21 Training (Dec. 27, 2026)"
+      }
+    ],
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:B-21_Raider_Refueling.jpg"
+  },
+  {
+    "slug": "starlink-mobile-reaches-iphones-in-kazakhstan-after-3-5m-connections",
+    "title": "Starlink Mobile Reaches iPhones in Kazakhstan After 3.5M Connections",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T08:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Starlink Mobile",
+      "SpaceX",
+      "Direct-to-Cell",
+      "Beeline Kazakhstan",
+      "VEON",
+      "Kazakhstan",
+      "LEO Satcom"
+    ],
+    "image": "/images/starlink-mobile-reaches-iphones-in-kazakhstan-after-3-5m-connections.jpg",
+    "imageCredit": "NASA / Johnson Space Center (Public Domain)",
+    "imageAlt": "Lake Balkhash and the arid Kazakh steppe photographed from the International Space Station in low-Earth orbit",
+    "excerpt": "Beeline Kazakhstan and the Ministry of Artificial Intelligence and Digital Development expanded Starlink Direct-to-Cell to iPhone 13 and newer models after 3.5 million connections.",
+    "keyTakeaways": [
+      "Starlink Mobile Direct-to-Cell launched for iPhone 13 and newer models running iOS 27.3 on Beeline Kazakhstan's network on Dec. 29, 2026.",
+      "Since its September 2026 Android debut in Kazakhstan, the satellite-to-phone service has logged 3.5 million satellite connections and about 200,000 activations in the Janymda app.",
+      "Beeline Kazakhstan is offering a free promotional package through January 31, 2027, that includes unlimited satellite internet access and 10 SMS messages."
+    ],
+    "body": [
+      "Starlink Mobile's Direct-to-Cell satellite service expanded to iPhone users in Kazakhstan on Dec. 29, 2026, widening commercial smartphone access to low-Earth-orbit connectivity after logging 3.5 million satellite connections since its September debut, Qazinform News Agency reported, citing Kazakhstan's Ministry of Artificial Intelligence and Digital Development.",
+      "Under the rollout with Beeline Kazakhstan, a majority-owned subsidiary of VEON Ltd., subscribers using iPhone 13 or newer models running iOS 27.3 can now connect directly to Starlink's orbital constellation in cellular dead zones without external antennas, specialized satellite handsets, or SIM card replacements. The service already supported compatible Android handsets following its commercial launch in late September 2026 and has recorded around 200,000 activations through Beeline's Janymda app.",
+      "Kazakhstan's Ministry of Artificial Intelligence and Digital Development said subscribers can activate the Starlink Mobile package free of charge through January 31, 2027, receiving unlimited satellite internet access and 10 SMS messages. To enable the link, iPhone users must install iOS 27.3, accept updated carrier settings, and turn on the package inside Janymda, giving access to messaging apps, navigation maps, web browsers, and SMS when terrestrial towers are out of reach.",
+      "The expansion builds on a bilateral framework first reached during President Kassym-Jomart Tokayev's official visit to the United States in autumn 2025. The ministry, Beeline Kazakhstan, and Starlink signed a memorandum of cooperation in November 2025 and completed practical field tests in December 2025 before launching Central Asia's first commercial Direct-to-Cell service on Sept. 28-29, 2026.",
+      "Beeline Kazakhstan serves 11.8 million mobile subscribers across one of the world's largest countries by land area, where sparse highway and rural coverage has long constrained terrestrial tower economics. According to VEON's Sept. 29 launch release, Starlink Mobile operates 650 launched Direct-to-Cell satellites in low-Earth orbit linked across the broader Starlink network via optical inter-satellite lasers. Readers tracking low-Earth-orbit constellation geometry and satellite radio link margins can explore our Satellites tracker and Satellite Link Budget Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Given Kazakhstan's geographical characteristics, access to connectivity is not only a matter of digitalization but also one of public safety. Our goal is to ensure that people can stay connected regardless of their location, share their whereabouts with loved ones, or seek assistance. DTC technology allows us to steadily narrow the digital divide and provide connectivity where deploying traditional infrastructure is challenging.",
+          "attribution": "Zhaslan Madiyev",
+          "role": "Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development, Kazakhstan (Qazinform, Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Starlink Mobile Direct-to-Cell Rollout in Kazakhstan",
+          "headers": [
+            "Metric / Parameter",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Local carrier partner",
+              "Beeline Kazakhstan (VEON Group, 11.8M mobile customers)"
+            ],
+            [
+              "Commercial debut",
+              "Sept. 28-29, 2026 (Android); Dec. 29, 2026 (iPhone)"
+            ],
+            [
+              "iPhone requirement",
+              "iPhone 13 or newer running iOS 27.3 + Janymda app"
+            ],
+            [
+              "Usage to date",
+              "3.5 million satellite connections; ~200,000 activations"
+            ],
+            [
+              "Promotional terms",
+              "Free through Jan. 31, 2027 (unlimited satellite data + 10 SMS)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://qazinform.com/news/starlink-mobile-officially-launches-for-iphones-in-kazakhstan-c21bd1",
+        "label": "Qazinform News Agency: Starlink Mobile officially launches for iPhones in Kazakhstan (Dec. 29, 2026)"
+      },
+      {
+        "url": "https://www.gov.kz/org/maidd/press/news/details/1299787?lang=en",
+        "label": "Ministry of Artificial Intelligence and Digital Development of Kazakhstan: Starlink Mobile (Direct to Cell) Launch Release (Sept. 28, 2026)"
+      },
+      {
+        "url": "https://www.veon.com/newsroom/press-releases/veons-beeline-kazakhstan-becomes-first-operator-in-country-to-launch-starlinks-satellite-to-mobile-service",
+        "label": "VEON Ltd.: Beeline Kazakhstan Launches Starlink Satellite to Mobile Service (Sept. 29, 2026)"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/iss071e462185"
+  },
+  {
     "slug": "canada-weighs-enlarging-7800-tonne-river-class-destroyer-hulls",
     "title": "Canada Weighs Enlarging 7,800-Tonne River-Class Destroyer Hulls",
     "category": "Defense Programs & Contracts",
