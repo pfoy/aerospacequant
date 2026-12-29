@@ -1,5 +1,426 @@
 [
   {
+    "slug": "pentagon-11-7b-elite-8-drone-plan-lacks-congressional-funding",
+    "title": "Pentagon's $11.7B Elite Eight Drone Plan Lacks Congressional Approval",
+    "category": "Defense Programs & Contracts",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "excerpt": "Defense Secretary Pete Hegseth's $11.7B Drone Dominance expansion into eight categories lacks Congressional funding, leaving contractors cautious ahead of the March 19 stopgap deadline.",
+    "keyTakeaways": [
+      "Defense Secretary Pete Hegseth's Dec. 15 Elite Eight expansion puts an $11.7B price tag across eight unmanned product lines, led by $4.9B for counter-drone systems, Fortune reported Dec. 29.",
+      "The administration's $54.6B FY27 autonomous warfare request ties all but $1B to a pending reconciliation bill, while a stopgap funding measure running through March 19 blocks most unauthorized new starts.",
+      "Two Drone Dominance gauntlet competitions yielded orders for 30,000 and roughly 60,000 drones, with two more planned in 2027, but smaller manufacturers want sustained multi-month commitments before scaling factories."
+    ],
+    "body": [
+      "Defense Secretary Pete Hegseth's $11.7 billion plan to expand the Pentagon's Drone Dominance program into eight product lines has not been approved by Congress, leaving defense contractors reluctant to build out factory capacity without guaranteed orders, Fortune reported on December 29, 2026.",
+      "Hegseth unveiled the expanded roadmap on December 15 to defense executives in Reston, Virginia, dubbing the eight unmanned categories the \"Elite Eight.\" Originally launched as a roughly $1 billion push to buy low-cost attack drones, the expanded framework spans strike and surveillance aircraft, drone boats, underwater vehicles, and counter-drone defenses, with counter-drone systems representing the largest slice at $4.9 billion based on budget projections reported by Defense News.",
+      "The funding gap centers on Capitol Hill's stalled budget cycle. The federal government is operating under a continuing resolution that expires March 19, 2027 and largely prohibits new programs lacking Congressional authorization. Fortune reported that the administration requested $54.6 billion for its broader autonomous warfare effort in fiscal 2027, with all but $1 billion tied to a reconciliation bill; if that legislation fails, the effort could be left with $1 billion. Hours after Hegseth's December 15 address, the House also voted 212-216 against opening debate on the annual defense policy bill.",
+      "So far, the Pentagon has awarded Drone Dominance contracts through rapid live-fire competitions called gauntlets. The first gauntlet resulted in orders for 30,000 drones and the second led to orders for roughly 60,000, with two additional gauntlets planned for 2027. Industry executives told Breaking Defense that intermittent gauntlet orders do not guarantee long-term factory utilization, with Performance Drone Works CEO James Slider noting that an award for 1,000 drones a month for a year would represent healthy demand and that private equity investors remain cautious without firmer commitments.",
+      "Larger venture-backed firms such as Anduril have invested in manufacturing facilities ahead of signed contracts, while Skydio chief revenue officer Callan Carpenter pointed to strong demand signals including from civilian agencies. Smaller drone makers have less balance-sheet cushion, and observers point to the Biden administration's earlier Replicator initiative, which sought to field thousands of drones by August 2025 using a $300 million reprogramming request and $200 million in fiscal 2024 funds, yet delivered only hundreds by that summer according to the Congressional Research Service.",
+      "Alongside hardware procurement, Hegseth announced in a September 30 speech at Quantico plans to establish a four-star Autonomous Warfare Command by October 2027 to build military career paths for unmanned operations. The immediate test for manufacturers arrives by March 19, when the current stopgap funding expires. Readers can track prime contractor financials and backlogs on AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Pentagon Drone Dominance and FY27 autonomous warfare figures (source: Fortune, Dec. 29, 2026)",
+          "headers": [
+            "Item",
+            "Figure",
+            "Status / Notes"
+          ],
+          "rows": [
+            [
+              "Elite Eight Drone Dominance plan",
+              "$11.7B",
+              "Unapproved by Congress; 8 product lines"
+            ],
+            [
+              "Counter-drone category (largest line)",
+              "$4.9B",
+              "Projected allocation within Elite Eight"
+            ],
+            [
+              "FY27 autonomous warfare request",
+              "$54.6B",
+              "All but $1B tied to reconciliation bill"
+            ],
+            [
+              "Gauntlet 1 and Gauntlet 2 orders",
+              "30,000 / ~60,000 drones",
+              "Two more gauntlets planned in 2027"
+            ],
+            [
+              "Stopgap continuing resolution",
+              "Expires March 19, 2027",
+              "Largely bars unauthorized new starts"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We need to see sustained, normalized demand.",
+          "attribution": "James Slider",
+          "role": "CEO, Performance Drone Works (via Fortune / Breaking Defense)"
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Key Funding and Program Milestones",
+          "items": [
+            {
+              "date": "Dec 15, 2026",
+              "title": "Elite Eight unveiled in Reston, Va.",
+              "detail": "Hegseth outlines $11.7B eight-line expansion; House votes 212-216 against NDAA debate hours later."
+            },
+            {
+              "date": "Mar 19, 2027",
+              "title": "Federal stopgap CR expires",
+              "detail": "Next Congressional deadline to authorize new FY27 drone funding or extend restrictions."
+            },
+            {
+              "date": "2027",
+              "title": "Gauntlets 3 and 4 competitions",
+              "detail": "Two additional live-fire procurement rounds planned following 90,000 combined initial drone orders."
+            },
+            {
+              "date": "Oct 2027",
+              "title": "Autonomous Warfare Command target",
+              "detail": "Pentagon goal to stand up a four-star command dedicated to unmanned warfare."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fortune: Pete Hegseth's $11.7 billion 'Elite 8' drone plan has a problem: Congress hasn't approved the money (Dec. 29, 2026)",
+        "url": "https://fortune.com/2026/12/29/hegseth-elite-8-drone-dominance-funding-manufacturers/"
+      }
+    ],
+    "imagePrompt": "Wide hangar floor at dusk inside a modern aerospace manufacturing facility showing matte-gray fixed-wing tactical autonomous drones and compact interceptors on assembly stands under industrial overhead lights, no text, no logos",
+    "imageAlt": "Autonomous tactical drones staged inside a modern aerospace assembly hangar at dusk",
+    "publishedAt": "2026-12-29T20:28:00Z",
+    "updatedAt": "2026-12-29T20:28:00Z",
+    "image": "/images/pentagon-11-7b-elite-8-drone-plan-lacks-congressional-funding-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "kratos-wins-84-6m-air-force-ceiling-increase-for-bqm-167a-targets",
+    "title": "Kratos Wins $84.6M Air Force Ceiling Boost on BQM-167A Target Drone",
+    "category": "Defense Programs & Contracts",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "excerpt": "The U.S. Air Force raised Kratos's BQM-167A aerial target contract ceiling by $84.6M to $458.7M, covering Lots 22-24 in Sacramento through August 2032.",
+    "keyTakeaways": [
+      "The U.S. Air Force issued an $84.61M modification (P00038 to FA8678-21-D-0001) on Dec. 23, published Dec. 28, raising Kratos's BQM-167A contract ceiling from $374.04M to $458.66M.",
+      "Work covers Lots 22 through 24 production, storage, repairs, logistics, and technical data in Sacramento, California through Aug. 6, 2032, with funds obligated on individual delivery orders.",
+      "FY27 Air Force budget documents request $31.9M for 10 BQM-167A targets, down from 20 in FY26 and 60 in 2024's $79.9M Lot 20 order, with a February 2027 award planned."
+    ],
+    "body": [
+      "The U.S. Air Force has raised the ceiling on its BQM-167A subscale aerial target contract with Kratos Unmanned Aerial Systems by $84,613,612, extending production and support through August 6, 2032, according to a December 28 Pentagon contract announcement reported by Defence Blog and Defense WarRoom.",
+      "Modification P00038 to contract FA8678-21-D-0001, awarded on December 23 by the Air Force Life Cycle Management Center at Eglin Air Force Base, Florida, lifts the contract's cumulative face value by 22.6 percent from $374,043,801 to $458,657,413. No funds were obligated at award; the Air Force will commit money through individual delivery orders covering Lots 22 through 24 production, communications security storage, out-of-warranty repairs, logistics support, ground and flight risk coverage, and technical data performed in Sacramento, California.",
+      "Operated by the 82nd Aerial Targets Squadron at Tyndall Air Force Base, Florida, the carbon-fiber BQM-167A is a 20-foot, rail-launched, jet-powered target drone capable of Mach 0.91 to 0.92 and 9G maneuvers across altitudes from 50 feet to 50,000 feet. Crews recover surviving drones by parachute for refurbishment and reuse during live-fire evaluations of AIM-120, AIM-9X, AIM-260, Patriot PAC-3, and Stinger missiles.",
+      "Near-term annual procurement quantities have tapered even as per-unit costs climbed. In 2019, the Air Force ordered 35 Lot 15 aircraft for $31.9 million, followed by 17 in Lot 19 for $21.7 million in 2023 and 60 in Lot 20 for $79.9 million in September 2024, which introduced Kratos's Gas, Aero, Payload, Power (GAPP) upgrade. Air Force budget documents list 14 targets in fiscal 2025, 20 in fiscal 2026, and 10 in the $31.9 million fiscal 2027 request, with a Lot 22 award targeted for February 2027 and first delivery in April 2029.",
+      "The Air Force signaled the sole-source extension in a December 2024 notice stating the government does not own the BQM-167A technical data package or software rights needed to compete the airframe with another manufacturer. While the service also issued an August 14, 2026 request for concepts on a future family of aerial targets reaching supersonic speeds, the ceiling boost preserves subsonic live-fire test capacity into the early 2030s. Track Kratos's full SEC 10-K revenue and margins on AerospaceQuant's Kratos (KTOS) defense prime profile."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Kratos BQM-167A contract modification summary (sources: Defence Blog, Defense WarRoom, Dec. 29, 2026)",
+          "headers": [
+            "Parameter",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Contract / Modification",
+              "FA8678-21-D-0001 / P00038 (awarded Dec. 23, 2026)"
+            ],
+            [
+              "Ceiling Increase",
+              "+$84,613,612 (+22.6%)"
+            ],
+            [
+              "Cumulative Ceiling",
+              "$458,657,413 (up from $374,043,801)"
+            ],
+            [
+              "Scope",
+              "Lots 22-24 production, storage, repairs, logistics, technical data"
+            ],
+            [
+              "Location / Completion",
+              "Sacramento, Calif. / Aug. 6, 2032"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "U.S. Air Force BQM-167A Target Drone Orders by Lot / Fiscal Year",
+          "categories": [
+            "Lot 15 (2019)",
+            "Lot 19 (2023)",
+            "Lot 20 (2024)",
+            "FY25 Budget",
+            "FY26 Budget",
+            "FY27 Request"
+          ],
+          "series": [
+            {
+              "name": "Target Drones",
+              "data": [
+                35,
+                17,
+                60,
+                14,
+                20,
+                10
+              ]
+            }
+          ],
+          "footnote": "Counts from U.S. Air Force budget documents and contract records reported by Defence Blog and Defense WarRoom, Dec. 29, 2026."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Blog: U.S. Air Force extends production of BQM-167A target drones (Dec. 29, 2026)",
+        "url": "https://defence-blog.com/u-s-air-force-extends-production-of-bqm-167a-target-drones/"
+      },
+      {
+        "label": "Defense WarRoom: US Air Force Keeps BQM-167A Target Drones Flying for Missile Tests Until 2032 With $84.6M Kratos Boost (Dec. 29, 2026)",
+        "url": "https://defensewarroom.com/2026/12/29/kratos-bqm-167a-target-drones-contract/"
+      }
+    ],
+    "imagePrompt": "Sleek orange-and-white subsonic jet-powered aerial target drone launching from a mobile coastal rail launcher with a rocket booster plume over a Gulf Coast test range at golden hour, no text, no logos",
+    "imageAlt": "Subsonic jet-powered aerial target drone launching from a coastal rail launcher at sunset",
+    "publishedAt": "2026-12-29T20:27:00Z",
+    "updatedAt": "2026-12-29T20:27:00Z",
+    "image": "/images/kratos-wins-84-6m-air-force-ceiling-increase-for-bqm-167a-targets-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "india-drdo-flight-tests-advanced-pinaka-long-range-guided-rocket",
+    "title": "India's DRDO Flight-Tests Pinaka Long-Range Rocket to Max Range",
+    "category": "Defense Programs & Contracts",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "India's DRDO successfully flight-tested an advanced Pinaka Long Range Guided Rocket at Chandipur on Dec. 29, meeting Indian Army PSQR requirements from an in-service launcher.",
+    "keyTakeaways": [
+      "India's Defence Research and Development Organisation (DRDO) flight-tested an advanced Pinaka Long Range Guided Rocket (LRGR) on Dec. 29, 2026 from Integrated Test Range Chandipur in Odisha.",
+      "The rocket flew to its desired maximum range, met the Indian Army's Provisional Staff Qualitative Requirements (PSQR), and impacted its target along the predicted trajectory.",
+      "Firing from an in-service Pinaka launcher demonstrated multi-variant compatibility across different ranges from a single artillery platform."
+    ],
+    "body": [
+      "India's Defence Research and Development Organisation (DRDO) successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) on December 29, 2026 from the Integrated Test Range (ITR) at Chandipur, Odisha, according to a Press Information Bureau release issued by India's Ministry of Defence.",
+      "During the trial, the rocket flew to its desired maximum range and met the Indian Army's Provisional Staff Qualitative Requirements (PSQR), the ministry said. Incorporating indigenous guidance and control technologies developed by DRDO, the munition executed all planned in-flight maneuvers and struck its target along the predicted trajectory while tracked by deployed range instrumentation.",
+      "The LRGR was fired from an in-service Pinaka launcher rather than a dedicated test rig. Indian defense officials highlighted that compatibility as a key operational milestone, allowing Indian Army artillery units to fire Pinaka variants of different ranges from the same fielded launcher vehicle.",
+      "The Armament Research and Development Establishment (ARDE) designed the Pinaka LRGR in association with the High Energy Materials Research Laboratory (HEMRL), with technical support from the Defence Research and Development Laboratory (DRDL) and Research Centre Imarat (RCI). Flight-trial coordination was handled by ITR and the Proof and Experimental Establishment (PXE), as also reported by The Hindu.",
+      "Defence Minister Rajnath Singh congratulated DRDO, the Indian Army, and domestic defense industry partners, calling the deep-strike guided rocket demonstration a step forward for India's Aatmanirbharta (self-reliance) defense manufacturing push. Defence Secretary Rajesh Kumar Singh and DRDO Chairman Dr. Jagannath Nayak also commended the test teams. The Ministry of Defence did not disclose the exact maximum range achieved in the December 29 release."
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "DRDO laboratories and trial ranges behind the Pinaka LRGR test (source: PIB Release ID 2356769, Dec. 29, 2026)",
+          "headers": [
+            "Organization",
+            "Role in Pinaka LRGR Trial"
+          ],
+          "rows": [
+            [
+              "Armament Research and Development Establishment (ARDE)",
+              "Lead system design"
+            ],
+            [
+              "High Energy Materials Research Laboratory (HEMRL)",
+              "Co-development and propulsion / energetics"
+            ],
+            [
+              "Defence Research and Development Laboratory (DRDL)",
+              "Technical development support"
+            ],
+            [
+              "Research Centre Imarat (RCI)",
+              "Guidance and avionics support"
+            ],
+            [
+              "ITR Chandipur & Proof and Experimental Establishment (PXE)",
+              "Flight-trial coordination and range tracking"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Press Information Bureau, Government of India: DRDO successfully flight-tests advanced version of Pinaka Long Range Guided Rocket (Release ID 2356769, Dec. 29, 2026)",
+        "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356769&reg=48&lang=2"
+      },
+      {
+        "label": "The Hindu: DRDO successfully tests advanced Pinaka long-range guided rocket at maximum range (Dec. 29, 2026)",
+        "url": "https://www.thehindu.com/news/national/drdo-successfully-tests-advanced-pinaka-long-range-guided-rocket-at-maximum-range/article71869755.ece"
+      }
+    ],
+    "imagePrompt": "Multi-barrel mobile artillery rocket launcher firing a long-range guided rocket skyward from a coastal test range in eastern India, bright exhaust plume and dust cloud against a clear late-afternoon sky, no text, no logos",
+    "imageAlt": "Mobile multi-barrel artillery launcher firing a long-range guided rocket from a coastal test range",
+    "publishedAt": "2026-12-29T20:26:00Z",
+    "updatedAt": "2026-12-29T20:26:00Z",
+    "image": "/images/india-drdo-flight-tests-advanced-pinaka-long-range-guided-rocket-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "ukraine-secures-partner-deals-for-additional-patriot-interceptors",
+    "title": "Ukraine Secures Partner Deals for Additional Patriot Interceptors",
+    "category": "Defense Programs & Contracts",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "excerpt": "Foreign Minister Andrii Sybiha said Dec. 29 that President Zelenskyy reached agreements with partner capitals for additional Patriot missiles as Kyiv warns of a looming Russian strike.",
+    "keyTakeaways": [
+      "Ukrainian Foreign Minister Andrii Sybiha announced Dec. 29 that President Volodymyr Zelenskyy reached agreements with several partner capitals for additional Patriot air-defense interceptors.",
+      "Sybiha declined to identify the supplying nations or exact missile quantities for security reasons, adding that Kyiv warned international partners on Dec. 28 that Russia is stockpiling missiles during short ceasefires.",
+      "The announcement follows President Donald Trump's Dec. 24 pledge of NATO-funded U.S. Patriot interceptors and comes as Sybiha warns that U.S. strikes on Cuba risk diverting global attention from Ukraine."
+    ],
+    "body": [
+      "Ukrainian President Volodymyr Zelenskyy has reached agreements with several partner capitals to supply additional interceptor missiles for Ukraine's Patriot air-defense systems, Foreign Minister Andrii Sybiha announced on Tuesday, December 29, 2026, according to Interfax-Ukraine and Ukrainska Pravda.",
+      "Speaking to journalists after a generator handover under Denmark's Ukraine Fryser campaign, Sybiha declined to disclose which countries committed the missiles or the exact quantities involved. \"I cannot say which ones, but these agreements have been reached. I will not specify the quantity, but we will receive additional missiles for Patriot systems,\" Sybiha said, adding that Kyiv expects further positive announcements on air-defense supplies.",
+      "Sybiha said Ukraine formally alerted international organizations and key allies on December 28 that Russian forces are using short-term ceasefires to accumulate missiles for another large-scale bombardment of civilian and energy infrastructure. On December 29, the European Commission condemned intensified Russian strikes between ceasefires and warned of additional sanctions if attacks escalate.",
+      "The Patriot agreements follow a turbulent week for Ukraine's air-defense supply chain. On December 24, U.S. President Donald Trump pledged a new batch of U.S. Patriot interceptors routed through NATO allies, while Zelenskyy separately flagged a U.S. software-update delay holding up a promised shipment of NASAMS missiles. Sybiha also warned on December 29 that the U.S. military operation against Cuba risks drawing diplomatic and defense bandwidth away from Ukraine, backing the European Union's call for de-escalation.",
+      "Patriot PAC-3 and GEM-T interceptors remain Ukraine's primary shield against Russian ballistic missiles, making replenishment cadence critical through the winter heating season. Readers can follow RTX and Lockheed Martin production capacity and backlogs on AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "We clearly see that Russia, Putin, is using these pauses, these short-term ceasefires, to stockpile missiles and then launch strikes.",
+          "attribution": "Andrii Sybiha",
+          "role": "Minister of Foreign Affairs of Ukraine (Dec. 29, 2026, via Interfax-Ukraine)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Ukraine Air-Defense Supply Timeline (Dec. 24-29, 2026)",
+          "items": [
+            {
+              "date": "Dec 24, 2026",
+              "title": "Trump pledges NATO-funded Patriots",
+              "detail": "U.S. President announces a new batch of U.S. Patriot interceptors for Ukraine via NATO allies."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Kyiv warns partners of missile stockpiling",
+              "detail": "Zelenskyy directs officials to alert the U.S. and Europe; flags separate U.S. software delay on NASAMS missiles."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Sybiha confirms new Patriot deals",
+              "detail": "Ukraine announces agreements with undisclosed capitals for additional Patriot interceptors as EU warns of new sanctions."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Interfax-Ukraine: Ukraine to receive additional missiles for Patriot systems - Sybiha (Dec. 29, 2026)",
+        "url": "https://en.interfax.com.ua/news/general/1259481.html"
+      },
+      {
+        "label": "Ukrainska Pravda: Ukraine secures additional Patriot missiles through deals with partner countries (Dec. 29, 2026)",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/29/8069969/"
+      }
+    ],
+    "imagePrompt": "Olive-drab mobile surface-to-air missile defense launcher battery with angled rectangular canister tubes elevated toward a cold overcast winter sky on a flat snow-dusted Eastern European plain at dawn, radar array in background, no text, no logos",
+    "imageAlt": "Mobile surface-to-air missile defense launcher battery positioned on a winter plain at dawn",
+    "publishedAt": "2026-12-29T20:25:00Z",
+    "updatedAt": "2026-12-29T20:25:00Z",
+    "image": "/images/ukraine-secures-partner-deals-for-additional-patriot-interceptors-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "uganda-army-chief-threatens-starlink-shutdown-over-us-cuba-strikes",
+    "title": "Uganda Army Chief Threatens Starlink Shutdown Over U.S. Cuba Strikes",
+    "category": "Satellites & Orbital Ops",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "excerpt": "Uganda's Chief of Defence Forces Gen. Muhoozi Kainerugaba warned on Dec. 29 that Uganda would switch off SpaceX's Starlink if U.S. strikes on Cuba continue, though no telecom order has been issued.",
+    "keyTakeaways": [
+      "Uganda's Chief of Defence Forces, Gen. Muhoozi Kainerugaba, posted on X on Dec. 29 that Uganda would 'switch off Starlink' if U.S. military strikes against Cuba continue.",
+      "The warning followed Dec. 28 U.S. airstrikes on Havana facilities that Washington linked to a Cuban drone and missile program, which Cuban President Miguel Diaz-Canel denied.",
+      "No service disruption has occurred, and formal telecommunications licensing and suspension authority in Uganda rests with the Uganda Communications Commission rather than the military."
+    ],
+    "body": [
+      "Uganda's Chief of Defence Forces, General Muhoozi Kainerugaba, threatened on Tuesday, December 29, 2026 to shut down SpaceX's Starlink satellite broadband service in Uganda if the United States continues military strikes against Cuba, according to Eye Radio and Tuko.",
+      "In a series of posts on X, Kainerugaba condemned the December 28 U.S. airstrikes on facilities in Havana and called for diplomatic talks, citing Cuba's historical support for African liberation movements. \"If the attacks against Cuba continue, we shall switch off Starlink in Uganda,\" Kainerugaba wrote, without specifying how a cutoff would be enforced.",
+      "As of December 29, there was no indication that Starlink service in Uganda had been interrupted, nor had Uganda's telecommunications regulator issued any directive. Formal spectrum licensing and enforcement in the country fall under the Uganda Communications Commission (UCC), not the Uganda People's Defence Forces.",
+      "The threat underscores the growing geopolitical exposure of low-Earth-orbit satellite constellations in foreign markets. Separately, the Non-Aligned Movement, currently chaired by Uganda, condemned the Havana strikes in a statement shared by Ugandan Foreign Minister Adonia Ayebare and called for an immediate end to hostilities. U.S. President Donald Trump described the December 28 operation as targeting a Cuban offensive drone and missile program, while Cuban President Miguel Diaz-Canel denied possessing offensive weapons aimed at U.S. territory and moved to sever diplomatic ties.",
+      "SpaceX has not publicly commented on Kainerugaba's posts. Readers can track Starlink's orbital fleet and active low-Earth-orbit constellations on AerospaceQuant's Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "If the attacks against Cuba continue, we shall switch off Starlink in Uganda.",
+          "attribution": "Gen. Muhoozi Kainerugaba",
+          "role": "Chief of Defence Forces, Uganda (Dec. 29, 2026, via Eye Radio)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key actors and regulatory status in Uganda's Starlink threat (sources: Eye Radio, Tuko, Dec. 29, 2026)",
+          "headers": [
+            "Actor / Body",
+            "Role / Position"
+          ],
+          "rows": [
+            [
+              "Gen. Muhoozi Kainerugaba (UPDF)",
+              "Threatened on X to switch off Starlink if U.S. strikes on Cuba continue"
+            ],
+            [
+              "Uganda Communications Commission (UCC)",
+              "Holds formal telecom licensing and enforcement authority; no shutdown order issued"
+            ],
+            [
+              "Non-Aligned Movement (chaired by Uganda)",
+              "Condemned Dec. 28 Havana strikes via FM Adonia Ayebare; urged de-escalation"
+            ],
+            [
+              "SpaceX Starlink",
+              "Service operating normally as of Dec. 29; no public company statement"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Eye Radio: Gen Muhoozi threatens to switch off Starlink over US attacks on Cuba (Dec. 29, 2026)",
+        "url": "https://eyeradio.org/gen-muhoozi-threatens-to-switch-off-starlink-over-us-attacks-on-cuba/"
+      },
+      {
+        "label": "Tuko: Gen Muhoozi Threatens to Block Starlink in Uganda Over US Attack on Cuba (Dec. 29, 2026)",
+        "url": "https://www.tuko.co.ke/world/africa/651152-gen-muhoozi-threatens-block-starlink-uganda-attack-cuba/"
+      }
+    ],
+    "imagePrompt": "Flat rectangular white phased-array satellite internet dish mounted on a steel rooftop pole overlooking red-earth hills and green acacia trees in East Africa at sunset, faint satellite streaks in twilight sky, no text, no logos",
+    "imageAlt": "White phased-array satellite internet terminal mounted on a rooftop overlooking East African hills at sunset",
+    "publishedAt": "2026-12-29T20:24:00Z",
+    "updatedAt": "2026-12-29T20:24:00Z",
+    "image": "/images/uganda-army-chief-threatens-starlink-shutdown-over-us-cuba-strikes-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
     "slug": "spacex-files-fcc-application-for-605-satellite-lunarlink-moon-network",
     "title": "SpaceX Files FCC Application for 605-Satellite Lunarlink Moon Network",
     "category": "Satellites & Orbital Ops",
