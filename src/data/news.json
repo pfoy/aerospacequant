@@ -1,5 +1,280 @@
 [
   {
+    "slug": "two-arizona-guard-f-16s-collide-on-ground-at-morris-training-base",
+    "title": "Two Arizona Guard F-16s Collide on Ground at Morris Training Base",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T23:28:00Z",
+    "updatedAt": "2026-12-29T23:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "F-16",
+      "Air National Guard",
+      "162nd Wing",
+      "FAA",
+      "Lockheed Martin"
+    ],
+    "excerpt": "Two Arizona Air National Guard F-16s from the 162nd Wing collided while taxiing at Morris ANGB in Tucson on Dec. 29; both pilots evacuated and the FAA is investigating.",
+    "keyTakeaways": [
+      "Two 162nd Wing F-16 Fighting Falcons collided around 12:53 p.m. local time on Dec. 29 at Morris Air National Guard Base at Tucson International Airport, sparking a fire.",
+      "The FAA said an air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail; both pilots evacuated for medical evaluation.",
+      "The 162nd Wing operates more than 70 F-16s and serves as the U.S. Air Force's primary international F-16 training hub, graduating 54 pilots a year including Ukrainian aviators."
+    ],
+    "body": [
+      "Two F-16 Fighting Falcons assigned to the Arizona Air National Guard's 162nd Wing collided on the ground at Morris Air National Guard Base in Tucson on Dec. 29, igniting a fire and causing visible structural damage to both aircraft, Air & Space Forces Magazine reported.",
+      "The incident occurred around 12:53 p.m. local time at Morris Air National Guard Base, which shares airfield infrastructure with Tucson International Airport, according to a 162nd Wing statement cited by the outlet. Spokespeople for the Arizona National Guard and the wing said both pilots evacuated the jets and are undergoing medical evaluation.",
+      "In a statement to Air & Space Forces Magazine, the Federal Aviation Administration said the collision happened while the fighters were taxiing and confirmed the agency will investigate. Footage and photographs circulated after the crash showed firefighters extinguishing flames and scorched damage to the airframes, flight control surfaces, and vertical stabilizers of what appeared to be a single-seat F-16C and a two-seat F-16D.",
+      "Officials did not immediately say whether either pilot was an international student. The 162nd Wing is one of the largest wings in the Air National Guard, with more than 70 F-16s assigned, including some of the oldest airframes in U.S. Air Force service.",
+      "Morris Air National Guard Base took over as the Air Force's gateway for foreign F-16 pilot instruction after nearby Luke Air Force Base transitioned to F-35 Lightning II training. According to Air & Space Forces Magazine, the 162nd Wing trains 54 pilots annually, comprising 30 foreign and 24 American aviators, and played a leading role in training Ukraine's first F-16 pilots.",
+      "Lockheed Martin continues producing F-16 fighters for export customers, with roughly 2,800 jets in service across 29 countries worldwide. Readers can review Lockheed Martin's latest SEC 10-K revenue and margin data on AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "An air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail.",
+          "attribution": "Federal Aviation Administration",
+          "role": "Official statement via Air & Space Forces Magazine (Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "162nd Wing and F-16 fleet profile (source: Air & Space Forces Magazine / Lockheed Martin, Dec. 29, 2026)",
+          "headers": [
+            "Metric",
+            "Figure / Detail"
+          ],
+          "rows": [
+            [
+              "Unit and location",
+              "162nd Wing, Morris ANGB (Tucson International Airport, Ariz.)"
+            ],
+            [
+              "Incident time",
+              "Approx. 12:53 p.m. local time, Dec. 29, 2026"
+            ],
+            [
+              "Assigned F-16 fleet",
+              "More than 70 F-16C/D aircraft"
+            ],
+            [
+              "Annual pilot training output",
+              "54 pilots per year (30 foreign, 24 U.S.)"
+            ],
+            [
+              "Global F-16 fleet in service",
+              "Approx. 2,800 jets across 29 countries"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air & Space Forces Magazine: Two F-16 Collide on Ground at Arizona Training Base (Dec. 29, 2026)",
+        "url": "https://www.airandspaceforces.com/two-f-16-involved-in-fiery-ground-collision-arizona-training-base/"
+      }
+    ],
+    "imagePrompt": "Two gray military fighter jets parked near a concrete taxiway at an arid southwestern desert airbase in late afternoon sunlight, distant dry mountains on the horizon, fire rescue trucks on the apron in the background, no text, no logos",
+    "imageAlt": "Two military fighter jets on a desert airbase taxiway with emergency rescue trucks along the apron in late afternoon light",
+    "image": "/images/two-arizona-guard-f-16s-collide-on-ground-at-morris-training-base-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "dtra-seeks-x-ray-drone-swarms-to-scan-nuclear-bombs-from-5-km",
+    "title": "DTRA Seeks X-Ray Drone Swarms to Scan Nuclear Bombs From 5 km",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T23:27:00Z",
+    "updatedAt": "2026-12-29T23:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "DTRA",
+      "Drones",
+      "SBIR",
+      "Nuclear Detection",
+      "Pentagon"
+    ],
+    "excerpt": "The Defense Threat Reduction Agency opened a Jan. 6 SBIR solicitation for drone swarms carrying airborne X-ray scanners to inspect suspected WMD warheads from 5 km away.",
+    "keyTakeaways": [
+      "DTRA's Small Business Innovation Research solicitation sets a Jan. 6 deadline for proposals to field X-ray-equipped drone swarms capable of 5 km standoff inspections.",
+      "The agency wants perching or landing drones to perform bi-static X-ray imaging of ordnance casings and fine fuse components without ground contact or personnel entry.",
+      "Phase II prototypes must combine lightweight pulsed X-ray sources, multi-drone image reconstruction algorithms, and sealed or disposable architectures for contaminated sites."
+    ],
+    "body": [
+      "The Pentagon's Defense Threat Reduction Agency is soliciting industry proposals for swarms of drones fitted with airborne X-ray scanners to inspect suspected nuclear warheads and other weapons of mass destruction from up to five kilometers away, Defense News reported on Dec. 29.",
+      "Issued through the Small Business Innovation Research (SBIR) program with a Jan. 6 deadline, the solicitation targets a persistent gap in explosive ordnance disposal. Existing ground robots must be manually driven close to a suspect device, which DTRA said may be acceptable for conventional unexploded ordnance but is not safe for suspected WMD warheads.",
+      "Conventional robotic X-ray scanners are also fixed and bulky, requiring objects to be transported to a turntable rather than inspected in place. DTRA is instead seeking drones that can perch or land near an unmoved threat device to execute bi-static X-ray image collection while human teams stay five kilometers back.",
+      "Integrating high-voltage X-ray hardware onto small tactical unmanned aircraft poses significant weight and stability hurdles. DTRA noted that small tactical UAS platforms carry limited payloads, rarely feature open payload architectures, and typically restrict sensors to bottom-mounted configurations that can degrade flight stability.",
+      "Under Phase I of the SBIR effort, contractors must prove that a functional transmission X-ray source including high-voltage generation, cooling, and radiation shielding can be paired with a detector on a stable aerial platform supporting open real-time data links. Phase II moves to a working prototype featuring lightweight, preferably pulsed high-flux X-ray sources, multi-drone image-reconstruction algorithms, and sealed or disposable hardware that does not need recovery from contaminated zones.",
+      "The solicitation adds another specialized unmanned requirement alongside the Pentagon's broader counter-drone and autonomous-warfare procurement push heading into 2027. Readers can track U.S. defense contractor R&D spending and filings on AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "There is no current technology solution that can generate diagnostically useful transmission images (sufficient penetration of ordnance casings plus resolution of fine fuse features such as wires, switches, or delay elements) without any ground contact or personnel entry into the contaminated zone.",
+          "attribution": "Defense Threat Reduction Agency (DTRA)",
+          "role": "SBIR Solicitation via Defense News (Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "DTRA X-ray drone swarm SBIR requirements (source: Defense News / DTRA SBIR solicitation, Dec. 29, 2026)",
+          "headers": [
+            "Program Element",
+            "Requirement / Target"
+          ],
+          "rows": [
+            [
+              "Solicitation deadline",
+              "Jan. 6, 2027 (SBIR)"
+            ],
+            [
+              "Operator standoff distance",
+              "5 km without moving the threat device"
+            ],
+            [
+              "Collection concept",
+              "Perching or landing drone swarms for bi-static X-ray imaging"
+            ],
+            [
+              "Phase I scope",
+              "Feasibility of X-ray source, cooling, shielding, detector, and open real-time data link"
+            ],
+            [
+              "Phase II scope",
+              "Prototype with pulsed high-flux source, multi-drone algorithms, and sealed or disposable airframes"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News: DoD wants swarms of X-ray drones to detect nuclear bombs (Dec. 29, 2026)",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/"
+      }
+    ],
+    "imagePrompt": "Three compact matte-black tactical multi-rotor reconnaissance drones with underside optical and X-ray sensor pods hovering above a rugged arid desert test range at blue hour twilight, distant steel testing bunker on the horizon, no text, no logos",
+    "imageAlt": "Three tactical multi-rotor reconnaissance drones equipped with underside sensor pods hovering above a desert test range at twilight",
+    "image": "/images/dtra-seeks-x-ray-drone-swarms-to-scan-nuclear-bombs-from-5-km-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "romania-approves-56m-euros-for-nato-purl-fund-for-us-missiles",
+    "title": "Romania Approves €56M for NATO PURL Fund to Buy U.S. Missiles",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T23:26:00Z",
+    "updatedAt": "2026-12-29T23:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Romania",
+      "Ukraine",
+      "NATO",
+      "PURL",
+      "Air Defense"
+    ],
+    "excerpt": "Romania approved a second €56 million (RON 300 million) contribution to NATO's PURL mechanism on Dec. 29 to finance U.S.-made air-defense interceptors for Ukraine.",
+    "keyTakeaways": [
+      "Romania's government approved RON 300 million (€56 million) for NATO's Prioritised Ukraine Requirements List (PURL) on Dec. 29, bringing its total PURL pledges to €106 million.",
+      "NATO recognizes the allocation as part of Romania's 2026 defense spending; funds finance direct procurement of U.S.-built weapons and air-defense interceptors rather than Ukraine's budget.",
+      "Ukraine's Defense Ministry previously reported that PURL supplied roughly 75% of Patriot missiles and 90% of other air-defense interceptors delivered since the program's 2025 launch."
+    ],
+    "body": [
+      "Romania's government approved a second voluntary contribution of RON 300 million (€56 million) to NATO's Prioritised Ukraine Requirements List (PURL) initiative on Dec. 29 to finance U.S.-made weapons and air-defense interceptors for Ukraine, Interfax-Ukraine and Hromadske reported.",
+      "The allocation follows Romania's initial €50 million PURL contribution in 2025 under Government Decision No. 1163/2025, lifting Bucharest's cumulative commitment to €106 million. In a government statement cited by Interfax-Ukraine, Bucharest said the RON 300 million outlay does not increase overall budget expenditure or the deficit and is officially recognized by NATO as part of Romania's 2026 core defense spending.",
+      "Launched in 2025 and coordinated by NATO, the PURL mechanism pools contributions from European allies, Canada, and partner nations to purchase military systems and munitions directly from the United States, focusing on capabilities only U.S. defense manufacturers provide. According to the Romanian government, 28 allied countries have contributed to PURL so far, and funds do not pass through Ukraine's state budget.",
+      "Ukrainian President Volodymyr Zelenskyy announced the package after a Dec. 29 phone call with Romanian President Nicusor Dan, noting that Kyiv also expects Romania to supply missiles capable of intercepting ballistic threats. Zelenskyy briefed Dan on Ukrainian intelligence indicating Russia is preparing another large-scale strike ahead of a planned New Year ceasefire, Hromadske reported.",
+      "Ukrainian Foreign Minister Andriy Sybiha separately thanked Romanian Foreign Minister Dan Neculaescu on Tuesday for the funding and for facilitating Black Sea transit of Ukrainian goods amid Russian strikes on port infrastructure. Ukraine's Defense Ministry said in late 2025 that PURL had accounted for approximately 75% of Patriot interceptors and 90% of missiles for other air-defense systems supplied to Ukraine since the initiative began.",
+      "Romania's pledge comes hours after Kyiv announced additional partner agreements for Patriot and other air-defense interceptors, sustaining demand across U.S. missile primes including Lockheed Martin and RTX. Readers can compare prime contractor revenue and backlog figures on AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Romania's Voluntary Contributions to NATO's PURL Initiative (€ Millions)",
+          "categories": [
+            "2025 (Gov. Decision 1163/2025)",
+            "Dec. 29, 2026 (RON 300M)"
+          ],
+          "series": [
+            {
+              "name": "Contribution (€M)",
+              "data": [
+                50,
+                56
+              ]
+            }
+          ],
+          "y_axis_format": "€{value}M",
+          "footnote": "Source: Romanian government statement via Interfax-Ukraine (Dec. 29, 2026). Cumulative 2025-2026 total: €106M."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "NATO PURL mechanism and Romania package summary (sources: Interfax-Ukraine, Hromadske, Dec. 29, 2026)",
+          "headers": [
+            "Item",
+            "Figure / Status"
+          ],
+          "rows": [
+            [
+              "Romania Dec. 29 contribution",
+              "€56M (RON 300M), counted toward 2026 NATO defense spending"
+            ],
+            [
+              "Romania 2025 contribution",
+              "€50M (Government Decision No. 1163/2025)"
+            ],
+            [
+              "Total contributing allies",
+              "28 countries to date"
+            ],
+            [
+              "PURL share of Patriot missiles",
+              "Approx. 75% of deliveries since 2025 launch (Ukraine MoD)"
+            ],
+            [
+              "PURL share of other AD missiles",
+              "Approx. 90% of deliveries since 2025 launch (Ukraine MoD)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "I expressed my sincere gratitude to Romania for its decision to make a second contribution of €56 million to the PURL initiative. This is a timely and important contribution to our defense and shared security.",
+          "attribution": "Andriy Sybiha",
+          "role": "Foreign Minister of Ukraine (via Interfax-Ukraine, Dec. 29, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Interfax-Ukraine: Romania gives 2nd EUR 56 mln to PURL for Ukraine (Dec. 29, 2026)",
+        "url": "https://en.interfax.com.ua/news/economic/1259363.html"
+      },
+      {
+        "label": "Hromadske: Romania to contribute €56 million toward air defense missiles for Ukraine (Dec. 29, 2026)",
+        "url": "https://hromadske.ua/en/world/276727-romania-to-contribute-eur56-million-toward-air-defense-missiles-for-ukraine"
+      }
+    ],
+    "imagePrompt": "Mobile surface-to-air missile defense launcher battery with angled canister tubes elevated on a wheeled military truck deployed in a frost-dusted Eastern European open field under cold overcast winter dusk skies, distant pine treeline, no text, no logos",
+    "imageAlt": "Mobile surface-to-air missile defense launcher deployed in a frost-dusted Eastern European field at winter dusk",
+    "image": "/images/romania-approves-56m-euros-for-nato-purl-fund-for-us-missiles-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
     "slug": "space-eyes-spac-value-rises-to-292m-on-kms-buy-as-pipe-is-scrapped",
     "title": "Space-Eyes SPAC Deal Value Rises to $292M on KMS Buy as PIPE Is Scrapped",
     "category": "Space Business & Policy",
