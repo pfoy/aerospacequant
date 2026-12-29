@@ -1,5 +1,386 @@
 [
   {
+    "slug": "canada-weighs-enlarging-7800-tonne-river-class-destroyer-hulls",
+    "title": "Canada Weighs Enlarging 7,800-Tonne River-Class Destroyer Hulls",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T05:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Royal Canadian Navy",
+      "River-Class Destroyer",
+      "Lockheed Martin",
+      "BAE Systems",
+      "Aegis",
+      "Naval Shipbuilding"
+    ],
+    "image": "/images/canada-weighs-enlarging-7800-tonne-river-class-destroyer-hulls.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Stealth naval guided-missile destroyer hull under construction inside an enclosed shipyard dry dock hall at dawn",
+    "excerpt": "Royal Canadian Navy Commander Vice-Admiral Dan Charlebois told CBC News the 7,800-tonne River-class destroyer hull could grow longer and wider even as HMCS Fraser is built.",
+    "keyTakeaways": [
+      "Royal Canadian Navy Commander Vice-Admiral Dan Charlebois acknowledged the River-class destroyer could end up roughly a metre longer and half a metre wider as officials review equipment fit.",
+      "Estimated displacement rose from 6,900 tonnes at the February 2019 BAE Type 26 selection to 7,800 tonnes in May 2021 parliamentary briefings and 8,080 tonnes in an October 2021 navy fact sheet before being revised back to 7,800 tonnes.",
+      "Ottawa estimates C$22.2 billion for the first three ships built by Irving Shipbuilding, while the Parliamentary Budget Officer pegged the 15-ship fleet at C$84.5 billion."
+    ],
+    "body": [
+      "The Royal Canadian Navy and its industry partners are evaluating whether to enlarge the hull of Canada's new River-class destroyers even as full-rate production of the lead warship proceeds in Halifax, CBC News reported on Dec. 28. In a year-end interview with CBC News, Royal Canadian Navy Commander Vice-Admiral Dan Charlebois said shipbuilders are reviewing whether the existing hull can accommodate all of Canada's selected combat systems or whether the dimensions must grow.",
+      "Defense industry observers have raised concerns that integrating the U.S.-made Aegis combat system and its radar onto a variant of BAE Systems' Type 26 anti-submarine frigate has pushed the ship beyond its original weight margins. Canada selected the Type 26 variant proposed by a Lockheed Martin Canada-led team in February 2019 to replace 12 Halifax-class frigates and four retired Iroquois-class air-defense destroyers with 15 new warships. Charlebois said keeping the current hull dimensions by rearranging internal equipment remains possible, and added that refining the design could also speed production at prime contractor Irving Shipbuilding.",
+      "Weight growth has followed the program since its preliminary design stage. Briefing material prepared by Canada's Department of National Defence for a parliamentary committee in May 2021 showed estimated displacement rising from 6,900 tonnes at selection to 7,800 tonnes. An October 2021 Royal Canadian Navy fact sheet listed the warship at 8,080 tonnes before later navy fact sheets revised the figure back to 7,800 tonnes without explaining the calculation change.",
+      "In a separate year-end interview with Radio-Canada cited by CBC News and Baird Maritime, Canadian Secretary of State for Defence Procurement Stephen Fuhr noted that the program began as a frigate but now looks more like an Aegis destroyer. Fuhr said the added capability requires more thought, more engineering, and probably more money.",
+      "Irving Shipbuilding began full-rate production on the lead ship, the future HMCS Fraser, on April 25, 2025, and laid her keel on June 12, 2026, under an initial construction contract that also covers sister ships HMCS Saint-Laurent and HMCS Mackenzie. Ottawa estimates building, equipping, and providing initial support for the first three destroyers at C$22.2 billion, while the overall 15-ship budget once set at C$56 billion to C$60 billion remains under review and a 2022 Parliamentary Budget Officer analysis estimated acquisition at C$84.5 billion. Readers tracking prime contractor financials for Lockheed Martin and other allied warship suppliers can review our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Will that mean that the ship ends up a metre longer and a half-metre wider? It could, but we don't know.",
+          "attribution": "Vice-Admiral Dan Charlebois",
+          "role": "Commander, Royal Canadian Navy (CBC News, Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "River-Class Destroyer Estimated Displacement (Tonnes)",
+          "categories": [
+            "Feb 2019 Selection",
+            "May 2021 DND Brief",
+            "Oct 2021 RCN Sheet",
+            "Revised RCN Sheet"
+          ],
+          "series": [
+            {
+              "name": "Estimated displacement (tonnes)",
+              "data": [
+                6900,
+                7800,
+                8080,
+                7800
+              ]
+            }
+          ],
+          "y_axis_format": "0,0",
+          "footnote": "Source: Canadian Department of National Defence parliamentary briefing material and Royal Canadian Navy fact sheets cited by CBC News (Dec. 28, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Canada River-Class Destroyer Program Key Figures",
+          "headers": [
+            "Metric",
+            "Figure / Status",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Planned fleet size",
+              "15 destroyers (ordered in batches)",
+              "RCN / Baird Maritime"
+            ],
+            [
+              "Lead ship",
+              "HMCS Fraser (keel laid June 12, 2026)",
+              "Irving Shipbuilding / Baird Maritime"
+            ],
+            [
+              "Design & combat team",
+              "BAE Type 26 variant; Lockheed Martin Canada; U.S. Aegis",
+              "CBC News / Baird Maritime"
+            ],
+            [
+              "First 3 ships cost estimate",
+              "C$22.2B (build, equip, initial support)",
+              "Government of Canada via CBC"
+            ],
+            [
+              "15-ship acquisition estimate",
+              "C$84.5B (excludes operating/sustainment)",
+              "Parliamentary Budget Officer via CBC"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914",
+        "label": "CBC News: Canada's new warships face the design dilemma Ottawa sought to avoid (Dec. 28, 2026)"
+      },
+      {
+        "url": "https://www.bairdmaritime.com/security/naval/naval-ships/river-class-destroyer-hull-review",
+        "label": "Baird Maritime: Royal Canadian Navy considering River-class destroyer hull enlargement (Dec. 29, 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "space-force-pushes-800m-900m-maneuverable-geo-award-to-sept-2027",
+    "title": "Space Force Pushes $800M-$900M Maneuverable GEO Award to Sept. 2027",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T05:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "U.S. Space Force",
+      "Space Systems Command",
+      "MGEO",
+      "Commercial Satcom",
+      "Geosynchronous Orbit",
+      "Dynamic Space Operations"
+    ],
+    "image": "/images/space-force-pushes-800m-900m-maneuverable-geo-award-to-sept-2027.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Geostationary communications satellite with unfolded gold solar arrays orbiting above the sunlit horizon of Earth",
+    "excerpt": "A December 2026 Space Systems Command Commercial Space Office forecast pushed the $800M-$900M Maneuverable GEO satellite services contract award to September 2027.",
+    "keyTakeaways": [
+      "Space Systems Command's Commercial Space Office now projects awarding the $800 million to $900 million Maneuverable GEO (MGEO) satcom contract in September 2027.",
+      "The December 2026 planning forecast signed by CSCO Director Clare Hopper structures MGEO with a five-year base period, five one-year options, and no incumbent contractor.",
+      "The schedule slip follows an earlier January 2025 CSCO forecast that valued the maneuverable GEO IDIQ at $895 million to $905 million with an award targeted later that year."
+    ],
+    "body": [
+      "The U.S. Space Force has again delayed its planned competition to buy commercial satellite communications services from maneuverable spacecraft in geosynchronous orbit, pushing the anticipated contract award to September 2027, SatNews reported on Dec. 27. The updated timeline appears in a December 2026 planning forecast signed by Clare Hopper, director of Space Systems Command's Commercial Space Office (CSCO).",
+      "The Maneuverable GEO (MGEO) procurement is now estimated at $800 million to $900 million, down slightly at the low end from earlier projections. According to the CSCO forecast reviewed by SatNews, the contract is structured with a five-year base period followed by five one-year option periods, with no incumbent contractor currently listed.",
+      "The delay extends a multi-year acquisition effort that previously sat at the top of CSCO's January 2025 procurement forecast. In that earlier forecast, Space Force planners valued the maneuverable GEO indefinite-delivery, indefinite-quantity requirement at $895 million to $905 million and projected an award later in 2025.",
+      "Operationally, MGEO is designed to support the Pentagon's shift toward Dynamic Space Operations by tapping commercial satellites that can maneuver, relocate across orbital slots, and maintain coverage in contested geosynchronous regimes rather than remaining fixed in a single position. Space Systems Command officials have maintained that strict mission assurance, supply-chain validation, and cybersecurity certifications are required before commercial space links connect directly to military command networks, even as commercial operators have pressed for faster contracting cycles.",
+      "With no incumbent named and a potential 10-year ordering horizon starting in September 2027, the MGEO competition remains one of the largest pending commercial satcom awards on the Space Force calendar. Readers following geosynchronous communications geometry and orbital operations can explore our Satellite Link Budget Calculator and Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Space Force Maneuverable GEO (MGEO) Procurement Forecast Shift",
+          "headers": [
+            "Parameter",
+            "Jan. 2025 CSCO Forecast",
+            "Dec. 2026 CSCO Forecast"
+          ],
+          "rows": [
+            [
+              "Estimated value",
+              "$895M to $905M",
+              "$800M to $900M"
+            ],
+            [
+              "Projected award",
+              "Late 2025",
+              "September 2027"
+            ],
+            [
+              "Contract structure",
+              "IDIQ",
+              "5-year base + five 1-year options"
+            ],
+            [
+              "Incumbent",
+              "None listed",
+              "None listed"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Maneuverable GEO (MGEO) Acquisition Timeline",
+          "items": [
+            {
+              "date": "Jan. 2025",
+              "title": "Initial CSCO forecast issued",
+              "detail": "Maneuverable GEO topped CSCO's forecast at $895M-$905M with a 2025 IDIQ award target."
+            },
+            {
+              "date": "Nov. 2026",
+              "title": "Commercial integration scrutiny",
+              "detail": "Industry groups criticized Space Force contracting pace while SSC cited cyber and mission-assurance checks."
+            },
+            {
+              "date": "Dec. 2026",
+              "title": "Updated CSCO forecast signed",
+              "detail": "CSCO Director Clare Hopper signed a new planning forecast revising value to $800M-$900M."
+            },
+            {
+              "date": "Sept. 2027",
+              "title": "Target MGEO contract award",
+              "detail": "Anticipated award date for the 5-year base plus five 1-year option commercial satcom contract."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://satnews.com/2026/12/27/u-s-space-force-again-delays-800m-900m-maneuverable-geo-satellite-services-competition/",
+        "label": "SatNews: U.S. Space Force Again Delays $800M-$900M Maneuverable GEO Satellite Services Competition (Dec. 27, 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "roketsan-fields-seeker-guided-tayfun-block-3-after-salvo-test",
+    "title": "Roketsan Fields Seeker-Guided Tayfun Block-3 After Two-Missile Salvo Test",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T05:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Roketsan",
+      "Tayfun",
+      "Ballistic Missiles",
+      "Turkey",
+      "Hypersonics",
+      "NATO"
+    ],
+    "image": "/images/roketsan-fields-seeker-guided-tayfun-block-3-after-salvo-test.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Mobile tactical ballistic missile launching from a coastal transporter-erector-launcher truck at twilight with a bright golden exhaust plume",
+    "excerpt": "Turkey's Roketsan fired two Tayfun Block-2 ballistic missiles in succession during batch acceptance trials as the seeker-equipped Block-3 variant entered military service.",
+    "keyTakeaways": [
+      "Roketsan fired two Tayfun Block-2 ballistic missiles consecutively in a salvo batch acceptance test announced Dec. 28 by Turkey's Presidency of Defense Industries.",
+      "The seeker-guided Tayfun Block-3 variant completed its own live-fire batch acceptance test and officially entered service with the Turkish Armed Forces.",
+      "Roketsan continues developing the larger hypersonic Tayfun Block-4 variant, measuring roughly 32.8 feet long and 938 mm in diameter for speeds above Mach 5."
+    ],
+    "body": [
+      "Turkish missile maker Roketsan completed live-fire batch acceptance tests for two variants of its domestic Tayfun ballistic missile family on Dec. 28, firing two Block-2 missiles in a consecutive salvo while formally fielding the seeker-guided Block-3 variant with the Turkish Armed Forces. Haluk Gorgun, head of Turkey's Presidency of Defense Industries (SSB), announced the milestones on Dec. 28 in statements carried by Anadolu Agency and Interesting Engineering.",
+      "The salvo test evaluated production-batch Block-2 missiles prior to military delivery, demonstrating multiple-strike launches designed to engage fixed strategic targets such as command centers, air-defense sites, and military hangars. Roketsan lists the Block-2 airframe at 6.5 meters in length and 5,071 pounds in weight, carrying a preformed fragmentation warhead with a GOLIS guidance system rated to 10 meters accuracy or better.",
+      "In a parallel announcement, Roketsan confirmed that Tayfun Block-3 completed its batch acceptance testing and entered active Turkish Armed Forces inventory. Unlike the fixed-target Block-2, Block-3 pairs a penetrating warhead with an integrated terminal seeker capable of tracking and striking moving targets on land and at sea. Roketsan previously demonstrated that capability in July 2026 over the Black Sea, when a Block-3 launched from Rize-Artvin Airport directly hit a moving unmanned surface vessel measuring roughly 7 meters (23 feet) long.",
+      "Roketsan CEO Murat Ikinci said mass production and deliveries of Tayfun Block-2 are continuing alongside Block-3's entry into service. Both variants are built to resist satellite-navigation jamming and electronic warfare during high-speed terminal flight, expanding the long-range conventional strike inventory of a NATO member state.",
+      "Beyond Block-2 and Block-3, Roketsan is developing the scaled-up Tayfun Block-4 as Turkey's first hypersonic ballistic missile. Displayed at SAHA 2026 on a Koluman DERMAN 8x8 transporter-erector-launcher, Block-4 measures roughly 32.8 feet long and 938 mm in diameter, requiring a new launcher configuration outside standard Tayfun canisters for flights above Mach 5. Readers tracking missile propulsion and aerospace defense programs can explore our Defense Programs coverage and Orbital Mechanics calculators."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Roketsan Tayfun Ballistic Missile Family Comparison",
+          "headers": [
+            "Variant",
+            "Status (Dec. 2026)",
+            "Target Role",
+            "Key Specifications"
+          ],
+          "rows": [
+            [
+              "Tayfun Block-2",
+              "Mass production; 2-missile salvo acceptance passed",
+              "Fixed strategic targets",
+              "6.5 m length, 5,071 lb, GOLIS guidance, <=10 m accuracy"
+            ],
+            [
+              "Tayfun Block-3",
+              "Entered Turkish Armed Forces inventory",
+              "Moving land and maritime targets",
+              "Integrated terminal seeker, penetrating warhead; hit 7 m USV in July 2026"
+            ],
+            [
+              "Tayfun Block-4",
+              "In development",
+              "Hypersonic long-range strike",
+              "~32.8 ft length, 938 mm diameter, Mach 5+ class, DERMAN 8x8 TEL"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "While continuing the mass production and delivery of Tayfun Block-2, we are making another significant contribution to the operational capabilities of our armed forces with the entry into service of Block-3.",
+          "attribution": "Murat Ikinci",
+          "role": "Chief Executive Officer, Roketsan (Anadolu Agency, Dec. 28, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.aa.com.tr/en/economy/turkiye-successfully-completes-batch-acceptance-tests-for-2-tayfun-ballistic-missile-variants/4173349",
+        "label": "Anadolu Agency: Turkiye successfully completes batch acceptance tests for 2 Tayfun ballistic missile variants (Dec. 28, 2026)"
+      },
+      {
+        "url": "https://interestingengineering.com/military/turkey-tayfun-block-2-ballistic-missile-test",
+        "label": "Interesting Engineering: Turkey fires two Tayfun Block-2 missiles in succession during key acceptance test (Dec. 29, 2026)"
+      }
+    ]
+  },
+  {
+    "slug": "korean-air-wins-104m-deal-to-upgrade-south-korean-p-3c-data-links",
+    "title": "Korean Air Wins $104M Deal to Upgrade South Korean P-3C Data Links",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T05:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Korean Air",
+      "DAPA",
+      "P-3C Orion",
+      "Link-22",
+      "SATURN",
+      "South Korea"
+    ],
+    "image": "/images/korean-air-wins-104m-deal-to-upgrade-south-korean-p-3c-data-links.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Four-engine gray turboprop maritime patrol aircraft flying low over choppy blue-gray ocean swells under scattered clouds",
+    "excerpt": "South Korea's DAPA awarded Korean Air a 139 billion won ($103.9M) contract running through 2030 to install Link-22 tactical data links and SATURN anti-jam radios on Navy P-3C aircraft.",
+    "keyTakeaways": [
+      "South Korea's Defense Acquisition Program Administration (DAPA) signed a 139 billion won ($103.9 million) contract with Korean Air to modernize Republic of Korea Navy P-3C patrol aircraft communications.",
+      "The upgrade replaces legacy Link-11 data links with Link-22 and swaps Have Quick-II radios for NATO-standard SATURN anti-jam UHF systems.",
+      "Development is scheduled through 2030 with about 10.6 billion won budgeted for 2027 to strengthen real-time Korea-U.S. combined maritime operations."
+    ],
+    "body": [
+      "South Korea's Defense Acquisition Program Administration (DAPA) has awarded Korean Air a 139 billion won ($103.9 million) contract to modernize the tactical data link and anti-jam voice communications suite on the Republic of Korea Navy's Lockheed-built P-3C maritime patrol aircraft, Korea JoongAng Daily reported on Dec. 23 and DefenseVue noted in its late-December contract roundup. Development work is scheduled to run through 2030, with roughly 10.6 billion won budgeted for 2027.",
+      "Under the program, Korean Air will replace the four-engine anti-submarine patrol fleet's legacy Link-11 tactical data network with Link-22. DAPA said Link-22 improves survivability and tactical data processing, enabling ships, maritime patrol aircraft, and command centers to share radar tracks, target data, and unit positions in real time.",
+      "The contract also replaces the fleet's Have Quick-II air-to-ground voice radios with the Second-Generation Anti-Jam Tactical Ultrahigh Frequency Radio (SATURN). Built to NATO standards, SATURN is designed to resist enemy jamming, blocking, and eavesdropping during contested maritime operations.",
+      "DAPA said modernizing both tactical data and voice communications on the P-3C fleet is intended to strengthen combined South Korea-U.S. maritime operations as well as joint operations across South Korean military branches. As allied navies phase out older Link-11 and Have Quick-II waveforms across the Indo-Pacific, keeping legacy P-3C airframes interoperable with U.S. Navy and joint command networks remains a core sustainment priority.",
+      "Korean Air's aerospace division already serves as a primary depot and modification contractor for South Korean military aircraft, positioning the company for multi-year avionics integration work through the end of the decade. Readers tracking allied defense spending and aviation sustainment awards can explore our Defense Programs coverage and Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "ROK Navy P-3C Communications Modernization Scope",
+          "headers": [
+            "Subsystem",
+            "Legacy Hardware",
+            "Upgraded Standard",
+            "Operational Role"
+          ],
+          "rows": [
+            [
+              "Tactical data link",
+              "Link-11",
+              "Link-22",
+              "Real-time radar, target, and position sharing across ships, aircraft, and HQ"
+            ],
+            [
+              "Air-to-ground radio",
+              "Have Quick-II",
+              "SATURN (NATO UHF)",
+              "Anti-jam, eavesdropping-resistant voice comms for combined Korea-U.S. ops"
+            ],
+            [
+              "Contract value & window",
+              "139B won ($103.9M)",
+              "Through 2030 (10.6B won in 2027)",
+              "Prime contractor: Korean Air; buyer: DAPA / ROK Navy"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.koreajoongangdaily.com/korea/arms-agency-signs-deal-with-korean-air-to-upgrade-naval-communications-systems/13036923",
+        "label": "Korea JoongAng Daily: Korea Air to upgrade Navy P-3C communications systems under $104 million deal (Dec. 23, 2026)"
+      },
+      {
+        "url": "https://www.defensevue.news/stories/korean-air-wins-139b-to-give-south-koreas-p-3c-patrol-planes-jam-resistant-radios/",
+        "label": "DefenseVue: Korean Air wins 139B won to give South Korea's P-3C patrol planes jam-resistant radios and a new data link"
+      }
+    ]
+  },
+  {
     "slug": "lockheed-wins-100m-f-35-odin-deal-in-1-74b-dec-28-dod-awards",
     "title": "Lockheed Wins $100M F-35 ODIN Deal as Pentagon Signs $1.74B in Awards",
     "category": "Defense Programs & Contracts",
