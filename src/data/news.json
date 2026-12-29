@@ -1,5 +1,465 @@
 [
   {
+    "slug": "spacex-drops-fcc-delay-request-on-telesat-295-satellite-lightspeed",
+    "title": "SpaceX Drops FCC Objection to Telesat's 295-Satellite Lightspeed Plan",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-29T14:34:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "imageAlt": "Earth horizon seen from low Earth orbit where commercial broadband constellations coordinate trajectories and end-of-life disposal",
+    "excerpt": "SpaceX withdrew its October FCC deferral request for Telesat's Lightspeed constellation after Telesat lowered its disposal passivation altitude to 385 km and committed to orbital coordination.",
+    "keyTakeaways": [
+      "SpaceX and Telesat told the FCC in a Dec. 21 joint letter that Telesat's commitment to coordinate satellite movements from climb-out through disposal resolved SpaceX's space-debris objection.",
+      "In a Dec. 14 FCC filing, Telesat lowered its planned end-of-life passivation altitude from 400 km to 385 km, leaving a 43-to-231-day uncontrolled descent while reserving 27.5 kg of propellant per craft.",
+      "Telesat also revised its FCC architecture from 300 satellites in three shells to 295 satellites in two shells (225 at 1,335 km and 70 at 1,325 km), with the first two satellites scheduled NET June 2027."
+    ],
+    "body": [
+      "SpaceX notified the Federal Communications Commission on Dec. 21 that it is withdrawing its request to delay regulatory approval for Telesat's Lightspeed low Earth orbit broadband constellation, removing a key hurdle for the Ottawa operator's U.S. market access. In a joint letter filed with the agency, the two companies said Telesat's commitment to coordinate its satellites' trajectories with SpaceX from orbital insertion through end-of-life disposal resolved SpaceX's debris-mitigation concerns, SpaceQ reported on Dec. 29.",
+      "The resolution ends a two-month regulatory dispute that began on Oct. 19, when SpaceX urged the FCC to defer Telesat's application for additional spectrum and mobile service authorization. SpaceX had objected to Telesat's earlier plan to cease active steering at 400 km altitude and let atmospheric drag pull retired craft down through lower orbital shells used by Starlink direct-to-cell spacecraft, citing NASA guidance favoring active control down to 250 km. Both companies are commercial rivals in enterprise and government satcom as well as launch partners under 2023 coordination and launch agreements.",
+      "A week before the joint letter, Telesat filed an updated orbital debris mitigation plan on Dec. 14 lowering its passivation altitude by 15 km to 385 km. After a 10-year operational life near 1,330 km, each Lightspeed spacecraft will descend to 485 km over roughly four months and remain actively maneuverable for up to four years while drifting to 385 km. At 385 km, Telesat plans to vent remaining propellant from its 27.5 kg disposal reserve, drain batteries, and allow uncontrolled atmospheric reentry lasting between 43 and 231 days depending on solar activity.",
+      "Telesat's December filing also streamlines the Lightspeed constellation design from up to 300 satellites across three orbital shells in its October 2023 application to 295 satellites across two shells: 225 fully funded craft at 1,335 km for global coverage, followed by 70 capacity satellites at 1,325 km by the end of 2032. The first two Lightspeed satellites are scheduled to launch on a rideshare no earlier than June 2027, with the remainder on dedicated SpaceX flights. Telesat also applied on Dec. 9 to operate a flat-panel Farcast user terminal across the United States.",
+      "Both operators used the Dec. 21 FCC letter to reinforce a shared policy stance against national spectrum favoritism, referencing July filings to Innovation, Science and Economic Development Canada (ISED) urging equal treatment for domestic and foreign satellite systems. The FCC has yet to issue final rulings on Telesat's two pending Lightspeed applications, which would replace a 2017 U.S. market-access grant whose 2023 and 2026 deployment milestones passed without operational satellites in orbit. Readers can track active orbital regimes and altitude bands on the AerospaceQuant Satellite Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Telesat Lightspeed FCC constellation and disposal updates. Source: SpaceQ review of Telesat Dec. 14, 2026 FCC filing and Oct. 2023 application.",
+          "headers": [
+            "Parameter",
+            "Prior FCC Filing (Oct. 2023)",
+            "Updated FCC Filing (Dec. 2026)"
+          ],
+          "rows": [
+            [
+              "Total satellites",
+              "Up to 300 (3 orbital shells)",
+              "295 (2 orbital shells: 225 + 70)"
+            ],
+            [
+              "Operating altitudes",
+              "~1,330 km (10-year service life)",
+              "1,335 km (225 craft) and 1,325 km (70 craft)"
+            ],
+            [
+              "Active deorbit passivation",
+              "400 km altitude",
+              "385 km altitude (15 km lower)"
+            ],
+            [
+              "Disposal propellant reserve",
+              "27.5 kg per satellite",
+              "27.5 kg per satellite; 43-231 day decay"
+            ],
+            [
+              "SpaceX FCC objection",
+              "Deferral requested Oct. 19, 2026",
+              "Withdrawn in Dec. 21, 2026 joint letter"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Telesat Lightspeed Regulatory and Launch Milestones",
+          "items": [
+            {
+              "date": "Oct. 19, 2026",
+              "title": "SpaceX files FCC objection",
+              "detail": "Asked the FCC to defer Lightspeed approval over 400 km passive deorbit plan."
+            },
+            {
+              "date": "Dec. 14, 2026",
+              "title": "Telesat updates debris plan and architecture",
+              "detail": "Lowered passivation altitude to 385 km and revised fleet to 295 satellites in two shells."
+            },
+            {
+              "date": "Dec. 21, 2026",
+              "title": "Joint SpaceX-Telesat FCC letter",
+              "detail": "SpaceX dropped its deferral request after Telesat committed to full-lifecycle trajectory coordination."
+            },
+            {
+              "date": "NET June 2027",
+              "title": "First two Lightspeed satellites launch",
+              "detail": "Rideshare deployment ahead of dedicated SpaceX Falcon 9 launches for the 225-craft initial fleet."
+            },
+            {
+              "date": "End of 2032",
+              "title": "Full 295-satellite deployment target",
+              "detail": "Planned addition of 70 second-shell satellites at 1,325 km as commercial demand scales."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SpaceQ: SpaceX drops request to delay Telesat's FCC approval (Dec. 29, 2026)",
+        "url": "https://spaceq.ca/telesat-fcc-approval-spacex-lightspeed/"
+      },
+      {
+        "label": "SpeedScore: SpaceX Drops FCC Objection to Telesat Lightspeed (Dec. 2026)",
+        "url": "https://speedscore.net/blog/spacex-drops-fcc-objection-telesat-lightspeed"
+      }
+    ],
+    "image": "/images/spacex-drops-fcc-delay-request-on-telesat-295-satellite-lightspeed.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss063e010534"
+  },
+  {
+    "slug": "israel-idf-allocates-10b-shekels-to-eight-space-defense-projects",
+    "title": "Israel's IDF Allocates Over 10B Shekels to Eight Space Defense Projects",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-29T14:33:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "Nighttime view of Israel and the eastern Mediterranean coast photographed from the International Space Station in low Earth orbit",
+    "excerpt": "The Israel Defense Forces committed more than NIS 10 billion across eight space projects under its new Space Division, the only modernization domain to win full funding.",
+    "keyTakeaways": [
+      "The IDF allocated more than NIS 10 billion (about $3 billion) to eight space defense projects following the creation of a dedicated Space Division under Brig.-Gen. S., The Jerusalem Post reported citing Walla.",
+      "Space is the only area within Chief of Staff Lt.-Gen. Eyal Zamir's multi-year modernization forum to secure full funding, covering surveillance, early warning, missile defense, asset protection, and offensive space capabilities.",
+      "Alongside the space push, senior IDF officials warned of immediate operational readiness gaps, calling for accelerated procurement of tens of thousands of munitions and fixes for armored vehicle engine serviceability."
+    ],
+    "body": [
+      "The Israel Defense Forces has allocated more than 10 billion shekels (roughly $3 billion) across eight interconnected space defense projects as part of its multi-year force-modernization plan, The Jerusalem Post reported on Monday, citing Israeli outlet Walla. The funding follows the formal creation of a dedicated Space Division led by Brig.-Gen. S., elevating orbital operations alongside unmanned robotics and artificial intelligence in the military's long-term force structure.",
+      "A senior General Staff strategic forum chaired by IDF Chief of Staff Lt.-Gen. Eyal Zamir recently reviewed the military's multi-year priorities and budget constraints. According to a senior military source cited in the report, space capabilities emerged as the single modernization domain to secure full financial backing, with additional classified orbital programs already in planning and development through the Directorate of Defense Research and Development (DDR&D) and Israeli defense contractors.",
+      "The eight funded projects span both intelligence and active defense missions: expanding continuous simultaneous surveillance of regional adversaries, increasing wide-area Earth scanning, sharpening early-warning accuracy, and strengthening cross-branch military communications. The remaining initiatives target space-based ballistic missile defense for the Israeli home front, threat interception, protection of Israeli satellites in orbit, and offensive space capabilities.",
+      "Despite the full funding for space and a parallel push to stand up a dedicated robotics arm and accelerate AI integration across General Staff units, senior military officials cautioned that near-term logistical shortfalls remain acute. Sources warned of strained munitions stockpiles ahead of potential confrontation with Iran and cited systemic engine serviceability problems affecting tanks, Namer armored personnel carriers, and other ground vehicles.",
+      "Military officials said closing those immediate readiness gaps across multiple fronts, including Iran, Yemen, Iraq, Syria, Lebanon, Gaza, and the West Bank, will require a comprehensive budgetary package presented to Israel's political leadership to accelerate procurement of tens of thousands of munitions, aircraft, and ground vehicles. Readers can compare global defense prime budgets and military space spending trends on the AerospaceQuant Defense Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Eight space defense capabilities funded under the IDF's NIS 10B+ allocation. Source: The Jerusalem Post / Walla (Dec. 28-29, 2026).",
+          "headers": [
+            "Mission Area",
+            "Funded Capability Scope",
+            "Lead Oversight"
+          ],
+          "rows": [
+            [
+              "Persistent ISR",
+              "Simultaneous surveillance of regional adversaries from orbit",
+              "IDF Space Division"
+            ],
+            [
+              "Wide-Area Scanning",
+              "Expanded Earth-surface scanning coverage and revisit rates",
+              "IDF Space Division"
+            ],
+            [
+              "Early Warning",
+              "Higher-accuracy space-based launch and threat detection",
+              "IDF Space Division"
+            ],
+            [
+              "Joint Connectivity",
+              "Cross-branch and inter-directorate military communications",
+              "IDF General Staff"
+            ],
+            [
+              "Missile Defense & Interception",
+              "Space-based home-front ballistic defense and threat interception",
+              "DDR&D / Industry"
+            ],
+            [
+              "Space Control",
+              "Protection of Israeli orbital assets and offensive space capabilities",
+              "IDF Space Division / DDR&D"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "This is a race in development, production, and armament in which Israel must widen the gap between itself and its enemies, some of whom purchase products and services from Western countries, among others.",
+          "attribution": "Senior Israeli defense source",
+          "role": "Speaking to Walla, cited by The Jerusalem Post"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Jerusalem Post: IDF prioritizes space, robotics, AI amid military modernization push (Dec. 29, 2026)",
+        "url": "https://www.jpost.com/defense-and-tech/article-919664"
+      }
+    ],
+    "image": "/images/israel-idf-allocates-10b-shekels-to-eight-space-defense-projects.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss071e256968"
+  },
+  {
+    "slug": "hii-names-grant-hagen-mission-technologies-coo-in-three-role-shuffle",
+    "title": "HII Names Grant Hagen Mission Technologies COO in Three-Role Shuffle",
+    "category": "Defense Primes & Earnings",
+    "publishedAt": "2026-12-29T14:32:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "U.S. Navy amphibious transport dock USS Fort Lauderdale at HII's Ingalls Shipbuilding facility in Pascagoula, Mississippi",
+    "excerpt": "Huntington Ingalls Industries promoted Grant Hagen to COO of Mission Technologies effective Dec. 28 as Garry Schwartz retires, moving Chris Bishop to Warfare Systems president.",
+    "keyTakeaways": [
+      "HII (NYSE: HII) appointed Grant Hagen as chief operating officer of its Mission Technologies division effective Dec. 28, 2026, succeeding retiring executive Garry Schwartz.",
+      "Chris Bishop transitioned from chief growth officer to president of the Warfare Systems business group, while Traci Anderson stepped in as acting chief growth officer.",
+      "The leadership refresh supports HII's all-domain defense tech division alongside its Ingalls and Newport News yards, as the company generated $12.48 billion in FY2025 revenue."
+    ],
+    "body": [
+      "Huntington Ingalls Industries (NYSE: HII) announced a three-executive leadership transition inside its Mission Technologies division on Dec. 28, promoting Grant Hagen to chief operating officer effective immediately. Hagen succeeds Garry Schwartz, who is retiring after nearly a decade with the Virginia-based defense prime, according to an official company release.",
+      "In the accompanying moves, also effective Dec. 28, Mission Technologies chief growth officer Chris Bishop succeeded Hagen as president of the division's Warfare Systems group, while Traci Anderson was named acting chief growth officer. Hagen previously oversaw rapid hardware and software deployment for warfighter programs inside Warfare Systems and will now focus on operational execution across the entire division.",
+      "Anderson brings more than 20 years of experience leading defense growth organizations and has contributed to multibillion-dollar proposal wins across Mission Technologies, HII said. Bishop had directed the division's growth pipeline and business-group strategy prior to taking over Warfare Systems.",
+      "Mission Technologies operates alongside HII's Ingalls Shipbuilding and Newport News Shipbuilding divisions, accounting for the company's unmanned maritime, electronic warfare, C5ISR, and cyber portfolio across its 46,000-person workforce. Per SEC EDGAR 10-K filings tracked in AerospaceQuant's Defense Primes dataset as of Dec. 29, 2026, HII posted $12.48 billion in FY2025 revenue and $0.60 billion in net income, placing it between L3Harris ($21.86 billion) and TransDigm ($10.56 billion) among tracked U.S. defense primes. Explore HII's full multi-year financials on the AerospaceQuant Defense Primes page."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "HII Mission Technologies executive appointments effective Dec. 28, 2026. Source: HII Newsroom release (Dec. 28, 2026).",
+          "headers": [
+            "Executive",
+            "New Role",
+            "Prior Role",
+            "Transition Context"
+          ],
+          "rows": [
+            [
+              "Grant Hagen",
+              "Chief Operating Officer, Mission Technologies",
+              "President, Warfare Systems",
+              "Succeeds retiring COO Garry Schwartz"
+            ],
+            [
+              "Chris Bishop",
+              "President, Warfare Systems",
+              "Chief Growth Officer, Mission Technologies",
+              "Succeeds Hagen in hardware/software group"
+            ],
+            [
+              "Traci Anderson",
+              "Acting Chief Growth Officer",
+              "Senior Growth Leadership (20+ years)",
+              "Succeeds Bishop on interim basis"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Grant, Chris and Traci know our business, our customers and our culture well. I am confident their experience, partnerships and leadership will ensure a smooth transition while positioning Mission Technologies for continued growth and success.",
+          "attribution": "Andy Green",
+          "role": "Executive Vice President, HII and President, Mission Technologies"
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Mid-Tier U.S. Defense Primes Annual Revenue ($B, Latest 10-K)",
+          "categories": [
+            "L3Harris (LHX)",
+            "HII (HII)",
+            "TransDigm (TDG)",
+            "Palantir (PLTR)",
+            "Kratos (KTOS)",
+            "Rocket Lab (RKLB)"
+          ],
+          "series": [
+            {
+              "name": "Annual Revenue ($B)",
+              "data": [
+                21.86,
+                12.48,
+                10.56,
+                4.48,
+                1.35,
+                0.6
+              ]
+            }
+          ],
+          "y_axis_format": "${v}B",
+          "footnote": "Source: SEC EDGAR 10-K filings via AerospaceQuant Defense Primes dataset as of Dec. 29, 2026 (FY2025 for LHX, HII, PLTR, KTOS, RKLB; FY2026 for TDG)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "HII Newsroom: HII Mission Technologies Announces Leadership Updates to Support Continued Growth (Dec. 28, 2026)",
+        "url": "https://www.hii.com/news/hii-mission-technologies-announces-leadership-updates-to-support-continued-growth"
+      }
+    ],
+    "image": "/images/hii-names-grant-hagen-mission-technologies-coo-in-three-role-shuffle.jpg",
+    "imageCredit": "U.S. Navy / HII Ingalls Shipbuilding (Public Domain via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Launch_of_USS_Fort_Lauderdale_(LPD-28)_at_Ingalls_Shipbuilding_on_28_March_2020.jpg"
+  },
+  {
+    "slug": "ukraine-flags-us-software-delay-holding-up-promised-nasams-missiles",
+    "title": "Zelensky Flags U.S. Software Delay Holding Up Promised NASAMS Missiles",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-29T14:31:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "imageAlt": "U.S. Air Force F-16 Fighting Falcon aircraft in formation flight, sharing AIM-9X and AMRAAM air-to-air interceptors with ground-based NASAMS launchers",
+    "excerpt": "President Volodymyr Zelenskyy said a large, already-agreed package of NASAMS air defense interceptors remains undelivered after U.S. officials cited software problems pushing shipments into January.",
+    "keyTakeaways": [
+      "Ukrainian President Volodymyr Zelenskyy stated on Dec. 28 that a large, previously agreed package of NASAMS interceptor missiles has still not reached Ukraine as Kyiv warns of renewed Russian strikes.",
+      "Zelenskyy earlier said Ukraine's Defense Ministry was told by U.S. officials that software issues in the United States delayed agreed NASAMS deliveries until January, an explanation he called difficult to take seriously.",
+      "The holdup compounds multi-month waits for Pentagon approval of Patriot interceptor transfers and affects munitions shared between NASAMS launchers and Ukraine's F-16 fighter fleet."
+    ],
+    "body": [
+      "Ukrainian President Volodymyr Zelenskyy warned that a large, previously approved package of interceptor missiles for U.S.-Norwegian NASAMS air defense batteries has still not been delivered, compounding strain on Ukraine's layered air defenses ahead of anticipated winter strikes on energy and water infrastructure. RBC-Ukraine reported on Dec. 28-29 that Zelenskyy confirmed evidence of stalled interceptor deliveries across already-agreed packages.",
+      "The holdup follows Zelenskyy's Dec. 14 disclosure that Ukraine's Ministry of Defense had been informed by U.S. counterparts that agreed NASAMS missile shipments could not proceed until January because of software problems in the United States. Both The Kyiv Independent and Ukrainian defense outlet Militarnyi quoted Zelenskyy questioning that rationale while instructing Ukraine's Foreign Ministry, intelligence agencies, and Security Service (SBU) to press Washington through bilateral channels.",
+      "Developed jointly by RTX's Raytheon and Norway's Kongsberg, NASAMS provides short-to-medium-range protection against Russian Kh-101 and Kalibr cruise missiles, Shahed one-way attack drones, and manned aircraft. Militarnyi noted that the ammunition delay also ripples into Ukraine's Air Force operations because NASAMS launchers fire the same American air-to-air interceptors, including AIM-9X and AMRAAM variants, used by Ukrainian F-16 fighters.",
+      "The NASAMS bottleneck sits alongside separate delays in ballistic missile defense resupply. Zelenskyy said Kyiv has been waiting months for Pentagon sign-off to transfer additional Patriot interceptors to Europe for onward delivery to Ukraine, even as Ukraine's Energy Ministry reported nearly 250 targeted Russian strikes on energy sites in a single week in December. For context on recent U.S. NASAMS contracting, AerospaceQuant tracked RTX's $711.8 million Egypt NASAMS and Navy RAM missile awards on Dec. 22."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "It is difficult to take seriously the explanation received by Ukraine's Defense Ministry that, supposedly because of software problems in the U.S., the agreed supply of interceptors for NASAMS cannot take place until January.",
+          "attribution": "Volodymyr Zelenskyy",
+          "role": "President of Ukraine"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Delayed U.S.-linked air defense interceptors flagged by Ukrainian leadership in December 2026. Sources: RBC-Ukraine, The Kyiv Independent, Militarnyi.",
+          "headers": [
+            "Air Defense System",
+            "Primary Target Set",
+            "Reported Bottleneck",
+            "Operational Impact"
+          ],
+          "rows": [
+            [
+              "NASAMS (RTX / Kongsberg)",
+              "Cruise missiles (Kh-101, Kalibr), Shahed drones, aircraft",
+              "U.S. software issue cited; delivery pushed to January",
+              "Large agreed package still undelivered; shares AIM-9X/AMRAAM with F-16s"
+            ],
+            [
+              "Patriot (RTX / Lockheed)",
+              "Russian ballistic and hypersonic missiles",
+              "Multi-month wait for Pentagon transfer sign-off",
+              "Severe interceptor shortage protecting energy and grid sites"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "RBC-Ukraine: Major NASAMS air defense shipment still hasn't reached Ukraine, Zelenskyy says (Dec. 2026)",
+        "url": "https://newsukraine.rbc.ua/news/major-nasams-air-defense-shipment-still-hasn-1798484580.html"
+      },
+      {
+        "label": "The Kyiv Independent: Ukraine faces delays in US deliveries of NASAMS, not just Patriot interceptors, Zelensky says (Dec. 14, 2026)",
+        "url": "https://kyivindependent.com/ukraine-faces-delays-in-us-deliveries-of-nasams-not-just-patriot-interceptors-zelensky-says/"
+      },
+      {
+        "label": "Militarnyi: USA Delays Missile Deliveries for the NASAMS Air Defense System, Zelensky says (Dec. 2026)",
+        "url": "https://militarnyi.com/en/news/usa-delays-missile-deliveries-nasams-air-defense-zelensky/"
+      }
+    ],
+    "image": "/images/ukraine-flags-us-software-delay-holding-up-promised-nasams-missiles.jpg",
+    "imageCredit": "NASA/John Kraus",
+    "imageCreditUrl": "https://images.nasa.gov/details/NHQ20260208_admin_0001"
+  },
+  {
+    "slug": "italy-space-factory-raises-2-4m-euros-ahead-of-feb-2027-ireos-launch",
+    "title": "Space Factory Raises €2.4M Ahead of Feb. 2027 Falcon 9 IREOS Launch",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-29T14:30:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "imageAlt": "Small satellites deploying from the NanoRacks CubeSat Deployer in low Earth orbit above Earth",
+    "excerpt": "Naples orbital microgravity startup Space Factory closed a €2.4M round led by Graded Holding as 2026 production value rose 169% to €3.5M and backlog hit €10M.",
+    "keyTakeaways": [
+      "Italian space startup Space Factory raised €2.4 million in a capital increase led by existing shareholder Graded Holding (€2.2M) alongside new investor EPM (€200,000), Corriere Comunicazioni reported.",
+      "The Naples company closed 2026 with production value up 169% year over year from €1.3 million to €3.5 million, a €10 million order backlog, and a team of 18 specialists.",
+      "Proceeds back the Italian Space Agency-supported IREOS 0 microsatellite launching in February 2027 on a SpaceX Falcon 9 via D-Orbit's ION carrier, followed by IREOS 1 on Isar Aerospace's Spectrum in 2028."
+    ],
+    "body": [
+      "Italian orbital microgravity and atmospheric reentry startup Space Factory has closed a €2.4 million capital increase to fund its IREOS microsatellite program ahead of its debut SpaceX Falcon 9 flight in February 2027. Existing backer Graded Holding led the first closing with €2.2 million, while Naples-based EPM, owned by the Esposito family, joined the cap table with €200,000, Corriere Comunicazioni and Gazzetta di Napoli reported.",
+      "The investment pairs fresh capital with a strategic launch tie: EPM's owners are also investors in German rocket builder Isar Aerospace, whose Spectrum vehicle is booked to carry Space Factory's second mission, IREOS 1, in 2028. Space Factory closed 2026 with a 169% jump in production value, rising from €1.3 million in 2025 to €3.5 million, while building a €10 million order backlog across an 18-specialist workforce.",
+      "Proceeds will finance mission operations for IREOS 0, scheduled to launch in February 2027 aboard a SpaceX Falcon 9 and deploy via Italian operator D-Orbit's ION orbital transfer vehicle. Backed by the Italian Space Agency (ASI), which funded both the payload hardware and Falcon 9 launch slot, IREOS 0 will carry two interactive MiniLab 3.0 units enabling biopharmaceutical and life-science customers to run and monitor pre-clinical microgravity experiments in real time.",
+      "IREOS 0 will also serve as an in-orbit qualification flight for IRENE, Space Factory's proprietary deployable atmospheric reentry technology designed to return orbital payloads safely to Earth for recovery and reuse. The Naples firm developed the IREOS architecture alongside Thales Alenia Space in Turin for initial design, the Italian Aerospace Research Center (CIRA) for qualification testing, and regional SMEs coordinated by the Campania Aerospace District, with a third mission, IREOS 2, planned for 2029. Track upcoming Falcon 9 and European commercial flights on the AerospaceQuant Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Space Factory 2026 financing and commercial metrics. Source: Corriere Comunicazioni and Gazzetta di Napoli (Dec. 2026).",
+          "headers": [
+            "Metric",
+            "Figure",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Capital increase",
+              "€2.4 million",
+              "€2.2M Graded Holding; €200,000 EPM (Isar Aerospace backer)"
+            ],
+            [
+              "2026 production value",
+              "€3.5 million",
+              "Up 169% from €1.3 million in 2025"
+            ],
+            [
+              "Order backlog",
+              "€10.0 million",
+              "Microgravity research and reentry program orders"
+            ],
+            [
+              "Headcount",
+              "18 specialists",
+              "Naples headquarters; partners include Thales Alenia Space and CIRA"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Space Factory IREOS Mission Roadmap",
+          "items": [
+            {
+              "date": "Feb. 2027",
+              "title": "IREOS 0 debut on SpaceX Falcon 9",
+              "detail": "ASI-funded flight via D-Orbit ION carrier with two MiniLab 3.0 biopharma labs and IRENE reentry qualification."
+            },
+            {
+              "date": "2028",
+              "title": "IREOS 1 on Isar Aerospace Spectrum",
+              "detail": "Second commercial microgravity mission leveraging EPM's strategic investor link to Isar Aerospace."
+            },
+            {
+              "date": "2029",
+              "title": "IREOS 2 commercial expansion",
+              "detail": "Third satellite extending continuous orbital life-science and payload-return services."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Corriere Comunicazioni: Space Factory, aumento di capitale da 2,4 milioni di euro (Dec. 2026)",
+        "url": "https://www.corrierecomunicazioni.it/space-economy/space-factory-24-milioni-per-la-sperimentazione-preclinica-in-orbita/"
+      },
+      {
+        "label": "Gazzetta di Napoli: Space Factory 2026 da record, aumento di capitale da 2,4 milioni (Dec. 2026)",
+        "url": "https://www.gazzettadinapoli.it/economia-2/imprese-e-protagonisti/space-factory-2026-da-record/"
+      }
+    ],
+    "image": "/images/italy-space-factory-raises-2-4m-euros-ahead-of-feb-2027-ireos-launch.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss053e225398"
+  },
+  {
     "slug": "arizona-residents-appeal-spacexs-50b-cochise-county-data-center-vote",
     "title": "Arizona Residents Appeal SpaceX's $50B Cochise County Data Center Vote",
     "excerpt": "Local opponents appealed Cochise County's 7-2 approval of SpaceX's $50B, 6-gigawatt Colossus 3 campus over 24/7 construction and an expanded 1,351-acre plan.",
@@ -15194,25 +15654,26 @@
     "author": "AerospaceQuant Launch Desk",
     "imagePrompt": "Photorealistic close-up of a small stack of old-fashioned engraved paper stock certificates tied with red ribbon on a wooden desk, a brass rocket-shaped paperweight beside them, a softly blurred Christmas tree with warm lights in the background, evening lamplight, shallow depth of field, no people, no text, no logos",
     "imageAlt": "Illustration: a ribbon-tied stack of paper stock certificates and a brass rocket paperweight on a desk, with a blurred Christmas tree behind",
-    "excerpt": "Treasury's Trump Accounts program says two SpaceX shares, one each from SpaceX and Musk, are now in more than 9 million children's accounts, about $300 per child, with more to come.",
+    "excerpt": "Update (Dec. 29): Treasury Secretary Scott Bessent says 4M newly claimed Trump Accounts will each get two SpaceX shares on Dec. 30 (~$1.24B), lifting total funded accounts to ~13.2M.",
     "keyTakeaways": [
-      "Trump Accounts, the Treasury-run program, said on December 21 that two SpaceX shares donated by Elon Musk and SpaceX have been deposited into more than 9 million claimed children's accounts; TheWrap put the count at 9.2 million and the value at roughly $300 per child.",
-      "More deposits will follow: children born by December 31, 2026 can still get the shares if their accounts are claimed by December 2028, and SpaceX said it will distribute more as families claim accounts, TheWrap reported.",
-      "At about $300 per child, Monday's deposits are worth roughly $2.8 billion, and all 70 million created accounts would come to about $21 billion, AerospaceQuant calculates."
+      "Update (Dec. 29): Treasury Secretary Scott Bessent said on Monday that an additional 4 million newly claimed Trump Accounts will each receive two SpaceX shares on Wednesday, Dec. 30 (8 million shares worth roughly $1.24 billion at Monday's $154.47 close).",
+      "Combined with the Dec. 21 first wave of 9.2 million claimed accounts, the second tranche brings total SpaceX-funded children's accounts to roughly 13.2 million; Elon Musk urged families to claim accounts by Wednesday, especially for teens born in 2009 facing a Dec. 31 age cutoff.",
+      "At Monday's $154.47 closing price (~$309 per child), all 70 million created Trump Accounts would represent roughly $21.6 billion in SpaceX stock if fully claimed by the December 2028 deadline, AerospaceQuant calculates."
     ],
     "body": [
+      "Update (Dec. 29): U.S. Treasury Secretary Scott Bessent announced on Monday, Dec. 28 that an additional four million newly claimed Trump Accounts will each receive two shares of SpaceX stock on Wednesday, Dec. 30, Tesla North reported. At Monday's closing price of $154.47 per share, the eight-million-share second tranche is worth roughly $1.24 billion (about $309 per child) and lifts total funded accounts from 9.2 million to roughly 13.2 million. Elon Musk reshared Bessent's X post urging parents to claim accounts by Wednesday, a critical deadline for children born in 2009 because program rules require deposits before the calendar year a child turns 18 (Dec. 31, 2026).",
       "More SpaceX shares are headed into children's Trump Accounts as parents claim them. Children born on or before December 31, 2026 can still receive the gift if their accounts are claimed by December 2028, and the shares must be deposited before the year the child turns 18, the Treasury's Trump Accounts program said on Monday, December 21. SpaceX said it will distribute additional shares as more families claim accounts, TheWrap reported.",
-      "The first round is done. Trump Accounts announced that two shares of SpaceX stock donated by Elon Musk and SpaceX have been deposited into more than 9 million claimed accounts. SpaceX said it deposited one share into each of 9.2 million accounts, with Musk personally matching it, and the two shares were worth roughly $300 per child as of Monday afternoon, TheWrap reported. Treasury said the gift lifts total deposits into Trump Accounts since July 4, 2026 to $13 billion.",
-      "At about $300 per child, the 9.2 million funded accounts hold roughly $2.8 billion of SpaceX stock, half from the company and half from Musk, AerospaceQuant calculates. Treasury said on December 14 that 70 million accounts have been created. If every one were claimed and funded at Monday's price, the gift would reach about $21 billion, AerospaceQuant calculates, in line with TheWrap's estimate of more than $20 billion. The shares generally cannot be sold for five years or until the child turns 18, TheWrap reported.",
-      "Musk's half was cleared last week. In a December 16 release, SpaceX said Goldman Sachs, lock-up release agent for its offering of 555,555,555 Class A shares, was waiving a condition of Musk's lock-up solely so he could contribute one share for each eligible child with a claimed account. AerospaceQuant covered that waiver on December 17.",
-      "SpaceX's gift follows one from its President and COO Gwynne Shotwell and her husband Robert, whose shares went to roughly two million children ages 11 to 17 in lower-income areas, Treasury said on December 14. President Trump thanked Musk at a Mar-a-Lago event on Monday, TheWrap reported.",
+      "The first round is done. Trump Accounts announced that two shares of SpaceX stock donated by Elon Musk and SpaceX have been deposited into more than 9 million claimed accounts. SpaceX said it deposited one share into each of 9.2 million accounts, with Musk personally matching it, and the two shares were worth roughly $300 per child as of Monday afternoon, Dec. 21, TheWrap reported. Treasury said the gift lifts total deposits into Trump Accounts since July 4, 2026 to $13 billion.",
+      "At about $300 per child, the 9.2 million funded accounts held roughly $2.8 billion of SpaceX stock, half from the company and half from Musk, AerospaceQuant calculates. Treasury said on December 14 that 70 million accounts have been created. If every one were claimed and funded at roughly $300 to $309 per child, the gift would reach about $21 billion, AerospaceQuant calculates, in line with TheWrap's estimate of more than $20 billion. The shares generally cannot be sold for five years or until the child turns 18, TheWrap reported.",
+      "Musk's half was cleared in mid-December. In a December 16 release, SpaceX said Goldman Sachs, lock-up release agent for its offering of 555,555,555 Class A shares, was waiving a condition of Musk's lock-up solely so he could contribute one share for each eligible child with a claimed account. AerospaceQuant covered that waiver on December 17.",
+      "SpaceX's gift follows one from its President and COO Gwynne Shotwell and her husband Robert, whose shares went to roughly two million children ages 11 to 17 in lower-income areas, Treasury said on December 14. President Trump thanked Musk at a Mar-a-Lago event on December 21, TheWrap reported.",
       "For SpaceX's next flights, see the AerospaceQuant Launch Tracker."
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 0,
         "table": {
-          "caption": "SpaceX shares in Trump Accounts. Counts from Trump Accounts (Treasury) releases of Dec. 14 and Dec. 21, 2026 and TheWrap (Dec. 21); dollar values are AerospaceQuant's calculation at TheWrap's roughly $300 per child (about $150 a share) as of Monday afternoon, Dec. 21.",
+          "caption": "SpaceX shares in Trump Accounts across Dec. 21 and Dec. 30 tranches. Sources: Trump Accounts (Treasury) releases, TheWrap (Dec. 21), and Tesla North citing Secretary Scott Bessent (Dec. 28, 2026); dollar totals are AerospaceQuant calculations.",
           "headers": [
             "Measure",
             "Figure",
@@ -15225,30 +15686,30 @@
               "Trump Accounts; TheWrap"
             ],
             [
-              "Accounts funded Dec. 21",
-              "9.2 million (Treasury: more than 9 million)",
-              "TheWrap; Trump Accounts"
+              "First tranche (Dec. 21)",
+              "9.2 million accounts (~$2.8B at ~$300/child)",
+              "TheWrap; AerospaceQuant calc."
             ],
             [
-              "Value per child",
-              "About $300",
-              "TheWrap"
+              "Second tranche (Dec. 30)",
+              "4.0 million newly claimed accounts (~$1.24B at $154.47/sh)",
+              "Sec. Scott Bessent via Tesla North"
             ],
             [
-              "Value deposited so far",
-              "About $2.8 billion (9.2M x $300)",
+              "Cumulative funded accounts",
+              "~13.2 million accounts (~26.4M shares)",
               "AerospaceQuant calculation"
             ],
             [
               "If all 70M created accounts are funded",
-              "About $21 billion (70M x $300)",
+              "About $21B-$21.6B",
               "AerospaceQuant calculation"
             ]
           ]
         }
       },
       {
-        "after": 1,
+        "after": 2,
         "quote": {
           "text": "Elon Musk's powerful gift helps to fulfil the founding ambition of Trump Accounts: that every American can be a shareholder.",
           "attribution": "Scott Bessent",
@@ -15257,6 +15718,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "Tesla North: SpaceX Shares in Trump Accounts: Next Deposit Is December 30 (Dec. 28, 2026)",
+        "url": "https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/"
+      },
       {
         "label": "Trump Accounts (U.S. Treasury): Trump Accounts Receive SpaceX Shares Donated by Elon Musk and SpaceX (Dec. 21, 2026)",
         "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/"
@@ -15275,7 +15740,8 @@
       }
     ],
     "image": "/images/spacex-and-musk-put-2-shares-in-9-2m-trump-accounts-gift-could-top-20b-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-29T14:35:00Z"
   },
   {
     "slug": "spacex-catches-starship-booster-23-on-flight-16-ship-catch-set-for-tuesday",
