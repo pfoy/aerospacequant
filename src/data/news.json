@@ -15914,8 +15914,8 @@
   },
   {
     "slug": "iss-external-cooling-loop-b-fails-prompting-nasa-spacewalk-review",
-    "title": "Spacewalkers Install Spare ISS Cooling Pump as Third EVA Set for Dec. 29",
-    "excerpt": "Menon and Kutryk completed 6h 9m U.S. Spacewalk 103 at 18:23 UTC Dec. 27, installing the spare Loop B pump and passing a motor test ahead of EVA 104 NET Dec. 29.",
+    "title": "Third Spacewalk Restores ISS Cooling Loop B as New Pump Starts Up",
+    "excerpt": "Menon and Kutryk finished the 6h 27m Spacewalk 104 on Dec. 29, plumbing in the spare pump; NASA says Loop B is running normally and shut-down systems come back next.",
     "category": "Launch & Exploration",
     "date": "2026-12-22",
     "publishedAt": "2026-12-22T02:42:00Z",
@@ -15933,11 +15933,12 @@
       "Orbital Operations"
     ],
     "keyTakeaways": [
-      "NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk completed U.S. Spacewalk 103 at 1:23 p.m. EST (18:23 UTC) on Dec. 27 after 6 hours and 9 minutes.",
-      "The crew removed the failed port-truss Loop B pump, bolted the spare module into place, connected five electrical cables, and ground teams verified motor spin-up.",
-      "U.S. Spacewalk 104 is scheduled no earlier than Dec. 29 at 7:30 a.m. EST (12:30 UTC) to connect four ammonia fluid lines and permanently stow the failed pump."
+      "U.S. Spacewalk 104 ended at 18:33 UTC Dec. 29 after 6 hours 27 minutes, completing the spare pump installation with four fluid-line connections.",
+      "Ground teams started the new pump and NASA says cooling Loop B is operating normally; nonessential systems and payloads will be powered back up over the coming days.",
+      "The failed pump module was stowed on an external platform on the port truss; it was the 289th spacewalk for station assembly and maintenance."
     ],
     "body": [
+      "Update (Dec. 29, 2026): Station cooling Loop B is running normally again. NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk ended U.S. Spacewalk 104 at 1:33 p.m. EST (18:33 UTC) after 6 hours and 27 minutes, NASA said on its space station blog. They connected four fluid lines to finish installing the spare pump module, moved the failed pump to an external storage platform on the port truss and cleaned up the worksite. Ground teams then started the new pump, and NASA says controllers will spend the coming days restoring power to the nonessential systems and science payloads shut down after the loop failed. It was Menon's eighth spacewalk, Kutryk's fifth and the 289th in support of station assembly, maintenance and upgrades, closing a three-spacewalk repair that began Dec. 24.",
       "Update (Dec. 27, 2026, 20:30 UTC): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk concluded U.S. Spacewalk 103 at 1:23 p.m. EST (18:23 UTC) after six hours and nine minutes, successfully installing the spare Loop B coolant pump module on the International Space Station port truss, according to NASA's space station blog. After bolting the replacement unit into place and connecting five electrical cables, ground flight controllers performed a successful aliveness test with a short spin-up of the spare pump's motors as the crew re-entered the Quest airlock. The excursion was the seventh spacewalk for Menon, the fourth for Kutryk, and the 288th in ISS history. NASA said U.S. Spacewalk 104 will be scheduled no earlier than Tuesday, Dec. 29 at 7:30 a.m. EST (12:30 UTC), with live coverage beginning at 6:00 a.m. EST (11:00 UTC), to connect the four ammonia fluid lines and move the failed pump module from temporary stowage to a permanent external spare parts platform.",
       "Update (Dec. 27, 2026, later): NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk exited the Quest airlock at 7:14 a.m. EST (12:14 UTC) on Sunday, Dec. 27, to begin U.S. Spacewalk 103, according to NASA's International Space Station blog. Using a contingency procedure built by Johnson Space Center engineers over the Christmas holiday, Menon used a small wrench and vice grips to remove two nuts from the stuck bail handle on the jammed ammonia quick-disconnect fitting, inserted an L-shaped Allen wrench as an impromptu lever to unlock the detent button, and freed the fluid line after flight controllers depressurized it, CBS News reported from NASA's live coverage. The pair plugged the line into an insulated jumper box to regulate ammonia pressure, disconnected the final two electrical connectors, and removed the failed 780-pound Loop B pump module from the port truss to clear the bay for the replacement spare.",
       "Update (Dec. 27, 2026): NASA mission managers and engineers polled \"go\" on Dec. 26 (23:25 UTC blog update) for U.S. Spacewalk 103, confirming a 7:30 a.m. EST (12:30 UTC) start on Sunday, Dec. 27, with NASA+ coverage beginning at 6:00 a.m. EST (11:00 UTC). Ground engineers developed multiple procedures to free the stuck quick-disconnect fluid line on the failed Loop B pump module, including possibly disassembling the bail handle (a pivoted lever on the quick disconnect) that interfered with removing the spool positioning device clamp. NASA astronaut Anil Menon and CSA astronaut Joshua Kutryk will work to finish removing the remaining two of four quick-disconnect lines, move the failed unit to temporary stowage, and install the spare pump module if time permits, with U.S. Spacewalk 104 available if needed.",
@@ -15952,7 +15953,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "agenda": {
           "title": "ISS Loop B pump replacement timeline (UTC)",
           "items": [
@@ -15985,7 +15986,7 @@
         }
       },
       {
-        "after": 6,
+        "after": 7,
         "table": {
           "caption": "International Space Station Cooling Loop B anomaly and mitigation status (Dec. 21, 2026)",
           "headers": [
@@ -16028,6 +16029,10 @@
     ],
     "sources": [
       {
+        "label": "NASA Space Station blog: Astronauts Complete Spacewalk, Restore Station Cooling Functionality (Dec. 29, 2026)",
+        "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+      },
+      {
         "label": "NASA ISS Blog: Astronauts Complete Second Spacewalk for Pump Module Replacement (Dec. 27, 2026)",
         "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
       },
@@ -16069,7 +16074,7 @@
       }
     ],
     "imageCreditUrl": "https://images.nasa.gov/details/s132e013215",
-    "updatedAt": "2026-12-27T20:33:00Z"
+    "updatedAt": "2026-12-29T19:39:00Z"
   },
   {
     "slug": "air-force-shortlists-four-guard-bases-for-next-f-35a-fighter-squadrons",
@@ -29614,18 +29619,19 @@
   },
   {
     "slug": "boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v",
-    "title": "Boeing's Uncrewed Starliner-1 Now Targets Jan. 19 Launch on Atlas V",
+    "title": "Boeing Starts Fueling Starliner-1 for Jan. 19 Uncrewed Atlas V Launch",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-14T22:40:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
-    "excerpt": "NASA now targets no earlier than 19:35 UTC on Jan. 19, 2027 for the uncrewed Starliner-1 on Atlas V, after the first part of a two-part readiness review began Dec. 16.",
+    "excerpt": "Boeing began loading hydrazine and nitrogen tetroxide into Starliner-1 on Dec. 29; NASA still targets 19:35 UTC Jan. 19, 2027 for the uncrewed Atlas V launch.",
     "keyTakeaways": [
-      "Update (Dec 17): NASA said Starliner-1 targets no earlier than 2:35 p.m. EST (19:35 UTC) on January 19, 2027, from Space Launch Complex 41; a two-part readiness review began December 16 and ends in an agency-level Flight Readiness Review.",
+      "Boeing began several days of Starliner-1 fueling the week of Dec. 29; NASA's target remains no earlier than 19:35 UTC on Jan. 19, 2027, from SLC-41.",
       "NASA's @NASAAdmin account said on December 15 that the 2024 Crew Flight Test put Wilmore and Williams \"in a life-threatening situation\"; ULA began stacking the Atlas V for Starliner-1 on December 12.",
       "Starliner-1 is an uncrewed engineering mission that also carries some cargo; it will stress-test propulsion and check thermal and helium seal fixes made after the 2024 Crew Flight Test, which NASA declared a Type A mishap."
     ],
     "body": [
+      "Update (Dec. 29, 2026): Boeing has started fueling the Starliner-1 spacecraft, NASA said in a Dec. 29 Commercial Crew blog post, and the launch target is unchanged at no earlier than 2:35 p.m. EST (19:35 UTC) on Jan. 19, 2027. Inside Boeing's Commercial Crew and Cargo Processing Facility at Kennedy, teams will purge the propulsion system with nitrogen and then spend several days loading monomethyl hydrazine and nitrogen tetroxide into the crew and service modules. Once fueled, the capsule will be moved to Space Launch Complex 41 and stacked on its Atlas V. NASA says the uncrewed flight will run propulsion tests that deliberately stress the system beyond a normal profile, to check the thermal and helium-seal fixes made since the 2024 Crew Flight Test.",
       "Update (Dec 17): Starliner-1 now has a launch date. NASA said in a December 17 Commercial Crew blog post that the uncrewed mission is targeting no earlier than 2:35 p.m. EST (19:35 UTC) on Tuesday, January 19, 2027, on a United Launch Alliance Atlas V from Space Launch Complex 41 at Cape Canaveral Space Force Station. In the same post, NASA said its Low Earth Orbit Program and Boeing began the first part of a two-part program flight readiness review on December 16, covering Starliner's current readiness, changes since the 2024 Crew Flight Test and the closure of corrective actions from NASA's Program Investigation Team. The second part, planned in a few weeks, will cover ULA's Atlas V readiness, the remaining readiness work and open technical items, and leads to an agency-level Flight Readiness Review at which NASA leadership makes a final assessment before authorizing the mission to proceed toward launch. On the way to and from the station, Starliner will run propulsion tests that stress the system beyond a normal flight profile to gather certification data, including on propulsion thermal improvements and helium system seal modifications, and will land in the western United States, NASA said. As of December 18, Launch Library 2 lists the same time, January 19 at 19:35 UTC, with status To Be Confirmed.",
       "Update (Dec 15, later): NASA's leadership addressed the 2024 flight again on Tuesday. In a December 15 post on the NASA Administrator's official X account, @NASAAdmin, embedded by NASA Watch, the agency said the Crew Flight Test mishap put astronauts Butch Wilmore and Suni Williams \"in a life-threatening situation as they approached the International Space Station.\" The post said the pair regained control and docked, that Starliner suffered another thruster failure on its uncrewed descent before landing at White Sands, and that the crew came home on SpaceX's Crew-9 Dragon. It said one of the Administrator's first priorities was to \"address NASA's responsibility for the decisions leading up to the mishap and how we handled the investigation after the crew came home,\" and that the goal of maintaining two independent crew pathways to low Earth orbit had been allowed to \"override sound judgment and decision-making.\" On timing, it said: \"In about a month, we plan to fly Starliner again on an uncrewed test mission.\" The post gave no launch date, and it restates the findings NASA published in February rather than adding new technical detail. As of December 15, Launch Library 2 still lists Starliner-1 no earlier than January 14, 2027, status To Be Determined.",
       "Update (Dec 15): United Launch Alliance has started building the rocket. NASA said in a December 14 Commercial Crew blog post that ULA began stacking the Atlas V for Starliner-1 on Saturday, December 12, moving the first-stage booster from its Advanced Spaceflight Operations Center to the Vertical Integration Facility at Space Launch Complex 41. Over the next month, teams plan to add the Centaur upper stage and two solid rocket boosters and run a series of tests before Boeing's Starliner is installed on top. At that point NASA said no official launch target date had been set. Separately, SpaceX CEO Elon Musk replied on X on December 14 to a clip of former Crew Flight Test commander Butch Wilmore recounting the 2024 thruster failures, writing, \"This is why SpaceX had to rescue the astronauts,\" as reported by Yahoo Finance and TipRanks. NASA and Boeing have not publicly responded to the post, and it does not change the Starliner-1 plan.",
@@ -29638,6 +29644,10 @@
       "Track the Starliner-1 date on AerospaceQuant's Global Launch Manifest, which follows Launch Library 2 NETs for every scheduled orbital launch, and see the rocket NASA plans to certify next on our Vulcan Centaur vehicle page."
     ],
     "sources": [
+      {
+        "label": "NASA Commercial Crew blog: NASA's Boeing Starliner-1: Spacecraft Fueling Begins (Dec. 29, 2026)",
+        "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
+      },
       {
         "label": "NASA Commercial Crew blog: NASA, Boeing Programs Evaluate Starliner Readiness During Review for Starliner-1 (Dec. 17, 2026)",
         "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/17/nasa-boeing-programs-evaluate-starliner-readiness-during-review-for-starliner-1/"
@@ -29685,7 +29695,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "embed": {
           "type": "x",
           "url": "https://x.com/NASAAdmin/status/2132884904115687882",
@@ -29693,7 +29703,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "agenda": {
           "title": "Starliner's road back to the station",
           "items": [
@@ -29736,7 +29746,7 @@
         }
       },
       {
-        "after": 6,
+        "after": 7,
         "figure": {
           "src": "/images/news/fig/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-1.jpg",
           "alt": "iss071e182982",
@@ -29746,7 +29756,7 @@
         }
       },
       {
-        "after": 7,
+        "after": 8,
         "quote": {
           "text": "Starliner's next flight is a critical step on the path to achieving full system certification and ensuring a sustained human presence in low Earth orbit.",
           "attribution": "Dana Weigel",
@@ -29757,7 +29767,7 @@
     "image": "/images/boeings-uncrewed-starliner-1-targets-january-2027-launch-on-atlas-v-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
     "imageAlt": "Illustration: a capsule atop a rocket on a coastal launch pad at blue hour",
-    "updatedAt": "2026-12-19T01:10:00Z"
+    "updatedAt": "2026-12-29T19:39:00Z"
   },
   {
     "slug": "space-command-nominee-says-us-commanders-not-spacex-will-run-starshield",
