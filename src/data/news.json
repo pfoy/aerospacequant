@@ -1,5 +1,542 @@
 [
   {
+    "slug": "lockheed-wins-100m-f-35-odin-deal-in-1-74b-dec-28-dod-awards",
+    "title": "Lockheed Wins $100M F-35 ODIN Deal as Pentagon Signs $1.74B in Awards",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T02:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Lockheed Martin",
+      "F-35",
+      "ODIN",
+      "Kratos",
+      "Sikorsky",
+      "Pentagon Contracts"
+    ],
+    "image": "/images/lockheed-wins-100m-f-35-odin-deal-in-1-74b-dec-28-dod-awards.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Stealth multirole fighter jet inside a modern military maintenance hangar bathed in blue lighting at dusk",
+    "excerpt": "Naval Air Systems Command awarded Lockheed Martin a $100M F-35 ODIN modernization IDIQ alongside $1.42B in WHS RDT&E support and an $84.6M Kratos target drone increase.",
+    "keyTakeaways": [
+      "Lockheed Martin Aeronautics won a $100 million sole-source Navy IDIQ (N0001927D1009) to modernize F-35 Operational Data Integrated Network software in Orlando through December 2031.",
+      "Washington Headquarters Services awarded six firms a $1.424 billion shared-ceiling RDT&E engineering and technical support IDIQ running through January 2031.",
+      "Kratos Unmanned Aerial Systems received an $84.61 million ceiling increase for BQM-167A Air Force subscale targets, while Sikorsky, Moog, GE Aerospace, and Northrop Grumman booked $131.3 million in aviation orders."
+    ],
+    "body": [
+      "Naval Air Systems Command awarded Lockheed Martin Aeronautics a $100 million cost-plus-fixed-fee indefinite-delivery, indefinite-quantity contract on Dec. 28 to modernize software and hardware for the F-35 Lightning II Operational Data Integrated Network, according to the Pentagon's daily contract digest carried by ClearanceJobs. The non-competitive contract, numbered N0001927D1009, covers development and modernization work in Orlando, Florida, with completion expected in December 2031 and funding obligated on individual delivery orders.",
+      "The Lockheed Martin award anchored a Dec. 28 Pentagon aerospace and defense contract slate totaling $1.74 billion in AerospaceQuant's tally of seven major aviation, drone, propulsion, and research awards, excluding a separate $7.08 billion Defense Health Agency TRICARE option. The largest single defense engineering award went to six contractors under a Washington Headquarters Services multiple-award IDIQ with a shared ceiling of $1,423,793,386 for Research, Development, Test, and Evaluation Engineering and Technical Support Services through Jan. 31, 2031.",
+      "The six WHS awardees are Abacus Technology Corp. (HQ003427DE001), Innovation Pathways LLC (HQ003427DE002), NOU Systems Inc. (HQ003427DE003), Business Integra Technology Solutions Inc. (HQ003427DE004), CORE4CE LLC (HQ003427DE005), and Logic Gate JV LLC (HQ003427DE006). Each firm received $3,000 in initial obligation at award, with work scheduled across the Pentagon, the Mark Center, and other National Capital Region locations.",
+      "In Air Force unmanned systems, the Air Force Life Cycle Management Center at Eglin Air Force Base granted Kratos Unmanned Aerial Systems an $84,613,612 ceiling increase modification (P00038 on contract FA8678-21-D-0001) for BQM-167A Air Force Subscale Aerial Targets covering Lots 22 through 24. The Dec. 23 modification raises cumulative contract face value from $374,043,801 to $458,657,413, with work in Sacramento, California, running through Aug. 6, 2032.",
+      "Naval aviation sustainment and propulsion accounted for three additional prime awards. Sikorsky Aircraft Corp. won a $57,716,264 firm-fixed-price delivery order (N6833527F1048) for CH-53K King Stallion air-transport support equipment, including 64 rotor stand and tie-down sets and 192 low-profile jack sets, with $54.31 million in FY2025 and $3.40 million in FY2026 Navy aircraft procurement funds obligated immediately. Defense Logistics Agency Weapons Support also awarded Moog Military Aircraft LLC a six-year, $44,935,215 sole-source contract (SPRPA1-27-C-VA23) for Navy swashplates through Dec. 27, 2032.",
+      "Rounding out the aviation awards, General Electric Co. in Lynn, Massachusetts, received a $14,458,153 delivery order (N0042127F1023) under the F414 Component Improvement Program supporting F/A-18E/F, EA-18G, and CH-53K propulsion through December 2027, while Northrop Grumman Systems Corp. booked a $14,150,567 sole-source Foreign Military Sales contract (FA8625-27-C-B001) funded by Iraq for C-172 and C-208 contractor logistics support. Readers can compare revenue and backlog across Lockheed Martin, GE Aerospace, Northrop Grumman, and Kratos in AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Major Aerospace and Defense Awards in the Dec. 28, 2026 DoD Digest",
+          "headers": [
+            "Contractor",
+            "Value",
+            "Program / Contract",
+            "Work Through",
+            "Office"
+          ],
+          "rows": [
+            [
+              "6 WHS RDT&E Awardees",
+              "$1,423.79M",
+              "RDT&E Engineering & Tech Support (HQ003427DE001-006)",
+              "Jan. 2031",
+              "WHS"
+            ],
+            [
+              "Lockheed Martin Aeronautics",
+              "$100.00M",
+              "F-35 ODIN Software Modernization (N0001927D1009)",
+              "Dec. 2031",
+              "NAVAIR"
+            ],
+            [
+              "Kratos Unmanned Aerial Systems",
+              "$84.61M",
+              "BQM-167A Subscale Targets Lots 22-24 (P00038)",
+              "Aug. 2032",
+              "AFLCMC"
+            ],
+            [
+              "Sikorsky Aircraft Corp.",
+              "$57.72M",
+              "CH-53K Air Transport Support Equipment (N6833527F1048)",
+              "Sep. 2031",
+              "NAWCAD"
+            ],
+            [
+              "Moog Military Aircraft LLC",
+              "$44.94M",
+              "Navy Helicopter Swashplates (SPRPA1-27-C-VA23)",
+              "Dec. 2032",
+              "DLA"
+            ],
+            [
+              "General Electric Co.",
+              "$14.46M",
+              "F414 Engine Component Improvement (N0042127F1023)",
+              "Dec. 2027",
+              "NAVAIR"
+            ],
+            [
+              "Northrop Grumman Systems",
+              "$14.15M",
+              "Iraq C-172/C-208 FMS Logistics (FA8625-27-C-B001)",
+              "Dec. 2027",
+              "AFLCMC"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "Dec. 28, 2026 Aviation, Drone, and Propulsion Awards ($M)",
+          "categories": [
+            "Lockheed F-35 ODIN",
+            "Kratos BQM-167A Mod",
+            "Sikorsky CH-53K GSE",
+            "Moog Navy Swashplates",
+            "GE Aerospace F414 CIP",
+            "Northrop Iraq CLS"
+          ],
+          "series": [
+            {
+              "name": "Award Value ($M)",
+              "data": [
+                100.0,
+                84.61,
+                57.72,
+                44.94,
+                14.46,
+                14.15
+              ]
+            }
+          ],
+          "y_axis_format": "${value}M",
+          "footnote": "Source: DoD Contracts for Dec. 28, 2026 via ClearanceJobs; excludes $1.42B WHS RDT&E IDIQ and $7.08B TRICARE option for scale."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ClearanceJobs: Dec. 28, 2026 Defense Contract Roundup",
+        "url": "https://news.clearancejobs.com/2026/12/28/army-awards-google-nearly-400m-for-cloud-computing-services-2/"
+      },
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 28, 2026",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "isro-clears-gaganyaan-g1-orbital-module-for-january-sriharikota-dispatch",
+    "title": "ISRO Clears Gaganyaan G1 Orbital Module for January Sriharikota Dispatch",
+    "category": "Launch & Exploration",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T02:26:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "ISRO",
+      "Gaganyaan",
+      "India",
+      "Human Spaceflight",
+      "Orbital Module"
+    ],
+    "excerpt": "ISRO completed flight-acceptance vibration and thermal vacuum testing on the Gaganyaan G1 Orbital Module in Bengaluru, clearing it for Sriharikota shipment in January 2027.",
+    "keyTakeaways": [
+      "ISRO finished environmental flight-acceptance tests on the integrated Gaganyaan G1 Orbital Module on Dec. 27 at the UR Rao Satellite Centre in Bengaluru.",
+      "Instrumented with more than 450 sensors, the spacecraft passed shaker vibration testing at 1.48 times estimated launch loads after completing -30 C to +50 C thermal vacuum cycling.",
+      "EMI, acoustic, and final solar-panel deployment checks will precede dispatch to Sriharikota in January 2027 ahead of a targeted Q1 2027 uncrewed G1 launch."
+    ],
+    "body": [
+      "The Indian Space Research Organisation announced on Dec. 28 that the integrated Orbital Module for its first uncrewed Gaganyaan G1 mission completed critical environmental flight-acceptance tests on Dec. 27 at the UR Rao Satellite Centre in Bengaluru. The milestone clears the combined Crew Module and Service Module stack for final checkout before shipment to the Satish Dhawan Space Centre in Sriharikota in January 2027.",
+      "During the final phase of the Bengaluru campaign, engineers instrumented the Orbital Module with more than 450 sensors and mounted it on a shaker system subjected to vibration levels 1.48 times those estimated during launch. ISRO said the integrated spacecraft's response closely matched analytical predictions across the run, confirming required structural and design margins for India's human-rated launch vehicle.",
+      "Before entering vibration testing, the Orbital Module cleared a sequence of integrated evaluations verifying flight hardware under spaceflight conditions. Thermal vacuum tests cycled the spacecraft between minus 30 degrees Celsius and plus 50 degrees Celsius in vacuum to replicate orbital thermal extremes, while polarity checks across 138 configurations validated onboard sensors and thrusters.",
+      "Engineers also ran end-to-end mission simulations and deployment tests confirming the release mechanisms for both the solar panels and the Quadrifilar Helix Antenna. As reported by The Times of India, the Dec. 27 environmental sign-off follows separate crew-module recovery milestones in December, including a main parachute configuration test on Dec. 15 and splashdown uprighting float trials on Dec. 18.",
+      "Next, the Orbital Module will undergo electromagnetic interference checks, acoustic testing, and additional solar-panel deployment verification before leaving Bengaluru for Sriharikota in January. At the launch port, teams will assemble the parachute system, load propellants, and complete integrated checks before mating the Orbital Module and Crew Escape System to the human-rated rocket for a targeted Q1 2027 uncrewed G1 liftoff. Readers can monitor upcoming global launch windows in AerospaceQuant's Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Gaganyaan G1 Orbital Module Flight-Acceptance Test Campaign (URSC Bengaluru)",
+          "headers": [
+            "Test Phase",
+            "Verified Parameter",
+            "Scope / Result"
+          ],
+          "rows": [
+            [
+              "Shaker Vibration",
+              "1.48x estimated launch load",
+              "450+ sensors; response matched predictions"
+            ],
+            [
+              "Thermal Vacuum",
+              "-30 C to +50 C cycling",
+              "Simulated orbital vacuum thermal extremes"
+            ],
+            [
+              "Polarity Checks",
+              "138 configurations",
+              "Validated onboard sensors and thrusters"
+            ],
+            [
+              "Deployment Tests",
+              "Solar panels and QHA antenna",
+              "Confirmed mechanical release mechanisms"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Gaganyaan G1 Path to Uncrewed Launch",
+          "items": [
+            {
+              "date": "Dec. 27, 2026",
+              "title": "Environmental Tests Completed",
+              "detail": "Integrated Crew and Service Module clears vibration and thermovac flight-acceptance tests at URSC Bengaluru."
+            },
+            {
+              "date": "Jan. 2027",
+              "title": "EMI, Acoustic Checks and Dispatch",
+              "detail": "Orbital Module completes electromagnetic interference, acoustic, and solar-panel tests before shipment to Sriharikota."
+            },
+            {
+              "date": "Q1 2027 (Target)",
+              "title": "Sriharikota Integration and G1 Launch",
+              "detail": "Parachute assembly, propellant loading, and mating with the Crew Escape System and human-rated launch vehicle."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISRO: Orbital Module for G1 Completes Environment Tests (Dec. 28, 2026)",
+        "url": "https://www.isro.gov.in/OrbitalModuleforG1.html"
+      },
+      {
+        "label": "The Times of India: Gaganyaan G1 Orbital Module Clears Environmental Tests",
+        "url": "https://timesofindia.indiatimes.com/science/gaganyaan-g1-orbital-module-clears-key-environmental-tests-set-for-sriharikota-in-january/articleshow/137116084.cms"
+      }
+    ],
+    "image": "/images/isro-clears-gaganyaan-g1-orbital-module-for-january-sriharikota-dispatch.jpg",
+    "imageCredit": "NASA/GRC/Bridget Caswell",
+    "imageCreditUrl": "https://images.nasa.gov/details/GRC-2019-C-12782",
+    "imageAlt": "Orbital spacecraft hardware prepared for environmental testing inside a thermal vacuum facility"
+  },
+  {
+    "slug": "bangladesh-signs-g2g-fighter-deal-with-china-catic-for-j-10ce-jets",
+    "title": "Bangladesh Signs Fighter Deal With China for Reported 20 J-10CE Jets",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T02:25:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Bangladesh",
+      "China",
+      "J-10CE",
+      "CATIC",
+      "Fighter Jets",
+      "Defense Exports"
+    ],
+    "excerpt": "Bangladesh signed a Dec. 24 government-to-government pact with China's CATIC for Chengdu J-10CE fighters, becoming the type's third export customer after Pakistan and Uzbekistan.",
+    "keyTakeaways": [
+      "Bangladesh Air Force and China's CATIC signed a government-to-government J-10CE procurement agreement on Dec. 24 at BAF headquarters in Dhaka Cantonment.",
+      "Bangladesh's ISPR withheld aircraft count, price, and delivery dates, while Bangladeshi newspapers reported a 20-jet package valued at roughly $2.3 billion through FY2035-36.",
+      "The signing makes Bangladesh the third export customer for the AESA-equipped J-10CE after Pakistan and Uzbekistan, while a Dec. 2025 Leonardo Eurofighter Typhoon LOI remains unconverted."
+    ],
+    "body": [
+      "Bangladesh signed a government-to-government agreement with China on Dec. 24 to procure Chengdu J-10CE multirole fighter jets, making Dhaka the third export customer for Beijing's single-engine 4.5-generation combat aircraft, The Aviationist and Air Data News reported on Dec. 27 and Dec. 28. Assistant Chief of Air Staff (Plans) Air Vice Marshal Javed Tanvir Khan and China National Aero-Technology Import and Export Corporation (CATIC) President Zhong Sijun signed the accord at Bangladesh Air Force headquarters in Dhaka Cantonment.",
+      "Bangladesh's Inter-Services Public Relations (ISPR) Directorate confirmed the signing as a milestone in the country's Multi-Role Combat Aircraft program, attended by Prime Minister defense adviser Brig. Gen. (Retd) Dr. AKM Shamsul Islam, Chinese Embassy Charge d'Affaires Liu Yuyin, and representatives from AVIC, Chengdu Aircraft Corporation, and CATIC. Neither government disclosed the number of aircraft, total contract value, or delivery timeline.",
+      "Local Bangladeshi outlets including The Daily Star and Prothom Alo, cited by The Aviationist, Air Data News, and Quwa, reported that procurement documents cover 20 J-10CE fighters for an estimated $2.30 billion. That reported total includes pilot training, maintenance, logistical support, and base infrastructure, with an estimated flyaway unit cost of $62.7 million and payments extending through fiscal year 2035-36.",
+      "The export variant of the People's Liberation Army Air Force J-10C integrates an active electronically scanned array (AESA) radar and a Chinese WS-10 turbofan engine. Bangladesh follows Pakistan, which inducted its first six J-10CEs into No. 15 Squadron at Minhas Air Base in March 2022, and Uzbekistan, whose presidential office confirmed initial aircraft arrivals in August 2026.",
+      "For Dhaka, the deal replaces legacy Chinese-built Chengdu F-7 interceptors and Russian MiG-29s with a modern beyond-visual-range combat platform. It also leaves open the future of a separate December 2025 letter of intent signed with Italy's Leonardo for Eurofighter Typhoon jets, which has not yet produced a binding contract. Readers tracking allied and competing combat aircraft primes can explore AerospaceQuant's Defense Primes directory."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Chengdu J-10CE International Export Customers",
+          "headers": [
+            "Customer",
+            "Milestone Date",
+            "Status",
+            "Reported / Confirmed Scope"
+          ],
+          "rows": [
+            [
+              "Pakistan",
+              "March 11, 2022",
+              "Operational",
+              "First 6 jets inducted into No. 15 Squadron"
+            ],
+            [
+              "Uzbekistan",
+              "August 2026",
+              "Deliveries confirmed",
+              "Presidential office confirmed initial arrivals"
+            ],
+            [
+              "Bangladesh",
+              "Dec. 24, 2026",
+              "G2G pact signed",
+              "Reported 20 jets / ~$2.30B (undisclosed by ISPR)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Bangladesh Fighter Modernization Sequence",
+          "items": [
+            {
+              "date": "Dec. 2025",
+              "title": "Leonardo Eurofighter Typhoon LOI",
+              "detail": "Bangladesh Air Force signs non-binding letter of intent with Italy's Leonardo for an unspecified number of Typhoons."
+            },
+            {
+              "date": "Aug. 2026",
+              "title": "Draft J-10CE Negotiation Submitted",
+              "detail": "Government adviser confirms Dhaka submitted a draft negotiation agreement for J-10CE fighters pending budget allocation."
+            },
+            {
+              "date": "Dec. 24, 2026",
+              "title": "G2G Agreement Signed With CATIC",
+              "detail": "BAF and CATIC formalize J-10CE procurement in Dhaka; local press reports payments stretching through FY2035-36."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Aviationist: Bangladesh Signs Deal for Chinese J-10CE Fighters (Dec. 27, 2026)",
+        "url": "https://theaviationist.com/2026/12/27/bangladesh-signs-deal-for-chinese-j-10ce-fighters/"
+      },
+      {
+        "label": "Air Data News: Bangladesh Becomes Third Export Customer for China's J-10CE (Dec. 28, 2026)",
+        "url": "https://www.airdatanews.com/bangladesh-becomes-third-export-customer-for-chinas-j-10-ce-fighter/"
+      },
+      {
+        "label": "Quwa: Bangladesh Signs Deal With China for 20 J-10CE Fighters (Dec. 24, 2026)",
+        "url": "https://quwa.org/bangladesh-defence-news/bangladesh-signs-deal-with-china-for-20-j-10ce-fighters/"
+      }
+    ],
+    "image": "/images/bangladesh-signs-g2g-fighter-deal-with-china-catic-for-j-10ce-jets.jpg",
+    "imageCredit": "NASA/Lauren Hughes",
+    "imageCreditUrl": "https://images.nasa.gov/details/AFRC2020-0082-04",
+    "imageAlt": "Supersonic fighter aircraft positioned on an airfield apron at sunrise ahead of flight operations"
+  },
+  {
+    "slug": "japan-allots-1-52b-for-defense-space-and-hypersonic-ir-sensors",
+    "title": "Japan Allots $1.52B for Defense Space Programs and Hypersonic IR Sensors",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T02:24:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Japan",
+      "Hypersonics",
+      "Infrared Satellites",
+      "Space Domain Awareness",
+      "ATLA"
+    ],
+    "image": "/images/japan-allots-1-52b-for-defense-space-and-hypersonic-ir-sensors.jpg",
+    "imageCredit": "AerospaceQuant illustration",
+    "imageAlt": "Infrared Earth-observation defense satellite in low Earth orbit with unfolded solar arrays facing Earth's twilight horizon",
+    "excerpt": "Japan's cabinet-approved FY2027 draft defense budget puts $1.52 billion into space programs, including $22.8 million for orbital hypersonic infrared detectors and $52.5 million for a tactical AI satellite.",
+    "keyTakeaways": [
+      "Japan's FY2027 draft defense budget allocates 246.1 billion yen ($1.52 billion) to the space domain, including 3.7 billion yen ($22.8 million) for high-definition satellite infrared detectors to track hypersonic glide vehicles.",
+      "The largest named experimental line puts 45.2 billion yen ($279 million) into a next-generation defense technology demonstration satellite testing optical communications and thermal control.",
+      "Tokyo also funds an 8.5 billion yen ($52.5 million) tactical AI satellite prototype, 3.4 billion yen ($21 million) in anti-jamming monitors, and a new satellite development office inside ATLA."
+    ],
+    "body": [
+      "Japan's Ministry of Defense has earmarked 246.1 billion yen, or roughly $1.52 billion, for space-domain programs in its cabinet-approved fiscal 2027 draft budget, including 3.7 billion yen ($22.8 million) to research a high-definition satellite infrared detector built to track hypersonic glide vehicles from orbit, NextGen Defense reported on Dec. 28 citing the budget document. The sensor effort targets maneuvering weapons traveling above Mach 5, whose low-altitude flight paths challenge conventional surface-based radar horizons.",
+      "The hypersonic detector is one of six experimental and operational space lines detailed in the FY2027 draft plan. The single largest R&D allocation dedicates 45.2 billion yen ($279 million) to construct a next-generation defense technology demonstration satellite that will evaluate optical inter-satellite communications and advanced thermal control for higher-power military payloads.",
+      "Another 8.5 billion yen ($52.5 million) funds a prototype tactical artificial intelligence satellite designed to fuse data from multiple orbital assets in space and maintain two-way tactical links with weapons, including stand-off missiles. A separate 1.3 billion yen ($8 million) line supports a maneuverable satellite demonstration intended to test on-orbit spacecraft protection tactics.",
+      "To defend its own orbital architecture, the Ministry of Defense budgeted 3.4 billion yen ($21 million) for ground and orbital equipment that monitors electromagnetic jamming aimed at Japanese satellites. An additional 600 million yen ($3.7 million) initiates work on a second space domain awareness satellite that tracks radio-frequency emissions to detect orbital threats early, ahead of the first SDA satellite's scheduled launch in February.",
+      "Alongside hardware funding, the ministry plans to establish a dedicated satellite development office, under a provisional name, within its Acquisition, Technology and Logistics Agency (ATLA). The FY2027 draft budget document does not assign launch dates or prime contractors for the experimental spacecraft, leaving industrial awards to follow parliamentary passage in 2027. Readers can monitor active orbital payloads and upcoming Japanese launches in AerospaceQuant's Satellites and Launch trackers."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Japan Ministry of Defense FY2027 Draft Space Budget Highlights",
+          "headers": [
+            "Program Line",
+            "JPY Allocation",
+            "USD Equivalent",
+            "Primary Mission"
+          ],
+          "rows": [
+            [
+              "Total Space Domain Plan",
+              "246.1B yen",
+              "$1.52B",
+              "Overall FY2027 defense space allocation"
+            ],
+            [
+              "Next-Gen Tech Demo Satellite",
+              "45.2B yen",
+              "$279.0M",
+              "Optical comms and thermal control testbed"
+            ],
+            [
+              "Tactical AI Satellite Prototype",
+              "8.5B yen",
+              "$52.5M",
+              "Orbital data fusion and stand-off missile links"
+            ],
+            [
+              "High-Def Satellite IR Detector",
+              "3.7B yen",
+              "$22.8M",
+              "Hypersonic glide vehicle tracking from orbit"
+            ],
+            [
+              "Anti-Jamming Monitoring Gear",
+              "3.4B yen",
+              "$21.0M",
+              "Detect electromagnetic jamming of satellites"
+            ],
+            [
+              "Maneuverable Satellite Demo",
+              "1.3B yen",
+              "$8.0M",
+              "Defensive orbital maneuvering trials"
+            ],
+            [
+              "Second SDA Satellite Start",
+              "0.6B yen",
+              "$3.7M",
+              "RF-based space domain awareness threat tracking"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Japan FY2027 Named Defense Space R&D Allocations ($M)",
+          "categories": [
+            "Next-Gen Demo Sat",
+            "Tactical AI Sat",
+            "Hypersonic IR Sensor",
+            "Anti-Jamming Monitor",
+            "Maneuverable Sat",
+            "2nd SDA Satellite"
+          ],
+          "series": [
+            {
+              "name": "FY2027 Draft Budget ($M)",
+              "data": [
+                279.0,
+                52.5,
+                22.8,
+                21.0,
+                8.0,
+                3.7
+              ]
+            }
+          ],
+          "y_axis_format": "${value}M",
+          "footnote": "Source: Japan Ministry of Defense FY2027 draft budget document as reported by NextGen Defense (Dec. 28, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NextGen Defense: Japan Backs Sharper Infrared Eyes in Orbit to Track Hypersonic Gliders (Dec. 28, 2026)",
+        "url": "https://nextgendefense.com/japan-backs-sharper-infrared-eyes-in-orbit-to-track-hypersonic-gliders/"
+      },
+      {
+        "label": "Japan Ministry of Defense: Defense Buildup Program Outline",
+        "url": "https://www.mod.go.jp/j/policy/agenda/guideline/plan/pdf/plan_outline_en.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "centcom-aircraft-destroys-iranian-mine-laying-sea-drone-in-hormuz",
+    "title": "CENTCOM Aircraft Destroys Iranian Mine-Laying Sea Drone in Hormuz Strait",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-29",
+    "publishedAt": "2026-12-29T02:23:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "CENTCOM",
+      "Strait of Hormuz",
+      "Sea Drone",
+      "Iran",
+      "Naval Warfare",
+      "Unmanned Systems"
+    ],
+    "excerpt": "U.S. Central Command says a military aircraft used precision munitions on Dec. 28 to destroy an IRGC unmanned surface vessel suspected of attempting to lay mines in the Strait of Hormuz.",
+    "keyTakeaways": [
+      "U.S. Central Command confirmed on Dec. 28 that a U.S. military aircraft destroyed an Iranian unmanned surface vessel in the Strait of Hormuz using precision munitions.",
+      "CENTCOM said Iran's IRGC launched the sea drone from Iran's central coastal area on a suspected mine-laying mission.",
+      "The strike follows similar U.S. interdictions of Iranian unmanned mine-laying craft in recent weeks as Washington maintains commercial shipping lanes remain clear of mines."
+    ],
+    "body": [
+      "A U.S. military aircraft destroyed an Iranian unmanned surface vessel suspected of attempting to lay naval mines in the Strait of Hormuz on Monday, Dec. 28, U.S. Central Command announced in a statement accompanied by unclassified strike footage on X. According to CENTCOM, Iran's IRGC launched the sea drone from Iran's central coastal area before American air assets engaged it with precision munitions.",
+      "Both gCaptain and Anadolu Agency reported the Dec. 28 engagement, which adds to a series of U.S. air interdictions against suspected Iranian mine-laying drones in the strategic waterway in recent weeks. CENTCOM did not identify the specific aircraft type or munition employed in Monday's strike.",
+      "The interdiction came four days after U.S. Treasury Secretary Scott Bessent dismissed Iranian claims that commercial oil tankers were striking naval mines in the strait, writing on X on Dec. 24 that the IRGC leadership was lying and that the waterway remained open to international commerce. Maritime security reporting cited by gCaptain noted that while no Iranian claims of successful mine strikes on commercial ships have been independently confirmed, U.S. strikes show Tehran retains unmanned mine-laying platforms capable of threatening transit lanes.",
+      "For naval defense planners and unmanned-systems contractors, the repeated use of expendable coastal sea drones highlights the growing operational demand for persistent maritime intelligence, airborne precision interdiction, and autonomous mine countermeasures across contested chokepoints. Readers can follow U.S. naval and counter-unmanned procurement awards in AerospaceQuant's Defense Programs coverage."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/CENTCOM/status/2137692876062515306",
+          "caption": "U.S. Central Command's Dec. 28, 2026 announcement and unclassified footage of the Strait of Hormuz sea drone strike."
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "CENTCOM forces destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz, Dec. 28.",
+          "attribution": "U.S. Central Command",
+          "role": "Official statement on X (Dec. 28, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "gCaptain: U.S. Destroys Another Iranian Mine-Laying Drone in Strait of Hormuz (Dec. 28, 2026)",
+        "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+      },
+      {
+        "label": "Anadolu Agency: US Says It Destroyed Iranian Sea Drone in Strait of Hormuz (Dec. 29, 2026)",
+        "url": "https://aa.com.tr/en/americas/us-says-it-destroyed-iranian-sea-drone-suspected-of-attempting-to-lay-mines-in-strait-of-hormuz/4174099"
+      }
+    ],
+    "image": "/images/centcom-aircraft-destroys-iranian-mine-laying-sea-drone-in-hormuz.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss069e032977",
+    "imageAlt": "Satellite view of the Strait of Hormuz maritime chokepoint and coastal terrain photographed from the International Space Station"
+  },
+  {
     "slug": "south-korea-starts-nuclear-submarine-design-ahead-of-us-fuel-talks",
     "title": "South Korea Starts Nuclear Submarine Design Ahead of U.S. Fuel Talks",
     "category": "Defense Programs & Contracts",
