@@ -1,0 +1,236 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import budgetsData from '../../data/defense_budgets.json';
+
+const countries = budgetsData.countries;
+const usDod = budgetsData.usDodBudgetByYear;
+const carriers = budgetsData.globalCarriers;
+const usNavy = budgetsData.usNavyBattleForce;
+const regions = [...new Set(countries.map((c) => c.region))].sort();
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Global Defense Budgets (Top 50 Nations), U.S. DoD FY2020-FY2027 & Naval Carrier Fleet',
+  description: `Annual military spending across the Top 50 nations ($${budgetsData.top50TotalSpendingB}B combined), NATO 2% of GDP compliance, U.S. DoD FY2020-FY2027 budget by branch, global aircraft carriers, and ${budgetsData.usNavyTotalBattleForce}-ship U.S. Navy battle force.`,
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/defense-budgets.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="Global Defense Budgets (Top 50 Countries), NATO 2% GDP & U.S. DoD FY2020-FY2027"
+  description={`Rankings of the Top 50 nations by annual military expenditure ($${budgetsData.top50TotalSpendingB}B combined), NATO 2% of GDP benchmark, U.S. DoD FY2020-FY2027 budget by branch, global aircraft carriers, and U.S. Navy battle force counts.`}
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow">SIPRI, NATO &amp; U.S. DoD Comptroller Defense Spending Intelligence</p>
+    <h1>Global Defense Budgets &amp; Naval Fleet Tracker</h1>
+    <p class="lead">
+      Top {budgetsData.countryCount} nations ranked by annual military expenditure (${budgetsData.top50TotalSpendingB.toLocaleString()}B combined), NATO 2% of GDP compliance, U.S. DoD FY2020-FY2027 budget trajectory by service branch, and global aircraft carrier &amp; U.S. Navy battle force counts. JSON API at <a href="/api/v1/defense-budgets.json">/api/v1/defense-budgets.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Top 50 Combined Spending</div>
+      <div class="kpi-value">${budgetsData.top50TotalSpendingB.toLocaleString()}B</div>
+      <div class="kpi-sub">Annual global military expenditure</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">NATO 2% GDP Benchmark</div>
+      <div class="kpi-value" style="color:var(--teal);">{budgetsData.natoMeeting2PctCount} / {budgetsData.natoMembersTracked}</div>
+      <div class="kpi-sub">Top-50 NATO members at &ge;2.0% GDP</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">U.S. DoD FY2027 Est.</div>
+      <div class="kpi-value" style="color:var(--indigo);">${usDod[usDod.length - 1].totalB}B</div>
+      <div class="kpi-sub">Up from ${usDod[0].totalB}B in FY2020</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">U.S. Navy Battle Force</div>
+      <div class="kpi-value">{budgetsData.usNavyTotalBattleForce} Ships</div>
+      <div class="kpi-sub">11 CVNs &middot; 67 Nuclear Submarines</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Top 50 Countries by Annual Military Spending</h2>
+    <a href="/api/v1/defense-budgets.json" class="section-link">JSON Feed &rarr;</a>
+  </div>
+  <div class="filter-bar">
+    <input id="db-search" type="search" placeholder="Filter by country (United States, China, Germany, Poland, Japan, India)..." />
+    <select id="db-region">
+      <option value="">All Regions</option>
+      {regions.map((r) => (
+        <option value={r}>{r}</option>
+      ))}
+    </select>
+    <select id="db-nato">
+      <option value="">All Nations (50)</option>
+      <option value="nato">NATO Members Only</option>
+      <option value="nato2">NATO Meeting &ge;2.0% GDP</option>
+    </select>
+  </div>
+  <div class="table-wrap" style="margin-bottom:32px;">
+    <table id="db-table">
+      <thead>
+        <tr>
+          <th class="num">Rank</th>
+          <th>Country</th>
+          <th>Region</th>
+          <th>Alliance</th>
+          <th class="num">Annual Budget</th>
+          <th class="num">% of GDP</th>
+          <th class="num">Share of Top 50</th>
+        </tr>
+      </thead>
+      <tbody>
+        {countries.map((c) => (
+          <tr
+            data-text={`${c.country} ${c.code} ${c.region}`.toLowerCase()}
+            data-region={c.region}
+            data-nato={c.natoMember ? (c.meetsNato2Pct ? 'nato2' : 'nato') : 'other'}
+          >
+            <td class="num" style="color:var(--ink-muted);">#{c.rank}</td>
+            <td style="font-weight:700;">{c.country} <span class="mono" style="font-size:11px;color:var(--ink-muted);">({c.code})</span></td>
+            <td style="font-size:13.5px;">{c.region}</td>
+            <td>
+              {c.natoMember ? (
+                <span class:list={['badge', c.meetsNato2Pct ? 'badge-teal' : 'badge-amber']}>
+                  {c.meetsNato2Pct ? 'NATO >=2%' : 'NATO <2%'}
+                </span>
+              ) : (
+                <span class="badge badge-indigo">Non-NATO</span>
+              )}
+            </td>
+            <td class="num" style="font-weight:700;">${c.spendingB.toFixed(1)}B</td>
+            <td class="num" style={c.gdpPct >= 2.0 ? 'color:var(--teal);font-weight:700;' : ''}>{c.gdpPct.toFixed(1)}%</td>
+            <td class="num">{((c.spendingB / budgetsData.top50TotalSpendingB) * 100).toFixed(1)}%</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>U.S. Department of Defense Budget by Branch (FY2020-FY2027)</h2>
+    <a href="/defense/contracts/" class="section-link">DoD Obligations Ledger &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:32px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Fiscal Year</th>
+          <th class="num">Total DoD</th>
+          <th class="num">Army</th>
+          <th class="num">Navy &amp; USMC</th>
+          <th class="num">Air Force &amp; Space Force</th>
+          <th class="num">Defense-Wide</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        {usDod.map((row) => (
+          <tr>
+            <td style="font-weight:700;">{row.fy}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">${row.totalB.toFixed(1)}B</td>
+            <td class="num">${row.armyB.toFixed(1)}B</td>
+            <td class="num">${row.navyUsmcB.toFixed(1)}B</td>
+            <td class="num">${row.airSpaceB.toFixed(1)}B</td>
+            <td class="num">${row.defenseWideB.toFixed(1)}B</td>
+            <td><span class="badge badge-indigo">{row.status}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2">
+    <div>
+      <div class="section-head" style="margin-top:0;">
+        <h2>Global Aircraft Carrier &amp; LHD Fleets</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Nation</th>
+              <th class="num">Fleet CV/CVN</th>
+              <th class="num">LHA / LHD</th>
+              <th>Flagship Classes</th>
+            </tr>
+          </thead>
+          <tbody>
+            {carriers.map((c) => (
+              <tr>
+                <td style="font-weight:700;">{c.country}</td>
+                <td class="num" style="font-weight:700;color:var(--teal);">{c.fleetCarriers}</td>
+                <td class="num">{c.amphibiousCarriers}</td>
+                <td style="font-size:13px;color:var(--ink-secondary);">{c.flagships}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-head" style="margin-top:0;">
+        <h2>U.S. Navy Battle Force ({budgetsData.usNavyTotalBattleForce} Ships)</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Ship Class</th>
+              <th class="num">Count</th>
+              <th>Primary Shipbuilders</th>
+            </tr>
+          </thead>
+          <tbody>
+            {usNavy.map((s) => (
+              <tr>
+                <td>
+                  <div style="font-weight:700;">{s.shipClass}</div>
+                  <div style="font-size:12px;color:var(--ink-muted);">{s.notes}</div>
+                </td>
+                <td class="num" style="font-weight:700;color:var(--indigo);">{s.count}</td>
+                <td style="font-size:13px;">{s.builder}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('db-search');
+    const rEl = document.getElementById('db-region');
+    const nEl = document.getElementById('db-nato');
+    const rows = Array.from(document.querySelectorAll('#db-table tbody tr'));
+
+    function filterBudgets() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const reg = rEl.value;
+      const nato = nEl.value;
+      for (const r of rows) {
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const okR = !reg || r.dataset.region === reg;
+        const nVal = r.dataset.nato;
+        const okN = !nato || (nato === 'nato' ? nVal === 'nato' || nVal === 'nato2' : nVal === 'nato2');
+        r.style.display = okQ && okR && okN ? '' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', filterBudgets);
+    rEl.addEventListener('change', filterBudgets);
+    nEl.addEventListener('change', filterBudgets);
+  </script>
+</BaseLayout>

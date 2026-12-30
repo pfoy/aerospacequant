@@ -1,0 +1,163 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import aircraftData from '../../data/military_aircraft.json';
+
+type MilitarySystem = (typeof aircraftData.systems)[number];
+
+export function getStaticPaths() {
+  return aircraftData.systems.map((sys) => ({
+    params: { slug: sys.slug },
+    props: { sys },
+  }));
+}
+
+interface Props {
+  sys: MilitarySystem;
+}
+
+const { sys } = Astro.props;
+const peers = aircraftData.systems
+  .filter((x) => x.slug !== sys.slug && x.category === sys.category)
+  .slice(0, 4);
+
+const costDisplay =
+  sys.unitCostM < 1
+    ? `$${Math.round(sys.unitCostM * 1000)}k`
+    : `$${sys.unitCostM.toFixed(1)}M`;
+
+const estFleetValueB = ((sys.unitCostM * sys.activeFleetCount) / 1000).toFixed(1);
+
+const pageTitle = `${sys.name} Specs, Unit Cost (${costDisplay}), Fleet Count & Prime Contractor`;
+const pageDesc = `${sys.name} (${sys.role}) technical dossier: ${costDisplay} estimated unit cost, ${sys.activeFleetCount.toLocaleString()} active units, ${sys.rangeKm.toLocaleString()} km range, ${sys.maxSpeed} max speed, built by ${sys.primeContractor} for ${sys.serviceBranch}.`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  headline: pageTitle,
+  description: pageDesc,
+  author: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  mainEntityOfPage: `${SITE_URL}/military-aircraft/${sys.slug}/`,
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={schema}>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/military-aircraft/">Military Aircraft &amp; Systems</a> / {sys.category} &middot; {sys.country}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+      <span class="badge badge-indigo">{sys.category}</span>
+      <span class="badge badge-teal">{sys.serviceBranch}</span>
+      <span class="badge badge-teal">First Flight {sys.firstFlightYear}</span>
+    </div>
+    <h1>{sys.name} Dossier &amp; Fleet Telemetry</h1>
+    <p class="lead">{sys.notes}</p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Est. Unit Cost</div>
+      <div class="kpi-value" style="color:var(--teal);">{costDisplay}</div>
+      <div class="kpi-sub">Flyaway / procurement estimate</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Active Fleet / Stockpile</div>
+      <div class="kpi-value">{sys.activeFleetCount.toLocaleString()}</div>
+      <div class="kpi-sub">~${estFleetValueB}B replacement value</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Combat / Ferry Range</div>
+      <div class="kpi-value" style="color:var(--indigo);">{sys.rangeKm.toLocaleString()} km</div>
+      <div class="kpi-sub">{Math.round(sys.rangeKm / 1.852).toLocaleString()} nautical miles</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Max Speed</div>
+      <div class="kpi-value">{sys.maxSpeed}</div>
+      <div class="kpi-sub">{sys.propulsion}</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Platform Specifications</h2>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Primary Role</td>
+              <td class="num">{sys.role}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Prime Contractor</td>
+              <td class="num">
+                {sys.primeTicker ? (
+                  <a href={`/defense/${sys.primeTicker.toLowerCase()}/`}>{sys.primeContractor} ({sys.primeTicker}) &rarr;</a>
+                ) : (
+                  sys.primeContractor
+                )}
+              </td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Service Operators</td>
+              <td class="num">{sys.serviceBranch}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Propulsion</td>
+              <td class="num">{sys.propulsion}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">First Flight / Test</td>
+              <td class="num">{sys.firstFlightYear}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">JSON Data Feed</td>
+              <td class="num"><a href="/api/v1/military-aircraft.json">/api/v1/military-aircraft.json</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Linked Defense Intelligence &amp; Calculators</h2>
+      <ul style="margin:0;padding-left:20px;font-size:14.5px;color:var(--ink-secondary);">
+        {sys.primeTicker && (
+          <li style="margin-bottom:8px;">
+            <a href={`/defense/${sys.primeTicker.toLowerCase()}/`} style="font-weight:600;">{sys.primeContractor} ({sys.primeTicker}) SEC 10-K Financials</a>: Audited revenue, net margin, R&amp;D spend, and cash flow.
+          </li>
+        )}
+        <li style="margin-bottom:8px;">
+          <a href="/defense-budgets/" style="font-weight:600;">Global Defense Budgets &amp; U.S. DoD FY2020-FY2027</a>: Funding context by branch and NATO 2% benchmarks.
+        </li>
+        <li style="margin-bottom:8px;">
+          <a href="/calculators/mach-speed/" style="font-weight:600;">Mach Number &amp; ISA True Airspeed Calculator</a>: Convert {sys.maxSpeed} across standard flight levels.
+        </li>
+        <li style="margin-bottom:0;">
+          <a href="/calculators/radar-horizon/" style="font-weight:600;">Radar Horizon Distance Calculator</a>: Model 4/3-Earth RF sensor detection envelopes.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  {peers.length > 0 && (
+    <>
+      <div class="section-head">
+        <h2>Other {sys.category} Systems</h2>
+        <a href="/military-aircraft/" class="section-link">All 60 Systems &rarr;</a>
+      </div>
+      <div class="grid-4">
+        {peers.map((p) => (
+          <a href={`/military-aircraft/${p.slug}/`} class="card" style="display:block;color:inherit;text-decoration:none;padding:14px 16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <span class="badge badge-indigo">{p.country}</span>
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--teal);">
+                ${p.unitCostM < 1 ? `${Math.round(p.unitCostM * 1000)}k` : `${p.unitCostM.toFixed(1)}M`}
+              </span>
+            </div>
+            <div style="font-weight:700;font-size:14.5px;color:var(--ink);margin-bottom:3px;">{p.name}</div>
+            <div style="font-size:12.5px;color:var(--ink-muted);">{p.activeFleetCount.toLocaleString()} active &middot; {p.maxSpeed}</div>
+          </a>
+        ))}
+      </div>
+    </>
+  )}
+</BaseLayout>

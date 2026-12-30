@@ -1,0 +1,703 @@
+{
+  "fetchedAt": "2026-12-30T14:03:01.647952+00:00",
+  "source": "SIPRI Military Expenditure Database, NATO Defence Expenditure Reports, U.S. DoD Comptroller & U.S. Naval Vessel Register",
+  "countryCount": 50,
+  "top50TotalSpendingB": 2607.5,
+  "natoMembersTracked": 20,
+  "natoMeeting2PctCount": 15,
+  "countries": [
+    {
+      "rank": 1,
+      "country": "United States",
+      "code": "USA",
+      "region": "North America",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 997.0,
+      "gdpPct": 3.4
+    },
+    {
+      "rank": 2,
+      "country": "China",
+      "code": "CHN",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 314.0,
+      "gdpPct": 1.7
+    },
+    {
+      "rank": 3,
+      "country": "Russia",
+      "code": "RUS",
+      "region": "Europe / Eurasia",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 149.0,
+      "gdpPct": 7.1
+    },
+    {
+      "rank": 4,
+      "country": "Germany",
+      "code": "DEU",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 96.5,
+      "gdpPct": 2.1
+    },
+    {
+      "rank": 5,
+      "country": "India",
+      "code": "IND",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 86.1,
+      "gdpPct": 2.3
+    },
+    {
+      "rank": 6,
+      "country": "United Kingdom",
+      "code": "GBR",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 81.8,
+      "gdpPct": 2.3
+    },
+    {
+      "rank": 7,
+      "country": "Saudi Arabia",
+      "code": "SAU",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 80.3,
+      "gdpPct": 7.3
+    },
+    {
+      "rank": 8,
+      "country": "Ukraine",
+      "code": "UKR",
+      "region": "Europe",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 64.7,
+      "gdpPct": 34.0
+    },
+    {
+      "rank": 9,
+      "country": "France",
+      "code": "FRA",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 64.7,
+      "gdpPct": 2.1
+    },
+    {
+      "rank": 10,
+      "country": "Japan",
+      "code": "JPN",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 55.3,
+      "gdpPct": 1.4
+    },
+    {
+      "rank": 11,
+      "country": "South Korea",
+      "code": "KOR",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 47.6,
+      "gdpPct": 2.6
+    },
+    {
+      "rank": 12,
+      "country": "Israel",
+      "code": "ISR",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 46.5,
+      "gdpPct": 8.8
+    },
+    {
+      "rank": 13,
+      "country": "Poland",
+      "code": "POL",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 44.2,
+      "gdpPct": 4.7
+    },
+    {
+      "rank": 14,
+      "country": "Italy",
+      "code": "ITA",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": false,
+      "spendingB": 38.0,
+      "gdpPct": 1.6
+    },
+    {
+      "rank": 15,
+      "country": "Australia",
+      "code": "AUS",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 34.8,
+      "gdpPct": 2.0
+    },
+    {
+      "rank": 16,
+      "country": "Canada",
+      "code": "CAN",
+      "region": "North America",
+      "natoMember": true,
+      "meetsNato2Pct": false,
+      "spendingB": 30.5,
+      "gdpPct": 1.4
+    },
+    {
+      "rank": 17,
+      "country": "Turkey",
+      "code": "TUR",
+      "region": "Europe / Middle East",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 25.0,
+      "gdpPct": 2.1
+    },
+    {
+      "rank": 18,
+      "country": "Spain",
+      "code": "ESP",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": false,
+      "spendingB": 24.6,
+      "gdpPct": 1.4
+    },
+    {
+      "rank": 19,
+      "country": "Netherlands",
+      "code": "NLD",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 23.2,
+      "gdpPct": 2.0
+    },
+    {
+      "rank": 20,
+      "country": "Algeria",
+      "code": "DZA",
+      "region": "Africa",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 21.8,
+      "gdpPct": 8.0
+    },
+    {
+      "rank": 21,
+      "country": "Brazil",
+      "code": "BRA",
+      "region": "Latin America",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 20.9,
+      "gdpPct": 1.0
+    },
+    {
+      "rank": 22,
+      "country": "United Arab Emirates",
+      "code": "ARE",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 20.5,
+      "gdpPct": 3.9
+    },
+    {
+      "rank": 23,
+      "country": "Taiwan",
+      "code": "TWN",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 19.7,
+      "gdpPct": 2.5
+    },
+    {
+      "rank": 24,
+      "country": "Mexico",
+      "code": "MEX",
+      "region": "North America",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 16.7,
+      "gdpPct": 0.9
+    },
+    {
+      "rank": 25,
+      "country": "Singapore",
+      "code": "SGP",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 15.1,
+      "gdpPct": 2.8
+    },
+    {
+      "rank": 26,
+      "country": "Sweden",
+      "code": "SWE",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 13.8,
+      "gdpPct": 2.2
+    },
+    {
+      "rank": 27,
+      "country": "Indonesia",
+      "code": "IDN",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 11.0,
+      "gdpPct": 0.8
+    },
+    {
+      "rank": 28,
+      "country": "Colombia",
+      "code": "COL",
+      "region": "Latin America",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 10.5,
+      "gdpPct": 2.9
+    },
+    {
+      "rank": 29,
+      "country": "Norway",
+      "code": "NOR",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 10.4,
+      "gdpPct": 2.2
+    },
+    {
+      "rank": 30,
+      "country": "Pakistan",
+      "code": "PAK",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 10.2,
+      "gdpPct": 2.7
+    },
+    {
+      "rank": 31,
+      "country": "Denmark",
+      "code": "DNK",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 10.0,
+      "gdpPct": 2.4
+    },
+    {
+      "rank": 32,
+      "country": "Romania",
+      "code": "ROU",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 9.6,
+      "gdpPct": 2.5
+    },
+    {
+      "rank": 33,
+      "country": "Belgium",
+      "code": "BEL",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": false,
+      "spendingB": 8.6,
+      "gdpPct": 1.3
+    },
+    {
+      "rank": 34,
+      "country": "Greece",
+      "code": "GRC",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 8.0,
+      "gdpPct": 3.1
+    },
+    {
+      "rank": 35,
+      "country": "Iran",
+      "code": "IRN",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 7.9,
+      "gdpPct": 2.0
+    },
+    {
+      "rank": 36,
+      "country": "Kuwait",
+      "code": "KWT",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 7.8,
+      "gdpPct": 4.8
+    },
+    {
+      "rank": 37,
+      "country": "Finland",
+      "code": "FIN",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 7.3,
+      "gdpPct": 2.4
+    },
+    {
+      "rank": 38,
+      "country": "Czechia",
+      "code": "CZE",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 6.8,
+      "gdpPct": 2.1
+    },
+    {
+      "rank": 39,
+      "country": "Switzerland",
+      "code": "CHE",
+      "region": "Europe",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 6.7,
+      "gdpPct": 0.7
+    },
+    {
+      "rank": 40,
+      "country": "Vietnam",
+      "code": "VNM",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 6.5,
+      "gdpPct": 1.5
+    },
+    {
+      "rank": 41,
+      "country": "Iraq",
+      "code": "IRQ",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 6.2,
+      "gdpPct": 2.4
+    },
+    {
+      "rank": 42,
+      "country": "Philippines",
+      "code": "PHL",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 6.1,
+      "gdpPct": 1.3
+    },
+    {
+      "rank": 43,
+      "country": "Oman",
+      "code": "OMN",
+      "region": "Middle East",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 5.9,
+      "gdpPct": 5.4
+    },
+    {
+      "rank": 44,
+      "country": "Thailand",
+      "code": "THA",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 5.8,
+      "gdpPct": 1.1
+    },
+    {
+      "rank": 45,
+      "country": "Chile",
+      "code": "CHL",
+      "region": "Latin America",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 5.5,
+      "gdpPct": 1.6
+    },
+    {
+      "rank": 46,
+      "country": "Morocco",
+      "code": "MAR",
+      "region": "Africa",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 5.5,
+      "gdpPct": 3.6
+    },
+    {
+      "rank": 47,
+      "country": "Portugal",
+      "code": "PRT",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": false,
+      "spendingB": 4.9,
+      "gdpPct": 1.6
+    },
+    {
+      "rank": 48,
+      "country": "Austria",
+      "code": "AUT",
+      "region": "Europe",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 4.8,
+      "gdpPct": 0.9
+    },
+    {
+      "rank": 49,
+      "country": "Hungary",
+      "code": "HUN",
+      "region": "Europe",
+      "natoMember": true,
+      "meetsNato2Pct": true,
+      "spendingB": 4.7,
+      "gdpPct": 2.1
+    },
+    {
+      "rank": 50,
+      "country": "Malaysia",
+      "code": "MYS",
+      "region": "Asia-Pacific",
+      "natoMember": false,
+      "meetsNato2Pct": false,
+      "spendingB": 4.5,
+      "gdpPct": 1.0
+    }
+  ],
+  "usDodBudgetByYear": [
+    {
+      "fy": "FY2020",
+      "totalB": 714.0,
+      "armyB": 176.9,
+      "navyUsmcB": 205.6,
+      "airSpaceB": 205.0,
+      "defenseWideB": 126.5,
+      "status": "Enacted"
+    },
+    {
+      "fy": "FY2021",
+      "totalB": 705.4,
+      "armyB": 173.4,
+      "navyUsmcB": 207.1,
+      "airSpaceB": 204.2,
+      "defenseWideB": 120.7,
+      "status": "Enacted"
+    },
+    {
+      "fy": "FY2022",
+      "totalB": 742.3,
+      "armyB": 175.4,
+      "navyUsmcB": 211.7,
+      "airSpaceB": 212.8,
+      "defenseWideB": 142.4,
+      "status": "Enacted"
+    },
+    {
+      "fy": "FY2023",
+      "totalB": 816.7,
+      "armyB": 185.9,
+      "navyUsmcB": 244.7,
+      "airSpaceB": 243.5,
+      "defenseWideB": 142.6,
+      "status": "Enacted"
+    },
+    {
+      "fy": "FY2024",
+      "totalB": 841.4,
+      "armyB": 185.5,
+      "navyUsmcB": 255.8,
+      "airSpaceB": 259.2,
+      "defenseWideB": 140.9,
+      "status": "Enacted"
+    },
+    {
+      "fy": "FY2025",
+      "totalB": 849.8,
+      "armyB": 185.9,
+      "navyUsmcB": 257.6,
+      "airSpaceB": 262.0,
+      "defenseWideB": 144.3,
+      "status": "Enacted"
+    },
+    {
+      "fy": "FY2026",
+      "totalB": 895.2,
+      "armyB": 193.5,
+      "navyUsmcB": 272.4,
+      "airSpaceB": 278.5,
+      "defenseWideB": 150.8,
+      "status": "Enacted / NDAA"
+    },
+    {
+      "fy": "FY2027",
+      "totalB": 924.7,
+      "armyB": 198.2,
+      "navyUsmcB": 284.1,
+      "airSpaceB": 289.4,
+      "defenseWideB": 153.0,
+      "status": "PB / NDAA Est."
+    }
+  ],
+  "globalCarriers": [
+    {
+      "country": "United States",
+      "fleetCarriers": 11,
+      "amphibiousCarriers": 9,
+      "flagships": "Gerald R. Ford-class (CVN-78), Nimitz-class (10x CVN)"
+    },
+    {
+      "country": "China",
+      "fleetCarriers": 3,
+      "amphibiousCarriers": 4,
+      "flagships": "Fujian (Type 003 EMALS), Shandong, Liaoning, Type 075/076 LHD"
+    },
+    {
+      "country": "United Kingdom",
+      "fleetCarriers": 2,
+      "amphibiousCarriers": 0,
+      "flagships": "HMS Queen Elizabeth, HMS Prince of Wales (F-35B)"
+    },
+    {
+      "country": "India",
+      "fleetCarriers": 2,
+      "amphibiousCarriers": 0,
+      "flagships": "INS Vikrant, INS Vikramaditya"
+    },
+    {
+      "country": "Italy",
+      "fleetCarriers": 2,
+      "amphibiousCarriers": 1,
+      "flagships": "ITS Cavour (F-35B), ITS Trieste LHD"
+    },
+    {
+      "country": "Japan",
+      "fleetCarriers": 0,
+      "amphibiousCarriers": 2,
+      "flagships": "JS Izumo, JS Kaga (modified for F-35B STOVL operations)"
+    },
+    {
+      "country": "France",
+      "fleetCarriers": 1,
+      "amphibiousCarriers": 3,
+      "flagships": "FS Charles de Gaulle (nuclear CATOBAR, Rafale M), Mistral-class"
+    },
+    {
+      "country": "Russia",
+      "fleetCarriers": 1,
+      "amphibiousCarriers": 0,
+      "flagships": "Admiral Kuznetsov (long-term refit / non-operational)"
+    },
+    {
+      "country": "Spain",
+      "fleetCarriers": 0,
+      "amphibiousCarriers": 1,
+      "flagships": "Juan Carlos I LHD (AV-8B Harrier II)"
+    },
+    {
+      "country": "Turkey",
+      "fleetCarriers": 0,
+      "amphibiousCarriers": 1,
+      "flagships": "TCG Anadolu (drone / helicopter carrier)"
+    }
+  ],
+  "usNavyBattleForce": [
+    {
+      "shipClass": "Nuclear Aircraft Carriers (CVN)",
+      "count": 11,
+      "builder": "Huntington Ingalls (HII)",
+      "notes": "10 Nimitz-class + USS Gerald R. Ford; JFK (CVN-79) delivering"
+    },
+    {
+      "shipClass": "Ballistic Missile Submarines (SSBN)",
+      "count": 14,
+      "builder": "General Dynamics (GD) / HII",
+      "notes": "Ohio-class transitioning to 12 Columbia-class SSBNs"
+    },
+    {
+      "shipClass": "Fast Attack & Guided Missile Subs (SSN / SSGN)",
+      "count": 53,
+      "builder": "GD Electric Boat / HII",
+      "notes": "Virginia-class, Los Angeles-class, Seawolf-class, 4 Ohio SSGNs"
+    },
+    {
+      "shipClass": "Guided Missile Destroyers (DDG)",
+      "count": 74,
+      "builder": "GD Bath Iron Works / HII Ingalls",
+      "notes": "Arleigh Burke-class Flight I/IIA/III Aegis + 3 Zumwalt-class"
+    },
+    {
+      "shipClass": "Guided Missile Cruisers (CG)",
+      "count": 9,
+      "builder": "HII Ingalls / Bath Iron Works",
+      "notes": "Ticonderoga-class Aegis cruisers undergoing phased retirement"
+    },
+    {
+      "shipClass": "Amphibious Assault Ships (LHA / LHD)",
+      "count": 9,
+      "builder": "HII Ingalls Shipbuilding",
+      "notes": "America-class and Wasp-class operating F-35B and MV-22B"
+    },
+    {
+      "shipClass": "Amphibious Transport Docks & Dock Landing (LPD / LSD)",
+      "count": 23,
+      "builder": "HII Ingalls Shipbuilding",
+      "notes": "San Antonio-class Flight I/II and Whidbey Island/Harpers Ferry"
+    },
+    {
+      "shipClass": "Littoral Combat Ships & Frigates (LCS / FFG)",
+      "count": 26,
+      "builder": "Lockheed Martin / Austal / Fincantieri",
+      "notes": "Freedom/Independence LCS + Constellation-class FFG-62 program"
+    },
+    {
+      "shipClass": "Combat Logistics & Support Vessels",
+      "count": 76,
+      "builder": "GD NASSCO / Bollinger / Others",
+      "notes": "John Lewis-class oilers, dry cargo, tenders, and mine countermeasures"
+    }
+  ],
+  "usNavyTotalBattleForce": 295
+}

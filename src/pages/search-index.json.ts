@@ -8,6 +8,7 @@ import { getAllNews, getAllGuides } from '../lib/content';
 import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
 import archiveData from '../data/launch_archive.json';
+import aircraftData from '../data/military_aircraft.json';
 
 export const GET: APIRoute = () => {
   const aliases = (ticker:string) => [ticker, ...issuerNames[ticker as keyof typeof issuerNames].split('|'), ...(ticker==='ECHO'?['SATS']:[])]
@@ -38,6 +39,14 @@ export const GET: APIRoute = () => {
     })),
     { type: 'Database', title: 'Orbital Launch Vehicle Spec & Economics Database', url: '/vehicles/', excerpt: 'Compare payload to LEO/GTO, vacuum Isp, $/kg launch cost, thrust, and reusability across 14 global orbital rockets.' },
     { type: 'Tracker', title: 'Aerospace, Defense & Space Primes SEC 10-K Scoreboard', url: '/defense/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 defense and space primes.' },
+    { type: 'Database', title: 'Military Aircraft, Drones & Missile Systems Database (Top 60)', url: '/military-aircraft/', excerpt: 'Unit cost, active fleet counts, prime contractors, range, and speed across 60 U.S. and allied fighters, bombers, drones, and missiles.' },
+    { type: 'Tracker', title: 'Global Defense Budgets (Top 50 Countries) & U.S. DoD FY2020-FY2027', url: '/defense-budgets/', excerpt: 'Top 50 nations by military spending, NATO 2% GDP compliance, U.S. DoD budget by branch, and global aircraft carrier fleets.' },
+    ...aircraftData.systems.map((s) => ({
+      type: 'Military System',
+      title: `${s.name} (${s.category}) Specs & Unit Cost`,
+      url: `/military-aircraft/${s.slug}/`,
+      excerpt: `${s.role} by ${s.primeContractor}: $${s.unitCostM < 1 ? Math.round(s.unitCostM * 1000) + 'k' : s.unitCostM.toFixed(1) + 'M'} unit cost, ${s.activeFleetCount.toLocaleString()} active, ${s.rangeKm.toLocaleString()} km range.`,
+    })),
     { type: 'Tracker', title: 'Live Satellite Constellations & NORAD Space Stations', url: '/satellites/', excerpt: 'CelesTrak NORAD GP active satellite counts and altitude shells across Starlink, OneWeb, Kuiper, Planet, Iridium, GPS, Galileo, GLONASS, and stations.' },
     { type: 'Tracker', title: 'International Space Station (ISS) Live Telemetry & Humans in Space', url: '/iss/', excerpt: 'Live NORAD 25544 ISS altitude, speed, inclination, Tiangong comparison, and current roster of humans in orbit.' },
     { type: 'Tracker', title: 'NASA JPL Near-Earth Asteroid Close-Approach Tracker', url: '/asteroids/', excerpt: 'Live 60-day NASA JPL CNEOS catalog of Near-Earth Objects passing within 0.05 AU (Lunar Distances, km, velocity, diameter).' },

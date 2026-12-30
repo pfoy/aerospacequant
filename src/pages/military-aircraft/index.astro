@@ -1,0 +1,151 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import aircraftData from '../../data/military_aircraft.json';
+
+const systems = aircraftData.systems;
+const categories = aircraftData.categories;
+const fighterCount = systems.filter((s) => s.category === 'Fighter' || s.category === 'Bomber').length;
+const droneCount = systems.filter((s) => s.category === 'Drone' || s.category === 'Loitering Munition').length;
+const missileCount = systems.filter((s) => ['Missile', 'Air Defense', 'Hypersonic'].includes(s.category)).length;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Top 60 U.S. & Allied Military Aircraft, Drones & Missile Systems Database',
+  description:
+    'Unit cost, active fleet count, prime contractor, combat range, max speed, propulsion, and service branch across 60 U.S. and allied fighters, bombers, tankers, drones, rotorcraft, and hypersonic/missile systems.',
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/military-aircraft.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="Military Aircraft, Drones & Missile Systems Database (Top 60 Platforms)"
+  description="Compare unit cost, active fleet counts, prime contractors, range, and speed across 60 U.S. and allied platforms: F-35, F-22, B-21 Raider, B-2, F-15EX, MQ-9, KC-46A, C-17, Patriot PAC-3, THAAD, and Dark Eagle."
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Defense Hardware &amp; Procurement Telemetry</p>
+    <h1>Military Aircraft, Drones &amp; Missiles Database</h1>
+    <p class="lead">
+      Structured procurement unit costs, active fleet counts, prime contractors, and performance specs across {aircraftData.systemCount} flagship U.S. and allied combat aircraft, bombers, airlifters, drones, rotorcraft, and missile systems. JSON API at <a href="/api/v1/military-aircraft.json">/api/v1/military-aircraft.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Tracked Systems</div>
+      <div class="kpi-value">{aircraftData.systemCount}</div>
+      <div class="kpi-sub">Individual hardware dossiers</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Fighters &amp; Bombers</div>
+      <div class="kpi-value" style="color:var(--teal);">{fighterCount}</div>
+      <div class="kpi-sub">F-35, F-22, B-21, B-2, F-15EX, Typhoon</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Unmanned &amp; CCA Drones</div>
+      <div class="kpi-value" style="color:var(--indigo);">{droneCount}</div>
+      <div class="kpi-sub">MQ-9, RQ-4, MQ-25, XQ-58A, YFQ-42/44</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Missiles &amp; Hypersonics</div>
+      <div class="kpi-value">{missileCount}</div>
+      <div class="kpi-sub">PAC-3, THAAD, SM-6, JASSM, Dark Eagle</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="ac-search" type="search" placeholder="Search F-35, B-21, Lockheed, Boeing, Northrop, RTX, drone, hypersonic..." />
+    <select id="ac-cat">
+      <option value="">All Categories ({aircraftData.systemCount})</option>
+      {categories.map((cat) => (
+        <option value={cat}>{cat}</option>
+      ))}
+    </select>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="ac-table">
+      <thead>
+        <tr>
+          <th>System / Platform</th>
+          <th>Category</th>
+          <th>Prime Contractor</th>
+          <th>Service Branch</th>
+          <th class="num">Est. Unit Cost</th>
+          <th class="num">Active Fleet</th>
+          <th class="num">Range</th>
+          <th class="num">Speed</th>
+        </tr>
+      </thead>
+      <tbody>
+        {systems.map((s) => (
+          <tr
+            data-text={`${s.name} ${s.category} ${s.role} ${s.primeContractor} ${s.serviceBranch} ${s.country}`.toLowerCase()}
+            data-cat={s.category}
+          >
+            <td>
+              <a href={`/military-aircraft/${s.slug}/`} style="font-weight:700;color:var(--ink);">{s.name}</a>
+              <div style="font-size:12px;color:var(--ink-muted);">{s.role}</div>
+            </td>
+            <td><span class="badge badge-indigo">{s.category}</span></td>
+            <td style="font-size:13.5px;">
+              {s.primeTicker ? (
+                <a href={`/defense/${s.primeTicker.toLowerCase()}/`}>{s.primeContractor} ({s.primeTicker})</a>
+              ) : (
+                s.primeContractor
+              )}
+            </td>
+            <td style="font-size:13px;">{s.serviceBranch}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">
+              ${s.unitCostM < 1 ? `${Math.round(s.unitCostM * 1000)}k` : `${s.unitCostM.toFixed(1)}M`}
+            </td>
+            <td class="num">{s.activeFleetCount.toLocaleString()}</td>
+            <td class="num">{s.rangeKm.toLocaleString()} km</td>
+            <td class="num">{s.maxSpeed}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <h3><a href="/defense-budgets/" style="color:var(--ink);">Global Defense Budgets (Top 50 Nations)</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Compare U.S. DoD FY2020-FY2027 spending, NATO 2% GDP benchmarks, and global carrier fleets.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/defense/contracts/" style="color:var(--ink);">DoD Contract Obligations</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Inspect 92,735 signed federal defense prime obligation records by contractor and branch.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/calculators/radar-horizon/" style="color:var(--ink);">Radar Horizon &amp; Mach Calculators</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Model supersonic ISA true airspeed and 4/3-Earth RF sensor detection horizons.</p>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('ac-search');
+    const cEl = document.getElementById('ac-cat');
+    const rows = Array.from(document.querySelectorAll('#ac-table tbody tr'));
+
+    function filterAc() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const cat = cEl.value;
+      for (const r of rows) {
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const okC = !cat || r.dataset.cat === cat;
+        r.style.display = okQ && okC ? '' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', filterAc);
+    cEl.addEventListener('change', filterAc);
+  </script>
+</BaseLayout>
