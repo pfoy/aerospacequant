@@ -1,5 +1,453 @@
 [
   {
+    "slug": "lunar-outpost-picks-firefly-solux-vision-for-pegasus-moon-rover",
+    "title": "Lunar Outpost Picks Firefly Solux Vision for Pegasus Moon Rover",
+    "category": "Launch & Exploration",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T17:30:00Z",
+    "updatedAt": "2026-12-30T17:30:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Firefly Aerospace",
+      "Lunar Outpost",
+      "Artemis",
+      "NASA",
+      "Lunar Terrain Vehicle",
+      "Solux"
+    ],
+    "excerpt": "Lunar Outpost selected Firefly Aerospace's flight-proven Solux cameras and machine vision hardware to guide its Pegasus lunar terrain vehicle at the Moon's south pole.",
+    "keyTakeaways": [
+      "Lunar Outpost selected Firefly Aerospace's Solux cameras and machine vision hardware on Dec. 29, 2026, as the primary vision system for its Pegasus lunar terrain vehicle.",
+      "Solux previously flew on Firefly's Blue Ghost Mission 1 to perform real-time hazard detection and precision touchdown in Mare Crisium without GPS.",
+      "Pegasus recently cleared NASA's Preliminary Design Review under a Lunar Terrain Vehicle Services task order and will operate autonomously, by teleoperation, or with Artemis crews."
+    ],
+    "body": [
+      "Lunar Outpost has selected Firefly Aerospace's AI-powered Solux vision system as the primary optical navigation suite for its Pegasus lunar terrain vehicle, Firefly announced on Dec. 29, 2026. Under the agreement, Lunar Outpost will integrate Firefly's high-resolution Solux cameras, machine vision hardware, and the commercial Solux Hardware Development Kit to support autonomous driving and hazard avoidance near the Moon's south pole for NASA's Artemis program.",
+      "The selection brings flight-proven lunar landing software onto a surface mobility platform operating in an environment with no Global Navigation Satellite System or GPS signal. Firefly previously flew Solux vision navigation software on Blue Ghost Mission 1, where the suite estimated spacecraft position and attitude, detected surface hazards, and redirected the lander in real time to a precision touchdown in Mare Crisium.",
+      "NASA previously awarded Lunar Outpost a High Achievability Mission task order under the Lunar Terrain Vehicle Services (LTVS) contract to deliver Pegasus to the lunar south pole. According to Firefly's Dec. 29 release, Pegasus recently passed NASA's Preliminary Design Review, moving the vehicle closer to flight readiness.",
+      "With Solux handling primary optical sensing, Pegasus is designed to run in three modes: full surface autonomy, Earth-based teleoperation, and crewed driving by Artemis astronauts. Before human crews arrive at a landing zone, Lunar Outpost plans to operate Pegasus remotely from Earth to map terrain, prospect for resources, conduct science operations, and prepare sites for future surface infrastructure.",
+      "Ray Allensworth, vice president of spacecraft at Firefly Aerospace, said the partnership returns Solux to the lunar surface to give Pegasus the autonomy needed to cross difficult polar terrain. Beyond lunar rovers, Firefly markets Solux for space domain awareness, rendezvous and proximity operations, and docking on orbital spacecraft and satellites.",
+      "Neither company disclosed the dollar value of the hardware supply agreement or the exact delivery date for the flight units. Readers tracking Artemis launch schedules and upcoming lunar missions can follow current manifest dates in the AerospaceQuant Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Progress on NASA's Moon Base will march forward, even when Astronauts aren't on the surface. Pegasus does the legwork, preparing for crew arrival and supporting them once they land. Combining Lunar Outpost's autonomous navigation capabilities in GPS denied environments with Firefly's lunar-proven vision technology lays the foundation for early infrastructure and operations to come.",
+          "attribution": "Justin Cyrus",
+          "role": "Founder and CEO, Lunar Outpost"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Pegasus LTV and Firefly Solux vision system program profile (Dec. 2026)",
+          "headers": [
+            "Parameter",
+            "Program Detail"
+          ],
+          "rows": [
+            [
+              "Vehicle & Prime",
+              "Pegasus Lunar Terrain Vehicle (Lunar Outpost)"
+            ],
+            [
+              "Vision Supplier",
+              "Firefly Aerospace (Nasdaq: FLY) Solux cameras, vision hardware & HDK"
+            ],
+            [
+              "NASA Contract Vehicle",
+              "Lunar Terrain Vehicle Services (LTVS) High Achievability Mission task order"
+            ],
+            [
+              "Design Milestone",
+              "Completed NASA Preliminary Design Review (PDR)"
+            ],
+            [
+              "Operating Modes",
+              "Autonomous, Earth teleoperation, and crewed Artemis surface driving"
+            ],
+            [
+              "Flight Heritage",
+              "Blue Ghost Mission 1 real-time hazard detection and Mare Crisium landing"
+            ]
+          ],
+          "footnote": "Source: Firefly Aerospace press release, Dec. 29, 2026. Contract value and flight unit delivery date were not disclosed."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Pegasus LTV & Solux Integration Milestones",
+          "items": [
+            {
+              "date": "Blue Ghost 1",
+              "title": "Solux Lunar Flight Heritage",
+              "detail": "Solux vision navigation software executed real-time hazard detection and precision touchdown in Mare Crisium."
+            },
+            {
+              "date": "2026",
+              "title": "NASA LTVS Task Order & PDR",
+              "detail": "NASA awarded Lunar Outpost a High Achievability Mission task order; Pegasus completed Preliminary Design Review."
+            },
+            {
+              "date": "Dec. 29, 2026",
+              "title": "Solux Vision System Selection",
+              "detail": "Lunar Outpost selected Solux cameras, machine vision hardware, and the Solux HDK as Pegasus's primary vision suite."
+            },
+            {
+              "date": "Pre-Crew Ops",
+              "title": "Remote South Pole Surface Mapping",
+              "detail": "Pegasus will be teleoperated from Earth to map terrain and prepare surface infrastructure before Artemis crews land."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Firefly Aerospace: Firefly's Solux Vision System Selected by Lunar Outpost for the Pegasus Lunar Terrain Vehicle (Dec. 29, 2026)",
+        "url": "https://fireflyspace.com/news/fireflys-solux-vision-system-selected-by-lunar-outpost-for-the-pegasus-lunar-terrain-vehicle/"
+      }
+    ],
+    "imageAlt": "Two spacesuited test subjects seated in a Lunar Outpost Lunar Terrain Vehicle mockup during crewed mobility testing with a NASA engineer at Johnson Space Center",
+    "image": "/images/lunar-outpost-picks-firefly-solux-vision-for-pegasus-moon-rover.jpg",
+    "imageCredit": "NASA/Robert Markowitz",
+    "imageCreditUrl": "https://images.nasa.gov/details/jsc2026e418559"
+  },
+  {
+    "slug": "faa-proposes-2000-cycle-seal-limit-on-254-ge-passport-20-engines",
+    "title": "FAA Proposes 2,000-Cycle Seal Limit on 254 GE Passport 20 Engines",
+    "category": "Defense Primes & Earnings",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T17:29:00Z",
+    "updatedAt": "2026-12-30T17:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "GE Aerospace",
+      "FAA",
+      "Airworthiness Directive",
+      "Passport 20",
+      "Propulsion",
+      "Federal Register"
+    ],
+    "excerpt": "The FAA proposed an airworthiness directive on Dec. 30 covering 254 U.S.-registered GE Aerospace Passport 20 engines to cap high-pressure turbine seal life at 2,000 cycles.",
+    "keyTakeaways": [
+      "The FAA published a Notice of Proposed Rulemaking in the Federal Register on Dec. 30, 2026, covering 254 U.S.-registered GE Aerospace Passport 20 turbofan engines.",
+      "Operators must revise maintenance manuals within 30 days of the rule's effective date to cap high-pressure turbine rotor interstage seal (P/N 2471M16P03) life at 2,000 cycles since new.",
+      "Public comments under Docket No. FAA-2026-15326 close Feb. 16, 2027; direct manual-revision costs are estimated at $85 per engine, or $21,590 across the U.S. fleet."
+    ],
+    "body": [
+      "The Federal Aviation Administration published a Notice of Proposed Rulemaking in the Federal Register on Dec. 30, 2026, proposing a new airworthiness directive for 254 U.S.-registered GE Aerospace Passport 20 turbofan engines. The proposed rule, filed under Docket No. FAA-2026-15326 (Project Identifier AD-2026-00928-E), would impose a mandatory 2,000-cycle life limit on a high-pressure turbine rotor interstage seal after material testing identified inadequate creep resistance.",
+      "The proposed directive applies to all General Electric Company GE Aerospace Model GE Passport 20-17BB1A, GE Passport 20-18BB1A, GE Passport 20-19BB1A, and GE Passport 20-19BB1B engines. According to the FAA filing, periodic cutup material sampling conducted in 2021 revealed that the high-pressure turbine (HPT) rotor interstage seal, part number 2471M16P03, exhibited a nonconforming creep rate exceeding design limits under normal operating temperatures and mechanical loads.",
+      "Creep refers to the gradual deformation of a metallic part exposed to sustained stress at elevated temperatures. The FAA stated that if left unaddressed, failure of the HPT rotor interstage seal could trigger an uncontained engine failure, resulting in loss of thrust and the release of high-energy debris capable of damaging critical aircraft structures.",
+      "Under the proposed compliance terms, operators would have 30 days after the directive's effective date to revise the airworthiness limitations section (ALS) of the existing line maintenance manual and their approved maintenance or inspection programs to set the seal's life limit at 2,000 cycles since new. Once revised, no alternative limits or intervals would be permitted unless separately approved by the FAA's Continued Operational Safety Branch as an Alternative Method of Compliance.",
+      "The FAA estimates the administrative cost of revising the ALS at one work-hour per engine at $85 per hour, totaling $21,590 across the 254 affected U.S.-registered engines, with zero parts cost counted in the rulemaking's initial paperwork estimate. Public comments on the proposal are due by Feb. 16, 2027.",
+      "GE Aerospace remains one of the largest propulsion suppliers tracked on AerospaceQuant, generating $45.85 billion in revenue and $8.7 billion in net income in FY 2025 according to SEC EDGAR 10-K filings as of Dec. 30, 2026. Readers can review GE Aerospace's full financial profile and defense prime comparisons on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FAA Proposed Airworthiness Directive for GE Aerospace Passport 20 engines (Dec. 30, 2026)",
+          "headers": [
+            "Rulemaking Field",
+            "Federal Register Detail"
+          ],
+          "rows": [
+            [
+              "Docket / Project ID",
+              "FAA-2026-15326 / AD-2026-00928-E (14 CFR Part 39)"
+            ],
+            [
+              "Affected Engine Models",
+              "GE Passport 20-17BB1A, -18BB1A, -19BB1A, -19BB1B"
+            ],
+            [
+              "U.S.-Registered Fleet",
+              "254 installed engines"
+            ],
+            [
+              "Affected Component",
+              "HPT rotor interstage seal, P/N 2471M16P03 (JASC Code 7250)"
+            ],
+            [
+              "Proposed Life Limit",
+              "2,000 cycles since new (ALS revision within 30 days of effective date)"
+            ],
+            [
+              "Estimated Admin Cost",
+              "$85 per engine (1 work-hour); $21,590 U.S. fleet total"
+            ]
+          ],
+          "footnote": "Source: Federal Aviation Administration NPRM, Federal Register Document 2026-26571, published Dec. 30, 2026. Comments close Feb. 16, 2027."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "FAA Docket FAA-2026-15326 Regulatory Timeline",
+          "items": [
+            {
+              "date": "2021",
+              "title": "Cutup Material Sampling Finding",
+              "detail": "Periodic material sampling identified nonconforming creep rates above design limits on HPT rotor interstage seal P/N 2471M16P03."
+            },
+            {
+              "date": "Dec. 30, 2026",
+              "title": "NPRM Published in Federal Register",
+              "detail": "FAA issued proposed airworthiness directive covering 254 U.S.-registered GE Passport 20 engines."
+            },
+            {
+              "date": "Feb. 16, 2027",
+              "title": "Public Comment Deadline",
+              "detail": "Written data and comments due to Docket No. FAA-2026-15326 via regulations.gov or DOT Docket Operations."
+            },
+            {
+              "date": "Effective + 30d",
+              "title": "Mandatory ALS Revision Window",
+              "detail": "Operators must update maintenance manuals to enforce the 2,000-cycle limit within 30 days of the final rule's effective date."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Airworthiness Directives; General Electric Company GE Aerospace Engines (Document 2026-26571, Dec. 30, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines"
+      }
+    ],
+    "image": "/images/faa-proposes-2000-cycle-seal-limit-on-254-ge-passport-20-engines-ai.jpg",
+    "imageAlt": "Modern high-bypass turbofan jet engine mounted inside a clean stainless-steel aerospace propulsion test cell under cool overhead lighting",
+    "imagePrompt": "Photorealistic 16:9 wide engineering photograph of a sleek modern high-bypass commercial jet turbofan engine mounted on a gantry inside a clean stainless-steel aerospace propulsion test cell, cool industrial overhead lighting, exposed titanium fan blades and metallic turbine casing, crisp depth of field, no text, no letters, no logos, no people",
+    "imageCredit": "Image: AI-generated illustration (Nano Banana) for AerospaceQuant"
+  },
+  {
+    "slug": "baykar-completes-rocket-assisted-rail-launch-of-1000-km-mizrak-drone",
+    "title": "Baykar Fires 1,000-km MIZRAK Loitering Munition From Rocket Rail",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T17:28:00Z",
+    "updatedAt": "2026-12-30T17:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Baykar",
+      "MIZRAK",
+      "Loitering Munition",
+      "Turkey",
+      "MKE",
+      "Unmanned Systems"
+    ],
+    "excerpt": "Baykar and Türkiye's defense procurement agency completed a rocket-assisted rail launch of the 1,000-km MIZRAK loitering munition on Dec. 30, enabling runway-free deep strikes.",
+    "keyTakeaways": [
+      "Türkiye's Secretariat of Defence Industries (SSB) and Baykar announced the successful rocket-assisted rail launch of the MIZRAK loitering munition on Dec. 30, 2026.",
+      "Using a solid rocket booster supplied by MKE, MIZRAK launched from a ground rail without a runway, separated cleanly from the booster, and transitioned to cruise flight.",
+      "MIZRAK carries a 40 kg twin warhead or a 20 kg warhead with a passive RF seeker across a range exceeding 1,000 km and endurance above seven hours."
+    ],
+    "body": [
+      "Türkiye's Secretariat of Defence Industries (SSB) and Baykar announced on Dec. 30, 2026, that the MIZRAK long-range loitering munition completed a successful rocket-assisted takeoff (RATO) test from a ground-based launch rail. The trial used a solid rocket booster supplied by Turkish defense manufacturer MKE to accelerate the munition off the rail before cleanly separating and transitioning into sustained cruise flight.",
+      "Demonstrating rail launch removes MIZRAK's dependence on paved runways and fixed airbases, allowing dispersed ground units to deploy deep-strike munitions from austere terrain. Baykar retains both conventional wheeled runway takeoff and rocket-assisted rail configurations for the platform, giving operators flexibility if fixed bases come under missile or drone attack.",
+      "According to technical specifications published by Baykar and corroborated by Anadolu Agency, TurDef, and Army Recognition, MIZRAK has a maximum takeoff weight of 200 kg, a 4-meter wingspan, and an internal combustion engine delivering an operational range exceeding 1,000 km (621.3 miles) and flight endurance above seven hours. The airframe cruises at roughly 148 km/h, reaches maximum speeds near 185 km/h, and operates up to a 10,000-foot service ceiling.",
+      "Baykar offers MIZRAK in two primary payload configurations: a heavy-strike variant carrying twin high-explosive fragmentation warheads totaling 40 kg, and a 20 kg single-warhead variant paired with a passive radio-frequency (RF) seeker. TurDef noted that the passive RF seeker option enables homing on enemy radar emitters for suppression of enemy air defenses (SEAD), though Baykar has not publicly disclosed exact anti-radiation performance figures.",
+      "For operations in contested electronic warfare environments, MIZRAK integrates an AI-assisted autopilot, electro-optical and infrared cameras, visual positioning, and anti-jamming navigation that operates without GPS. Digital data and video links allow Bayraktar TB2, TB3, and AKINCI unmanned aircraft to serve as airborne communications relays, with optional satellite communications for extended beyond-line-of-sight control.",
+      "The Dec. 30 test follows Azerbaijan's procurement agreement with Baykar for MIZRAK signed at the ADEX 2026 defense exhibition in Baku, as well as Baykar's recent SOM-B1 cruise missile test from an AKINCI drone. Neither Baykar nor SSB disclosed the serial production start date or unit pricing for MIZRAK."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Baykar MIZRAK long-range loitering munition specifications (Dec. 2026)",
+          "headers": [
+            "Specification",
+            "Disclosed Figure"
+          ],
+          "rows": [
+            [
+              "Operational Range",
+              "> 1,000 km (621.3 miles)"
+            ],
+            [
+              "Endurance",
+              "> 7 hours"
+            ],
+            [
+              "Max Takeoff Weight / Wingspan",
+              "200 kg / 4 meters (13.1 feet)"
+            ],
+            [
+              "Cruise / Max Speed",
+              "~148 km/h cruise / ~185 km/h max (10,000 ft ceiling)"
+            ],
+            [
+              "Payload Configurations",
+              "40 kg twin HE-FRAG warhead OR 20 kg warhead + passive RF seeker"
+            ],
+            [
+              "Launch & Booster",
+              "Conventional runway OR ground rail with MKE solid rocket booster"
+            ]
+          ],
+          "footnote": "Sources: Baykar official specifications, Anadolu Agency, TurDef, and Army Recognition (Dec. 30, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Baykar MIZRAK Program Milestones",
+          "items": [
+            {
+              "date": "SAHA 2026",
+              "title": "Public Unveiling",
+              "detail": "Baykar debuted MIZRAK with twin 40 kg warhead and 20 kg RF-seeker variants and GPS-independent visual navigation."
+            },
+            {
+              "date": "ADEX 2026",
+              "title": "First Export Customer",
+              "detail": "Azerbaijan signed a procurement agreement with Baykar for MIZRAK at the Baku defense exhibition."
+            },
+            {
+              "date": "Dec. 30, 2026",
+              "title": "Rocket-Assisted Rail Launch Test",
+              "detail": "SSB and Baykar demonstrated runway-free rail launch using an MKE solid rocket booster and clean transition to cruise."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TurDef: MIZRAK Loitering Munition Takes Off with Rocket Booster (Dec. 30, 2026)",
+        "url": "https://turdef.com/article/mizrak-loitering-munition-takes-off-with-rocket-booster"
+      },
+      {
+        "label": "Army Recognition: Baykar Tests Rocket-Assisted Launch of MIZRAK Loitering Munition for Runway-Free Deep Strikes (Dec. 30, 2026)",
+        "url": "https://www.armyrecognition.com/news/aerospace-news/2026/baykar-tests-rocket-assisted-launch-of-mizrak-loitering-munition-for-runway-free-deep-strikes"
+      },
+      {
+        "label": "Baykar Press Release: MIZRAK Intelligent Loitering Munition to Debut at SAHA 2026",
+        "url": "https://baykartech.com/en/press/mizrak-intelligent-loitering-munition-to-debut-at-saha-2026"
+      },
+      {
+        "label": "Anadolu Agency: Türkiye's Baykar to Debut New Loitering Munition at SAHA 2026 Defense Expo",
+        "url": "https://aa.com.tr/en/turkiye/turkiye-s-baykar-to-debut-new-loitering-munition-at-saha-2026-defense-expo/3922851"
+      }
+    ],
+    "image": "/images/baykar-completes-rocket-assisted-rail-launch-of-1000-km-mizrak-drone-ai.jpg",
+    "imageAlt": "Matte-gray long-range loitering munition accelerating off a mobile ground launch rail with a bright rocket booster exhaust plume at dawn",
+    "imagePrompt": "Photorealistic 16:9 wide military aviation photograph of a sleek matte-gray fixed-wing tactical loitering munition drone accelerating off an angled portable metal ground launch rail with a bright orange solid rocket booster exhaust plume and trailing white smoke, arid Anatolian steppe at dawn under golden-blue sky, crisp telephoto lens, no text, no letters, no logos, no markings, no people",
+    "imageCredit": "Image: AI-generated illustration (Nano Banana) for AerospaceQuant"
+  },
+  {
+    "slug": "aselsan-signs-549-3m-serial-production-avionics-deals-with-tusas",
+    "title": "ASELSAN Signs $549.3M Serial Production Avionics Deals With TUSAŞ",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T17:27:00Z",
+    "updatedAt": "2026-12-30T17:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "ASELSAN",
+      "TUSAŞ",
+      "KAAN",
+      "Avionics",
+      "Turkey",
+      "AESA Radar"
+    ],
+    "excerpt": "ASELSAN disclosed $549.3M in serial production contracts with Turkish Aerospace Industries across seven avionics, radar, and EW categories four days after KAAN-1's maiden flight.",
+    "keyTakeaways": [
+      "ASELSAN disclosed $549.3 million ($549,294,621) in serial production contracts with Turkish Aerospace Industries (TUSAŞ) on Türkiye's Public Disclosure Platform (KAP) on Dec. 28, 2026.",
+      "The awards span seven aircraft electronics categories: avionics, communications, radar, electro-optical, electronic warfare, navigation, and guidance systems.",
+      "The filing followed four days after TUSAŞ's Dec. 24 maiden flight of KAAN-1, the first production-representative prototype of Türkiye's fifth-generation fighter."
+    ],
+    "body": [
+      "Turkish defense electronics prime ASELSAN disclosed on Dec. 28, 2026, via Türkiye's Public Disclosure Platform (KAP) that it signed serial production contracts worth $549.3 million ($549,294,621) with Turkish Aerospace Industries (TUSAŞ), according to reports from TurDef and Defense Mirror. The agreements cover mass production of airborne electronic suites across seven categories: avionics, communications, radar, electro-optical, electronic warfare, navigation, and guidance systems.",
+      "The filing marks a formal shift toward serial manufacturing compared with earlier development awards between the two companies. On Dec. 18, 2024, ASELSAN disclosed contracts covering the exact same seven aircraft payload categories in the same order, activating an initial $329 million tranche with deliveries running from 2024 through 2028. In November 2025, the two firms signed an additional $101.76 million avionics procurement contract.",
+      "Together, the three disclosed agreements since December 2024 total roughly $980 million in airborne electronics orders from TUSAŞ to ASELSAN. In its Dec. 28 filing, ASELSAN did not identify the specific recipient aircraft, unit quantities, value split across the seven system categories, or delivery timelines, and did not state whether the new serial production awards build directly on systems developed under the 2024 package.",
+      "The timing closely follows a major flight-test milestone for Türkiye's indigenous combat aircraft program. On Dec. 24, 2026, TUSAŞ completed the maiden flight of KAAN-1, the second KAAN fifth-generation fighter airframe to fly and the first prototype built as a baseline for serial production, following the ground-test-derived KAAN-0's initial flight in February 2024.",
+      "ASELSAN is a core mission-systems supplier on KAAN, developing the gallium nitride (GaN)-based MURAD 600-A active electronically scanned array (AESA) radar, integrated electronic warfare suites, electro-optical sensors, and the TULGAR helmet-mounted display. Beyond KAAN, ASELSAN and TUSAŞ jointly field the HÜRJET advanced jet trainer, HÜRKUŞ trainer, GÖKBEY utility helicopter, T129 ATAK attack helicopter, ANKA and AKSUNGUR unmanned aircraft, and Türkiye's ÖZGÜR F-16 modernization program.",
+      "Because ASELSAN withheld platform allocations and delivery dates in the KAP notice, investors and defense analysts will watch future quarterly backlog disclosures for revenue recognition pacing across 2027 and beyond. Readers tracking global defense prime backlogs can compare major U.S. prime financials on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Disclosed ASELSAN-TUSAŞ Airborne Electronics Contracts (2024-2026)",
+          "subtitle": "Contract values disclosed via Türkiye's Public Disclosure Platform (KAP), USD millions",
+          "unit": "$M",
+          "labels": [
+            "Dec 2024 (Activated)",
+            "Nov 2025 (Avionics)",
+            "Dec 2026 (Serial Prod.)"
+          ],
+          "series": [
+            {
+              "name": "Contract Value ($M)",
+              "values": [
+                329,
+                101.76,
+                549.3
+              ]
+            }
+          ],
+          "footnote": "Sources: TurDef and Defense Mirror reports on ASELSAN KAP disclosures (Dec. 18, 2024; Nov. 2025; Dec. 28, 2026). Dec. 2026 exact value is $549,294,621."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "ASELSAN-TUSAŞ Dec. 28, 2026 serial production disclosure summary",
+          "headers": [
+            "Field",
+            "Disclosed Detail"
+          ],
+          "rows": [
+            [
+              "Contract Value",
+              "$549,294,621 ($549.3M)"
+            ],
+            [
+              "Parties",
+              "ASELSAN (supplier) and Turkish Aerospace Industries / TUSAŞ (buyer)"
+            ],
+            [
+              "Scope (7 Categories)",
+              "Avionics, communications, radar, electro-optical, EW, navigation, guidance"
+            ],
+            [
+              "Program Context",
+              "Signed 4 days after KAAN-1 (P1) maiden flight on Dec. 24, 2026"
+            ],
+            [
+              "Undisclosed Items",
+              "Recipient platforms, unit quantities, category breakdown, delivery schedule"
+            ]
+          ],
+          "footnote": "Sources: TurDef (Dec. 28, 2026) and Defense Mirror citing ASELSAN KAP filing."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TurDef: ASELSAN, TUSAŞ Sign USD 549M Serial Production Deals (Dec. 28, 2026)",
+        "url": "https://turdef.com/article/aselsan-tusas-sign-usd-549m-serial-production-deals"
+      },
+      {
+        "label": "Defense Mirror: ASELSAN, TUSAŞ Sign $549M Serial Production Deals for Aircraft Systems (Dec. 2026)",
+        "url": "https://defensemirror.com/news/42625"
+      }
+    ],
+    "image": "/images/aselsan-signs-549-3m-serial-production-avionics-deals-with-tusas-ai.jpg",
+    "imageAlt": "Precision AESA fighter radar array module and military avionics test bench inside an aerospace cleanroom laboratory",
+    "imagePrompt": "Photorealistic 16:9 wide industrial photograph of a gold-and-titanium active electronically scanned array radar module mounted on a precision fixture next to glowing oscilloscope test racks inside a clean modern aerospace avionics laboratory, dramatic cool blue and warm amber lighting, shallow depth of field, no text, no letters, no logos, no people",
+    "imageCredit": "Image: AI-generated illustration (Nano Banana) for AerospaceQuant"
+  },
+  {
     "slug": "belgium-clears-brimstone-3-launchers-for-mq-9b-skyguardian-drones",
     "title": "Belgium Clears Brimstone 3 Launchers to Arm Four MQ-9B Drones by 2027",
     "category": "Defense Programs & Contracts",
