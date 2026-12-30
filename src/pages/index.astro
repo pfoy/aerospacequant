@@ -1,4 +1,5 @@
 ---
+import NewsletterBox from '../components/NewsletterBox.astro';
 import {profilePaths} from '../lib/directory'
 import BaseLayout from '../layouts/BaseLayout.astro';
 import DeskSections from '../components/DeskSections.astro';
@@ -63,6 +64,8 @@ const updated = lead ? formatShortDate(lead.publishedAt) : '';
       <h1>Launches, Orbits &amp; Defense Primes, Read Through the Data</h1>
     </div>
   </section>
+  <NewsletterBox site="aerospacequant.com" brand="AerospaceQuant" tagline="Defense contracts, space launches, and orbital manifests." placement="home" />
+
 
   {lead && (
     <section class="aq-top">
