@@ -1,5 +1,377 @@
 [
   {
+    "slug": "raytheon-wins-137-4m-navy-contract-for-fa-18-alr-67-radar-receivers",
+    "title": "Raytheon Wins $137.4M Navy Contract for F/A-18 Radar Warning Receivers",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T05:32:00Z",
+    "updatedAt": "2026-12-30T05:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "RTX",
+      "Raytheon",
+      "U.S. Navy",
+      "F/A-18",
+      "Electronic Warfare"
+    ],
+    "image": "/images/raytheon-wins-137-4m-navy-contract-for-fa-18-alr-67-radar-receivers-ai.jpg",
+    "imageAlt": "Twin-tail naval strike fighter jet parked on a wet aircraft carrier flight deck at dusk under amber deck floodlights",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant",
+    "imageCreditUrl": null,
+    "imagePrompt": "A twin-tail carrier-based naval strike fighter jet parked on the wet steel flight deck of an aircraft carrier at dusk, amber deck floodlights reflecting off the fuselage and nose radome, dark ocean horizon in the background, no text, no logos, no tail markings, no people",
+    "excerpt": "RTX's Raytheon unit won a $137.44M sole-source U.S. Navy logistics contract through Dec. 2031 to sustain ALR-67(V)3 radar warning receivers on F/A-18 jets.",
+    "keyTakeaways": [
+      "The U.S. Navy awarded RTX unit Raytheon a not-to-exceed $137.44 million firm-fixed-price requirements contract (N0038327DUJ01) on Dec. 29 for F/A-18 ALR-67(V)3 radar warning receiver sustainment.",
+      "An initial $33.12 million delivery order is being executed at award, backed by $24.84 million in immediately obligated Navy working capital funds that do not expire at fiscal year end.",
+      "The sole-source performance-based logistics award has no options, runs through December 2031, and spans work across California, Florida, Pennsylvania, and Indiana."
+    ],
+    "body": [
+      "RTX's Raytheon business has won a not-to-exceed $137.44 million U.S. Navy contract to provide five years of performance-based logistics support for the ALR-67(V)3 radar warning receiver installed on F/A-18 strike fighters. The Naval Supply Systems Command Weapon Systems Support (NAVSUP WSS) in Philadelphia issued the firm-fixed-price, requirements supply contract (N0038327DUJ01) on Dec. 29, according to the Department of Defense contract announcement as reported by Seeking Alpha via TradingView.",
+      "Under the sole-source award, Raytheon will manage lowest replaceable unit repairs, upgrades or replacements, configuration management, inventory management, and obsolescence mitigation for the electronic warfare self-protection suite. The contract carries no option periods and is scheduled for completion by December 2031.",
+      "The Navy is executing an initial delivery order valued at $33.12 million at award, obligating $24.84 million in Navy working capital funds immediately. Those working capital funds do not expire at the end of the current fiscal year, giving NAVSUP WSS multi-year funding flexibility as F/A-18 squadrons cycle avionics modules through depot repair.",
+      "Work will be distributed across four states: California, Florida, Pennsylvania, and Indiana. The ALR-67(V)3 detects and classifies hostile surface-to-air and air-to-air radar emitters, giving F/A-18 aircrews situational awareness and threat warnings during carrier strike operations.",
+      "For parent company RTX, the multi-year sustainment order adds steady aftermarket defense revenue alongside its broader aerospace portfolio. According to SEC Form 10-K data tracked by AerospaceQuant as of FY2025, RTX generated $88.6 billion in annual revenue and $6.73 billion in net income. Readers can review RTX's financial metrics and compare them with 11 other defense primes on the AerospaceQuant Defense Primes tracker."
+    ],
+    "sources": [
+      {
+        "label": "Seeking Alpha via TradingView: RTX's Raytheon awarded $137.4M logistics contract for ALR-67(V)3 systems (Dec. 29, 2026)",
+        "url": "https://www.tradingview.com/news/seekingalpha:3676b787e094b:0-rtx-s-raytheon-awarded-137-4m-logistics-contract-for-alr-67-v-3-systems/"
+      },
+      {
+        "label": "U.S. Department of Defense: Contracts for Dec. 29, 2026 (original announcement)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4687007/contracts-for-dec-29-2026/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Navy ALR-67(V)3 performance-based logistics contract summary (source: DoD Contracts for Dec. 29, 2026, via Seeking Alpha/TradingView)",
+          "headers": [
+            "Field",
+            "Award Detail"
+          ],
+          "rows": [
+            [
+              "Contractor",
+              "Raytheon (RTX unit)"
+            ],
+            [
+              "Contract number",
+              "N0038327DUJ01"
+            ],
+            [
+              "Ceiling value",
+              "$137.44 million (not-to-exceed)"
+            ],
+            [
+              "Contract type",
+              "Firm-fixed-price, requirements supply (sole-source, no options)"
+            ],
+            [
+              "Initial delivery order",
+              "$33.12 million ($24.84 million obligated at award)"
+            ],
+            [
+              "Work through",
+              "December 2031"
+            ],
+            [
+              "Contracting office",
+              "NAVSUP Weapon Systems Support, Philadelphia, PA"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Raytheon Navy ALR-67(V)3 Award vs. Initial Funding ($M)",
+          "categories": [
+            "Contract Ceiling",
+            "Initial Delivery Order",
+            "Immediate Obligation"
+          ],
+          "series": [
+            {
+              "name": "USD ($M)",
+              "data": [
+                137.44,
+                33.12,
+                24.84
+              ]
+            }
+          ],
+          "y_axis_format": "$M",
+          "footnote": "Source: U.S. Department of Defense contract announcement for Dec. 29, 2026 (N0038327DUJ01), as reported by Seeking Alpha via TradingView."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "spacex-restricts-3500-ukraine-starshield-lines-as-senators-warn-subpoenas",
+    "title": "SpaceX Caps 3,500 Ukraine Starshield Lines at 80 mph Amid Senate Inquiry",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T05:31:00Z",
+    "updatedAt": "2026-12-30T05:31:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "SpaceX",
+      "Starshield",
+      "Starlink",
+      "Ukraine",
+      "U.S. Air Force"
+    ],
+    "image": "/images/spacex-restricts-3500-ukraine-starshield-lines-as-senators-warn-subpoenas-ai.jpg",
+    "imageAlt": "Low-Earth orbit communications satellites with deployed solar arrays gliding above a curved dark blue Earth horizon at twilight",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant",
+    "imageCreditUrl": null,
+    "imagePrompt": "Low-Earth orbit communications satellites with deployed solar arrays gliding above a curved dark blue Earth horizon over Eastern Europe at twilight, subtle glowing orbital link beams in the upper atmosphere, deep space starfield, no text, no logos, no people",
+    "excerpt": "U.S. Air Force leaders and senators are reviewing SpaceX's authority over military satcom after SpaceX admitted on Dec. 23 to capping 3,500 Ukraine Starshield lines at 80 mph.",
+    "keyTakeaways": [
+      "SpaceX acknowledged on Dec. 23 that it imposed an 80 mph (129 km/h) speed cap in mid-October on roughly 3,500 U.S. Air Force-funded Starshield Roaming lines in Ukraine.",
+      "Air Force Secretary Troy Meink told Sen. Richard Blumenthal in a letter obtained by CNN that the Air Force and Space Force are questioning whether the commercial contract fits combat operations.",
+      "Sen. Ruben Gallego warned Elon Musk that subpoenas are coming, while Rep. Sam Liccardo pointed to legislation aimed at holding SpaceX accountable for unilateral service restrictions."
+    ],
+    "body": [
+      "U.S. Air Force leaders and congressional lawmakers are scrutinizing SpaceX's authority to unilaterally curtail allied battlefield communications after the company acknowledged on Dec. 23 that it imposed speed restrictions on Ukraine's Starshield satellite internet service in mid-October. According to an official letter from Air Force Secretary Troy Meink to Sen. Richard Blumenthal obtained by CNN, the Air Force and Space Force are now questioning whether the current commercial internet contract with SpaceX is appropriate for supporting the dynamic combat operations of the U.S. military and its allies.",
+      "In its Dec. 23 statement reported by The Kyiv Independent and The New Voice of Ukraine, SpaceX said its U.S. Air Force contract covered approximately 3,500 Starshield Roaming service lines for Ukraine and expressly limited their use to land and maritime operations, excluding aviation. The company said it discovered extensive unauthorized drone use on its network, much of it running through retail commercial Starlink Mini terminals, and responded in mid-October by imposing a default speed limit of 80 miles per hour (129 kilometers per hour). Ukrainian President Volodymyr Zelenskyy later reported major Starshield disruptions on Nov. 12, citing a 100 mph (161 km/h) speed cap following briefings from Defense Minister Yevhen Khmara and Armed Forces Commander-in-Chief Mykhailo Drapatyi.",
+      "Starshield Roaming allows Ukrainian units to access SpaceX-owned commercial Starlink satellites while the U.S. military and SpaceX continue building out a dedicated constellation of government-owned Starshield spacecraft. Ukrainian officials disputed SpaceX's account of the dispute. Denys Sienik, Ukraine's top diplomat in the United States, told CNN that Kyiv never received any communication indicating that Starlink-based communications were being misused before the restrictions disrupted Ukrainian aerial drone operations.",
+      "The Dec. 23 admission triggered sharp pushback on Capitol Hill, where lawmakers are preparing oversight actions heading into January 2027. Sen. Ruben Gallego warned Elon Musk on X on Dec. 23 that subpoenas are coming, while Rep. Sam Liccardo noted that he had already introduced legislation to hold SpaceX accountable and pointed out that Musk had claimed in October that the Defense Department, rather than SpaceX, had throttled Ukrainian access.",
+      "Sen. Richard Blumenthal demanded answers from the Pentagon on Dec. 24 over whether the Defense Department possesses both the legal authority and the technical capability to stop a private contractor from degrading contracted military links during active hostilities. The dispute puts commercial satcom governance at the center of Pentagon procurement debates as Space Force expands proliferated low-Earth orbit constellations. Readers can track active orbital assets on the AerospaceQuant Satellites tracker."
+    ],
+    "sources": [
+      {
+        "label": "CNN: Musk's SpaceX says it restricted Ukraine's use of Starlink over its use of attack drones on network against Russia (Dec. 23, 2026)",
+        "url": "https://edition.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia"
+      },
+      {
+        "label": "The Kyiv Independent: SpaceX defends Starlink speed restrictions in Ukraine, claims unauthorized drone use (Dec. 23, 2026)",
+        "url": "https://kyivindependent.com/spacex-defends-starlink-speed-restrictions-in-ukraine-claims-unauthorized-drone-use/"
+      },
+      {
+        "label": "The New Voice of Ukraine: U.S. lawmakers outraged over SpaceX's 'brazen' admission of throttling Ukraine's Starshield (Dec. 24, 2026)",
+        "url": "https://english.nv.ua/nation/lawmakers-slam-spacex-s-brazen-throttling-of-ukraine-s-starshield-50670674.html"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key parameters of SpaceX's Ukraine Starshield Roaming contract and speed caps (sources: CNN, The Kyiv Independent, NV, Dec. 23-24, 2026)",
+          "headers": [
+            "Parameter",
+            "Reported Detail",
+            "Source / Attribution"
+          ],
+          "rows": [
+            [
+              "Contracted service lines",
+              "Approx. 3,500 Starshield Roaming lines",
+              "SpaceX Dec. 23 statement"
+            ],
+            [
+              "Contracting agency",
+              "U.S. Air Force",
+              "SpaceX statement; Air Force letter to Sen. Blumenthal"
+            ],
+            [
+              "Permitted domains",
+              "Land and maritime (aviation excluded)",
+              "SpaceX Dec. 23 statement"
+            ],
+            [
+              "Mid-October speed cap",
+              "80 mph (129 km/h) default limit",
+              "SpaceX Dec. 23 statement"
+            ],
+            [
+              "Nov. 12 reported speed cap",
+              "100 mph (161 km/h)",
+              "President Volodymyr Zelenskyy briefing"
+            ],
+            [
+              "Pentagon review status",
+              "Evaluating commercial contract fit for combat",
+              "Air Force Sec. Troy Meink letter (CNN)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Ukraine Starshield Restrictions and U.S. Oversight Timeline",
+          "items": [
+            {
+              "date": "Mid-Oct 2026",
+              "title": "SpaceX imposes 80 mph speed cap",
+              "detail": "Default 129 km/h limit disrupts Ukrainian aerial drone operations using Starlink links."
+            },
+            {
+              "date": "Nov 12, 2026",
+              "title": "Zelenskyy flags 100 mph Starshield cap",
+              "detail": "Ukrainian leadership reports major disruptions after military command briefings."
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "SpaceX admits restrictions; Gallego warns subpoenas",
+              "detail": "Company cites unauthorized aviation drone use; CNN obtains Air Force Sec. Meink letter."
+            },
+            {
+              "date": "Dec 24, 2026",
+              "title": "Blumenthal and Liccardo press Pentagon",
+              "detail": "Lawmakers question DoD technical ability to prevent unilateral contractor shutdowns."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "We still have not been told what authority SpaceX retains to restrict critical military communications or whether the Department has the authority and technical capability to prevent SpaceX from doing so.",
+          "attribution": "Sen. Richard Blumenthal",
+          "role": "U.S. Senator (D-Conn.), statement reported by NV (Dec. 24, 2026)"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "hanwha-aerospace-begins-cheongeom-helicopter-missile-deliveries",
+    "title": "Hanwha Aerospace Ships First Cheongeom Missiles Under 387.7B Won Deals",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T05:30:00Z",
+    "updatedAt": "2026-12-30T05:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Hanwha Aerospace",
+      "South Korea",
+      "Missiles",
+      "Helicopters",
+      "DAPA"
+    ],
+    "image": "/images/hanwha-aerospace-begins-cheongeom-helicopter-missile-deliveries-ai.jpg",
+    "imageAlt": "Light armed military helicopter hovering over a misty Korean mountain valley at dawn with two air-to-ground anti-tank guided missiles mounted on its stub wing pylon",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant",
+    "imageCreditUrl": null,
+    "imagePrompt": "A modern olive-drab light armed military helicopter hovering low over a misty Korean mountain valley at dawn with two sleek air-to-ground anti-tank guided missiles mounted on its stub wing pylon, crisp morning sunlight breaking through clouds, no text, no logos, no people",
+    "excerpt": "Hanwha Aerospace began mass-production deliveries of South Korea's Cheongeom helicopter anti-tank missile from its Boeun plant under 387.7B won in DAPA contracts through 2028.",
+    "keyTakeaways": [
+      "Hanwha Aerospace held a Dec. 29 shipment ceremony at its Boeun plant to begin deliveries of South Korea's first domestically developed helicopter anti-tank guided missile, Cheongeom.",
+      "Mass production is backed by two Defense Acquisition Program Administration contracts worth 162.3 billion won in 2024 and 225.4 billion won in 2025, totaling 387.7 billion won through 2028.",
+      "Developed with the Agency for Defense Development since 2015, Cheongeom uses a jamming-resistant fiber-optic data link for Light Armed Helicopters, with Marine and ground variants underway."
+    ],
+    "body": [
+      "Hanwha Aerospace has begun shipping Cheongeom, South Korea's first domestically developed helicopter-launched anti-tank guided missile, moving the weapon into full-scale military deployment after a decade of development. The company held a shipment ceremony on Dec. 29 at its production plant in Boeun, North Chungcheong Province, with officials from the Defense Acquisition Program Administration (DAPA) and the Agency for Defense Development (ADD), and announced the milestone on Dec. 30, according to The Korea Times and BusinessKorea.",
+      "Deliveries are governed by two DAPA mass-production contracts: a 162.3 billion won ($121 million) award signed in 2024 and a 225.4 billion won follow-on contract signed in 2025, bringing combined production orders to 387.7 billion won by AerospaceQuant's calculation. Shipments under the existing contracts are scheduled to continue through 2028 to arm South Korea's Light Armed Helicopters.",
+      "Cheongeom, whose name translates to heavenly sword, began development in 2015 under ADD leadership with Hanwha Aerospace serving as the prototype manufacturer. The weapon received combat suitability approval in 2022 and passed its quality certification firing test in March 2026 at the Anheung Test Center in Taean, South Chungcheong Province, hitting all designated targets. The South Korean government also named the missile one of its 100 outstanding national research and development achievements for 2026, awarding it top honors in the machinery and materials category.",
+      "Designed for day and night precision strikes, Cheongeom uses a wired fiber-optic data link that Hanwha Aerospace says provides resistance against enemy electronic jamming. Replacing foreign-supplied helicopter anti-tank weapons gives Seoul sovereign control over munitions replenishment and opens a new export line for South Korea's growing defense aerospace sector.",
+      "Beyond the Light Armed Helicopter fleet, Hanwha Aerospace has already completed launcher development to integrate Cheongeom onto the Marine Attack Helicopter. The company is also developing ground-launched adaptations for next-generation amphibious assault vehicles and Tigon wheeled armored vehicles as it looks to broaden domestic deployment and pursue international buyers. Readers tracking major global defense suppliers can compare prime contractor revenues and backlogs on the AerospaceQuant Defense Primes tracker."
+    ],
+    "sources": [
+      {
+        "label": "The Korea Times: Hanwha Aerospace starts delivery of Korea's first homegrown helicopter missile (Dec. 30, 2026)",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261230/hanwha-aerospace-starts-delivery-of-koreas-first-homegrown-helicopter-missile"
+      },
+      {
+        "label": "BusinessKorea: Hanwha Aerospace Begins Cheongeom Missile Production (Dec. 30, 2026)",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284937"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Cheongeom DAPA mass-production contracts and deployment parameters (sources: The Korea Times, BusinessKorea, Dec. 30, 2026)",
+          "headers": [
+            "Contract / Parameter",
+            "Value / Detail",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "2024 DAPA production contract",
+              "162.3B won ($121M)",
+              "Initial mass-production award"
+            ],
+            [
+              "2025 DAPA production contract",
+              "225.4B won",
+              "Second mass-production award"
+            ],
+            [
+              "Combined DAPA contract value",
+              "387.7B won",
+              "AerospaceQuant sum of 2024 and 2025 awards"
+            ],
+            [
+              "Production facility",
+              "Boeun, North Chungcheong",
+              "First shipment ceremony held Dec. 29, 2026"
+            ],
+            [
+              "Delivery window",
+              "Dec. 2026 through 2028",
+              "Primary platform: Light Armed Helicopter"
+            ],
+            [
+              "Follow-on platforms",
+              "Marine Attack Helicopter, ground",
+              "Launcher done for MAH; Tigon and AAV in work"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Cheongeom Development and Production Timeline",
+          "items": [
+            {
+              "date": "2015",
+              "title": "Program development begins",
+              "detail": "Agency for Defense Development leads project with Hanwha Aerospace as prototype manufacturer."
+            },
+            {
+              "date": "2022",
+              "title": "Combat suitability approved",
+              "detail": "Fiber-optic guided air-to-ground missile clears South Korean military suitability review."
+            },
+            {
+              "date": "2024-2025",
+              "title": "387.7B won DAPA contracts signed",
+              "detail": "Hanwha Aerospace secures 162.3B won (2024) and 225.4B won (2025) production orders."
+            },
+            {
+              "date": "Mar 2026",
+              "title": "Quality certification test passed",
+              "detail": "Hits all designated targets during live firing at Anheung Test Center in Taean."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "First shipment ceremony",
+              "detail": "Mass-production deliveries begin from Boeun plant; shipments run through 2028."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Cheongeom's shipment marks a milestone symbolizing the strengthening of Korea's military aviation capabilities and technological independence in the Korean defense industry.",
+          "attribution": "Hanwha Aerospace official",
+          "role": "Statement reported by The Korea Times (Dec. 30, 2026)"
+        }
+      }
+    ]
+  },
+  {
     "slug": "pentagon-2026-china-military-power-report-spending-taiwan-flights",
     "title": "China Spent Up to $402B on Defense in 2025 as Taiwan Flights Rose 22%",
     "category": "Defense Programs & Contracts",
