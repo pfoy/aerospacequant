@@ -11080,7 +11080,7 @@
   },
   {
     "slug": "neros-ships-bandit-counter-drone-interceptor-to-socom-marines-and-ukraine",
-    "title": "Neros Ships Bandit Counter-Drone Interceptor to SOCOM, Marines and Ukraine",
+    "title": "Marines Confirm Receipt of Neros Bandit Counter-Drone Interceptors",
     "category": "Defense Programs & Contracts",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T17:23:50Z",
@@ -11097,13 +11097,14 @@
       "Ukraine",
       "Shahed"
     ],
-    "excerpt": "Torrance-based Neros says its Bandit interceptor, rated by the company at 300+ km/h and 15 km reach, is shipping to SOCOM, the Marines and Ukraine. It gave no quantities or terms.",
+    "excerpt": "A Marine colonel confirmed the Corps' Attack and Counter Drone Teams are receiving Neros's Bandit interceptor, rated at 300 km/h and 15 km. Neros has not disclosed quantities.",
     "keyTakeaways": [
-      "Neros Technologies said on December 23 that it has begun shipping its Bandit counter-drone interceptor to US Special Operations Command, the US Marine Corps and forces in Ukraine, DroneXL and Interesting Engineering reported.",
+      "Col. Charles Anklam told Military Times that the Marine Corps Attack Drone Team and Counter Drone Team are receiving Bandit, which Neros said on Dec. 23 was shipping to SOCOM, the Marines and Ukraine.",
       "In a December 2 video update, Neros said Bandit exceeds 300 km/h, engages targets out to 15 km and can intercept Group 1 to 3 drones up to Shahed class; these are company claims, not tested figures.",
       "The company disclosed no quantities, prices or contract terms. Bandit follows the Archer FPV strike drone, bought by the Marine Corps, and an August $250 million Series C at a $2.5 billion valuation."
     ],
     "body": [
+      "Update (Dec 30, 2026): The Marine Corps has confirmed receipt of Bandit. Col. Charles Anklam, who leads the Marine Corps Counter Drone Team and commands its Weapons and Training Battalion, confirmed to Military Times that both the Corps' Attack Drone Team and its Counter Drone Team are receiving the interceptor, Defense News reported. Neros still has not said how many Bandits it shipped or which contracting authority was used, and a spokesman did not respond to Defense News. Defense News said the units being delivered are the third design iteration, called P1, which adds a thermal camera for night operations, an adjustable camera mount for better aerodynamics, and a smaller, lighter airframe for more range. Monroe-Anderson told the outlet that countering jet-powered Shaheds would ideally take closer to 400 km/h, above Bandit's roughly 300 km/h. Defense News said Bandit shares much of the architecture of Archer, whose unit cost is reported at about $2,000.",
       "Neros Technologies, the Torrance, California drone maker, said on December 23, 2026 that it has begun shipping its Bandit counter-drone interceptor to US Special Operations Command, the US Marine Corps and warfighters in Ukraine, according to reports by DroneXL and Interesting Engineering on the company's announcement. Neros said it took Bandit, its second product, \"from a blank sheet exercise to end user hands in less than nine months\" and would now scale production.",
       "Neros gave no quantities, prices, contract numbers or delivery schedule, and did not name the Ukrainian units receiving the interceptors. DroneXL noted that the shipping claim is the company's own and came without supporting figures. No US government release on the deliveries had appeared as of December 27.",
       "The performance figures are also the company's. In a December 2 \"Update 003\" video on its YouTube channel, Neros said Bandit now exceeds 300 km/h (186 mph), engages targets out to 15 km (9.3 miles) and can intercept Group 1 to 3 drones, DroneXL reported. Neros pitches it against threats up to Shahed-class one-way attack drones. That Group 1 to 3 wording is broader than the \"Class 2 and 3\" threats the company cited in August.",
@@ -11112,6 +11113,10 @@
       "AerospaceQuant follows interceptor drone requirements, including Ukraine's move to a 600 km/h speed bar (/news/ukraine-launches-7-8m-turbojet-grants-and-600-kmh-interceptor-drone-bar/), and US counter-drone awards such as the Army's CX2 IDIQ (/news/army-awards-cx2-100m-counter-drone-idiq-in-76-bid-competition/). Listed contractor financials are on our Defense Primes tracker."
     ],
     "sources": [
+      {
+        "label": "Defense News: SOCOM, Marines get autonomous drone killer that can take out Shaheds (Dec. 30, 2026)",
+        "url": "https://www.defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/"
+      },
       {
         "label": "DroneXL: Neros Bandit interceptor shipping to Ukraine, SOCOM and Marines (Dec. 24, 2026)",
         "url": "https://dronexl.co/2026/12/24/neros-bandit-interceptor-shipping-ukraine-socom-marines/"
@@ -11135,7 +11140,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "quote": {
           "text": "We've taken our second product from a blank sheet exercise to end user hands in less than nine months",
           "attribution": "Neros Technologies",
@@ -11143,7 +11148,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "agenda": {
           "title": "Bandit from prototype to shipping",
           "items": [
@@ -11172,7 +11177,8 @@
       }
     ],
     "image": "/images/neros-ships-bandit-counter-drone-interceptor-to-socom-marines-and-ukraine-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-30T19:39:00Z"
   },
   {
     "slug": "congress-clears-26-1b-nasa-bill-extending-iss-operations-through-2032",
@@ -22174,19 +22180,20 @@
   },
   {
     "slug": "artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build",
-    "title": "Artemis III SLS Reaches Pad 39B After 10-Hour Trip for Tanking Test",
+    "title": "NASA Details Jan. 6 Artemis III SLS Tanking Test After Pad 39B Arrival",
     "category": "Launch & Exploration",
     "publishedAt": "2026-12-21T04:15:00Z",
     "readTime": "8 min read",
     "author": "AerospaceQuant Launch Desk",
     "imageAlt": "NASA's Artemis III SLS short stack on the mobile launcher leaves the Vehicle Assembly Building at Kennedy Space Center on Dec. 28, 2026",
-    "excerpt": "The Artemis III SLS short stack reached Pad 39B at about 4 p.m. EST Dec. 28 after a 10-hour crawl, setting up a Jan. 6 test of redesigned hydrogen quick disconnects.",
+    "excerpt": "NASA laid out its Jan. 6 short stack tanking test: full core-stage loading, a terminal count to T-30 seconds, a recycle to T-10 and leak checks on redesigned quick disconnects.",
     "keyTakeaways": [
       "The core stage and boosters reached Pad 39B at about 4 p.m. EST Dec. 28, roughly 10 hours after leaving the VAB on crawler-transporter 2.",
-      "The Jan. 6 tanking test will check NASA's redesigned liquid hydrogen quick disconnects, where leaks hit Artemis I and II tanking, and rehearse core-stage countdown loading.",
+      "The Jan. 6 test will load the core stage, run the terminal count to T-30 seconds, hand over to the automated sequencer, then recycle to T-10 to test redesigned hydrogen quick disconnects that leaked on Artemis I and II.",
       "Orion has all 11 parachutes and Starlink laser terminals installed; Artemis III is a 2027 crewed docking test in low Earth orbit with Blue Origin and SpaceX lander test articles."
     ],
     "body": [
+      "Update (Dec 30, 2026): NASA has published the countdown plan for the short stack tanking test, set for no earlier than Wednesday, Jan. 6. Teams will load liquid hydrogen and liquid oxygen into the core stage, bring the tanks to flight pressure and run the terminal count, the final 10 minutes. Engineers will measure leakage at the redesigned quick disconnects down to T-30 seconds, when the ground launch sequencer hands over to the automated launch sequencer and the rocket is put in a safe configuration. The clock will then recycle to T-10 minutes for more objectives: a pressurization test of the ground cryogenic lines to check a method for keeping contamination out, data collection on propellant loading rates through the new interfaces, and practice of contingency operations that switch to secondary or redundant systems. NASA said the test stops short of ignition but otherwise closely mirrors a launch attempt, and will help keep teams proficient for Artemis III's campaign of three large launches.",
       "Update (Dec 28, 2026, evening): The Artemis III SLS short stack arrived at Launch Pad 39B at about 4 p.m. EST (21:00 UTC) on Monday, about 10 hours after leaving the Vehicle Assembly Building, NASA said. Crawler-transporter 2 carried the 212-foot core stage and boosters at a top speed of 0.82 mph. Teams now turn to a tanking test meant to verify NASA's in-house redesign of the quick-disconnect interfaces on the liquid hydrogen umbilical, where leaks hit tanking operations on Artemis I and II, and the launch team will practice countdown procedures for loading the core stage in the coming days.",
       "Update (Dec 28, 2026): The Artemis III SLS short stack, the core stage and twin solid rocket boosters without the upper stage or Orion, began rolling out of the Vehicle Assembly Building toward Launch Pad 39B shortly after 6 a.m. EST (11:00 UTC) on Monday, Dec. 28, NASA said. Crawler-transporter 2 is carrying the 3.4-million-pound rocket and mobile launcher about 4 miles along the crawlerway, a trip NASA expects to take up to 12 hours. At the pad, Kennedy's launch team will connect the rocket and mobile launcher to pad systems and finish preparations for the tanking test, which practices loading propellant into the core stage; NASA's Dec. 22 advisory set that test for Jan. 6. NASA restated the crew for the roughly 14-day low Earth orbit mission: NASA astronauts Randy Bresnik, Frank Rubio and Andre Douglas, and ESA astronaut Luca Parmitano, who will run demonstrations with test articles of the Blue Origin and SpaceX human landing systems.",
       "Update (Dec 23): NASA's Dec. 23 status post adds progress on the spacecraft and landers. Work platforms around the core stage and boosters in High Bay 3 were retracted on Dec. 23, after engineering tests confirmed the hardware talks to launch control and the mobile launcher. Orion's crew module backshell tile panels are installed, the final five parachutes complete its 11-parachute system, and two SpaceX Starlink mini laser terminals were installed and tested on its exterior; the forward bay cover and docking module go on later this month, with vacuum chamber and acoustic testing early next year. At Marshall, teams completed the first docking mechanism test, a mechanical fit check of the passive docking unit SpaceX delivered for its Starship test lander in early November, with the same tests to follow for Blue Moon. NASA also baselined two Axiom Sortie suit pressure-garment systems to fly aboard Blue Origin's test lander for donning and doffing practice, set a three-engine BE-7 cluster test at Glenn's Neil Armstrong Test Facility for early 2027, and said a Super Heavy booster reached Kennedy's Turn Basin on Dec. 12.",
@@ -22202,7 +22209,7 @@
     ],
     "exhibits": [
       {
-        "after": 4,
+        "after": 5,
         "table": {
           "caption": "What Artemis III still needs (as of Dec. 28, 2026)",
           "headers": [
@@ -22264,7 +22271,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "figure": {
           "src": "/images/news/fig/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build-1.jpg",
           "alt": "NASA graphic of the Artemis III operations concept in low Earth orbit, showing New Glenn, SLS and Starship launches and the Orion docking sequence with Blue Moon and Starship test articles",
@@ -22274,7 +22281,7 @@
         }
       },
       {
-        "after": 9,
+        "after": 10,
         "agenda": {
           "title": "Road to Artemis III (NASA plan dates; ~ = month read from NASA's Oct. 23 charts)",
           "items": [
@@ -22333,6 +22340,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "NASA: Artemis III Short Stack Tanking Test Countdown Explained (Dec. 30, 2026)",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      },
       {
         "label": "NASA: Artemis III SLS Short Stack Arrives at Pad for Tanking Test",
         "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
@@ -22417,7 +22428,7 @@
     "image": "/images/artemis-iii-sls-rolls-out-dec-28-with-both-lander-test-articles-in-build-rollout.jpg",
     "imageCredit": "NASA",
     "imageCreditUrl": "https://images.nasa.gov/details/KSC-20261026-PH-FMX01_0018",
-    "updatedAt": "2026-12-28T23:09:00Z"
+    "updatedAt": "2026-12-30T19:39:00Z"
   },
   {
     "slug": "hypersonix-names-former-pentagon-cto-heidi-shyu-opens-huntsville-hq",
