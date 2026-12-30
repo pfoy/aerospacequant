@@ -1,5 +1,551 @@
 [
   {
+    "slug": "pentagon-2026-china-military-power-report-spending-taiwan-flights",
+    "title": "China Spent Up to $402B on Defense in 2025 as Taiwan Flights Rose 22%",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T02:28:00Z",
+    "updatedAt": "2026-12-30T02:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Pentagon",
+      "China",
+      "Taiwan",
+      "Nuclear Arsenal",
+      "Indo-Pacific"
+    ],
+    "excerpt": "The Pentagon's 2026 China Military Power Report estimates Beijing spent $324B to $402B on defense in 2025, flew about 3,800 aircraft into Taiwan's ADIZ, and kept nuclear warheads in the 600s.",
+    "keyTakeaways": [
+      "The Pentagon estimates China's actual 2025 defense spending reached $324 billion to $402 billion (1.7% to 2.1% of GDP), well above Beijing's officially announced $248 billion budget.",
+      "People's Liberation Army aircraft entered Taiwan's air defense identification zone roughly 3,800 times in 2025, a 22% jump from about 3,075 sorties in 2024, alongside 40 joint patrols.",
+      "China's operational nuclear warhead stockpile remained in the 600s through 2025 while an internal anti-corruption sweep disciplined nearly one million officials across party and military ranks."
+    ],
+    "body": [
+      "China's actual defense spending reached an estimated $324 billion to $402 billion in 2025, far exceeding Beijing's publicly announced $248 billion budget, according to the Pentagon's 2026 China Military Power Report submitted to Congress on Dec. 29 and reported by Anadolu Agency and the South China Morning Post.",
+      "The annual Department of Defense assessment estimated Beijing's total military outlay at roughly 1.7% to 2.1% of gross domestic product, even as China faced slower economic growth and fiscal strain. Beijing's officially announced 2025 defense budget rose 6% on an inflation-adjusted basis from 2024, while actual outlays funded a wider industrial base spanning its first catapult-launch aircraft carrier, sixth-generation fighter prototype flight tests, expanded satellite constellations, and artificial intelligence programs.",
+      "Military pressure around Taiwan accelerated sharply during 2025. The report counted approximately 3,800 Chinese military aircraft detected in Taiwan's air defense identification zone, a 22% increase from roughly 3,075 in 2024, alongside 40 joint naval and air patrols near the island. In late December 2025, Beijing ran the JUSTICE MISSION-2025 exercise, simulating a port blockade with ballistic missile live-fire drills north and south of Taiwan that the Pentagon called the closest such exercises to the island since 1996.",
+      "On strategic weapons, the Pentagon assessed that China's operational nuclear warhead stockpile remained in the 600s through 2025 while Beijing continued developing newer delivery systems and improving force readiness, accuracy, and survivability. At the same time, an internal anti-corruption campaign disciplined nearly one million officials in 2025 and removed senior military commanders across multiple branches, creating short-term readiness and leadership continuity challenges even as the Pentagon judged the purge could eventually produce tighter institutional discipline.",
+      "Beyond the Taiwan Strait, the report cited South China Sea land reclamation at Antelope Reef for a likely military outpost, China's 10th combined bomber patrol with Russia, ongoing operations at Beijing's Djibouti base, and a proposed joint training center in Gabon. While warning that Beijing's expanding capabilities raise the potential for regional crises involving the United States and allies, the report stated that Washington does not seek confrontation.",
+      "Readers tracking U.S. prime defense contractors tied to Indo-Pacific deterrence and missile defense can compare revenue, margins, and R&D spending across 12 tracked contractors in the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key 2025 metrics from the Pentagon's 2026 China Military Power Report (sources: Anadolu Agency, South China Morning Post, Dec. 29-30, 2026)",
+          "headers": [
+            "Metric",
+            "2026 Report Figure",
+            "Change / Context"
+          ],
+          "rows": [
+            [
+              "Estimated total 2025 defense spend",
+              "$324B to $402B",
+              "Approx. 1.7% to 2.1% of GDP"
+            ],
+            [
+              "Official 2025 defense budget",
+              "$248B",
+              "+6% inflation-adjusted vs. 2024"
+            ],
+            [
+              "Taiwan ADIZ aircraft detections",
+              "Approx. 3,800",
+              "+22% vs. approx. 3,075 in 2024"
+            ],
+            [
+              "Joint naval-air patrols near Taiwan",
+              "40 patrols",
+              "Plus JUSTICE MISSION-2025 blockade drills"
+            ],
+            [
+              "Operational nuclear warheads",
+              "600s",
+              "Through 2025; continued delivery modernization"
+            ],
+            [
+              "Anti-corruption disciplinary actions",
+              "Nearly 1 million",
+              "Includes senior PLA commanders across branches"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "China 2025 Defense Budget vs. Pentagon Total Estimate ($B)",
+          "categories": [
+            "Official Budget",
+            "DoD Low Estimate",
+            "DoD High Estimate"
+          ],
+          "series": [
+            {
+              "name": "2025 Outlay ($B)",
+              "data": [
+                248,
+                324,
+                402
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Source: U.S. Department of Defense 2026 China Military Power Report, as reported by Anadolu Agency on Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "China's growing military capabilities and operational activity increase the potential for crises that could involve the United States and regional allies and partners.",
+          "attribution": "U.S. Department of Defense",
+          "role": "2026 China Military Power Report (Dec. 29, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Anadolu Agency: Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan (Dec. 30, 2026)",
+        "url": "https://aa.com.tr/en/americas/pentagon-report-warns-of-chinas-expanding-military-capabilities-increasing-pressure-around-taiwan/4175153"
+      },
+      {
+        "label": "South China Morning Post: China's military build-up raises crisis risk with US and allies, Pentagon warns (Dec. 30, 2026)",
+        "url": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns"
+      }
+    ],
+    "imagePrompt": "Aerial high-altitude view of a modern gray naval aircraft carrier strike group sailing across dark blue Pacific waters at twilight, misty horizon, crisp realistic maritime photography, dramatic overcast light, no text, no logos, no people",
+    "imageAlt": "Modern naval aircraft carrier strike group sailing across dark blue Pacific waters at twilight under overcast skies",
+    "image": "/images/pentagon-2026-china-military-power-report-spending-taiwan-flights-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "general-dynamics-delivers-first-m1e3-abrams-prototype-year-early",
+    "title": "General Dynamics Delivers First M1E3 Abrams Prototype a Year Early",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T02:27:00Z",
+    "updatedAt": "2026-12-30T02:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "U.S. Army",
+      "General Dynamics",
+      "M1E3 Abrams",
+      "Armor",
+      "Ground Combat"
+    ],
+    "excerpt": "The U.S. Army accepted its first GDLS-built M1E3 Abrams tank prototype roughly a year ahead of full Prototype Vehicles, with formal testing set for early 2027.",
+    "keyTakeaways": [
+      "General Dynamics Land Systems delivered its first early M1E3 Abrams prototype roughly one year ahead of the full Prototype Vehicles schedule, anchoring the Army's phased acquisition plan.",
+      "The M1E3 targets roughly 60 tons versus the 78-ton M1A2 SEPv3, cutting crew from four to three inside the hull with an uncrewed turret, autoloader, hybrid propulsion, and Iron Fist active protection.",
+      "Formal testing begins in early 2027 backed by a $474 million FY2027 R&D request, as the Army targets production of finalized M1E3 configurations as early as 2027."
+    ],
+    "body": [
+      "The U.S. Army has accepted delivery of its first M1E3 Abrams main battle tank prototype built directly by prime contractor General Dynamics Land Systems, roughly one year ahead of the scheduled arrival of full Prototype Vehicles, The War Zone and UK Defence Journal reported on Dec. 29.",
+      "Army officials described the accelerated vehicle as a dynamic engineering asset that anchors the service's phased acquisition strategy for its next-generation tank. Formal testing is planned to begin in early 2027, starting with mobility trials and subsystem risk-reduction before moving into broader integration across the Army's combined-arms fleet alongside the XM30 infantry fighting vehicle and Armored Multi-Purpose Vehicle.",
+      "The new GDLS prototype shows visible turret redesigns compared with the initial early M1E3 demonstrator unveiled at the Detroit Auto Show in January 2026, including a noticeably wider gun mantlet, reshaped front turret cheeks, a flatter turret roof, and refined hull tow points. Unlike the Detroit vehicle, the newly delivered prototype was photographed without a top-mounted remote weapon station or separate electro-optical sight mast, though those systems can be fitted later.",
+      "Launched in September 2023 when the Army canceled the incremental M1A2 SEPv4 upgrade, the M1E3 program aims to reverse decades of Abrams weight growth. The service has targeted a combat weight around 60 tons compared with roughly 78 tons for the current M1A2 SEPv3 by adopting a hybrid propulsion system in place of the legacy gas turbine, Horstman external hydropneumatic suspension, lightweight tracks, and an uncrewed turret with an autoloader that reduces crew size from four to three inside the hull.",
+      "Main armament remains a 120mm smoothbore cannon, paired in the finalized design with a version of the Israeli-developed Iron Fist active protection system and modular plug-and-play mission capabilities to counter drones and long-range precision weapons. The Army's fiscal 2027 budget request includes $474 million for M1E3 research and development, with finalized production targeted to start as early as 2027 to begin re-equipping 11 active and five National Guard armored brigade combat teams that each field 87 Abrams tanks.",
+      "Readers can review General Dynamics' SEC-filed revenue, margins, and operating cash flow alongside 11 peer contractors on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "M1A2 SEPv3 vs. M1E3 Abrams target architecture (sources: The War Zone, UK Defence Journal, Dec. 29, 2026)",
+          "headers": [
+            "Feature",
+            "M1A2 SEPv3 (Current)",
+            "M1E3 Abrams (Target)"
+          ],
+          "rows": [
+            [
+              "Combat weight",
+              "Approx. 78 tons",
+              "Approx. 60 tons target"
+            ],
+            [
+              "Crew size",
+              "4 (loader in turret)",
+              "3 (all housed in hull)"
+            ],
+            [
+              "Turret configuration",
+              "Crewed, manual loading",
+              "Uncrewed with autoloader"
+            ],
+            [
+              "Propulsion",
+              "Gas turbine engine",
+              "Hybrid propulsion system"
+            ],
+            [
+              "Active protection",
+              "Trophy APS add-on",
+              "Integrated Iron Fist APS"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Accepting this prototype early in our phased development plan allows us to test and integrate critical technologies in real time. This proactive approach ensures that when the M1E3 Abrams enters formal testing in 2027, it is already optimized to counter emerging battlefield threats and protect our crews.",
+          "attribution": "Brig. Gen. Troy Denomy",
+          "role": "Portfolio Acquisition Executive Maneuver Ground, U.S. Army"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "M1E3 Abrams Development and Testing Timeline",
+          "items": [
+            {
+              "date": "Sept. 2023",
+              "title": "Army pivots from SEPv4 to M1E3",
+              "detail": "Service cancels incremental M1A2 SEPv4 upgrade in favor of a lighter, modular next-generation tank."
+            },
+            {
+              "date": "Jan. 2026",
+              "title": "Initial early prototype unveiled in Detroit",
+              "detail": "Army displays first early M1E3 demonstrator at the North American International Auto Show."
+            },
+            {
+              "date": "Dec. 29, 2026",
+              "title": "First GDLS-built prototype accepted",
+              "detail": "Arrives roughly one year ahead of full Prototype Vehicles with redesigned uncrewed turret profile."
+            },
+            {
+              "date": "Early 2027",
+              "title": "Formal mobility and subsystem testing",
+              "detail": "Backed by $474M FY2027 R&D request; production of finalized configuration targeted as early as 2027."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Dec. 29, 2026)",
+        "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army"
+      },
+      {
+        "label": "UK Defence Journal: U.S. Army takes delivery of first new powerful Abrams tank (Dec. 29, 2026)",
+        "url": "https://ukdefencejournal.org.uk/u-s-army-takes-delivery-of-first-new-powerful-abrams-tank/"
+      }
+    ],
+    "imagePrompt": "Modern next-generation main battle tank with a sleek low-profile angular turret in matte olive-tan armor parked on a dusty military proving ground test track at golden hour, dramatic dust clouds in the background, crisp realistic defense photography, no text, no logos, no people",
+    "imageAlt": "Next-generation main battle tank with low-profile angular turret parked on a dusty proving ground test track at golden hour",
+    "image": "/images/general-dynamics-delivers-first-m1e3-abrams-prototype-year-early-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "norway-installs-first-of-11-lockheed-martin-tpy-4-radars-on-vagsoy",
+    "title": "Norway Installs First of 11 Lockheed Martin TPY-4 Radars on Vågsøy",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T02:26:00Z",
+    "updatedAt": "2026-12-30T02:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Norway",
+      "Lockheed Martin",
+      "Kongsberg",
+      "NATO",
+      "Air Defense"
+    ],
+    "excerpt": "Norway installed its first Lockheed Martin TPY-4 air surveillance radar at Vågsøy under a 15.9 billion kroner ($1.6B) plan to field 11 nationwide NATO northern-flank sites by 2030.",
+    "keyTakeaways": [
+      "Norway installed the first of 11 Lockheed Martin TPY-4 long-range air surveillance radars at Vågsøy in Kinn municipality on Dec. 12, following testing at Kongsberg's facility.",
+      "The 15.9 billion kroner ($1.6 billion) program places six of the 11 radars at brand-new locations and three regional maintenance centers to form a north-to-south NATO sensor chain.",
+      "Functional testing and site integration continue before handover of the first system to the Royal Norwegian Air Force in 2027, with all 11 sites scheduled to operate by 2030."
+    ],
+    "body": [
+      "Norway has installed the first of 11 Lockheed Martin TPY-4 long-range air surveillance radars at Vågsøy on the country's west coast, marking the first physical fielding milestone in Oslo's 15.9 billion kroner ($1.6 billion) military radar modernization, Defence Industry Europe and The Defense Post reported.",
+      "Placed on site on Dec. 12 at an existing radar station in Kinn municipality, the TPY-4 unit underwent prior acceptance testing at Kongsberg's facility with Lockheed Martin, the Norwegian Defence Materiel Administration (NDMA), and Norwegian Armed Forces teams. The new radar chain, described by Norwegian officials as NATO's eyes in the north, will span Norway from south to north, with six of the 11 installations going to locations that have never previously hosted a military radar.",
+      "Before entering operational service, the Vågsøy installation must complete functional testing, building integration, and quality assurance. NDMA project manager Embret Øverby said the agency expects to hand over the first operational system to the Royal Norwegian Air Force in 2027, where it will operate alongside fighter aircraft and ground-based air defenses. All 11 sites are scheduled to be in operation by 2030.",
+      "Norway's parliament approved the radar overhaul in 2019 to replace aging surveillance sensors nearing the end of their service lives. The NDMA signed the initial Lockheed Martin contract on Nov. 17, 2022, for eight TPY-4 systems plus options for three more, alongside three regional maintenance centers. Oslo exercised the three-radar option in 2024 as the TPY-4 passed its Critical Design Review, bringing the total order to 11 systems.",
+      "According to the NDMA, the TPY-4 delivers longer detection range, higher tracking precision, and stronger electronic warfare protection than Norway's legacy radars, improving coverage against fighter jets, ballistic missiles, and drones across the Arctic and North Atlantic approaches. The milestone comes as Norway's air force reported 91 NATO quick-reaction fighter scrambles in 2026, more than double its 2025 total.",
+      "Readers can examine Lockheed Martin's latest SEC-filed revenue, net income, and R&D investment alongside peer defense primes on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Norway TPY-4 air surveillance radar program overview (sources: Defence Industry Europe, The Defense Post, Dec. 2026)",
+          "headers": [
+            "Program Element",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Total ordered radars",
+              "11 Lockheed Martin TPY-4 systems (8 base + 3 exercised option)"
+            ],
+            [
+              "Program cost ceiling",
+              "15.9 billion NOK (approx. $1.6 billion)"
+            ],
+            [
+              "First installed site",
+              "Vågsøy, Kinn municipality (installed Dec. 12, 2026)"
+            ],
+            [
+              "Site footprint",
+              "6 brand-new radar locations, 5 existing sites, 3 maintenance centers"
+            ],
+            [
+              "Key industrial partner",
+              "Kongsberg (pre-deployment testing and Norwegian integration)"
+            ],
+            [
+              "Handover and full rollout",
+              "First handover to Air Force in 2027; all 11 sites operational by 2030"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Now we are strengthening surveillance of Norwegian airspace, with the establishment of a new radar chain from north to south. The radars will help strengthen Norway's defense capability and be an important part of NATO's eyes in the north.",
+          "attribution": "Tore O. Sandvik",
+          "role": "Minister of Defence, Norway"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Norway TPY-4 Radar Modernization Milestones",
+          "items": [
+            {
+              "date": "2019",
+              "title": "Parliament approves radar overhaul",
+              "detail": "Lawmakers authorize the 15.9 billion kroner nationwide air surveillance replacement program."
+            },
+            {
+              "date": "Nov. 17, 2022",
+              "title": "Initial Lockheed Martin contract signed",
+              "detail": "NDMA orders 8 TPY-4 radars with options for 3 additional units."
+            },
+            {
+              "date": "2024",
+              "title": "Three-radar option exercised and CDR passed",
+              "detail": "Order expands to 11 systems as the TPY-4 clears Critical Design Review."
+            },
+            {
+              "date": "Dec. 12, 2026",
+              "title": "First TPY-4 installed at Vågsøy",
+              "detail": "Site integration and functional testing begin ahead of 2027 Air Force handover."
+            },
+            {
+              "date": "2030",
+              "title": "Full 11-site chain operational",
+              "detail": "Complete north-to-south NATO northern-flank radar network enters service."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Industry Europe: Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening 'NATO's eyes in the north' (Dec. 29, 2026)",
+        "url": "https://defence-industry.eu/norway-says-first-of-11-lockheed-martin-tpy-4-radars-installed-strengthening-natos-eyes-in-the-north/"
+      },
+      {
+        "label": "The Defense Post: Norway Installs First of 11 New Air Surveillance Radars (Dec. 23, 2026)",
+        "url": "https://thedefensepost.com/2026/12/23/norway-air-surveillance-radars/"
+      }
+    ],
+    "imagePrompt": "Large white spherical geodesic air surveillance radar radome and military phased-array radar station perched atop a rocky snow-dusted Norwegian coastal mountain overlooking dark Nordic fjords under a cold winter twilight sky, crisp realistic photography, no text, no logos, no people",
+    "imageAlt": "White geodesic air surveillance radar radome on a snow-dusted Norwegian coastal peak overlooking dark fjords at twilight",
+    "image": "/images/norway-installs-first-of-11-lockheed-martin-tpy-4-radars-on-vagsoy-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
+    "slug": "defense-primes-enter-2027-with-1-85t-backlog-and-382b-revenue",
+    "title": "Seven U.S. Defense Primes Enter 2027 With $1.85T Backlog and $382B Sales",
+    "category": "Defense Primes & Earnings",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T02:25:00Z",
+    "updatedAt": "2026-12-30T02:25:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Defense Primes",
+      "SEC Filings",
+      "Backlog",
+      "Lockheed Martin",
+      "RTX",
+      "General Dynamics"
+    ],
+    "excerpt": "Boeing, RTX, Lockheed Martin, General Dynamics, Northrop Grumman, L3Harris, and HII close 2026 with $1.85T in Q3 backlog, $381.9B in SEC 10-K revenue, and $34.4B in operating cash flow.",
+    "keyTakeaways": [
+      "The seven largest U.S. defense primes logged $381.94 billion in combined revenue, $24.57 billion in net income, and $34.38 billion in operating cash flow in their latest SEC Form 10-K filings (AerospaceQuant calculation as of Dec. 30, 2026).",
+      "Multi-year submarine and missile awards pushed combined Q3 2026 backlog across the seven contractors to roughly $1.85 trillion, led by Lockheed Martin ($292.0B) and General Dynamics ($220.3B).",
+      "FY2026 Form 10-K filings begin in late January 2027, followed by the March 19, 2027 expiration of the federal FY2027 continuing resolution."
+    ],
+    "body": [
+      "The seven largest U.S. defense primes enter 2027 carrying roughly $1.85 trillion in combined Q3 2026 backlog alongside $381.94 billion in latest SEC Form 10-K annual revenue, setting up an active late-January earnings cycle as investors measure how multi-year Pentagon orders convert into cash flow.",
+      "Across Boeing, RTX, Lockheed Martin, General Dynamics, Northrop Grumman, L3Harris Technologies, and Huntington Ingalls Industries, latest SEC EDGAR Form 10-K filings refreshed as of Dec. 30, 2026 show $24.57 billion in combined net income and $34.38 billion in operating cash flow (AerospaceQuant calculation). RTX led the seven-company group in both net income ($6.73 billion) and operating cash flow ($10.57 billion) on $88.60 billion in revenue, while Boeing posted the highest top line at $89.46 billion with a 2.5% net margin and $1.06 billion in operating cash flow.",
+      "Northrop Grumman delivered the widest net margin among the seven traditional primes at 10.0% ($4.18 billion net income on $41.95 billion revenue), followed by General Dynamics at 8.0% ($4.21 billion on $52.55 billion), RTX at 7.6%, L3Harris at 7.3% ($1.61 billion on $21.86 billion), Lockheed Martin at 6.7% ($5.02 billion on $75.05 billion), and shipbuilder HII at 4.8% ($0.60 billion on $12.48 billion). Across AerospaceQuant's wider 12-company tracker that also includes GE Aerospace, TransDigm, Palantir, Kratos, and Rocket Lab, combined 10-K revenue reached $444.8 billion as of Dec. 30, 2026.",
+      "Order intake defined 2026 for the prime contractors. AerospaceQuant's year-end tally of 2026 Pentagon contracts was led by General Dynamics Electric Boat's $74.89 billion July 29 submarine modifications, Lockheed Martin's $58.62 billion PAC-3 and $35.33 billion THAAD missile production awards, and General Dynamics' $5.35 billion M1A2 SEPv3 Abrams contract. Those multi-year awards lifted combined Q3 2026 backlog across the seven primes by roughly $488 billion, or 35.9% year over year, including a 100.6% jump at General Dynamics to $220.3 billion and a 63% rise at Lockheed Martin to $292.0 billion.",
+      "Execution and federal appropriations remain the primary watch items entering 2027. Full-year FY2026 10-K filings typically open in late January with Northrop Grumman, Lockheed Martin, Boeing, and General Dynamics, followed in early February by HII, RTX, and L3Harris. Meanwhile, the current FY2027 continuing resolution runs through March 19, 2027, leaving full-year defense appropriations and new-start funding authorities unresolved until Congress acts.",
+      "Readers can inspect individual company filings, margin comparisons, and R&D ratios across all 12 tracked aerospace and defense companies on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Seven U.S. defense primes latest SEC Form 10-K snapshot (source: SEC EDGAR via AerospaceQuant Defense Primes tracker, as of Dec. 30, 2026)",
+          "headers": [
+            "Company (Ticker)",
+            "Revenue ($B)",
+            "Net Income ($B)",
+            "Net Margin",
+            "Op. Cash Flow ($B)"
+          ],
+          "rows": [
+            [
+              "Boeing (BA)",
+              "$89.46B",
+              "$2.23B",
+              "2.5%",
+              "$1.06B"
+            ],
+            [
+              "RTX Corp. (RTX)",
+              "$88.60B",
+              "$6.73B",
+              "7.6%",
+              "$10.57B"
+            ],
+            [
+              "Lockheed Martin (LMT)",
+              "$75.05B",
+              "$5.02B",
+              "6.7%",
+              "$8.56B"
+            ],
+            [
+              "General Dynamics (GD)",
+              "$52.55B",
+              "$4.21B",
+              "8.0%",
+              "$5.12B"
+            ],
+            [
+              "Northrop Grumman (NOC)",
+              "$41.95B",
+              "$4.18B",
+              "10.0%",
+              "$4.76B"
+            ],
+            [
+              "L3Harris (LHX)",
+              "$21.86B",
+              "$1.61B",
+              "7.3%",
+              "$3.11B"
+            ],
+            [
+              "Huntington Ingalls (HII)",
+              "$12.48B",
+              "$0.60B",
+              "4.8%",
+              "$1.20B"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Seven U.S. Defense Primes Operating Cash Flow ($B, Latest SEC 10-K)",
+          "categories": [
+            "RTX",
+            "LMT",
+            "GD",
+            "NOC",
+            "LHX",
+            "HII",
+            "BA"
+          ],
+          "series": [
+            {
+              "name": "Operating Cash Flow ($B)",
+              "data": [
+                10.57,
+                8.56,
+                5.12,
+                4.76,
+                3.11,
+                1.2,
+                1.06
+              ]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Source: SEC EDGAR Form 10-K filings (FY2025, fetched Dec. 30, 2026) via AerospaceQuant Defense Primes tracker."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Early 2027 Defense Prime Catalysts",
+          "items": [
+            {
+              "date": "Late Jan. 2027",
+              "title": "First wave of FY2026 10-K filings",
+              "detail": "Northrop Grumman, Lockheed Martin, Boeing, and General Dynamics historically file in the last week of January."
+            },
+            {
+              "date": "Early Feb. 2027",
+              "title": "Second wave of FY2026 10-K filings",
+              "detail": "HII, RTX, and L3Harris full-year annual reports and 2027 cash-flow guidance expected."
+            },
+            {
+              "date": "Mar. 19, 2027",
+              "title": "FY2027 continuing resolution expires",
+              "detail": "Deadline for Congress to enact full-year FY2027 defense appropriations or extend stopgap funding."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: Boeing Form 10-K (filed Jan. 30, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/0001628280-26-004357-index.htm"
+      },
+      {
+        "label": "SEC EDGAR: RTX Corporation Form 10-K (filed Feb. 6, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/101829/000010182926000006/0000101829-26-000006-index.htm"
+      },
+      {
+        "label": "SEC EDGAR: Lockheed Martin Form 10-K (filed Jan. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026004195/0001628280-26-004195-index.htm"
+      },
+      {
+        "label": "SEC EDGAR: General Dynamics Form 10-K (filed Jan. 30, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/40533/000004053326000006/0000040533-26-000006-index.htm"
+      },
+      {
+        "label": "SEC EDGAR: Northrop Grumman Form 10-K (filed Jan. 27, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/0001133421-26-000003-index.htm"
+      }
+    ],
+    "imagePrompt": "Wide interior view of a spotless high-tech aerospace final assembly hangar with sleek unpainted metallic fighter jet and satellite fuselage sections illuminated by cool overhead industrial LED lighting, shallow depth of field, crisp editorial photography, no text, no logos, no people",
+    "imageAlt": "High-tech aerospace final assembly hangar with metallic aircraft and satellite fuselage sections under industrial lighting",
+    "image": "/images/defense-primes-enter-2027-with-1-85t-backlog-and-382b-revenue-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration for AerospaceQuant"
+  },
+  {
     "slug": "two-arizona-guard-f-16s-collide-on-ground-at-morris-training-base",
     "title": "Two Arizona Guard F-16s Collide on Ground at Morris Training Base",
     "category": "Defense Programs & Contracts",

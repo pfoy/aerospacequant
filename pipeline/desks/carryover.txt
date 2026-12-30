@@ -8,3 +8,5 @@ BepiColombo MOSIF sunshield still attached (story bepicolombo-mpo-and-mio-separa
 AST BlueBird Falcon 9 launch (3 BlueBirds, reported NET Dec 30; Advanced Television Dec 1): write a preview only if AST IR/LL2 confirm the NET within 48h; result story after launch (LL2 + AST release if readable).
 Artemis III tanking test Jan. 6, 2027 (SLS short stack at Pad 39B since ~21:00Z Dec 28): UPDATE artemis-iii-sls-rolls-out-dec-28-... with the result from the NASA missions blog (hydrogen quick-disconnect redesign).
 Richard Breckenridge confirmed as Navy ASN(RDA) (Senate vote 'Sunday' per Defense Daily, ExecutiveGov Dec 28): write if navy.mil release or a readable first-hand report (USNI) confirms the date.
+Forge Nano $250M DoD Office of Strategic Capital conditional loan (war.gov Dec 29 23:50Z, war.gov/investing/gurufocus 403; only 2-sentence TradingView/Sina blurb): write if Forge Nano IR/SEC 8-K or 2 reputable outlets carry details.
+Raytheon $137.4M Navy ALR-67(V)3 radar warning receiver contract (war.gov Contracts for Dec. 29, 2026; war.gov/gurufocus 403): write if RTX release or defense trade carries full award details.
