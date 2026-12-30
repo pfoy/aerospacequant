@@ -1,5 +1,508 @@
 [
   {
+    "slug": "belgium-clears-brimstone-3-launchers-for-mq-9b-skyguardian-drones",
+    "title": "Belgium Clears Brimstone 3 Launchers to Arm Four MQ-9B Drones by 2027",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T14:38:00Z",
+    "updatedAt": "2026-12-30T14:38:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Belgium",
+      "MQ-9B SkyGuardian",
+      "General Atomics",
+      "Brimstone 3",
+      "MBDA",
+      "NATO"
+    ],
+    "excerpt": "Belgium's Council of Ministers approved purchasing Brimstone 3 launchers for its four U.S.-built MQ-9B SkyGuardian drones, targeting armed operations in late 2027.",
+    "keyTakeaways": [
+      "Belgium's Council of Ministers approved procurement procedures for MBDA Brimstone 3 missile launchers on Dec. 18, 2026, on a proposal from Defense Minister Theo Francken.",
+      "The clearance authorizes launcher acquisition without yet signing a contract and did not disclose order value or launcher quantity.",
+      "Belgium expects armed MQ-9B SkyGuardian capability in the second half of 2027 following aircraft and ground-station modifications, with a separate U.S.-weapons integration phase not expected before 2028."
+    ],
+    "body": [
+      "Belgium's Council of Ministers has approved the procurement procedure for Brimstone 3 missile launchers to arm its fleet of four U.S.-built General Atomics MQ-9B SkyGuardian drones, moving the aircraft beyond their initial surveillance-only role. The clearance was among five defense acquisitions approved at the cabinet's Dec. 18 meeting on a proposal from Defense Minister Theo Francken, according to reporting by The Defense Post and Drone Front citing Defence Matters.",
+      "The cabinet decision authorizes Belgian defense officials to proceed with purchasing the launchers, though no contract has yet been signed and the government did not disclose the expected value or unit count. Belgium previously ordered four MQ-9B aircraft from General Atomics Aeronautical Systems, receiving the first airframe in August 2025 for intelligence, surveillance, and reconnaissance missions including NATO's Operation Sea Guardian.",
+      "Brussels selected the British-built MBDA Brimstone 3 in July 2026 as the first precision-strike munition for the SkyGuardian fleet, placing an initial order for 16 missiles valued at roughly $10.7 million (10 million euros). Weighing about 50 kilograms (110 pounds), the Brimstone 3 pairs millimeter-wave radar with semi-active laser guidance to engage both stationary and fast-moving armored targets.",
+      "Francken has informed Belgium's parliament that several technical milestones remain before the drones can fly armed sorties. Both the airframes and their ground control stations must undergo modification, support equipment must be delivered, and Belgian flight and maintenance crews must complete weapons certification.",
+      "Belgium targets initial armed capability with Brimstone 3 in the second half of 2027. A planned second phase integrating U.S.-supplied munitions onto the MQ-9B fleet is not expected to finish before 2028, reflecting the separate export and integration timelines involved in fielding mixed transatlantic weapon loads.",
+      "Belgium's transition mirrors a broader European shift toward arming medium-altitude long-endurance unmanned fleets purchased originally for maritime and border surveillance. Readers can track U.S. aerospace suppliers and defense acquisition metrics in the AerospaceQuant Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Belgium's MQ-9B SkyGuardian armament program (Dec. 2026)",
+          "headers": [
+            "Element",
+            "Program Detail"
+          ],
+          "rows": [
+            [
+              "Airframe & Manufacturer",
+              "4x MQ-9B SkyGuardian (General Atomics Aeronautical Systems)"
+            ],
+            [
+              "First Munition Selected",
+              "MBDA Brimstone 3 (16 missiles ordered July 2026; ~EUR 10M / $10.7M)"
+            ],
+            [
+              "Dec. 18 Cabinet Action",
+              "Cleared procurement procedure for Brimstone 3 launchers (value/qty undisclosed)"
+            ],
+            [
+              "Munition Specifications",
+              "~50 kg (110 lb); dual-mode millimeter-wave radar and semi-active laser"
+            ],
+            [
+              "Armed Capability Target",
+              "Second half of 2027 (post-modification and crew certification)"
+            ],
+            [
+              "Phase 2 Weapons",
+              "U.S.-supplied munitions integration (not expected before 2028)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Belgian MQ-9B SkyGuardian Arming Milestones",
+          "items": [
+            {
+              "date": "Aug. 2025",
+              "title": "First MQ-9B arrives in Belgium",
+              "detail": "Entered unarmed ISR service, including patrols for NATO's Operation Sea Guardian."
+            },
+            {
+              "date": "July 2026",
+              "title": "Initial Brimstone 3 missile order",
+              "detail": "Belgium ordered 16 British-built MBDA Brimstone 3 missiles for roughly EUR 10M ($10.7M)."
+            },
+            {
+              "date": "Dec. 18, 2026",
+              "title": "Launcher procurement cleared",
+              "detail": "Council of Ministers authorized launcher purchase procedure among five defense procurements."
+            },
+            {
+              "date": "H2 2027",
+              "title": "Target armed operational capability",
+              "detail": "Follows airframe and ground-station upgrades, support gear delivery, and crew certification."
+            },
+            {
+              "date": "2028+",
+              "title": "Second phase with U.S. weapons",
+              "detail": "Separate integration of U.S.-supplied munitions not expected to complete before 2028."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones (Dec. 30, 2026)",
+        "url": "https://thedefensepost.com/2026/12/30/belgium-mq-9b-brimstone/"
+      },
+      {
+        "label": "Drone Front: Belgium Clears Purchase of Brimstone Missile Launchers for MQ-9B Drones (Dec. 29, 2026)",
+        "url": "https://dronefront.com/belgium-mq9b-brimstone-launchers/"
+      }
+    ],
+    "image": "/images/belgium-clears-brimstone-3-launchers-for-mq-9b-skyguardian-drones-ai.jpg",
+    "imageAlt": "Long-wing medium-altitude surveillance drone parked on a rain-slicked European military airfield tarmac at overcast dusk with underwing pylons",
+    "imagePrompt": "Photorealistic 16:9 wide aviation shot of a sleek light-gray long-wingspan medium-altitude unmanned aerial vehicle with V-tail and underwing weapon pylons parked on a rain-slicked concrete European military airbase tarmac at dusk, open hardened aircraft shelter glowing warmly in the background, dramatic overcast North Sea sky, no text, no logos, no markings, no insignia, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "russia-resumes-hypersonic-kinzhal-missile-strikes-after-six-month-gap",
+    "title": "Russia Resumes Hypersonic Kinzhal Strikes After Six-Month Hiatus",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T14:37:00Z",
+    "updatedAt": "2026-12-30T14:37:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Russia",
+      "Ukraine",
+      "Kinzhal",
+      "Hypersonics",
+      "MiG-31K",
+      "Air Defense"
+    ],
+    "excerpt": "Russia launched a Kh-47M2 Kinzhal aeroballistic missile at an energy site in Lviv Oblast on Dec. 30, ending a six-month pause since its last confirmed June 21 use.",
+    "keyTakeaways": [
+      "Ukraine's Air Force and President Volodymyr Zelenskyy confirmed Russia fired a Kh-47M2 Kinzhal aeroballistic missile during a large-scale combined strike on Dec. 30, 2026.",
+      "Lviv Oblast Military Administration head Maksym Kozytskyi said the Kinzhal struck an energy infrastructure facility in the western Stryi district, with no casualties reported initially.",
+      "The strike ended a hiatus of more than six months since Russia's last confirmed Kinzhal launch on June 21, 2026, and followed a Nov. 25 Ukrainian strike on Savasleyka airbase."
+    ],
+    "body": [
+      "Russia resumed combat launches of its Kh-47M2 Kinzhal air-launched ballistic missile on Dec. 30, 2026, ending a pause of more than six months during a large-scale combined aerial assault on Ukraine. Ukrainian President Volodymyr Zelenskyy and the Ukrainian Air Force confirmed the weapon's deployment after tracking a Russian MiG-31K carrier aircraft takeoff and a ballistic trajectory toward western Ukraine.",
+      "Maksym Kozytskyi, head of the Lviv Oblast Military Administration, confirmed that the Kinzhal struck an energy infrastructure facility in the Stryi district of Lviv Oblast. According to initial regional reports cited by Ukrainska Pravda, the impact caused no casualties while emergency crews moved in to assess damage.",
+      "According to the Ukrainian Air Force, the previous confirmed combat use of Kinzhal missiles occurred on June 21, 2026, when Russian forces launched two of the weapons. During the Dec. 30 raid, Ukrainian aviation monitoring group Monitor flagged a suspected missile flight toward western Ukraine at 10:32 local time before the Air Force formally identified the weapon as a Kinzhal in its post-strike assessment.",
+      "The Kh-47M2 Kinzhal is an air-launched aeroballistic missile capable of hypersonic speeds, making it difficult for legacy surface-to-air batteries to engage. Ukrainian air defenses have previously intercepted Kinzhal missiles using U.S.-supplied Patriot systems, though wide-area coverage across western energy infrastructure remains constrained by interceptor availability.",
+      "The renewed launch comes just over a month after a Nov. 25 Ukrainian strike against Russia's Savasleyka military airbase, which Militarnyi and United24 Media reported destroyed three MiG-31I aircraft configured as Kinzhal carriers. Overnight strikes on Dec. 29 and 30 also damaged power infrastructure across Kharkiv, Kryvyi Rih, Odesa, Dnipropetrovsk, and Zaporizhzhia, where 390,700 consumers initially lost power.",
+      "The return of the Kinzhal underscores ongoing pressure on allied integrated air and missile defense inventories heading into 2027. Readers tracking U.S. missile-defense contractors and radar modernization can explore program financials in the AerospaceQuant Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "During the latest air raid, the enemy struck an energy infrastructure facility in the Stryi district with a Kinzhal aeroballistic missile.",
+          "attribution": "Maksym Kozytskyi",
+          "role": "Head of Lviv Oblast Military Administration, Dec. 30, 2026"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Kh-47M2 Kinzhal Dec. 30, 2026 deployment summary (Ukrainian Air Force and regional reports)",
+          "headers": [
+            "Parameter",
+            "Confirmed Detail"
+          ],
+          "rows": [
+            [
+              "Missile Type",
+              "Kh-47M2 Kinzhal air-launched aeroballistic missile"
+            ],
+            [
+              "Carrier Platform",
+              "MiG-31K (takeoff tracked by Ukrainian Air Force)"
+            ],
+            [
+              "Confirmed Target Area",
+              "Energy infrastructure facility, Stryi district, Lviv Oblast"
+            ],
+            [
+              "Prior Confirmed Launch",
+              "June 21, 2026 (two Kinzhal missiles launched)"
+            ],
+            [
+              "Hiatus Duration",
+              "6 months and 9 days (192 days)"
+            ],
+            [
+              "Recent Carrier Attrition",
+              "Three MiG-31I carriers reportedly destroyed at Savasleyka (Nov. 25, 2026)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Kinzhal Combat Activity and Carrier Timeline (2026)",
+          "items": [
+            {
+              "date": "June 21, 2026",
+              "title": "Last prior confirmed Kinzhal launch",
+              "detail": "Russian forces fired two Kh-47M2 Kinzhal missiles against Ukraine, per Ukrainian Air Force records."
+            },
+            {
+              "date": "Nov. 25, 2026",
+              "title": "Strike on Savasleyka airbase",
+              "detail": "Ukrainian attack reportedly destroyed three MiG-31I Kinzhal-carrying aircraft."
+            },
+            {
+              "date": "Dec. 30, 2026",
+              "title": "Kinzhal hits Lviv Oblast energy site",
+              "detail": "MiG-31K takeoff tracked; missile strikes Stryi district energy facility during nationwide power-grid assault."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ukrainska Pravda: Russian Kinzhal missile strikes energy facility in Lviv Oblast (Dec. 30, 2026)",
+        "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070095/"
+      },
+      {
+        "label": "Militarnyi: Russia Attacks Ukraine With Kinzhal Missile for the First Time in Six Months (Dec. 30, 2026)",
+        "url": "https://militarnyi.com/en/news/russia-attacks-ukraine-with-kinzhal-missile-for-the-first-time-in-six-months/"
+      },
+      {
+        "label": "UNITED24 Media: Russia Brings Back Its Hypersonic Kinzhal Missile After More Than Six Months (Dec. 30, 2026)",
+        "url": "https://united24media.com/war-in-ukraine/russia-brings-back-its-hypersonic-kinzhal-missile-after-more-than-six-months-25692"
+      }
+    ],
+    "image": "/images/russia-resumes-hypersonic-kinzhal-missile-strikes-after-six-month-gap-ai.jpg",
+    "imageAlt": "High-altitude twin-tail interceptor jet climbing above a winter cloud deck at twilight with a sleek air-launched ballistic missile slung beneath its fuselage",
+    "imagePrompt": "Photorealistic 16:9 dramatic wide aviation shot of a dark gray twin-engine, twin-tail supersonic interceptor aircraft climbing steeply above a dense winter cloud deck at twilight, carrying a large white-and-gray air-launched aeroballistic missile mounted along its ventral centerline, faint contrails and cold blue-orange horizon light, no text, no logos, no markings, no insignia, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "german-federal-prosecutors-take-over-russian-drone-supplier-arson-probe",
+    "title": "German Federal Prosecutors Take Over Russian Drone-Plant Arson Probe",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T14:36:00Z",
+    "updatedAt": "2026-12-30T14:36:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Germany",
+      "Russia",
+      "NATO",
+      "Interceptor Drones",
+      "Defense Supply Chain",
+      "Sabotage"
+    ],
+    "excerpt": "Germany's Federal Prosecutor's Office took over the investigation into two detained Latvian suspects accused of plotting a Russia-backed arson attack on a NATO drone supplier.",
+    "keyTakeaways": [
+      "Germany's Federal Prosecutor's Office (Generalbundesanwalt) announced Dec. 30 it assumed jurisdiction from state authorities in the probe of two detained Latvian men aged 26 and 34.",
+      "Prosecutors allege the suspects acted on orders routed via an intermediary for Russian state agencies to target a Baden-Wuerttemberg supplier of interceptor drone components used by Germany, NATO allies, and Ukraine.",
+      "Investigators say the pair hid smoke grenades and Molotov cocktail materials near the Breisgau-Hochschwarzwald facility on Dec. 20 before being arrested the same day."
+    ],
+    "body": [
+      "Germany's Federal Prosecutor's Office announced on Dec. 30 that it has taken over the investigation into two detained Latvian nationals accused of plotting an arson attack against a southwestern German defense supplier on behalf of Russian state agencies. The assumption of jurisdiction from local authorities elevates the case to federal national security status and opens the door to terrorism and sabotage-espionage charges.",
+      "According to the federal prosecutors' statement reported by Reuters and Der Spiegel, the two suspects, identified under German privacy rules as Vladis P., 26, and Zigmars T., 34, received instructions through an intermediary to attack an unnamed company in the Breisgau-Hochschwarzwald district of Baden-Wuerttemberg. Prosecutors said the firm manufactures components for military interceptor drones deployed by the Bundeswehr, other NATO militaries, and Ukraine.",
+      "Federal investigators allege that on Dec. 20, 2026, the suspects concealed smoke grenades and materials to assemble Molotov cocktails in the immediate vicinity of the company's premises. Items recovered included glass bottles, filled petrol canisters, polystyrene pieces, and metal shavings intended to widen dispersion and prolong burn duration. State police arrested both men the same day.",
+      "Der Spiegel reported that the Federal Prosecutor's Office is investigating the suspects on suspicion of preparing a serious terrorist offense and acting as agents for sabotage purposes. Baden-Wuerttemberg Interior Minister Manuel Hagel praised state police and prosecutors in mid-December for intervening before an attack occurred, noting that espionage and sabotage threats now reach directly to factory gates.",
+      "The case reflects heightened concern among European defense ministries over covert attacks on military-industrial supply chains supporting Ukraine. A report published in November by the International Institute for Strategic Studies found that suspected Russian sabotage incidents across Europe rose 16% in the 12 months through September, with military-industrial and transport infrastructure accounting for more than half of recorded cases.",
+      "Moscow has previously denied involvement in European sabotage plots, and Reuters reported that the Russian embassy in Germany did not immediately respond to a request for comment on the Dec. 30 announcement. Readers following allied air-defense and counter-drone supply chains can review prime defense industrial metrics in the AerospaceQuant Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The business targeted by the operation is of significance for the defence capabilities of Germany and of other NATO partners.",
+          "attribution": "German Federal Prosecutor's Office (Generalbundesanwalt)",
+          "role": "Official statement, Dec. 30, 2026 (via Reuters)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key facts in the Breisgau-Hochschwarzwald defense-supplier sabotage probe (Dec. 30, 2026)",
+          "headers": [
+            "Detail",
+            "Reported Finding"
+          ],
+          "rows": [
+            [
+              "Lead Prosecutor",
+              "German Federal Prosecutor's Office (Generalbundesanwalt, Karlsruhe)"
+            ],
+            [
+              "Detained Suspects",
+              "Vladis P. (26) and Zigmars T. (34), Latvian nationals"
+            ],
+            [
+              "Target Facility",
+              "Unnamed defense firm in Breisgau-Hochschwarzwald, Baden-Wuerttemberg"
+            ],
+            [
+              "Supply Chain Role",
+              "Components for interceptor drones used by Germany, NATO allies, and Ukraine"
+            ],
+            [
+              "Seized Materials",
+              "Smoke grenades, glass bottles, petrol canisters, polystyrene, metal shavings"
+            ],
+            [
+              "Alleged Direction",
+              "Instructions via intermediary on behalf of Russian state agencies"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Case Timeline and European Sabotage Context",
+          "items": [
+            {
+              "date": "Nov. 2026",
+              "title": "IISS tracks 16% rise in sabotage incidents",
+              "detail": "Over half of suspected Russian sabotage cases in Europe targeted military-industrial and transport sites."
+            },
+            {
+              "date": "Dec. 20, 2026",
+              "title": "Cache hidden and suspects arrested",
+              "detail": "Police arrest Vladis P. and Zigmars T. the same day incendiary materials are hidden near the plant."
+            },
+            {
+              "date": "Dec. 30, 2026",
+              "title": "Federal prosecutors assume jurisdiction",
+              "detail": "Generalbundesanwalt takes over from Stuttgart prosecutors, weighing terrorism and sabotage-agent charges."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via The Straits Times: German prosecutors intensify probe into suspected Russia-led arson plot (Dec. 30, 2026)",
+        "url": "https://www.straitstimes.com/world/europe/german-prosecutors-intensify-probe-into-suspected-russia-led-arson-plot"
+      },
+      {
+        "label": "Der Spiegel: Bundesanwaltschaft ermittelt zu Anschlagsplaenen auf Drohnenfirma (Dec. 30, 2026)",
+        "url": "https://www.spiegel.de/politik/deutschland/anschlagsplaenen-in-baden-wuerttemberg-bundesanwaltschaft-uebernimmt-ermittlungen-a-18763239-0784-440b-92b8-cb2e7127739f"
+      },
+      {
+        "label": "ZDFheute: Bundesanwaltschaft uebernimmt Ermittlungen zu Anschlagsplan in Suedbaden (Dec. 30, 2026)",
+        "url": "https://www.zdfheute.de/politik/deutschland/anschlagsplan-suedbaden-ermittlungen-bundesanwaltschaft-russland-100.html"
+      }
+    ],
+    "image": "/images/german-federal-prosecutors-take-over-russian-drone-supplier-arson-probe-ai.jpg",
+    "imageAlt": "Exterior of a modern precision aerospace manufacturing facility framed by forested hills in southwestern Germany at dusk with perimeter security lighting",
+    "imagePrompt": "Photorealistic 16:9 wide shot of a modern European precision aerospace and electronics manufacturing facility nestled near dark pine-forested hills in southwestern Germany at blue-hour dusk, glowing warm industrial glass facade, secure steel perimeter fence and wet asphalt driveway reflecting security lights, overcast winter sky, no text, no logos, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "ukraine-brave1-market-orders-top-1-million-unmanned-systems",
+    "title": "Ukraine's Brave1 Market Passes 1 Million Drone Orders Worth $1.6B",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T14:35:00Z",
+    "updatedAt": "2026-12-30T14:35:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Ukraine",
+      "Brave1 Market",
+      "Interceptor Drones",
+      "Unmanned Systems",
+      "Defense Procurement",
+      "Electronic Warfare"
+    ],
+    "excerpt": "Ukrainian military units have ordered 1,025,626 drones, ground robots, and EW systems worth over $1.6B on Brave1 Market since August 2025, with 846,000 delivered.",
+    "keyTakeaways": [
+      "Ukraine's Ministry of Defence reported 1,025,626 orders for UAVs, UGVs, and electronic warfare systems worth more than 75 billion hryvnia ($1.6 billion) on Brave1 Market since August 2025, with over 846,000 items delivered.",
+      "Order volume accelerated sharply in 2026, with troops purchasing more than 750,000 systems worth over 64 billion hryvnia ($1.4 billion) and monthly order value rising 3.6-fold to nearly 7 billion hryvnia ($155 million).",
+      "Interceptor drones, FPV kamikaze copters, and fiber-optic-controlled drones ranked as the most frequently ordered items using combat-earned ePoints, with in-stock deliveries averaging nine days."
+    ],
+    "body": [
+      "Ukrainian military units have ordered 1,025,626 unmanned aerial vehicles, unmanned ground vehicles, and electronic warfare systems through the state-run Brave1 Market platform since its launch alongside the updated ePoints program in August 2025, Ukraine's Ministry of Defence reported. Total orders have exceeded 75 billion hryvnia, or roughly $1.6 billion, with more than 846,000 items already delivered to frontline troops.",
+      "Procurement accelerated sharply across 2026, accounting for nearly three-quarters of cumulative volume. During the year, units ordered more than 750,000 items worth over 64 billion hryvnia ($1.4 billion). The Defense Ministry said average monthly order value has increased 3.6-fold since launch and now stands at nearly 7 billion hryvnia ($155 million) per month.",
+      "Interceptor drones, copter-type first-person view kamikaze drones, and fiber-optic-controlled drones ranked as the top items ordered using ePoints, according to the ministry. Demand for ground robots also expanded rapidly, with monthly UGV purchases via ePoints nearly tripling over the past year. For equipment held in stock, the average turnaround from a unit placing an order to receiving the hardware is nine days.",
+      "More than 500 military units have placed at least one order on the platform, including 200 new units that joined during 2026. The marketplace catalog now lists over 9,000 products across 10 open categories and several restricted categories, with nearly 2,000 items eligible for ePoints redemption.",
+      "Brave1 Market lets operational units buy directly from domestic manufacturers rather than waiting solely on centralized acquisition channels. Units earn ePoints for verified combat tasks including target hits, reconnaissance, and robotic logistics or casualty evacuation, and can also spend their own unit funds through a Buyer's Account feature introduced to keep direct purchases transparent.",
+      "In 2026, the platform added new categories for detectors and sensors, net launchers, and amphibious UGVs, along with a customization tool letting units specify drone requirements across 17 parameters. Ukraine's Defense Ministry said reconnaissance UGVs and mobile workshops are scheduled to join the catalog next. Readers tracking allied counter-drone acquisition and prime defense programs can compare U.S. defense contractor metrics in the AerospaceQuant Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Brave1 Market procurement metrics through December 2026 (Ministry of Defence of Ukraine)",
+          "headers": [
+            "Metric",
+            "Cumulative (Since Aug. 2025)",
+            "2026 Activity",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Systems Ordered",
+              "1,025,626",
+              "750,000+",
+              "UAVs, UGVs, and EW systems"
+            ],
+            [
+              "Total Order Value",
+              "75B+ UAH (~$1.6B)",
+              "64B+ UAH (~$1.4B)",
+              "Nearly 7B UAH ($155M) / month"
+            ],
+            [
+              "Delivered to Troops",
+              "846,000+",
+              "9-day avg (in stock)",
+              "Direct from manufacturers"
+            ],
+            [
+              "Active Military Units",
+              "500+ units",
+              "200 joined in 2026",
+              "ePoints + Buyer's Account funds"
+            ],
+            [
+              "Catalog Size",
+              "9,000+ products",
+              "Nearly 2,000 via ePoints",
+              "10 open + restricted categories"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Brave1 Market Volume: Ordered, Delivered, and 2026 Share (Units)",
+          "categories": [
+            "Total Ordered (Since Aug. 2025)",
+            "Delivered to Troops",
+            "Ordered in 2026"
+          ],
+          "series": [
+            {
+              "name": "Systems",
+              "data": [
+                1025626,
+                846000,
+                750000
+              ]
+            }
+          ],
+          "y_axis_format": "0",
+          "footnote": "Delivered and 2026 figures are reported floors ('more than 846,000' and 'more than 750,000'). Source: Ministry of Defence of Ukraine (Dec. 2026)."
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Brave1 Market Rollout and Planned Catalog Additions",
+          "items": [
+            {
+              "date": "Aug. 2025",
+              "title": "Marketplace and updated ePoints launch",
+              "detail": "Direct unit-to-manufacturer ordering opened for UAVs, UGVs, and electronic warfare systems."
+            },
+            {
+              "date": "2026",
+              "title": "Catalog and customization expansion",
+              "detail": "Added detectors and sensors, net launchers, amphibious UGVs, Buyer's Account, and 17-parameter custom drone requests."
+            },
+            {
+              "date": "Dec. 2026",
+              "title": "1 million-unit threshold crossed",
+              "detail": "Cumulative orders reached 1,025,626 systems worth over 75 billion hryvnia with 846,000+ delivered."
+            },
+            {
+              "date": "Upcoming",
+              "title": "Two new categories planned",
+              "detail": "Ministry of Defence plans to add reconnaissance UGVs and mobile workshops to the marketplace."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministry of Defence of Ukraine: Brave1 Market orders top 1 million unmanned systems",
+        "url": "https://mod.gov.ua/en/news/brave1-market-orders-top-1-million-unmanned-systems"
+      },
+      {
+        "label": "The Defense Post: Interceptor Drones Among Top Orders on Ukraine's Brave1 Market (Dec. 30, 2026)",
+        "url": "https://thedefensepost.com/2026/12/30/ukraine-brave1-interceptor-drone-orders/"
+      },
+      {
+        "label": "Defence Industry Europe: Ukrainian troops have ordered over 1 million drones and robots via Brave1 Market",
+        "url": "https://defence-industry.eu/ukrainian-troops-have-ordered-over-1-million-drones-and-robots-via-brave1-market-defence-ministry-says/"
+      }
+    ],
+    "image": "/images/ukraine-brave1-market-orders-top-1-million-unmanned-systems-ai.jpg",
+    "imageAlt": "Rows of matte-gray tactical quadcopter interceptor drones and compact tracked unmanned ground vehicles staged inside a modern Eastern European defense workshop",
+    "imagePrompt": "Photorealistic 16:9 wide shot inside a brightly lit modern defense electronics assembly workshop showing neat rows of matte dark-gray carbon-fiber tactical interceptor drones and two compact tracked unmanned ground vehicles on steel workbenches, diagnostic oscilloscopes and battery packs in background, shallow depth of field, no text, no logos, no flags, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "nasa-sets-60b-ceiling-for-15-5-year-jpl-management-competition",
     "title": "NASA Sets $60B Ceiling for 15.5-Year JPL Management Competition",
     "category": "Space Business & Policy",
