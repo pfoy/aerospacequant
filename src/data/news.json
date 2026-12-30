@@ -1,5 +1,482 @@
 [
   {
+    "slug": "nasa-sets-60b-ceiling-for-15-5-year-jpl-management-competition",
+    "title": "NASA Sets $60B Ceiling for 15.5-Year JPL Management Competition",
+    "category": "Space Business & Policy",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T11:29:00Z",
+    "updatedAt": "2026-12-30T11:29:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "NASA",
+      "JPL",
+      "Caltech",
+      "FFRDC",
+      "SAM.gov",
+      "Space Contracts"
+    ],
+    "excerpt": "NASA outlined a $60 billion ordering ceiling for its next 15.5-year Jet Propulsion Laboratory management contract in a SAM.gov notice, with industry feedback due Jan. 14.",
+    "keyTakeaways": [
+      "NASA's Office of JPL Management and Oversight posted Amendment 4 to FFRDC-26-RFI-SSN on SAM.gov on Dec. 17, setting a $60 billion IDIQ ordering ceiling over 15.5 years through Sept. 30, 2043.",
+      "The full and open competition will carve out Goldstone Deep Space Network operations to a separate UNNO contract, move enterprise IT to agency-level deals, and shift protective services to NASA-direct management.",
+      "Industry feedback is due at 3:00 p.m. ET on Jan. 14, 2027, ahead of a draft solicitation in February or March 2027 and an estimated contract award in November 2027."
+    ],
+    "body": [
+      "NASA has set a $60 billion ordering ceiling for the upcoming full and open competition to manage and operate the Jet Propulsion Laboratory, according to a procurement approach summary posted on SAM.gov on Dec. 17. Industry feedback on the preliminary plan and updated draft statement of work is due by 3:00 p.m. ET on Jan. 14, 2027.",
+      "The summary, issued as Amendment 4 to solicitation notice FFRDC-26-RFI-SSN by the NASA Office of JPL Management and Oversight, outlines a 15.5-year Indefinite Delivery/Indefinite Quantity contract. It combines a six-month firm-fixed-price transition period from April 1 to Sept. 30, 2028, with a five-year base ordering period and two five-year options extending through Sept. 30, 2043. Individual task orders will use a hybrid of Cost-Plus-Award-Fee and Firm-Fixed-Price structures.",
+      "NASA is trimming several institutional functions from the laboratory's core management scope compared with prior arrangements. Deep Space Communication and Navigation work is being revised to move Goldstone complex operations and maintenance into the separate Unified Network and Navigation Operations procurement. Enterprise IT services such as Microsoft 365, cloud, and end-user devices will shift to agency-level contracts, while protective services and fire and emergency response will continue migrating to direct NASA management.",
+      "Under planned FAR Part 15 source selection rules, NASA will weigh Mission Suitability more heavily than Past Performance, and both factors combined significantly more than Cost or Price. Mission Suitability totals 1,000 points, split between 550 points for FFRDC Governance, 350 points for Transition and incumbent workforce capture with substantially equivalent total compensation, and 100 points for Small Business Participation, which carries a 13.0% to 15.0% subcontracting goal.",
+      "NASA also plans to require bidders to form a separate, dedicated corporate entity to run the federally funded research and development center, a structure intended to improve cost segregation and mitigate organizational conflicts of interest. All contract work will be funded and billed directly through individual task orders rather than institutional indirect cost pools, and the winning contractor must supply its own financial, property, supply chain, logistics, and human resources systems.",
+      "Estimated milestones call for a draft solicitation in February or March 2027, a pre-solicitation conference at JPL in March, a final solicitation in May, complete proposals in July, and a contract award in November 2027 ahead of the October 2028 performance start. Readers can follow NASA's upcoming planetary and lunar missions in the AerospaceQuant Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Planned JPL FFRDC contract structure and period of performance (NASA SAM.gov Amendment 4, Dec. 17, 2026)",
+          "headers": [
+            "Period Name",
+            "Dates",
+            "Duration",
+            "Structure"
+          ],
+          "rows": [
+            [
+              "Transition / Phase-in",
+              "Apr. 1, 2028 - Sept. 30, 2028",
+              "6 months",
+              "Firm-Fixed-Price (FFP)"
+            ],
+            [
+              "Base Ordering Period",
+              "Oct. 1, 2028 - Sept. 30, 2033",
+              "5 years",
+              "Hybrid CPAF / FFP task orders"
+            ],
+            [
+              "Option 1",
+              "Oct. 1, 2033 - Sept. 30, 2038",
+              "5 years",
+              "Hybrid CPAF / FFP task orders"
+            ],
+            [
+              "Option 2",
+              "Oct. 1, 2038 - Sept. 30, 2043",
+              "5 years",
+              "Hybrid CPAF / FFP task orders"
+            ],
+            [
+              "Total Ceiling & Term",
+              "Apr. 1, 2028 - Sept. 30, 2043",
+              "15.5 years",
+              "$60 billion IDIQ ceiling"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "NASA JPL Competition: Mission Suitability Weightings (1,000 Points)",
+          "categories": [
+            "FFRDC Governance",
+            "Transition & Retention",
+            "Small Business"
+          ],
+          "series": [
+            {
+              "name": "Points",
+              "data": [
+                550,
+                350,
+                100
+              ]
+            }
+          ],
+          "y_axis_format": "0",
+          "footnote": "Indicative Mission Suitability subfactor weightings out of 1,000 total points. Source: NASA Amendment 4 to FFRDC-26-RFI-SSN (Dec. 17, 2026)."
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Estimated NASA JPL FFRDC Procurement Milestones",
+          "items": [
+            {
+              "date": "Jan. 14, 2027",
+              "title": "Industry feedback deadline",
+              "detail": "Comments on the procurement approach and Dec. 15 draft SOW due at 3:00 p.m. ET."
+            },
+            {
+              "date": "Feb.-Mar. 2027",
+              "title": "Draft solicitation and JPL conference",
+              "detail": "30- to 45-day review period and March pre-solicitation conference at JPL."
+            },
+            {
+              "date": "May-Jul. 2027",
+              "title": "Final RFP and proposal submissions",
+              "detail": "Final solicitation in May, past performance due June, full proposals due July."
+            },
+            {
+              "date": "Nov. 2027",
+              "title": "Estimated contract award",
+              "detail": "Followed by schedule margin through March 2028 before the April 1 transition start."
+            },
+            {
+              "date": "Oct. 1, 2028",
+              "title": "Start of contract performance",
+              "detail": "Five-year base ordering period begins under the $60 billion IDIQ ceiling."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SAM.gov: NASA FFRDC at the Jet Propulsion Laboratory, Amendment 4 (FFRDC-26-RFI-SSN, Dec. 17, 2026)",
+        "url": "https://sam.gov/opp/c02d3f2348fd4ecebf82a2a8defa5243/view"
+      },
+      {
+        "label": "NASA: JPL FFRDC Competitive Procurement Library",
+        "url": "https://www.nasa.gov/ffrdc/"
+      }
+    ],
+    "image": "/images/nasa-sets-60b-ceiling-for-15-5-year-jpl-management-competition-ai.jpg",
+    "imageAlt": "Illustration of a spacecraft engineering and research campus against Southern California foothills with a deep-space dish antenna on a ridge",
+    "imagePrompt": "Photorealistic 16:9 wide shot of a modern aerospace research and spacecraft engineering campus nestled against rugged sunlit Southern California foothills at late afternoon golden hour, featuring sleek glass-and-concrete laboratory buildings, a tall white spacecraft assembly high-bay facility, and a large white parabolic deep-space dish antenna on a nearby ridge, no text, no logos, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "north-korea-plans-two-mobile-icbm-units-for-combat-duty-in-january",
+    "title": "North Korea Plans Two Mobile ICBM Units for Combat Duty in January",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T11:28:00Z",
+    "updatedAt": "2026-12-30T11:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "North Korea",
+      "ICBM",
+      "Missile Defense",
+      "Nuclear Forces",
+      "Indo-Pacific"
+    ],
+    "excerpt": "Kim Jong-un told North Korea's parliament that two newly organized strategic missile units will put mobile ICBMs on combat duty in January 2027 as defense rises to 15.9% of state spending.",
+    "keyTakeaways": [
+      "Kim Jong-un said on Dec. 29 that North Korea deployed mobile and silo-based ICBMs in three directions in 2026 and will place two new mobile ICBM units on combat readiness in January 2027.",
+      "The Supreme People's Assembly approved a 2027 state budget allocating 15.9% of total spending to defense, up from 15.8% in 2026, without disclosing the total budget size.",
+      "Kim rejected denuclearization talks unless Washington recognizes North Korea's constitutional nuclear status, while criticizing U.S. airstrikes on Cuba and Japan's potential nuclear submarine plans."
+    ],
+    "body": [
+      "North Korean leader Kim Jong-un said two newly organized strategic missile units will enter combat readiness with mobile intercontinental ballistic missiles starting in January 2027, expanding Pyongyang's operational nuclear strike posture. Kim made the remarks on Dec. 29 during the closing day of a two-day Supreme People's Assembly session, according to state media reports carried by Yonhap News Agency and The Defense Post on Dec. 30.",
+      "Kim told lawmakers that North Korea had already fielded mobile and silo-based ICBM systems in three directions during 2026, describing the rollout as a renewal of the country's nuclear posture. He did not disclose where the two new mobile missile units will be based when they enter combat alert duty next month, nor which specific missile variants they will operate.",
+      "Alongside Kim's speech, the Supreme People's Assembly approved North Korea's 2027 state budget, raising the defense share to 15.9% of total government expenditure, up from 15.8% in 2026, The Defense Post reported. As in prior years, Pyongyang published percentage shares and growth rates without revealing the absolute size of its budget.",
+      "The announcements follow a Workers' Party of Korea central committee plenary meeting held Dec. 18 to Dec. 22, where officials stated they had taken additional measures to strengthen the country's nuclear posture without providing details. North Korea's newest solid-fuel ICBM was displayed at a military parade in October 2025 but had no reported flight test as of December 2026.",
+      "In the same address, Kim said he still held good personal feelings toward U.S. President Donald Trump, while setting preconditions for any renewed diplomacy: U.S. recognition of North Korea's constitutional status as a nuclear weapons state and an end to what Pyongyang calls hostile policy. He dismissed denuclearization demands, condemned recent U.S. airstrikes in Cuba, vowed continued military support for Russia under their strategic partnership, and criticized Japan's consideration of nuclear-powered submarines. Readers can track U.S. missile defense programs and prime contractors in the AerospaceQuant Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "This year, we have deployed mobile and silo-based ICBM systems in three directions, and two newly organized strategic missile units will enter combat readiness with mobile ICBM systems starting in January 2027.",
+          "attribution": "Kim Jong-un",
+          "role": "Chairman of the State Affairs Commission, North Korea (via KCNA / Yonhap, Dec. 30, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Key defense and strategic announcements from North Korea's Dec. 28-29 Supreme People's Assembly session",
+          "headers": [
+            "Area",
+            "Announcement",
+            "Status / Timing"
+          ],
+          "rows": [
+            [
+              "New ICBM units",
+              "Two newly organized mobile ICBM strategic units",
+              "Combat readiness starts Jan. 2027; basing undisclosed"
+            ],
+            [
+              "2026 deployments",
+              "Mobile and silo-based ICBM systems",
+              "Claimed deployed in three directions during 2026"
+            ],
+            [
+              "2027 defense budget",
+              "15.9% of total state expenditure",
+              "Up from 15.8% in 2026; total budget undisclosed"
+            ],
+            [
+              "U.S. and regional posture",
+              "Rejects denuclearization; backs Russia ties",
+              "Cites U.S. strikes on Cuba and Japan submarine plans"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yonhap News Agency: N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba (Dec. 30, 2026)",
+        "url": "https://en.yna.co.kr/view/AEN20261230001152315"
+      },
+      {
+        "label": "The Defense Post: Kim Says New North Korean ICBM Units to Go on Combat Duty in January (Dec. 30, 2026)",
+        "url": "https://thedefensepost.com/2026/12/30/north-korea-icbm-units-combat/"
+      }
+    ],
+    "image": "/images/north-korea-plans-two-mobile-icbm-units-for-combat-duty-in-january-ai.jpg",
+    "imageAlt": "Illustration of two unmarked mobile ballistic missile transporter-erector-launcher trucks in a misty snow-dusted mountain valley at dawn",
+    "imagePrompt": "Photorealistic 16:9 wide shot of two dark olive-green multi-axle mobile ballistic missile transporter-erector-launcher trucks parked in a misty, snow-dusted mountain valley at dawn, tall pine trees in the background, overcast slate-grey sky, no text, no logos, no markings, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "electric-boat-lifts-columbia-class-build-rate-40-percent-ahead-of-uss-utah",
+    "title": "Electric Boat Lifts Columbia-Class Build Rate 40% Ahead of USS Utah",
+    "category": "Defense Primes & Earnings",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T11:27:00Z",
+    "updatedAt": "2026-12-30T11:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "General Dynamics",
+      "GD",
+      "Electric Boat",
+      "Virginia-class",
+      "Columbia-class",
+      "U.S. Navy"
+    ],
+    "excerpt": "General Dynamics Electric Boat raised its Columbia-class build rate 40% in 2026 and hired a record 8,000 workers ahead of early 2027 USS Utah delivery, Rep. Joe Courtney said Dec. 29.",
+    "keyTakeaways": [
+      "The Navy reported a 40% increase in Columbia-class submarine build rates in 2026, pulling lead boat USS District of Columbia's target delivery forward to 2028 from 2029, according to Rep. Joe Courtney.",
+      "Following the late December delivery of the 27th Virginia-class boat USS Arkansas, the 28th submarine USS Utah is slated for early 2027 delivery, marking four Virginia-class handovers in 14 months.",
+      "Electric Boat hit its 2026 hiring target of 8,000 employees, including 2,000 welders, while cutting workforce attrition to roughly 10% and committing $8 billion to facility upgrades by 2030."
+    ],
+    "body": [
+      "General Dynamics Electric Boat increased its Columbia-class ballistic missile submarine build rate by 40% in 2026 and pulled the lead boat's expected delivery forward by one year to 2028, according to a Dec. 29 statement from Rep. Joe Courtney, ranking member of the House Armed Services Subcommittee on Seapower and Projection Forces.",
+      "Courtney released the Navy and shipyard figures in response to a Government Accountability Office report published last week that questioned whether the U.S. submarine industrial base was positioned to meet Navy delivery goals. He said the watchdog's findings relied on older snapshots that omitted recent gains in throughput and workforce retention across southeastern Connecticut.",
+      "On the attack submarine side, Electric Boat and the Navy completed delivery of the 27th Virginia-class boat, USS Arkansas, three days before the GAO report was issued. The 28th boat, USS Utah, is slated for delivery in early 2027. Citing Navy Adm. Robert Gaucher, Courtney said the USS Utah handover will mark the fourth Virginia-class submarine delivered within a 14-month span.",
+      "Workforce expansion has underpinned the schedule gains. Electric Boat met its 2026 hiring goal of 8,000 new employees, a record in the shipyard's 127-year history that included 2,000 new welders, building on more than 24,000 hires since 2022. Courtney said congressionally funded wage increases starting in 2025 and expanded training pipelines have brought shipyard attrition down to roughly 10%.",
+      "Capital spending at the General Dynamics subsidiary remains elevated to support simultaneous Virginia-class and Columbia-class production. Electric Boat is spending $100 million annually on workforce training and is on pace to invest $8 billion in manufacturing improvements over just over a decade through 2030. Readers can compare General Dynamics' revenue, backlog, and cash flow against peer primes on the AerospaceQuant General Dynamics profile."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "In fact, according to the Navy, the build rate for Columbia-class submarines has increased by 40% in 2026, and Electric Boat is on track to deliver the USS District of Columbia in 2028, which is moved up from a previous 2029 delivery estimate.",
+          "attribution": "Rep. Joe Courtney (D-CT)",
+          "role": "Ranking Member, House Seapower and Projection Forces Subcommittee (Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "General Dynamics Electric Boat production and workforce metrics cited Dec. 29, 2026 (Office of Rep. Joe Courtney)",
+          "headers": [
+            "Metric",
+            "2026 / Current Figure",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Columbia-class build rate",
+              "+40% in 2026",
+              "Per U.S. Navy; USS District of Columbia target moved from 2029 to 2028"
+            ],
+            [
+              "Virginia-class deliveries",
+              "4 boats in 14 months",
+              "USS Arkansas (27th) delivered Dec. 2026; USS Utah (28th) early 2027"
+            ],
+            [
+              "2026 new hires",
+              "8,000 workers",
+              "127-year company record; includes 2,000 welders; 24,000+ hired since 2022"
+            ],
+            [
+              "Workforce attrition",
+              "Roughly 10%",
+              "Improved following 2025 wage increases and training programs"
+            ],
+            [
+              "Training & capex",
+              "$100M/yr; $8B by 2030",
+              "Annual training spend and decade-long manufacturing upgrades"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office of Rep. Joe Courtney: Hartford Courant on Electric Boat Records and GAO Report (Dec. 29, 2026)",
+        "url": "https://courtney.house.gov/media-center/press-releases/hartford-courant-electric-boat-smashing-records-driving-economy-federal"
+      },
+      {
+        "label": "Office of Rep. Joe Courtney: Electric Boat Achieves 2026 Hiring Goal of 8,000 Employees (Dec. 18, 2026)",
+        "url": "https://courtney.house.gov/media-center/press-releases/icymi-day-electric-boat-achieves-2026-hiring-goal-8k-employees"
+      }
+    ],
+    "image": "/images/electric-boat-lifts-columbia-class-build-rate-40-percent-ahead-of-uss-utah-ai.jpg",
+    "imageAlt": "Illustration of a dark-hulled nuclear attack submarine inside a covered New England shipyard graving dock with yellow gantry cranes at dusk",
+    "imagePrompt": "Photorealistic 16:9 wide shot of a modern dark-hull nuclear-powered attack submarine inside a massive covered shipyard graving dock on the New England coast at golden-hour dusk, tall yellow gantry cranes, steel scaffolding, calm harbor water outside the floodgates, no text, no hull numbers, no logos, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "japan-budgets-43-3b-yen-for-vls-submarine-yards-in-record-defense-plan",
+    "title": "Japan Budgets ¥43.3B for VLS Submarine Yards in Record ¥13.39T Plan",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T11:26:00Z",
+    "updatedAt": "2026-12-30T11:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Japan",
+      "JMSDF",
+      "Submarines",
+      "VLS",
+      "Mitsubishi Heavy Industries",
+      "Indo-Pacific"
+    ],
+    "excerpt": "Japan's cabinet approved a record ¥13.39 trillion ($82.7B) FY2027 defense budget draft, earmarking ¥43.3 billion for VLS submarine shipyards while deferring new frigate orders.",
+    "keyTakeaways": [
+      "Japan's cabinet approved a draft FY2027 defense budget of ¥13.39 trillion ($82.7 billion) on Dec. 25, up 48.2% from the initial FY2026 budget, pending parliamentary approval before April 2027.",
+      "The naval slate allocates ¥129.8 billion for a Taigei-class submarine, ¥114.1 billion for a replenishment ship, ¥66 billion for a new ocean surveillance ship, and ¥43.3 billion to prepare yards for three VLS-equipped submarines.",
+      "Tokyo deferred new orders for upgraded Mogami-class frigates to prioritize unmanned command-and-control software integration, and agreed to contribute up to ¥1.66 trillion ($10.2 billion) in host-nation support for U.S. forces."
+    ],
+    "body": [
+      "Japan's cabinet has approved a record ¥13.39 trillion ($82.7 billion) draft defense budget for fiscal year 2027 that funds industrial facilities for future vertical-launch-system submarines while deferring new frigate orders, according to budget documents reported by Baird Maritime, Army Recognition, and Anadolu Agency. The proposal, approved Dec. 25, represents a 48.2% increase over the initial FY2026 defense budget and requires parliamentary approval before FY2027 begins on April 1, 2027.",
+      "A central underwater milestone is ¥43.3 billion ($267 million to $270 million) earmarked to survey and develop shipyard manufacturing facilities needed to build three submarines equipped with vertical launch systems. Construction of the lead VLS submarine is expected to begin in FY2031, with commissioning around FY2035. Prime Minister Sanae Takaichi said on Dec. 18 that the government aims to decide during FY2027 whether to adopt nuclear propulsion for the class.",
+      "Alongside industrial preparations for the future class, the Japan Maritime Self-Defense Force budget funds three major newbuilds: ¥129.8 billion ($800 million) for another Taigei-class diesel-electric submarine, ¥114.1 billion ($700 million) for a replenishment ship, and ¥66 billion ($410 million) for the first vessel in a new class of ocean surveillance ships equipped with an active acoustic sensor. Construction alone for the surveillance ship is budgeted at ¥65.8 billion, roughly 3.4 times the ¥19.6 billion budgeted in FY2022 for the fourth Hibiki-class vessel.",
+      "To free near-term software and engineering capacity, the Ministry of Defense deferred FY2027 orders for additional upgraded Mogami-class frigates, known as the New FFM, and Sakura-class offshore patrol vessels, both of which had appeared in its August preliminary request. The ministry said it intends to make the New FFM the core command-and-control platform for uncrewed assets and prioritized integrated control software first. Japan's five-year plan still covers six more upgraded frigates through FY2031 at an estimated ¥1.1 trillion ($6.8 billion), adding to the six already funded.",
+      "The naval expansion sits alongside deeper U.S.-Japan alliance funding. On Dec. 25, Foreign Minister Toshimitsu Motegi announced a substantive agreement with Washington for Tokyo to contribute up to ¥1.66 trillion ($10.2 billion) in host-nation financial support for U.S. forces stationed in Japan during the next agreement period. Readers can follow allied defense spending and U.S. naval contractors in the AerospaceQuant Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Japan FY2027 Draft Budget: Major Naval Shipbuilding & Yard Allocations (¥ Billions)",
+          "categories": [
+            "Taigei-class submarine",
+            "Replenishment ship",
+            "Ocean surveillance ship",
+            "VLS submarine yard prep"
+          ],
+          "series": [
+            {
+              "name": "¥ Billions",
+              "data": [
+                129.8,
+                114.1,
+                66.0,
+                43.3
+              ]
+            }
+          ],
+          "y_axis_format": "0.0",
+          "footnote": "FY2027 draft Ministry of Defense naval allocations approved by Japan's Cabinet on Dec. 25, 2026 (awaits parliamentary approval). Sources: Baird Maritime, Army Recognition."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Japan FY2027 draft defense budget naval and alliance highlights (Cabinet-approved Dec. 25, 2026)",
+          "headers": [
+            "Program / Item",
+            "FY2027 Draft Allocation",
+            "Key Detail"
+          ],
+          "rows": [
+            [
+              "Total defense budget",
+              "¥13.39T ($82.7B)",
+              "+48.2% vs. initial FY2026 budget"
+            ],
+            [
+              "Taigei-class submarine",
+              "¥129.8B ($800M)",
+              "Continues conventional fleet modernization (MHI / KHI)"
+            ],
+            [
+              "Replenishment ship",
+              "¥114.1B ($700M)",
+              "Includes initial construction costs for JMSDF"
+            ],
+            [
+              "Ocean surveillance ship",
+              "¥66.0B ($410M)",
+              "First of new class with active acoustic sensor"
+            ],
+            [
+              "VLS submarine facilities",
+              "¥43.3B ($267M-$270M)",
+              "Yard prep for 3 VLS subs; FY2031 build, ~FY2035 service"
+            ],
+            [
+              "U.S. forces host support",
+              "Up to ¥1.66T ($10.2B)",
+              "Next multi-year bilateral agreement period"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Japan VLS Submarine and FY2027 Naval Milestones",
+          "items": [
+            {
+              "date": "Dec. 18, 2026",
+              "title": "Defense Buildup Program adopted",
+              "detail": "PM Sanae Takaichi targets a FY2027 decision on nuclear propulsion for future subs."
+            },
+            {
+              "date": "Dec. 25, 2026",
+              "title": "Cabinet approves ¥13.39T FY2027 draft",
+              "detail": "Includes ¥43.3B for VLS sub manufacturing facilities and defers New FFM orders."
+            },
+            {
+              "date": "Apr. 1, 2027",
+              "title": "FY2027 fiscal year begins",
+              "detail": "Subject to Diet passage; nuclear propulsion study decision due during FY2027."
+            },
+            {
+              "date": "FY2031 - FY2035",
+              "title": "Lead VLS submarine build and commissioning",
+              "detail": "Lead boat construction scheduled for FY2031 with commissioning around FY2035."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Baird Maritime: Japan's record FY2027 defence budget proposal funds submarine and surveillance ship but defers new frigates (Dec. 2026)",
+        "url": "https://www.bairdmaritime.com/security/naval/japan-fy2027-defence-budget-draft"
+      },
+      {
+        "label": "Army Recognition: Japan Plans Vertical Launch Missile Submarines Amid U.S. Ties and China's Naval Expansion (Dec. 2026)",
+        "url": "https://www.armyrecognition.com/news/navy-news/2026/japan-plans-vertical-launch-missile-submarines-amid-u-s-ties-and-chinas-naval-expansion"
+      },
+      {
+        "label": "Anadolu Agency: Japan approves record $936B budget, boosts defense spending by nearly 50% (Dec. 2026)",
+        "url": "https://www.aa.com.tr/en/asia-pacific/japan-approves-record-936b-budget-boosts-defense-spending-by-nearly-50-/4170538"
+      }
+    ],
+    "image": "/images/japan-budgets-43-3b-yen-for-vls-submarine-yards-in-record-defense-plan-ai.jpg",
+    "imageAlt": "Illustration of a sleek black-hulled diesel-electric submarine cutting through grey-blue North Pacific waters at twilight",
+    "imagePrompt": "Photorealistic 16:9 wide shot of a sleek modern black-hulled diesel-electric attack submarine surfacing and cutting through choppy grey-blue North Pacific ocean waters under a dramatic overcast sky at twilight, white sea spray off the bow, distant misty volcanic coastline on the horizon, no text, no hull numbers, no flags, no logos, no people",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "navy-opens-spy-6-radar-production-to-competitive-multi-award-contract",
     "title": "Navy Opens SPY-6 Radar Production to Rival Bidders in 10-Year Contract",
     "category": "Defense Programs & Contracts",
