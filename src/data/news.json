@@ -619,7 +619,7 @@
     "category": "Defense Programs & Contracts",
     "date": "2026-12-30",
     "publishedAt": "2026-12-30T09:10:00Z",
-    "updatedAt": "2026-12-30T09:10:00Z",
+    "updatedAt": "2026-12-30T13:44:00Z",
     "author": "AerospaceQuant Defense Desk",
     "readTime": "4 min read",
     "tags": [
@@ -632,10 +632,11 @@
     "excerpt": "Turkey's defense ministry said Dec. 30 its Russian S-400 systems have left the country and notified Hegseth in writing, a key step toward lifting CAATSA sanctions and buying F-35s.",
     "keyTakeaways": [
       "Turkey's defense ministry said on Dec. 30 that its S-400 air and missile defense systems have left the country, and that Defense Minister Yasar Guler sent a letter on it to U.S. Secretary of War Pete Hegseth.",
-      "The ministry did not say where the systems went or on what terms, and promised more details at its weekly briefing on Dec. 31.",
+      "The ministry did not say where the systems went. Erdoğan has said Turkish officials were in contact with Indonesia, which denies any plan to take them. More details are promised at the ministry's Dec. 31 briefing.",
       "An F-35 sale still needs U.S. certification to Congress that Turkey no longer has the S-400s; six F-35s built for Turkey remain in storage in the United States."
     ],
     "body": [
+      "Update (Dec 30, 2026): Defense News, reporting from Istanbul, said the ministry has not disclosed where the S-400s went. It noted that President Donald Trump told reporters at the G20 summit on Dec. 15 that the systems were being sold or transferred to a third country, without naming it. On the way back from that summit, asked whether the systems were going to Indonesia, President Recep Tayyip Erdoğan said, 'our officials have also been in contact with Indonesia,' and that Ankara was 'in close consultation with the Russian side.' Indonesia's Defense Ministry has denied any plan to take the S-400s. Defense News said the letter to Hegseth could give Washington the documentary basis to readmit Turkey to the F-35 program.",
       "Turkey's Russian-made S-400 long-range air and missile defense systems have left the country, the Turkish Defense Ministry said in a statement on Wednesday, Dec. 30, 2026, removing the main obstacle that has kept Ankara out of the Lockheed Martin F-35 program since 2019, according to Al Jazeera and Türkiye Today.",
       "\"The S-400 long-range air and missile defense systems have left our country, and a letter regarding the matter has been sent by our minister to the U.S. secretary of war,\" the ministry said, in Türkiye Today's translation. Türkiye Today reported that the letter went from Defense Minister Yasar Guler to Pete Hegseth.",
       "The ministry did not disclose where the systems went or the terms of the transfer, and said more details would be given at its weekly press briefing on Thursday, Dec. 31. President Recep Tayyip Erdogan said in mid-December that Ankara had held talks with Indonesia over the systems, and Türkiye Today said he had confirmed discussions with both Indonesia and Russia. Al Jazeera noted that Russia's sign-off was required before any transfer.",
@@ -645,7 +646,7 @@
     ],
     "exhibits": [
       {
-        "after": 4,
+        "after": 5,
         "table": {
           "caption": "Turkey's S-400 dispute with Washington: key dates (sources: Al Jazeera, Türkiye Today)",
           "headers": [
@@ -686,6 +687,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "Defense News: Turkey confirms departure of Russian air-defense system at heart of F-35 dispute",
+        "url": "https://www.defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute/"
+      },
       {
         "label": "Al Jazeera: Turkiye says Russian-made S-400 missile systems have left the country",
         "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
