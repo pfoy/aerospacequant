@@ -5825,7 +5825,7 @@
   },
   {
     "slug": "china-ends-2026-with-record-99-orbital-launch-attempts-up-from-92",
-    "title": "China Ends 2026 With a Record 99 Orbital Launch Attempts, Up From 92",
+    "title": "CNSA Confirms Record 99 Chinese Launches in 2026, 66 of Them Commercial",
     "category": "Launch & Exploration",
     "date": "2026-12-28",
     "publishedAt": "2026-12-28T11:13:00Z",
@@ -5840,13 +5840,14 @@
       "Qianfan",
       "Launch Statistics"
     ],
-    "excerpt": "China closed 2026 with 99 orbital launch attempts, a national record. CASC flew 67 of them, four missions failed, and Guowang and Qianfan deployment took 26 flights.",
+    "excerpt": "China's space agency confirmed 99 launches in 2026, a record, with 66 commercial flights making up two-thirds; it expects more than 100 launches in 2027.",
     "keyTakeaways": [
-      "China finished 2026 with a record 99 orbital launch attempts, SpaceNews reported Dec. 28, up from 92 in 2025 and 68 in 2024 according to Flight Atlas data cited by Global Times.",
-      "Launch Library 2 credits 67 of the 99 to state-owned CASC and lists four failures: two CASC Long March rockets and debut flights of Galactic Energy's Ceres-2 and Space Pioneer's Tianlong-3.",
-      "SpaceX alone logged 141 successful launches in 2026 as of Dec. 28, per Launch Library 2, while China's manned space agency has lined up eight missions for 2027, including Chang'e-7 and Mengzhou-1."
+      "The CNSA said on Dec. 29 that China carried out a record 99 space launches in 2026, up from 92 in 2025, confirming earlier tracking counts.",
+      "Commercial launches hit a record 66, two-thirds of the total and up 32% from 50 in 2025; China also flew 11 sea-based launches and recovered reusable boosters at sea and on land.",
+      "CNSA director Shan Zhongde expects more than 100 Chinese launches in 2027, with priorities including reflying recovered rockets and heavy-lift development."
     ],
     "body": [
+      "Update (Dec 30, 2026): The China National Space Administration (CNSA) confirmed the record on Dec. 29, saying China carried out 99 space launches in 2026, Xinhua reported. Of those, 66 were commercial launches, also a record and two-thirds of the total, up 32% from 50 commercial launches (54% of 92) in 2025, according to CNSA figures reported by Global Times. The CNSA said China completed 11 sea-based launches and achieved both offshore and land-based recovery of reusable rockets in 2026. CNSA director Shan Zhongde said the total is expected to exceed 100 launches in 2027, as China pushes to refly recovered boosters and develop heavy-lift rockets. The CNSA did not give a failure count.",
       "China wrapped up its orbital launch activity for 2026 with a series of Long March and solid rocket missions, reaching a new national record of 99 launches, Andrew Jones reported for SpaceNews on Dec. 28. Global Times, citing the tracking site Flight Atlas, said the total surpassed the previous annual record of 92 in 2025 and 68 in 2024, and noted that Chinese authorities had not yet released official 2026 launch statistics.",
       "Launch Library 2 lists 99 orbital launch attempts from Chinese pads and sea platforms in 2026, matching the SpaceNews figure. The database credits 67 to China Aerospace Science and Technology Corporation (CASC), the state prime behind the Long March family, down from 69 in 2025. The other 32 came from smaller providers: CAS Space with nine, and Galactic Energy, China Rocket Co., ExPace and LandSpace with five each. Global Times noted that China Rocket Co.'s Smart Dragon-3 was developed by the China Academy of Launch Vehicle Technology, part of CASC.",
       "Four of the 99 attempts failed, according to Launch Library 2. CASC lost a Long March 3B carrying Shijian-32 on Jan. 16 and a Long March 7A carrying ChinaSat-4B on Aug. 10. The debut flights of Galactic Energy's Ceres-2 on Jan. 17 and Space Pioneer's Tianlong-3 on April 3 also failed. In 2025, three of 93 entries in the database failed.",
@@ -5857,7 +5858,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
           "caption": "Chinese orbital launch attempts by provider, 2025 vs 2026 (Launch Library 2 provider labels; failures in brackets)",
           "headers": [
@@ -5922,6 +5923,14 @@
     ],
     "sources": [
       {
+        "label": "Xinhua: China's space launches hit record 99 in 2026",
+        "url": "https://english.news.cn/20261229/a461fe86ec8c4f4b8d45ab2f2a80ab51/c.html"
+      },
+      {
+        "label": "Global Times: China conducted a record 99 space launches in 2026, including 66 commercial launches: CNSA",
+        "url": "https://www.globaltimes.cn/page/202612/1377116.shtml"
+      },
+      {
         "label": "SpaceNews (Andrew Jones): China closes out 2026 with record 99 orbital launch attempts (Dec. 28, 2026)",
         "url": "https://spacenews.com/china-closes-out-2026-with-record-99-orbital-launch-attempts/"
       },
@@ -5945,7 +5954,8 @@
     "imagePrompt": "A white Long March style rocket lifting off at dusk from a coastal launch pad on a tropical shoreline, bright exhaust plume reflecting on the sea, steel umbilical tower beside it, photorealistic wide shot, no text, no logos, no flags, no people",
     "imageAlt": "Illustration: a white rocket lifting off at dusk from a coastal launch pad, its exhaust plume reflecting on the sea",
     "image": "/images/china-ends-2026-with-record-99-orbital-launch-attempts-up-from-92-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-30T01:40:00Z"
   },
   {
     "slug": "us-f-35s-strike-havana-naval-shipyard-trump-says-built-attack-drones",
@@ -9526,7 +9536,7 @@
   },
   {
     "slug": "falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494",
-    "title": "Falcon 9 Targets Dec. 30 Vandenberg Liftoff for Space Force USSF-494",
+    "title": "SpaceX Delays Space Force USSF-494 Falcon 9 Launch to Jan. 4",
     "category": "Launch & Exploration",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T01:50:00Z",
@@ -9542,13 +9552,14 @@
       "Vandenberg",
       "Starshield"
     ],
-    "excerpt": "SpaceX is targeting a four-hour window opening at 01:20 UTC on Dec. 30 (5:20 p.m. PT Dec. 29) from Vandenberg SFB for the classified USSF-494 Space Force mission.",
+    "excerpt": "SpaceX's Falcon 9 launch of the classified USSF-494 mission from Vandenberg slipped from Dec. 30 to no earlier than 00:11 UTC on Jan. 4, 2027, Launch Library 2 shows.",
     "keyTakeaways": [
-      "Falcon 9 is scheduled to launch USSF-494 from Space Launch Complex 4E at Vandenberg Space Force Base no earlier than 01:20 UTC on Dec. 30 (5:20 p.m. PT Dec. 29), with a four-hour window.",
+      "USSF-494 did not launch on Dec. 30; the Falcon 9 from Vandenberg SLC-4E now targets no earlier than 00:11 UTC Jan. 4, 2027 (4:11 p.m. PT Jan. 3), with a four-hour window.",
       "SpaceX says the first-stage booster will make its 16th flight before landing on the Of Course I Still Love You droneship in the Pacific Ocean roughly 8 minutes 23 seconds after liftoff.",
       "Launch Library 2 lists USSF-494 as a classified U.S. Space Force flight carrying Starshield satellites for the Space Data Network Backbone; SpaceX has not disclosed payload details."
     ],
     "body": [
+      "Update (Dec 30, 2026): USSF-494 did not fly on Dec. 30. Launch Library 2 now lists the Falcon 9 launch from SLC-4E at Vandenberg no earlier than 00:11 UTC on Monday, Jan. 4, 2027 (4:11 p.m. PT on Sunday, Jan. 3), with a four-hour window, citing SpaceX's mission page. The flight remains marked Go for Launch. Launch Library 2 records show the target first moved off Dec. 30 late on Dec. 29 before settling on Jan. 4; SpaceX had not published a reason on sources we could read.",
       "SpaceX is targeting no earlier than 01:20 UTC on Wednesday, December 30 (5:20 p.m. PT on Tuesday, December 29) to launch the classified USSF-494 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California.",
       "According to SpaceX's USSF-494 mission page, the primary launch window runs four hours from 5:20 p.m. PT, with a backup window opening at 01:06 UTC on December 31 (5:06 p.m. PT on December 30). Launch Library 2 lists the flight as Go for Launch at 01:20 UTC on December 30 after an update on December 24, and SpaceX plans to start its live webcast on X approximately 10 minutes before liftoff.",
       "SpaceX's mission description does not identify the spacecraft aboard. Launch Library 2 classifies USSF-494 as a Government/Top Secret low Earth orbit mission carrying a batch of Starshield satellites for the Space Force's Space Data Network (SDN) Backbone, which operates alongside the Space Development Agency's Transport Layer to relay tactical military data over optical crosslinks.",
@@ -9557,7 +9568,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "agenda": {
           "title": "USSF-494 countdown and ascent milestones (SpaceX mission timeline)",
           "items": [
@@ -9585,7 +9596,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "table": {
           "caption": "USSF-494 mission summary (sources: SpaceX mission API & Launch Library 2, Dec. 27, 2026).",
           "headers": [
@@ -9629,7 +9640,8 @@
       }
     ],
     "image": "/images/falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-30T01:37:00Z"
   },
   {
     "slug": "raytheon-invests-5-9m-in-japan-and-eyes-non-aegis-spy-6-warships",
