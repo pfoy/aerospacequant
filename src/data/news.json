@@ -1,5 +1,365 @@
 [
   {
+    "slug": "austal-usa-opens-390000-sq-ft-navy-submarine-module-plant",
+    "title": "Austal USA Opens 390,000-Sq-Ft Navy Submarine Module Plant",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-30T23:30:00Z",
+    "updatedAt": "2026-12-30T23:30:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Austal USA secured its final certificate of occupancy for its 390,000-sq-ft MMF3 submarine module facility in Mobile, Alabama, backing Virginia- and Columbia-class builds.",
+    "image": "/images/austal-usa-opens-390000-sq-ft-navy-submarine-module-plant.jpg",
+    "imageAlt": "U.S. Navy Virginia-class nuclear submarine hull modules under construction in a shipyard assembly hall",
+    "imageCredit": "U.S. Navy photo (Wikimedia Commons, Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:774_Virginia_construction.jpg",
+    "keyTakeaways": [
+      "Austal USA announced on Dec. 30, 2026, that it received the second and final Certificate of Occupancy in early December for its 390,000-sq-ft Module Manufacturing Facility 3 (MMF3) in Mobile, Alabama.",
+      "Phase 2, completed in November 2026, added 272,975 sq ft of high-bay space, a 102,480-sq-ft steel processing area, 63,000 sq ft of mezzanine deck, and eight 50- and 60-ton bridge cranes.",
+      "Working with General Dynamics Electric Boat since 2022, Austal builds Command and Control Systems Modules, Electronic Deck Modules, and Outboard Payload Deck modules for the Navy's 1+2 annual submarine cadence."
+    ],
+    "body": [
+      "Austal USA announced on Dec. 30, 2026, that it obtained the second and final Certificate of Occupancy in early December for its purpose-built Module Manufacturing Facility 3 (MMF3) in Mobile, Alabama, bringing approximately 390,000 square feet of indoor submarine module manufacturing space into full operation.",
+      "The expansion was delivered in two stages by general contractor G.A. West of Saraland, Alabama. Phase 1 finished in April 2026 with 120,000 square feet of high-bay space and a 29,400-square-foot mezzanine deck. Phase 2, completed in November 2026, added 272,975 square feet of high-bay space, a 63,000-square-foot mezzanine deck, and a two-story, 16,600-square-foot office complex.",
+      "Inside the Phase 2 high bay, Austal outfitted a 102,480-square-foot steel processing area equipped with three presses, a plasma cutter, a profile machine, and a pass-through machine. Heavy lifting across the hall is handled by four 50-ton bridge cranes on the north side and four 60-ton bridge cranes on the south side.",
+      "Austal USA has partnered with General Dynamics Electric Boat since 2022 to fabricate and outfit submarine structural and systems modules. In Mobile, the shipbuilder constructs Command and Control Systems Modules (CCSM) for both the Virginia-class attack submarine and Columbia-class ballistic missile submarine programs, as well as Electronic Deck Modules (EDM) and Outboard Payload Deck (OPD) modules for Virginia-class hulls.",
+      "The additional Mobile floor space directly supports the U.S. Navy's industrial-base target of sustaining a production cadence of one Columbia-class and two Virginia-class submarines per year. The milestone arrives as General Dynamics Electric Boat reported a 40% increase in Columbia-class build rate while the Government Accountability Office has tracked multi-year schedule pressure across both submarine classes.",
+      "For financial metrics on General Dynamics and other major U.S. shipbuilding primes, see AerospaceQuant's Defense Primes tracker."
+    ],
+    "sources": [
+      {
+        "label": "Austal USA Press Release: Austal USA Receives Final Certificate of Occupancy for MMF3 (Dec. 30, 2026)",
+        "url": "https://www.austalusa.com/press-releases/austal-usa-receives-final-certificate-occupancy-mmf3"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This facility represents the next phase of Austal USA's commitment to supporting the Navy's submarine programs and strengthening the industrial base. We are proud of the work on both submarine programs already underway in Mobile and this investment ensures we can continue to deliver high-quality, mission-critical modules at the scale and speed our Navy requires.",
+          "attribution": "Gene Miller",
+          "role": "President, Austal USA"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "Austal USA MMF3 Submarine Facility Breakdown",
+          "headers": [
+            "Build Phase",
+            "Completion",
+            "High-Bay Space",
+            "Mezzanine & Support"
+          ],
+          "rows": [
+            [
+              "Phase 1",
+              "April 2026",
+              "120,000 sq ft",
+              "29,400 sq ft mezzanine deck"
+            ],
+            [
+              "Phase 2",
+              "November 2026",
+              "272,975 sq ft (incl. 102,480 sq ft steel processing)",
+              "63,000 sq ft mezzanine + 16,600 sq ft office"
+            ],
+            [
+              "Total MMF3",
+              "Final CO Early Dec. 2026",
+              "~390,000 sq ft indoor manufacturing",
+              "4 x 50-ton + 4 x 60-ton bridge cranes"
+            ]
+          ],
+          "footnote": "Source: Austal USA press release, Dec. 30, 2026. General contractor: G.A. West (Saraland, Ala.)."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Austal USA Submarine Industrial-Base Timeline",
+          "items": [
+            {
+              "date": "2022",
+              "title": "Electric Boat partnership launched",
+              "detail": "Austal USA begins fabricating Virginia-class and Columbia-class modules for General Dynamics Electric Boat."
+            },
+            {
+              "date": "Apr 2026",
+              "title": "MMF3 Phase 1 completed",
+              "detail": "120,000 sq ft of high-bay manufacturing space and 29,400 sq ft of mezzanine deck enter service."
+            },
+            {
+              "date": "Nov 2026",
+              "title": "MMF3 Phase 2 completed",
+              "detail": "272,975 sq ft high bay, steel processing line, and office complex finished."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "Final Certificate of Occupancy",
+              "detail": "Full ~390,000 sq ft facility cleared for operations backing the Navy's 1 Columbia + 2 Virginia annual cadence."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "marine-corps-f-35b-loads-live-agm-158c-lrasm-in-japan",
+    "title": "Marine Corps F-35B Loads Live AGM-158C Anti-Ship Missile in Japan",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-30T23:29:00Z",
+    "updatedAt": "2026-12-30T23:29:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "U.S. Marine Corps imagery from MCAS Iwakuni on Dec. 30 shows a VMFA-533 F-35B loaded with a live AGM-158C LRASM stealth anti-ship missile on its external wing pylon.",
+    "image": "/images/marine-corps-f-35b-loads-live-agm-158c-lrasm-in-japan.jpg",
+    "imageAlt": "U.S. Marine Corps F-35B Lightning II with VMFA-533 taxiing during an AGM-158C LRASM ordnance-loading exercise at MCAS Iwakuni, Japan, Dec. 30, 2026",
+    "imageCredit": "U.S. Marine Corps photo by Lance Cpl. David Getz (DVIDS)",
+    "imageCreditUrl": "https://www.dvidshub.net/image/10179645/mag-12-enhances-readiness-through-routine-ordnance-loading-exercise",
+    "keyTakeaways": [
+      "U.S. Marine Corps photos released on DVIDS on Dec. 30, 2026, show Marines from VMFA-533 and MALS-12 loading an AGM-158C LRASM onto an F-35B Lightning II at MCAS Iwakuni, Japan.",
+      "A yellow band around the missile's forward section indicates a live round rather than an inert training shape, mounted on an external inboard wing pylon.",
+      "The loading exercise follows Lockheed Martin's delivery of the 500th LRASM all-up round on Dec. 1, 2026, as the Pentagon plans to acquire up to 16,450 JASSM and LRASM missiles."
+    ],
+    "body": [
+      "U.S. Marine Corps imagery released on Dec. 30, 2026, through the Defense Visual Information Distribution Service (DVIDS) shows an F-35B Lightning II loaded with an AGM-158C Long-Range Anti-Ship Missile (LRASM) during an ordnance-loading exercise at Marine Corps Air Station Iwakuni in Yamaguchi, Japan. The aircraft belongs to Marine Fighter Attack Squadron 533 (VMFA-533), operating alongside Marine Aviation Logistics Squadron 12 under Marine Aircraft Group 12, 1st Marine Aircraft Wing.",
+      "According to The Aviationist, which first reported the appearance, the photographs mark the first public sighting of a forward-deployed Marine Corps F-35B carrying the stealthy standoff anti-ship cruise missile in the Indo-Pacific. A yellow band visible around the forward body of the missile indicates a live weapon rather than an inert handling round, though the imagery does not confirm whether the jet subsequently flew a sortie with the missile attached.",
+      "Because the AGM-158C LRASM and its AGM-158 JASSM land-attack counterpart are too large to fit inside the internal weapons bays of any F-35 variant, the missile must be carried externally on the aircraft's inboard wing hardpoints. During the Dec. 30 evolution at Iwakuni, ordnance crews used an MHU-83 Aircraft Aerial Munitions Lift Truck to hoist the missile onto the external pylon and verify electrical launcher interfaces.",
+      "In its official DVIDS photo captions, the Marine Corps said VMFA-533 and MALS-12 personnel 'maintained operational readiness through routine, safe and rapid loading of munitions' and described the AGM-158C as 'a stealthy, precision-guided anti-ship missile employed by the Joint Force in support of Combatant Commanders' objectives.' Designed under Naval Air Systems Command's Offensive Anti-Surface Warfare (OASuW) Increment 1 program, LRASM uses GPS to reach an initial point and then relies on onboard sensors and semi-autonomous guidance algorithms to locate and strike maritime targets in contested electronic warfare environments.",
+      "The Iwakuni exercise follows a string of LRASM integration and production milestones in 2026. After the F-35 Integrated Test Force at Naval Air Station Patuxent River flew LRASM on an F-35C in September 2024 and subsequently on an F-35B, the U.S. Navy completed the first phase of the F-35C LRASM Flight Sciences Test Program on June 10, 2026. On Dec. 1, 2026, Navy Program Executive Office for Munitions announced that developer Lockheed Martin had delivered the 500th LRASM all-up round.",
+      "The Pentagon is scaling production across the AGM-158 family, with procurement plans calling for up to 16,450 JASSM and LRASM missiles over the next five to seven years. Alongside LRASM 1.0 and 1.1 on the B-1B Lancer, F/A-18E/F Super Hornet, and P-8A Poseidon, the Navy has funded the longer-range LRASM C-3 variant to bridge toward a competed OASuW Increment 2 program targeting early operational capability in FY 2029. Readers can track Lockheed Martin's latest SEC revenue and program figures on AerospaceQuant's Defense Primes page."
+    ],
+    "sources": [
+      {
+        "label": "DVIDS: MAG-12 Enhances Readiness Through Routine Ordnance Loading Exercise (Photo 10179640, Dec. 30, 2026)",
+        "url": "https://www.dvidshub.net/image/10179640/mag-12-enhances-readiness-through-routine-ordnance-loading-exercise"
+      },
+      {
+        "label": "DVIDS: MAG-12 Enhances Readiness Through Routine Ordnance Loading Exercise (Photo 10179645, Dec. 30, 2026)",
+        "url": "https://www.dvidshub.net/image/10179645/mag-12-enhances-readiness-through-routine-ordnance-loading-exercise"
+      },
+      {
+        "label": "The Aviationist: USMC F-35B in Japan Seen Carrying Live AGM-158C LRASM (Dec. 30, 2026)",
+        "url": "https://theaviationist.com/2026/12/30/usmc-f-35b-japan-live-agm-158c-lrasm/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "figure": {
+          "alt": "A U.S. Marine with VMFA-533 performs a preflight inspection on an F-35B Lightning II armed with an AGM-158C LRASM at MCAS Iwakuni, Japan, Dec. 30, 2026",
+          "caption": "A U.S. Marine with VMFA-533 performs a preflight inspection on an F-35B carrying an AGM-158C LRASM at MCAS Iwakuni, Japan, Dec. 30, 2026.",
+          "source": "U.S. Marine Corps photo by Cpl. Cecilia Campbell (DVIDS)",
+          "sourceUrl": "https://www.dvidshub.net/image/10179640/mag-12-enhances-readiness-through-routine-ordnance-loading-exercise",
+          "src": "/images/news/fig/marine-corps-f-35b-loads-live-agm-158c-lrasm-in-japan-1.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "title": "AGM-158C LRASM Variants and Platform Integration",
+          "headers": [
+            "Variant / Program",
+            "Status",
+            "Platforms & Scope"
+          ],
+          "rows": [
+            [
+              "LRASM 1.0",
+              "Fielded (EOC 2019)",
+              "B-1B Lancer, F/A-18E/F Super Hornet"
+            ],
+            [
+              "LRASM 1.1",
+              "Fielded 2023; IOT&E",
+              "B-1B, F/A-18E/F, P-8A Poseidon integration"
+            ],
+            [
+              "LRASM C-3",
+              "EOC targeted 4QFY26",
+              "Extended range, updated threat library; bridges to Inc. 2"
+            ],
+            [
+              "F-35B / F-35C",
+              "External pylon carriage",
+              "F-35C Phase 1 flight sciences done June 2026; USMC F-35B live load Dec. 30"
+            ],
+            [
+              "OASuW Increment 2",
+              "Planned open competition",
+              "EOC anticipated FY29; IOC anticipated FY31"
+            ]
+          ],
+          "footnote": "Sources: U.S. Marine Corps (DVIDS), NAVAIR, and The Aviationist, Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "LRASM F-35 Integration and Production Milestones",
+          "items": [
+            {
+              "date": "Sep 2024",
+              "title": "First F-35C LRASM flight",
+              "detail": "F-35 Integrated Test Force at NAS Patuxent River flies two inert LRASM rounds on an F-35C."
+            },
+            {
+              "date": "Jun 10, 2026",
+              "title": "F-35C Phase 1 test completed",
+              "detail": "U.S. Navy and Lockheed Martin finish first phase of F-35C LRASM Flight Sciences Test Program."
+            },
+            {
+              "date": "Dec 1, 2026",
+              "title": "500th LRASM delivered",
+              "detail": "Navy PEO Munitions announces delivery of the 500th all-up round from Lockheed Martin."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Live F-35B load at Iwakuni",
+              "detail": "VMFA-533 and MALS-12 load a live AGM-158C onto an F-35B in Yamaguchi, Japan."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "india-approves-10-of-22-foreign-space-investment-proposals",
+    "title": "India Approves 10 of 22 Foreign Space Investment Proposals",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-30T23:28:00Z",
+    "updatedAt": "2026-12-30T23:28:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "excerpt": "India's Department of Space told Parliament on Dec. 30 it has approved 10 of 22 space FDI proposals with a 10-month average review time, while deploying Rs. 119.96 crore from its space VC fund.",
+    "imageAlt": "Engineers and technicians working on the NASA-ISRO NISAR satellite inside a spacecraft integration cleanroom",
+    "keyTakeaways": [
+      "India has received 22 Foreign Direct Investment proposals in its space sector since liberalizing FDI rules, approving 10 while 4 remain under review, 6 are closed, 1 was rejected, and 1 was withdrawn.",
+      "Clearances take an average of 10 months, Minister of State Dr. Jitendra Singh disclosed in a Dec. 30, 2026 written reply to the Lok Sabha.",
+      "IN-SPACe has contributed Rs. 191.4 crore through Dec. 23, 2026 to India's Space Venture Capital Fund, which has backed Dhruva Space (Rs. 59.99 crore) and SatSure Analytics (Rs. 59.97 crore)."
+    ],
+    "body": [
+      "India's Department of Space disclosed on Dec. 30, 2026, that the government has approved 10 of the 22 Foreign Direct Investment (FDI) proposals received in the space sector since liberalizing its foreign investment rules, with an average approval timeline of 10 months. The figures were submitted in a written reply to the Lok Sabha by Dr. Jitendra Singh, Minister of State for Science and Technology and Department of Space, and published by the Press Information Bureau (PIB).",
+      "Of the remaining 12 space FDI applications logged under the liberalized regime, four are still under process, six have been closed, one was rejected, and one was withdrawn by the applicant. The parliamentary disclosure offers the clearest public accounting yet of how quickly foreign capital is clearing New Delhi's regulatory pipeline following India's opening of satellite, launch, and ground-segment sub-sectors to private and international investors.",
+      "Alongside foreign equity reviews, Singh detailed the first capital deployments from India's Space Sector Venture Capital Fund, originally announced in the Union Budget 2024-25. Space regulator IN-SPACe appointed SIDBI Venture Capital Limited (SVCL) as fund manager and contributed Rs. 191.4 crore against drawdowns up to Dec. 23, 2026.",
+      "According to SVCL's quarterly reports cited in the Dec. 30 reply, the fund has completed two investments to date: Rs. 59.99 crore in satellite manufacturer Dhruva Space Pvt. Ltd. and Rs. 59.97 crore in Earth-observation analytics firm SatSure Analytics India Pvt. Ltd. Together, those two cheques represent Rs. 119.96 crore in initial venture deployment (AerospaceQuant's calculation from the PIB figures).",
+      "The Department of Space also updated lawmakers on private orbital launch infrastructure under the Indian Space Policy, 2023. At ISRO's Satish Dhawan Space Centre (SDSC-SHAR), Skyroot Aerospace is planning a second Vikram-I orbital mission for Q1 2027 following its maiden Aagaman flight in July 2026, while Agnikul Cosmos has started building its orbital launch pad at SDSC-SHAR with a first orbital launch targeted for the first half of FY 2027-28.",
+      "To lower commercial entry costs, IN-SPACe is extending concessional tariffs under its Price Support Scheme for private companies using ISRO facilities and spaceports. For the dedicated Small Satellite Launch Complex at Kulasekarapattinam, ISRO will retain ownership and public investment while leasing operations and management to a private Indian industry operator. Readers can monitor upcoming global orbital flights on AerospaceQuant's Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "Press Information Bureau (PIB Delhi), Release ID 2357020: Parliament Question on FDI in Space Sector (Dec. 30, 2026)",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357020&reg=48&lang=2"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "India Space Sector FDI Proposals by Status",
+          "subtitle": "22 total proposals received under liberalized FDI policy; 10-month average approval time",
+          "unit": "proposals",
+          "labels": [
+            "Approved",
+            "Closed",
+            "Under Process",
+            "Rejected",
+            "Withdrawn"
+          ],
+          "series": [
+            {
+              "name": "Proposals",
+              "values": [
+                10,
+                6,
+                4,
+                1,
+                1
+              ]
+            }
+          ],
+          "footnote": "Source: Department of Space written reply in Lok Sabha via PIB Delhi (Release ID 2357020), Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "title": "India Space VC Fund Deployments and Private Launch Milestones",
+          "headers": [
+            "Entity / Program",
+            "Amount / Target",
+            "Status (Dec. 30, 2026)"
+          ],
+          "rows": [
+            [
+              "IN-SPACe VC Fund Drawdown",
+              "Rs. 191.4 crore",
+              "Contributed up to Dec. 23, 2026 (managed by SVCL)"
+            ],
+            [
+              "Dhruva Space Pvt. Ltd.",
+              "Rs. 59.99 crore",
+              "Funded by Space Sector Venture Capital Fund"
+            ],
+            [
+              "SatSure Analytics India Pvt. Ltd.",
+              "Rs. 59.97 crore",
+              "Funded by Space Sector Venture Capital Fund"
+            ],
+            [
+              "Skyroot Aerospace (Vikram-I)",
+              "Q1 2027",
+              "Second mission planned after July 2026 maiden flight"
+            ],
+            [
+              "Agnikul Cosmos (SDSC-SHAR)",
+              "H1 FY 2027-28",
+              "Orbital launch pad under construction"
+            ]
+          ],
+          "footnote": "Source: PIB Delhi Release ID 2357020, Dec. 30, 2026. Kulasekarapattinam SLC O&M proposed for private industry lease."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "India Commercial Space Policy and Launch Roadmap",
+          "items": [
+            {
+              "date": "Jul 2026",
+              "title": "Skyroot Vikram-I maiden flight",
+              "detail": "Skyroot Aerospace completes its first Vikram-I (Aagaman) launch from SDSC-SHAR."
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "Rs. 191.4 crore VC contribution",
+              "detail": "IN-SPACe reaches Rs. 191.4 crore in cumulative Space VC Fund drawdowns."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Lok Sabha FDI accounting",
+              "detail": "Department of Space reports 10 of 22 FDI proposals approved with a 10-month average review."
+            },
+            {
+              "date": "Q1 2027",
+              "title": "Second Vikram-I mission",
+              "detail": "Skyroot Aerospace targets its second orbital launch from SDSC-SHAR."
+            },
+            {
+              "date": "H1 FY27-28",
+              "title": "Agnikul orbital pad debut",
+              "detail": "Agnikul Cosmos targets first orbital launch from its new SDSC-SHAR pad."
+            }
+          ]
+        }
+      }
+    ],
+    "image": "/images/india-approves-10-of-22-foreign-space-investment-proposals.jpg",
+    "imageCredit": "NASA/JPL-Caltech",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA25771"
+  },
+  {
     "slug": "musk-says-he-cut-off-anthropic-at-spacex-over-tainted-data-dispute",
     "title": "Musk Says He Cut Off Anthropic at SpaceX Over Tainted Data Dispute",
     "category": "Space Business & Policy",
