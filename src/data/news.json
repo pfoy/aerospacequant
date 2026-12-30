@@ -1,5 +1,340 @@
 [
   {
+    "slug": "musk-says-he-cut-off-anthropic-at-spacex-over-tainted-data-dispute",
+    "title": "Musk Says He Cut Off Anthropic at SpaceX Over Tainted Data Dispute",
+    "category": "Space Business & Policy",
+    "publishedAt": "2026-12-30T20:29:00Z",
+    "updatedAt": "2026-12-30T20:29:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "excerpt": "Elon Musk said on Dec. 30 he briefly cut off Anthropic's Claude at SpaceX and Tesla over a data-ownership dispute, not the reverse, and disclosed a new long-term Tesla deal.",
+    "image": "/images/musk-says-he-cut-off-anthropic-at-spacex-over-tainted-data-dispute-ai.jpg",
+    "imageAlt": "Dark aerospace engineering server room with glowing racks and glass partitions overlooking a stainless steel launch vehicle silhouette at twilight",
+    "imageCredit": "Image: AI-generated illustration (Nano Banana) for AerospaceQuant",
+    "imagePrompt": "High-tech aerospace engineering server room and orbital mission control data center with glowing dark server racks, glass partitions, and a silhouette of a stainless steel launch vehicle visible through a tall twilight window in the distance, cool blue and amber cinematic lighting, architectural photography, no text, no letters, no logos, no people",
+    "keyTakeaways": [
+      "Elon Musk posted on X on Dec. 30 that he personally paused Anthropic's Claude at SpaceX and Tesla over a 'tainted data' IP dispute before restoring access within days.",
+      "The pushback follows a Dec. 30 New York Times report alleging SpaceX engineers used Claude outputs for over a year to help train Grok, including a project that collected 100,000 coding examples.",
+      "Musk said Grok trains on roughly 130 trillion tokens and revealed Tesla signed a long-term usage agreement with Anthropic the prior week."
+    ],
+    "body": [
+      "Elon Musk pushed back on Dec. 30, 2026, against a New York Times report claiming Anthropic cut off SpaceX and Tesla employees from its Claude AI models, stating on X that he ordered the temporary suspension himself over a dispute involving what he termed 'tainted data.' Musk said access was restored within a few days and disclosed that Tesla signed a long-term usage agreement with Anthropic the previous week.",
+      "According to reports by Tesla North and Unite.AI summarizing the Dec. 30 New York Times article, more than a dozen current and former SpaceX employees told the newspaper that engineers used Claude outputs for over a year to help train Grok, a practice restricted under Anthropic's terms of service. One internal effort reportedly aimed to gather 1 million examples of Claude completing coding tasks before stopping at 100,000, with access allegedly halted after Anthropic leaders raised complaints in November.",
+      "Musk did not explicitly deny that engineers interacted with Claude outputs, but he dismissed the scale and disputed who initiated the cutoff. 'To be clear, they did not cut us off, I cut them off,' Musk wrote on X, adding that the disagreement centered on intellectual property rights when engineering teams run proprietary SpaceX or Tesla work through outside AI tools.",
+      "In his Dec. 30 response, Musk argued that using third-party AI software should not give the provider any ownership claim over a customer's engineering data, comparing it to standard engineering applications. Defending Grok's training pipeline, he wrote that Grok is trained on roughly 130 trillion tokens, calling 'some microscopic number of Anthropic coding examples' irrelevant.",
+      "Despite the friction surrounding the SpaceX allegations, Musk described the current business relationship with Anthropic as 'very positive' following Tesla's long-term usage agreement. Neither SpaceX nor Tesla responded to the New York Times prior to publication, and Anthropic declined to comment to the newspaper.",
+      "For broader context on SpaceX's operational tempo and commercial space milestones across 2026, see AerospaceQuant's Global Launch Manifest and Space Business & Policy coverage."
+    ],
+    "sources": [
+      {
+        "label": "Elon Musk (@elonmusk) on X: Response on Anthropic, SpaceX, Tesla, and Grok (Dec. 30, 2026)",
+        "url": "https://x.com/elonmusk/status/2138338069463912780"
+      },
+      {
+        "label": "Tesla North: 'I Cut Them Off': Musk Fires Back at Report on Claude and Grok (Dec. 30, 2026)",
+        "url": "https://teslanorth.com/2026/12/30/musk-cut-off-claude-spacex-tesla-new-york-times/"
+      },
+      {
+        "label": "Unite.AI: Musk Discloses Tesla's Long-Term Anthropic Deal After Data Clash (Dec. 30, 2026)",
+        "url": "https://www.unite.ai/musk-discloses-teslas-long-term-anthropic-deal-after-data-clash/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/elonmusk/status/2138338069463912780",
+          "caption": "Elon Musk's Dec. 30, 2026 post on X disputing the New York Times report on Anthropic, SpaceX, and Tesla."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "To be clear, they did not cut us off, I cut them off.",
+          "attribution": "Elon Musk",
+          "role": "CEO, SpaceX and Tesla (via X, Dec. 30, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Key points in the SpaceX, Tesla, and Anthropic dispute (Tesla North; Unite.AI; X, Dec. 30, 2026)",
+          "headers": [
+            "Topic",
+            "Reported Allegation (NYT via press)",
+            "Elon Musk's Dec. 30 Statement"
+          ],
+          "rows": [
+            [
+              "Access cutoff",
+              "Access shut off after Anthropic complained in Nov. 2026",
+              "Musk paused Claude briefly over 'tainted data' IP dispute; restored in days"
+            ],
+            [
+              "Training data scale",
+              "One project targeted 1M Claude coding examples, stopped at 100,000",
+              "Grok trains on ~130 trillion tokens; any Claude coding examples irrelevant"
+            ],
+            [
+              "Current relationship",
+              "Anthropic declined comment; SpaceX and Tesla did not respond",
+              "Tesla signed a long-term Anthropic usage agreement; ties 'very positive'"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "SpaceX, Tesla, and Anthropic dispute timeline",
+          "items": [
+            {
+              "date": "2025-2026",
+              "title": "Reported Claude usage",
+              "detail": "NYT reports SpaceX engineers used Claude outputs for over a year while training Grok."
+            },
+            {
+              "date": "Nov 2026",
+              "title": "Access paused",
+              "detail": "Press reports cite Anthropic complaints; Musk says he ordered a brief pause over data ownership."
+            },
+            {
+              "date": "Late Dec",
+              "title": "Tesla long-term deal",
+              "detail": "Musk says Tesla signed a long-term usage agreement with Anthropic the week prior."
+            },
+            {
+              "date": "Dec 30",
+              "title": "Public rebuttal on X",
+              "detail": "Musk disputes the NYT framing and cites Grok's ~130 trillion token training corpus."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "us-navy-targets-180-silent-anvil-glide-torpedoes-for-unmanned-asw",
+    "title": "Navy Targets 180 Silent Anvil Glide Torpedoes for Unmanned ASW",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-30T20:28:00Z",
+    "updatedAt": "2026-12-30T20:28:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "NAVAIR's Silent Anvil program seeks a 250-lb SDB-sized standoff glide torpedo for drones and fighters, targeting an 18-month prototype demo and 180 rounds within three years.",
+    "image": "/images/us-navy-targets-180-silent-anvil-glide-torpedoes-for-unmanned-asw-ai.jpg",
+    "imageAlt": "Matte-gray uncrewed naval combat drone flying high above an ocean cloud deck at golden hour carrying a compact folding-wing glide munition",
+    "imageCredit": "Image: AI-generated illustration (Nano Banana) for AerospaceQuant",
+    "imagePrompt": "Sleek compact matte-gray uncrewed naval combat drone flying high above a deep blue ocean cloud deck at golden hour, carrying a streamlined compact folding-wing glide munition mounted under its wing, crisp aviation photography, realistic atmospheric haze, no text, no letters, no military insignia, no logos, no people",
+    "keyTakeaways": [
+      "NAVAIR's Precision Strike Weapons Program Office (PMX-201) is evaluating industry responses for the Silent Anvil Air-Launched Torpedo (SAA-LT), a compact 250-lb-class standoff glide ASW weapon.",
+      "Designed to match the GBU-39 Small Diameter Bomb form factor and BRU-61/A bomb rack, SAA-LT aims to let tactical fighters and uncrewed aircraft hunt submarines from 10,000 to 60,000 feet.",
+      "NAVAIR plans to use Naval Aviation Systems Consortium (NASC) Other Transaction Agreements for an 18-month prototype demonstration and about 180 prototype rounds within three years."
+    ],
+    "body": [
+      "The U.S. Navy is advancing plans for a compact, air-launched standoff glide torpedo designed to bring anti-submarine warfare (ASW) missions to tactical fighters and uncrewed aircraft, according to a Dec. 30, 2026 report by Naval News detailing Naval Air Systems Command (NAVAIR) requirements. Known as the Silent Anvil Air-Launched Torpedo (SAA-LT), the weapon is managed by NAVAIR's Precision Strike Weapons Program Office (PMX-201).",
+      "NAVAIR originally issued its Request for Information (RFI) on Aug. 25, 2026, held an industry day on Sept. 17, posted a final amendment on Sept. 28, and closed responses on Oct. 2, according to Naval News and DefenseScoop. The RFI outlines a 250-pound-class unpowered glide munition sized similarly to the GBU-39 Small Diameter Bomb and compatible with standard BRU-61/A bomb racks for both internal and external carriage.",
+      "Rather than prescribing a fixed range, NAVAIR asked industry to define maximum standoff glide distance across a template release envelope of 10,000 to 60,000 feet. The objective is to keep launching aircraft clear of coastal air defenses while flying quietly to a splash point before releasing an acoustically guided electric-propulsion torpedo. Requirements include carrier magazine compatibility, Universal Armament Interface compliance, Weapons System Open Architecture, in-flight target updates, and potential integration of a Small-Form-Factor Weapon Attritable Radio Multi-Mode software-defined radio for beyond-line-of-sight links.",
+      "NAVAIR is assessing two parallel acquisition paths: Option 1 covers a fully integrated end-to-end all-up round, including the acoustic sensor, warhead, command and control, electric propulsion, wing kit, radio, and guidance; Option 2 seeks an unpowered standoff wing kit engineered to carry a government-furnished 6.75-inch-diameter compact torpedo effector. DefenseScoop noted the RFI also leaves room for U.S. Air Force modifications.",
+      "To speed prototyping, NAVAIR is considering awarding one or more Other Transaction Agreements through the Naval Aviation Systems Consortium (NASC). The service wants an end-to-end prototype demonstration within 18 months of award, followed by an inventory of roughly 180 prototype all-up rounds within three years of a successful demo.",
+      "Compared with Boeing's High Altitude Anti-Submarine Warfare Weapon Capability (HAAWC), which adapts full-size Mark 54 lightweight torpedoes for large P-8A Poseidon maritime patrol aircraft, Silent Anvil's smaller envelope is tailored for carrier fighters and medium-altitude drones that cannot carry HAAWC. Readers can track major prime contractors and U.S. defense outlays on AerospaceQuant's Defense Primes dashboard."
+    ],
+    "sources": [
+      {
+        "label": "Naval News: US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery (Dec. 30, 2026)",
+        "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/"
+      },
+      {
+        "label": "DefenseScoop: Navy seeks to prototype air-launched torpedo system for Silent Anvil program (Aug. 25, 2026)",
+        "url": "https://defensescoop.com/2026/08/25/navy-air-launched-torpedo-silent-anvil-anti-submarine-warfare/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Silent Anvil Air-Launched Torpedo (SAA-LT) key parameters (NAVAIR RFI via Naval News and DefenseScoop)",
+          "headers": [
+            "Parameter",
+            "Requirement / Target"
+          ],
+          "rows": [
+            [
+              "Program office",
+              "NAVAIR Precision Strike Weapons Program Office (PMX-201)"
+            ],
+            [
+              "Weight & form factor",
+              "250-lb class; GBU-39 Small Diameter Bomb form factor; BRU-61/A rack"
+            ],
+            [
+              "Release envelope",
+              "Subsonic; 10,000 to 60,000 ft template altitude range"
+            ],
+            [
+              "Design options",
+              "Option 1: Integrated all-up round; Option 2: Wing kit for 6.75-in GFE torpedo"
+            ],
+            [
+              "Acquisition vehicle",
+              "Potential Naval Aviation Systems Consortium (NASC) OTAs"
+            ],
+            [
+              "Prototyping target",
+              "End-to-end demo within 18 months; ~180 prototype rounds within 3 years"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "maximize aerial flight endurance while minimizing aquatic immersion time",
+          "attribution": "NAVAIR PMX-201",
+          "role": "Silent Anvil RFI performance goal (via DefenseScoop, Aug. 25, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Silent Anvil (SAA-LT) acquisition milestones",
+          "items": [
+            {
+              "date": "Aug 25",
+              "title": "RFI released",
+              "detail": "NAVAIR PMX-201 issues sources-sought notice for SAA-LT."
+            },
+            {
+              "date": "Sep 17",
+              "title": "Industry day held",
+              "detail": "NAVAIR briefs prospective contractors on dual-option concepts."
+            },
+            {
+              "date": "Oct 2",
+              "title": "RFI responses closed",
+              "detail": "Follows Sept. 28 final amendment extending the Sept. 29 deadline."
+            },
+            {
+              "date": "Award + 18m",
+              "title": "Prototype demonstration",
+              "detail": "Target window for end-to-end flight and undersea demo."
+            },
+            {
+              "date": "Demo + 3y",
+              "title": "Initial prototype inventory",
+              "detail": "Target delivery of approximately 180 prototype all-up rounds."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "uss-hershel-woody-williams-stages-off-cuba-after-f-35a-strikes",
+    "title": "USS Hershel Woody Williams Stages Off Cuba After F-35A Strikes",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-30T20:27:00Z",
+    "updatedAt": "2026-12-30T20:27:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "The 785-foot Navy sea base USS Hershel Woody Williams was spotted near Cuba with Army 160th SOAR MH-60M and Marine UH-1Y helicopters as Washington readies evacuation options.",
+    "image": "/images/uss-hershel-woody-williams-stages-off-cuba-after-f-35a-strikes-ai.jpg",
+    "imageAlt": "Large gray naval expeditionary sea base warship with twin-engine military helicopters on its flat flight deck steaming across turquoise Caribbean waters",
+    "imageCredit": "Image: AI-generated illustration (Nano Banana) for AerospaceQuant",
+    "imagePrompt": "Massive gray naval expeditionary sea base warship with a wide flat flight deck carrying twin-engine military transport helicopters, steaming across turquoise Caribbean waters under a late-afternoon tropical sky with distant coastal haze on the horizon, photojournalistic maritime photography, no text, no hull numbers, no letters, no flags with text, no logos, no close-up people",
+    "keyTakeaways": [
+      "The War Zone reported Dec. 30 that the 785-foot Lewis B. Puller-class Expeditionary Sea Base USS Hershel 'Woody' Williams is deployed in SOUTHCOM waters near Cuba carrying Army 160th SOAR MH-60M and Marine UH-1Y helicopters.",
+      "Following Dec. 28 U.S. F-35A airstrikes on Havana warehouse facilities, Cuba severed diplomatic relations, though a U.S. State Department official told TWZ no departure deadline has been set.",
+      "The FAA narrowed its Cuba flight ban to Guantanamo Bay through 2 p.m. EST Dec. 30 as American Airlines resumed overflights to Jamaica, while USNS Comfort and USS Minneapolis-Saint Paul were also tracked nearby."
+    ],
+    "body": [
+      "The U.S. Navy's 785-foot Lewis B. Puller-class Expeditionary Sea Base USS Hershel 'Woody' Williams is operating in U.S. Southern Command waters near Cuba with special operations and Marine Corps helicopters embarked, giving the Pentagon a floating aviation hub for potential embassy evacuation or follow-on contingencies after Dec. 28 U.S. airstrikes on Havana, The War Zone reported on Dec. 30, 2026.",
+      "Hours after four U.S. F-35A Lightning II fighters dropped Small Diameter Bombs on warehouse buildings President Donald Trump said were tied to weaponized drone production, Cuban Foreign Minister Bruno Rodriguez severed diplomatic relations and ordered U.S. diplomats to leave. A State Department official told The War Zone on Dec. 29 that Havana had not yet issued a firm departure deadline and that Washington is prepared for every contingency.",
+      "Photos taken from the cruise ship Volendam on Dec. 24 showed USS Hershel 'Woody' Williams near Cuba's coast with U.S. Army 160th Special Operations Aviation Regiment (SOAR) MH-60M Black Hawks and U.S. Marine Corps UH-1Y Venom helicopters on its flight deck. According to maritime observer Scott Sanfilippo, the ship rounded eastern Cuba early on Dec. 25 and turned west before its tracking signal dropped out shortly after 6:00 a.m., roughly 56 miles from Guantanamo Bay. A U.S. Navy official confirmed the ship's SOUTHCOM deployment but declined to give its exact location.",
+      "Built to serve as a persistent afloat staging platform, Puller-class sea bases carry a crew of 44 Military Sealift Command civilians and 101 military personnel, with berthing for 250 to 350 embarked personnel. The ship's open flight deck and hangar bay can operate Ospreys, CH-47 and MH-47 Chinooks, CH-53E and CH-53K heavy-lift helicopters, and vertical or catapult-launched drones, while its lower mission deck supports small craft, medical spaces, and uncrewed maritime vehicles.",
+      "Open-source trackers also observed two other U.S. Navy ships in the region: the 1,000-bed hospital ship USNS Comfort, which carries 12 operating rooms and was scheduled to reach Panama on Dec. 31 on a planned humanitarian mission, and the Littoral Combat Ship USS Minneapolis-Saint Paul (LCS-21), normally assigned to Caribbean counter-narcotics patrols. Meanwhile, the FAA narrowed its post-strike flight ban on Dec. 29 to an area centered on Guantanamo Bay through 2 p.m. EST Dec. 30, allowing American Airlines to resume overflights of Cuba to Jamaica on Wednesday morning.",
+      "For earlier coverage of the airspace restrictions triggered by the Dec. 28 strikes, see AerospaceQuant's report on the FAA's Cuban airspace ban and our Defense Programs & Contracts desk."
+    ],
+    "sources": [
+      {
+        "label": "The War Zone: U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options (Dec. 30, 2026)",
+        "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "No deadline has been given. Commercial flights could well be resuming which would enable our personnel to depart, if needed. That said, we are prepared for every contingency.",
+          "attribution": "U.S. State Department official",
+          "role": "Statement to The War Zone (Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "U.S. Navy vessels observed near Cuba (The War Zone, Dec. 30, 2026)",
+          "headers": [
+            "Vessel",
+            "Class / Type",
+            "Key Capacity & Observed Role"
+          ],
+          "rows": [
+            [
+              "USS Hershel 'Woody' Williams",
+              "Lewis B. Puller-class ESB (785 ft)",
+              "44 MSC + 101 military crew; 250-350 capacity; MH-60M & UH-1Y embarked"
+            ],
+            [
+              "USNS Comfort",
+              "Mercy-class hospital ship",
+              "1,000 beds, 12 ORs; ~71 civilians + up to 1,200 medical/comms; slated for Panama Dec. 31"
+            ],
+            [
+              "USS Minneapolis-Saint Paul",
+              "Freedom-variant LCS (LCS-21)",
+              "Caribbean counter-illicit drug trafficking and multi-role surface presence"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Cuba maritime and airspace contingency timeline",
+          "items": [
+            {
+              "date": "Dec 24",
+              "title": "ESB sighted off Cuba",
+              "detail": "Cruise ship Volendam photographs USS Hershel 'Woody' Williams with MH-60M and UH-1Y helicopters."
+            },
+            {
+              "date": "Dec 25",
+              "title": "AIS signal drops near Guantanamo",
+              "detail": "Ship rounds eastern Cuba and turns west; tracking drops ~56 miles from Guantanamo Bay."
+            },
+            {
+              "date": "Dec 28",
+              "title": "F-35A strikes and FAA flight ban",
+              "detail": "Four F-35As strike Havana warehouses; Cuba severs ties; FAA bars U.S. flights."
+            },
+            {
+              "date": "Dec 29",
+              "title": "FAA narrows NOTAM",
+              "detail": "Havana airspace reopens; U.S. ban narrows to Guantanamo Bay area through 2 p.m. EST Dec. 30."
+            },
+            {
+              "date": "Dec 30",
+              "title": "Commercial overflights resume",
+              "detail": "American Airlines resumes Jamaica flights over Cuba as U.S. combat air patrols continue."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "lunar-outpost-picks-firefly-solux-vision-for-pegasus-moon-rover",
     "title": "Lunar Outpost Picks Firefly Solux Vision for Pegasus Moon Rover",
     "category": "Launch & Exploration",
@@ -36956,13 +37291,14 @@
     "image": "/images/2-05b-iceye-bid-for-avio-tests-italy-as-leonardo-eyes-29-9-stake-ai.jpg",
     "imageAlt": "Illustration: a slender rocket on a tropical launch pad",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "excerpt": "CONSOB paused its review of ICEYE's €41-a-share Avio offer document on Dec. 16 for up to 15 days to get more information, as Leonardo weighs lifting its stake to 29.9%.",
+    "excerpt": "CONSOB ordered the resumption of its review of ICEYE's €2.05B (€41-a-share) Avio tender offer effective Dec. 31, setting a Jan. 7, 2027 deadline for the offer document.",
     "keyTakeaways": [
       "Leonardo's board approved raising its stake in Avio from 18.04% to a maximum of 29.9% through market purchases or derivatives, said it will not launch a tender offer, and called ICEYE's interest in Avio a positive signal.",
       "ICEYE, through its Italian vehicle Iris 2 S.p.A., offered €41.00 a share in cash for all of Avio, up to €2,052,657,251 in total and a 21.3% premium, conditional on a 66.67% acceptance threshold and Italian golden power, French, UK, EU and CFIUS approvals.",
       "CONSOB suspended its review of the offer document on December 16 for up to 15 calendar days to obtain supplemental information, ICEYE said; separately, the government's golden power committee is reviewing the bid and Prime Minister Giorgia Meloni has said she does not agree with selling off strategic Italian companies."
     ],
     "body": [
+      "Update (Dec. 30, 2026): Italy's market regulator CONSOB has ordered the resumption of its review of ICEYE's €2.05 billion (€41-a-share) voluntary public tender offer for Avio, effective Dec. 31, 2026. In an Article 38 notice published Dec. 30 by Iris 2 S.p.A., ICEYE's Italian bidding vehicle, the offeror said the restarted review period will expire on Jan. 7, 2027, ending the pause CONSOB imposed on Dec. 16 to obtain supplemental information on the Dec. 7 offer document.",
       "Update (Dec 17): Italy's market regulator CONSOB has paused its review of ICEYE's offer document for Avio. In a notice dated Milan, December 16, ICEYE said CONSOB notified the suspension of the review period that day, for no more than 15 calendar days, \"in order to acquire certain supplemental information pursuant to Article 102, paragraph 4\" of Italy's consolidated finance law. ICEYE did not say what information was requested and called the pause \"a procedural step, in line with numerous public tender offers carried out in Italy,\" adding that the resumption of the review will be disclosed to the market. ICEYE's Italian vehicle Iris 2 S.p.A. filed the offer document with CONSOB on December 7. European Spaceflight reported on December 17 that CONSOB normally has 15 days to rule on an offer document and that the pause could push approval and publication of the offer into early 2027; only after approval can ICEYE publish full terms and open the acceptance period for Avio shareholders.",
       "The CONSOB review is separate from the government's golden power screening, which remains under way. Italy's industry ministry said industry minister Adolfo Urso discussed the ICEYE operation with French space minister Philippe Baptiste on December 14, citing the industrial interdependencies between the Vega and Ariane programs, and that the two agreed to keep a close dialogue on its strategic implications. Urso called Avio \"an essential industrial and technological capability for Italian and European space access,\" in the ministry's words. European Spaceflight also reported that ESA Director General Josef Aschbacher told a December 15 press conference that the agency has a right to be involved in discussions about Avio's ownership, pointing to the agreement under which Avio provides institutional Vega C launches.",
       "Leonardo's board of directors has approved increasing the Italian defense group's stake in rocket maker Avio from 18.04% of share capital to a maximum of 29.9%, through market purchases and/or derivative instruments, the company said in a statement issued in Rome on the evening of December 10, 2026. Leonardo said it does not intend to launch a public tender offer for Avio shares, that it views ICEYE's interest in Avio as a positive signal, and that it will assess the terms of ICEYE's offer over the coming weeks. It described Avio as an essential industrial asset, particularly in missile propulsion and access to space.",
@@ -36986,7 +37322,7 @@
         "url": "https://www.mimit.gov.it/it/notizie-stampa/italia-francia-urso-incontra-baptiste-insieme-per-rafforzare-lautonomia-strategica-europea-nello-spazio"
       },
       {
-        "label": "ICEYE: Avio tender offer page with dated updates (Nov. 17, Dec. 7, Dec. 16, 2026)",
+        "label": "ICEYE / Iris 2 S.p.A.: Avio tender offer page and Article 38 CONSOB resumption notice (Nov. 17, Dec. 7, Dec. 16, Dec. 30, 2026)",
         "url": "https://www.iceye.com/iceye-announces-an-all-cash-public-tender-offer-in-respect-of-all-ordinary-shares-of-avio-to-create-a-european-sovereign-space-and-defense-champion"
       },
       {
@@ -37012,7 +37348,7 @@
     ],
     "exhibits": [
       {
-        "after": 0,
+        "after": 1,
         "agenda": {
           "title": "ICEYE's Avio offer: regulatory steps so far",
           "items": [
@@ -37040,12 +37376,22 @@
               "date": "Dec 16",
               "title": "CONSOB suspends review",
               "detail": "For up to 15 calendar days to obtain supplemental information, per ICEYE."
+            },
+            {
+              "date": "Dec 30",
+              "title": "CONSOB orders review resumption",
+              "detail": "Iris 2 S.p.A. discloses CONSOB restarted the review period effective Dec. 31, 2026."
+            },
+            {
+              "date": "Jan 7",
+              "title": "CONSOB review deadline",
+              "detail": "Resumed offer-document review period expires Jan. 7, 2027, per Iris 2 S.p.A."
             }
           ]
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "table": {
           "caption": "ICEYE's offer for Avio and Leonardo's position (ICEYE Article 102 notice; Leonardo release)",
           "headers": [
@@ -37081,7 +37427,7 @@
         }
       },
       {
-        "after": 5,
+        "after": 6,
         "quote": {
           "text": "I do not agree with selling off strategic Italian companies.",
           "attribution": "Giorgia Meloni",
@@ -37089,7 +37435,7 @@
         }
       },
       {
-        "after": 6,
+        "after": 7,
         "quote": {
           "text": "We are ending the year with 87 satellites launched, and next year we want to increase that number to 150.",
           "attribution": "Rafal Modrzewski",
@@ -37097,7 +37443,7 @@
         }
       }
     ],
-    "updatedAt": "2026-12-17T07:20:00Z"
+    "updatedAt": "2026-12-30T20:26:00Z"
   },
   {
     "slug": "28-firm-terran-r-launches-for-amazon-leo-as-relativity-plans-second-cape-pad",
