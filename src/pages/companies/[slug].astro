@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import compData from '../../data/aerospace_companies.json';
+
+type CompanyRecord = (typeof compData.companies)[number];
+
+export function getStaticPaths() {
+  return compData.companies
+    .filter((c) => !c.hasSecProfile)
+    .map((company) => ({
+      params: { slug: company.slug },
+      props: { company },
+    }));
+}
+
+interface Props {
+  company: CompanyRecord;
+}
+
+const { company } = Astro.props;
+const peers = compData.companies
+  .filter((c) => c.slug !== company.slug && c.category === company.category)
+  .slice(0, 4);
+
+const pageTitle = `${company.name} Profile: Valuation, Flagship Programs & Aerospace Intelligence`;
+const pageDesc = `${company.name} (${company.category}, ${company.ownership}) dossier: ${company.revOrValLabel}, headquartered in ${company.hq}, flagship systems (${company.flagship}).`;
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: company.name,
+  description: company.summary,
+  foundingDate: company.founded ? String(company.founded) : undefined,
+  url: `${SITE_URL}/companies/${company.slug}/`,
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDesc} jsonLd={orgSchema}>
+  <div class="page-header">
+    <p class="eyebrow"><a href="/companies/">Aerospace &amp; Defense Companies</a> / {company.category} &middot; {company.country}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+      {company.ticker ? <span class="ticker-pill">{company.ticker}</span> : <span class="badge badge-amber">Private Company</span>}
+      <span class="badge badge-indigo">{company.category}</span>
+      {company.founded && <span class="badge badge-teal">Founded {company.founded}</span>}
+    </div>
+    <h1>{company.name} Intelligence Dossier</h1>
+    <p class="lead">{company.summary}</p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Scale / Market Benchmark</div>
+      <div class="kpi-value" style="font-size:1.25rem;color:var(--teal);">{company.revOrValLabel}</div>
+      <div class="kpi-sub">{company.ownership}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Est. Valuation / Market Cap</div>
+      <div class="kpi-value">
+        {company.valuationOrMcapB ? `$${company.valuationOrMcapB.toFixed(1)}B` : 'Undisclosed'}
+      </div>
+      <div class="kpi-sub">Public market / latest private round</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Est. Annual Revenue</div>
+      <div class="kpi-value" style="color:var(--indigo);">
+        {company.revenueB ? `$${company.revenueB >= 1 ? company.revenueB.toFixed(1) + 'B' : Math.round(company.revenueB * 1000) + 'M'}` : 'Pre-Scale / Private'}
+      </div>
+      <div class="kpi-sub">Latest reported / estimated run-rate</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Headquarters</div>
+      <div class="kpi-value" style="font-size:1.15rem;">{company.hq}</div>
+      <div class="kpi-sub">{company.country}</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Flagship Systems &amp; Capabilities</h2>
+      <p style="font-size:15px;font-weight:700;color:var(--ink);margin:0 0 10px;">{company.flagship}</p>
+      <p style="font-size:14.5px;color:var(--ink-secondary);margin:0 0 14px;">{company.summary}</p>
+      <div class="table-wrap">
+        <table>
+          <tbody>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Sector</td>
+              <td class="num">{company.category}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">Ownership</td>
+              <td class="num">{company.ownership}</td>
+            </tr>
+            <tr>
+              <td style="font-weight:700;color:var(--ink-muted);">JSON Data Feed</td>
+              <td class="num"><a href="/api/v1/companies.json">/api/v1/companies.json</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Related AerospaceQuant Databases</h2>
+      <ul style="margin:0;padding-left:20px;font-size:14.5px;color:var(--ink-secondary);">
+        <li style="margin-bottom:8px;"><a href="/companies/" style="font-weight:600;">Full 65-Company Aerospace, Space &amp; eVTOL Directory</a></li>
+        <li style="margin-bottom:8px;"><a href="/defense/" style="font-weight:600;">SEC EDGAR 10-K Defense Primes Scoreboard</a></li>
+        <li style="margin-bottom:8px;"><a href="/military-aircraft/" style="font-weight:600;">Top 60 Military Aircraft, Drones &amp; Missile Dossiers</a></li>
+        <li style="margin-bottom:8px;"><a href="/vehicles/" style="font-weight:600;">Orbital Launch Vehicle Spec &amp; $/kg Database</a></li>
+        <li style="margin-bottom:0;"><a href="/salaries/" style="font-weight:600;">50-State Aerospace Engineer &amp; Avionics Salaries</a></li>
+      </ul>
+    </div>
+  </div>
+
+  {peers.length > 0 && (
+    <>
+      <div class="section-head">
+        <h2>Other {company.category} Leaders</h2>
+        <a href="/companies/" class="section-link">All 65 Companies &rarr;</a>
+      </div>
+      <div class="grid-4">
+        {peers.map((p) => (
+          <a href={p.profileUrl} class="card" style="display:block;color:inherit;text-decoration:none;padding:14px 16px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              {p.ticker ? <span class="ticker-pill">{p.ticker}</span> : <span class="badge badge-amber">Private</span>}
+              <span class="mono" style="font-size:11.5px;color:var(--ink-muted);">{p.country}</span>
+            </div>
+            <div style="font-weight:700;font-size:14.5px;color:var(--ink);margin-bottom:3px;">{p.name}</div>
+            <div style="font-size:12.5px;color:var(--ink-muted);">{p.revOrValLabel}</div>
+          </a>
+        ))}
+      </div>
+    </>
+  )}
+</BaseLayout>

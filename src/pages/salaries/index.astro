@@ -1,0 +1,179 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import salData from '../../data/salaries.json';
+
+const states = salData.states;
+const nat = salData.national;
+const topPaying = [...states].sort((a, b) => b.engineerMedianUsd - a.engineerMedianUsd).slice(0, 5);
+const topEmploying = [...states].sort((a, b) => b.engineerEmployment - a.engineerEmployment).slice(0, 5);
+const regions = [...new Set(states.map((s) => s.region))].sort();
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: '50-State Aerospace Engineer (SOC 17-2011) & Avionics Technician (SOC 49-2091) Salaries',
+  description: `BLS OEWS median, mean, and 90th-percentile aerospace engineer and avionics technician pay and employment across all 50 U.S. states and DC (${nat.totalEngineerEmployment.toLocaleString()} engineers).`,
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/salaries.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="50-State Aerospace Engineer & Avionics Technician Salaries (BLS OEWS)"
+  description={`Compare Aerospace Engineer (SOC 17-2011) and Avionics Technician (SOC 49-2091) median pay ($${nat.engineerMedianUsd.toLocaleString()} national), 90th-percentile pay ($${nat.engineerP90Usd.toLocaleString()}), and employment hubs across all 50 U.S. states.`}
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow">U.S. Bureau of Labor Statistics (BLS OEWS) &middot; SOC 17-2011 &amp; 49-2091</p>
+    <h1>50-State Aerospace Engineer &amp; Avionics Salaries</h1>
+    <p class="lead">
+      Median, mean, and 90th-percentile annual compensation and employment hubs for Aerospace Engineers (SOC 17-2011) and Avionics Technicians (SOC 49-2091) across all 50 U.S. states and Washington, D.C. JSON API at <a href="/api/v1/salaries.json">/api/v1/salaries.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">National Engineer Median</div>
+      <div class="kpi-value" style="color:var(--teal);">${nat.engineerMedianUsd.toLocaleString()}</div>
+      <div class="kpi-sub">SOC 17-2011 weighted median</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">90th-Percentile Engineer</div>
+      <div class="kpi-value" style="color:var(--indigo);">${nat.engineerP90Usd.toLocaleString()}</div>
+      <div class="kpi-sub">Principal / staff aerospace roles</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total U.S. Employment</div>
+      <div class="kpi-value">{nat.totalEngineerEmployment.toLocaleString()}</div>
+      <div class="kpi-sub">Across 50 states + DC</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Avionics Tech Median</div>
+      <div class="kpi-value">${nat.avionicsMedianUsd.toLocaleString()}</div>
+      <div class="kpi-sub">SOC 49-2091 national benchmark</div>
+    </div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Top 5 Highest-Paying States (Median)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>State</th>
+              <th class="num">Median Pay</th>
+              <th class="num">90th Pct</th>
+              <th class="num">Jobs</th>
+            </tr>
+          </thead>
+          <tbody>
+            {topPaying.map((s) => (
+              <tr>
+                <td style="font-weight:700;">{s.state} ({s.code})</td>
+                <td class="num" style="color:var(--teal);font-weight:700;">${s.engineerMedianUsd.toLocaleString()}</td>
+                <td class="num">${s.engineerP90Usd.toLocaleString()}</td>
+                <td class="num">{s.engineerEmployment.toLocaleString()}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size:1.2rem;margin-bottom:10px;">Top 5 Aerospace Employment Hubs</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>State</th>
+              <th class="num">Engineers</th>
+              <th class="num">Median Pay</th>
+              <th>Primary Cluster</th>
+            </tr>
+          </thead>
+          <tbody>
+            {topEmploying.map((s) => (
+              <tr>
+                <td style="font-weight:700;">{s.state} ({s.code})</td>
+                <td class="num" style="color:var(--indigo);font-weight:700;">{s.engineerEmployment.toLocaleString()}</td>
+                <td class="num">${s.engineerMedianUsd.toLocaleString()}</td>
+                <td style="font-size:12.5px;color:var(--ink-secondary);">{s.topHub}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>All 50 States + DC Aerospace &amp; Avionics Salary Table</h2>
+    <a href="/api/v1/salaries.json" class="section-link">JSON Feed &rarr;</a>
+  </div>
+  <div class="filter-bar">
+    <input id="sal-search" type="search" placeholder="Search state or hub (California, Huntsville, Seattle, Space Coast, Texas, Wichita)..." />
+    <select id="sal-region">
+      <option value="">All U.S. Regions (51)</option>
+      {regions.map((r) => (
+        <option value={r}>{r}</option>
+      ))}
+    </select>
+  </div>
+  <div class="table-wrap">
+    <table id="sal-table">
+      <thead>
+        <tr>
+          <th>State</th>
+          <th>Region</th>
+          <th class="num">Engineers</th>
+          <th class="num">Eng. Median</th>
+          <th class="num">Eng. 90th Pct</th>
+          <th class="num">Avionics Med.</th>
+          <th>Primary Aerospace &amp; Defense Hub</th>
+        </tr>
+      </thead>
+      <tbody>
+        {states.map((s) => (
+          <tr
+            data-text={`${s.state} ${s.code} ${s.region} ${s.topHub}`.toLowerCase()}
+            data-region={s.region}
+          >
+            <td style="font-weight:700;">{s.state} <span class="mono" style="font-size:11px;color:var(--ink-muted);">({s.code})</span></td>
+            <td style="font-size:13px;">{s.region}</td>
+            <td class="num">{s.engineerEmployment.toLocaleString()}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);">${s.engineerMedianUsd.toLocaleString()}</td>
+            <td class="num" style="font-weight:700;">${s.engineerP90Usd.toLocaleString()}</td>
+            <td class="num">${s.avionicsMedianUsd.toLocaleString()}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{s.topHub}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('sal-search');
+    const rEl = document.getElementById('sal-region');
+    const rows = Array.from(document.querySelectorAll('#sal-table tbody tr'));
+
+    function filterSal() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const reg = rEl.value;
+      for (const r of rows) {
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const okR = !reg || r.dataset.region === reg;
+        r.style.display = okQ && okR ? '' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', filterSal);
+    rEl.addEventListener('change', filterSal);
+  </script>
+</BaseLayout>

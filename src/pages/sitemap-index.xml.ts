@@ -8,6 +8,7 @@ import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
 import archiveData from '../data/launch_archive.json';
 import aircraftData from '../data/military_aircraft.json';
+import compData from '../data/aerospace_companies.json';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -28,6 +29,8 @@ export const GET: APIRoute = () => {
     '/defense/financials/',
     '/military-aircraft/',
     '/defense-budgets/',
+    '/companies/',
+    '/salaries/',
     '/satellites/',
     '/iss/',
     '/asteroids/',
@@ -55,6 +58,10 @@ export const GET: APIRoute = () => {
     })),
     ...aircraftData.systems.map((s) => ({
       path: `/military-aircraft/${s.slug}/`,
+      lastmod: today,
+    })),
+    ...compData.companies.filter((c) => !c.hasSecProfile).map((c) => ({
+      path: `/companies/${c.slug}/`,
       lastmod: today,
     })),
     ...LAUNCH_VEHICLES.filter(v=>hasDeep("vehicles",v.slug)).map((v) => ({

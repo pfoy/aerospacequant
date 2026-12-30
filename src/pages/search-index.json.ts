@@ -9,6 +9,7 @@ import primesData from '../data/defense_primes.json';
 import { LAUNCH_VEHICLES } from '../data/launch_vehicles';
 import archiveData from '../data/launch_archive.json';
 import aircraftData from '../data/military_aircraft.json';
+import compData from '../data/aerospace_companies.json';
 
 export const GET: APIRoute = () => {
   const aliases = (ticker:string) => [ticker, ...issuerNames[ticker as keyof typeof issuerNames].split('|'), ...(ticker==='ECHO'?['SATS']:[])]
@@ -41,6 +42,14 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'Aerospace, Defense & Space Primes SEC 10-K Scoreboard', url: '/defense/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 defense and space primes.' },
     { type: 'Database', title: 'Military Aircraft, Drones & Missile Systems Database (Top 60)', url: '/military-aircraft/', excerpt: 'Unit cost, active fleet counts, prime contractors, range, and speed across 60 U.S. and allied fighters, bombers, drones, and missiles.' },
     { type: 'Tracker', title: 'Global Defense Budgets (Top 50 Countries) & U.S. DoD FY2020-FY2027', url: '/defense-budgets/', excerpt: 'Top 50 nations by military spending, NATO 2% GDP compliance, U.S. DoD budget by branch, and global aircraft carrier fleets.' },
+    { type: 'Directory', title: 'Global Aerospace, Defense, Space, Drone & eVTOL Companies (65 Leaders)', url: '/companies/', excerpt: '65 public and private aerospace leaders spanning SpaceX, Blue Origin, Anduril, Shield AI, Joby, Archer, and defense primes.' },
+    { type: 'Tracker', title: '50-State Aerospace Engineer & Avionics Technician Salaries (BLS OEWS)', url: '/salaries/', excerpt: 'Median, mean, and 90th-percentile aerospace engineer (SOC 17-2011) and avionics tech pay across all 50 states.' },
+    ...compData.companies.filter((c) => !c.hasSecProfile).map((c) => ({
+      type: 'Company',
+      title: `${c.name} (${c.category}) Intelligence Profile`,
+      url: `/companies/${c.slug}/`,
+      excerpt: `${c.ownership} (${c.country}): ${c.revOrValLabel}. Flagship: ${c.flagship}.`,
+    })),
     ...aircraftData.systems.map((s) => ({
       type: 'Military System',
       title: `${s.name} (${s.category}) Specs & Unit Cost`,

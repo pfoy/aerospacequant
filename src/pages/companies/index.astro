@@ -1,0 +1,154 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_NAME, SITE_URL } from '../../config';
+import compData from '../../data/aerospace_companies.json';
+
+const companies = compData.companies;
+const categories = compData.categories;
+const evtolCount = companies.filter((c) => c.category === 'eVTOL & AAM').length;
+const spaceCount = companies.filter((c) => c.category === 'Launch & Space').length;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'Global Aerospace, Defense, Space, Drone & eVTOL Company Directory (65 Leaders)',
+  description:
+    'Directory of 65 public and private aerospace, defense prime, orbital launch, satellite, defense AI/drone, and eVTOL leaders with SEC financials, valuations, and flagship programs.',
+  creator: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/companies.json`,
+  },
+};
+---
+
+<BaseLayout
+  title="Global Aerospace, Defense, Space, Drone & eVTOL Companies (65 Leaders)"
+  description="Track 65 public and private aerospace & defense leaders across Defense Primes (LMT, RTX, BA, GE, NOC), Launch & Space (SpaceX, Blue Origin, RKLB, ASTS, LUNR), Defense Tech (Anduril, Palantir, Shield AI), and eVTOL (Joby, Archer)."
+  jsonLd={schema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Public SEC EDGAR + Private Space, Defense Tech &amp; eVTOL Intelligence</p>
+    <h1>Global Aerospace, Defense &amp; Space Companies</h1>
+    <p class="lead">
+      {compData.companyCount} public and private leaders spanning U.S. defense primes, orbital launch, satellite constellations, autonomous defense tech, European primes, and eVTOL air mobility. Public JSON API at <a href="/api/v1/companies.json">/api/v1/companies.json</a>.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Tracked Companies</div>
+      <div class="kpi-value">{compData.companyCount}</div>
+      <div class="kpi-sub">{compData.secIssuerCount} SEC issuers + {compData.expandedDossierCount} dossiers</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Private Space &amp; Defense Tech</div>
+      <div class="kpi-value" style="color:var(--teal);">{compData.privateCount}</div>
+      <div class="kpi-sub">SpaceX, Blue Origin, Anduril, Shield AI</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Launch &amp; Space Leaders</div>
+      <div class="kpi-value" style="color:var(--indigo);">{spaceCount}</div>
+      <div class="kpi-sub">Rockets, stations, satcom, lunar</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">eVTOL &amp; Air Mobility</div>
+      <div class="kpi-value">{evtolCount}</div>
+      <div class="kpi-sub">Joby, Archer, BETA, Eve</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="co-search" type="search" placeholder="Search SpaceX, Anduril, Joby, Archer, Rocket Lab, Airbus, Rheinmetall, Shield AI..." />
+    <select id="co-cat">
+      <option value="">All Sectors ({compData.companyCount})</option>
+      {categories.map((cat) => (
+        <option value={cat}>{cat}</option>
+      ))}
+    </select>
+    <select id="co-own">
+      <option value="">All Ownership</option>
+      <option value="Public">Public</option>
+      <option value="Private">Private</option>
+    </select>
+  </div>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table id="co-table">
+      <thead>
+        <tr>
+          <th>Company</th>
+          <th>Sector</th>
+          <th>Ownership / Ticker</th>
+          <th>Country</th>
+          <th>Flagship Systems / Programs</th>
+          <th class="num">Scale / Valuation</th>
+        </tr>
+      </thead>
+      <tbody>
+        {companies.map((c) => (
+          <tr
+            data-text={`${c.name} ${c.ticker || ''} ${c.category} ${c.country} ${c.flagship} ${c.hq}`.toLowerCase()}
+            data-cat={c.category}
+            data-own={c.ownership.startsWith('Public') ? 'Public' : 'Private'}
+          >
+            <td>
+              <a href={c.profileUrl} style="font-weight:700;color:var(--ink);">{c.name}</a>
+              <div style="font-size:12px;color:var(--ink-muted);">{c.hq}</div>
+            </td>
+            <td><span class="badge badge-indigo">{c.category}</span></td>
+            <td>
+              {c.ticker ? (
+                <span class="ticker-pill">{c.ticker}</span>
+              ) : (
+                <span class="badge badge-amber">Private</span>
+              )}
+            </td>
+            <td class="mono" style="font-size:12.5px;">{c.country}</td>
+            <td style="font-size:13.5px;color:var(--ink-secondary);">{c.flagship}</td>
+            <td class="num" style="font-weight:700;color:var(--teal);white-space:nowrap;">{c.revOrValLabel}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <h3><a href="/defense/companies/" style="color:var(--ink);">SEC EDGAR 21-Issuer Quarterly Directory</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Direct SEC Form 10-Q/10-K filings, CIK lookup, and earnings calendar.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/defense/contracts/" style="color:var(--ink);">92,735 DoD Contract Obligations</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">Signed federal prime obligation totals by defense contractor and service branch.</p>
+    </div>
+    <div class="card">
+      <h3><a href="/salaries/" style="color:var(--ink);">50-State Aerospace Engineer Salaries</a></h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">BLS OEWS median and 90th-percentile pay across all 50 U.S. states and major aerospace hubs.</p>
+    </div>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('co-search');
+    const cEl = document.getElementById('co-cat');
+    const oEl = document.getElementById('co-own');
+    const rows = Array.from(document.querySelectorAll('#co-table tbody tr'));
+
+    function filterCos() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const cat = cEl.value;
+      const own = oEl.value;
+      for (const r of rows) {
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const okC = !cat || r.dataset.cat === cat;
+        const okO = !own || r.dataset.own === own;
+        r.style.display = okQ && okC && okO ? '' : 'none';
+      }
+    }
+
+    qEl.addEventListener('input', filterCos);
+    cEl.addEventListener('change', filterCos);
+    oEl.addEventListener('change', filterCos);
+  </script>
+</BaseLayout>
