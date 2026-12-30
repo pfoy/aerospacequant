@@ -1,5 +1,92 @@
 [
   {
+    "slug": "turkey-says-s-400s-have-left-the-country-clearing-f-35-hurdle",
+    "title": "Turkey Says Its $2.5B Russian S-400s Have Left the Country, Eyes F-35s",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-30",
+    "publishedAt": "2026-12-30T09:10:00Z",
+    "updatedAt": "2026-12-30T09:10:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Turkey",
+      "S-400",
+      "F-35",
+      "CAATSA",
+      "Lockheed Martin"
+    ],
+    "excerpt": "Turkey's defense ministry said Dec. 30 its Russian S-400 systems have left the country and notified Hegseth in writing, a key step toward lifting CAATSA sanctions and buying F-35s.",
+    "keyTakeaways": [
+      "Turkey's defense ministry said on Dec. 30 that its S-400 air and missile defense systems have left the country, and that Defense Minister Yasar Guler sent a letter on it to U.S. Secretary of War Pete Hegseth.",
+      "The ministry did not say where the systems went or on what terms, and promised more details at its weekly briefing on Dec. 31.",
+      "An F-35 sale still needs U.S. certification to Congress that Turkey no longer has the S-400s; six F-35s built for Turkey remain in storage in the United States."
+    ],
+    "body": [
+      "Turkey's Russian-made S-400 long-range air and missile defense systems have left the country, the Turkish Defense Ministry said in a statement on Wednesday, Dec. 30, 2026, removing the main obstacle that has kept Ankara out of the Lockheed Martin F-35 program since 2019, according to Al Jazeera and Türkiye Today.",
+      "\"The S-400 long-range air and missile defense systems have left our country, and a letter regarding the matter has been sent by our minister to the U.S. secretary of war,\" the ministry said, in Türkiye Today's translation. Türkiye Today reported that the letter went from Defense Minister Yasar Guler to Pete Hegseth.",
+      "The ministry did not disclose where the systems went or the terms of the transfer, and said more details would be given at its weekly press briefing on Thursday, Dec. 31. President Recep Tayyip Erdogan said in mid-December that Ankara had held talks with Indonesia over the systems, and Türkiye Today said he had confirmed discussions with both Indonesia and Russia. Al Jazeera noted that Russia's sign-off was required before any transfer.",
+      "The announcement follows the ministry's Dec. 24 statement that Turkey had begun giving up ownership of the S-400s. The ministry has said completing the transfer would let two processes move forward: lifting U.S. sanctions under the Countering America's Adversaries Through Sanctions Act (CAATSA) and removing the legal bar on Turkey buying F-35s.",
+      "Turkey signed a $2.5 billion deal with Russia for the S-400s in 2017 and took delivery in 2019. Washington removed Ankara from the F-35 program that year, and in December 2020 imposed CAATSA sanctions on Turkey's defense procurement agency, the Presidency of Defense Industries (SSB), and several officials. Congress passed legislation barring F-35 sales to Turkey while it held the S-400s.",
+      "Leaving Turkish territory is not the last step. Secretary of State Marco Rubio must still certify to Congress that Turkey no longer possesses the systems before an F-35 sale can go ahead, Al Jazeera reported. Six F-35s built for Turkey remain in storage in the United States, and because Turkish pilots left the training program in 2019, crews would likely need more training before taking delivery. Lockheed builds about 156 F-35s a year for all program partners and customers."
+    ],
+    "exhibits": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Turkey's S-400 dispute with Washington: key dates (sources: Al Jazeera, Türkiye Today)",
+          "headers": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "2017",
+              "Turkey signs $2.5B S-400 deal with Russia"
+            ],
+            [
+              "2019",
+              "S-400 deliveries; U.S. removes Turkey from F-35 program"
+            ],
+            [
+              "Dec. 2020",
+              "U.S. imposes CAATSA sanctions on Turkey's SSB and officials"
+            ],
+            [
+              "Mid-Dec. 2026",
+              "Erdogan says Ankara held talks with Indonesia over the systems"
+            ],
+            [
+              "Dec. 24, 2026",
+              "Defense ministry says S-400 ownership transfer has begun"
+            ],
+            [
+              "Dec. 30, 2026",
+              "Ministry says S-400s have left Turkey; Guler writes to Hegseth"
+            ],
+            [
+              "Next",
+              "Ministry briefing Dec. 31; U.S. certification to Congress needed for F-35 sale"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Al Jazeera: Turkiye says Russian-made S-400 missile systems have left the country",
+        "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country"
+      },
+      {
+        "label": "Türkiye Today: Türkiye removes S-400 systems, notifies US in writing",
+        "url": "https://www.turkiyetoday.com/nation/turkiye-removes-s-400-systems-notifies-us-in-writing-3235546"
+      }
+    ],
+    "imageAlt": "Illustration of mobile air defense missile launchers being loaded onto a cargo ship at a port",
+    "imagePrompt": "Editorial illustration, wide 16:9: large military truck-mounted surface-to-air missile launcher canisters being loaded onto a cargo ship at a Mediterranean port at dawn, cranes, overcast sky, unmarked vehicles",
+    "image": "/images/turkey-says-s-400s-have-left-the-country-clearing-f-35-hurdle-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "uk-offers-no-safeguards-against-spacex-starshield-restrictions",
     "title": "UK Holds No Guarantees Against Starshield Cuts Across 1,000 MoD Units",
     "category": "Satellites & Orbital Ops",
