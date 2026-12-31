@@ -1,5 +1,472 @@
 [
   {
+    "slug": "trump-signs-porcupine-act-cutting-taiwan-arms-review-to-15-days",
+    "title": "Trump Signs PORCUPINE Act Cutting Taiwan Arms Review to 15 Days",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T08:29:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/trump-signs-porcupine-act-cutting-taiwan-arms-review-to-15-days.jpg",
+    "imageAlt": "Republic of China Air Force F-16V fighter aircraft of the 4th Tactical Fighter Wing on the flight line in Taiwan",
+    "imageCredit": "Photo: Presidential Office of Taiwan / Wikimedia Commons (CC BY 2.0)",
+    "tags": [
+      "Taiwan",
+      "PORCUPINE Act",
+      "Foreign Military Sales",
+      "Arms Export Control Act",
+      "Congress",
+      "Indo-Pacific"
+    ],
+    "excerpt": "President Donald Trump signed the PORCUPINE Act on Dec. 30, cutting congressional arms-sale review for Taiwan from 30 days to 15 and easing allied third-party transfers.",
+    "keyTakeaways": [
+      "President Donald Trump signed the PORCUPINE Act (S. 1744) into law on Dec. 30, 2026, amending the U.S. Arms Export Control Act to give Taiwan NATO-plus export review treatment.",
+      "Qualifying U.S. arms sales and export licenses for Taiwan move from a 30-day to a 15-day congressional notification period alongside higher dollar notification thresholds.",
+      "The law permits allied transfers of certain integrated U.S.-origin defense components to Taiwan without prior presidential consent and gives the State Department 90 days to evaluate faster third-party approvals."
+    ],
+    "body": [
+      "U.S. President Donald Trump signed the PORCUPINE Act into law on Dec. 30, 2026, shortening congressional review timelines for qualifying U.S. arms sales to Taiwan from 30 days to 15 days and streamlining third-party transfers of American-made defense equipment from allied governments.",
+      "Formally titled the Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act (S. 1744), the statute amends the U.S. Arms Export Control Act to place Taiwan alongside NATO member states and NATO-plus partners Japan, South Korea, Australia, New Zealand, and Israel for specific export certification procedures. Qualifying Foreign Military Sales and defense export licenses for Taiwan now carry the shorter 15-day congressional notification window and higher dollar value thresholds applied to those treaty and security partners, according to Focus Taiwan and Lianhe Zaobao.",
+      "The legislation also changes rules governing allied re-exports of U.S. defense hardware. Foreign governments and international organizations may transfer certain U.S.-origin defense components already integrated into foreign military equipment to Taiwan without first obtaining presidential consent, provided existing statutory conditions are met. Within 90 days of enactment, the Secretary of State must assess the feasibility of establishing an expedited approval process for third-party defense transfers to Taiwan from NATO members, Japan, Australia, South Korea, New Zealand, and Israel.",
+      "Republican Senator Pete Ricketts and Democratic Senator Chris Coons introduced the bill in May 2025, while Representatives Rob Wittman, Don Davis, Ami Bera, and Ryan Mackenzie led companion efforts in the House. The Senate approved the measure by unanimous consent on Dec. 11, 2025, and the House cleared it by voice vote under suspension of the rules on Dec. 16, 2026, sending it to the White House before the congressional term closed.",
+      "Statutory language specifies that none of the act's provisions alter U.S. policy toward Taiwan under the Taiwan Relations Act, and the law's expedited authorities expire seven years after taking effect. Taiwan's representative office in Washington welcomed the House passage on Dec. 17, stating the changes would simplify procedures and accelerate deliveries. Readers can track U.S. defense prime contractors supplying Indo-Pacific deterrence programs on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key U.S. Arms Export Control Act changes for Taiwan under the PORCUPINE Act (sources: Focus Taiwan / CNA, Lianhe Zaobao, Dec. 31, 2026).",
+          "headers": [
+            "Export Procedure",
+            "Prior Standard Rule",
+            "PORCUPINE Act Rule"
+          ],
+          "rows": [
+            [
+              "Congressional notification window",
+              "30 days",
+              "15 days (NATO-plus parity)"
+            ],
+            [
+              "Peer classification",
+              "Non-NATO standard tier",
+              "Aligned with NATO, Japan, South Korea, Australia, NZ, Israel"
+            ],
+            [
+              "Integrated U.S. component re-exports",
+              "Prior presidential consent required",
+              "Permitted without prior consent if statutory conditions met"
+            ],
+            [
+              "Allied third-party transfer review",
+              "Case-by-case standard process",
+              "State Dept. feasibility assessment due within 90 days"
+            ],
+            [
+              "Statutory duration",
+              "N/A",
+              "Expires 7 years after taking effect"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "a partner ready and willing to provide for its own self-defense in the face of increasing aggression by Communist China.",
+          "attribution": "Sen. Pete Ricketts",
+          "role": "U.S. Senator (R-NE), co-sponsor of the PORCUPINE Act (via Focus Taiwan)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "PORCUPINE Act (S. 1744) legislative and implementation timeline",
+          "items": [
+            {
+              "date": "May 2025",
+              "title": "Bipartisan Senate introduction",
+              "detail": "Sens. Pete Ricketts and Chris Coons introduce S. 1744 in the Senate."
+            },
+            {
+              "date": "Dec 11, 2025",
+              "title": "Unanimous Senate passage",
+              "detail": "U.S. Senate approves the PORCUPINE Act by unanimous consent."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "House clears bill by voice vote",
+              "detail": "House passes S. 1744 under suspension of the rules."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Signed into law",
+              "detail": "President Donald Trump signs the PORCUPINE Act, White House announces."
+            },
+            {
+              "date": "Mar 30, 2027",
+              "title": "90-day State Department assessment due",
+              "detail": "Secretary of State must evaluate expedited allied third-party transfer approvals."
+            },
+            {
+              "date": "Dec 2033",
+              "title": "Seven-year sunset date",
+              "detail": "Expedited statutory provisions expire seven years after taking effect."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Focus Taiwan (CNA): Trump signs law to streamline arms sales to Taiwan",
+        "url": "https://focustaiwan.tw/politics/202612310005"
+      },
+      {
+        "label": "Lianhe Zaobao: Trump signs bill to speed up approval of arms sales to Taiwan",
+        "url": "https://www.zaobao.com.sg/en/news/china/trump-signs-bill-speed-approval-arms-sales-taiwan"
+      },
+      {
+        "label": "Radio Taiwan International: Trump signs PORCUPINE Act",
+        "url": "https://www.rti.org.tw/en/news?uid=3&pid=1060734"
+      }
+    ],
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:01.06_%E7%B8%BD%E7%B5%B1%E6%98%A5%E7%AF%80%E5%8B%97%E5%8B%89%E3%80%8C%E7%A9%BA%E8%BB%8D%E7%AC%AC%E5%9B%9B%E8%81%AF%E9%9A%8A%E3%80%8D%E6%9A%A8%E8%88%87%E9%87%8D%E8%A6%81%E5%B9%B9%E9%83%A8%E5%8F%8A%E5%AE%98%E5%85%B5%E4%BB%A3%E8%A1%A8%E6%9C%83%E9%A4%90_(52609493192).jpg"
+  },
+  {
+    "slug": "hughes-directors-warn-of-jupiter-3-rejection-in-1-38b-chapter-11-clash",
+    "title": "Hughes Directors Warn of Jupiter 3 Rejection in $1.38B Chapter 11 Clash",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T08:28:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "image": "/images/hughes-directors-warn-of-jupiter-3-rejection-in-1-38b-chapter-11-clash.jpg",
+    "imageAlt": "A large white parabolic satellite communications dish antenna illuminated against a dark night sky",
+    "imageCredit": "NASA/JPL-Caltech",
+    "tags": [
+      "Hughes Satellite Systems",
+      "EchoStar",
+      "Jupiter 3",
+      "Chapter 11",
+      "GEO Broadband",
+      "Satcom"
+    ],
+    "excerpt": "Hughes Satellite Systems' independent directors warned they would likely reject the $15.9M/month Jupiter 3 lease if forced, as EchoStar and noteholders file rival Chapter 11 plans.",
+    "keyTakeaways": [
+      "Hughes Satellite Systems' special committee of independent directors told the Texas bankruptcy court on Dec. 29 it would likely move to reject the Jupiter 3 satellite contract if EchoStar forces an immediate choice alongside its $79.6M payment demand.",
+      "Both EchoStar and an ad hoc noteholder group holding over 63.8% of secured notes and 84.0% of unsecured notes filed amended rival Chapter 11 plans on Dec. 29 ahead of a proposed Feb. 17, 2027 confirmation hearing.",
+      "The dueling plans diverge sharply on collateral value ($630M under EchoStar vs. $290M midpoint under noteholders) and whether to release estate claims against EchoStar estimated at up to $2.55B."
+    ],
+    "body": [
+      "Independent directors at Hughes Satellite Systems Corporation warned the U.S. Bankruptcy Court for the Southern District of Texas that they would likely move to reject the company's Jupiter 3 satellite service contract if parent EchoStar forces an immediate assumption decision alongside a $79.6 million payment demand, court filings ahead of the Dec. 30, 2026 hearing show.",
+      "EchoStar XXIV, an EchoStar affiliate that owns the high-throughput Jupiter 3 geostationary broadband satellite, demanded $79,595,000 covering $63,676,000 for August through November 2026 plus the December charge, and asked Judge Alfredo R. Perez to compel Hughes to assume or reject the contract within three business days of a ruling, according to Case No. 26-90739 filings tracked by ElevenFlo. Hughes' special committee of disinterested directors argued in Docket 1139 that rejecting the $15.9 million-a-month contract would eliminate recurring charges, while warning the court that the company's cash collateral budget assumes zero Jupiter 3 payments. Paying the full $79.6 million demand in the week ending Jan. 1, 2027 would cut projected domestic book cash from $194.0 million to roughly $114.4 million.",
+      "The satellite lease fight escalated alongside dueling amended Chapter 11 reorganization plans filed on Dec. 29, 2026 after Hughes allowed its exclusive plan-filing period to expire on Nov. 30, as Octus reported. Hughes entered Chapter 11 on Aug. 2, 2026 with at least $1.377 billion in identified third-party funded debt, comprising roughly $627 million in secured notes and $750 million in unsecured notes, excluding about $123 million of secured notes held by EchoStar and two intercompany loans.",
+      "EchoStar's amended plan (Docket 1131) values collateral at $630 million, issues $630 million in new 7.5% secured notes, contributes the Jupiter 3 satellite at closing or removes Hughes' net cash lease payments, lets EchoStar select the initial board, and releases estate claims against EchoStar except for actual fraud, willful misconduct, or gross negligence. By contrast, the ad hoc noteholder group's amended plan (Docket 1123) values collateral at a $290 million midpoint, preserves litigation claims against EchoStar backed by a bracketed $50 million litigation trust loan, and either allows EchoStar to buy the business for a bracketed $500 million plus cure costs or launches an immediate sale process.",
+      "The noteholder group disclosed holdings exceeding 63.8% of secured notes and 84.0% of unsecured notes, giving it potential blocking leverage in creditor classes that require two-thirds approval by dollar amount, while an analysis released by Hughes' independent directors estimated potential damages against EchoStar as high as $2.55 billion if liable. Both sides are converging on a proposed Feb. 17, 2027 confirmation hearing, with EchoStar agreeing to disclose definitive settlement terms by Jan. 28, 2027 and a proposed voting deadline on Feb. 4, 2027. Readers can track active orbital assets and satellite infrastructure on AerospaceQuant's Satellites Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "Hughes Projected Weekly Closing Domestic Book Cash ($M, No Jupiter 3 Payment)",
+          "categories": [
+            "Dec 18",
+            "Dec 25",
+            "Jan 1",
+            "Jan 8",
+            "Jan 15",
+            "Jan 22",
+            "Jan 29",
+            "Feb 5",
+            "Feb 12",
+            "Feb 19",
+            "Feb 26",
+            "Mar 5",
+            "Mar 12"
+          ],
+          "series": [
+            {
+              "name": "Closing Cash ($M)",
+              "data": [
+                200.5,
+                195.3,
+                194.0,
+                189.8,
+                193.6,
+                194.9,
+                196.1,
+                193.8,
+                200.3,
+                196.3,
+                198.8,
+                190.3,
+                195.3
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: U.S. Bankruptcy Court S.D. Tex., Case 26-90739, Dkt. 1050 (13-week updated cash collateral budget filed Dec. 18, 2026, via ElevenFlo). Budget excludes EchoStar XXIV's $79.6M Jupiter 3 demand."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Comparison of amended rival Chapter 11 plans filed Dec. 29, 2026 (sources: S.D. Tex. Case 26-90739 Dkts. 1123, 1124, 1131 via ElevenFlo; Octus).",
+          "headers": [
+            "Plan Term",
+            "Noteholder Group Plan (Dkt. 1123)",
+            "EchoStar Plan (Dkt. 1131)"
+          ],
+          "rows": [
+            [
+              "Jupiter 3 satellite",
+              "Hughes decides 3 days pre-effective date to keep, assign, or reject",
+              "EchoStar contributes satellite at closing or removes net cash payments"
+            ],
+            [
+              "Claims against EchoStar",
+              "Preserved in litigation trust (bracketed $50M trust loan)",
+              "Released (except actual fraud, willful misconduct, gross negligence)"
+            ],
+            [
+              "Collateral valuation",
+              "$290M midpoint ($190M to $390M preliminary range)",
+              "$630M (backed by $630M new 7.5% secured notes)"
+            ],
+            [
+              "Post-emergence control",
+              "EchoStar buyout option ($500M+ bracketed) or immediate sale",
+              "EchoStar selects initial board; existing holders take residual equity"
+            ],
+            [
+              "Trade claims",
+              "Paid in full up to $23M+ cap (less cure costs), else pro rata",
+              "100% cash with interest in 6 quarterly installments (or 80%/$25K early)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Hughes Satellite Systems Chapter 11 court calendar (S.D. Tex. Case 26-90739)",
+          "items": [
+            {
+              "date": "Aug 2, 2026",
+              "title": "Chapter 11 petition filed",
+              "detail": "Hughes Satellite Systems and 11 affiliates file with at least $1.377B in third-party funded debt."
+            },
+            {
+              "date": "Nov 30, 2026",
+              "title": "Plan exclusivity expires",
+              "detail": "Debtors allow exclusive plan-filing period to lapse, opening door to rival plans."
+            },
+            {
+              "date": "Dec 29-30, 2026",
+              "title": "Amended plans filed and omnibus hearing",
+              "detail": "Both sides file amended plans; court hears cash collateral, Jupiter 3, and disclosure statement motions."
+            },
+            {
+              "date": "Jan 19, 2027",
+              "title": "Proposed ongoing Jupiter 3 payment date",
+              "detail": "Under EchoStar's proposed order, missing payment deems the satellite contract rejected."
+            },
+            {
+              "date": "Jan 28, 2027",
+              "title": "Settlement disclosure deadline",
+              "detail": "Date by which EchoStar agreed to disclose definitive terms of any estate settlement."
+            },
+            {
+              "date": "Feb 4, 2027",
+              "title": "Proposed creditor voting deadline",
+              "detail": "EchoStar's proposed deadline for ballots, release opt-outs, and plan objections."
+            },
+            {
+              "date": "Feb 17, 2027",
+              "title": "Proposed confirmation hearing",
+              "detail": "Target court date for final disclosure statement approval and plan confirmation."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ElevenFlo Case Analysis: Hughes Satellite Systems Corporation (S.D. Tex. 26-90739, Dkts. 1050-1140)",
+        "url": "https://elevenflo.com/cases/hughes-satellite-systems-corporation-17912/analysis"
+      },
+      {
+        "label": "Octus: Hughes Abandons Exclusivity, Triggering Possible Dueling-Plan Confirmation Fight",
+        "url": "https://octus.com/resources/articles/hughes-abandons-exclusivity-triggering-possible-dueling-plan/"
+      },
+      {
+        "label": "Octus: EchoStar Plan Would Settle Hughes Litigation Claims via Transfer of J3 Satellite",
+        "url": "https://octus.com/resources/articles/echostar-plan-would-settle-hughes-litigation-claims-via-transfer-of-j3-satellite-to-debtors-maintain-echostar-control-over-company-secured-noteholders-would-receive-take-back-notes/"
+      }
+    ],
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA25137"
+  },
+  {
+    "slug": "kai-delivers-all-8-kf-21-fighters-in-99-days-cutting-cost-by-15-7-pct",
+    "title": "KAI Delivers All 8 KF-21 Fighters in 99 Days, Cutting Cost by 15.7%",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T08:27:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/kai-delivers-all-8-kf-21-fighters-in-99-days-cutting-cost-by-15-7-pct.jpg",
+    "imageAlt": "South Korean KAI KF-21 Boramae twin-engine supersonic fighter aircraft during flight testing",
+    "imageCredit": "Photo: Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:2024-09-25_KF-21_Boramae_001.jpg",
+    "tags": [
+      "KAI",
+      "KF-21 Boramae",
+      "South Korea",
+      "DAPA",
+      "LIG Defense & Aerospace",
+      "Fighter Jets"
+    ],
+    "excerpt": "Korea Aerospace Industries handed over its eighth production KF-21 fighter on Dec. 30, meeting its 2026 goal in 99 days while cutting development costs 15.7% to KRW 6.68T.",
+    "keyTakeaways": [
+      "Korea Aerospace Industries delivered the eighth mass-produced KF-21 Boramae fighter to the Republic of Korea Air Force on Dec. 30, 2026, completing 100% of its first-year delivery target 99 days after the Sept. 22 handover of jet No. 1.",
+      "A Dec. 15 cost settlement with South Korea's DAPA cut the final KF-21 system development contract by KRW 1.2425 trillion ($932M), or 15.7%, from KRW 7.921 trillion to KRW 6.6785 trillion ($5.01B).",
+      "On the same day, LIG Defense & Aerospace disclosed a KRW 116.3 billion contract with ADD through November 2033 to build an indigenous long-range air-to-air missile replacing Europe's MBDA Meteor on the KF-21."
+    ],
+    "body": [
+      "Korea Aerospace Industries (KAI) delivered the eighth mass-produced KF-21 Boramae fighter jet to the Republic of Korea Air Force on Dec. 30, 2026, completing 100% of its first-year production delivery schedule just 99 days after handing over the first operational aircraft on Sept. 22.",
+      "Announced by KAI on Dec. 31, the eighth delivery wraps up a milestone year in which the first production aircraft rolled out in March, received combat suitability certification in May, and formally completed system development in June, according to Korea IT Times and Seoulz. Production aircraft one and two reached the Air Force in September, followed by aircraft seven and eight in December. Under initial production contracts signed with South Korea's Defense Acquisition Program Administration (DAPA) in 2024 and 2025, KAI is scheduled to deliver all contracted initial-batch fighters by 2028.",
+      "KAI also disclosed significant development savings following a formal cost settlement with DAPA. Under a revised contract signed on Dec. 15, 2026, the final KF-21 system development value fell from KRW 7.921 trillion ($5.94 billion) to KRW 6.6785 trillion ($5.01 billion), a reduction of KRW 1.2425 trillion ($932 million), or 15.7% below the original ceiling. In parallel, KAI is conducting air-to-ground weapons testing under a December 2025 DAPA contract, with ground-attack capability slated to phase in from 2027 and finish testing in 2028.",
+      "Alongside the fighter handover, South Korea accelerated efforts to localize the KF-21's beyond-visual-range weapons suite to eliminate third-party export bottlenecks. In a Dec. 30 regulatory filing reported by ChosunBiz and Maeil Business Newspaper, LIG Defense & Aerospace (079550) announced a KRW 116.3 billion contract with the Agency for Defense Development (ADD) running through Nov. 30, 2033 to develop and integrate the complete long-range air-to-air guided missile, including its seeker, guidance and control unit, inertial navigation system, and data link.",
+      "The missile development and subsequent mass production effort carries a total program value of KRW 1.9 trillion and is designed to provide a domestic alternative to Europe's MBDA Meteor currently integrated on the KF-21, removing the need for separate European export approvals when pitching the jet abroad. Hanwha Aerospace ranked first in ADD's October evaluation for the missile's airframe and propulsion systems and is expected to sign its companion contract next. Readers can compare global defense prime programs and industrial metrics on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "KF-21 System Development Contract Value Before vs. After Cost Settlement (KRW Trillions)",
+          "categories": [
+            "Original DAPA Contract",
+            "Dec. 15 Settled Value"
+          ],
+          "series": [
+            {
+              "name": "Contract Value (KRW Trillion)",
+              "data": [
+                7.921,
+                6.6785
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: KAI / DAPA cost settlement signed Dec. 15, 2026 (via Korea IT Times and Seoulz, Dec. 31, 2026). Savings total KRW 1.2425 trillion ($932M), or 15.7%."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "KF-21 Boramae 2026 production, cost-settlement, and weapons contracts (sources: Korea IT Times, Seoulz, ChosunBiz, Maeil Business Newspaper, Dec. 30-31, 2026).",
+          "headers": [
+            "Contractor",
+            "Scope",
+            "Contract Value",
+            "Timeline",
+            "Contracting Agency"
+          ],
+          "rows": [
+            [
+              "KAI",
+              "KF-21 system development (revised settlement)",
+              "KRW 6.6785T ($5.01B; -15.7%)",
+              "Settled Dec. 15, 2026",
+              "DAPA"
+            ],
+            [
+              "KAI",
+              "Initial mass production batch (8 delivered in 2026)",
+              "2024-2025 initial production deals",
+              "Deliveries through 2028",
+              "DAPA"
+            ],
+            [
+              "LIG Defense & Aerospace",
+              "Long-range air-to-air missile completed system",
+              "KRW 116.3B (KRW 1.9T full program)",
+              "Dec. 30, 2026 to Nov. 30, 2033",
+              "ADD"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "The delivery of a fighter aircraft in perfect condition when our military needs it is just as important as developing the aircraft itself.",
+          "attribution": "Kim Jong-chool",
+          "role": "President and CEO, Korea Aerospace Industries (Dec. 31, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "KF-21 Boramae production and weapons integration roadmap",
+          "items": [
+            {
+              "date": "Dec 2015",
+              "title": "System development launched",
+              "detail": "KAI signs full-scale KF-21 development contract with DAPA."
+            },
+            {
+              "date": "Jul 2022",
+              "title": "Maiden flight completed",
+              "detail": "KF-21 prototype conducts first flight, beginning four-year flight-test campaign."
+            },
+            {
+              "date": "Mar - Jun 2026",
+              "title": "Rollout, certification, and development completion",
+              "detail": "First production jet rolls out (Mar), clears combat suitability (May), and finishes development (Jun)."
+            },
+            {
+              "date": "Sep 22 - Dec 30, 2026",
+              "title": "First 8 production jets delivered",
+              "detail": "KAI hands over all 8 jets scheduled for 2026 in 99 days; LIG D&A signs KRW 116.3B missile deal."
+            },
+            {
+              "date": "2027 - 2028",
+              "title": "Air-to-ground capability and initial batch completion",
+              "detail": "Air-to-ground weapons phase in from 2027; all initial production jets delivered by 2028."
+            },
+            {
+              "date": "Nov 30, 2033",
+              "title": "Indigenous long-range AAM completion",
+              "detail": "LIG D&A contract with ADD to replace European MBDA Meteor concludes."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Korea IT Times: KAI Completes Delivery of Eight KF-21 Boramae Fighters in First Year of Mass Production",
+        "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160720"
+      },
+      {
+        "label": "Seoulz: KAI delivers all 8 KF-21 fighters promised for 2026",
+        "url": "https://www.seoulz.com/news/kai-delivers-all-8-kf-21-fighters-promised-2026"
+      },
+      {
+        "label": "ChosunBiz: LIG D&A signs 116.3 billion won deal to develop long-range missile",
+        "url": "https://biz.chosun.com/en/en-industry/2026/12/30/MX6HMZOMXREMVGSXFAZA7RZO6M/"
+      },
+      {
+        "label": "Maeil Business Newspaper: KF-21's Korean Version of Meteor Development Gathers Pace",
+        "url": "https://www.mk.co.kr/en/business/12246099"
+      }
+    ]
+  },
+  {
     "slug": "hanwha-k9a2-automated-howitzer-clears-south-korea-combat-tests",
     "title": "Hanwha Aerospace K9A2 Clears Combat Tests, Cutting Crew to Three",
     "category": "Defense Programs & Contracts",
