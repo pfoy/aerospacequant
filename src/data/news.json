@@ -1,5 +1,400 @@
 [
   {
+    "slug": "rotor-act-mandates-ads-b-in-tracking-on-us-aircraft-by-2031",
+    "title": "ROTOR Act Mandates ADS-B In Tracking on U.S. Aircraft by 2031",
+    "category": "Space Business & Policy",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T17:28:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "tags": [
+      "FAA",
+      "ROTOR Act",
+      "H.R. 7613",
+      "ADS-B In",
+      "Aviation Safety",
+      "U.S. Army"
+    ],
+    "excerpt": "President Trump signed the ROTOR Act (H.R. 7613) into law, requiring ADS-B In collision-awareness receivers on commercial and military aircraft by Dec. 31, 2031.",
+    "keyTakeaways": [
+      "The White House confirmed on Dec. 31 that President Trump signed H.R. 7613, the bipartisan ROTOR Act, following a 413-9 House vote on Dec. 16.",
+      "Operators of larger commercial and military aircraft required to broadcast ADS-B Out must equip fleets with ADS-B In receivers by Dec. 31, 2031.",
+      "The law closes military training exemptions for ADS-B Out in congested airspace, orders nationwide helicopter route reviews, and creates an FAA-Pentagon coordination office."
+    ],
+    "body": [
+      "President Donald Trump signed the Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act into law, requiring U.S. commercial and military aircraft to carry cockpit proximity-tracking receivers by the end of 2031, the White House confirmed on December 31, 2026, according to Reuters via Insurance Journal. The bipartisan package (H.R. 7613), which combined the Senate ROTOR Act with the House Airspace Location and Enhanced Risk Transparency (ALERT) Act, passed the House on December 16 by a 413-9 vote after months of negotiations with families of the 67 people killed in the January 29, 2025 midair collision near Ronald Reagan Washington National Airport (DCA).",
+      "Under the enacted statute, operators of larger aircraft already required to broadcast position signals with Automatic Dependent Surveillance-Broadcast Out (ADS-B Out) must equip their fleets with integrated ADS-B In receivers by December 31, 2031, giving pilots direct traffic advisories and aural alerts of nearby aircraft. Although the Federal Aviation Administration has required nearly all airplanes to operate ADS-B Out since 2020, the U.S. Army Black Hawk helicopter (PAT25) involved in the 2025 collision with American Airlines Flight 5342 was not broadcasting ADS-B Out at the time of the crash.",
+      "National Transportation Safety Board investigators concluded in January 2026 that systemic FAA failures contributed to the DCA disaster and calculated that ADS-B In could have alerted the American Airlines crew nearly one minute before impact and the Army helicopter crew 48 seconds before impact. NTSB Chair Jennifer Homendy said the safety board had recommended an ADS-B In mandate for more than 20 years, and House Transportation and Infrastructure Ranking Member Rick Larsen noted that the NTSB's 50 safety recommendations served as the framework for the legislation.",
+      "The law tightens military airspace rules by requiring Department of Defense aircraft to use ADS-B on routine training flights and in congested domestic airspace while preserving narrow exceptions for sensitive national security missions. It also establishes a permanent FAA-Pentagon coordination office, accelerates deployment of next-generation Airborne Collision Avoidance System X (ACAS X) technology, updates air traffic controller training and separation standards, and mandates nationwide FAA safety reviews of helicopter routes near commercial airports.",
+      "Transportation Secretary Sean Duffy said the statute solidifies safety reforms needed to prevent future midair collisions and restore public confidence, while House Armed Services Chairman Mike Rogers and Ranking Member Adam Smith emphasized that the reforms align civilian and military visibility in shared U.S. airspace. Readers can follow related federal aerospace rules and defense aviation programs on AerospaceQuant's Defense Primes Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This critical legislation will make America's skies safer by modernizing collision prevention technology and strengthening aviation coordination to prevent further tragedies.",
+          "attribution": "Allison Schuster",
+          "role": "Spokeswoman, The White House"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Core statutory mandates of the ROTOR Act (H.R. 7613), as enacted in December 2026.",
+          "headers": [
+            "Provision",
+            "Affected Entities",
+            "Mandate / Deadline"
+          ],
+          "rows": [
+            [
+              "ADS-B In equipage",
+              "Commercial & military ADS-B Out fleets",
+              "Install and operate integrated ADS-B In receivers by Dec. 31, 2031"
+            ],
+            [
+              "Military ADS-B Out rule",
+              "Department of Defense aircraft",
+              "Mandatory on routine training flights and in congested airspace; sensitive missions exempt"
+            ],
+            [
+              "Collision avoidance",
+              "FAA & aircraft operators",
+              "Accelerate ACAS X deployment and update aircraft separation standards"
+            ],
+            [
+              "Airspace governance",
+              "FAA & Pentagon",
+              "Create joint FAA-Pentagon coordination office; review helicopter routes near commercial airports"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "ROTOR Act (H.R. 7613) Legislative and Implementation Timeline",
+          "items": [
+            {
+              "date": "Jan 29, 2025",
+              "title": "DCA midair collision",
+              "detail": "American Airlines Flight 5342 and U.S. Army Black Hawk PAT25 collide near Reagan National Airport, killing 67."
+            },
+            {
+              "date": "Jan 2026",
+              "title": "NTSB final findings",
+              "detail": "NTSB cites systemic FAA failures and calculates ADS-B In would have given 48 to nearly 60 seconds of warning."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "House clears H.R. 7613 (413-9)",
+              "detail": "Bipartisan ROTOR-ALERT compromise passes House and heads to the White House."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "White House confirms enactment",
+              "detail": "White House and DOT confirm President Trump signed the ROTOR Act into law."
+            },
+            {
+              "date": "Dec 31, 2031",
+              "title": "ADS-B In compliance deadline",
+              "detail": "Statutory deadline for covered commercial and military aircraft to equip with ADS-B In."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters (via Insurance Journal): Trump Signs Aviation Safety Bill Prompted by Fatal Air Collision (Dec. 31, 2026)",
+        "url": "https://www.insurancejournal.com/news/national/2026/12/31/897647.htm"
+      },
+      {
+        "label": "House Committee on Transportation & Infrastructure: House Sends ROTOR Act to be Signed into Law (Dec. 16, 2026)",
+        "url": "https://democrats-transportation.house.gov/news/press-releases/house-sends-rotor-act-to-be-signed-into-law"
+      }
+    ],
+    "image": "/images/rotor-act-mandates-ads-b-in-tracking-on-us-aircraft-by-2031.jpg",
+    "imageCredit": "NASA/David C. Bowman",
+    "imageCreditUrl": "https://images.nasa.gov/details/LRC-2024-H1_P_2040_AMP-0916",
+    "imageAlt": "NASA Langley researchers monitoring simulated aircraft traffic tracks and airspace separation displays on control-room monitors."
+  },
+  {
+    "slug": "supersonic-aviation-law-gives-faa-until-2028-to-end-mach-1-ban",
+    "title": "Supersonic Aviation Law Gives FAA Until 2028 to End Mach 1 Ban",
+    "category": "Space Business & Policy",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T17:27:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "tags": [
+      "FAA",
+      "NASA",
+      "X-59",
+      "Supersonic",
+      "S. 1759",
+      "Aviation Policy"
+    ],
+    "excerpt": "President Trump signed S. 1759 on Dec. 30, giving the FAA until Dec. 30, 2028 to issue a noise-based certification rule replacing the 1973 overland Mach 1 ban.",
+    "keyTakeaways": [
+      "President Trump signed S. 1759, the Supersonic Aviation Modernization Act, into law on Dec. 30, 2026 as part of a 103-bill White House signing package.",
+      "Section 2 gives the FAA two years (until Dec. 30, 2028) to issue a final noise-based certification rule for civil supersonic aircraft in consultation with NASA.",
+      "Takeoff and landing noise limits may not exceed current subsonic aircraft standards, while cruise sonic boom thresholds remain subject to FAA rulemaking and NASA acoustic research."
+    ],
+    "body": [
+      "President Donald Trump signed the Supersonic Aviation Modernization Act (S. 1759) into law on December 30, 2026, directing the Federal Aviation Administration to replace the 53-year-old blanket prohibition on civil supersonic flights over U.S. territory with a noise-based certification framework, according to the White House's December 30 signing statement and the engrossed bill text on GovInfo. Introduced by Senator Ted Budd of North Carolina, the measure cleared the Senate by unanimous consent on December 10 and passed the House four days later.",
+      "Under Section 2(a) of the statute, the FAA Administrator has not later than two years from enactment, or until December 30, 2028, to issue a final rule creating a noise-based certification standard for civil supersonic aircraft operations in the national airspace system. The United States has barred civil aircraft from exceeding Mach 1 over land without special authorization since April 1973 under 14 CFR 91.817 because of ground-level sonic boom disruption.",
+      "Section 2(b) requires the FAA to consult with the NASA Administrator while drafting the rule and caps acceptable takeoff and landing noise for authorized supersonic aircraft at levels no higher than those required for subsonic aircraft in operation as of enactment. Rather than setting a statutory decibel ceiling for en-route sonic booms, Congress instructed the FAA to establish a periodic review process that incorporates future advances in noise-reduction technology, sonic boom testing, and international regulatory changes.",
+      "The statute builds on a June 2025 presidential executive order instructing the FAA to revisit the overland Mach 1 restriction and follows the agency's initial regulatory proposal unveiled on June 30, 2026, according to Air Data News. A separate Department of Transportation proposal covering airport noise is expected in early 2027, while NASA continues acoustic community-response preparations around its Lockheed Martin-built X-59 quiet supersonic research aircraft, which completed its 50th flight in December 2026.",
+      "Until the FAA finalizes and implements the new certification rule, existing overland Mach 1 operating limits remain in force for commercial developers such as Boom Supersonic. Readers can follow NASA X-59 acoustic testing and federal aerospace rulemaking updates in AerospaceQuant's News Desk archive."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Statutory requirements of the Supersonic Aviation Modernization Act (S. 1759), signed Dec. 30, 2026.",
+          "headers": [
+            "Section",
+            "Requirement",
+            "Statutory Standard / Deadline"
+          ],
+          "rows": [
+            [
+              "Sec. 2(a)",
+              "Final certification rule",
+              "FAA must issue a final noise-based rule within 2 years (by Dec. 30, 2028)"
+            ],
+            [
+              "Sec. 2(b)(1)",
+              "Interagency consultation",
+              "FAA Administrator must consult with the NASA Administrator"
+            ],
+            [
+              "Sec. 2(b)(2)",
+              "Takeoff & landing noise",
+              "Noise levels must not exceed standards for current subsonic aircraft"
+            ],
+            [
+              "Sec. 2(b)(3)",
+              "Periodic standard updates",
+              "Establish recurring reviews reflecting sonic boom research and noise tech"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "U.S. Civil Supersonic Rulemaking Timeline",
+          "items": [
+            {
+              "date": "Apr 1973",
+              "title": "Overland Mach 1 ban enacted",
+              "detail": "FAA adopts 14 CFR 91.817 barring civil supersonic flight over U.S. land without special authorization."
+            },
+            {
+              "date": "Jun 2025",
+              "title": "White House executive order",
+              "detail": "Executive order directs the FAA to begin repealing the blanket overland supersonic restriction."
+            },
+            {
+              "date": "Jun 30, 2026",
+              "title": "Initial FAA regulatory proposal",
+              "detail": "FAA unveils its first regulatory proposal to transition from speed limits to noise-based certification."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "S. 1759 signed into law",
+              "detail": "President Trump signs the Supersonic Aviation Modernization Act after Senate (Dec 10) and House (Dec 14) passage."
+            },
+            {
+              "date": "Early 2027",
+              "title": "DOT airport noise proposal",
+              "detail": "Separate Department of Transportation rulemaking addressing supersonic airport noise expected."
+            },
+            {
+              "date": "Dec 30, 2028",
+              "title": "Statutory final rule deadline",
+              "detail": "FAA must issue its final noise-based civil supersonic certification standard under S. 1759."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The White House: President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes (Dec. 30, 2026)",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+      },
+      {
+        "label": "GovInfo: S. 1759 Engrossed in Senate, Supersonic Aviation Modernization Act (Dec. 10, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/html/BILLS-119s1759es.htm"
+      },
+      {
+        "label": "Air Data News: Trump signs law to end 53-year ban on overland supersonic flights (Dec. 31, 2026)",
+        "url": "https://www.airdatanews.com/trump-signs-law-to-end-53-year-ban-on-overland-supersonic-flights/"
+      }
+    ],
+    "image": "/images/supersonic-aviation-law-gives-faa-until-2028-to-end-mach-1-ban.jpg",
+    "imageCredit": "NASA/Carla Thomas",
+    "imageCreditUrl": "https://images.nasa.gov/details/AFRC2024-0008-116",
+    "imageAlt": "NASA acoustic engineers calibrating ground microphone equipment at Armstrong Flight Research Center ahead of X-59 quiet supersonic flight testing."
+  },
+  {
+    "slug": "chinas-shiyan-32-satellites-release-subsatellite-after-1-km-pass",
+    "title": "China's Shiyan-32 Satellites Release Subsatellite After 1-km Pass",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T17:26:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "tags": [
+      "China",
+      "Shiyan-32",
+      "RPO",
+      "LeoLabs",
+      "Space Domain Awareness",
+      "LEO"
+    ],
+    "excerpt": "Tracking data from LeoLabs and Integrity ISR shows China's Shiyan-32 02 and 03 closed within 1 km on Dec. 25 before three new objects, including likely subsatellite 90207, appeared.",
+    "keyTakeaways": [
+      "Shiyan-32 02 (NORAD 66378) and Shiyan-32 03 (NORAD 66379) closed to less than 1 km between 09:16 and 10:00 UTC on Dec. 25, 2026, blending on commercial tracking radars.",
+      "Beginning at 10:52 UTC on Dec. 25, the Joint Commercial Operations cell using LeoLabs data detected three new tracks (90206, 90207, and 90208); Integrity ISR assesses 90207 as a deliberately released subsatellite.",
+      "Shiyan-32 02 then executed a 20 to 25 m/s multi-axis departure burn into a 442 by 485 km orbit, opening separation from Shiyan-32 03 at roughly 1,500 km per day."
+    ],
+    "body": [
+      "Two Chinese experimental spacecraft, Shiyan-32 02 (NORAD 66378) and Shiyan-32 03 (NORAD 66379), closed to less than one kilometer of each other on December 25, 2026 before three previously untracked objects appeared nearby, according to a December 30 technical analysis by Virginia-based space intelligence firm Integrity ISR citing LeoLabs radar data and Joint Commercial Operations (JCO) cell reporting. Analysts concluded that orbital parameters point to an intentional subsatellite deployment rather than an accidental collision.",
+      "Between roughly 09:16 and 10:00 UTC on December 25, the two spacecraft approached so closely that commercial tracking sensors could not separate them, ending a 10-day formation-flying campaign that began on December 15. At 10:52 UTC, the JCO cell flagged multiple objects near the pair, which were subsequently tracked as uncorrelated objects 90206, 90207, and 90208. Orbital data from CelesTrak shows Shiyan-32 03 acted as the active maneuvering partner during the December 18-24 approach, making 0.1 to 0.2 km semi-major axis trims while Shiyan-32 02 remained passive.",
+      "Integrity ISR identified object 90207, orbiting at 446 by 451 km with a low area-to-mass ratio of 0.001 square meters per kilogram and a radar cross-section roughly one-tenth that of Shiyan-32 03, as the prime candidate for a deliberately released subsatellite. Object 90207 trailed Shiyan-32 03 by about 420 km as of December 29 and was opening at roughly 100 km per day, consistent with a spring or mechanism separation velocity of about 0.4 meters per second. Objects 90206 and 90208 showed high area-to-mass ratios of 0.6 and 0.5 square meters per kilogram and rapid orbital decay, consistent with lightweight deployment covers or adapters.",
+      "Later on December 25, Shiyan-32 02 initiated a large departure maneuver first observed at 19:09 UTC. By 13:58 UTC on December 26, the spacecraft had raised its semi-major axis by roughly 16 km into a 442 by 485 km orbit, increased eccentricity from 0.0004 to 0.0031, reduced inclination by 0.045 degrees, and shifted its right ascension of the ascending node by about 0.2 degrees relative to Shiyan-32 03. Integrity ISR estimated the multi-axis burn required roughly 9 m/s in-plane and 20 m/s out-of-plane delta-v, or 20 to 25 m/s total, opening separation from Shiyan-32 03 to about 9,500 km by December 29.",
+      "China launched the Shiyan-32 triplet aboard a sea-launched Long March 11 rocket in November 2025, with Shiyan-32 01 remaining inactive while 02 and 03 conducted earlier in-track close passes in January 2026 and a multi-step phasing sequence in November 2026 inside a Starlink-populated low-Earth orbit altitude band. Readers can monitor orbital altitudes and active space station telemetry on AerospaceQuant's Satellite Telemetry Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Orbital parameters of Shiyan-32 02, Shiyan-32 03, and newly tracked objects as of Dec. 29, 2026 (Integrity ISR / LeoLabs / JCO).",
+          "headers": [
+            "Object",
+            "Orbit (Perigee x Apogee)",
+            "AMR (LeoLabs)",
+            "Drift vs. SY-32 03",
+            "Assessment"
+          ],
+          "rows": [
+            [
+              "SY-32 02 (66378)",
+              "442 x 485 km",
+              "n/a",
+              "~9,500 km (+1,500 km/day)",
+              "Departed via 20-25 m/s burn"
+            ],
+            [
+              "SY-32 03 (66379)",
+              "445 x 450 km",
+              "n/a",
+              "Reference",
+              "No post-event orbit change"
+            ],
+            [
+              "90207",
+              "446 x 451 km",
+              "0.001 m2/kg",
+              "~420 km (+100 km/day)",
+              "Dense, low-drag likely subsatellite"
+            ],
+            [
+              "90208",
+              "437 x 446 km",
+              "0.5 m2/kg",
+              "~1,800 km (+1,200 km/day)",
+              "High-AMR decaying debris/adapter"
+            ],
+            [
+              "90206",
+              "432 x 444 km",
+              "0.6 m2/kg",
+              "~2,500 km (+1,500 km/day)",
+              "High-AMR fastest-decaying debris"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Separation From Shiyan-32 03 Four Days After Dec. 25 Rendezvous (km)",
+          "categories": [
+            "SY-32 02 (66378)",
+            "Object 90206 (Debris)",
+            "Object 90208 (Debris)",
+            "Object 90207 (Subsat)"
+          ],
+          "series": [
+            {
+              "name": "Distance From SY-32 03 (km)",
+              "data": [
+                9500,
+                2500,
+                1800,
+                420
+              ]
+            }
+          ],
+          "y_axis_format": "km",
+          "footnote": "Integrity ISR Integrity Flash Issue 160-1 (Dec. 30, 2026), citing Joint Commercial Operations (JCO) cell and LeoLabs tracking data as of Dec. 29, 2026."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Shiyan-32 02 and 03 Rendezvous Sequence (Dec. 2026)",
+          "items": [
+            {
+              "date": "Dec 15-24",
+              "title": "Matched-orbit formation flying",
+              "detail": "SY-32 02 and 03 hold matched orbits within +12 km to -45 km; SY-32 03 performs 0.1-0.2 km approach trims."
+            },
+            {
+              "date": "Dec 25 09:16Z",
+              "title": "Sub-1 km close pass",
+              "detail": "Satellites close within 1 km until ~10:00 UTC, temporarily blending on commercial tracking radars."
+            },
+            {
+              "date": "Dec 25 10:52Z",
+              "title": "Three new tracks detected",
+              "detail": "JCO cell using LeoLabs radar flags multiple headcount, later cataloged as 90206, 90207, and 90208."
+            },
+            {
+              "date": "Dec 25 19:09Z",
+              "title": "SY-32 02 departure burn",
+              "detail": "Multi-axis 20-25 m/s maneuver raises SY-32 02 semi-major axis by ~16 km into a 442 x 485 km orbit by Dec. 26."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Integrity ISR (Integrity Flash Issue 160-1): Shiyan-32 02 and 03 Release A Sub-Satellite Following a Christmas Day Rendezvous (Dec. 30, 2026)",
+        "url": "https://integrityflash.com/integrity-flash/issue-160-1/"
+      },
+      {
+        "label": "Integrity ISR (Integrity Flash Issue 158-1): China Shiyan-32 Satellites RPO in a Starlink-Dominated Corridor (Dec. 1, 2026)",
+        "url": "https://integrityflash.com/integrity-flash/issue-158-1/"
+      },
+      {
+        "label": "OrbitalRadar Satellite Catalog: Shiyan-32 (NORAD 66376) Orbital Record",
+        "url": "https://orbitalradar.com/satellite/66376"
+      }
+    ],
+    "image": "/images/chinas-shiyan-32-satellites-release-subsatellite-after-1-km-pass.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/s134e010062",
+    "imageAlt": "NASA view of Earth's illuminated horizon and atmospheric airglow at night from low-Earth orbit."
+  },
+  {
     "slug": "darpa-seeks-asteroid-mined-rocket-propellant-under-10000-per-kg",
     "title": "DARPA Seeks Asteroid-Mined Rocket Propellant at Under $10,000 a Kilogram",
     "category": "Space Business & Policy",
@@ -13831,7 +14226,7 @@
   },
   {
     "slug": "congress-clears-26-1b-nasa-bill-extending-iss-operations-through-2032",
-    "title": "Congress Clears $26.1B NASA Bill Extending ISS Operations Through 2032",
+    "title": "Trump Signs $26.1B NASA Bill Extending ISS Operations Through 2032",
     "category": "Space Business & Policy",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T07:55:00Z",
@@ -13849,13 +14244,14 @@
       "Moon Base",
       "Taiwan"
     ],
-    "excerpt": "Congress cleared the $26.07 billion FY2027 NASA Authorization Act (H.R. 7273) on Dec. 18, extending ISS operations through Sept. 2032 and mandating a lunar outpost.",
+    "excerpt": "President Trump signed the $26.07B FY2027 NASA Authorization Act (H.R. 7273) into law on Dec. 30, extending ISS operations through Sept. 2032 and mandating a lunar base.",
     "keyTakeaways": [
-      "The House passed H.R. 7273 by 413-10 on Dec. 16 (Clerk roll call 377) and the Senate cleared it by unanimous consent on Dec. 18, sending the first NASA authorization bill in nearly a decade to President Trump.",
+      "President Donald Trump signed H.R. 7273 into law on Dec. 30, 2026, per a Dec. 31 White House signing statement, after a 413-10 House vote (Dec. 16) and Senate unanimous consent (Dec. 18).",
       "Section 101 authorizes $26.072 billion for FY2027, including $8.926 billion for Exploration, $7.430 billion for Science, and $4.403 billion for Space Operations, though appropriators set actual funding.",
       "Sections 304 and 306 extend ISS operations and continuous U.S. human presence in LEO through Sept. 30, 2032, while Section 208 prioritizes initial Moon Base elements by Dec. 31, 2030."
     ],
     "body": [
+      "Update (Dec 31): President Donald Trump signed H.R. 7273, the NASA Authorization Act of 2026, into law on Wednesday, December 30, 2026, according to a December 31 White House signing statement covering seven enacted congressional bills. Presidential signature locks in the FY2027 $26.072 billion authorization ceiling, the statutory September 30, 2032 International Space Station extension, the December 31, 2030 lunar outpost target, and the 90-day clock for NASA, NOAA, and the State Department to begin civilian space engagement with Taiwan.",
       "Congress cleared the bipartisan NASA Authorization Act of 2026 (H.R. 7273) on December 18, 2026 when the U.S. Senate passed the enrolled bill by unanimous consent, sending the measure to President Donald Trump for signature after a 413-10 House vote on December 16, according to House Clerk roll call 377, the enrolled bill text on GovInfo, and SpacePolicyOnline.",
       "Section 101 of the enrolled statute authorizes $26,072,336,000 for NASA in fiscal year 2027, led by $8.926 billion for Exploration, $7.430 billion for Science, $4.403 billion for Space Operations, and $3.100 billion for Safety, Security, and Mission Services. SpacePolicyOnline noted that authorization acts set policy and funding ceilings rather than appropriating money, leaving NASA funded under a continuing resolution at FY2026 levels after Congress declined a White House request for an extra $2 billion for Artemis.",
       "In low Earth orbit, Sections 304 and 306 extend statutory International Space Station operations by two years from September 30, 2030 to at least September 30, 2032 and direct NASA to maintain a continuous U.S. human presence in LEO through that date, subject to a safety waiver by the NASA Administrator. The statute requires NASA to plan the transition from the ISS to commercially operated orbital stations without interrupting crewed presence or research.",
@@ -13943,6 +14339,10 @@
     ],
     "sources": [
       {
+        "label": "The White House: President Trump Signed 7 Congressional Bills Into Law (Dec. 31, 2026)",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/"
+      },
+      {
         "label": "GovInfo: H.R. 7273 Enrolled Bill Text, NASA Authorization Act of 2026",
         "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr7273enr/html/BILLS-119hr7273enr.htm"
       },
@@ -13958,7 +14358,8 @@
         "label": "Taiwan MOFA: Minister Lin welcomes US Congress passage of NASA Authorization Act (Dec. 20, 2026)",
         "url": "https://en.mofa.gov.tw/News_Content.aspx?n=1328&sms=273&s=123654"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-31T17:29:00Z"
   },
   {
     "slug": "taiwan-receives-first-two-seat-f-16d-block-70-as-11-of-66-jets-arrive",
