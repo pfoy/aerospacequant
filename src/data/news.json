@@ -1,5 +1,361 @@
 [
   {
+    "slug": "faa-orders-wing-crack-inspections-on-40-boeing-757-200s",
+    "title": "FAA Orders Wing-Crack Inspections on 40 Boeing 757-200 Airplanes",
+    "category": "Space Business & Policy",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T14:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "FAA",
+      "Boeing",
+      "757-200",
+      "Airworthiness Directive",
+      "Aviation Safety"
+    ],
+    "image": "/images/faa-orders-wing-crack-inspections-on-40-boeing-757-200s.jpg",
+    "imageAlt": "Scimitar blended winglet installed on a Boeing 757-200 wingtip",
+    "imageCredit": "4300streetcar / Wikimedia Commons (CC BY 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Scimitar_blended_winglet_on_Boeing_757-200_2.jpg",
+    "excerpt": "The FAA issued final rule AD 2026-26-02 effective Jan. 12, 2027, requiring eddy-current wing-skin inspections on 40 U.S. Boeing 757-200s after 13 crack reports.",
+    "keyTakeaways": [
+      "FAA Airworthiness Directive 2026-26-02 takes effect Jan. 12, 2027 for 40 U.S.-registered Boeing 757-200 airplanes modified under STC ST01518SE for scimitar blended winglets.",
+      "Thirteen crack findings around wing access panels 543BB and 643BB have been reported since September 2026 during voluntary open-hole inspections.",
+      "The FAA bypassed prior notice and comment after Boeing and Aviation Partners Boeing analysis found damaged structure could fail to sustain limit load."
+    ],
+    "body": [
+      "The Federal Aviation Administration published a final rule on Dec. 28, 2026 ordering urgent wing-skin crack inspections across 40 U.S.-registered Boeing 757-200 airplanes modified for scimitar blended winglets. Airworthiness Directive 2026-26-02 (Docket No. FAA-2026-15320) takes effect Jan. 12, 2027, with public comments accepted through Feb. 11, 2027.",
+      "The directive applies to Boeing Model 757-200 series aircraft modified under Supplemental Type Certificate ST01518SE and provisioned for Aviation Partners Boeing scimitar blended winglets, even if the winglets were later removed because the machined lower wing skin panels remain installed. Operators must review maintenance records or visually check for existing repairs and perform internal flat-bottom-hole high-frequency eddy current (HFEC) inspections at fastener holes around wing access panels 543BB on the left wing and 643BB on the right wing.",
+      "Thirteen crack findings in that area have been reported to the FAA since September 2026 during voluntary open-hole inspections conducted after an earlier directive, AD 2026-04-06 (issued Feb. 26, 2026), required external checks between wing stations 711.5 and 743.5. Because no existing mandatory inspection covers the inside of those fastener holes, the agency classified AD 2026-26-02 as an interim safety action that runs alongside rather than replacing AD 2026-04-06.",
+      "The FAA invoked Administrative Procedure Act good-cause authority (5 U.S.C. 553(b) and 553(d)) to adopt the rule immediately without a prior comment period. Preliminary engineering analysis by Boeing and Aviation Partners Boeing showed that the wing structure may not sustain design limit loads if cracks propagate, creating a risk of reduced structural integrity or partial wing loss leading to loss of control.",
+      "Operators must follow Aviation Partners Boeing Alert Service Letter APBSL757-0041 Rev A, dated Dec. 3, 2026, and obtain FAA-approved repair instructions before further flight if cracks or prior repairs are found. The FAA estimated baseline compliance at 22 work-hours ($1,870) per airplane, or $74,800 across the U.S. fleet, excluding on-condition repairs. Special flight permits are prohibited without an FAA-approved alternative method of compliance.",
+      "For Boeing, which reported $89.46 billion in FY2025 revenue and $2.23 billion in net income in its latest SEC 10-K filing, the directive adds targeted maintenance oversight on legacy narrowbody airframes modified with aftermarket wingtip hardware. Readers can track Boeing's financial profile and defense segment metrics on the AerospaceQuant Boeing prime page."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FAA Airworthiness Directive 2026-26-02 Compliance Summary",
+          "headers": [
+            "Parameter",
+            "Requirement / Figure"
+          ],
+          "rows": [
+            [
+              "Affected U.S. Fleet",
+              "40 Boeing Model 757-200 airplanes (STC ST01518SE)"
+            ],
+            [
+              "Inspection Target",
+              "Fastener holes at lower wing skin access panels 543BB & 643BB"
+            ],
+            [
+              "Reported Cracks",
+              "13 findings since September 2026 (voluntary open-hole HFEC)"
+            ],
+            [
+              "Baseline Cost Estimate",
+              "$1,870 per aircraft (22 hrs x $85/hr); $74,800 U.S. fleet"
+            ],
+            [
+              "Service Document",
+              "Aviation Partners Boeing APBSL757-0041 Rev A (Dec. 3, 2026)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Preliminary analysis by Boeing and Aviation Partners Boeing indicates that limit load cannot be sustained by the structure of the airplane due to the potential damage.",
+          "attribution": "Federal Aviation Administration",
+          "role": "AD 2026-26-02 Final Rule, Federal Register (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Boeing 757-200 Wing-Crack Regulatory Timeline",
+          "items": [
+            {
+              "date": "Feb 26, 2026",
+              "title": "AD 2026-04-06 Issued",
+              "detail": "FAA mandates external detailed and HFEC wing-skin inspections on 757-200/-300 aircraft."
+            },
+            {
+              "date": "Sep 2026",
+              "title": "Open-Hole Crack Findings Begin",
+              "detail": "Operators report 13 crack findings around access panels 543BB and 643BB during voluntary checks."
+            },
+            {
+              "date": "Dec 3, 2026",
+              "title": "Alert Service Letter Published",
+              "detail": "Aviation Partners Boeing issues APBSL757-0041 Rev A detailing internal HFEC inspections."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "AD 2026-26-02 Published",
+              "detail": "FAA publishes final rule in the Federal Register without prior notice and comment."
+            },
+            {
+              "date": "Jan 12, 2027",
+              "title": "Directive Takes Effect",
+              "detail": "Mandatory inspection compliance clocks start; comments remain open through Feb. 11, 2027."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register (AD 2026-26-02, Doc. 2026-26287)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes"
+      }
+    ]
+  },
+  {
+    "slug": "sikorsky-wins-293-2m-air-force-order-for-six-hh-60w-helicopters",
+    "title": "Sikorsky Wins $293.2M Air Force Order for Six HH-60W Helicopters",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T14:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Sikorsky",
+      "Lockheed Martin",
+      "HH-60W",
+      "U.S. Air Force",
+      "Combat Rescue"
+    ],
+    "image": "/images/sikorsky-wins-293-2m-air-force-order-for-six-hh-60w-helicopters.jpg",
+    "imageAlt": "U.S. Air Force HH-60W Jolly Green II combat rescue helicopter in flight",
+    "imageCredit": "U.S. Air Force / Air Force Historical Research Agency (Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:303rd_ERQS_HH-60W_Jolly_Green_II.jpg",
+    "excerpt": "The U.S. Air Force awarded Sikorsky a $293.2M Lot 6 modification for six HH-60W Jolly Green II rescue helicopters, lifting total contract value to $6.78B.",
+    "keyTakeaways": [
+      "Sikorsky received a $293.2 million undefinitized contract modification on Dec. 18 (announced Dec. 30) for six Lot 6 HH-60W Jolly Green II helicopters.",
+      "The award lifts the cumulative face value of the Air Force's 2014 combat rescue helicopter contract to $6.78 billion, with $60.3 million obligated at signing.",
+      "Work in Stratford, Connecticut runs through Oct. 30, 2028 as the Air Force expands its active 69-aircraft fleet toward a revised 91-helicopter target."
+    ],
+    "body": [
+      "The U.S. Air Force has ordered six additional HH-60W Jolly Green II combat rescue helicopters from Lockheed Martin subsidiary Sikorsky under a $293.2 million contract modification announced by the Pentagon on Dec. 30, 2026, according to reports from The Defense Post and The Defence Blog. Awarded on Dec. 18 by the Air Force Life Cycle Management Center, the unpriced, undefinitized action covers Lot 6 full-rate production aircraft along with systems engineering and program management support.",
+      "The modification increases the cumulative face value of the Air Force's combat rescue helicopter contract, first signed in 2014, to $6.78 billion from $6.48 billion. The service obligated $60.3 million at signing, comprising $36.3 million in fiscal 2025 and $24.0 million in fiscal 2026 aircraft procurement funds. Production will take place at Sikorsky's Stratford, Connecticut facility, with completion scheduled by Oct. 30, 2028.",
+      "The order reflects congressional intervention to keep HH-60W production running after the Air Force sought to cap purchases at 75 aircraft, down from its original 113-helicopter plan. Lawmakers added $100 million for extra airframes in fiscal 2026, and budget documents released in 2026 put the planned total at 91 aircraft, compared with 69 HH-60Ws in active inventory this year according to Air & Space Forces Association figures.",
+      "Demand for the platform has been underscored by recent combat recoveries and an expanded homeland mission. Two HH-60Ws flew into southwestern Iran on April 3, 2026 to recover a downed F-15E Strike Eagle pilot, taking small-arms fire after the pickup, and Air Force rescue crews recovered an F-16 pilot off Oman on Dec. 4. Four days after the April mission, the Air Force solicited industry proposals for laser-based infrared countermeasures, citing Northrop Grumman's CIRCM and Leonardo DRS's DAIRCM as candidates to supplement flares.",
+      "The HH-60W is now the Air Force's sole dedicated combat rescue helicopter following the Sept. 10, 2026 final operational flight of the California Air National Guard's last HH-60G Pave Hawk. The service also plans to allocate 26 HH-60Ws to the National Capital Region, where the 316th Wing activated the 5th Helicopter Squadron at Joint Base Andrews, Maryland in August 2026 to replace aging UH-1N Hueys on round-the-clock emergency airlift duties.",
+      "In its version of the annual defense policy bill, the Senate Armed Services Committee directed the Air Force to brief lawmakers on its combat search-and-rescue requirements by the end of March 2027 before making further force-structure changes. Readers can review Lockheed Martin's $75.05 billion FY2025 revenue and defense backlog data on the AerospaceQuant Lockheed Martin prime page."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "USAF HH-60W Jolly Green II Lot 6 Contract Modification",
+          "headers": [
+            "Contract Field",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Prime Contractor",
+              "Sikorsky Aircraft Corp. (Lockheed Martin)"
+            ],
+            [
+              "Modification Value",
+              "$293.2 million (unpriced, undefinitized)"
+            ],
+            [
+              "Cumulative Contract Value",
+              "$6.78 billion (up from $6.48 billion)"
+            ],
+            [
+              "Funds Obligated at Signing",
+              "$60.3 million ($36.3M FY25 + $24.0M FY26)"
+            ],
+            [
+              "Location & Completion",
+              "Stratford, Connecticut; Oct. 30, 2028"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "U.S. Air Force HH-60W Fleet Targets vs. Active Inventory",
+          "categories": [
+            "Original USAF Plan",
+            "Revised 2026 Plan",
+            "Proposed USAF Cap",
+            "Active Inventory (2026)",
+            "NCR Huey Replacement"
+          ],
+          "series": [
+            {
+              "name": "Helicopters",
+              "data": [
+                113,
+                91,
+                75,
+                69,
+                26
+              ]
+            }
+          ],
+          "footnote": "Sources: Air & Space Forces Association (2026 inventory) and USAF budget documents reported by The Defence Blog and The Defense Post (Dec. 31, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The crew sustained minor injury, and they are going to be fine.",
+          "attribution": "Gen. Dan Caine",
+          "role": "Chairman of the Joint Chiefs of Staff, following the April 3, 2026 F-15E pilot rescue"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/sikorsky-hh-60w-rescue-helicopters/"
+      },
+      {
+        "label": "The Defence Blog",
+        "url": "https://defence-blog.com/u-s-air-force-buys-more-rescue-helicopters-used-in-iran-mission/"
+      },
+      {
+        "label": "U.S. Department of War (Contracts for Dec. 30, 2026)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "lithuania-receives-first-polish-piorun-systems-under-120m-euro-deal",
+    "title": "Lithuania Receives First Polish Piorun Systems Under €120M Deal",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T14:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Lithuania",
+      "Poland",
+      "MESKO",
+      "Piorun",
+      "Air Defense",
+      "EU SAFE"
+    ],
+    "image": "/images/lithuania-receives-first-polish-piorun-systems-under-120m-euro-deal.jpg",
+    "imageAlt": "Piorun shoulder-fired very short-range air defense missile launcher",
+    "imageCredit": "Forsvarsmateriell / Wikimedia Commons (Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Piorun_NOR.jpg",
+    "excerpt": "Lithuania took delivery of its first Polish-made Piorun MANPADS on Dec. 30, less than four weeks after signing a €120M ($127.2M) EU SAFE joint-procurement contract.",
+    "keyTakeaways": [
+      "Lithuania's Ministry of National Defence confirmed on Dec. 30 that the first MESKO Piorun air defense systems arrived less than a month after the Dec. 4 contract signing.",
+      "The €120 million ($127.2 million) deal is part of a five-nation EDIRPA framework exceeding PLN 8 billion ($1.91 billion) net, backed by the EU SAFE loan program.",
+      "State defense group PGZ committed PLN 368.75 million ($88 million) on Dec. 4 to expand MESKO's output of Piorun and Piorun 2 to 2,500 units per year."
+    ],
+    "body": [
+      "Lithuania has received its first Polish-made Piorun shoulder-fired air defense systems, less than four weeks after signing the executive contract for them, the Lithuanian Ministry of National Defence announced on Dec. 30, 2026, according to Lithuanian public broadcaster LRT and The Defense Post. The contract is valued at roughly €120 million ($127.2 million), though neither Vilnius nor manufacturer MESKO disclosed the exact number of launchers and missiles for operational security reasons.",
+      "Built by Polish defense firm MESKO S.A., part of state-owned Polska Grupa Zbrojeniowa (PGZ), Piorun is a very short-range air defense (VSHORAD) system designed to engage low-flying aircraft, helicopters, drones, and cruise missiles. Lithuanian Defense Minister Robertas Kaunas told LRT that rapid delivery was as critical as the capability itself, noting that the systems answer an immediate air defense requirement along NATO's eastern flank.",
+      "Lithuania's order and a parallel contract for the Netherlands were signed on Dec. 4, 2026 between Poland's Armament Agency and MESKO, marking the first foreign executive agreements under the five-nation EDIRPA VSHORAD consortium. The consortium comprises Poland as lead nation and procurement agent, alongside Lithuania, Latvia, Norway, and the Netherlands, which joined via a Nov. 23 contract appendix.",
+      "Signed on Aug. 24, 2026, the multinational framework agreement exceeds PLN 8 billion ($1.91 billion) net and is financed through the European Union's Security Action for Europe (SAFE) defense loan mechanism. More than 80% of the launchers and missiles under the framework are earmarked for the Polish Armed Forces, which signed their own executive contract in September for deliveries spanning 2026 through 2030.",
+      "To meet surging allied demand, PGZ signed a PLN 368.75 million ($88 million) investment agreement with MESKO on Dec. 4 to expand manufacturing capacity for both the current Piorun and the next-generation Piorun 2 to 2,500 units annually. Both the Lithuanian and Dutch executive agreements include training and logistics packages alongside missile and launcher deliveries through 2030.",
+      "The accelerated European MANPADS rollout parallels wider NATO short-range air defense replenishment alongside U.S.-led Stinger and Patriot industrial expansions. Readers can compare European and U.S. defense prime backlogs and contract trends on the AerospaceQuant defense tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "EDIRPA / EU SAFE Piorun Joint Procurement Breakdown",
+          "headers": [
+            "Program Component",
+            "Value / Scope"
+          ],
+          "rows": [
+            [
+              "Multinational Framework",
+              ">PLN 8 billion ($1.91B) net; 5 nations (PL, LT, LV, NO, NL)"
+            ],
+            [
+              "Lithuania Executive Deal",
+              "~€120 million ($127.2M); first systems delivered Dec. 30, 2026"
+            ],
+            [
+              "Poland National Share",
+              ">80% of ordered launchers and missiles (2026-2030 deliveries)"
+            ],
+            [
+              "PGZ Capacity Expansion",
+              "PLN 368.75 million ($88M) to scale MESKO to 2,500 units/year"
+            ],
+            [
+              "Financing Mechanism",
+              "European Union SAFE defense loan instrument"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The signing of the executive contracts for Lithuania and the Netherlands demonstrates that joint European procurement can rapidly translate into tangible defense capabilities.",
+          "attribution": "Adam Leszkiewicz",
+          "role": "President of the Management Board, PGZ"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Piorun Joint Procurement & Delivery Milestones",
+          "items": [
+            {
+              "date": "Aug 24, 2026",
+              "title": "Framework Signed",
+              "detail": "Poland, Lithuania, Latvia, and Norway sign >PLN 8B EDIRPA VSHORAD framework."
+            },
+            {
+              "date": "Sep 2026",
+              "title": "Poland Executive Contract",
+              "detail": "Polish Armed Forces sign national delivery contract covering 2026-2030."
+            },
+            {
+              "date": "Nov 23, 2026",
+              "title": "Netherlands Joins Consortium",
+              "detail": "Appendix signed at MESKO headquarters adding the Royal Netherlands Army."
+            },
+            {
+              "date": "Dec 4, 2026",
+              "title": "Lithuania & Dutch Deals + Expansion",
+              "detail": "Executive contracts signed; PGZ commits PLN 368.75M to lift output to 2,500/yr."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "First Delivery to Lithuania",
+              "detail": "Lithuanian MoD confirms arrival of initial Piorun systems less than four weeks after signing."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "LRT (Lithuanian Public Broadcaster)",
+        "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3160285/kam-lietuvoje-pirmosios-piorun-oro-gynybos-sistemos"
+      },
+      {
+        "label": "MESKO S.A. Official Release",
+        "url": "https://mesko.com.pl/en/news/piorun-manpads-will-protect-lithuania-and-the-netherlands-further-executive-agre"
+      },
+      {
+        "label": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/lithuania-piorun-air-defense-systems/"
+      }
+    ]
+  },
+  {
     "slug": "raytheon-wins-548-5m-navy-contract-for-12-growler-jammer-shipsets",
     "title": "Raytheon Wins $548.5M Navy Order for 12 Growler Jammer Shipsets",
     "category": "Defense Programs & Contracts",
@@ -2540,7 +2896,7 @@
     "category": "Defense Programs & Contracts",
     "date": "2026-12-30",
     "publishedAt": "2026-12-30T17:27:00Z",
-    "updatedAt": "2026-12-30T17:27:00Z",
+    "updatedAt": "2026-12-31T14:29:00Z",
     "author": "AerospaceQuant Defense Desk",
     "readTime": "4 min read",
     "tags": [
@@ -2558,6 +2914,7 @@
       "The filing followed four days after TUSAŞ's Dec. 24 maiden flight of KAAN-1, the first production-representative prototype of Türkiye's fifth-generation fighter."
     ],
     "body": [
+      "Update (Dec 31, 2026): Two days after disclosing the $549.3 million TUSAŞ avionics package, ASELSAN reported a separate $274.39 million ($274,390,000) guided munitions contract with Turkey's Presidency of Defense Industries (SSB) in a Dec. 30 filing on the Public Disclosure Platform (KAP), bringing its two-day disclosed order intake to $823.7 million. The filing did not specify munition types, quantities, or delivery dates, but noted that the procurement agency accounted for 31.8% of ASELSAN's net sales and 36.8% of its trade receivables in the company's latest published financial statements.",
       "Turkish defense electronics prime ASELSAN disclosed on Dec. 28, 2026, via Türkiye's Public Disclosure Platform (KAP) that it signed serial production contracts worth $549.3 million ($549,294,621) with Turkish Aerospace Industries (TUSAŞ), according to reports from TurDef and Defense Mirror. The agreements cover mass production of airborne electronic suites across seven categories: avionics, communications, radar, electro-optical, electronic warfare, navigation, and guidance systems.",
       "The filing marks a formal shift toward serial manufacturing compared with earlier development awards between the two companies. On Dec. 18, 2024, ASELSAN disclosed contracts covering the exact same seven aircraft payload categories in the same order, activating an initial $329 million tranche with deliveries running from 2024 through 2028. In November 2025, the two firms signed an additional $101.76 million avionics procurement contract.",
       "Together, the three disclosed agreements since December 2024 total roughly $980 million in airborne electronics orders from TUSAŞ to ASELSAN. In its Dec. 28 filing, ASELSAN did not identify the specific recipient aircraft, unit quantities, value split across the seven system categories, or delivery timelines, and did not state whether the new serial production awards build directly on systems developed under the 2024 package.",
@@ -2633,6 +2990,14 @@
       {
         "label": "Defense Mirror: ASELSAN, TUSAŞ Sign $549M Serial Production Deals for Aircraft Systems (Dec. 2026)",
         "url": "https://defensemirror.com/news/42625"
+      },
+      {
+        "label": "KAP Public Disclosure Platform (Filing 1719019)",
+        "url": "https://www.kap.org.tr/tr/Bildirim/1719019"
+      },
+      {
+        "label": "The Defense Post",
+        "url": "https://thedefensepost.com/2026/12/31/turkey-guided-munitions-aselsan/"
       }
     ],
     "image": "/images/aselsan-signs-549-3m-serial-production-avionics-deals-with-tusas-ai.jpg",
