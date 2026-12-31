@@ -1,5 +1,96 @@
 [
   {
+    "slug": "darpa-seeks-asteroid-mined-rocket-propellant-under-10000-per-kg",
+    "title": "DARPA Seeks Asteroid-Mined Rocket Propellant at Under $10,000 a Kilogram",
+    "category": "Space Business & Policy",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T17:16:00Z",
+    "updatedAt": "2026-12-31T17:16:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "DARPA",
+      "ISRU",
+      "Asteroids",
+      "Propellant Depots",
+      "Space Resources",
+      "AstroForge"
+    ],
+    "excerpt": "A DARPA request for information asks for concepts to turn near-Earth asteroid material into storable propellant, with a path to under $10,000 per kilogram. Responses are due Jan. 11.",
+    "keyTakeaways": [
+      "DARPA notice DARPA-SN-27-23, posted on SAM.gov on Dec. 14, seeks quantitative information on technologies for a small, rapid demonstration of asteroid-based ISRU to produce storable propellant. Responses are due Jan. 11, 2027.",
+      "Concepts must show a credible path to production at less than $10,000 per kilogram at the point of need. DARPA expects that ceiling to fall as launch costs come down.",
+      "Program manager Hunter Martin told Military Times the agency has seen a lot of engagement over the holidays. DARPA is courting ISRU startups, chemical engineers and oil and gas innovators."
+    ],
+    "body": [
+      "The Defense Advanced Research Projects Agency wants to know how close industry is to making rocket propellant in space from asteroid material. In a request for information posted on SAM.gov on Dec. 14 as notice DARPA-SN-27-23, 'Asteroid-based In-situ Resource Utilization for Storable Propellant Production,' the agency asks for actionable, quantitative information on technologies and approaches that could lower the risk of a small-scale, rapid demonstration. Responses are due at 12:00 UTC on Jan. 11, 2027.",
+      "The scope is narrow. The RFI covers only the ISRU production module and its immediate interfaces. DARPA says ways to intercept, dock with or move an asteroid are outside the request. It focuses on storable propellant because, as quoted by Military Times, 'carbonaceous near-Earth asteroids are a potentially accessible source of water and carbon-bearing materials that could support production of rocket fuels for distributed propellant depots.'",
+      "The notice sets a cost target. Concepts need to show 'a credible path' to production 'for less than $10,000 per kilogram at point of need,' and DARPA expects 'that the dollar-per-kilogram ceiling will decrease as launch costs decline.' The idea is to cut what a spacecraft must carry at liftoff. Propellant made where it is needed means a lighter vehicle and cheaper launches.",
+      "Hunter Martin, the DARPA program manager, told Military Times that NASA's MOXIE experiment, which made oxygen from Martian carbon dioxide in 2021, was 'a first-of-its-kind demonstration, and the results were encouraging as DARPA considers how to tackle the next steps toward production-scale ISRU for propellant.' He said storable means the propellant can be kept for later use, such as maneuvering or holding an orbit. DARPA named ISRU space startups, chemical engineers and oil and gas innovators as the respondents it wants to hear from.",
+      "Martin said the team has seen 'a lot of engagement and rapid responses' over the holiday season. The report pointed to AstroForge, which launched its first satellite in 2023 to test asteroid metal extraction, among a dozen space-mining companies. It is not clear whether AstroForge will respond. An RFI is not a funded program. It is how DARPA tests whether a technology is ready before it writes a solicitation."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "DARPA asteroid-propellant RFI at a glance (SAM.gov, Military Times)",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Notice",
+              "DARPA-SN-27-23 (special notice / RFI)"
+            ],
+            [
+              "Title",
+              "Asteroid-based ISRU for Storable Propellant Production"
+            ],
+            [
+              "Posted",
+              "Dec. 14, 2026"
+            ],
+            [
+              "Responses due",
+              "Jan. 11, 2027, 12:00 UTC"
+            ],
+            [
+              "In scope",
+              "ISRU production module and immediate interfaces"
+            ],
+            [
+              "Out of scope",
+              "Asteroid interception, docking, transportation"
+            ],
+            [
+              "Cost target",
+              "Credible path to < $10,000/kg at point of need"
+            ],
+            [
+              "NAICS / PSC",
+              "541715 / AC13 (national defense R&D)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SAM.gov: DARPA-SN-27-23 Asteroid-based In-situ Resource Utilization for Storable Propellant Production (Dec. 14, 2026)",
+        "url": "https://sam.gov/opp/0eb3f6e071df4872b3329949e994198b/view"
+      },
+      {
+        "label": "Defense News / Military Times: DARPA explores mining asteroids for rocket propellant (Dec. 31, 2026)",
+        "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/"
+      }
+    ],
+    "imageAlt": "Illustration: a small robotic spacecraft hovering beside a dark carbon-rich asteroid with a processing module extending a drill",
+    "imagePrompt": "Photorealistic deep-space scene of a compact robotic spacecraft with solar arrays hovering beside a dark, rubble-pile carbonaceous asteroid, a small drill and processing module touching the rocky surface, faint glint of ice, sunlight from the side, black starfield, no text, no logos",
+    "image": "/images/darpa-seeks-asteroid-mined-rocket-propellant-under-10000-per-kg-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "faa-orders-wing-crack-inspections-on-40-boeing-757-200s",
     "title": "FAA Orders Wing-Crack Inspections on 40 Boeing 757-200 Airplanes",
     "category": "Space Business & Policy",
