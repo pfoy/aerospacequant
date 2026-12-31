@@ -1,5 +1,89 @@
 [
   {
+    "slug": "russian-jamming-destabilizes-starshield-on-ukraine-front-line",
+    "title": "Russian Jamming Knocks Out Starshield Links on Ukraine's Front Line",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T18:39:00Z",
+    "updatedAt": "2026-12-31T18:39:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Ukraine",
+      "Starshield",
+      "Starlink",
+      "SpaceX",
+      "Electronic Warfare",
+      "IRIS²",
+      "OneWeb",
+      "ICEYE"
+    ],
+    "excerpt": "Ukraine's 7th Air Assault Corps says new Russian jammers made Starshield unstable twice in two days, adding pressure on Europe to field an alternative that is years away.",
+    "keyTakeaways": [
+      "Starshield, the military version of Starlink, became unstable on the southeastern front for the second time in two days, Ukraine's 7th Air Assault Corps said Monday, blaming new Russian electronic warfare systems.",
+      "Ukraine has about 3,500 Starshield connections under a U.S. Air Force contract, per SpaceX. SpaceX also confirmed it capped Starlink connections in Ukraine at 80 mph over unauthorized drone use.",
+      "Europe's options are thin: OneWeb's 650 satellites are fully sold to Ukraine, the 348-satellite IRIS² is not due to launch until 2029, and an ICEYE-Nokia system targets launches from 2028."
+    ],
+    "body": [
+      "Russia has started using new electronic warfare systems that cut the satellite links Ukrainian drones depend on, Ukrainian officials said this week, Defense News and Military Times reported on Dec. 31. Starshield, the military version of SpaceX's Starlink, became unstable on the front line in southeastern Ukraine for the second time in two days, the 7th Air Assault Corps wrote on Monday. \"The link drops out, and drones are lost, which the enemy can exploit,\" the corps said.",
+      "Presidential adviser Serhii \"Flash\" Beskrestnov said the same day that he has seen about five types of Russian systems built to jam satellite terminals, including one carried by individual soldiers.",
+      "The jamming adds to a dispute over speed. SpaceX confirmed last week that it capped Starlink-based connections in Ukraine at 80 mph over unauthorized drone use, and said the limit stays in Russian-controlled territory. Kyiv disputes that. Ukraine's embassy understands low-speed drones to be covered by the existing U.S. Air Force contract with SpaceX, said Denys Sienik, Ukraine's top diplomat in Washington. \"We need two, sometimes three times as many drones per target\" because of the slowdown, Commander-in-Chief Mykhailo Drapatyi told journalists this month, though he said the impact is not critical.",
+      "Ukraine has roughly 3,500 Starshield connections under the Air Force contract, according to SpaceX, running on a Starlink constellation of more than 11,000 satellites. \"It's very clearly not working the way it was working,\" Michael Bohnert, an engineer at RAND, told Defense News.",
+      "Europe's alternatives are small or years away. Eutelsat's OneWeb, the main European low-orbit network, has 650 satellites and has already sold all of its capacity to Ukraine. ICEYE and Nokia signed a letter of intent with Ukraine's Defense Ministry in October for a system Kyiv would control, aiming to launch up to 50 satellites a year from 2028. The EU's 348-satellite IRIS² constellation has 22 launches lined up, but its contract is still being negotiated and the first launch is not due until 2029. In the meantime, EU Defense and Space Commissioner Andrius Kubilius said Dec. 17 that Ukraine could join GOVSATCOM, a pool of existing EU satellite capacity, early next year.",
+      "Space itself is also contested. In October a Russian military satellite tailed a satellite run by ICEYE's U.S. arm, which supplies imagery to Ukraine's military, from as close as a third of a mile. U.S. Undersecretary of State Thomas G. DiNanno called the behavior \"consistent with on-orbit weapons operations.\""
+    ],
+    "exhibits": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Ukraine's satellite links and Europe's alternatives (Defense News / Military Times)",
+          "headers": [
+            "System",
+            "Size",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Starshield / Starlink (SpaceX)",
+              "11,000+ satellites; ~3,500 Starshield connections in Ukraine",
+              "In service under U.S. Air Force contract; jammed on front line"
+            ],
+            [
+              "OneWeb (Eutelsat)",
+              "650 satellites",
+              "Entire capacity already sold to Ukraine"
+            ],
+            [
+              "ICEYE-Nokia system",
+              "Up to 50 satellites a year",
+              "Letter of intent, October 2026; launches from 2028"
+            ],
+            [
+              "IRIS² (EU)",
+              "348 satellites, 22 launches lined up",
+              "Contract under negotiation; first launch 2029"
+            ],
+            [
+              "GOVSATCOM (EU)",
+              "Pooled existing EU capacity",
+              "Ukraine could join early 2027"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defense News / Military Times: Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast (Dec. 31, 2026)",
+        "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/"
+      }
+    ],
+    "imageAlt": "Illustration: a ruggedized flat satellite terminal on muddy ground at a front-line position under a grey winter sky",
+    "imagePrompt": "Photorealistic wide shot of a ruggedized flat satellite internet terminal set on muddy, snow-dusted ground at a camouflaged front-line field position, grey overcast winter sky, a small quadcopter drone resting on a crate nearby, no people, no text, no logos, documentary style, 16:9",
+    "image": "/images/russian-jamming-destabilizes-starshield-on-ukraine-front-line-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "rotor-act-mandates-ads-b-in-tracking-on-us-aircraft-by-2031",
     "title": "ROTOR Act Mandates ADS-B In Tracking on U.S. Aircraft by 2031",
     "category": "Space Business & Policy",
