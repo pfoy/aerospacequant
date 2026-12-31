@@ -1,5 +1,332 @@
 [
   {
+    "slug": "starcloud-wins-fcc-approval-for-88000-orbital-data-center-satellites",
+    "title": "Starcloud Wins FCC Approval for 88,000 Orbital Data Center Satellites",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T20:30:00Z",
+    "updatedAt": "2026-12-31T20:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Starcloud",
+      "FCC",
+      "Orbital Data Centers",
+      "SpaceX",
+      "Starmind",
+      "Low-Earth Orbit",
+      "Nvidia",
+      "Satellites"
+    ],
+    "excerpt": "The FCC authorized Nvidia-backed Starcloud on Dec. 31 to deploy up to 88,000 solar-powered computing satellites across five sun-synchronous orbital shells by 2040.",
+    "keyTakeaways": [
+      "FCC Space Bureau Chief Courtney Reinhard approved Starcloud's application on Dec. 31 to operate up to 88,000 orbital data center satellites across five sun-synchronous shells.",
+      "The license requires Starcloud to begin deployment and operations by Dec. 30, 2033, and finish full constellation buildout by Dec. 30, 2040, with initial launches expected in 2028.",
+      "Starcloud is the second space-based data center constellation cleared by the FCC, following November's authorization of up to 1 million modules for SpaceX's Starmind network."
+    ],
+    "body": [
+      "The Federal Communications Commission approved Washington-based startup Starcloud on Dec. 31, 2026, to deploy and operate up to 88,000 satellites designed to run as solar-powered orbital data centers in low-Earth orbit. Space Bureau Chief Courtney Reinhard signed the authorization, which marks the agency's second approval for a space-based computing constellation after clearing SpaceX for up to 1 million orbital modules under its Starmind project in November.",
+      "Under the FCC order reported by Fox Business and Anadolu Ajansi, Starcloud will place its satellites across five sun-synchronous orbital shells. Rather than relying on radiofrequency spectrum for routine payload traffic, the constellation will use optical inter-satellite links for primary data routing, while authorized radiofrequency channels provide backup and emergency telemetry, tracking, and command links.",
+      "The license sets two formal regulatory milestones: Starcloud must begin deploying and operating space stations by Dec. 30, 2033, and complete full deployment by Dec. 30, 2040. Al Jazeera reported that the two-year-old, Nvidia-backed company expects to begin launching its operational constellation in 2028. In its February 2026 FCC application, Starcloud said its satellites would occupy distinct altitude bands each no thicker than 50 kilometers (31 miles).",
+      "Starcloud cofounder and CEO Philip Johnston thanked FCC Chairman Brendan Carr on X after the ruling, writing that a thriving orbital economy is a major win for the United States and the world. In a Nov. 22 blog post cited by Fox Business, Starcloud argued that space-based solar arrays avoid nighttime, weather, and atmospheric losses, allowing them to generate more than five times the energy of equivalent terrestrial arrays at an estimated equivalent electricity cost near $0.005, or up to 15 times below wholesale power prices.",
+      "The scale of the constellation has drawn scrutiny from astronomers and atmospheric researchers. In an April 2026 filing cited by Al Jazeera, the American Astronomical Society warned the FCC that a five-year satellite design life would require Starcloud to dispose of and replace roughly 17,600 spacecraft per year once fully deployed, injecting aluminum and other metal particles into the upper atmosphere during reentry. The FCC rejected petitions seeking environmental conditions beyond its existing rules and stated that it is reviewing additional orbital data center applications. Track active low-Earth-orbit constellations and orbital altitudes on the AerospaceQuant Satellite Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "By authorizing a second set of data centers in space, we act today to advance America's leadership in space and super intelligence.",
+          "attribution": "Brendan Carr",
+          "role": "Chairman, Federal Communications Commission"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "FCC Orbital Data Center Authorizations (Through Dec. 31, 2026)",
+          "headers": [
+            "Company",
+            "Approval Date",
+            "Authorized Cap",
+            "Key Architecture / Terms"
+          ],
+          "rows": [
+            [
+              "SpaceX (Starmind)",
+              "Nov. 2026",
+              "Up to 1,000,000 modules",
+              "First FCC orbital compute authorization"
+            ],
+            [
+              "Starcloud",
+              "Dec. 31, 2026",
+              "Up to 88,000 satellites",
+              "5 sun-synchronous shells; optical ISLs + backup RF; finish by Dec. 30, 2040"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Starcloud FCC Licensing and Deployment Timeline",
+          "items": [
+            {
+              "date": "Feb 2026",
+              "title": "Starcloud files FCC constellation application",
+              "detail": "Six-page filing outlines separate orbital altitude bands up to 50 km thick."
+            },
+            {
+              "date": "Apr 2026",
+              "title": "American Astronomical Society raises reentry warning",
+              "detail": "Estimates ~17,600 annual satellite replacements at full 88,000-unit scale on a 5-year lifespan."
+            },
+            {
+              "date": "Nov 2026",
+              "title": "FCC clears SpaceX Starmind",
+              "detail": "First orbital data center authorization covers up to 1 million computing modules."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "FCC Space Bureau approves Starcloud",
+              "detail": "Authorizes up to 88,000 satellites across five sun-synchronous shells."
+            },
+            {
+              "date": "2028",
+              "title": "Expected start of constellation deployment",
+              "detail": "Nvidia-backed startup targets initial orbital compute launches."
+            },
+            {
+              "date": "Dec 30, 2033",
+              "title": "FCC initial operational milestone",
+              "detail": "Deadline to begin deploying and operating authorized space stations."
+            },
+            {
+              "date": "Dec 30, 2040",
+              "title": "FCC full deployment deadline",
+              "detail": "Final date to complete full 88,000-satellite constellation buildout."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fox Business: FCC approves Starcloud's 88,000-satellite orbital data center",
+        "url": "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers"
+      },
+      {
+        "label": "Al Jazeera: FCC approves second US data centre project in space",
+        "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+      },
+      {
+        "label": "Anadolu Ajansi: US company gets green light to deploy 88,000 data centers in space",
+        "url": "https://www.aa.com.tr/en/americas/us-company-gets-green-light-to-deploy-88-000-data-centers-in-space/4177411"
+      }
+    ],
+    "imageAlt": "Solar array panels and Earth's curved horizon seen from low-Earth orbit",
+    "image": "/images/starcloud-wins-fcc-approval-for-88000-orbital-data-center-satellites.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss013e64485"
+  },
+  {
+    "slug": "nasa-ames-builds-2-65-meter-heat-shield-for-skyfall-mars-helicopters",
+    "title": "NASA Ames Builds 2.65-Meter Heat Shield for SkyFall Mars Helicopters",
+    "category": "Launch & Exploration",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T20:29:00Z",
+    "updatedAt": "2026-12-31T20:29:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "NASA",
+      "SkyFall",
+      "Mars",
+      "NASA Ames",
+      "JPL",
+      "AeroVironment",
+      "Heat Shield",
+      "Planetary Science"
+    ],
+    "excerpt": "NASA's Ames Research Center is manufacturing and integrating SkyFall's 2.65-meter Mars aeroshell thermal protection system in-house, saving four weeks and roughly $1 million.",
+    "keyTakeaways": [
+      "NASA Ames Research Center is leading full in-house manufacturing, machining, and integration of a planetary science aeroshell heat shield for the first time.",
+      "SkyFall's 2.65-meter-diameter aeroshell is more than five times larger than any heat shield article previously built at Ames and will protect three Mars helicopters arriving in 2030.",
+      "A new Ames-developed aft-body material called MERINO is expected to cut four weeks of schedule and about $1 million in mission costs, paired with a C-PICA forebody shield."
+    ],
+    "body": [
+      "NASA's Ames Research Center in California's Silicon Valley is manufacturing, machining, and integrating the full thermal protection system for the agency's SkyFall Mars helicopter mission, marking the first time a NASA center has handled end-to-end heat shield integration for a planetary science aeroshell in-house. NASA detailed the milestone on Dec. 29, 2026, following a Dec. 18 inspection of a forebody manufacturing demonstration unit at Ames.",
+      "At 2.65 meters in diameter, the SkyFall entry capsule's aeroshell is more than five times larger than the biggest heat shield article previously built at Ames. Both the forward-facing forebody and the rear-facing aft body will be integrated on-site before protecting three autonomous rotorcraft during hypersonic atmospheric entry at Mars in 2030.",
+      "The forebody relies on C-PICA (Conformal Phenolic Impregnated Carbon Ablator), an Ames-developed material that NASA says is less expensive and a more efficient insulator for Martian entry conditions than the original PICA heat shield flown on the Curiosity and Perseverance rovers. The aft body uses MERINO (Materials Engineered for Re-entry Using Innovative Needling Operations), a material proposed at Ames in 2023 to simplify manufacturing and integration.",
+      "Using MERINO on the aft body is expected to trim roughly four weeks from the development schedule and save approximately $1 million in mission costs, according to NASA. SkyFall TPS technical lead Keith Peterson and project manager Suman Muppidi reviewed the forebody demonstration unit on Dec. 18 as the center scales both materials from laboratory hardware into flight-ready systems.",
+      "Jointly developed by NASA's Jet Propulsion Laboratory and AeroVironment, SkyFall builds on the Ingenuity Mars Helicopter by carrying three rotorcraft designed to deploy mid-air from the entry capsule and fly directly to the surface. Once on Mars, the helicopters will search for subsurface ice, gather atmospheric and science measurements, and scout future landing destinations. The heat shield work follows initial wind tunnel rotor testing completed Dec. 16 and JPL's selection of Moog to supply eight cruise-stage thrusters. Readers can follow upcoming NASA planetary missions and launch windows on the AerospaceQuant Launch Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "SkyFall Aeroshell Thermal Protection System Architecture (NASA Ames, Dec. 29, 2026)",
+          "headers": [
+            "Section",
+            "Material",
+            "Developer",
+            "Key Advantage"
+          ],
+          "rows": [
+            [
+              "Forebody (front)",
+              "C-PICA",
+              "NASA Ames",
+              "Lower cost and better Mars-entry insulation than original PICA"
+            ],
+            [
+              "Aft body (rear)",
+              "MERINO",
+              "NASA Ames (2023)",
+              "Saves ~4 weeks of schedule and ~$1M in mission costs"
+            ],
+            [
+              "Full aeroshell",
+              "2.65 m diameter",
+              "In-house at Ames",
+              "Over 5x larger than prior Ames heat shield articles"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "SkyFall Mars Helicopter Development Milestones",
+          "items": [
+            {
+              "date": "2023",
+              "title": "MERINO heat shield concept proposed",
+              "detail": "NASA Ames engineers design needled aft-body thermal material to simplify integration."
+            },
+            {
+              "date": "Dec 16, 2026",
+              "title": "Initial wind tunnel rotor testing completed",
+              "detail": "NASA confirms first round of aerodynamic rotor trials for the three-helicopter mission."
+            },
+            {
+              "date": "Dec 18, 2026",
+              "title": "Forebody demonstration unit inspected at Ames",
+              "detail": "TPS technical lead Keith Peterson and project manager Suman Muppidi inspect C-PICA test hardware."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "NASA details full in-house TPS integration",
+              "detail": "First planetary science aeroshell fully integrated at a NASA field center."
+            },
+            {
+              "date": "2030",
+              "title": "Mars arrival and mid-air deployment",
+              "detail": "Three JPL and AeroVironment helicopters deploy from the capsule to scout landing sites and subsurface ice."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Science Mars Blog: NASA Builds SkyFall Mission's Heat Shield",
+        "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/"
+      }
+    ],
+    "image": "/images/nasa-ames-builds-2-65-meter-heat-shield-for-skyfall-mars-helicopters.jpg",
+    "imageAlt": "Keith Peterson and Suman Muppidi inspect a manufacturing demonstration unit of the SkyFall Mars mission forebody heat shield at NASA Ames Research Center",
+    "imageCredit": "NASA/Brandon Torres Navarrete",
+    "imageCreditUrl": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/"
+  },
+  {
+    "slug": "all-nippon-airways-picks-ses-multi-orbit-wi-fi-for-embraer-e190-e2-jets",
+    "title": "All Nippon Airways Picks SES Multi-Orbit Wi-Fi for Embraer E190-E2 Jets",
+    "category": "Satellites & Orbital Ops",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T20:28:00Z",
+    "updatedAt": "2026-12-31T20:28:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "SES",
+      "All Nippon Airways",
+      "OneWeb",
+      "Eutelsat",
+      "Embraer E190-E2",
+      "In-Flight Connectivity",
+      "Satcom",
+      "Aviation"
+    ],
+    "excerpt": "Japan's All Nippon Airways selected SES's GEO and Eutelsat OneWeb LEO multi-orbit system for factory linefit installation on its upcoming Embraer E190-E2 regional fleet starting in 2028.",
+    "keyTakeaways": [
+      "SES announced on Dec. 28 that All Nippon Airways selected its multi-orbit in-flight connectivity system for upcoming Embraer E190-E2 regional jets starting in 2028.",
+      "The system pairs SES geostationary satellites with Eutelsat OneWeb low-Earth-orbit capacity through a certified Electronically Steered Array installed at the Embraer factory.",
+      "The award follows ANA's Dec. 25 decision to equip its Boeing 787 widebody fleet with SpaceX Starlink, cementing a dual-provider satcom split across its 2028 fleet upgrades."
+    ],
+    "body": [
+      "Japan's All Nippon Airways (ANA) has selected Luxembourg-based satellite operator SES to supply multi-orbit in-flight connectivity across its upcoming Embraer E190-E2 regional jets, with progressive deployment beginning in 2028. SES announced the contract on Dec. 28, 2026, three days after ANA disclosed a separate agreement to equip its domestic and international Boeing 787 widebodies with SpaceX's Starlink starting the same year.",
+      "Rather than relying on a single orbital layer, the SES aviation package combines SES's geostationary (GEO) satellites with Eutelsat's OneWeb low-Earth-orbit (LEO) constellation through a certified Electronically Steered Array (ESA) antenna. SES said the dual-orbit architecture will allow ANA to offer complimentary, high-speed, low-latency Wi-Fi across all cabin classes on domestic and regional routes.",
+      "Embraer will install the certified ESA hardware directly on the production line before aircraft delivery. That factory linefit approach avoids post-delivery retrofits and maintenance downtime, enabling ANA to activate free passenger Wi-Fi on the first day of commercial E190-E2 service.",
+      "ANA is Japan's largest carrier by passenger volume, transporting more than 55 million travelers annually across roughly 41 international airports and 61 domestic airports. Splitting widebody and regional connectivity between SpaceX Starlink and the SES-OneWeb multi-orbit network reflects a broader airline strategy of matching antenna footprints and factory linefit availability to specific airframe families.",
+      "For SES, which trades in Paris and Luxembourg under the ticker SESG and recently integrated Intelsat, the ANA selection extends its commercial aviation footprint in Asia-Pacific alongside recent airline deals and milestones in Finland, Germany, and Kazakhstan. Readers can compare geostationary and low-Earth-orbit link geometry using the AerospaceQuant Satellite Link Budget Calculator."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ANA 2028 Fleet In-Flight Connectivity Split",
+          "headers": [
+            "Aircraft Fleet",
+            "Satcom Provider",
+            "Orbital Architecture",
+            "Rollout / Fit"
+          ],
+          "rows": [
+            [
+              "Embraer E190-E2",
+              "SES + Eutelsat OneWeb",
+              "Multi-orbit (GEO + LEO) via ESA",
+              "From 2028; Embraer factory linefit"
+            ],
+            [
+              "Boeing 787 (787-8/-9/-10)",
+              "SpaceX Starlink",
+              "Low-Earth orbit (LEO)",
+              "From 2028; free across all cabins"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Through this collaboration, we will deliver a seamless, ground-like internet experience across all cabin classes on our domestic network and continue elevating the value of air travel for every customer.",
+          "attribution": "Keiji Omae",
+          "role": "Executive Vice President, Customer Experience, All Nippon Airways"
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "This new partnership underscores our growing momentum in the APAC region, one of the world's most advanced connectivity markets, where consumers expect to have access to high-quality connectivity wherever they go, especially in the air.",
+          "attribution": "Blane Boynton",
+          "role": "Senior Vice President, Aviation, SES"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SES Press Release: All Nippon Airways Selects SES to Deliver Multi-Orbit Inflight Connectivity Across New Embraer Fleet",
+        "url": "https://www.ses.com/news/press-release/all-nippon-airways-selects-ses-to-deliver-multiorbit-inflight-connectivity"
+      }
+    ],
+    "image": "/images/all-nippon-airways-picks-ses-multi-orbit-wi-fi-for-embraer-e190-e2-jets.jpg",
+    "imageAlt": "Embraer E190-E2 regional jet demonstrator aircraft PR-ZGQ in flight",
+    "imageCredit": "Photo: Steve Lynes / Wikimedia Commons (CC BY 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:EGLF_-_Embraer_E190-E2_-_PR-ZGQ_(42923565984).jpg"
+  },
+  {
     "slug": "ukraine-finds-37-us-made-parts-in-russias-kh-69-cruise-missile",
     "title": "Ukraine Finds 37 US-Made Parts in Russia's Kh-69 Cruise Missile",
     "category": "Defense Programs & Contracts",
