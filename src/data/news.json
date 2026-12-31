@@ -1,5 +1,279 @@
 [
   {
+    "slug": "faa-secures-equity-warrant-in-875m-air-space-intelligence-deal",
+    "title": "FAA Secures Cashless Equity Warrant in $875M Air Space Intelligence Deal",
+    "category": "Space Business & Policy",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T23:30:00Z",
+    "updatedAt": "2026-12-31T23:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "FAA",
+      "Air Space Intelligence",
+      "DOT",
+      "Air Traffic Control",
+      "Aviation AI",
+      "SMART",
+      "FMDS",
+      "National Airspace System"
+    ],
+    "excerpt": "The FAA signed a Dec. 31 agreement with Air Space Intelligence securing priority software access and a cashless equity warrant tied to its $875M airspace modernization contract.",
+    "keyTakeaways": [
+      "The FAA signed an agreement on Dec. 31 with Boston-based Air Space Intelligence (ASI) that grants the U.S. government priority software access and a cashless equity warrant at no upfront cost to taxpayers.",
+      "The deal builds on ASI's 12-year, $875 million FAA contract awarded in June 2026 for the SMART routing tool and the Flow Management Data and Services (FMDS) platform.",
+      "Since initial rollout, SMART has helped reroute more than 1,000 flights, cut travel time by an average of 12 minutes, save nearly 100 gallons of fuel per flight, and benefit nearly 131,000 passengers."
+    ],
+    "body": [
+      "The U.S. Department of Transportation's Federal Aviation Administration (FAA) signed an agreement on Dec. 31 with Boston-based aerospace and defense AI firm Air Space Intelligence (ASI) that gives the federal government priority access to air traffic modernization software alongside a cashless equity warrant in the company. The agency said the arrangement requires no upfront cost to taxpayers and carries no obligation to exercise the option.",
+      "If the FAA chooses to exercise the warrant, all proceeds will go to the U.S. Treasury or, subject to congressional approval, be reinvested into the National Airspace System (NAS). The agency did not disclose the warrant's share count or valuation terms in its Dec. 31 announcement, framing the structure as a way to expand its vendor ecosystem and reduce reliance on any single legacy contractor.",
+      "The agreement expands on a 12-year, $875 million contract the FAA awarded ASI in June 2026 following a three-vendor challenge to build and sustain two core platforms: Strategic Management of Airspace, Routes, and Trajectories (SMART) and Flow Management Data and Services (FMDS). ASI previously disclosed on June 22, 2026, that it invested nearly $100 million of its own funds in its Flyways AI platform, which already supports major U.S. airlines as well as U.S. Air Force and Indo-Pacific Command mission planning.",
+      "According to the FAA, SMART's initial rollout has helped safely reroute more than 1,000 flights, save flyers an average of 12 minutes, cut nearly 100 gallons of fuel per flight, and benefit nearly 131,000 passengers. Specialists at the FAA Air Traffic Control System Command Center analyze SMART data to generate flight-planning recommendations for airline dispatch operations and local facilities.",
+      "The FAA emphasized that SMART is not connected to any air traffic control system and does not replace human controllers, who retain full control over aircraft separation and safety decisions. Meanwhile, FMDS is being developed at the FAA Technical Center in collaboration with the National Air Traffic Controllers Association (NATCA) to replace aging bespoke traffic-management systems and is targeted to become operable by the end of 2027.",
+      "The agreement caps a busy year-end regulatory push for U.S. aviation modernization, following congressional passage of the ROTOR Act mandating ADS-B In equipment by 2031 and the Supersonic Aviation Modernization Act directing the FAA to write civil overland Mach 1 rules by 2028."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We're building an air traffic system that can anticipate problems before they disrupt travel, helping reduce delays and cancellations for travelers and making better use of our nation's overburdened airspace. SMART is already helping us anticipate constraints and manage congestion before they cascade across the system. This new agreement also ensures that as we invest in new technology taxpayers have an opportunity to share in the future value it creates.",
+          "attribution": "Bryan Bedford",
+          "role": "Administrator, Federal Aviation Administration"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "FAA-Air Space Intelligence Contract and SMART Rollout Metrics (As of Dec. 31, 2026)",
+          "headers": [
+            "Program / Metric",
+            "Reported Figure",
+            "Scope and Terms"
+          ],
+          "rows": [
+            [
+              "Core FAA-ASI Contract",
+              "$875M / 12 years",
+              "Awarded June 2026 after three-vendor challenge for FMDS and SMART"
+            ],
+            [
+              "Dec. 31 Equity Warrant",
+              "Cashless ($0 upfront)",
+              "No obligation to exercise; proceeds to U.S. Treasury or NAS with congressional approval"
+            ],
+            [
+              "SMART Flights Rerouted",
+              "1,000+ flights",
+              "Command Center recommendations; not connected to ATC separation systems"
+            ],
+            [
+              "Average Time & Fuel Saved",
+              "12 min / ~100 gal",
+              "Per rerouted flight; benefited nearly 131,000 passengers since rollout"
+            ],
+            [
+              "FMDS Operational Target",
+              "End of 2027",
+              "Developed at FAA Technical Center with NATCA to replace legacy systems"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "FAA and Air Space Intelligence Modernization Timeline",
+          "items": [
+            {
+              "date": "Jun 22, 2026",
+              "title": "FAA awards 12-year, $875M FMDS and SMART contract",
+              "detail": "ASI wins three-vendor competition after investing nearly $100M in its Flyways AI platform."
+            },
+            {
+              "date": "Fall 2026",
+              "title": "Initial SMART deployment begins",
+              "detail": "Command Center specialists start issuing flight-routing recommendations, rerouting 1,000+ flights."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "FAA signs priority-access and equity warrant deal",
+              "detail": "Cashless warrant gives taxpayers potential upside with proceeds directed to Treasury or NAS."
+            },
+            {
+              "date": "End of 2027",
+              "title": "Target operational readiness for FMDS",
+              "detail": "Unified flight, weather, and airspace data platform replaces bespoke legacy systems."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAA Press Release: Transportation Department Signs Deal with Air Space Intelligence (Dec. 31, 2026)",
+        "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+      },
+      {
+        "label": "PR Newswire: ASI Selected by FAA for 12-Year, $875M NAS Modernization Contract (June 22, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/asi-selected-by-faa-to-modernize-the-national-airspace-system-302806855.html"
+      }
+    ],
+    "imageAlt": "NASA air traffic management researchers monitor trajectory displays inside an airspace operations laboratory",
+    "image": "/images/faa-secures-equity-warrant-in-875m-air-space-intelligence-deal.jpg",
+    "imageCredit": "NASA/Jim Banke",
+    "imageCreditUrl": "https://images.nasa.gov/details/dsc_0007"
+  },
+  {
+    "slug": "columbia-helicopters-files-chapter-11-seeking-25m-dip-loan-and-sale",
+    "title": "Columbia Helicopters Files Chapter 11 Seeking $25M DIP Loan and Sale",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T23:29:00Z",
+    "updatedAt": "2026-12-31T23:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Columbia Helicopters",
+      "CH Holdco",
+      "Chapter 11",
+      "CH-47 Chinook",
+      "U.S. Army",
+      "MRO",
+      "AE Industrial Partners",
+      "Rotorcraft"
+    ],
+    "excerpt": "Heavy-lift rotorcraft operator Columbia Helicopters filed for Chapter 11 in Texas on Dec. 29 with $100,000 in cash, seeking a $25M DIP loan and court-supervised sale.",
+    "keyTakeaways": [
+      "CH Holdco, LLC, parent of Aurora, Oregon-based Columbia Helicopters, and four affiliates filed for Chapter 11 on Dec. 29 in the Southern District of Texas (Case No. 26-90979) with roughly $100,000 in available cash.",
+      "The debtors listed $100 million to $500 million in both assets and liabilities, including $68.9 million under a first-priority Callodine term loan and an estimated $104 million in general unsecured obligations.",
+      "Columbia seeks up to $25 million in debtor-in-possession financing ($17.5 million interim) to keep operating while pursuing a free-and-clear sale after U.S. Army CH-47 supplier delays and a Dec. 24 Korea Forest Service contract termination."
+    ],
+    "body": [
+      "CH Holdco, LLC, the parent company of Aurora, Oregon-based heavy-lift helicopter operator and maintenance provider Columbia Helicopters, Inc., filed for Chapter 11 bankruptcy protection alongside four affiliates on Dec. 29 in the U.S. Bankruptcy Court for the Southern District of Texas under Case No. 26-90979. Court filings reported by Bondoro and AVI-GO show the debtors entered bankruptcy with approximately $100,000 in available cash and both assets and liabilities estimated between $100 million and $500 million.",
+      "To sustain flight operations and maintenance, repair, and overhaul (MRO) work during the proceedings, the debtors asked the bankruptcy court to approve a senior secured superpriority debtor-in-possession (DIP) facility of up to $25 million from prepetition term loan agent Callodine, including $17.5 million on an interim basis, together with cash-collateral access. Prepetition debt includes roughly $68.9 million in principal on the Callodine first-priority term loan and an estimated $104 million in general unsecured claims.",
+      "In court filings, the company attributed the liquidity crunch to seasonal revenue swings compounded by defense supply-chain delays and international contract disputes. Aerial firefighting accounts for about 45% of Columbia's flight-operations revenue, concentrating inflows in the summer. A critical supplier delay in manufacturing and shipping parts for CH-47 Chinook helicopters bound for the U.S. Army pushed back revenue in its aircraft-solutions and maintenance unit, leaving it unable to offset the winter slowdown.",
+      "Liquidity tightened sharply in mid-December when Callodine demanded a $33 million reserve against the borrowing base, asserted a resulting overadvance of about $16.3 million and a default, and restricted access to the account holding customer receipts. Columbia disputed the reserve, overadvance, and default, but said the restriction cut off operating liquidity, after which an affiliate of private equity sponsor AE Industrial Partners asserted a cross-default under sale-leasebacks covering three aircraft.",
+      "External contract pressure escalated on Dec. 24 when the Korea Forest Service terminated a contract for one Chinook helicopter, rejecting Columbia's force majeure claim over its inability to secure FAA certification, and demanded performance-bond payouts on contracts covering four additional aircraft. The debtors said they will engage with the Korea Forest Service in bankruptcy on whether to reject those contracts or negotiate an alternative.",
+      "Columbia plans to use the Chapter 11 process to continue a going-concern sale effort launched by investment bank Jefferies LLC in May 2026. Although Jefferies contacted 47 potential buyers and 28 signed confidentiality agreements, bidders were unwilling to assume legacy liabilities and burdensome contracts outside court protection. DLA Piper LLP is serving as restructuring counsel, Huron Consulting Group as financial advisor, and Epiq Corporate Restructuring as claims agent; readers tracking broader defense contractor balance sheets can review listed prime financials on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Columbia Helicopters Prepetition Debt and Liquidity Figures ($M)",
+          "categories": [
+            "General Unsecured Claims (Est.)",
+            "Callodine Term Loan Principal",
+            "Callodine Reserve Demand",
+            "Proposed DIP Facility (Total)",
+            "Proposed DIP Facility (Interim)",
+            "Asserted Borrowing Overadvance"
+          ],
+          "series": [
+            {
+              "name": "USD Millions",
+              "data": [
+                104,
+                68.9,
+                33,
+                25,
+                17.5,
+                16.3
+              ]
+            }
+          ],
+          "y_axis_format": "${v}M",
+          "footnote": "Source: S.D. Texas Chapter 11 filings (Case No. 26-90979), reported by Bondoro (Dec. 30, 2026). Available cash at filing was ~$0.1M."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "CH Holdco / Columbia Helicopters Chapter 11 Filing Summary (Case No. 26-90979)",
+          "headers": [
+            "Filing Item",
+            "Reported Figure / Detail",
+            "Key Party / Court"
+          ],
+          "rows": [
+            [
+              "Lead Debtor & Court",
+              "CH Holdco, LLC + 4 affiliates",
+              "U.S. Bankruptcy Court, S.D. Texas (Dec. 29, 2026)"
+            ],
+            [
+              "Estimated Assets / Liabilities",
+              "$100M to $500M each",
+              "~$100,000 available cash at filing"
+            ],
+            [
+              "Prepetition Term Loan",
+              "$68.9M principal (first-priority)",
+              "Callodine (term loan agent)"
+            ],
+            [
+              "Proposed DIP Financing",
+              "Up to $25M ($17.5M interim)",
+              "Callodine (senior secured superpriority)"
+            ],
+            [
+              "Sale Process (Since May 2026)",
+              "47 buyers contacted; 28 NDAs",
+              "Jefferies LLC (investment banker)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Columbia Helicopters Restructuring Timeline",
+          "items": [
+            {
+              "date": "May 2026",
+              "title": "Jefferies launches going-concern sale process",
+              "detail": "47 potential buyers contacted and 28 sign NDAs, but liabilities stall an out-of-court deal."
+            },
+            {
+              "date": "Mid-Dec 2026",
+              "title": "Callodine demands $33M reserve and restricts receipts",
+              "detail": "Lender asserts $16.3M overadvance; AE Industrial affiliate asserts cross-default on three aircraft."
+            },
+            {
+              "date": "Dec 24, 2026",
+              "title": "Korea Forest Service terminates Chinook contract",
+              "detail": "Rejects force majeure claim over FAA certification and demands performance bonds on four more aircraft."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Chapter 11 petitions filed in Southern District of Texas",
+              "detail": "Debtors seek $25M DIP facility ($17.5M interim) and a court-supervised free-and-clear sale."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bondoro: Columbia Helicopters Files Chapter 11 in Southern District of Texas (Dec. 30, 2026)",
+        "url": "https://bondoro.com/columbia-helicopters-filing-alert/"
+      },
+      {
+        "label": "AVI-GO: CH Holdco, LLC and Four Affiliates File for Chapter 11 in Southern District of Texas (Dec. 31, 2026)",
+        "url": "https://ai.avi-go.com/news/ai-news-center/news-briefs/ch-holdco-llc-and-four-affiliates-including-columbia-helicopters-file-73fa3e1cbe5e792b497b8bd3a396972f"
+      },
+      {
+        "label": "PacerMonitor Docket: Columbia Aviation, Inc. (S.D. Texas Case No. 26-90981)",
+        "url": "https://www.pacermonitor.com/public/filings/DHUKKNVY/Columbia_Aviation_Inc__txsbke2690981__00010pdf"
+      }
+    ],
+    "image": "/images/columbia-helicopters-files-chapter-11-seeking-25m-dip-loan-and-sale.jpg",
+    "imageAlt": "A Columbia Helicopters Boeing Vertol 107-II tandem-rotor heavy-lift helicopter parked on an airfield ramp",
+    "imageCredit": "Alan Radecki / Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Columbia-kv107-N192CH-071126-fox-01-16.jpg"
+  },
+  {
     "slug": "starcloud-wins-fcc-approval-for-88000-orbital-data-center-satellites",
     "title": "Starcloud Wins FCC Approval for 88,000 Orbital Data Center Satellites",
     "category": "Satellites & Orbital Ops",
