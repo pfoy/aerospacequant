@@ -1,5 +1,351 @@
 [
   {
+    "slug": "hanwha-k9a2-automated-howitzer-clears-south-korea-combat-tests",
+    "title": "Hanwha Aerospace K9A2 Clears Combat Tests, Cutting Crew to Three",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T05:29:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/hanwha-k9a2-automated-howitzer-clears-south-korea-combat-tests.jpg",
+    "imageAlt": "Republic of Korea Army K9 Thunder 155mm self-propelled howitzers moving in column across a bridge during a field exercise",
+    "imageCredit": "Photo: Republic of Korea Armed Forces / Wikimedia Commons (CC BY-SA 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:2011.2.17_%EC%9C%A1%EA%B5%B06%ED%8F%AC%EB%B3%91%EC%97%AC%EB%8B%A8_k-9,k-55_%EC%9E%90%EC%A3%BC%ED%8F%AC%EC%82%AC%EA%B2%A9_(7633864346).jpg",
+    "tags": [
+      "Hanwha Aerospace",
+      "K9A2",
+      "South Korea",
+      "DAPA",
+      "Artillery",
+      "U.S. Army"
+    ],
+    "excerpt": "South Korea's DAPA certified Hanwha Aerospace's automated K9A2 howitzer as fit for combat on Dec. 31, cutting crew from five to three ahead of 2028 mass production.",
+    "keyTakeaways": [
+      "South Korea's Defense Acquisition Program Administration certified the K9A2 self-propelled howitzer as fit for combat on Dec. 31, 2026, after roughly 160 test criteria and over 600 live rounds.",
+      "An automated turret and loading system raises maximum fire rate by about 30% to nine rounds per minute while cutting the required crew by 40%, from five soldiers to three.",
+      "Hanwha Aerospace targets initial deliveries to the South Korean military by December 2027, with DAPA planning full-scale mass production in 2028 alongside U.S. Army K9MH wheeled prototype work."
+    ],
+    "body": [
+      "South Korea's Defense Acquisition Program Administration (DAPA) certified Hanwha Aerospace's upgraded K9A2 self-propelled howitzer as fit for combat on Dec. 31, 2026, concluding system development and clearing the path for initial military deliveries by December 2027 and full-scale mass production in 2028.",
+      "The K9A2 replaces manual shell handling with a fully automated turret and ammunition loading system. According to DAPA and Yonhap News Agency, the automated loader raises the howitzer's maximum rate of fire to nine rounds per minute, up from six rounds per minute on the K9A1, representing roughly a 30% firepower increase. Automation also cuts the crew required to operate each vehicle from five personnel to three, a 40% manpower reduction designed to address South Korea's shrinking military conscript pool.",
+      "Hanwha Aerospace began K9A2 system development in December 2023 following a 2019 military requirement for an automated-turret howitzer. During a 15-month operational evaluation running from June 2025 through August 2026, the vehicle fired more than 600 rounds and passed roughly 160 test items, according to The Korea Herald and BusinessKorea. Evaluators also cleared newly integrated subsystems including an automatic fire-extinguishing system, an around-view camera monitor, cabin air conditioning, and a Remote Controlled Weapon Station.",
+      "Hanwha plans to complete mass-production standardization before producing and delivering the initial operational batch to South Korean forces by December 2027. The South Korean military currently fields both the baseline K9 and the upgraded K9A1 while continuing to retrofit older vehicles to the K9A1 configuration.",
+      "Domestic combat certification also strengthens Hanwha's export position across allied artillery markets. Roughly 2,600 K9 howitzers have been acquired or committed across 12 countries including South Korea, according to Hanwha. In August 2026, Hanwha won a U.S. Army prototype supply contract for the K9MH, a wheeled self-propelled howitzer incorporating K9A2 turret automation, and company officials said future development will extend to a fully unmanned, longer-range K9A3 variant. Readers can compare major defense contractors and procurement metrics on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "K9A1 vs. K9A2 verified operational upgrades (sources: DAPA, Yonhap, BusinessKorea, Dec. 31, 2026).",
+          "headers": [
+            "Parameter",
+            "K9A1",
+            "K9A2",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Operating crew",
+              "5 personnel",
+              "3 personnel",
+              "-40% manpower"
+            ],
+            [
+              "Max rate of fire",
+              "6 rounds/min",
+              "9 rounds/min",
+              "+30% firepower (DAPA)"
+            ],
+            [
+              "Ammunition loading",
+              "Semi-automated",
+              "Fully automated turret",
+              "Full firing automation"
+            ],
+            [
+              "Added protection & sensors",
+              "Baseline K9A1 suite",
+              "Auto fire-extinguishing, around-view, A/C, RCWS",
+              "Passed ~160 test items"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "K9A2 development and production milestones (DAPA / Hanwha Aerospace)",
+          "items": [
+            {
+              "date": "2019",
+              "title": "Automated-turret requirement set",
+              "detail": "South Korean military formalizes requirement for a reduced-crew automated howitzer."
+            },
+            {
+              "date": "Dec 2023",
+              "title": "System development begins",
+              "detail": "DAPA and Hanwha Aerospace launch formal K9A2 development program."
+            },
+            {
+              "date": "Jun 2025 - Aug 2026",
+              "title": "15-month operational testing",
+              "detail": "More than 600 live rounds fired; roughly 160 test criteria verified."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Combat suitability certified",
+              "detail": "DAPA formally declares K9A2 fit for combat operations."
+            },
+            {
+              "date": "Dec 2027",
+              "title": "Initial military deliveries",
+              "detail": "Hanwha Aerospace plans to deliver the first operational batch after standardization."
+            },
+            {
+              "date": "2028",
+              "title": "Full-scale mass production",
+              "detail": "DAPA plans transition to full-rate production for domestic fielding."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yonhap News Agency: Upgraded self-propelled howitzer passes 'fit for combat' testing",
+        "url": "https://en.yna.co.kr/view/AEN20261231002000315"
+      },
+      {
+        "label": "The Korea Herald: Hanwha's upgraded K9 clears military tests, with mass production set for 2028",
+        "url": "https://www.koreaherald.com/article/10985280"
+      },
+      {
+        "label": "BusinessKorea: Hanwha Completes K9A2 Development",
+        "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=285048"
+      }
+    ]
+  },
+  {
+    "slug": "isro-plans-14-launches-in-2027-and-approves-spadex-2-and-3-docking",
+    "title": "ISRO Sets 14 Launches for 2027 and Approves Two Orbital Docking Tests",
+    "category": "Launch & Exploration",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T05:28:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Launch Desk",
+    "image": "/images/isro-plans-14-launches-in-2027-and-approves-spadex-2-and-3-docking.jpg",
+    "imageAlt": "ISRO Polar Satellite Launch Vehicle rolling from the Vehicle Integration Facility to the First Launch Pad at Satish Dhawan Space Centre",
+    "imageCredit": "Photo: ISRO / Wikimedia Commons (GODL-India)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:PSLV_C61_vehicle_trasiting_from_VIF_to_FLP_at_SDSC_before_launch.webp",
+    "tags": [
+      "ISRO",
+      "India",
+      "SpaDeX",
+      "Chandrayaan-4",
+      "Gaganyaan",
+      "NSIL"
+    ],
+    "excerpt": "India told Parliament on Dec. 30 it plans 21 space launches in 2027, including 14 by ISRO, as the agency approves SpaDeX-2 and SpaDeX-3 orbital docking precursors.",
+    "keyTakeaways": [
+      "Union Minister Dr. Jitendra Singh told India's Lok Sabha on Dec. 30, 2026, that 2027 plans include 14 launches by ISRO, two by commercial arm NSIL, and five by private Indian firms.",
+      "The 21-launch 2027 slate follows five total Indian launches in 2026 (four by ISRO and one by a non-governmental entity), with India's space economy valued at $9 billion.",
+      "In its Dec. 25 achievements report, the Department of Space confirmed approval of SpaDeX-2 for Chandrayaan-4 sample transfer and SpaDeX-3 for Bharatiya Antariksh Station pressurized docking."
+    ],
+    "body": [
+      "India plans 21 orbital and space launches in 2027, anchored by 14 missions from the Indian Space Research Organisation (ISRO), two by its commercial arm NewSpace India Limited (NSIL), and five by non-governmental private entities, Union Minister of State for the Department of Space Dr. Jitendra Singh told the Lok Sabha on Dec. 30, 2026.",
+      "Speaking in Parliament in response to questions about private-sector attrition and launch cadence, Singh said India conducted five launches in 2026, comprising four ISRO flights and one mission by a non-governmental entity. He pushed back against concerns that commercial space reforms were weakening ISRO's institutional capacity, arguing that transferring mature launch and satellite manufacturing tasks to industry lets ISRO concentrate on national flagship programs including Gaganyaan and Chandrayaan.",
+      "Singh also highlighted the growth of India's space sector since policy reforms began in 2020 and were formalized under the Indian Space Policy-2023. He stated that India's space economy now stands at roughly $9 billion and is projected to reach $45 billion over the next 10 years, noting that 399 of the 434 foreign satellites ISRO has launched since its inception flew after 2014.",
+      "Alongside the expanded 2027 launch manifest, ISRO has formally approved two follow-on autonomous docking test missions, SpaDeX-2 and SpaDeX-3, according to the Indian Department of Space's 2026 achievements report released Dec. 25 and reported by SatNews on Dec. 29. Neither mission has an announced launch date yet, though both have cleared Preliminary Design Reviews with Critical Design Reviews currently underway.",
+      "SpaDeX-2 is designed to validate autonomous docking in a highly elliptical orbit along with sample transfer between two spacecraft, directly supporting India's multi-element Chandrayaan-4 lunar sample-return campaign, which has already completed its own Critical Design Review. SpaDeX-3 will test pressurized docking in a circular orbit using an indigenous docking mechanism built to international standards, paving the way for assembly and crewed operations at BAS-01, the first module of India's planned Bharatiya Antariksh Station.",
+      "Both missions build on the original Space Docking Experiment (SpaDeX), which launched on a Polar Satellite Launch Vehicle in late December 2024 with twin 220-kilogram satellites, SDX01 and SDX02. Those spacecraft completed India's first orbital docking on Jan. 16, 2025, followed by undocking, a second docking on April 20, 2025, and an orbital electrical power transfer demonstration before re-entering Earth's atmosphere in October 2026. Readers can monitor upcoming international launch dates on AerospaceQuant's Global Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "India Planned 2027 Space Launches by Operator (21 Total)",
+          "categories": [
+            "ISRO",
+            "Private Firms (NGEs)",
+            "NSIL (Commercial Arm)"
+          ],
+          "series": [
+            {
+              "name": "2027 Planned Launches",
+              "data": [
+                14,
+                5,
+                2
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: Union Minister Dr. Jitendra Singh Lok Sabha reply, Dec. 30, 2026 (via The Hindu / News On AIR). Compares with 5 launches in 2026 (4 ISRO, 1 NGE)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Out of the 434 foreign satellites that have been launched since the inception of ISRO, more than 90%, or 399, were launched after 2014. Notwithstanding apprehensions and scepticism, we are on a growth trajectory and the pace is increasing with each passing day.",
+          "attribution": "Dr. Jitendra Singh",
+          "role": "Union Minister of State for the Department of Space, Lok Sabha (Dec. 30, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "ISRO SpaDeX orbital docking program roadmap (source: Department of Space 2026 report via SatNews, Dec. 29, 2026).",
+          "headers": [
+            "Mission",
+            "Target Orbit",
+            "Primary Objective",
+            "Program Link",
+            "Status"
+          ],
+          "rows": [
+            [
+              "SpaDeX (Original)",
+              "Low Earth orbit",
+              "Autonomous docking & power transfer (220 kg twin sats)",
+              "Foundational tech demo",
+              "Completed; re-entered Oct 2026"
+            ],
+            [
+              "SpaDeX-2",
+              "Highly elliptical orbit",
+              "Elliptical docking & inter-spacecraft sample transfer",
+              "Chandrayaan-4 lunar sample return",
+              "Approved; PDR done, CDR underway"
+            ],
+            [
+              "SpaDeX-3",
+              "Circular orbit",
+              "Pressurized docking via international-standard mechanism",
+              "Bharatiya Antariksh Station (BAS-01)",
+              "Approved; PDR done, CDR underway"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hindu: ISRO plans 14 launches in 2027: Minister Jitendra Singh",
+        "url": "https://www.thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece"
+      },
+      {
+        "label": "News On AIR (Akashvani): ISRO plans 14 launches in 2027 with focus on national missions",
+        "url": "https://newsonair.gov.in/isro-plans-14-launches-in-2027-with-focus-on-national-missions/"
+      },
+      {
+        "label": "SatNews: ISRO Approves SpaDeX-2 and SpaDeX-3 Docking Test Missions",
+        "url": "https://satnews.com/2026/12/29/isro-approves-spadex-2-and-spadex-3-docking-test-missions/"
+      }
+    ]
+  },
+  {
+    "slug": "airbus-buys-back-3m-shares-for-600m-euros-in-first-buyback-tranche",
+    "title": "Airbus Repurchases 3 Million Shares for €600M in First Buyback Tranche",
+    "category": "Defense Primes & Earnings",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T05:27:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/airbus-buys-back-3m-shares-for-600m-euros-in-first-buyback-tranche.jpg",
+    "imageAlt": "Airbus A350-941 widebody aircraft inside the final assembly line hangar in Toulouse",
+    "imageCredit": "Photo: Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_on_the_assembly_line_in_Toulouse.jpg",
+    "tags": [
+      "Airbus",
+      "Share Buyback",
+      "Europe",
+      "Defense Primes",
+      "Capital Allocation"
+    ],
+    "excerpt": "Airbus SE completed the first tranche of its €5 billion multi-year share buyback on Dec. 29, repurchasing 3,008,454 shares for €600 million ahead of planned cancellation.",
+    "keyTakeaways": [
+      "Airbus SE repurchased 3,008,454 shares for €599,999,881 between Nov. 9 and Dec. 23, 2026, concluding the first tranche of its multi-year buyback program.",
+      "AerospaceQuant calculates an implied average repurchase price of €199.44 per share, utilizing 75.0% of the €800 million tranche ceiling and 12.0% of the €5 billion overall authorization.",
+      "Airbus intends to cancel all repurchased shares under shareholder authority granted at its April 14, 2026 Annual General Meeting, with further tranches running through July 31, 2029."
+    ],
+    "body": [
+      "Airbus SE (EPA: AIR) announced on Dec. 29, 2026, that it has completed the first tranche of its multi-year share buyback program, repurchasing 3,008,454 shares for a total outlay of €599,999,881 between Nov. 9 and Dec. 23, 2026.",
+      "The initial tranche carried a maximum authorization of up to €800 million, with the pace and final size of purchases subject to market conditions. Based on Airbus's disclosed figures, AerospaceQuant calculates an implied average repurchase price of €199.44 per share, representing 75.0% of the first tranche's €800 million ceiling and 12.0% of the full €5 billion multi-year program cap.",
+      "Airbus confirmed it intends to cancel the shares acquired through the buyback rather than hold them as treasury stock for employee share plans, permanently reducing its issued share count. The multi-year authorization will be executed in multiple tranches over a period ending no later than July 31, 2029.",
+      "The repurchase program operates under authority granted to the Airbus SE Board of Directors by shareholders at the company's April 14, 2026 Annual General Meeting, which permits repurchases of up to 10% of issued share capital. Continued execution across subsequent tranches through 2029 remains subject to ongoing shareholder approval.",
+      "Airbus enters 2027 balancing commercial airliner production ramps with European defense and space backlog expansion, including Germany's €2.7 billion order for two Airbus missile early-warning satellites earlier in December. Readers can compare capital returns and financials across major U.S. defense primes on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Airbus Buyback Tranche 1 Spend vs. Program Ceilings (€ Millions)",
+          "categories": [
+            "Tranche 1 Executed (Nov-Dec 2026)",
+            "Tranche 1 Max Cap",
+            "Full Program Cap (Through Jul 2029)"
+          ],
+          "series": [
+            {
+              "name": "Amount (€M)",
+              "data": [
+                600,
+                800,
+                5000
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: Airbus SE press release, Dec. 29, 2026. Exact Tranche 1 spend: €599,999,881 for 3,008,454 shares."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Airbus SE multi-year share buyback program summary (source: Airbus SE release, Dec. 29, 2026).",
+          "headers": [
+            "Program Metric",
+            "Verified Figure"
+          ],
+          "rows": [
+            [
+              "Tranche 1 shares repurchased",
+              "3,008,454 shares"
+            ],
+            [
+              "Tranche 1 total spend",
+              "€599,999,881 (75.0% of €800M cap)"
+            ],
+            [
+              "Implied average price (AQ calc)",
+              "€199.44 per share"
+            ],
+            [
+              "Tranche 1 execution window",
+              "Nov. 9, 2026 to Dec. 23, 2026"
+            ],
+            [
+              "Full program ceiling & end date",
+              "Up to €5 billion through July 31, 2029"
+            ],
+            [
+              "Share disposition & AGM limit",
+              "Intended for cancellation; up to 10% share capital (Apr 14, 2026 AGM)"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Airbus SE: Airbus concludes first tranche of multi-year share buyback programme (Dec. 29, 2026)",
+        "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-concludes-first-tranche-of-multi-year-share-buyback-programme"
+      }
+    ]
+  },
+  {
     "slug": "am-general-protests-oshkosh-152m-marine-corps-jltv-award-at-gao",
     "title": "AM General Protests Oshkosh's $152M Marine Corps JLTV Award at GAO",
     "category": "Defense Programs & Contracts",
@@ -13461,7 +13807,7 @@
   },
   {
     "slug": "falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494",
-    "title": "SpaceX Delays Space Force USSF-494 Falcon 9 Launch to Jan. 4",
+    "title": "SpaceX Pushes Space Force USSF-494 Falcon 9 Launch to Jan. 8",
     "category": "Launch & Exploration",
     "date": "2026-12-27",
     "publishedAt": "2026-12-27T01:50:00Z",
@@ -13477,16 +13823,16 @@
       "Vandenberg",
       "Starshield"
     ],
-    "excerpt": "SpaceX's Falcon 9 launch of the classified USSF-494 mission from Vandenberg slipped from Dec. 30 to no earlier than 00:11 UTC on Jan. 4, 2027, Launch Library 2 shows.",
+    "excerpt": "SpaceX's Falcon 9 launch of the classified USSF-494 mission from Vandenberg slipped again from Jan. 4 to no earlier than 23:02 UTC on Jan. 8, 2027, Launch Library 2 shows.",
     "keyTakeaways": [
-      "USSF-494 did not launch on Dec. 30; the Falcon 9 from Vandenberg SLC-4E now targets no earlier than 00:11 UTC Jan. 4, 2027 (4:11 p.m. PT Jan. 3), with a four-hour window.",
+      "USSF-494 has slipped a second time from Jan. 4 to no earlier than 23:02 UTC on Friday, Jan. 8, 2027 (3:02 p.m. PT), with a four-hour launch window from Vandenberg SLC-4E.",
       "SpaceX says the first-stage booster will make its 16th flight before landing on the Of Course I Still Love You droneship in the Pacific Ocean roughly 8 minutes 23 seconds after liftoff.",
       "Launch Library 2 lists USSF-494 as a classified U.S. Space Force flight carrying Starshield satellites for the Space Data Network Backbone; SpaceX has not disclosed payload details."
     ],
     "body": [
-      "Update (Dec 30, 2026): USSF-494 did not fly on Dec. 30. Launch Library 2 now lists the Falcon 9 launch from SLC-4E at Vandenberg no earlier than 00:11 UTC on Monday, Jan. 4, 2027 (4:11 p.m. PT on Sunday, Jan. 3), with a four-hour window, citing SpaceX's mission page. The flight remains marked Go for Launch. Launch Library 2 records show the target first moved off Dec. 30 late on Dec. 29 before settling on Jan. 4; SpaceX had not published a reason on sources we could read.",
-      "SpaceX is targeting no earlier than 01:20 UTC on Wednesday, December 30 (5:20 p.m. PT on Tuesday, December 29) to launch the classified USSF-494 mission for the U.S. Space Force on a Falcon 9 from Space Launch Complex 4E (SLC-4E) at Vandenberg Space Force Base in California.",
-      "According to SpaceX's USSF-494 mission page, the primary launch window runs four hours from 5:20 p.m. PT, with a backup window opening at 01:06 UTC on December 31 (5:06 p.m. PT on December 30). Launch Library 2 lists the flight as Go for Launch at 01:20 UTC on December 30 after an update on December 24, and SpaceX plans to start its live webcast on X approximately 10 minutes before liftoff.",
+      "Update (Dec 31, 2026): USSF-494 has slipped a second time. Launch Library 2 updated its manifest at 20:37 UTC on Dec. 30, citing SpaceX's USSF-494 mission page, moving the Falcon 9 liftoff from Space Launch Complex 4E at Vandenberg Space Force Base to no earlier than 23:02 UTC on Friday, Jan. 8, 2027 (3:02 p.m. PT), with a four-hour window closing at 03:02 UTC on Jan. 9. The mission remains marked Go for Launch; earlier records showed Space Launch Delta 30 citing launch-site weather when the flight initially moved off Dec. 30.",
+      "SpaceX had originally targeted no earlier than 01:20 UTC on Wednesday, December 30 (5:20 p.m. PT on Tuesday, December 29), before shifting briefly to Jan. 4 at 00:11 UTC and then to the Jan. 8 window.",
+      "According to SpaceX's USSF-494 mission page, the primary launch window runs four hours from SLC-4E at Vandenberg Space Force Base in California, and SpaceX plans to start its live webcast on X approximately 10 minutes before liftoff.",
       "SpaceX's mission description does not identify the spacecraft aboard. Launch Library 2 classifies USSF-494 as a Government/Top Secret low Earth orbit mission carrying a batch of Starshield satellites for the Space Force's Space Data Network (SDN) Backbone, which operates alongside the Space Development Agency's Transport Layer to relay tactical military data over optical crosslinks.",
       "The mission will mark the 16th flight for the assigned Falcon 9 first-stage booster. SpaceX said the booster previously flew Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136, NROL-53, and eight Starlink missions, and is scheduled to touch down on the Of Course I Still Love You droneship in the Pacific Ocean about 8 minutes 23 seconds after liftoff.",
       "SpaceX cautioned that residents of Santa Barbara, San Luis Obispo, and Ventura counties could hear one or more sonic booms depending on upper-level winds and weather. USSF-494 follows SpaceX's December 17 launch of USSF-491 from the same Vandenberg pad, covered in AerospaceQuant's report on the eighth SDN Backbone flight, and readers can track upcoming countdown windows on AerospaceQuant's Global Launch Manifest."
@@ -13495,17 +13841,17 @@
       {
         "after": 2,
         "agenda": {
-          "title": "USSF-494 countdown and ascent milestones (SpaceX mission timeline)",
+          "title": "USSF-494 countdown and ascent milestones (SpaceX / Launch Library 2, updated Dec. 30)",
           "items": [
             {
-              "date": "Dec 30 01:10Z",
+              "date": "Jan 8 22:52Z",
               "title": "Live webcast opens",
               "detail": "Official SpaceX stream on X (@SpaceX) starts roughly 10 minutes before liftoff."
             },
             {
-              "date": "Dec 30 01:20Z",
+              "date": "Jan 8 23:02Z",
               "title": "Four-hour launch window opens",
-              "detail": "5:20 p.m. PT Dec. 29 from SLC-4E, Vandenberg SFB; backup window Dec. 31 at 01:06 UTC."
+              "detail": "3:02 p.m. PT Jan. 8 from SLC-4E, Vandenberg SFB; window closes 03:02 UTC Jan. 9."
             },
             {
               "date": "T+02:26 / 02:30",
@@ -13523,7 +13869,7 @@
       {
         "after": 4,
         "table": {
-          "caption": "USSF-494 mission summary (sources: SpaceX mission API & Launch Library 2, Dec. 27, 2026).",
+          "caption": "USSF-494 mission summary (sources: SpaceX mission page & Launch Library 2, updated Dec. 30, 2026).",
           "headers": [
             "Mission Attribute",
             "Verified Detail"
@@ -13534,12 +13880,12 @@
               "Falcon 9 Block 5, SLC-4E, Vandenberg SFB, California"
             ],
             [
-              "Primary window (NET)",
-              "Dec. 30, 2026, 01:20 to 05:20 UTC (Dec. 29, 5:20 p.m. PT)"
+              "Updated window (NET)",
+              "Jan. 8, 2027, 23:02 UTC to Jan. 9, 03:02 UTC (Jan. 8, 3:02 p.m. PT)"
             ],
             [
-              "Backup window",
-              "Dec. 31, 2026, 01:06 UTC (Dec. 30, 5:06 p.m. PT)"
+              "Prior targets",
+              "Dec. 30, 2026 (01:20 UTC); Jan. 4, 2027 (00:11 UTC)"
             ],
             [
               "Booster history",
@@ -13549,8 +13895,7 @@
               "Recovery vessel",
               "Of Course I Still Love You droneship (Pacific Ocean)"
             ]
-          ],
-          "source": "SpaceX USSF-494 mission page & Launch Library 2"
+          ]
         }
       }
     ],
@@ -13566,7 +13911,7 @@
     ],
     "image": "/images/falcon-9-targets-dec-30-vandenberg-liftoff-for-space-force-ussf-494-ai.jpg",
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-30T01:37:00Z"
+    "updatedAt": "2026-12-31T05:30:00Z"
   },
   {
     "slug": "raytheon-invests-5-9m-in-japan-and-eyes-non-aegis-spy-6-warships",
