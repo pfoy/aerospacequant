@@ -1,5 +1,316 @@
 [
   {
+    "slug": "am-general-protests-oshkosh-152m-marine-corps-jltv-award-at-gao",
+    "title": "AM General Protests Oshkosh's $152M Marine Corps JLTV Award at GAO",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-31T02:35:00Z",
+    "updatedAt": "2026-12-31T02:35:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "JLTV prime contractor AM General filed GAO bid protest B-425173.1 challenging the Marine Corps' $152 million second-source award to Oshkosh Defense for up to 300 vehicles.",
+    "image": "/images/am-general-protests-oshkosh-152m-marine-corps-jltv-award-at-gao.jpg",
+    "imageAlt": "U.S. military Joint Light Tactical Vehicle (JLTV) armored utility truck",
+    "imageCredit": "U.S. Department of Defense photo (Wikimedia Commons, Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:M1281_JLTV-CCWC.jpg",
+    "keyTakeaways": [
+      "AM General filed a Government Accountability Office bid protest (file no. B-425173.1) on Dec. 21, 2026, challenging the U.S. Marine Corps' second-source JLTV contract awarded to Oshkosh Defense, Janes reported on Dec. 30.",
+      "The protested firm-fixed-price IDIQ contract carries a $152 million ceiling covering up to 300 JLTV A1 vehicles through fiscal 2028 to address what Marine Corps officials called a fielding gap in the JLTV A2 program.",
+      "The protest docket remains open with the federal government facing an end-of-March 2027 deadline to respond, leaving initial December delivery order timing uncertain."
+    ],
+    "body": [
+      "Joint Light Tactical Vehicle (JLTV) prime contractor AM General has filed a bid protest with the Government Accountability Office (GAO) challenging the U.S. Marine Corps' $152 million second-source vehicle contract awarded to rival Oshkosh Defense, Janes reported on Dec. 30, 2026, citing a Dec. 21 GAO docket notice.",
+      "The open protest, listed under GAO file number B-425173.1, gives the federal government until the end of March 2027 to respond. AM General did not respond to a Janes request for comment on the grounds of its protest.",
+      "The Marine Corps awarded Oshkosh Defense (NYSE: OSK) the firm-fixed-price indefinite-delivery/indefinite-quantity (IDIQ) contract on Dec. 11, 2026, without full and open competition. The award carries a $152 million ceiling for a maximum of 300 JLTV A1 vehicles built in Oshkosh, Wisconsin, with work running through fiscal 2028. At the full ceiling across 300 units, the contract averages roughly $507,000 per vehicle including support, an AerospaceQuant calculation that will vary with final order quantities.",
+      "In a Dec. 11 statement cited by Janes, Jennifer Moore, program manager for tactical wheeled vehicles at Portfolio Acquisition Executive Marine Corps, said the second-source award is designed to narrow a fielding gap caused by delays in the JLTV A2 program. Oshkosh previously delivered more than 6,000 JLTV A1 vehicles to the Marine Corps before AM General won the follow-on JLTV A2 production contract in 2023.",
+      "A Marine Corps spokesperson told Janes on Dec. 14 that the service planned to place its first order under the Oshkosh IDIQ before the end of December, but did not answer follow-up questions about whether AM General's protest halts or delays that order. In a Dec. 16 statement issued before the protest was docketed, an AM General spokesperson told Janes the company would continue ramping up JLTV A2 production to meet all requirements and planned to work with the program office to reconcile current procurement actions with existing commitments.",
+      "Readers tracking U.S. defense contractor revenue, margins, and backlog across major tactical and aerospace programs can review SEC Form 10-K data in the AerospaceQuant Defense Primes tracker."
+    ],
+    "sources": [
+      {
+        "label": "Janes: AM General protests USMC JLTV contract award to Oshkosh Defense (Dec. 30, 2026)",
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/am-general-protest-jltv-contract-award"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "title": "Marine Corps JLTV Second-Source Award and GAO Protest Summary",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Protesting Contractor",
+              "AM General (JLTV A2 prime contractor)"
+            ],
+            [
+              "Awardee",
+              "Oshkosh Defense (NYSE: OSK)"
+            ],
+            [
+              "GAO Protest Docket",
+              "File No. B-425173.1 (filed Dec. 21, 2026)"
+            ],
+            [
+              "Contract Ceiling & Scope",
+              "$152M firm-fixed-price IDIQ; up to 300 JLTV A1 vehicles"
+            ],
+            [
+              "Government Response Deadline",
+              "End of March 2027"
+            ]
+          ],
+          "footnote": "Source: Janes reporting on GAO docket B-425173.1 and U.S. Marine Corps statements, Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "USMC JLTV Second-Source Procurement Timeline",
+          "items": [
+            {
+              "date": "2023",
+              "title": "AM General wins JLTV A2 follow-on",
+              "detail": "AM General takes over as JLTV A2 prime after Oshkosh delivered more than 6,000 JLTV A1s to the Marine Corps."
+            },
+            {
+              "date": "Dec 11, 2026",
+              "title": "USMC awards $152M second-source IDIQ",
+              "detail": "Marine Corps selects Oshkosh Defense for up to 300 JLTV A1 vehicles to close the JLTV A2 fielding gap."
+            },
+            {
+              "date": "Dec 21, 2026",
+              "title": "AM General files GAO protest B-425173.1",
+              "detail": "GAO publishes open bid protest notice challenging the second-source award."
+            },
+            {
+              "date": "End of Mar 2027",
+              "title": "GAO protest response deadline",
+              "detail": "Deadline for the federal government to respond to AM General's protest."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "pentagon-counts-140-jilin-1-satellites-as-china-lags-648-unit-g60-goal",
+    "title": "Pentagon Counts 140 Jilin-1 Satellites as China Lags 648-Unit G60 Goal",
+    "category": "Satellites & Orbital Ops",
+    "publishedAt": "2026-12-31T02:34:00Z",
+    "updatedAt": "2026-12-31T02:34:00Z",
+    "readTime": "5 min read",
+    "author": "AerospaceQuant Orbit Desk",
+    "excerpt": "The Pentagon's 2026 China Military Power Report counts 140 Jilin-1 imaging satellites and 93 launches in 2025, while Shanghai Spacecom's G60 constellation stalled near 100 units.",
+    "imageAlt": "Small satellites deployed into low-Earth orbit above Earth's horizon",
+    "keyTakeaways": [
+      "China expanded its commercial Jilin-1 low-Earth-orbit imaging constellation to 140 satellites by October 2025 to sharpen sensing for a potential Taiwan contingency, according to the Pentagon's 2026 China Military Power Report cited by DefenseScoop on Dec. 30.",
+      "Shanghai Spacecom Satellite Technology grew its G60 (Spacesail) broadband constellation to roughly 100 satellites in 2025, well below its 648-satellite target for the year as Beijing pursues a 10,000-satellite network by 2030.",
+      "China conducted 93 space launches in 2025, up 37% year over year, while flight-testing multiple sixth-generation fighter prototypes, including at least one tri-engine design, and flying its CH-7 stealth drone for the first time."
+    ],
+    "body": [
+      "China expanded its commercial Jilin-1 low-Earth-orbit (LEO) imaging constellation to 140 satellites by October 2025 while its rival broadband network fell sharply behind schedule, according to the Pentagon's 2026 China Military Power Report detailed by DefenseScoop on Dec. 30, 2026.",
+      "The annual Defense Department assessment to Congress said Beijing broadened both LEO and geosynchronous satellite networks in 2025 to strengthen intelligence collection against the United States and allies. Jilin-1's 140 imaging spacecraft are geared toward high-resolution sensing in a potential Taiwan conflict, while Shanghai Spacecom Satellite Technology lifted its G60, or Spacesail, communications constellation to roughly 100 satellites, far short of the 648 spacecraft the company had projected deploying in 2025.",
+      "Despite that deployment shortfall, the Pentagon noted Beijing's overarching goal remains placing 10,000 G60 communications satellites in orbit by 2030 to achieve near-global coverage rivaling SpaceX's Starlink and giving deployed People's Liberation Army (PLA) forces resilient communications, navigation, sensing, and data links. Across all space programs, China logged 93 launches in 2025, a 37% increase over the prior year, including its first recoveries of reusable launch vehicles.",
+      "The report also highlighted Chinese progress on kinetic and non-kinetic counterspace systems in 2025, spanning directed-energy weapons and anti-satellite capabilities designed to counter proliferated constellations. DefenseScoop noted that those findings follow Reuters reporting of China's first test of a space-based interceptor in October 2026, in which an orbiting satellite fired a weapon at a ground-launched missile roughly a month after U.S. Air Force Secretary Troy Meink publicly acknowledged that the United States fields on-orbit space weapons.",
+      "In military aviation, the Pentagon assessed that the PLA flight-tested multiple sixth-generation fighter prototypes in 2025 aimed at expanding stealth and maneuverability, while the PLA Navy studied the feasibility of developing its own carrier-capable variant. Beijing also pushed autonomous unmanned systems forward, conducting the first flight of the CH-7 stealth drone, opening a new unmanned test base in Tibet, testing uncrewed cargo drones, and displaying multiple collaborative combat aircraft at its September 2025 Victory Day parade.",
+      "The air and space milestones sit alongside the report's headline defense-spending estimate of $324 billion to $402 billion in 2025 and China's drive to be capable of achieving strategic decisive victory over Taiwan by 2027. Readers can monitor active orbital tracks and global launch cadence in the AerospaceQuant Satellite Tracker and Launch Manifest."
+    ],
+    "sources": [
+      {
+        "label": "DefenseScoop: Pentagon report lays out Chinese advancements in military aircraft and space systems (Dec. 30, 2026)",
+        "url": "https://defensescoop.com/2026/12/30/2026-china-military-power-report/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "China LEO Satellite Counts Reported in Pentagon 2026 CMPR",
+          "categories": [
+            "G60 Spacesail Actual (2025)",
+            "Jilin-1 Imaging (Oct 2025)",
+            "G60 Spacesail Target (2025)"
+          ],
+          "series": [
+            {
+              "name": "Satellites",
+              "data": [
+                100,
+                140,
+                648
+              ]
+            }
+          ],
+          "y_axis_format": "number",
+          "footnote": "Source: U.S. Department of Defense 2026 China Military Power Report via DefenseScoop, Dec. 30, 2026. Beijing's 2030 target for G60 is 10,000 satellites."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "title": "Pentagon 2026 CMPR: China Space and Aviation Milestones",
+          "headers": [
+            "Domain / System",
+            "2025 Status Reported by DoD",
+            "Strategic Target / Note"
+          ],
+          "rows": [
+            [
+              "Jilin-1 Imaging (LEO)",
+              "140 satellites (as of Oct. 2025)",
+              "High-resolution sensing for Taiwan contingency"
+            ],
+            [
+              "G60 / Spacesail (LEO)",
+              "~100 satellites deployed",
+              "Missed 648 target for 2025; 10,000 target by 2030"
+            ],
+            [
+              "Space Launches",
+              "93 launches (+37% YoY)",
+              "Included first reusable launch vehicle recoveries"
+            ],
+            [
+              "Sixth-Gen Fighter",
+              "Multiple prototypes flight-tested",
+              "Includes tri-engine variant; PLAN studying naval model"
+            ],
+            [
+              "Unmanned Systems",
+              "CH-7 stealth UAV first flight",
+              "New Tibet test base; CCA wingmen shown Sept. 2025"
+            ]
+          ],
+          "footnote": "Source: U.S. Department of Defense 2026 China Military Power Report via DefenseScoop, Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "At least one prototype sixth-generation fighter is equipped with three engines, enabling greater range, higher speeds, or both for air intercept missions.",
+          "attribution": "U.S. Department of Defense",
+          "role": "2026 China Military Power Report"
+        }
+      }
+    ],
+    "image": "/images/pentagon-counts-140-jilin-1-satellites-as-china-lags-648-unit-g60-goal.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/iss072e352045"
+  },
+  {
+    "slug": "australia-eyes-2028-lockheed-martin-prsm-production-four-years-early",
+    "title": "Australia Eyes 2028 Lockheed Martin PrSM Production Four Years Early",
+    "category": "Defense Programs & Contracts",
+    "publishedAt": "2026-12-31T02:33:00Z",
+    "updatedAt": "2026-12-31T02:33:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "excerpt": "Australia's 2026 GWEO Plan proposes starting domestic Lockheed Martin Precision Strike Missile production at Port Wakefield in 2028, up to four years ahead of schedule.",
+    "image": "/images/australia-eyes-2028-lockheed-martin-prsm-production-four-years-early.jpg",
+    "imageAlt": "Precision Strike Missile (PrSM) launching from a mobile rocket launcher during an Indo-Pacific test",
+    "imageCredit": "U.S. Army photo (Wikimedia Commons, Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Precision_strike_missile_aml_maritime_seeker_palau_1.jpg",
+    "keyTakeaways": [
+      "Australia's 2026 Guided Weapons and Explosive Ordnance (GWEO) Plan, released Dec. 21 and detailed by Janes and Defence Industry Europe on Dec. 30, proposes starting domestic Lockheed Martin PrSM production at Port Wakefield in 2028, up to four years early.",
+      "The plan draws on A$26 billion to A$36 billion (US$17 billion to US$23 billion) in planned 10-year GWEO spending through 2035-36, including A$6.1 billion (US$3.97 billion) already approved.",
+      "A final decision remains pending and requires a U.S. manufacturing agreement, building on Lockheed Martin Australia's GMLRS assembly line at Port Wakefield that won U.S. verification in November 2026."
+    ],
+    "body": [
+      "Australia's Department of Defence is pursuing options to begin domestic production of Lockheed Martin's Precision Strike Missile (PrSM) at Port Wakefield in South Australia from 2028, up to four years earlier than previously projected, according to the 2026 Australian Guided Weapons and Explosive Ordnance (GWEO) Plan released Dec. 21 and reported by Janes and Defence Industry Europe on Dec. 30.",
+      "Canberra has not yet made a final production decision and still requires a bilateral manufacturing agreement with the United States. The 2026 GWEO Plan draws on Australia's 2026 Integrated Investment Program, outlining A$26 billion to A$36 billion (US$17 billion to US$23 billion) in planned munitions investment from 2026-27 to 2035-36, of which A$6.1 billion (US$3.97 billion) was already approved when the program was published in April.",
+      "The proposed 2028 PrSM start leverages Lockheed Martin Australia's existing Guided Multiple Launch Rocket System (GMLRS) assembly line at Port Wakefield, established under an initial A$37.4 million contract signed in January 2024. The site began assembling GMLRS rounds from imported components in December 2025, becoming the first GMLRS line outside the United States; an Australian-made rocket was test-fired at Woomera in April 2026, and the United States certified the line in November 2026.",
+      "Under the roadmap, Port Wakefield would handle initial PrSM assembly before larger production runs begin in the early 2030s alongside the newly selected Avalon, Victoria site for the Australian Weapons Manufacturing Complex. Local suppliers are slated to manufacture steering systems and thermal batteries and perform final assembly of guidance units and fuzes, prioritizing explosives, propellants, and components shared across the PrSM family.",
+      "PrSM offers a range of up to 500 kilometers, with future variants designed to exceed 1,000 kilometers. The Australian Army first fired PrSM from a HIMARS launcher during Exercise Talisman Sabre in July 2025, two years ahead of schedule, is procuring an initial batch of Increment 2 missiles, and plans to negotiate purchases of future models including Increment 4 while standing up a second HIMARS regiment.",
+      "For Lockheed Martin (NYSE: LMT), which reported $75.05 billion in FY2025 revenue in its SEC Form 10-K, accelerating allied PrSM output expands dual-source capacity for Indo-Pacific deterrence. Readers can compare Lockheed Martin's financials against 11 other contractors in the AerospaceQuant Defense Primes tracker."
+    ],
+    "sources": [
+      {
+        "label": "Janes: Special Report - Australia accelerates missile production and sustainment plans (Dec. 30, 2026)",
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/special-report-australia-accelerates-missile-production-and-sustainment-plans"
+      },
+      {
+        "label": "Defence Industry Europe: Australia says PrSM missile production could begin in 2028 at Lockheed Martin's GMLRS plant (Dec. 30, 2026)",
+        "url": "https://defence-industry.eu/australia-says-prsm-missile-production-could-begin-in-2028-at-lockheed-martins-gmlrs-plant/"
+      }
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "If you want to avoid being at the back of the queue, you have to build your own.",
+          "attribution": "Pat Conroy",
+          "role": "Minister for Defence Industry, Australia"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "Australia 2026 GWEO Plan Guided-Missile Roadmap",
+          "headers": [
+            "Program / Site",
+            "Target / Status",
+            "Key Figures"
+          ],
+          "rows": [
+            [
+              "10-Year GWEO Investment (2026-27 to 2035-36)",
+              "2026 Integrated Investment Program",
+              "A$26B-A$36B planned (A$6.1B approved)"
+            ],
+            [
+              "Port Wakefield GMLRS Line (SA)",
+              "U.S.-certified Nov. 2026",
+              "Assembled Dec. 2025; Woomera test Apr. 2026"
+            ],
+            [
+              "Port Wakefield PrSM Line (SA)",
+              "Proposed 2028 start (4 yrs early)",
+              "500 km range (1,000+ km future); needs U.S. deal"
+            ],
+            [
+              "Avalon AWMC (Victoria)",
+              "Preferred site named Dec. 2026",
+              "Lockheed Martin Australia scaled factory hub"
+            ]
+          ],
+          "footnote": "Sources: 2026 Australian GWEO Plan (Dec. 21, 2026) via Janes and Defence Industry Europe, Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Australia Sovereign PrSM and GMLRS Milestones",
+          "items": [
+            {
+              "date": "Jan 2024",
+              "title": "Initial A$37.4M Lockheed GMLRS deal",
+              "detail": "Australia signs foundational agreement to establish domestic GMLRS assembly."
+            },
+            {
+              "date": "Jul 2025",
+              "title": "First Australian PrSM live firing",
+              "detail": "Australian Army fires PrSM from HIMARS during Exercise Talisman Sabre, two years early."
+            },
+            {
+              "date": "Dec 2025 - Nov 2026",
+              "title": "Port Wakefield GMLRS verification",
+              "detail": "Local assembly begins Dec. 2025, Woomera test firing follows in April, and U.S. certification completes in November."
+            },
+            {
+              "date": "2028 (Target)",
+              "title": "Proposed Port Wakefield PrSM production",
+              "detail": "Initial domestic PrSM builds up to four years early, ahead of larger runs in the early 2030s."
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
     "slug": "austal-usa-opens-390000-sq-ft-navy-submarine-module-plant",
     "title": "Austal USA Opens 390,000-Sq-Ft Navy Submarine Module Plant",
     "category": "Defense Programs & Contracts",
@@ -23667,12 +23978,13 @@
       "The 2026 GWEO Plan update confirms Avalon and Port Wakefield, South Australia as twin guided-missile hubs alongside a third Newcastle factory with Kongsberg for Joint Strike Missiles starting in 2027."
     ],
     "body": [
+      "Update (Dec. 31): Australia's formal 2026 Guided Weapons and Explosive Ordnance (GWEO) Plan, released Dec. 21 and detailed by Janes and Defence Industry Europe on Dec. 30, confirmed Avalon, Victoria as the preferred Australian Weapons Manufacturing Complex site under A$26 billion to A$36 billion (US$17 billion to US$23 billion) in planned 10-year GWEO spending through 2035-36, with A$6.1 billion (US$3.97 billion) already approved. The plan also proposed accelerating initial domestic production of Lockheed Martin's Precision Strike Missile (PrSM) at Port Wakefield, South Australia to 2028, up to four years earlier than previously projected, pending a bilateral manufacturing agreement with the United States.",
       "Australia and Lockheed Martin have selected Avalon, Victoria as the preferred site for a new Australian Weapons Manufacturing Complex designed to produce up to 4,000 Guided Multiple Launch Rocket System (GMLRS) missiles a year under Canberra's A$36 billion Guided Weapons and Explosive Ordnance (GWEO) Plan.",
       "Announced December 20, 2026 by Defence Industry Minister Pat Conroy ahead of the government's 2026 GWEO Plan update, the Victoria complex will join Port Wakefield in South Australia as one of two sovereign guided-missile production hubs, pending final site assessments and regulatory approvals.",
       "The factory will be built by Fox Group Holdings on land adjacent to Avalon Airport near Geelong and leased and operated by Lockheed Martin (NYSE: LMT). Canberra selected Avalon over a competing Defence site near Bendigo after more than a year of negotiations, citing proximity to Geelong's skilled manufacturing workforce and an existing defense precinct that already hosts Hanwha's armored vehicle assembly facility opened in 2024.",
       "Australia is currently the only country outside the United States manufacturing GMLRS rounds. Beyond GMLRS output of up to 4,000 rockets per year, Australian officials said the Avalon complex is being designed to build Lockheed Martin's Precision Strike Missile (PrSM), which reaches targets up to 500 kilometers away compared with the 40-kilometer maximum range of legacy Australian rocket munitions, as well as future long-range weapons.",
       "The Avalon site anchors a broader three-hub domestic missile architecture backed by A$36 billion over the next decade. Alongside Avalon and Port Wakefield, a third missile plant near Newcastle is scheduled to begin producing Joint Strike Missiles in 2027 in partnership with Norway's Kongsberg Defence & Aerospace.",
-      "For Lockheed Martin, which logged $75.05 billion in FY2025 revenue in its SEC Form 10-K, a sovereign Australian GMLRS and PrSM manufacturing footprint adds high-volume allied capacity at a time when U.S., European, and Indo-Pacific militaries are competing for solid-rocket-motor and seeker supply. Watch Canberra's formal 2026 GWEO Plan publication on December 21 for construction timelines and initial Australian production lot schedules."
+      "For Lockheed Martin, which logged $75.05 billion in FY2025 revenue in its SEC Form 10-K, a sovereign Australian GMLRS and PrSM manufacturing footprint adds high-volume allied capacity at a time when U.S., European, and Indo-Pacific militaries are competing for solid-rocket-motor and seeker supply."
     ],
     "exhibits": [
       {
@@ -23721,7 +24033,8 @@
         "label": "Australian Manufacturing: Lockheed Martin Australia secures Avalon site for guided weapons manufacturing push",
         "url": "https://www.australianmanufacturing.com.au/lockheed-martin-australia-secures-avalon-site-for-guided-weapons-manufacturing-push/"
       }
-    ]
+    ],
+    "updatedAt": "2026-12-31T02:32:00Z"
   },
   {
     "slug": "general-dynamics-backlog-doubles-to-220b-as-prime-backlogs-jump-36",
