@@ -1,5 +1,368 @@
 [
   {
+    "slug": "raytheon-wins-548-5m-navy-contract-for-12-growler-jammer-shipsets",
+    "title": "Raytheon Wins $548.5M Navy Order for 12 Growler Jammer Shipsets",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T11:30:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/raytheon-wins-548-5m-navy-contract-for-12-growler-jammer-shipsets.jpg",
+    "imageAlt": "U.S. Navy EA-18G Growler electronic attack aircraft on the flight deck of the aircraft carrier USS Nimitz",
+    "imageCredit": "Photo: U.S. Navy / Wikimedia Commons (Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:EA-18G_Growler_on_USS_Nimitz.jpg",
+    "tags": [
+      "Raytheon",
+      "RTX",
+      "EA-18G Growler",
+      "NGJ-MB",
+      "U.S. Navy",
+      "Royal Australian Air Force",
+      "Electronic Warfare"
+    ],
+    "excerpt": "The U.S. Navy awarded Raytheon $548.5 million on Dec. 30 for 12 Lot 6 Next Generation Jammer Mid-Band Extended shipsets, including two for Australia.",
+    "keyTakeaways": [
+      "Raytheon won a $548.5 million full-rate production Lot 6 U.S. Navy contract on Dec. 30 for 12 Next Generation Jammer Mid-Band Extended shipsets (24 pods).",
+      "Ten shipsets go to the U.S. Navy and two to the Royal Australian Air Force, which is contributing $87 million in cooperative program funds.",
+      "Work runs through July 2031, with 53% performed in Forest, Mississippi, and 40% in McKinney, Texas, at roughly $45.7 million per shipset including spares and support."
+    ],
+    "body": [
+      "The U.S. Navy awarded Raytheon a $548.5 million sole-source contract on Dec. 30, 2026, for full-rate production Lot 6 of the Next Generation Jammer Mid-Band Extended (NGJ-MBX), covering 12 shipsets for EA-18G Growler electronic attack aircraft, according to The Defence Blog and The Defense Post citing the U.S. Department of War contract announcement.",
+      "Each shipset comprises two underwing jamming pods, meaning Lot 6 will produce 24 pods alongside spares, nonrecurring engineering, production and test support, logistics support, and technical data. Ten shipsets are allocated to the U.S. Navy and two to the Royal Australian Air Force, which operates 12 Growlers and is the only foreign service flying the jet. Work is scheduled to finish in July 2031.",
+      "The Navy obligated the full $548.5 million at signing, drawing $371.3 million from fiscal 2026 Navy aircraft procurement funds, $90.2 million from Navy working capital funds, and $87 million from Australian cooperative program funds. At about $45.7 million per shipset with spares and support included, Lot 6 tracks closely with the December 2024 award of $590.8 million for 13 shipsets, or roughly $45.4 million per shipset. The Navy's overall program plan calls for 129 shipsets, or 258 pods.",
+      "The NGJ-MBX system augments the legacy AN/ALQ-99 Tactical Jamming System that has flown since the early 1970s. Because the Navy never funded a separate high-band jammer, it awarded Raytheon $192 million in 2024 to stretch the mid-band pod's upper frequency coverage and paid $42.1 million in November 2026 to build Lot 5 to the extended standard. Prototype testing of the extended configuration runs through fiscal 2028, overlapping with Lot 6 manufacturing. Meanwhile, the Pentagon's operational test office noted in its annual report on 2025 testing that the baseline AN/ALQ-249 pod performed at least as well as the ALQ-99 on open-air ranges but faced lingering reliability concerns, even after Electronic Attack Squadron 133 deployed it in combat aboard USS Abraham Lincoln and the Navy declared initial operational capability in December 2024.",
+      "Raytheon, a business unit of RTX ($88.6 billion in FY2025 revenue per SEC filings as of Dec. 31, 2026), will execute 53% of Lot 6 work in Forest, Mississippi, where it completed a $50 million plant expansion in August 2026, and 40% in McKinney, Texas, with 5% in El Segundo, California, and 2% in Andover, Massachusetts. L3Harris separately received an $876.4 million Navy modification in September 2026 for the complementary low-band jammer. Readers can review RTX's financial profile and defense prime comparisons on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Next Generation Jammer Mid-Band Extended (NGJ-MBX) Lot 6 contract breakdown (sources: U.S. Department of War via The Defence Blog and The Defense Post, Dec. 30-31, 2026).",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Contractor",
+              "Raytheon (RTX)"
+            ],
+            [
+              "Contract Value",
+              "$548.5 million (fully obligated at signing)"
+            ],
+            [
+              "Deliverables",
+              "12 shipsets (24 pods): 10 U.S. Navy, 2 Royal Australian Air Force"
+            ],
+            [
+              "Funding Split",
+              "$371.3M FY26 Navy procurement; $90.2M Navy working capital; $87.0M Australia"
+            ],
+            [
+              "Completion Date",
+              "July 2031"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "NGJ-MBX Lot 6 Contract Workshare by Raytheon Facility (%)",
+          "categories": [
+            "Forest, MS",
+            "McKinney, TX",
+            "El Segundo, CA",
+            "Andover, MA"
+          ],
+          "series": [
+            {
+              "name": "Workshare (%)",
+              "data": [
+                53,
+                40,
+                5,
+                2
+              ]
+            }
+          ],
+          "y_axis_format": "percent",
+          "footnote": "Share of $548.5M Lot 6 contract work by location. Source: U.S. Department of War contract announcement (Dec. 30, 2026) via The Defense Post."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Next Generation Jammer Mid-Band (AN/ALQ-249) program milestones",
+          "items": [
+            {
+              "date": "Dec 2024",
+              "title": "Initial operational capability and $590.8M award",
+              "detail": "U.S. Navy declares IOC after VAQ-133 USS Abraham Lincoln deployment and orders 13 shipsets."
+            },
+            {
+              "date": "Sep 2025",
+              "title": "First Australian shipset delivered",
+              "detail": "Raytheon delivers initial NGJ-MB pods to the Royal Australian Air Force ahead of schedule."
+            },
+            {
+              "date": "Aug 2026",
+              "title": "$50M Forest, Mississippi plant expansion finished",
+              "detail": "Raytheon expands production, testing, and integration capacity for U.S. and Australian pods."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "$548.5M Lot 6 full-rate production award",
+              "detail": "12 NGJ-MBX shipsets ordered (10 U.S. Navy, 2 RAAF) with full obligation at signing."
+            },
+            {
+              "date": "FY 2028",
+              "title": "Extended prototype testing completes",
+              "detail": "Prototype testing for the extended-frequency NGJ-MBX configuration scheduled to wrap up."
+            },
+            {
+              "date": "Jul 2031",
+              "title": "Lot 6 contract completion",
+              "detail": "Scheduled end of Lot 6 deliveries, spares, and engineering support."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 30, 2026",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4687653/contracts-for-dec-30-2026/"
+      },
+      {
+        "label": "The Defence Blog: U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+        "url": "https://defence-blog.com/u-s-navy-orders-new-growler-jamming-pods-in-548m-raytheon-deal/"
+      },
+      {
+        "label": "The Defense Post: Raytheon Wins $548M US Navy Deal for 12 Growler Jammer Shipsets",
+        "url": "https://thedefensepost.com/2026/12/31/raytheon-navy-growler-jammer/"
+      }
+    ]
+  },
+  {
+    "slug": "israel-and-rafael-complete-upgraded-iron-dome-trials-against-drones",
+    "title": "Israel and Rafael Complete Upgraded Iron Dome Air Defense Trials",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T11:29:00Z",
+    "readTime": "3 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/israel-and-rafael-complete-upgraded-iron-dome-trials-against-drones.jpg",
+    "imageAlt": "Israeli Iron Dome mobile air defense missile launcher deployed in the field",
+    "imageCredit": "Photo: Israel Defense Forces / Wikimedia Commons (CC BY 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Iron_Dome_Battery_Deployed_Near_Ashkelon.jpg",
+    "tags": [
+      "Iron Dome",
+      "Rafael",
+      "Israel Ministry of Defense",
+      "Air Defense",
+      "Counter-Drone",
+      "Missile Defense"
+    ],
+    "excerpt": "Israel's Defense Ministry and Rafael completed a Dec. 31 test series of an upgraded Iron Dome system incorporating wartime lessons against rockets, cruise missiles, and drones.",
+    "keyTakeaways": [
+      "The Israel Missile Defense Organization (IMDO) and Rafael Advanced Defense Systems completed a test series of upgraded Iron Dome capabilities announced Dec. 31, 2026.",
+      "Trials simulated existing and future threats including rockets, cruise missiles, and unmanned aerial vehicles across land and naval operating profiles.",
+      "Now in its 15th year of operational service, Iron Dome anchors the short-range tier of Israel's multilayered shield alongside David's Sling and Arrow."
+    ],
+    "body": [
+      "Israel's Ministry of Defense and Rafael Advanced Defense Systems have completed a test series of an upgraded Iron Dome air and missile defense system designed to counter rockets, cruise missiles, and unmanned aerial vehicles, the ministry announced on Dec. 31, 2026, according to JNS and Israel National News.",
+      "The trials were led by the Israel Missile Defense Organization (IMDO) within the Defense Ministry's Directorate of Defense Research and Development (DDR&D). Officials said the exercise integrated operational lessons gathered during recent wartime engagements and evaluated new technologies aimed at expanding the system's performance envelope on both land and sea.",
+      "Iron Dome forms the short-range layer of Israel's multilayered air and missile defense network, operating beneath the medium-range David's Sling and upper-tier Arrow weapon systems. Rafael serves as the primary developer of Iron Dome, while Israel Aerospace Industries' ELTA division supplies the Multi-Mission Radar (MMR) and mPrest develops the command-and-control architecture.",
+      "IMDO Director Moshe Patel said the upgraded configuration met the trial's rigorous requirements and marked another step in evolving Iron Dome for both ground batteries and maritime platforms. Shlomo Toaff, executive vice president and head of Rafael's Air Defense Systems Division, noted that the upgrade reflects continuous modernization 15 years after the system first entered service.",
+      "Neither the ministry nor Rafael disclosed specific technical modifications, interceptor counts, or deployment dates for the upgraded software and hardware packages. Readers tracking allied missile-defense programs and U.S. co-production contractors can explore AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The ability to rapidly translate operational experience gained during the war into new technological capabilities is a cornerstone of Israel's technological superiority. We continue working to stay ahead of evolving threats, for the security of Israel's citizens and to reinforce the State of Israel's qualitative edge.",
+          "attribution": "Dr. Daniel Gold",
+          "role": "Head of the Directorate of Defense Research and Development (DDR&D), Israel Ministry of Defense"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Iron Dome industrial team and Israel's multilayered air defense tiers (sources: Israel Ministry of Defense via JNS and Israel National News, Dec. 31, 2026).",
+          "headers": [
+            "Component / Tier",
+            "Organization",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Program & Procurement Lead",
+              "IMDO / DDR&D (Israel MOD)",
+              "Development, testing, and procurement across all air-defense tiers"
+            ],
+            [
+              "Iron Dome Prime Contractor",
+              "Rafael Advanced Defense Systems",
+              "Short-range rocket, cruise missile, and UAV interception (15 years operational)"
+            ],
+            [
+              "Multi-Mission Radar (MMR)",
+              "IAI ELTA Systems",
+              "Target detection and tracking radar for Iron Dome batteries"
+            ],
+            [
+              "Command & Control",
+              "mPrest",
+              "Battle management and weapons control software"
+            ],
+            [
+              "Upper Defense Tiers",
+              "David's Sling and Arrow",
+              "Medium-range and exo-atmospheric ballistic missile defense layers"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Even after 15 years of the system's operation, we continue to look ahead, develop, and improve to ensure the most advanced defense capabilities for the State of Israel and its citizens.",
+          "attribution": "Shlomo Toaff",
+          "role": "Executive Vice President and Head of Air Defense Systems Division, Rafael"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "JNS: Iron Dome passes test that applies lessons from the war",
+        "url": "https://www.jns.org/news/israel-news/iron-dome-passes-test-that-applies-lessons-from-the-war"
+      },
+      {
+        "label": "Israel National News: Upgraded Iron Dome passes new test",
+        "url": "https://www.israelnationalnews.com/news/440080"
+      }
+    ]
+  },
+  {
+    "slug": "russia-warns-poland-and-romania-over-german-trl-4d-radar-talks",
+    "title": "Russia Warns Poland and Romania Over German TRL-4D Radar Talks",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T11:28:00Z",
+    "readTime": "4 min read",
+    "author": "AerospaceQuant Defense Desk",
+    "image": "/images/russia-warns-poland-and-romania-over-german-trl-4d-radar-talks.jpg",
+    "imageAlt": "German military air defense radar deployed in the field",
+    "imageCredit": "Photo: Mark Holloway / Wikimedia Commons (CC BY 2.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:German_Patriot_Radar.jpg",
+    "tags": [
+      "Hensoldt",
+      "ELTA Systems",
+      "TRL-4D LR",
+      "Missile Defense",
+      "NATO",
+      "Poland",
+      "Romania",
+      "Germany"
+    ],
+    "excerpt": "Russia's SVR intelligence agency warned Dec. 28 that Poland and Romania would face first strikes if they host 4 to 10 German-Israeli TRL-4D LR ballistic missile defense radars.",
+    "keyTakeaways": [
+      "Russia's Foreign Intelligence Service (SVR) warned on Dec. 28 that Poland and Romania would be first retaliatory targets if they host German TRL-4D LR long-range radars.",
+      "The Financial Times reported on Dec. 11 that Berlin is in talks with Warsaw and Bucharest to station 4 to 10 TRL-4D LR sensors built by Hensoldt and IAI's ELTA Systems.",
+      "Polish Defense Minister Władysław Kosiniak-Kamysz confirmed talks on Dec. 14, noting no final decision has been made as Europe builds independent missile early warning."
+    ],
+    "body": [
+      "Russia's Foreign Intelligence Service (SVR) warned on Dec. 28, 2026, that Poland and Romania would become the first targets of Russian retaliatory strikes in a conflict with NATO if either country agrees to host German long-range ballistic missile defense radars, according to Notes from Poland and The Defense Post.",
+      "In a statement shared by Russia's Foreign Ministry, the SVR asserted that deploying the German-Israeli TRL-4D LR radars would do nothing to protect Poland and Romania and accused Berlin of using its eastern allies as a \"human shield\" to push aerial detection lines farther from Germany's borders. The agency also claimed Warsaw and Bucharest had already become embroiled in hostilities through their support for Ukraine.",
+      "The warning follows a Dec. 11 Financial Times report revealing that Germany has been negotiating with Poland and Romania to station between four and 10 TRL-4D LR long-range radars on their territory to detect Russian ballistic missiles independently of U.S. assets. Under the proposed architecture, sensor data would feed into NATO networks and then be relayed to Ukraine, a structure designed to ease host-nation concerns about direct operational involvement in the war.",
+      "Manufactured jointly by Germany's Hensoldt and Israel Aerospace Industries subsidiary ELTA Systems, the TRL-4D LR entered service with the German Air Force earlier in 2026 when Hensoldt installed the first unit in northern Germany. On Dec. 14, Polish Defense Minister Władysław Kosiniak-Kamysz confirmed to Polish business outlet WNP that bilateral talks had taken place, emphasizing that no final decision had been reached while reiterating support for allied surveillance upgrades.",
+      "The radar discussions coincide with recurring airspace violations along NATO's eastern flank, including Polish investigators' Dec. 28 finding that a suspected Russian turbojet-powered Geran-5 attack drone crossed from Ukraine and exploded on Polish territory. Alongside U.S. Patriot batteries and a planned Patriot servicing hub in Poland, Warsaw has joined European partners in the Freyja anti-ballistic missile effort to field lower-cost interceptors and sensors. Readers can track allied missile-defense and radar suppliers on AerospaceQuant's Defense Primes Dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Proposed European TRL-4D LR long-range radar deployment overview (sources: Notes from Poland, The Defense Post, Dec. 28-29, 2026).",
+          "headers": [
+            "Parameter",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Radar System",
+              "TRL-4D LR long-range air surveillance and ballistic missile defense radar"
+            ],
+            [
+              "Manufacturers",
+              "Hensoldt (Germany) and ELTA Systems (IAI, Israel)"
+            ],
+            [
+              "Proposed Quantity",
+              "4 to 10 radar units"
+            ],
+            [
+              "Proposed Host Nations",
+              "Poland and Romania (bilateral talks with Germany)"
+            ],
+            [
+              "Data Routing",
+              "Sensor feeds into NATO networks, then relayed to Ukraine"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "welcomes all allied activities that strengthen the eyes and ears of the Polish defence system",
+          "attribution": "Władysław Kosiniak-Kamysz",
+          "role": "Minister of National Defense, Poland (Dec. 14 confirmation to WNP via Notes from Poland)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "TRL-4D LR radar talks and NATO eastern flank timeline",
+          "items": [
+            {
+              "date": "2026",
+              "title": "First German Air Force TRL-4D LR installed",
+              "detail": "Hensoldt completes initial TRL-4D LR installation in northern Germany."
+            },
+            {
+              "date": "Dec 11, 2026",
+              "title": "Talks for 4 to 10 radars revealed",
+              "detail": "Financial Times reports Berlin is negotiating deployments with Poland and Romania."
+            },
+            {
+              "date": "Dec 14, 2026",
+              "title": "Poland confirms discussions",
+              "detail": "Defense Minister Władysław Kosiniak-Kamysz confirms talks while noting no decision is final."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Russia SVR issues 'first targets' warning",
+              "detail": "SVR and Russian MFA warn Warsaw and Bucharest against hosting the Hensoldt-ELTA radars."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Notes from Poland: Russian warns Poland and Romania that hosting German radars would make them first targets",
+        "url": "https://notesfrompoland.com/2026/12/28/russian-warns-poland-and-romania-that-hosting-german-radars-would-make-them-first-targets/"
+      },
+      {
+        "label": "The Defense Post: Russian Intelligence Says German Radars Would Make Poland, Romania First Targets",
+        "url": "https://thedefensepost.com/2026/12/29/russia-german-radars-poland/"
+      }
+    ]
+  },
+  {
     "slug": "trump-signs-porcupine-act-cutting-taiwan-arms-review-to-15-days",
     "title": "Trump Signs PORCUPINE Act Cutting Taiwan Arms Review to 15 Days",
     "category": "Defense Programs & Contracts",
@@ -25,6 +388,7 @@
       "The law permits allied transfers of certain integrated U.S.-origin defense components to Taiwan without prior presidential consent and gives the State Department 90 days to evaluate faster third-party approvals."
     ],
     "body": [
+      "Update (Dec. 31): Taiwan's government said on Dec. 31 that a pending $14 billion U.S. arms package remains on track despite recent remarks by President Donald Trump conflating Taiwan with China, according to Focus Taiwan (CNA). Cabinet spokeswoman Michelle Lee told a weekly Cabinet briefing that the package, which reportedly includes PAC-3 Missile Segment Enhancement (MSE) interceptors and National Advanced Surface-to-Air Missile Systems (NASAMS) and still awaits formal notification to Congress, \"aligns with our overall regional defense needs, so it will go ahead.\" Maj. Gen. Weng Yu-heng of Taiwan's Ministry of National Defense thanked Trump for signing the PORCUPINE Act and said the ministry was \"optimistic\" about the sale and will closely monitor the State Department's third-party transfer assessment.",
       "U.S. President Donald Trump signed the PORCUPINE Act into law on Dec. 30, 2026, shortening congressional review timelines for qualifying U.S. arms sales to Taiwan from 30 days to 15 days and streamlining third-party transfers of American-made defense equipment from allied governments.",
       "Formally titled the Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act (S. 1744), the statute amends the U.S. Arms Export Control Act to place Taiwan alongside NATO member states and NATO-plus partners Japan, South Korea, Australia, New Zealand, and Israel for specific export certification procedures. Qualifying Foreign Military Sales and defense export licenses for Taiwan now carry the shorter 15-day congressional notification window and higher dollar value thresholds applied to those treaty and security partners, according to Focus Taiwan and Lianhe Zaobao.",
       "The legislation also changes rules governing allied re-exports of U.S. defense hardware. Foreign governments and international organizations may transfer certain U.S.-origin defense components already integrated into foreign military equipment to Taiwan without first obtaining presidential consent, provided existing statutory conditions are met. Within 90 days of enactment, the Secretary of State must assess the feasibility of establishing an expedited approval process for third-party defense transfers to Taiwan from NATO members, Japan, Australia, South Korea, New Zealand, and Israel.",
@@ -33,7 +397,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
           "caption": "Key U.S. Arms Export Control Act changes for Taiwan under the PORCUPINE Act (sources: Focus Taiwan / CNA, Lianhe Zaobao, Dec. 31, 2026).",
           "headers": [
@@ -71,7 +435,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "quote": {
           "text": "a partner ready and willing to provide for its own self-defense in the face of increasing aggression by Communist China.",
           "attribution": "Sen. Pete Ricketts",
@@ -79,7 +443,7 @@
         }
       },
       {
-        "after": 4,
+        "after": 5,
         "agenda": {
           "title": "PORCUPINE Act (S. 1744) legislative and implementation timeline",
           "items": [
@@ -104,6 +468,11 @@
               "detail": "President Donald Trump signs the PORCUPINE Act, White House announces."
             },
             {
+              "date": "Dec 31, 2026",
+              "title": "Taipei says $14B arms package remains on track",
+              "detail": "Cabinet spokeswoman Michelle Lee and MND express optimism as package awaits formal U.S. congressional notification."
+            },
+            {
               "date": "Mar 30, 2027",
               "title": "90-day State Department assessment due",
               "detail": "Secretary of State must evaluate expedited allied third-party transfer approvals."
@@ -119,6 +488,10 @@
     ],
     "sources": [
       {
+        "label": "Focus Taiwan (CNA): Taiwan says US$14B arms package on track despite Trump's China remarks",
+        "url": "https://focustaiwan.tw/politics/202612310016"
+      },
+      {
         "label": "Focus Taiwan (CNA): Trump signs law to streamline arms sales to Taiwan",
         "url": "https://focustaiwan.tw/politics/202612310005"
       },
@@ -131,7 +504,8 @@
         "url": "https://www.rti.org.tw/en/news?uid=3&pid=1060734"
       }
     ],
-    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:01.06_%E7%B8%BD%E7%B5%B1%E6%98%A5%E7%AF%80%E5%8B%97%E5%8B%89%E3%80%8C%E7%A9%BA%E8%BB%8D%E7%AC%AC%E5%9B%9B%E8%81%AF%E9%9A%8A%E3%80%8D%E6%9A%A8%E8%88%87%E9%87%8D%E8%A6%81%E5%B9%B9%E9%83%A8%E5%8F%8A%E5%AE%98%E5%85%B5%E4%BB%A3%E8%A1%A8%E6%9C%83%E9%A4%90_(52609493192).jpg"
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:01.06_%E7%B8%BD%E7%B5%B1%E6%98%A5%E7%AF%80%E5%8B%97%E5%8B%89%E3%80%8C%E7%A9%BA%E8%BB%8D%E7%AC%AC%E5%9B%9B%E8%81%AF%E9%9A%8A%E3%80%8D%E6%9A%A8%E8%88%87%E9%87%8D%E8%A6%81%E5%B9%B9%E9%83%A8%E5%8F%8A%E5%AE%98%E5%85%B5%E4%BB%A3%E8%A1%A8%E6%9C%83%E9%A4%90_(52609493192).jpg",
+    "updatedAt": "2026-12-31T11:31:00Z"
   },
   {
     "slug": "hughes-directors-warn-of-jupiter-3-rejection-in-1-38b-chapter-11-clash",
