@@ -38839,20 +38839,21 @@
   },
   {
     "slug": "nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal",
-    "title": "Senate Clears $26.07B NASA Authorization Act by Unanimous Consent",
+    "title": "Trump Signs $26.07B NASA Authorization Act, First Since 2022",
     "category": "Space Business & Policy",
     "publishedAt": "2026-12-13T13:52:00Z",
     "readTime": "5 min read",
     "author": "AerospaceQuant Launch Desk",
     "image": "/images/nasa-authorization-deal-sets-26-07b-fy27-topline-and-2030-moon-base-goal-ai.jpg",
     "imageAlt": "Illustration: a lunar surface base near the south pole",
-    "excerpt": "The Senate passed the bipartisan NASA Authorization Act of 2026 (H.R. 7273) by unanimous consent on Dec. 18, sending the $26.07B FY27 policy bill to the President.",
+    "excerpt": "President Trump signed the NASA Authorization Act of 2026 on Dec. 30. It sets a 2030 lunar outpost goal and extends the ISS to 2032, but provides no money itself.",
     "keyTakeaways": [
-      "The U.S. Senate passed H.R. 7273 by unanimous consent on December 18, 2026, sending the NASA Authorization Act of 2026 to the President after the House's 413-10 vote on December 16.",
-      "The Senate passed H.R. 7273, the NASA Authorization Act of 2026, by unanimous consent on the evening of December 18, SpacePolicyOnline reported, after the House approved it 413-10 (Roll Call 377) on December 16; the bill, which authorizes $26,072,336,000 for NASA in fiscal 2027, now goes to President Trump.",
-      "The bill directs NASA to prioritize initial elements of a lunar surface outpost by December 31, 2030, keeps SLS and Orion for a 2028 crewed landing per the committees, and requires a U.S. human presence in low Earth orbit through September 30, 2032."
+      "President Trump signed H.R. 7273, the NASA Authorization Act of 2026, on Dec. 30, the White House announced Dec. 31. It is NASA's first reauthorization since 2022.",
+      "The law authorizes $26,072,336,000 for FY2027, prioritizes initial lunar outpost elements by Dec. 31, 2030, extends the ISS through September 2032 and directs a Mars Sample Return plan pending a congressional cost approval.",
+      "Authorization provides no funds: NASA remains at its FY2026 level of $24.4 billion under a continuing resolution through March 19, 2027. Democrats take the committee gavels when the 120th Congress opens Jan. 3."
     ],
     "body": [
+      "Update (Dec 31, 2026): President Trump has signed the NASA Authorization Act of 2026 (H.R. 7273) into law, the first NASA reauthorization since 2022, SpacePolicyOnline reported on Dec. 31. The White House announced on Dec. 31 that the President signed the bill on Dec. 30. The law calls for initial elements of a lunar outpost by Dec. 31, 2030, extends ISS operations through September 2032 with a safety waiver, orders an engineering analysis of keeping the station in orbit instead of deorbiting it, and directs NASA to set up a Mars Sample Return mission, with no money obligated until Congress approves a cost estimate. Authorization sets policy and ceilings but provides no money: NASA runs at its FY2026 level of $24.4 billion under a continuing resolution that expires March 19, 2027, SpacePolicyOnline noted. Senate Commerce chair Ted Cruz and House Science chair Brian Babin praised the signing; when the 120th Congress opens on Jan. 3, Democrats Maria Cantwell and Zoe Lofgren take over as chairs of the two committees.",
       "Update (Dec 18): Congress has finished work on H.R. 7273, the NASA Authorization Act of 2026. SpacePolicyOnline reported that on the evening of December 18, Senate Commerce Chairman Ted Cruz (R-TX) brought up the House-passed bill under unanimous consent and it passed, with no recorded vote, two days after the House approved it 413 to 10. The bill now goes to President Trump. Under Article I, Section 7 of the Constitution, a bill becomes law if the President does not return it within ten days, Sundays excepted, of receiving it, unless an adjournment of Congress prevents its return; the clock starts when the enrolled bill is presented, which had not been reported as of this update, and no signing had been announced. Cruz said, according to SpacePolicyOnline, that \"ensuring the United States, not China, dominates the final frontier is a national security and economic imperative,\" and that Congress is giving NASA \"the tools it needs.\" Commerce Ranking Member Maria Cantwell (D-WA) said the law \"gives NASA the direction and support needed to advance scientific discovery and expand human space exploration.\" The bill is an authorization and provides no money: actual fiscal 2027 funding depends on appropriations, and NASA is operating under a continuing resolution at its fiscal 2026 level, SpacePolicyOnline noted.",
       "Update (Dec 17): The House passed H.R. 7273, the NASA Authorization Act of 2026, late on December 16 by a recorded vote of 413 to 10, well above the two-thirds needed under suspension of the rules. According to the Clerk's floor record, House Science Chairman Brian Babin moved to suspend the rules and pass the bill, as amended, at 7:34 p.m. Eastern; after 40 minutes of debate the yeas and nays were ordered and the vote was postponed, then taken at 11:18 p.m. as Roll Call 377. Republicans voted 205 to 10, Democrats 207 to 0 and the one independent voted yes; nine members did not vote. The text the House listed for the vote is the same H7273_SUS2 agreement described below. The committee's December 17 release says the bill \"now heads to the Senate for consideration,\" and Babin said he looks forward to \"the bill's swift passage in the Senate.\" The Senate must pass the identical text, and the President sign it, before the 119th Congress ends on January 3; no Senate vote had been scheduled as of this update.",
       "The leaders of the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee released a bipartisan, bicameral agreement on the NASA Authorization Act of 2026 on December 8, 2026. The text, H.R. 7273, comes from House Science Chairman Brian Babin (R-TX) and Ranking Member Zoe Lofgren (D-CA) and Senate Commerce Chairman Ted Cruz (R-TX) and Ranking Member Maria Cantwell (D-WA). It is drafted as an amendment for the House to pass under suspension of the rules, replacing the version the House committee approved in February.",
@@ -38865,6 +38866,10 @@
       "Artemis launch dates and SLS rollouts are tracked on AerospaceQuant's launch tracker."
     ],
     "sources": [
+      {
+        "label": "SpacePolicyOnline: Trump Signs 2026 NASA Authorization Into Law (Dec. 31, 2026)",
+        "url": "https://spacepolicyonline.com/news/trump-signs-2026-nasa-authorization-into-law/"
+      },
       {
         "label": "SpacePolicyOnline: Senate Clears NASA Authorization, Now to the President (Dec. 18, 2026)",
         "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
@@ -38920,7 +38925,7 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 2,
         "table": {
           "caption": "House vote on H.R. 7273, Roll Call 377, Dec. 16, 2026 (Office of the Clerk)",
           "headers": [
@@ -38958,7 +38963,7 @@
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "quote": {
           "text": "America cannot afford to lose ground to China in the race for space superiority.",
           "attribution": "Brian Babin",
@@ -38966,7 +38971,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "chart": {
           "type": "hbar",
           "title": "FY2027 NASA authorization by account ($B)",
@@ -39003,7 +39008,7 @@
       }
     ],
     "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
-    "updatedAt": "2026-12-19T05:44:00Z"
+    "updatedAt": "2026-12-31T20:39:00Z"
   },
   {
     "slug": "air-force-diu-pick-seven-firms-for-mq-9-reaper-successor-mma-design",
