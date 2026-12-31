@@ -1,5 +1,128 @@
 [
   {
+    "slug": "ukraine-finds-37-us-made-parts-in-russias-kh-69-cruise-missile",
+    "title": "Ukraine Finds 37 US-Made Parts in Russia's Kh-69 Cruise Missile",
+    "category": "Defense Programs & Contracts",
+    "date": "2026-12-31",
+    "publishedAt": "2026-12-31T19:41:00Z",
+    "updatedAt": "2026-12-31T19:41:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Ukraine",
+      "Russia",
+      "Kh-69",
+      "Su-57",
+      "Cruise Missiles",
+      "Export Controls",
+      "Sanctions",
+      "Electronics"
+    ],
+    "excerpt": "A teardown by Ukraine's military intelligence found 37 of 87 identified parts in Russia's Kh-69 cruise missile came from US makers, one more than the 36 made in Russia.",
+    "keyTakeaways": [
+      "Defence Intelligence of Ukraine (HUR) said on Dec. 30 that 37 of the 87 components identified so far in Russia's Kh-69 cruise missile were made by US manufacturers, against 36 made in Russia.",
+      "The rest came from Belarus (6), China (4) and one each from the UK, Taiwan, Switzerland and Japan. Makers of 11 more components are still being identified.",
+      "The Kh-69 is built mainly for the Su-57. HUR gives it a range of up to 500 km, a speed of 750 to 1,000 km/h and a 310 kg warhead, with a production network of 66 Russian companies and one Belarusian firm."
+    ],
+    "body": [
+      "More of the identified parts in Russia's newest air-launched cruise missile come from American manufacturers than from Russian ones, according to a teardown published on Dec. 30 by the Defence Intelligence of Ukraine (HUR). The agency posted an interactive 3D model of the Kh-69, also known as Product 715, along with the components and companies behind it on its War&Sanctions portal.",
+      "Of 87 components identified so far, 37 were made by US manufacturers and 36 in Russia, HUR said. Six came from Belarus, four from China, and one each from the United Kingdom, Taiwan, Switzerland and Japan. Ukrainian experts are still working to identify the makers of 11 more components. HUR did not say in the release how or when the US-made parts reached Russia.",
+      "The Russian share is concentrated in the electronics. HUR said the missile's electronic units contain microprocessors, transceivers, tantalum capacitors, controllers and analog-to-digital converters from Russian firms including NPO Fizika, STC Modul and NITI Avangard. Two suppliers, a maker of transceivers for the radio altimeter and air-pressure system and a maker of a connector for the BTsVS-715 onboard computer, are sanctioned only by the EU, Switzerland and Ukraine, the agency said. The full production network it published lists 66 Russian companies and one Belarusian company.",
+      "HUR argued that Russia's push to localize electronic components shows sanctions are disrupting its supply chains, and called for more pressure on Russian electronics makers. For US policymakers the count points the other way as well: American-made parts still make up the largest single national share of the missile's identified components.",
+      "The Kh-69 was developed mainly for the Su-57 fighter, which carries it in an internal weapons bay, and can also be fired from AKU-58 external launchers on the Su-34, Su-35S, MiG-35S, MiG-29K and Su-30MK, HUR said. It has a range of up to 500 km, flies at 750 to 1,000 km/h and carries a 310 kg high-explosive fragmentation, cluster or penetrating warhead. A rectangular fuselage cuts its radar signature. Navigation combines an inertial system from ANPP Temp-Avia with satellite corrections from KB NAVIS, a radio altimeter from UPKB Detal and an electro-optical terrain system from TsNIIAG; some versions carry an infrared seeker. It is powered by a TRDD-50B turbofan from ODK-Saturn's Omsk Engine Design Bureau."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Kh-69 Identified Components by Country of Manufacturer",
+          "categories": [
+            "United States",
+            "Russia",
+            "Belarus",
+            "China",
+            "UK",
+            "Taiwan",
+            "Switzerland",
+            "Japan"
+          ],
+          "series": [
+            {
+              "name": "Components",
+              "data": [
+                37,
+                36,
+                6,
+                4,
+                1,
+                1,
+                1,
+                1
+              ]
+            }
+          ],
+          "y_axis_format": "count",
+          "footnote": "Defence Intelligence of Ukraine (Dec. 30, 2026). 87 components identified; makers of 11 more still being identified."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Kh-69 at a glance (Defence Intelligence of Ukraine)",
+          "headers": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Designation",
+              "Kh-69 (Product 715), air-launched cruise missile"
+            ],
+            [
+              "Carriers",
+              "Su-57 (internal bay); Su-34, Su-35S, MiG-35S, MiG-29K, Su-30MK (AKU-58 launchers)"
+            ],
+            [
+              "Range",
+              "Up to 500 km"
+            ],
+            [
+              "Speed",
+              "750-1,000 km/h"
+            ],
+            [
+              "Warhead",
+              "310 kg HE-fragmentation, cluster or penetrating"
+            ],
+            [
+              "Engine",
+              "TRDD-50B turbofan (ODK-Saturn, Omsk)"
+            ],
+            [
+              "Production network",
+              "66 Russian companies, 1 Belarusian"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Intelligence of Ukraine: War&Sanctions: DIU reveals components and manufacturers involved in the production of Kh-69 missiles (Dec. 30, 2026)",
+        "url": "https://gur.gov.ua/en/content/warsanctions-hur-publikuie-skladovi-ta-pidpryiemstva-kooperatsii-rakety-kh69.html"
+      },
+      {
+        "label": "The Defense Post: Ukraine Says 37 of 87 Identified Parts in Russia's Kh-69 Missile Are US-Made (Dec. 31, 2026)",
+        "url": "https://thedefensepost.com/2026/12/31/ukraine-says-37-of-87-identified-parts-in-russias-kh-69-missile-are-us-made/"
+      }
+    ],
+    "imageAlt": "Illustration: disassembled cruise missile electronics laid out on a workbench in a forensic lab",
+    "imagePrompt": "Photorealistic forensic laboratory scene, a disassembled grey cruise missile section on a steel workbench with circuit boards, connectors and small electronic components laid out in labeled-free rows under bright white lights, shallow depth of field, investigative documentary style",
+    "image": "/images/ukraine-finds-37-us-made-parts-in-russias-kh-69-cruise-missile-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "russian-jamming-destabilizes-starshield-on-ukraine-front-line",
     "title": "Russian Jamming Knocks Out Starshield Links on Ukraine's Front Line",
     "category": "Defense Programs & Contracts",
@@ -17625,18 +17748,19 @@
   },
   {
     "slug": "royal-navy-type-26-frigate-hms-glasgow-takes-on-water-at-bae-scotstoun",
-    "title": "Royal Navy's First Type 26 Frigate HMS Glasgow Takes On Water at BAE Yard",
+    "title": "BAE Rules Out Sabotage in Flooding of Type 26 Frigate HMS Glasgow",
     "category": "Defense Programs & Contracts",
     "publishedAt": "2026-12-26T17:22:13Z",
     "readTime": "2 min read",
     "author": "AerospaceQuant Defense Desk",
-    "excerpt": "HMS Glasgow took on water overnight at BAE Systems' Scotstoun yard on Dec. 26. The cause is not yet known, and the ship is due to start contractor sea trials in the second quarter of 2027.",
+    "excerpt": "BAE Systems says sabotage is ruled out in the Dec. 26 flooding of HMS Glasgow at Scotstoun and calls delay claims speculative. An investigation into the cause is underway.",
     "keyTakeaways": [
-      "HMS Glasgow, the first of eight Type 26 frigates for the Royal Navy, took on water overnight into Dec. 26 at BAE Systems' Scotstoun yard; BAE said all personnel are safe and accounted for.",
-      "The cause and extent of the flooding have not been established. Navy Lookout reported no evidence of deliberate interference and said contractor sea trials are expected in the second quarter of 2027.",
-      "The Type 26 design also underpins Australia's Hunter class, Canada's River-class destroyers and Norway's August 2025 selection of at least five frigates."
+      "BAE Systems told the UK Defence Journal on Dec. 31 it has completely ruled out sabotage in the flooding of HMS Glasgow, the Royal Navy's first Type 26 frigate, and called delay claims purely speculative.",
+      "The ship took on water overnight at BAE's Scotstoun yard on Dec. 26; the water has been pumped out and an investigation into the cause is underway. A retired frigate captain pointed to a possible failed stern seal.",
+      "The MoD targets initial operating capability in October 2028, with sea trials expected in 2027. The Type 26 design underpins Australian, Canadian and Norwegian frigate programs."
     ],
     "body": [
+      "Update (Dec 31, 2026): BAE Systems has \"completely ruled out the possibility of sabotage\" in the Boxing Day flooding of HMS Glasgow, the company said in a statement to the UK Defence Journal on Dec. 31. It called claims that the incident will delay the ship \"purely speculative\" and said an investigation into the cause is underway while remedial work continues alongside construction of four other Type 26 frigates. Retired frigate captain Commander Tom Sharpe suggested a failed stern seal, where the propeller shaft leaves the hull, as a likely cause and said such incidents are not uncommon on a first-of-class build. The Ministry of Defence has set October 2028 for the ship's initial operating capability, with sea trials expected in 2027.",
       "The cause of flooding aboard HMS Glasgow, the Royal Navy's first Type 26 frigate, has yet to be established after the ship took on water overnight at BAE Systems' Scotstoun yard in Glasgow, Navy Lookout reported on Dec. 26. The ship is afloat in dry dock at an advanced stage of fitting out and is expected to begin contractor sea trials in the second quarter of 2027, according to Navy Lookout.",
       "The Scottish Fire and Rescue Service said it was alerted at 9.33am on Saturday, Dec. 26, to an incident at BAE Systems on South Street and sent two fire appliances, the Daily Record and the BBC reported. BAE said the ship \"has taken on some water overnight\" and that it was working to remove it with the fire service's support. \"All personnel are safe and accounted for,\" the company said.",
       "Neither the source of the water nor the compartments affected have been disclosed. Navy Lookout said there is currently no evidence of deliberate interference and suggested a leaking pipe or valve could have let water build up slowly over the holiday period, when few staff were aboard. No Ministry of Defence statement on the cause appeared in the reports AerospaceQuant reviewed.",
@@ -17646,7 +17770,7 @@
     ],
     "exhibits": [
       {
-        "after": 4,
+        "after": 5,
         "table": {
           "caption": "Navies building or buying Type 26-based warships (sources: GOV.UK, May 22, 2025 and Aug. 31, 2025).",
           "headers": [
@@ -17686,6 +17810,10 @@
     ],
     "sources": [
       {
+        "label": "UK Defence Journal: British shipbuilder rules out sabotage in HMS Glasgow flood (Dec. 31, 2026)",
+        "url": "https://ukdefencejournal.org.uk/british-shipbuilder-rules-out-sabotage-in-hms-glasgow-flood/"
+      },
+      {
         "label": "Navy Lookout: HMS Glasgow suffers Boxing Day flooding incident (Dec. 26, 2026)",
         "url": "https://www.navylookout.com/hms-glasgow-suffers-boxing-day-flooding-incident/"
       },
@@ -17713,7 +17841,8 @@
     "imagePrompt": "Photorealistic wide shot of a large grey modern naval frigate under construction, afloat in a covered shipyard dry dock beside cranes and scaffolding, overcast grey sky, wet concrete quayside, muted daylight; no text, no logos, no flags, no people.",
     "imageAlt": "Illustration: a grey frigate afloat in a shipyard dry dock beneath cranes on an overcast day.",
     "image": "/images/royal-navy-type-26-frigate-hms-glasgow-takes-on-water-at-bae-scotstoun-ai.jpg",
-    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant",
+    "updatedAt": "2026-12-31T19:40:00Z"
   },
   {
     "slug": "hii-deploys-first-physical-ai-robotic-blasting-system-at-ingalls-yard",
