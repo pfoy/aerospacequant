@@ -1,5 +1,337 @@
 [
   {
+    "slug": "softbank-activates-starlink-business-backup-at-two-japanese-hospitals",
+    "title": "SoftBank Activates Starlink Business Backup at Two Japanese Hospitals",
+    "category": "Satellites & Orbital Ops",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T20:28:00Z",
+    "updatedAt": "2027-01-01T20:28:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Starlink Business",
+      "SoftBank",
+      "JIHS",
+      "Japan",
+      "LEO Satcom",
+      "Private 5G",
+      "Disaster Resilience"
+    ],
+    "excerpt": "SoftBank and the Japan Institute for Health Security activated a multi-layer hospital communications network on Jan. 1 pairing Starlink Business with 1.9 GHz sXGP and shared Private 5G.",
+    "keyTakeaways": [
+      "The Japan Institute for Health Security (JIHS) and SoftBank began live operations on January 1, 2027, at the National Center for Global Health and Medicine and National Konodai Medical Center.",
+      "The architecture combines SpaceX's Starlink Business and Cloud PBX as a disaster-outage external backup alongside 1.9 GHz sXGP private LTE indoors and SmartVPN plus shared Private 5G for outdoor surge triage.",
+      "SoftBank confirmed the rollout represents both its first commercial deployment of shared Private 5G at a medical institution and its first hospital voice stack uniting private cellular, public cellular, and satellite backup."
+    ],
+    "body": [
+      "The Japan Institute for Health Security (JIHS) and SoftBank Corp. activated a high-resilience medical communications network on January 1, 2027, integrating SpaceX's Starlink Business satellite broadband as an emergency backup at two national hospitals. Detailed in a joint JIHS and SoftBank release dated December 23, 2026, and reported by Telecompaper, the deployment covers the National Center for Global Health and Medicine in Tokyo and the National Konodai Medical Center.",
+      "JIHS commissioned the multi-layered system to preserve clinical coordination and surge capacity during pandemics, earthquakes, or large-scale disasters that knock out public terrestrial networks. When commercial carrier lines fail, the hospitals route external voice and data traffic over Starlink Business paired with a Cloud PBX (Private Branch Exchange) telephony platform.",
+      "Inside hospital buildings, the rollout replaces legacy PHS handsets with smartphones running on sXGP (shared eXtended Global Platform), a private LTE standard operating in the 1.9 GHz band independently of public mobile networks. To support temporary outdoor treatment zones such as hospital parking lots during mass-casualty or infectious-disease surges, SoftBank added SmartVPN and shared-type Private 5G so clinicians can securely access electronic medical records outside main structures.",
+      "According to SoftBank's announcement, the January 1 launch marks two commercial firsts for the Japanese carrier: its first deployment of shared Private 5G at a healthcare institution, and its first medical voice architecture uniting three distinct network modes, private sXGP, public mobile networks, and low Earth orbit satellite communications, in a single redundant stack.",
+      "Beyond disaster continuity, JIHS and SoftBank plan to use the smartphone-based private network for routine digital transformation across hospital staff, streamlining application sharing and clinical workflows. Both organizations said they will also explore joint advanced research and artificial-intelligence tools to reduce administrative workload on medical personnel.",
+      "The hospital rollout underscores growing enterprise adoption of low Earth orbit satellite terminals as non-terrestrial failover for critical national infrastructure in disaster-prone markets. Readers can track Starlink orbital constellations and global satellite communications deployments in AerospaceQuant's Satellites & Orbital Telemetry tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "JIHS and SoftBank Multi-Layer Hospital Communications Stack (Active Jan. 1, 2027)",
+          "headers": [
+            "Network Layer",
+            "Technology",
+            "Mode / Band",
+            "Operational Role"
+          ],
+          "rows": [
+            [
+              "External Outage Backup",
+              "Starlink Business + Cloud PBX",
+              "LEO Satellite",
+              "Maintains external voice/data if public terrestrial lines fail"
+            ],
+            [
+              "Primary Indoor Voice",
+              "sXGP Private LTE",
+              "1.9 GHz Private",
+              "Replaces legacy PHS; carrier-independent hospital comms"
+            ],
+            [
+              "Outdoor Surge Triage",
+              "Shared Private 5G + SmartVPN",
+              "Private 5G",
+              "Secure EHR access in parking lots and temporary clinics"
+            ],
+            [
+              "Routine Carrier Link",
+              "Public Mobile Network",
+              "Commercial Cellular",
+              "Standard external connectivity and multi-path failover"
+            ]
+          ]
+        }
+      }
+    ],
+    "image": "/images/softbank-activates-starlink-business-backup-at-two-japanese-hospitals.jpg",
+    "imageAlt": "White Starlink flat-panel satellite dish mounted outdoors to provide low Earth orbit broadband connectivity",
+    "imageCredit": "Wikideas1 (CC0 Public Domain via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Merrallan,_Wisconsin_Star_Link.jpg",
+    "sources": [
+      {
+        "label": "SoftBank Corp. & Japan Institute for Health Security: Joint Press Release on High-Resilience Medical Communications Infrastructure (Dec 23, 2026)",
+        "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261223_01/"
+      },
+      {
+        "label": "Telecompaper: SoftBank Deploys Resilient Comms Network at Two Medical Centres (Dec 23, 2026)",
+        "url": "https://www.telecompaper.com/news/softbank-deploys-resilient-comms-network-at-two-medical-centres--1592749"
+      }
+    ]
+  },
+  {
+    "slug": "amazon-leo-sets-jan-7-falcon-9-launch-for-24-broadband-satellites",
+    "title": "Amazon Leo Targets Jan. 7 Falcon 9 Liftoff for 24 Broadband Satellites",
+    "category": "Launch & Exploration",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T20:27:00Z",
+    "updatedAt": "2027-01-01T20:27:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Amazon Leo",
+      "SpaceX",
+      "Falcon 9",
+      "LF-05",
+      "Cape Canaveral",
+      "LEO Broadband",
+      "Satellite Constellation"
+    ],
+    "excerpt": "Amazon Leo set Mission No. 18 (LF-05) for NET Jan. 7 at 23:59 UTC from Cape Canaveral, launching 24 broadband satellites on its fifth SpaceX Falcon 9 flight.",
+    "keyTakeaways": [
+      "Amazon Leo's LF-05 mission is scheduled no earlier than January 7, 2027, at 23:59 UTC (6:59 p.m. EST) from Space Launch Complex 40 at Cape Canaveral Space Force Station, with a launch window running through 04:10 UTC on January 8.",
+      "The flight carries 24 broadband satellites to an initial deployment altitude of roughly 450 kilometers (280 miles) before Amazon's Redmond, Washington operations center raises them to 630 kilometers (392 miles).",
+      "LF-05 is Amazon Leo's 18th orbital mission overall and the fifth of 13 contracted Falcon 9 launches, opening its 2027 manifest after 10 flights in 2026."
+    ],
+    "body": [
+      "Amazon Leo is targeting no earlier than January 7, 2027, at 23:59 UTC (6:59 p.m. EST) to launch 24 broadband satellites aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. Updated December 31, 2026, on Amazon's official mission tracker and listed as Go for Launch in Launch Library 2 as of January 1, the Leo Falcon 5 (LF-05) window runs through 04:10 UTC on January 8.",
+      "LF-05 marks Mission No. 18 for the Amazon Leo constellation, formerly known as Project Kuiper, and the fifth of 13 dedicated missions Amazon contracted on SpaceX's Falcon 9. After separation at approximately 450 kilometers (280 miles) above Earth, Amazon Leo engineers at the company's 24-hour mission operations center in Redmond, Washington, will conduct initial health checks and raise the 24 spacecraft to their operational altitude of 630 kilometers (392 miles).",
+      "The January 7 flight opens Amazon's 2027 deployment cadence less than three weeks after LF-04 placed 24 satellites into orbit on December 19, 2026. Across its first 17 missions since full-scale deployment began on April 28, 2025, Amazon has launched more than 400 satellites, making Amazon Leo the third-largest operational constellation in orbit, according to Amazon's December 31 update.",
+      "Amazon's official mission ledger shows 7 orbital launches completed in 2025 (4 on United Launch Alliance Atlas V 551 rockets and 3 on SpaceX Falcon 9 vehicles) followed by 10 launches in 2026 (4 on Atlas V 551, 4 on Arianespace Ariane 64, 1 on SpaceX Falcon 9, and 1 inaugural ULA Vulcan VC6L mission, LV-01, which suffered a launch anomaly on November 15, 2026, resulting in the loss of 40 satellites). Amazon's 2026 launch total finished below its earlier target of more than 20 flights for the year.",
+      "To accelerate constellation build-out across a manifest that now exceeds 200 missions, Amazon expanded its heavy-lift partnerships in December 2026, signing a 120-launch agreement with Blue Origin on December 3 to deploy more than 5,000 next-generation Leo satellites and adding more than 70 Relativity Space Terran R launches on December 10. Amazon also announced a nearly $2 billion investment in Washington state satellite manufacturing and research facilities on December 2.",
+      "Launch Library 2 currently lists a sixth Falcon 9 mission, Amazon Leo LF-06, as a placeholder for later in January 2027 from Cape Canaveral. Readers can track live T-0 updates, vehicle configurations, and orbital deployment counts on AerospaceQuant's Launch Manifest and SpaceX Falcon 9 vehicle profile."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "Amazon Leo Orbital Launches by Vehicle (Missions 1-17, 2025-2026)",
+          "categories": [
+            "ULA Atlas V 551",
+            "Arianespace Ariane 64",
+            "SpaceX Falcon 9",
+            "ULA Vulcan VC6L"
+          ],
+          "series": [
+            {
+              "name": "Missions Flown",
+              "data": [
+                8,
+                4,
+                4,
+                1
+              ]
+            }
+          ],
+          "y_axis_format": "integer",
+          "footnote": "Counted from Amazon Leo official mission ledger (Missions 1-17, Apr 28, 2025 through Dec 19, 2026). Includes LV-01 Vulcan anomaly on Nov 15, 2026. LF-05 (NET Jan 7, 2027) will be Falcon 9's 5th flight."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Recent and Upcoming Amazon Leo Orbital Missions (Missions 14-18)",
+          "headers": [
+            "Mission",
+            "Vehicle",
+            "Date (UTC / ET)",
+            "Satellites",
+            "Status"
+          ],
+          "rows": [
+            [
+              "LA-08 (#14)",
+              "ULA Atlas V 551",
+              "Jul 2, 2026",
+              "29",
+              "Deployed"
+            ],
+            [
+              "LV-01 (#15)",
+              "ULA Vulcan VC6L",
+              "Nov 15, 2026",
+              "40",
+              "Anomaly / Lost"
+            ],
+            [
+              "LE-04 (#16)",
+              "Ariane 64",
+              "Nov 24, 2026",
+              "36",
+              "Deployed"
+            ],
+            [
+              "LF-04 (#17)",
+              "SpaceX Falcon 9",
+              "Dec 19, 2026",
+              "24",
+              "Deployed"
+            ],
+            [
+              "LF-05 (#18)",
+              "SpaceX Falcon 9",
+              "NET Jan 7, 2027 23:59Z",
+              "24",
+              "Go for Launch"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amazon News: Amazon Leo Mission Updates, Next Leo Mission Set for January 7 (Updated Dec 31, 2026)",
+        "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
+      },
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | Amazon Leo (LF-05) Official Manifest Record",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/"
+      }
+    ],
+    "image": "/images/amazon-leo-sets-jan-7-falcon-9-launch-for-24-broadband-satellites.jpg",
+    "imageCredit": "NASA/Kim Shiflett",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20181205-PH_KLS01_0093",
+    "imageAlt": "SpaceX Falcon 9 rocket lifting off from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida"
+  },
+  {
+    "slug": "european-commission-awards-25m-iris2-quantum-satellite-contract-to-thales",
+    "title": "European Commission Awards €25M IRIS² Quantum Satellite Deal to Thales",
+    "category": "Satellites & Orbital Ops",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T20:26:00Z",
+    "updatedAt": "2027-01-01T20:26:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "IRIS2",
+      "European Commission",
+      "Thales Alenia Space",
+      "Quantum Key Distribution",
+      "Hispasat",
+      "Indra Espacio",
+      "Satellite Security"
+    ],
+    "excerpt": "The European Commission awarded a €25 million ($26.7M) IRIS² contract to a Thales Alenia Space España-led consortium to build and launch a sub-120 kg quantum key distribution microsatellite.",
+    "keyTakeaways": [
+      "A five-member consortium led by Thales Alenia Space España won a €25 million ($26.7 million) European Commission contract for a 42-month IRIS² quantum communications pilot mission.",
+      "Tender terms require a microsatellite weighing less than 120 kilograms (265 pounds) built with EU-sourced critical quantum hardware, launching within 30 months for at least six months of orbital operations.",
+      "The demonstrator validates photon-based quantum key distribution between orbit and at least two optical ground stations ahead of initial IRIS² launches targeted for 2029 and full MEO service in 2030."
+    ],
+    "body": [
+      "The European Commission has awarded a €25 million ($26.7 million) contract to a five-member industrial consortium led by Thales Alenia Space España to develop, launch, and operate a space-based quantum communications demonstrator under the European Union's IRIS² secure connectivity program. Published in the Official Journal of the European Union and reported December 31, 2026, by SatNews and NextGen Defense, the 42-month pilot mission will validate quantum key distribution (QKD) from orbit to ground.",
+      "Thales Alenia Space España leads a team that brings together Spanish partners Indra Espacio and satellite operator Hispasat alongside Austria's Quantum Technology Laboratories and Italy's Stellar Project. The procurement stems from a call for tender originally issued in February 2026 to test whether compact, lower-cost microsatellites can deliver sovereign cryptographic protection across European borders without relying on terrestrial fiber relays.",
+      "Under the Commission's tender requirements, the spacecraft must weigh less than 120 kilograms (265 pounds) and exchange quantum encryption keys with at least two optical ground stations. All critical quantum payload components must be sourced from European Union member states. The contract schedule sets launch within 30 months of signing, followed by a minimum of six months of in-orbit operations.",
+      "Quantum key distribution transmits cryptographic keys encoded in individual photons rather than conventional radio-frequency signals. Because measuring a photon alters its quantum state, any interception attempt leaves detectable disturbances at both ends of the optical link. Once verified, those keys can encrypt standard traffic carried across conventional networks, avoiding the signal attenuation that limits fiber-optic QKD over long terrestrial distances.",
+      "The pilot feeds directly into Europe's broader IRIS² (Infrastructure for Resilience, Interconnectivity and Security by Satellite) architecture, governed by a 12-year concession contract signed in December 2024 between the European Commission and the SpaceRISE consortium. IRIS² advanced into hardware development after SES completed its RDV1 technical milestone and committed €1.35 billion in medium Earth orbit (MEO) capital in August 2026.",
+      "Completing in-orbit QKD validation under the 42-month schedule positions the European Union to evaluate operational quantum-secure links alongside IRIS²'s planned 2029 initial launches and 2030 full MEO service entry. Readers can monitor active orbital deployments and European launch vehicle schedules in AerospaceQuant's Satellites & Orbital Telemetry tracker and Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "IRIS² Quantum Key Distribution Pilot Consortium and Contract Terms",
+          "headers": [
+            "Partner / Parameter",
+            "Country / Spec",
+            "Role in €25M Pilot"
+          ],
+          "rows": [
+            [
+              "Thales Alenia Space España",
+              "Spain",
+              "Consortium lead, spacecraft & mission integration"
+            ],
+            [
+              "Indra Espacio & Hispasat",
+              "Spain",
+              "Ground segment, space systems & satcom operations"
+            ],
+            [
+              "Quantum Technology Laboratories",
+              "Austria",
+              "EU-sourced quantum communications hardware"
+            ],
+            [
+              "Stellar Project",
+              "Italy",
+              "Optical communications & laser terminal tech"
+            ],
+            [
+              "Spacecraft & Schedule",
+              "< 120 kg (265 lb)",
+              "42-month contract; launch <=30 mos, >=6 mos ops"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "IRIS² and Space-Based QKD Program Milestones",
+          "items": [
+            {
+              "date": "Dec 2024",
+              "title": "12-Year IRIS² Concession Signed",
+              "detail": "European Commission and SpaceRISE industrial consortium formalize the sovereign multi-orbit connectivity partnership."
+            },
+            {
+              "date": "Feb 2026",
+              "title": "QKD Demonstrator Tender Issued",
+              "detail": "Commission opens competition for a sub-120 kg EU-sourced optical quantum key distribution microsatellite."
+            },
+            {
+              "date": "Aug 2026",
+              "title": "SES RDV1 Milestone & €1.35B Commitment",
+              "detail": "IRIS² moves into hardware development following SES's technical milestone and MEO capital commitment."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "€25M ($26.7M) QKD Contract Awarded",
+              "detail": "Thales Alenia Space España-led consortium selected for 42-month pilot mission via Official Journal notice."
+            },
+            {
+              "date": "2029-2030",
+              "title": "QKD Launch Window & IRIS² Service Entry",
+              "detail": "Microsatellite launch due within 30 months of signing; initial IRIS² launches targeted for 2029 and full MEO service in 2030."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SatNews: European Commission Awards €25 Million Contract for IRIS² Quantum Communications Demonstrator (Dec 31, 2026)",
+        "url": "https://satnews.com/2026/12/31/european-commission-awards-e25-million-contract-for-iris%C2%B2-quantum-communications-demonstrator/"
+      },
+      {
+        "label": "NextGen Defense: Tiny EU Satellite to Beam Encryption Keys That Reveal Eavesdroppers (Dec 31, 2026)",
+        "url": "https://nextgendefense.com/tiny-eu-satellite-to-beam-encryption-keys-that-reveal-eavesdroppers/"
+      }
+    ],
+    "image": "/images/european-commission-awards-25m-iris2-quantum-satellite-contract-to-thales.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001396",
+    "imageAlt": "NASA optical laser communications satellite terminal hardware in a cleanroom test setting"
+  },
+  {
     "slug": "pentagon-ban-on-china-mined-rare-earth-magnets-takes-effect-jan-1",
     "title": "Pentagon Ban on China-Mined Rare-Earth Magnets Takes Effect Jan. 1",
     "category": "Defense Programs & Contracts",
