@@ -1,5 +1,375 @@
 [
   {
+    "slug": "airbus-preliminary-2026-tally-reaches-833-jets-short-of-870-target",
+    "title": "Airbus Preliminary 2026 Tally Hits 833 Jets, Short of 870 Target",
+    "category": "Defense Primes & Earnings",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T17:29:00Z",
+    "updatedAt": "2027-01-01T17:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Airbus",
+      "Commercial Aircraft",
+      "Deliveries",
+      "A321neo",
+      "A350",
+      "Aerospace Manufacturing",
+      "Supply Chain"
+    ],
+    "excerpt": "A preliminary tally from Air Data News puts Airbus at roughly 833 commercial deliveries in 2026 after a 124-jet December push, up 5% from 2025 but below its 870 guidance.",
+    "keyTakeaways": [
+      "Preliminary tracking compiled by Air Data News from Planespotters.net records indicates Airbus delivered at least 830 commercial aircraft in 2026, with 833 combined handovers identified.",
+      "The total combines Airbus's official 709 deliveries through November with roughly 124 December handovers, including 14 on New Year's Eve, leaving the manufacturer about 37 jets shy of its 870 target.",
+      "At 833 aircraft, 2026 would represent a 5.0% increase over 2025's 793 jets and Airbus's second-highest annual output ever, trailing only its 2019 record of 863 deliveries."
+    ],
+    "body": [
+      "Airbus appears to have delivered at least 830 commercial aircraft in 2026, reaching a preliminary combined tally of 833 jets after a late-December handover surge, according to tracking published January 1, 2027, by Air Data News using Planespotters.net records. While official audited figures have not yet been released, the preliminary count leaves the European aerospace group roughly 37 aircraft, or 4.3% by AerospaceQuant's calculation, below its 2026 guidance of around 870 commercial deliveries.",
+      "Airbus officially delivered 709 commercial jets during the first 11 months of 2026. Air Data News identified about 124 additional handovers in December, including 88 between December 1 and Christmas Day and at least 36 more in the final six days of the year, with 14 aircraft recorded on New Year's Eve alone.",
+      "Narrowbody deliveries anchored the year-end sprint, with the A321neo and its longer-range A321XLR variant accounting for nearly half of identified December handovers. Notable year-end deliveries included A350-1000 widebodies for Lufthansa, Philippine Airlines, and Etihad Airways, A330-900s for STARLUX Airlines and South Korea's Trinity Airways, an A321XLR for Saudia, and A321neos for LATAM Airlines Brasil and United Airlines.",
+      "Even if confirmed below the 870 target set at Airbus's 2026 annual press conference alongside adjusted EBIT guidance of around 7.5 billion euros, 833 handovers would mark Airbus's fourth straight year of delivery growth. Output would sit approximately 5.0% above 2025's 793 commercial aircraft and rank as the manufacturer's second-highest annual total behind its 2019 peak of 863 jets.",
+      "Air Data News noted that Planespotters.net excludes transfers of previously delivered jets, freighter conversions, and military aircraft, and that database handover dates do not always match Airbus's formal accounting recognition. Investors and suppliers will watch Airbus's official full-year delivery report and audited 2026 financial results early in 2027 to see how supply chain constraints affected final revenue and cash flow. Readers can compare major U.S. prime financials, including Boeing's latest 10-K data, on our defense primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Airbus Commercial Aircraft Deliveries vs. 2026 Guidance (Aircraft)",
+          "categories": [
+            "2019 Record",
+            "2025 Actual",
+            "2026 Prelim.",
+            "2026 Target"
+          ],
+          "series": [
+            {
+              "name": "Commercial Aircraft",
+              "data": [
+                863,
+                793,
+                833,
+                870
+              ]
+            }
+          ],
+          "footnote": "Sources: Airbus Annual Press Conference 2026 (870 target) and Air Data News preliminary tally via Planespotters.net (Jan. 1, 2027). Official audited 2026 deliveries pending."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Airbus 2026 commercial delivery cadence and full-year comparison (sources: Airbus official 11-month figure, Air Data News / Planespotters.net, Jan. 1, 2027).",
+          "headers": [
+            "Period / Benchmark",
+            "Aircraft Count",
+            "Basis",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Jan - Nov 2026",
+              "709",
+              "Official Airbus",
+              "Confirmed 11-month deliveries"
+            ],
+            [
+              "Dec 1 - Dec 25, 2026",
+              "88",
+              "Preliminary",
+              "Planespotters.net survey (Dec. 26)"
+            ],
+            [
+              "Dec 26 - Dec 31, 2026",
+              "36+",
+              "Preliminary",
+              "Includes 14 on New Year's Eve"
+            ],
+            [
+              "Full-Year 2026 Tally",
+              "833",
+              "Preliminary",
+              "Up ~5.0% vs. 793 in 2025"
+            ],
+            [
+              "2026 Company Guidance",
+              "~870",
+              "Official Airbus",
+              "Preliminary gap of ~37 jets"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Data News: Airbus Delivered at Least 830 Commercial Aircraft in 2026, Preliminary Tally Suggests (Jan. 1, 2027)",
+        "url": "https://www.airdatanews.com/airbus-delivered-at-least-830-commercial-aircraft-in-2026-preliminary-tally-suggests/"
+      },
+      {
+        "label": "Airbus: Annual Press Conference 2026 (2026 Delivery and Financial Guidance)",
+        "url": "https://www.airbus.com/en/newsroom/annual-press-conference-2026"
+      },
+      {
+        "label": "Airbus: Commercial Aircraft Orders and Deliveries",
+        "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries"
+      }
+    ],
+    "image": "/images/airbus-preliminary-2026-tally-reaches-833-jets-short-of-870-target.jpg",
+    "imageAlt": "Airbus A350-941 commercial widebody aircraft flying during an airshow demonstration.",
+    "imageCredit": "Julian Herzog (CC BY 4.0 via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_17.jpg"
+  },
+  {
+    "slug": "india-logs-1394-pakistan-border-drone-intrusions-and-261-downs-in-2026",
+    "title": "Indian Forces Log 1,394 Pakistan Border Drone Intrusions in 2026",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T17:28:00Z",
+    "updatedAt": "2027-01-01T17:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "India",
+      "Counter-UAS",
+      "Drones",
+      "Ministry of Defence",
+      "Pakistan",
+      "Defense Exports",
+      "Border Security"
+    ],
+    "excerpt": "India's Ministry of Defence year-end review recorded 1,394 cross-border drone intrusions from Pakistan in 2026, a 76.2% rise from 2025, with 261 unmanned aircraft brought down.",
+    "keyTakeaways": [
+      "India's Ministry of Defence year-end review released December 31, 2026, logged 1,394 drone intrusions along the western border with Pakistan in 2026, up 76.2% from 791 in 2025.",
+      "Security forces brought down 261 intruding drones, an 18.7% interception rate by AerospaceQuant's calculation, and recovered 201 pistols delivered across the border by unmanned aircraft.",
+      "The same review reported record FY 2025-26 defense production of $19 billion (1.78 trillion rupees), record exports of $4.1 billion, and $104 billion in acquisition approvals during 2026."
+    ],
+    "body": [
+      "Indian security forces recorded 1,394 drone intrusions along the western border with Pakistan during 2026 and brought down 261 of the unmanned aircraft, according to India's Ministry of Defence year-end review released on December 31, 2026. The total represents a 76.2% increase from the 791 drone incursions documented in the ministry's 2025 review, according to AerospaceQuant's calculation from figures carried by The Defense Post and The Tribune.",
+      "The 261 interceptions equate to an 18.7% downing rate across all logged incursions, AerospaceQuant's calculation shows. Security forces also recovered 201 pistols that the review said were smuggled across the frontier by drone, underscoring how small unmanned systems have become the dominant cross-border vector even as conventional firing declined.",
+      "By contrast, traditional ceasefire violations fell to 11 in 2026 from 39 in 2025, excluding the May 2025 conflict period of Operation Sindoor. Along the International Border, forces killed seven Pakistani intruders and detained 19, while stopping two Line of Control infiltration attempts in the Rajouri and Uri sectors. Islamabad has routinely rejected New Delhi's accusations and has in turn accused India of backing militants inside Pakistan.",
+      "Along the northern Line of Actual Control with China, the ministry described Chinese deployments as consistent with past patterns and credited diplomatic and military talks with maintaining stability. Even so, the review highlighted ongoing capability work on both fronts, including infrastructure upgrades, niche technology induction, and new combined-arms Integrated Battle Groups and Rudra brigades.",
+      "The operational tally accompanied record industrial and procurement figures in the ministry's annual review. Indian defense production reached $19 billion (1.78 trillion rupees) and defense exports hit $4.1 billion (384 billion rupees) in fiscal year 2025-26, while officials approved acquisition projects worth roughly $104 billion (9.72 trillion rupees) and signed contracts exceeding $8.7 billion (810 billion rupees) during 2026 against a roughly $84 billion defense budget for the fiscal year ending March 2027."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Indian Army is not only deployed in full readiness along the northern and western borders, but is also fully engaged in dealing with proxy war, terrorism and insurgent forces.",
+          "attribution": "Ministry of Defence, Government of India",
+          "role": "2026 Year-End Review (via The Tribune, Dec. 31, 2026)"
+        }
+      },
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Logged Western Border Drone Intrusions and Interceptions (Count)",
+          "categories": [
+            "2025 Intrusions",
+            "2026 Intrusions",
+            "2026 Drones Downed"
+          ],
+          "series": [
+            {
+              "name": "Drones",
+              "data": [
+                791,
+                1394,
+                261
+              ]
+            }
+          ],
+          "footnote": "Source: India Ministry of Defence 2025 and 2026 year-end reviews as reported by The Defense Post and The Tribune, Dec. 31, 2026 - Jan. 1, 2027."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Key operational and industrial figures from India's Ministry of Defence 2026 year-end review (sources: The Defense Post, The Tribune, Dec. 31, 2026 - Jan. 1, 2027).",
+          "headers": [
+            "Metric",
+            "2026 / FY25-26 Figure",
+            "Prior Comparison / Context"
+          ],
+          "rows": [
+            [
+              "Western border drone intrusions",
+              "1,394",
+              "Up 76.2% from 791 in 2025"
+            ],
+            [
+              "Intruding drones brought down",
+              "261",
+              "18.7% interception rate (AQ calc.)"
+            ],
+            [
+              "Drone-delivered pistols recovered",
+              "201",
+              "Western border recoveries"
+            ],
+            [
+              "Ceasefire violations",
+              "11",
+              "Down from 39 in 2025 (excl. Op. Sindoor)"
+            ],
+            [
+              "Defense production (FY25-26)",
+              "$19.0B (INR 1.78T)",
+              "Record annual domestic output"
+            ],
+            [
+              "Defense exports (FY25-26)",
+              "$4.1B (INR 384B)",
+              "Record annual exports"
+            ],
+            [
+              "2026 acquisition approvals / budget",
+              "$104B approved / $84B FY26-27",
+              "$8.7B+ contracts signed in 2026"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: India Says Drone Intrusions From Pakistan Border Reached 1,394 in 2026 (Jan. 1, 2027)",
+        "url": "https://thedefensepost.com/2027/01/01/india-says-drone-intrusions-from-pakistan-border-reached-1394-in-2026/"
+      },
+      {
+        "label": "The Tribune: Pakistan Still Trying to Destabilise Western Front; LAC Stable but Needs Constant Vigil: Ministry of Defence (Dec. 31, 2026)",
+        "url": "https://www.tribuneindia.com/news/defence/pakistan-still-trying-to-destabilise-western-front-lac-stable-but-needs-constant-vigil-ministry-of-defence/"
+      }
+    ],
+    "image": "/images/india-logs-1394-pakistan-border-drone-intrusions-and-261-downs-in-2026.jpg",
+    "imageAlt": "Indian Akash surface-to-air missile launcher displayed at the National Military Memorial in Bengaluru, Karnataka, India.",
+    "imageCredit": "Ank Kumar (CC BY-SA 4.0 via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:AKASH_Surface_to_Air_Missile_at_National_Military_Memorial,_Bengaluru,_Karnataka,_India_(Ank_Kumar,_Infosys_Limited)_01.jpg"
+  },
+  {
+    "slug": "us-navy-plans-600-ton-hypersonic-launcher-for-uss-michael-monsoor",
+    "title": "U.S. Navy Plans 600-Ton Hypersonic Launcher for USS Michael Monsoor",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T17:27:00Z",
+    "updatedAt": "2027-01-01T17:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "U.S. Navy",
+      "USS Michael Monsoor",
+      "Zumwalt-Class",
+      "Conventional Prompt Strike",
+      "Hypersonic Missiles",
+      "NAVSEA",
+      "Lockheed Martin"
+    ],
+    "excerpt": "Naval Sea Systems Command is soliciting industry input through Jan. 7, 2027, to install a 600-ton, 12-missile Conventional Prompt Strike module on USS Michael Monsoor between May 2028 and August 2030.",
+    "keyTakeaways": [
+      "Naval Sea Systems Command issued market research notices N00024-27-R-4444 and N00024-27-R-4443 for USS Michael Monsoor (DDG 1001) ahead of a planned 27-month Depot Modernization Period from May 2028 through August 2030.",
+      "The refit replaces the destroyer's forward 155 mm Advanced Gun System with a prefabricated 600-long-ton Large Missile Vertical Launch System holding four tubes for up to 12 Conventional Prompt Strike hypersonic missiles.",
+      "USS Michael Monsoor will be the third and final Zumwalt-class destroyer converted for hypersonic strike after USS Zumwalt, which targets 2027 flight tests, and USS Lyndon B. Johnson, whose refit began in January 2025."
+    ],
+    "body": [
+      "The U.S. Navy is gathering shipyard and engineering input to install a 600-long-ton hypersonic missile launcher aboard the Zumwalt-class destroyer USS Michael Monsoor (DDG 1001), preparing the final ship of the three-vessel class for Conventional Prompt Strike (CPS) integration. Naval Sea Systems Command (NAVSEA) published official notices N00024-27-R-4444 and N00024-27-R-4443 on SAM.gov outlining industrial requirements for the installation and hosting a Washington, D.C. industry day on December 9, 2026, according to procurement details reported by Army Recognition and Industrial Base Alpha.",
+      "Under the Navy's current schedule, USS Michael Monsoor will enter a 27-month Depot Modernization Period running from May 2028 through August 2030. The availability removes the ship's forward 155 mm Advanced Gun System and replaces it with a prefabricated, government-furnished Large Missile Vertical Launch System (LMVLS) module measuring approximately 13.6 meters long, 6.3 meters wide, and 12.5 meters high, weighing roughly 600 long tons (about 610 metric tons).",
+      "The LMVLS assembly houses four large-diameter vertical launch tubes built to hold Advanced Payload Modules, missile canisters, and shock-isolation hardware. Each tube is sized for three CPS rounds, giving the ship a planned maximum capacity of 12 hypersonic missiles alongside upgrades to electrical distribution, cooling systems, internal compartments, and the Total Ship Computing Environment.",
+      "Integrating the 600-ton structure into the 186-meter destroyer creates specialized shipyard demands because of the Zumwalt class's inward-sloping tumblehome hull. NAVSEA's market research focuses on heavy-lift crane capacity, dimensional control, structural load management, and deformation tolerances during lifting and hull insertion, noting that the notices evaluate industrial readiness rather than awarding a final installation contract.",
+      "CPS uses a two-stage solid-fuel booster to launch the Common Hypersonic Glide Body developed jointly with the U.S. Army's Dark Eagle program, with Lockheed Martin serving as prime contractor and Dynetics building the glide body. The U.S. Government Accountability Office estimated preliminary CPS missile unit costs at $63 million to $71 million in April 2026, while the Navy has not disclosed a contract ceiling or selected shipyard for Michael Monsoor's refit.",
+      "Lead ship USS Zumwalt (DDG 1000) has already rejoined the Pacific Fleet after its own three-year hypersonic refit and is scheduled for first at-sea CPS flight tests in 2027, while USS Lyndon B. Johnson (DDG 1002) entered modernization in January 2025. Readers can track Lockheed Martin's latest SEC filings and defense backlog on our Lockheed Martin defense prime profile."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Zumwalt-class destroyer Conventional Prompt Strike (CPS) conversion schedule and planned capacity (sources: SAM.gov N00024-27-R-4444, Army Recognition, Industrial Base Alpha).",
+          "headers": [
+            "Vessel",
+            "Hull",
+            "CPS Refit Window",
+            "Planned Capacity",
+            "Status"
+          ],
+          "rows": [
+            [
+              "USS Zumwalt",
+              "DDG 1000",
+              "Completed (2023-2026)",
+              "4 tubes / up to 12 CPS",
+              "Pacific Fleet; 2027 flight tests"
+            ],
+            [
+              "USS Lyndon B. Johnson",
+              "DDG 1002",
+              "Began Jan. 2025",
+              "4 tubes / up to 12 CPS",
+              "In modernization"
+            ],
+            [
+              "USS Michael Monsoor",
+              "DDG 1001",
+              "May 2028 - Aug. 2030",
+              "4 tubes / up to 12 CPS",
+              "NAVSEA RFI / shipyard planning"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "USS Michael Monsoor CPS modernization and fleet milestones",
+          "items": [
+            {
+              "date": "Jan 2025",
+              "title": "USS Lyndon B. Johnson refit begins",
+              "detail": "Second Zumwalt-class hull enters Conventional Prompt Strike modernization availability."
+            },
+            {
+              "date": "Nov 17, 2026",
+              "title": "NAVSEA posts SAM.gov notices",
+              "detail": "Notices N00024-27-R-4444 and N00024-27-R-4443 detail 600-ton LMVLS installation requirements."
+            },
+            {
+              "date": "Dec 9, 2026",
+              "title": "NAVSEA Washington industry day",
+              "detail": "Navy briefs shipyards on heavy-lift, dimensional control, and tumblehome hull integration."
+            },
+            {
+              "date": "2027",
+              "title": "USS Zumwalt CPS flight tests",
+              "detail": "Lead ship conducts initial at-sea hypersonic test-firings ahead of Monsoor's yard period."
+            },
+            {
+              "date": "May 2028 - Aug 2030",
+              "title": "USS Michael Monsoor 27-month DMP",
+              "detail": "Scheduled depot modernization period to install the 600-long-ton LMVLS and refresh ship systems."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SAM.gov: NAVSEA Notice N00024-27-R-4444 (USS Michael Monsoor LMVLS Integration)",
+        "url": "https://sam.gov/opp/c96fb8d16b2a4fa59ada92cbde9a02c8/view"
+      },
+      {
+        "label": "Army Recognition: U.S. Navy Prepares 600-Ton Hypersonic Launch Module for Second Zumwalt Destroyer",
+        "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-navy-prepares-600-ton-hypersonic-launch-module-for-second-zumwalt-destroyer"
+      },
+      {
+        "label": "Industrial Base Alpha: USS Michael Monsoor to Receive CPS Hypersonic Missiles in 27-Month Modernization",
+        "url": "https://industrialbasealpha.com/article/uss-michael-monsoor-to-receive-cps-hypersonic-missiles-in-27-month-modernization"
+      }
+    ],
+    "image": "/images/us-navy-plans-600-ton-hypersonic-launcher-for-uss-michael-monsoor.jpg",
+    "imageAlt": "Zumwalt-class guided-missile destroyer USS Michael Monsoor (DDG 1001) moored at Joint Base Pearl Harbor-Hickam in Hawaii.",
+    "imageCredit": "U.S. Navy / MC3 Demitrius J. Williams (Public Domain via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:USS_Michael_Monsoor_(DDG_1001)_moored_at_Pearl_Harbor_2022.jpg"
+  },
+  {
     "slug": "blue-origin-signs-uel-to-fly-2-kg-scarab-rover-on-blue-moon-mk1",
     "title": "Blue Origin Signs UEL to Fly 2-Kilogram SCARAB Rover on Blue Moon MK1",
     "category": "Launch & Exploration",
