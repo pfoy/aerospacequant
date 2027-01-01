@@ -1,5 +1,360 @@
 [
   {
+    "slug": "moog-completes-first-live-fire-test-of-mr-sled-army-air-defense",
+    "title": "Moog Fires Three Weapons in First Live Test of 950-Pound MR SLED Turret",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T11:30:00Z",
+    "updatedAt": "2027-01-01T11:30:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Moog",
+      "US Army",
+      "M-SHORAD",
+      "MR SLED",
+      "Counter-UAS",
+      "Air Defense",
+      "RIwP"
+    ],
+    "excerpt": "Moog completed the first live-fire test of its modular MR SLED air-defense system in December, firing three weapons from an ISV and ground mount under four months after design freeze.",
+    "keyTakeaways": [
+      "Moog completed the first live-fire test of its Moog Reconfigurable Self-Loading Equipment Dock (MR SLED) in December 2026 at a private range, less than four months after finalizing the design in August.",
+      "A single MR SLED unit was reconfigured to fire an M240 machine gun, an M2 .50-caliber machine gun, and an XM914 30 mm cannon against aerial and ground targets both mounted on an Infantry Squad Vehicle and dismounted.",
+      "Built on Moog's sub-950-pound Lightweight RIwP turret for U.S. Army M-SHORAD Increment 4 and C-UAS requirements, MR SLED is scheduled for a second networked missile live-fire test in spring 2027."
+    ],
+    "body": [
+      "Moog Inc. completed the first live-fire demonstration of its Moog Reconfigurable Self-Loading Equipment Dock (MR SLED), a modular short-range air defense and counter-drone system aimed at U.S. Army light formations, in December 2026 at a private range, according to company details reported on January 1, 2027, by Defence Industry Europe and Raksha Anirveda. Moog moved the hardware from finalized design in August 2026 to live-fire range testing in under four months.",
+      "During the demonstration, Moog reconfigured a single MR SLED unit to engage aerial and ground targets both while halted and on the move using three distinct weapon setups: an M240 machine gun, an M2 .50-caliber machine gun, and an XM914 30 mm cannon. Each weapon configuration was fired both mounted on a GM Defense Infantry Squad Vehicle (ISV) and dismounted on the ground, while integrated active and passive radars demonstrated target detection for short-range air defense and Group 1 to 3 counter-unmanned aircraft system (C-UAS) missions.",
+      "Moog is developing MR SLED around two U.S. Army requirements: Maneuver Short-Range Air Defense (M-SHORAD) Increment 4 and Unit-Common C-UAS. For Increment 4, the Army wants compact air-defense systems that can accompany light infantry formations, fit inside a C-130 transport aircraft, or be airdropped and sling-loaded by helicopter. Moog has not announced an Army procurement selection for MR SLED, and the company's announcement did not release independent reliability or reconfiguration-time data.",
+      "MR SLED is built around Moog's Lightweight Reconfigurable Integrated-weapons Platform (LW RIwP), an aluminum-bodied turret unveiled in December 2025 that weighs under 950 pounds, roughly one-third the weight of the steel-bodied Standard Design RIwP and almost 2,000 pounds lighter. Moog said the Lightweight RIwP retains 95 percent component commonality with the fielded Standard Design RIwP used on the Army's Stryker-based SGT Stout (M-SHORAD Increment 1) and M-LIDS counter-drone systems, and about 90 percent commonality across the wider RIwP family.",
+      "Moog plans a second live-fire demonstration in spring 2027 that will add missile launches and network multiple ISV-mounted MR SLED units together in a coordinated air-defense mission. Outside the United States, Moog also displayed a Boxer 8x8 RIwP air-defense module at DVD 2026 in September armed with an XM914 30 mm cannon, M240 machine gun, four Stinger missiles, and 16 laser-guided 70 mm rockets. Readers can compare U.S. defense contractor programs and financials on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "This live-fire test is an important step in showing the Army what MR SLED can do. We finalized this design in August and had it ready for live-fire testing in less than four months.",
+          "attribution": "Doug White",
+          "role": "Business Development Manager, Moog Inc. (retired U.S. Army colonel)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Moog MR SLED / Lightweight RIwP vs. fielded Standard Design RIwP architecture (sources: Defence Industry Europe, Raksha Anirveda, Jan. 1, 2027).",
+          "headers": [
+            "Attribute",
+            "MR SLED (Lightweight RIwP)",
+            "Standard Design RIwP (SGT Stout / M-LIDS)"
+          ],
+          "rows": [
+            [
+              "Turret Weight & Material",
+              "Under 950 lbs (aluminum, ~2,000 lbs lighter)",
+              "Roughly 3x heavier (steel construction)"
+            ],
+            [
+              "Component Commonality",
+              "95% with Standard RIwP (~90% across family)",
+              "Fielded Army baseline since 2021"
+            ],
+            [
+              "Target Platforms",
+              "ISV-Heavy, ISV-Utility, dismounted ground",
+              "Stryker (SGT Stout) & M-LIDS vehicles"
+            ],
+            [
+              "Demonstrated Weapons",
+              "M240, M2 .50-cal, XM914 30 mm (missiles in spring 2027)",
+              "30 mm cannon, machine gun, Stinger / Hellfire"
+            ],
+            [
+              "Target Army Program",
+              "M-SHORAD Increment 4 & Unit-Common C-UAS",
+              "M-SHORAD Increment 1 (SGT Stout) & M-LIDS"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Moog MR SLED development and test schedule",
+          "items": [
+            {
+              "date": "Dec 2025",
+              "title": "Lightweight RIwP unveiled",
+              "detail": "Moog introduces aluminum sub-950-pound turret with narrowed base ring for light tactical vehicles."
+            },
+            {
+              "date": "Aug 2026",
+              "title": "MR SLED design finalized",
+              "detail": "Engineering team completes final design for vehicle-mounted and dismounted self-loading equipment dock."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "First live-fire range test",
+              "detail": "Single MR SLED fires M240, M2 .50-cal, and XM914 30 mm cannon with active/passive radars on ISV and ground mounts."
+            },
+            {
+              "date": "Spring 2027",
+              "title": "Networked missile live-fire",
+              "detail": "Second range test planned with missile firings and multiple ISV-mounted MR SLED units networked together."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Defence Industry Europe: Moog says its MR SLED mobile air defense system went from final design to firing range in under four months (Jan. 1, 2027)",
+        "url": "https://defence-industry.eu/moog-says-its-mr-sled-mobile-air-defense-system-went-from-final-design-to-firing-range-in-under-four-months/"
+      },
+      {
+        "label": "Raksha Anirveda: Moog Tests Mobile Air-Defence System in Under Four Months (Jan. 1, 2027)",
+        "url": "https://raksha-anirveda.com/moog-tests-mobile-air-defence-system-in-under-four-months/"
+      }
+    ],
+    "image": "/images/moog-completes-first-live-fire-test-of-mr-sled-army-air-defense.jpg",
+    "imageCredit": "U.S. Army 5-4 ADA (Public domain, Wikimedia Commons)",
+    "imageAlt": "U.S. Army M-SHORAD Stryker short-range air defense vehicle conducting live-fire gunnery with a Moog RIwP turret",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:B-5-4_ADAR_M-SHORAD_Gunnery_(8106841).jpg"
+  },
+  {
+    "slug": "india-clears-mission-sudarshan-chakra-missile-shield-for-2027-tests",
+    "title": "India Clears Sudarshan Chakra Missile Shield for February 2027 AD-1 Tests",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T11:29:00Z",
+    "updatedAt": "2027-01-01T11:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "India",
+      "Missile Defense",
+      "Mission Sudarshan Chakra",
+      "DRDO",
+      "Project Kusha",
+      "S-400",
+      "AD-1"
+    ],
+    "excerpt": "India's Ministry of Defence granted development approval for its multi-layered Mission Sudarshan Chakra missile shield, setting AD-1 and Project Kusha trials for 2027.",
+    "keyTakeaways": [
+      "India's Ministry of Defence approved development of the multi-layered Mission Sudarshan Chakra ballistic missile defense shield following a feasibility study led by former DRDO Chairman Dr. Samir Kamath, Hindustan Times reported Jan. 1.",
+      "Fresh validation trials for the indigenous AD-1 interceptor (70 to 90 km altitude) could begin as early as February 2027, alongside 2027 tests of Project Kusha M-2 and M-3 long-range interceptors.",
+      "India is preparing to seek Cabinet Committee on Security approval for five additional Russian S-400 systems as an Indian Air Force team oversees delivery of its fifth 2017-contracted unit this month."
+    ],
+    "body": [
+      "India's Ministry of Defence has granted development approval to operationalize Mission Sudarshan Chakra, a multi-layered indigenous air and ballistic missile defense shield first announced by Prime Minister Narendra Modi in August 2025, Hindustan Times reported on January 1, 2027, citing senior officials familiar with the decision. The clearance was based on a feasibility report prepared by an expert committee led by former Defence Research and Development Organisation (DRDO) Chairman Dr. Samir Kamath, while formal operational deployment sanction remains pending.",
+      "Fresh validation testing of the architecture's long-range interceptors is slated to begin as early as February 2027, according to the Hindustan Times report and corroborating coverage by Mathrubhumi. At the core of the ballistic missile defense layer is DRDO's indigenous AD-1 interceptor, designed to engage incoming ballistic missiles in mid-course and terminal phases across endo-atmospheric and low exo-atmospheric altitudes of 70 to 90 kilometers. Having completed two prior DRDO tests, the AD-1 requires one more validation trial in the first half of 2027 before moving toward deployment, while Phase II's exo-atmospheric AD-2 interceptor against intermediate-range and intercontinental ballistic missiles also awaits a final validation test.",
+      "Mission Sudarshan Chakra integrates those ballistic interceptors into a graded air-defense network spanning very short-range air defense systems (VSHORADS), quick-reaction surface-to-air missiles (QRSAM) linked through the Akashteer command network, medium-range surface-to-air missiles (MRSAM) such as Barak-8, and a 40-to-400-kilometer long-range outer ring combining Russian-built S-400 batteries with India's indigenous Project Kusha M-1, M-2, and M-3 interceptors. Mathrubhumi reported that the roadmap targets foundational sensor grids and AI-enabled command modules linking the Air Force's IACCS, the Army's Akashteer, and the Navy's Trigun by 2030, ahead of full national shield coverage by 2035.",
+      "Alongside the indigenous testing schedule, an Indian Air Force pre-despatch team is in Russia to oversee the fifth S-400 air-defense unit contracted in 2017, which is scheduled for delivery later in January 2027. After receiving Defence Acquisition Council clearance and concluding price talks through the Cost Negotiations Committee, the Ministry of Defence is now preparing to approach India's Cabinet Committee on Security for approval to acquire five additional S-400 systems.",
+      "The missile-defense push follows India's broader long-range strike buildup after Operation Sindoor, including DRDO's late-December test of the 150-kilometer Pinaka long-range guided rocket at Chandipur and plans to test a 450-kilometer Pinaka variant by the end of 2027. Readers following global integrated air and missile defense programs can track U.S. and allied prime contractors on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "With tests of M-2, M3 missile systems under Project Kusha to be tested this year for validation, the AD-1 interceptor will move towards operationalisation after test early this year. The government has given sanction for development as of now, with deployment sanction awaited.",
+          "attribution": "Indian missile expert",
+          "role": "Cited by Hindustan Times, January 1, 2027"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Mission Sudarshan Chakra multi-layered air and ballistic missile defense architecture (sources: Hindustan Times, Mathrubhumi, Jan. 1, 2027).",
+          "headers": [
+            "Defense Layer",
+            "Systems",
+            "Envelope / Role",
+            "2027 Status"
+          ],
+          "rows": [
+            [
+              "Point / Very Short Range",
+              "VSHORADS",
+              "Close-in terminal defense",
+              "Integrated into base air-defense tier"
+            ],
+            [
+              "Short / Quick Reaction",
+              "QRSAM / Akashteer",
+              "Tactical area defense & Army C2",
+              "Networked into unified command grid"
+            ],
+            [
+              "Medium Range",
+              "MRSAM (Barak-8)",
+              "Medium-range area defense",
+              "Operational tier within graded shield"
+            ],
+            [
+              "Long-Range SAM",
+              "S-400 & Project Kusha (M-1/M-2/M-3)",
+              "40 to 400 km engagement envelope",
+              "5th S-400 due Jan. 2027; Kusha M-2/M-3 trials in 2027; 5 more S-400s heading to CCS"
+            ],
+            [
+              "Ballistic Missile Defense",
+              "DRDO AD-1 (Phase I) & AD-2 (Phase II)",
+              "AD-1: 70-90 km endo/low exo; AD-2: exo-atmospheric IRBM/ICBM",
+              "AD-1 validation test as early as Feb. 2027; AD-2 needs one more validation test"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Mission Sudarshan Chakra and S-400 milestones",
+          "items": [
+            {
+              "date": "Aug 15, 2025",
+              "title": "Program unveiled",
+              "detail": "Prime Minister Narendra Modi announces Mission Sudarshan Chakra during his Independence Day address."
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Fifth S-400 delivery & development clearance",
+              "detail": "MoD development approval reported after Kamath committee study; IAF pre-despatch team in Russia for fifth 2017-contracted S-400."
+            },
+            {
+              "date": "Feb-H1 2027",
+              "title": "AD-1 and Project Kusha validation trials",
+              "detail": "Final pre-deployment test for AD-1 interceptor and validation tests for Project Kusha M-2 and M-3 interceptors."
+            },
+            {
+              "date": "2030 / 2035",
+              "title": "Networked grid and full national shield",
+              "detail": "Roadmap targets IACCS-Akashteer-Trigun sensor/AI command integration by 2030 and full coverage by 2035."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hindustan Times: Defence ministry clears Sudarshan Chakra missile shield project (Jan. 1, 2027)",
+        "url": "https://www.hindustantimes.com/india-news/defence-ministry-clears-sudarshan-chakra-missile-shield-project-101798765556014.html"
+      },
+      {
+        "label": "Mathrubhumi English: Defence Ministry clears Mission Sudarshan Chakra; 5 more S-400 units on the table (Jan. 1, 2027)",
+        "url": "https://english.mathrubhumi.com/defence/mod-clears-mission-sudarshan-chakra-missile-shield-ad1-tests-feb-2027-s400-project-kusha-elgjff7y"
+      }
+    ],
+    "image": "/images/india-clears-mission-sudarshan-chakra-missile-shield-for-2027-tests.jpg",
+    "imageCredit": "Mike1979 Russia (CC BY-SA 4.0, Wikimedia Commons, S-400 Triumf 51P6 launcher)",
+    "imageAlt": "S-400 Triumf 51P6 mobile surface-to-air missile launcher displayed at Army-2022 exhibition",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:51P6_launcher_S-400_Triumf_Army-2022_2022-08-20_2416.jpg"
+  },
+  {
+    "slug": "china-unveils-type-052d-destroyer-jiujiang-after-yellow-sea-drills",
+    "title": "China Unveils 64-Cell Type 052D Destroyer Jiujiang After Yellow Sea Drills",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T11:28:00Z",
+    "updatedAt": "2027-01-01T11:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "China",
+      "PLA Navy",
+      "Type 052D",
+      "Jiujiang",
+      "YJ-20",
+      "Hypersonics",
+      "Naval Warfare"
+    ],
+    "excerpt": "China's PLA Navy unveiled its new 64-cell Type 052D destroyer Jiujiang (hull 111) on Jan. 1 after combat-oriented gun, decoy, and air-defense drills in the Yellow Sea.",
+    "keyTakeaways": [
+      "China's PLA Navy publicly unveiled the Type 052D guided-missile destroyer Jiujiang, bearing hull number 111, on January 1, 2027, following combat-oriented exercises in the Yellow Sea.",
+      "The ship carries 64 universal vertical launch system cells split evenly between forward and aft decks, alongside phased-array radar, main and secondary guns, and decoy launchers.",
+      "While the PLA Navy confirmed at Zhuhai in December 2026 that Type 052D destroyers can deploy the YJ-20 hypersonic anti-ship missile, state media did not confirm whether Jiujiang carried or fired missiles during the Yellow Sea drills."
+    ],
+    "body": [
+      "China's People's Liberation Army Navy formally unveiled its newest Type 052D guided-missile destroyer, the Jiujiang (hull number 111), on January 1, 2027, after the warship completed combat-oriented training exercises in the Yellow Sea, according to China Central Television (CCTV) News reports carried by the Global Times and Interesting Engineering.",
+      "During the Yellow Sea drills, the Jiujiang crew fired the ship's main and secondary guns, including its close-in weapon system, deployed decoys, and rehearsed air defense, missile defense, and long-range precision strike missions under simulated combat conditions. Neither CCTV nor the Global Times disclosed the exact dates or location of the exercises, or whether the crew fired live missiles rather than simulating long-range strikes.",
+      "The Type 052D is equipped with phased-array radar and a 64-cell universal vertical launch system (VLS), split evenly with 32 cells forward and 32 cells aft, enabling the warship to carry mixed loads of surface-to-air, anti-ship, and land-attack cruise missiles. By comparison, China's larger Type 055 destroyers carry 112 VLS cells (64 forward and 48 aft), a 75 percent increase in launch capacity, with the two classes designed to operate together in carrier strike groups and far-seas escort formations.",
+      "The unveiling follows official confirmation by the PLA Navy at the 16th China International Aviation and Aerospace Exhibition in Zhuhai in December 2026 that both Type 052D and Type 055 destroyers can deploy the YJ-20 hypersonic anti-ship missile. State media first showed footage of a YJ-20 test aboard the Type 055 destroyer Wuxi in December 2025, followed in July 2026 by footage of a cold-launched YJ-20 firing from the forward VLS deck of a Type 052D destroyer, where the missile clears the cell before igniting its rocket motor.",
+      "The newly commissioned hull 111 reuses the name of an earlier Chinese Type 053H frigate, hull 516, which entered service in 1976, was converted into a fire-support ship in 2002, and retired in 2018. Readers tracking U.S. and allied naval shipbuilding and missile-defense contractors can compare major defense prime backlogs on the AerospaceQuant Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "PLA Navy Type 052D Jiujiang vs. Type 055 destroyer launch architecture (sources: Global Times, Interesting Engineering, Jan. 1, 2027).",
+          "headers": [
+            "Platform",
+            "Universal VLS Cells",
+            "Deck Split",
+            "Primary Roles",
+            "YJ-20 Hypersonic Compatibility"
+          ],
+          "rows": [
+            [
+              "Type 052D (Jiujiang, hull 111)",
+              "64 cells",
+              "32 forward / 32 aft",
+              "Area air defense, anti-ship, land attack",
+              "Confirmed for class (July 2026 test; Jiujiang load undisclosed)"
+            ],
+            [
+              "Type 055 (e.g., Wuxi)",
+              "112 cells (+75%)",
+              "64 forward / 48 aft",
+              "Heavy escort, carrier air defense, long-range strike",
+              "Confirmed for class (Dec. 2025 test footage)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "PLA Navy Type 052D and YJ-20 hypersonic integration timeline",
+          "items": [
+            {
+              "date": "Dec 2025",
+              "title": "Type 055 YJ-20 test footage",
+              "detail": "Chinese military reports air footage of a YJ-20 hypersonic anti-ship missile test aboard the Type 055 destroyer Wuxi."
+            },
+            {
+              "date": "Jul 2026",
+              "title": "First Type 052D YJ-20 cold launch",
+              "detail": "CCTV airs footage of a YJ-20 missile cold-launching from the forward VLS deck of a Type 052D destroyer."
+            },
+            {
+              "date": "Dec 2026",
+              "title": "Zhuhai Airshow dual-class confirmation",
+              "detail": "PLA Navy officially confirms at the 16th Airshow China in Zhuhai that both Type 052D and Type 055 classes deploy the YJ-20."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Jiujiang (hull 111) unveiled",
+              "detail": "CCTV and Global Times unveil Type 052D destroyer Jiujiang following Yellow Sea gun, decoy, and air-defense drills."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Global Times: PLA Navy unveils new hypersonic missile-carrying Type 052D destroyer, holds drills in Yellow Sea (Jan. 1, 2027)",
+        "url": "https://www.globaltimes.cn/page/202701/1377270.shtml"
+      },
+      {
+        "label": "Interesting Engineering: China unveils new 64-cell destroyer Jiujiang after Yellow Sea combat drills (Jan. 1, 2027)",
+        "url": "https://interestingengineering.com/military/china-jiujiang-type-052d-destroyer"
+      }
+    ],
+    "image": "/images/china-unveils-type-052d-destroyer-jiujiang-after-yellow-sea-drills.jpg",
+    "imageCredit": "Wikimedia Commons (CC BY-SA 4.0, Type 052D lead ship CNS Kunming DDG-172)",
+    "imageAlt": "Chinese People's Liberation Army Navy Type 052D guided-missile destroyer CNS Kunming (DDG-172) docked at Changxing Island",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CNS_Kunming_(DDG-172)_docks_at_a_harbor_on_Changxing_Island_2.jpg"
+  },
+  {
     "slug": "conrad-shipyard-lands-157-6m-navy-order-for-two-floating-barracks",
     "title": "Conrad Shipyard Lands $157.6M Navy Order for Two Floating Barracks",
     "category": "Defense Programs & Contracts",
