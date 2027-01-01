@@ -1,5 +1,366 @@
 [
   {
+    "slug": "trump-signs-15m-a-year-faa-pilot-mental-health-and-drug-list-laws",
+    "title": "Trump Signs $15M-a-Year FAA Pilot Mental Health and Drug List Laws",
+    "category": "Space Business & Policy",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T02:35:00Z",
+    "updatedAt": "2027-01-01T02:35:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "FAA",
+      "Aviation Policy",
+      "Mental Health in Aviation Act",
+      "Aviation Medication Transparency Act",
+      "Pilot Certification",
+      "Air Traffic Control",
+      "Congress"
+    ],
+    "excerpt": "President Trump signed S. 3257 and S. 3258 on Dec. 30, authorizing $15M annually through FY2028 for FAA aeromedical staffing and setting an 18-month mental health rulemaking deadline.",
+    "keyTakeaways": [
+      "President Donald Trump signed S. 3257 and S. 3258 on December 30, 2026, pairing an FAA mental health certification overhaul with a binding public medication list mandate.",
+      "S. 3257 authorizes up to $15 million per year for FY2026 through FY2028 ($45 million total, AerospaceQuant calculation) for the FAA Office of Aerospace Medicine to hire and train examiners and clear special-issuance backlogs.",
+      "The FAA has 1 year to publish approved and prohibited medications on FAA.gov and MedXPress, 18 months to update 14 CFR Part 67 rules, and 2 years to implement April 2024 rulemaking committee recommendations."
+    ],
+    "body": [
+      "President Donald Trump signed two companion aviation medical reform bills into law on December 30, 2026, directing the Federal Aviation Administration to overhaul pilot and air traffic controller mental health rules and publish a searchable public list of approved and prohibited medications. Both measures, S. 3257 (the John A. Hauser Mental Health in Aviation Act) and S. 3258 (the Aviation Medication Transparency Act of 2026), were included in the White House's December 30 signing statement covering 103 congressional bills.",
+      "Under S. 3257, Congress amends 49 U.S.C. 106(k)(2) to authorize up to $15 million for each of fiscal years 2026 through 2028, totaling up to $45 million over three fiscal years by AerospaceQuant's calculation, for the FAA's Office of Aerospace Medicine. The funds target recruiting, selecting, and training additional aviation medical examiners (AMEs) and Human Intervention Motivation Study (HIMS) examiners, including psychiatrists, while expanding AME oversight and clearing the backlog of special-issuance medical certification requests.",
+      "S. 3257 gives the FAA Administrator 18 months from enactment, or until June 30, 2028, to update regulations in 14 CFR Part 67 and issue guidance encouraging airmen and air traffic controllers to seek care and disclose mental health conditions or symptoms. Within two years of enactment, the agency must implement appropriate recommendations submitted on April 1, 2024, by the Mental Health and Aviation Medical Clearances Aviation Rulemaking Committee (ARC), and submit a written justification to House and Senate oversight committees within 90 days of the deadline for any recommendation it declines to adopt.",
+      "The statute also establishes recurring reviews of the mental health special-issuance process, starting 180 days after the FAA's first Section 411(f) report under the FAA Reauthorization Act of 2024, continuing annually for two years and triennially thereafter. Those reviews must consider reclassifying additional evidence-based medications and expanding authority for specially trained AMEs to issue medical certificates directly. Any clinical studies commissioned to fill data gaps on ARC Recommendation 6 must be completed within one year of enactment.",
+      "Companion legislation S. 3258 requires the FAA within one year of enactment, by December 30, 2027, to publish and maintain a user-friendly public website list of prescription and over-the-counter medications approved for medical certification or clearance, alongside medications designated as Do Not Issue or Do Not Fly. The list must also appear in MedXPress for first-time applicants, flag contraindications and FAA review triggers, state minimum stabilization or limited-duty periods where practicable, and include a direct FAA contact mechanism for physicians and medical providers.",
+      "To build the medication list, S. 3258 requires consultation with the Aeromedical Innovation and Modernization Working Group, airline pilot and air traffic controller bargaining representatives, accredited collegiate aviation programs, Part 141 flight schools, the Civil Aviation Medical Association, and general aviation groups. The FAA must update the list within one year of initial publication and whenever the monthly Guide for Aviation Medical Examiners changes. Together with the ROTOR Act and the Supersonic Aviation Modernization Act signed in the same year-end package, the laws set a dense 2027-2028 rulemaking docket for FAA leadership."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Statutory requirements and deadlines under S. 3257 and S. 3258, enacted Dec. 30, 2026 (sources: White House; GovInfo enrolled bills S. 3257 and S. 3258).",
+          "headers": [
+            "Statute",
+            "Mandate",
+            "Deadline",
+            "Authorization / Scope"
+          ],
+          "rows": [
+            [
+              "S. 3257 Sec. 5",
+              "Recruit and train AMEs, HIMS examiners, and psychiatrists; clear special-issuance backlog",
+              "FY2026-FY2028",
+              "Up to $15M/yr ($45M total)"
+            ],
+            [
+              "S. 3257 Sec. 3",
+              "Update 14 CFR Part 67 rules and guidance on mental health disclosure and care",
+              "18 months (June 30, 2028)",
+              "Pilots and ATC specialists"
+            ],
+            [
+              "S. 3257 Sec. 6",
+              "Implement April 1, 2024 ARC recommendations; 1-year limit for clinical gap studies",
+              "2 years (Dec. 30, 2028)",
+              "90-day written justification if declined"
+            ],
+            [
+              "S. 3257 Sec. 7",
+              "Run aviation mental health destigmatization campaign online, at AME offices, and hubs",
+              "FY2026-FY2028",
+              "90-day briefing; 2-year report"
+            ],
+            [
+              "S. 3258 Sec. 2",
+              "Publish public approved, Do Not Issue, and Do Not Fly drug list on FAA.gov and MedXPress",
+              "1 year (Dec. 30, 2027)",
+              "Updated annually and with AME Guide"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "FAA aeromedical implementation calendar (2026-2028)",
+          "items": [
+            {
+              "date": "Dec 30, 2026",
+              "title": "S. 3257 and S. 3258 signed into law",
+              "detail": "Enacted in the White House 103-bill year-end legislative signing package."
+            },
+            {
+              "date": "Dec 30, 2027",
+              "title": "Public medication list and clinical gap studies due",
+              "detail": "FAA must publish the FAA.gov and MedXPress medication database and finish ARC Recommendation 6 gap studies."
+            },
+            {
+              "date": "Jun 30, 2028",
+              "title": "14 CFR Part 67 mental health rulemaking deadline",
+              "detail": "18-month statutory window to revise aviation mental health disclosure regulations and guidance."
+            },
+            {
+              "date": "Dec 30, 2028",
+              "title": "ARC recommendation implementation deadline",
+              "detail": "2-year deadline to implement April 2024 Mental Health ARC recommendations; FY2026-FY2028 $15M/yr authorization concludes."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The White House: President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes (Dec. 30, 2026)",
+        "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+      },
+      {
+        "label": "GovInfo: S. 3257 Enrolled Bill, John A. Hauser Mental Health in Aviation Act (119th Congress)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3257enr/html/BILLS-119s3257enr.htm"
+      },
+      {
+        "label": "GovInfo: S. 3258 Enrolled Bill, Aviation Medication Transparency Act of 2026 (119th Congress)",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s3258enr/html/BILLS-119s3258enr.htm"
+      }
+    ],
+    "image": "/images/trump-signs-15m-a-year-faa-pilot-mental-health-and-drug-list-laws.jpg",
+    "imageCredit": "NASA/Lauren Hughes",
+    "imageCreditUrl": "https://images.nasa.gov/details/AFRC2018-0134-12",
+    "imageAlt": "NASA research pilot inspecting cockpit instrumentation and flight safety displays inside an ER-2 aircraft"
+  },
+  {
+    "slug": "galactic-energy-builds-first-12-5-ton-cq-20-methane-engine-for-pallas-2",
+    "title": "Galactic Energy Builds First 12.5-Ton CQ-20 Methane Engine for Pallas-2",
+    "category": "Launch & Exploration",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T02:34:00Z",
+    "updatedAt": "2027-01-01T02:34:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Galactic Energy",
+      "CQ-20",
+      "Pallas-2",
+      "Methalox",
+      "Expander Cycle",
+      "China Space",
+      "Reusable Rockets"
+    ],
+    "excerpt": "Chinese launch firm Galactic Energy finished assembling its first 12.5-metric-ton CQ-20 expander-cycle methane upper-stage engine on Dec. 30 ahead of Pallas-2's 2027 debut.",
+    "keyTakeaways": [
+      "Galactic Energy completed assembly of its first CQ-20 liquid oxygen-methane upper-stage engine on December 30, 2026, in Chizhou, Anhui province.",
+      "The expander-cycle engine targets 12.5 metric tons (27,558 pounds) of vacuum thrust and at least five restarts per mission using combustion chamber waste heat to drive its turbopumps.",
+      "CQ-20 now enters full-engine firing verification ahead of integration on the Eros upper stage of the reusable Pallas-2 heavy-lift rocket, slated for a 2027 maiden flight."
+    ],
+    "body": [
+      "Chinese commercial launch company Galactic Energy Aerospace (GAE) completed assembly of its first CQ-20 liquid oxygen-methane upper-stage rocket engine on December 30, 2026, at its manufacturing site in Chizhou, Anhui province, according to reports by Interesting Engineering and NextGen Defense. The hardware rollout moves the reusable upper-stage propulsion unit into full-engine hot-fire testing ahead of Galactic Energy's planned 2027 maiden flight of the Pallas-2 heavy-lift rocket.",
+      "Designed to generate 12.5 metric tons (27,558 pounds-force) of vacuum thrust, the CQ-20 uses an expander cycle rather than a gas-generator or staged-combustion architecture. In an expander-cycle engine, cryogenic liquid methane flows through regenerative cooling channels lining the hot combustion chamber and nozzle, absorbing waste heat and vaporizing into expanding gas that spins the turbopump turbine before entering the main injector. That layout eliminates a separate preburner or gas generator, simplifying restart plumbing for upper-stage operations, though scaling thrust is constrained by the heat transfer area of the chamber walls.",
+      "Galactic Energy built the CQ-20 with a lightweight carbon and silicon carbide composite nozzle extension and 3D-printed components, and designed the engine to restart at least five times in a single mission. Multiple in-space relights allow an upper stage to deploy broadband satellites across different orbital planes, circularize high-energy transfer orbits, or execute controlled deorbit burns. None of the CQ-20's thrust or restart figures have yet been demonstrated in a full-engine hot-fire test.",
+      "The CQ-20 is slated to power the Eros upper stage of Pallas-2, Galactic Energy's planned reusable heavy-lift launcher aimed at large low Earth orbit internet satellite constellations. According to NextGen Defense, Pallas-2 targets a payload capacity of 20 to 58 metric tons (44,000 to 128,000 pounds) to low Earth orbit, with a first stage and booster designed for sea-based recovery by mechanical capture arms and roughly 25 flights of reuse.",
+      "The Chizhou rollout adds another private methalox propulsion program to China's expanding commercial launch sector as domestic firms race to field high-cadence heavy rockets for megaconstellation deployment. Readers can compare orbital launch vehicles and upcoming manifest schedules in AerospaceQuant's Launch Tracker (/launches/) and launch vehicle database (/vehicles/)."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Galactic Energy CQ-20 engine and Pallas-2 launch vehicle design parameters (sources: Interesting Engineering; NextGen Defense, Dec. 31, 2026).",
+          "headers": [
+            "Parameter",
+            "Design Target",
+            "Program Role / Status"
+          ],
+          "rows": [
+            [
+              "Propellants & Cycle",
+              "Liquid oxygen / liquid methane, expander cycle",
+              "Uses chamber waste heat to drive turbopump"
+            ],
+            [
+              "Vacuum Thrust",
+              "12.5 metric tons (27,558 lbf)",
+              "Awaiting full-engine hot-fire verification"
+            ],
+            [
+              "In-Flight Restarts",
+              "At least 5 restarts per mission",
+              "Multi-orbit constellation and deep-space burns"
+            ],
+            [
+              "Hardware Construction",
+              "Carbon-silicon carbide nozzle; 3D-printed parts",
+              "First unit assembled Dec. 30 in Chizhou, Anhui"
+            ],
+            [
+              "Target Vehicle",
+              "Pallas-2 heavy-lift reusable (Eros upper stage)",
+              "20-58 metric tons to LEO; ~25-flight booster reuse"
+            ],
+            [
+              "Target Maiden Flight",
+              "2027",
+              "Follows CQ-20 hot-fire test campaign"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "CQ-20 and Pallas-2 development milestones",
+          "items": [
+            {
+              "date": "Dec 30, 2026",
+              "title": "First CQ-20 engine rolls off Chizhou line",
+              "detail": "Galactic Energy completes assembly of its first expander-cycle methalox upper-stage engine."
+            },
+            {
+              "date": "Early 2027",
+              "title": "Full-engine hot-fire verification campaign",
+              "detail": "Engine enters ground firing tests to validate 12.5-ton thrust and multi-restart capability."
+            },
+            {
+              "date": "2027",
+              "title": "Eros upper-stage integration and Pallas-2 debut",
+              "detail": "Planned maiden flight of Galactic Energy's 20-58 metric ton reusable heavy-lift launcher."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Interesting Engineering: China's 27,558-lbf reusable rocket engine turns waste heat into power (Dec. 31, 2026)",
+        "url": "https://interestingengineering.com/space/china-cq-20-methane-rocket-engine"
+      },
+      {
+        "label": "NextGen Defense: Chinese Rocket Engine Runs Its Pumps on Its Own Waste Heat (Dec. 31, 2026)",
+        "url": "https://nextgendefense.com/chinese-rocket-engine-runs-its-pumps-on-its-own-waste-heat/"
+      }
+    ],
+    "image": "/images/galactic-energy-builds-first-12-5-ton-cq-20-methane-engine-for-pallas-2.jpg",
+    "imageCredit": "NASA/Michael DeMocker",
+    "imageCreditUrl": "https://images.nasa.gov/details/MAF20210116_GR0012",
+    "imageAlt": "Liquid rocket engine firing on a test stand with bright exhaust plume and steam cloud during a hot-fire test"
+  },
+  {
+    "slug": "south-korea-awards-lig-87-6m-deal-for-kf-21-ramjet-air-to-air-missile",
+    "title": "South Korea Awards LIG $87.6M Deal for KF-21 Ramjet Air-to-Air Missile",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T02:33:00Z",
+    "updatedAt": "2027-01-01T02:33:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "South Korea",
+      "KF-21 Boramae",
+      "LIG D&A",
+      "Hanwha Aerospace",
+      "Ramjet",
+      "Air-to-Air Missile",
+      "ADD"
+    ],
+    "excerpt": "LIG Defense & Aerospace signed a 116.3-billion-won ($87.6M) contract with South Korea's ADD through Nov. 2033 to integrate an indigenous ramjet air-to-air missile for the KF-21.",
+    "keyTakeaways": [
+      "LIG Defense & Aerospace disclosed a December 30, 2026 regulatory filing confirming a 116.3-billion-won ($87.6 million) ADD contract for the KF-21 long-range air-to-air missile complete system through November 30, 2033.",
+      "The ducted-ramjet weapon is designed to replace Europe's MBDA Meteor on the KF-21 Boramae, removing third-party export consent hurdles for foreign fighter sales.",
+      "The ADD program spans 12 subprojects, with four additional LIG D&A contracts expected in January 2027 and Hanwha Aerospace tapped for the ramjet propulsion, airframe, warhead, and fuze."
+    ],
+    "body": [
+      "South Korea's state-run Agency for Defense Development (ADD) has awarded LIG Defense & Aerospace (LIG D&A) a 116.3-billion-won ($87.6 million) contract to develop the complete system for an indigenous long-range beyond-visual-range air-to-air guided missile for the KF-21 Boramae fighter jet, according to a December 30 regulatory filing reported by The Elec and NextGen Defense. The contract represents 2.7% of LIG D&A's 2025 revenue and runs through November 30, 2033.",
+      "The new missile is intended to replace the European-built MBDA Meteor currently integrated on the KF-21. Unlike conventional solid-rocket air-to-air missiles that exhaust their motor early in flight and coast toward a maneuvering target, the South Korean weapon uses a ducted ramjet that compresses incoming air at supersonic speed and sustains thrust all the way into the endgame. It is the first air-to-air missile of its kind developed in South Korea.",
+      "ADD structured the broader effort into 12 separate subprojects. In October 2026, LIG D&A was named preferred bidder for five of those subprojects: the complete missile system, seeker, tail actuator system, integrated electronics unit, and inertial navigation system. An ADD official told The Elec that the December 30 award covers only the complete missile system integration, with contracts for the remaining four LIG D&A subprojects expected to be signed in January 2027.",
+      "Hanwha Aerospace was selected to develop the missile's ducted-ramjet propulsion and airframe alongside the warhead and fuze, splitting the weapon's core avionics and propulsion industrial base between two of South Korea's largest defense contractors. Fielded alongside Korea Aerospace Industries' KF-21, a domestically owned long-range missile lets Seoul offer a full fighter-and-weapons export package without seeking third-party re-export approvals from European partner governments.",
+      "Program execution still carries legal and industrial watch items. NextGen Defense noted that LIG D&A is contesting a two-year bidding ban in court stemming from bribery and cost-fraud allegations, and an adverse ruling could affect future bidding eligibility. Readers can track South Korean fighter deliveries and global defense prime contracts across AerospaceQuant's Defense Programs desk (/defense/)."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "With the contract for the complete system, a key part of the program, now signed, we expect the remaining contracts to proceed without major delays.",
+          "attribution": "LIG Defense & Aerospace official",
+          "role": "Statement to The Elec (Dec. 31, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "South Korea KF-21 long-range air-to-air missile program structure and contract award (sources: The Elec; NextGen Defense, Dec. 31, 2026).",
+          "headers": [
+            "Organization",
+            "Program Role",
+            "Contract / Scope",
+            "Timeline"
+          ],
+          "rows": [
+            [
+              "Agency for Defense Development (ADD)",
+              "State contracting & R&D authority",
+              "Oversees 12-subproject BVR missile program",
+              "Through Nov. 30, 2033"
+            ],
+            [
+              "LIG Defense & Aerospace (LIG D&A)",
+              "Complete missile system integrator",
+              "116.3B won ($87.6M; 2.7% of 2025 rev) signed Dec. 30",
+              "Dec. 30, 2026 - Nov. 30, 2033"
+            ],
+            [
+              "LIG Defense & Aerospace (LIG D&A)",
+              "Seeker, tail actuator, electronics, INS",
+              "4 remaining preferred-bidder subprojects",
+              "Expected signing Jan. 2027"
+            ],
+            [
+              "Hanwha Aerospace",
+              "Propulsion, airframe, warhead, fuze",
+              "Solid-fuel ducted ramjet propulsion package",
+              "Parallel ADD development"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "KF-21 indigenous ramjet missile schedule",
+          "items": [
+            {
+              "date": "Oct 2026",
+              "title": "Preferred bidder selections",
+              "detail": "LIG D&A selected as preferred bidder for 5 of 12 ADD subprojects."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "116.3B won ($87.6M) main contract disclosed",
+              "detail": "LIG D&A signs complete missile system integration contract with ADD."
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Four follow-on subsystem contracts expected",
+              "detail": "ADD expected to finalize seeker, actuator, electronics, and INS awards with LIG D&A."
+            },
+            {
+              "date": "Nov 30, 2033",
+              "title": "Contracted development completion",
+              "detail": "Target end date for the complete missile system development contract."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Elec: LIG D&A Wins KF-21 Missile Development Contract (Dec. 31, 2026)",
+        "url": "https://www.thelec.net/news/articleView.html?idxno=16885"
+      },
+      {
+        "label": "NextGen Defense: South Korea Starts Work on Fighter Missile That Breathes Air All the Way to Its Target (Dec. 31, 2026)",
+        "url": "https://nextgendefense.com/south-korea-starts-work-on-fighter-missile-that-breathes-air-all-the-way-to-its-target/"
+      }
+    ],
+    "image": "/images/south-korea-awards-lig-87-6m-deal-for-kf-21-ramjet-air-to-air-missile.jpg",
+    "imageAlt": "South Korean KAI KF-21 Boramae twin-engine supersonic fighter jet banking in flight",
+    "imageCredit": "Photo: Rhk111 / Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:2024-09-25_KF-21_Boramae_002.jpg"
+  },
+  {
     "slug": "faa-secures-equity-warrant-in-875m-air-space-intelligence-deal",
     "title": "FAA Secures Cashless Equity Warrant in $875M Air Space Intelligence Deal",
     "category": "Space Business & Policy",
@@ -19230,6 +19591,7 @@
       "Six prototypes are planned for flight testing, with P2 expected to fly in early 2027 and initial deliveries to the Turkish Air Force targeted for late 2028 to gradually replace F-16s."
     ],
     "body": [
+      "Update (Jan. 1): Turkish Aerospace Industries flew the KAAN P1 prototype for a second time on December 31, 2026, retracting its landing gear in flight for the first time during a 34-minute sortie that reached 15,000 feet (4,570 meters) and 295 knots (546 km/h), Defense Industries Secretariat head Haluk Gorgun announced. That envelope expansion stepped up from the December 24 maiden flight, which kept the gear extended for 15 minutes at 10,000 feet and 230 knots, according to Anadolu Agency and NextGen Defense.",
       "Turkish Aerospace Industries (TUSAS) flew the redesigned KAAN P1 stealth fighter prototype for the first time on December 24, 2026, from Murted Air Base Command near Ankara, moving Turkey's indigenous fifth-generation combat aircraft program into its production-representative flight test phase. Escorted by two Turkish Air Force F-16 chase jets, the twin-engine aircraft remained airborne for roughly 15 minutes, climbing to 10,000 feet and reaching 230 knots, according to reports by Hurriyet Daily News, The Defense Post, Defence Industry Europe, and Interesting Engineering.",
       "The flight comes 34 months after the original P0 demonstrator lifted off on February 21, 2024. While P0 validated basic aerodynamics, flight controls, and handling without mission systems installed, KAAN P1 (also designated KAAN-1) is the first airframe built close to the serial-production configuration that the Turkish Air Force plans to field. It will serve as the primary testbed for active electronically scanned array (AESA) radar, electro-optical sensors, electronic warfare suites, weapons release, and multi-sensor data fusion.",
       "Engineers substantially reworked the airframe between P0 and P1. The nose section was redesigned to house an AESA radar, the engine air intakes were shifted farther aft, the twin engines were spaced wider apart, and the landing gear was strengthened with a wider track. Two faceted sensor housings now sit on the forward fuselage, one ahead of the windscreen and one beneath the nose, corresponding to Aselsan's Karat infrared search-and-track (IRST) system and Toygun electro-optical targeting system.",
@@ -19239,7 +19601,15 @@
     ],
     "exhibits": [
       {
-        "after": 2,
+        "after": 0,
+        "quote": {
+          "text": "We are bidding farewell to 2026 with the pride of leaving behind another important milestone in the development process of our KAAN.",
+          "attribution": "Haluk Gorgun",
+          "role": "Head, Defense Industries Secretariat of Turkey (SSB)"
+        }
+      },
+      {
+        "after": 3,
         "table": {
           "caption": "KAAN fifth-generation fighter flight-test milestones and configuration (sources: Defence Industry Europe; Hurriyet Daily News; The Defense Post; Interesting Engineering).",
           "headers": [
@@ -19295,11 +19665,20 @@
       {
         "label": "Interesting Engineering: Turkey's 5th-gen KAAN fighter makes 10,000-foot Christmas Eve debut (Dec. 24, 2026)",
         "url": "https://interestingengineering.com/military/turkey-kaan-p1-stealth-fighter-first-flight"
+      },
+      {
+        "label": "Anadolu Agency: Turkiye's KAAN retracts landing gear, hits 15,000 feet in test flight (Jan. 1, 2027)",
+        "url": "https://www.aa.com.tr/en/turkiye/turkiyes-kaan-retracts-landing-gear-hits-15-000-feet-in-test-flight/4177573"
+      },
+      {
+        "label": "NextGen Defense: Turkey's KAAN Tucks In Its Wheels for the First Time, Then Flies Higher and Faster (Dec. 31, 2026)",
+        "url": "https://nextgendefense.com/turkeys-kaan-tucks-in-its-wheels-for-the-first-time-then-flies-higher-and-faster/"
       }
     ],
     "image": "/images/turkey-kaan-p1-stealth-fighter-prototype-first-flight.jpg",
     "imageAlt": "Turkish Aerospace Industries KAAN P1 fifth-generation stealth fighter prototype positioned on the runway",
-    "imageCredit": "Image: Wikimedia Commons (TAI KAAN P1 prototype)"
+    "imageCredit": "Image: Wikimedia Commons (TAI KAAN P1 prototype)",
+    "updatedAt": "2027-01-01T02:36:00Z"
   },
   {
     "slug": "india-tells-parliament-starlink-met-security-rules-spectrum-still-pending",
