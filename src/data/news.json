@@ -1,5 +1,485 @@
 [
   {
+    "slug": "ukrainian-forces-neutralize-561116-russian-drones-in-2026-surge",
+    "title": "Ukrainian Forces Neutralize 561,116 Russian Drones in 2026 Surge",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T05:29:00Z",
+    "updatedAt": "2027-01-01T05:29:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Counter-UAS",
+      "Ukraine",
+      "Electronic Warfare",
+      "Interceptor Drones",
+      "Air Defense",
+      "DELTA",
+      "Brave1"
+    ],
+    "excerpt": "Ukraine's General Staff reported 561,116 Russian operational-tactical drones neutralized in 2026, representing 85% of the 659,569 wartime total.",
+    "keyTakeaways": [
+      "Ukrainian forces neutralized 561,116 Russian operational-tactical drones in 2026, accounting for 85% of the 659,569 total recorded since the full-scale invasion began.",
+      "The 2026 counter-drone tally is 5.7 times the 98,453 drones neutralized across 2022 through 2025 combined (AerospaceQuant calculation from General Staff figures).",
+      "Earlier December data verified in Ukraine's DELTA combat system logged over 500,000 downed drones in 2026, led by roughly 291,000 fixed-wing UAVs and over 167,000 multirotors."
+    ],
+    "body": [
+      "Ukrainian defense forces neutralized 561,116 Russian operational-tactical drones during 2026, accounting for 85 percent of all 659,569 Russian unmanned aerial vehicles disabled since the start of the full-scale invasion, according to a December 31 report from the General Staff of the Armed Forces of Ukraine cited by The New Voice of Ukraine and Hromadske.",
+      "By AerospaceQuant's calculation from the General Staff's cumulative figure, Ukrainian units neutralized 98,453 Russian drones across all prior years of the full-scale war combined from 2022 through 2025. The 2026 total of 561,116 is 5.7 times larger than those previous years put together, underscoring how rapidly both Russian drone deployment and Ukrainian counter-UAS attrition scaled across the front line.",
+      "Ukraine's Ministry of Defence previously released a category breakdown on December 9, 2026, when confirmed 2026 interceptions surpassed 500,000 targets recorded on video in the DELTA combat system and verified by the Brave1 defense innovation cluster. At that milestone, fixed-wing reconnaissance and strike UAVs accounted for roughly 291,000 neutralized systems, multirotor drones exceeded 167,000, and Shahed-type long-range attack drones topped 42,600. Ukrainian forces had passed the 400,000 mark for the year in October.",
+      "The General Staff attributed the 2026 surge to layered counter-UAS operations combining air defense gunners, mobile fire groups, electronic warfare units, interceptor drone crews, and frontline infantry. Alongside conventional gun and electronic-warfare suppression, Ukrainian units fielded new automated interceptors in late 2026, including the first recorded head-on shootdown of a Russian Geran-5 attack drone in December using an AI-enabled interceptor developed by US-Ukrainian defense technology firm Perennial Autonomy.",
+      "Manpower dedicated to unmanned warfare is also expanding on both sides. On December 29, Robert Brovdi, commander of Ukraine's Unmanned Systems Forces, said more than 150,000 Russian military personnel had joined unmanned systems units and identified growing Ukraine's own Unmanned Systems Forces to 5 percent of total military personnel as a core operational objective for 2027. Readers tracking defense prime revenues and counter-UAS procurement can explore our defense prime financials tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Russian Operational-Tactical Drones Neutralized by Ukraine (2022-2026)",
+          "categories": [
+            "2022-2025 Combined",
+            "2026 Full Year"
+          ],
+          "series": [
+            {
+              "name": "Drones Neutralized",
+              "data": [
+                98453,
+                561116
+              ]
+            }
+          ],
+          "y_axis_format": "{v}",
+          "footnote": "Source: General Staff of the Armed Forces of Ukraine (Dec. 31, 2026) via NV and Hromadske. 2022-2025 combined figure (98,453) is AerospaceQuant's calculation from the 659,569 cumulative total minus 561,116 in 2026."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Verified 2026 Russian drone interceptions logged in Ukraine's DELTA combat system through Dec. 9, 2026, and full-year Dec. 31 total (sources: Ukraine Ministry of Defence; General Staff via NV and Hromadske).",
+          "headers": [
+            "Drone Category / Milestone",
+            "2026 Count",
+            "Reporting Date",
+            "Verification Source"
+          ],
+          "rows": [
+            [
+              "Fixed-wing UAVs",
+              "~291,000",
+              "Dec. 9, 2026",
+              "Ukraine MoD (DELTA / Brave1)"
+            ],
+            [
+              "Multirotor UAVs",
+              ">167,000",
+              "Dec. 9, 2026",
+              "Ukraine MoD (DELTA / Brave1)"
+            ],
+            [
+              "Shahed-type attack drones",
+              ">42,600",
+              "Dec. 9, 2026",
+              "Ukraine MoD (DELTA / Brave1)"
+            ],
+            [
+              "Full-year operational-tactical UAVs",
+              "561,116",
+              "Dec. 31, 2026",
+              "Ukraine General Staff"
+            ],
+            [
+              "Cumulative wartime total (2022-2026)",
+              "659,569",
+              "Dec. 31, 2026",
+              "Ukraine General Staff"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Behind these figures is the daily work of air defense personnel, mobile fire groups, electronic warfare units, interceptor drone crews and infantry soldiers on the front line.",
+          "attribution": "General Staff of the Armed Forces of Ukraine",
+          "role": "December 31, 2026 Statement (via The New Voice of Ukraine)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ministry of Defence of Ukraine: Ukraine's Defence Forces have neutralized 500,000+ Russian drones since the start of 2026 (Dec. 9, 2026)",
+        "url": "https://mod.gov.ua/en/news/russian-drones-shot-down-by-ukraine-500000-2026"
+      },
+      {
+        "label": "The New Voice of Ukraine: Ukraine neutralized over 561,000 Russian drones in 2026, accounting for 85% of total wartime drone losses (Jan. 1, 2027)",
+        "url": "https://english.nv.ua/russian-war/ukraine-neutralized-over-561-000-russian-drones-in-2026-50672331.html"
+      },
+      {
+        "label": "Hromadske: Ukraine neutralized over 561,000 Russian drones in 2026, military says (Dec. 31, 2026)",
+        "url": "https://hromadske.ua/en/war/276807-ukraine-neutralized-over-561000-russian-drones-in-2026-military-says"
+      }
+    ],
+    "image": "/images/ukrainian-forces-neutralize-561116-russian-drones-in-2026-surge.jpg",
+    "imageCredit": "Hans-Hermann Bühling (CC BY-SA 3.0, Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Gepard_1a2_overview.jpg",
+    "imageAlt": "Gepard 1A2 self-propelled anti-aircraft gun system with twin 35mm autocannons and search radar used for short-range air and counter-drone defense"
+  },
+  {
+    "slug": "poland-orders-three-airbus-h145-helicopters-in-75-5m-emergency-deal",
+    "title": "Poland Orders Three Airbus H145 Helicopters in $75.5M Emergency Deal",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T05:28:00Z",
+    "updatedAt": "2027-01-01T05:28:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Poland",
+      "Airbus Helicopters",
+      "H145",
+      "Border Guard",
+      "Bell Textron",
+      "Leonardo",
+      "Counter-UAS"
+    ],
+    "excerpt": "Poland's Border Guard signed a 317.1M zloty ($75.5M) crisis contract on Dec. 30 for three Airbus H145 helicopters, bypassing an open tender after rejecting a Leonardo protest.",
+    "keyTakeaways": [
+      "Poland's Border Guard Headquarters signed a 317.1 million zloty ($75.5 million) contract on December 30, 2026, with Heli Sp. z o.o. Invest Sp.k. for three Airbus H145 helicopters.",
+      "The procurement used a crisis negotiated procedure without prior tender publication; competitors included Leonardo's PZL-Swidnik and a Bell Textron consortium.",
+      "The three H145s will be the first of the type in Poland's state aviation fleet, stationed in Nowy Sacz for counter-drone, reconnaissance, and rapid border response missions."
+    ],
+    "body": [
+      "Poland's Border Guard Headquarters signed a 317.1 million zloty ($75.5 million) contract on December 30, 2026, with Heli Sp. z o.o. Invest Sp.k. for three multirole Airbus H145 helicopters, according to an EU tender award notice published December 31 and Polish defense outlets Zbiam and MILMAG.",
+      "The Border Guard awarded the contract through a negotiated procedure without a prior call for bids, citing a crisis situation along Poland's eastern border after Russian drones strayed into Polish airspace during strikes on Ukraine. Price and warranty terms were the sole evaluation criteria, and detailed tactical and technical specifications were not disclosed publicly.",
+      "Three bidders competed in the closed solicitation: Heli Sp. z o.o. Invest Sp.k. offering the Airbus H145, Leonardo's Polish subsidiary PZL-Swidnik, and a consortium of J.B. Investments and Aero Club offering a Bell Textron helicopter. The tender commission rejected PZL-Swidnik's bid for failing to meet technical requirements and selected the winning H145 offer on November 24, 2026. Signing waited until December 29, when Poland's National Appeals Chamber dismissed a formal protest filed by PZL-Swidnik.",
+      "The aircraft will be the first Airbus H145 helicopters operated in Poland's state aviation fleet and will be based at the Border Guard Aviation Base in Nowy Sacz in southern Poland. According to Zbiam and The Defense Post, the helicopters are tasked with countering multiple categories of drones, supporting ground units with weapons, conducting reconnaissance with electro-optical sensors, and rapidly transporting intervention teams to border incidents alongside Poland's broader eastern border drone-detection network."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Polish Border Guard $75.5M emergency helicopter procurement overview (sources: EU tender notice via The Defense Post; Zbiam; MILMAG, Dec. 31, 2026).",
+          "headers": [
+            "Bidder",
+            "Platform / Affiliation",
+            "Outcome",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Heli Sp. z o.o. Invest Sp.k.",
+              "Airbus H145 (3 aircraft)",
+              "Winner ($75.5M / 317.1M PLN)",
+              "Selected Nov. 24; signed Dec. 30, 2026"
+            ],
+            [
+              "Leonardo PZL-Swidnik S.A.",
+              "Leonardo helicopter",
+              "Rejected (technical non-compliance)",
+              "Appeal dismissed Dec. 29 by National Appeals Chamber"
+            ],
+            [
+              "J.B. Investments / Aero Club",
+              "Bell Textron design",
+              "Unsuccessful",
+              "Evaluated on price and warranty terms"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Poland Border Guard H145 procurement timeline",
+          "items": [
+            {
+              "date": "Nov 24, 2026",
+              "title": "Winning bid selected",
+              "detail": "Border Guard tender commission selects Heli Sp. z o.o. Invest Sp.k. offering three Airbus H145 helicopters."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Appeal rejected",
+              "detail": "Poland's National Appeals Chamber dismisses PZL-Swidnik's formal challenge, clearing contract signature."
+            },
+            {
+              "date": "Dec 30, 2026",
+              "title": "Contract signed",
+              "detail": "Border Guard Headquarters signs the 317.1M PLN ($75.5M) crisis procurement agreement."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "EU tender notice published",
+              "detail": "Award notice posted in the EU tender database for deliveries to the Nowy Sacz aviation base."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: Poland Buys Border Guard Helicopters in $75.5M Emergency Deal (Dec. 31, 2026)",
+        "url": "https://thedefensepost.com/2026/12/31/poland-buys-border-guard-helicopters-in-75-5m-emergency-deal/"
+      },
+      {
+        "label": "Zbiam: Straz Graniczna zakupila smiglowce wielozadaniowe (Dec. 31, 2026)",
+        "url": "https://zbiam.pl/straz-graniczna-zakupila-smiglowce-wielozadaniowe/"
+      },
+      {
+        "label": "MILMAG: Straz Graniczna kupuje trzy smiglowce Airbus H145 za ponad 317 mln zl (Dec. 31, 2026)",
+        "url": "https://milmag.pl/straz-graniczna-kupuje-trzy-smiglowce-airbus-h145-za-ponad-317-mln-zl/"
+      }
+    ],
+    "image": "/images/poland-orders-three-airbus-h145-helicopters-in-75-5m-emergency-deal.jpg",
+    "imageCredit": "Matti Blume (CC BY-SA 4.0, Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Airbus_H145M,_ILA_2024,_Schoenefeld_(ILA43976).jpg",
+    "imageAlt": "Airbus H145M multirole twin-engine helicopter on static display at ILA Berlin 2024"
+  },
+  {
+    "slug": "general-atomics-wins-29-7m-navy-deal-for-uss-enterprise-launch-gear",
+    "title": "General Atomics Wins $29.7M Navy Deal for USS Enterprise Launch Gear",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T05:27:00Z",
+    "updatedAt": "2027-01-01T05:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "General Atomics",
+      "US Navy",
+      "USS Enterprise",
+      "CVN-80",
+      "EMALS",
+      "Advanced Arresting Gear",
+      "HII"
+    ],
+    "excerpt": "General Atomics received a $29.7M Navy contract modification on Dec. 31 to store EMALS and arresting gear and replace obsolete parts for USS Enterprise (CVN-80) through Dec. 2029.",
+    "keyTakeaways": [
+      "The Pentagon awarded General Atomics a $29.7 million firm-fixed-price modification on December 31, 2026, covering EMALS and Advanced Arresting Gear for future carrier USS Enterprise (CVN-80).",
+      "Work includes extended equipment storage, obsolescence engineering for arresting gear power-conversion parts, and a redesign of the EMALS current-transducer power supply.",
+      "Performance runs through December 2029, with 51.3% of work in Tupelo, Mississippi, using FY2026 shipbuilding funds obligated at award."
+    ],
+    "body": [
+      "General Atomics received a $29.7 million US Navy contract modification on December 31, 2026, to extend equipment storage, redesign power-supply hardware, and address parts obsolescence for the launch and recovery systems bound for the future aircraft carrier USS Enterprise (CVN-80), according to the Pentagon's December 31 contract announcement as reported by The Defense Post.",
+      "The sole-source, firm-fixed-price modification covers both the Electromagnetic Aircraft Launch System (EMALS) and the Advanced Arresting Gear (AAG) installed on Gerald R. Ford-class carriers. Specifically, it funds extended storage and engineering support, post-production engineering on obsolete power-conversion components in the arresting gear, a redesign of the EMALS current-transducer power supply, and updated delivery locations for equipment already on order.",
+      "Just over half of the work, 51.3 percent, will be performed in Tupelo, Mississippi, with the remainder split across Hampton, Virginia; San Diego, California; Cleveland, Ohio; and Irvine, California. The full $29.7 million is drawn from fiscal 2026 Navy shipbuilding funds and obligated at award, with completion scheduled for December 2029.",
+      "Extended storage and obsolescence work reflect shifting Ford-class carrier construction schedules at HII's Newport News Shipbuilding yard in Virginia. USS Enterprise, the third Ford-class carrier and the first aircraft carrier designed and built digitally, had its keel laid in August 2022 under a two-ship block buy with fourth-in-class USS Doris Miller (CVN-81). According to Navy fiscal 2027 shipbuilding budget documents reported by Stars and Stripes in May 2026, Enterprise's target delivery moved from July 2030 to March 2031, while Doris Miller shifted two years from February 2032 to February 2034. Readers can compare HII's latest 10-K revenue and backlog figures on our defense primes dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "US Navy CVN-80 EMALS and Advanced Arresting Gear modification details (sources: DoD Contracts for Dec. 31, 2026; The Defense Post).",
+          "headers": [
+            "Field",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Contractor",
+              "General Atomics (Electromagnetic Systems)"
+            ],
+            [
+              "Award Value & Type",
+              "$29.7M firm-fixed-price modification (not competed)"
+            ],
+            [
+              "Systems Covered",
+              "EMALS catapult and Advanced Arresting Gear (AAG) for CVN-80"
+            ],
+            [
+              "Primary Work Locations",
+              "Tupelo, MS (51.3%); Hampton, VA; San Diego & Irvine, CA; Cleveland, OH"
+            ],
+            [
+              "Funding & Completion",
+              "FY2026 shipbuilding funds obligated at award; completion Dec. 2029"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Ford-class CVN-80 and CVN-81 key program milestones",
+          "items": [
+            {
+              "date": "Aug 2022",
+              "title": "USS Enterprise (CVN-80) keel laid",
+              "detail": "HII Newport News Shipbuilding lays keel for the third Ford-class carrier under a two-ship block buy."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "$29.7M EMALS and AAG modification awarded",
+              "detail": "General Atomics receives FY2026 shipbuilding funds for storage, obsolescence work, and power-supply redesign."
+            },
+            {
+              "date": "Dec 2029",
+              "title": "General Atomics contract completion",
+              "detail": "Scheduled completion of CVN-80 launch and arresting gear storage and engineering modification."
+            },
+            {
+              "date": "Mar 2031",
+              "title": "USS Enterprise (CVN-80) target delivery",
+              "detail": "Revised target delivery in FY2027 Navy budget documents, moved from July 2030."
+            },
+            {
+              "date": "Feb 2034",
+              "title": "USS Doris Miller (CVN-81) target delivery",
+              "detail": "Revised target delivery for fourth Ford-class ship, shifted from February 2032."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Defense Post: General Atomics Wins $29.7M US Navy Deal for Carrier Enterprise Launch, Arresting Gear (Dec. 31, 2026)",
+        "url": "https://thedefensepost.com/2026/12/31/general-atomics-wins-29-7m-us-navy-deal-for-carrier-enterprise-launch-arresting-gear/"
+      },
+      {
+        "label": "U.S. Department of War: Contracts for Dec. 31, 2026 (Article 4687982)",
+        "url": "https://www.war.gov/News/Contracts/Contract/Article/4687982/contracts-for-dec-31-2026/"
+      }
+    ],
+    "image": "/images/general-atomics-wins-29-7m-navy-deal-for-uss-enterprise-launch-gear.jpg",
+    "imageCredit": "U.S. Navy photo by Petty Officer 2nd Class Tajh Payne (Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:CVW-8_Flight_Operations_(9425265).jpg",
+    "imageAlt": "Carrier Air Wing 8 flight deck launch operations aboard Ford-class aircraft carrier USS Gerald R. Ford (CVN-78)"
+  },
+  {
+    "slug": "curiosity-rover-hits-5112-mars-sols-breaking-opportunity-record",
+    "title": "Curiosity Rover Hits 5,112 Mars Sols, Breaking Opportunity Record",
+    "category": "Launch & Exploration",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T05:26:00Z",
+    "updatedAt": "2027-01-01T05:26:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "NASA",
+      "JPL",
+      "Curiosity",
+      "Mars",
+      "Opportunity",
+      "Gale Crater",
+      "Planetary Exploration"
+    ],
+    "excerpt": "NASA's Curiosity rover reached 5,112 Martian days on Dec. 23, 2026, surpassing Opportunity's 5,111-sol longevity mark while ascending Mount Sharp in Gale Crater.",
+    "keyTakeaways": [
+      "NASA's Curiosity rover logged its 5,112th Martian day (sol) on December 23, 2026, beating NASA's Opportunity rover (5,111 sols) by one sol to become the longest-operating Mars surface mission.",
+      "Operating in Gale Crater since August 2012, Curiosity passed 3,281 feet (1 kilometer) of vertical climb up Mount Sharp on August 26, 2026.",
+      "JPL celebrated the record with Curiosity's first self-portrait in five years, stitched from 57 MAHLI robotic-arm images captured December 11 and Mastcam scenery from December 17."
+    ],
+    "body": [
+      "NASA's Curiosity Mars rover officially became the longest-operating surface mission on another planet on December 23, 2026, reaching 5,112 Martian days, or sols, since landing in Gale Crater in August 2012. Each Martian sol lasts 24 hours and 39 minutes, putting Curiosity one sol ahead of the 5,111-sol longevity record previously held by NASA's Opportunity rover, according to NASA's Jet Propulsion Laboratory.",
+      "Curiosity enters 2027 continuing its climb up the foothills of Mount Sharp, the 3-mile-high (5-kilometer) central peak inside Gale Crater. Two years after touchdown, the nuclear-powered rover began ascending Mount Sharp's sedimentary layers to study how ancient rivers and lakes dried out over time. On August 26, 2026, Curiosity passed another milestone when its cumulative elevation gain reached 3,281 feet (1 kilometer).",
+      "Ahead of the December 23 longevity mark, mission engineers commanded Curiosity's first self-portrait in five years while parked in a valley nicknamed Valle Grande, with the Cordillera butte and Gale Crater's northern rim visible behind it. Curiosity recently drilled a rock sample at Valle Grande where scientists spotted rice-grain-sized flakes formed from crystallized sediment.",
+      "Capturing the portrait required stitching 57 individual frames taken on December 11 (Sol 5,101) by the Mars Hand Lens Imager (MAHLI) mounted on the end of Curiosity's 7-foot (2.5-meter) robotic arm, paired with upper-scenery frames taken December 17 (Sol 5,106) by the rover's Mast Camera (Mastcam). Both cameras were built and are operated by Malin Space Science Systems in San Diego, while Caltech's JPL built and manages the rover for NASA's Science Mission Directorate.",
+      "Because Curiosity's robotic arm relies on braking mechanisms that engineers now conserve primarily for science drilling, JPL rover driver Joseph Carsten adapted the arm choreography he originally designed for Curiosity's first 2012 selfie so the 57-frame mosaic imposed brake wear comparable to a normal day of science operations. Readers following upcoming planetary and deep-space flights can track the live global launch manifest on our launches page."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "NASA Curiosity Mars surface longevity record and Valle Grande selfie parameters (source: NASA JPL Release 2026-102, Dec. 23, 2026).",
+          "headers": [
+            "Parameter",
+            "Value",
+            "Context"
+          ],
+          "rows": [
+            [
+              "Curiosity surface duration",
+              "5,112 sols (as of Dec. 23, 2026)",
+              "1 sol = 24 hours, 39 minutes; landed Aug. 2012"
+            ],
+            [
+              "Previous Mars record (Opportunity)",
+              "5,111 sols",
+              "Surpassed by 1 sol on Dec. 23, 2026"
+            ],
+            [
+              "Mount Sharp vertical climb",
+              "3,281 feet (1 kilometer)",
+              "Milestone reached Aug. 26, 2026"
+            ],
+            [
+              "Valle Grande selfie mosaic",
+              "57 MAHLI frames + Mastcam top",
+              "Captured Dec. 11 (Sol 5,101) and Dec. 17 (Sol 5,106)"
+            ],
+            [
+              "Robotic arm reach",
+              "7 feet (2.5 meters)",
+              "First rover selfie in 5 years; low-wear brake sequence"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The rover self-portrait is such an iconic and inspiring set of images. It's a highlight of my career that I've been able to follow it from inception through its various iterations on Curiosity, adapt it for Perseverance, and now be part of this latest version. It's a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.",
+          "attribution": "Joseph Carsten",
+          "role": "Rover Driver, NASA Jet Propulsion Laboratory"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Curiosity Mars rover longevity milestones (2012-2026)",
+          "items": [
+            {
+              "date": "Aug 2012",
+              "title": "Gale Crater landing",
+              "detail": "Curiosity touches down on Mars and captures its first MAHLI robotic-arm self-portrait."
+            },
+            {
+              "date": "2014",
+              "title": "Mount Sharp ascent begins",
+              "detail": "Rover reaches the foothills of the 3-mile-high (5-kilometer) central mountain to sample layered rock."
+            },
+            {
+              "date": "Aug 26, 2026",
+              "title": "1-kilometer climb record",
+              "detail": "Curiosity reaches 3,281 feet (1 kilometer) of vertical ascent up Mount Sharp."
+            },
+            {
+              "date": "Dec 11 & 17, 2026",
+              "title": "Valle Grande commemorative selfie",
+              "detail": "Rover captures 57 MAHLI images on Sol 5,101 and Mastcam scenery on Sol 5,106."
+            },
+            {
+              "date": "Dec 23, 2026",
+              "title": "Sol 5,112 Mars surface longevity record",
+              "detail": "Curiosity surpasses Opportunity's 5,111-sol mark as the longest-operating Mars surface mission."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NASA Jet Propulsion Laboratory: NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission (Dec. 23, 2026)",
+        "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+        "label": "NASA: NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission (Dec. 23, 2026)",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      {
+        "label": "Universe Today: Curiosity Hits 5,112 Sols, Breaks Mars Surface Record (Jan. 1, 2027)",
+        "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record"
+      }
+    ],
+    "image": "/images/curiosity-rover-hits-5112-mars-sols-breaking-opportunity-record.jpg",
+    "imageCredit": "NASA/JPL-Caltech/MSSS (PIA26844)",
+    "imageCreditUrl": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "imageAlt": "NASA's Curiosity Mars rover stitched self-portrait in Valle Grande with Cordillera butte and Gale Crater's northern rim behind it"
+  },
+  {
     "slug": "trump-signs-15m-a-year-faa-pilot-mental-health-and-drug-list-laws",
     "title": "Trump Signs $15M-a-Year FAA Pilot Mental Health and Drug List Laws",
     "category": "Space Business & Policy",
