@@ -1,5 +1,389 @@
 [
   {
+    "slug": "blue-origin-signs-uel-to-fly-2-kg-scarab-rover-on-blue-moon-mk1",
+    "title": "Blue Origin Signs UEL to Fly 2-Kilogram SCARAB Rover on Blue Moon MK1",
+    "category": "Launch & Exploration",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T14:27:00Z",
+    "updatedAt": "2027-01-01T14:27:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Blue Origin",
+      "Blue Moon MK1",
+      "UEL",
+      "SCARAB",
+      "Lunar Rover",
+      "South Korea",
+      "Lunar South Pole"
+    ],
+    "excerpt": "South Korean startup Unmanned Exploration Laboratory signed a payload contract with Blue Origin to fly its 2-kilogram SCARAB lunar rover aboard Blue Moon MK1 in the second half of 2027.",
+    "keyTakeaways": [
+      "Unmanned Exploration Laboratory (UEL) announced on December 31, 2026, a payload contract with Blue Origin to carry its 2-kilogram, two-wheeled SCARAB micro-rover aboard the Blue Moon Mark 1 lunar lander.",
+      "Scheduled to launch in the second half of 2027 to the lunar south pole, SCARAB will run a seven-day solar-powered surface mission to test mobility and photograph the MK1 lander's exterior.",
+      "The Blue Origin flight moves UEL's first lunar surface attempt a year ahead of its March 2026 contract with Japan's ispace for a 2028 mission and precedes a planned 20-kilogram rover in 2029."
+    ],
+    "body": [
+      "South Korean space robotics startup Unmanned Exploration Laboratory (UEL) announced on December 31, 2026, that it signed a payload contract with Blue Origin to transport its 2-kilogram lunar micro-rover, SCARAB, to the lunar south pole aboard the Blue Moon Mark 1 (MK1) lander. Launch is scheduled for the second half of 2027, according to company details reported by Maeil Business Newspaper and Chosun Ilbo alongside UEL's release.",
+      "Once Blue Moon MK1 touches down near the lunar south pole, where water ice is thought to exist, SCARAB will deploy onto the surface to test its driving performance and photograph the exterior of the Blue Origin lander. If the mission succeeds, it will mark the first time a rover developed with South Korean technology drives on the Moon.",
+      "SCARAB uses a two-wheeled architecture powered by solar panels that charge its battery while driving and imaging across a planned seven-day mission. Its body tilts forward and backward to adjust the camera angle without backing up over long distances, a design intended to capture wide exterior views of the lander while conserving limited power.",
+      "UEL has already flight-tested rover computers and drive-control units in space aboard South Korea's Nuri (KSLV-II) launch vehicle, flying hardware on Nuri's fourth launch in 2025 and fifth launch in 2026. Neither UEL nor Blue Origin disclosed the financial value of the SCARAB payload contract or an exact launch date within the second half of 2027.",
+      "The Blue Moon MK1 ride accelerates UEL's lunar roadmap ahead of an existing March 2026 contract with Japanese lunar company ispace for a 2028 surface mission. UEL plans to use telemetry from both flights to develop a 20-kilogram-class lunar rover targeted for 2029, ten times the mass of SCARAB. Readers can track upcoming lunar and commercial orbital missions on the AerospaceQuant Launch Manifest."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We will be able to gain experience operating on the lunar surface a year before the lunar exploration mission scheduled for 2028. We will be able to secure a competitive edge not only in Korea but also in the global lunar exploration market.",
+          "attribution": "Jaeho Lee",
+          "role": "CEO, Unmanned Exploration Laboratory (UEL)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "SCARAB micro-rover mission profile and UEL lunar development milestones (sources: UEL, Maeil Business Newspaper, Chosun Ilbo, Dec. 31, 2026).",
+          "headers": [
+            "Parameter",
+            "SCARAB (Blue Moon MK1)",
+            "Follow-On UEL Roadmap"
+          ],
+          "rows": [
+            [
+              "Rover Mass",
+              "2 kilograms (two-wheeled)",
+              "20-kilogram class planned for 2029"
+            ],
+            [
+              "Launch Window",
+              "Second half of 2027",
+              "2028 mission contracted with ispace"
+            ],
+            [
+              "Landing Region",
+              "Lunar south pole",
+              "Lunar surface validation"
+            ],
+            [
+              "Mission Duration",
+              "7 days (solar-charged battery)",
+              "Extended lunar operations"
+            ],
+            [
+              "Primary Tasks",
+              "Mobility test, tilt-body MK1 imaging",
+              "Commercial lunar robotics deployment"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "UEL lunar rover flight-test and mission timeline",
+          "items": [
+            {
+              "date": "2025-2026",
+              "title": "Nuri (KSLV-II) component flights",
+              "detail": "UEL validates rover computers and drive-control units in orbit on Nuri's fourth and fifth launches."
+            },
+            {
+              "date": "Mar 2026",
+              "title": "ispace lunar mission contract",
+              "detail": "UEL signs an agreement with Japanese lunar lander provider ispace for a 2028 lunar mission."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "Blue Origin MK1 payload contract",
+              "detail": "UEL announces agreement to fly the 2-kilogram SCARAB rover aboard Blue Moon MK1."
+            },
+            {
+              "date": "2H 2027",
+              "title": "Blue Moon MK1 south pole landing",
+              "detail": "SCARAB deploys for a seven-day driving test and external photography of the Blue Origin lander."
+            },
+            {
+              "date": "2028-2029",
+              "title": "ispace flight and 20-kg rover",
+              "detail": "Follow-on lunar mission with ispace in 2028 followed by a 20-kilogram-class rover in 2029."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maeil Business Newspaper: Korean-Built Exploration Rover to Attempt Its First Drive on the Moon Next Year; Aboard Bezos's Spacecraft (Dec. 31, 2026)",
+        "url": "https://www.mk.co.kr/en/it/12246797"
+      },
+      {
+        "label": "Chosun Ilbo: Korean Rover to Drive on Moon Aboard Blue Origin Lander (Dec. 31, 2026)",
+        "url": "https://www.chosun.com/english/industry-en/2026/12/31/QAVLKAZITFHJFPMICJFK3YDXIE/"
+      },
+      {
+        "label": "Unmanned Exploration Laboratory (UEL): Official News Release #167 (Dec. 31, 2026)",
+        "url": "https://uel.co.kr/news/167"
+      }
+    ],
+    "image": "/images/blue-origin-signs-uel-to-fly-2-kg-scarab-rover-on-blue-moon-mk1.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/PROMISE%20-%207",
+    "imageAlt": "Illustration of a compact lunar exploration rover operating across cratered regolith on the lunar surface"
+  },
+  {
+    "slug": "landspace-cas-space-and-minospace-resume-star-market-ipo-reviews",
+    "title": "LandSpace, CAS Space, and Minospace Resume CNY 16.68B STAR Market IPOs",
+    "category": "Space Business & Policy",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T14:26:00Z",
+    "updatedAt": "2027-01-01T14:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "LandSpace",
+      "CAS Space",
+      "Minospace",
+      "STAR Market",
+      "IPO",
+      "China Space",
+      "Reusable Rockets"
+    ],
+    "excerpt": "Shanghai Stock Exchange restored STAR Market IPO reviews for LandSpace, CAS Space, and Minospace on December 31, putting CNY 16.68 billion in planned raises back under inquiry.",
+    "keyTakeaways": [
+      "The Shanghai Stock Exchange updated the STAR Market IPO status of LandSpace, CAS Space, and Minospace from suspended to under inquiry on December 31, 2026, following updated financial disclosures through June 30, 2026.",
+      "The three commercial space companies are seeking a combined CNY 16.68 billion: CNY 7.50 billion for LandSpace, CNY 5.00 billion for Minospace, and CNY 4.18 billion for CAS Space.",
+      "All three firms reported net losses in the first half of 2026 totaling CNY 1.49 billion combined and projected 2029 as their earliest consolidated profitability milestone."
+    ],
+    "body": [
+      "The Shanghai Stock Exchange restored the STAR Market initial public offering reviews of three Chinese commercial space companies on December 31, 2026, moving LandSpace, CAS Space, and Minospace from suspended back to under inquiry after each submitted updated financial statements through June 30, 2026, according to exchange disclosures reported on January 1, 2027, by Securities Times and China Securities Journal. The three applicants span reusable launch vehicles and commercial satellite manufacturing and are seeking a combined CNY 16.68 billion in IPO proceeds.",
+      "LandSpace, which develops liquid oxygen-methane engines and reusable launch vehicles, is seeking CNY 7.50 billion, allocating CNY 2.77 billion to reusable rocket manufacturing capacity and CNY 4.73 billion to technology upgrades. For the first half of 2026, LandSpace reported CNY 81.03 million in revenue and a net loss attributable to shareholders of CNY 763 million.",
+      "CAS Space, a developer of medium and large commercial launch vehicles expanding into orbital manufacturing and space science, is seeking CNY 4.18 billion for reusable rockets, reusable spacecraft, and a liquid engine production base after posting CNY 190 million in H1 2026 revenue and a CNY 487 million net loss. Satellite builder Minospace is seeking CNY 5.00 billion for its headquarters and R&D center, the first phase of its Taijing satellite constellation, core satellite subsystems, and synthetic aperture radar (SAR) payloads, reporting CNY 88.91 million in H1 2026 revenue, a CNY 240 million net loss, more than CNY 1.5 billion in contracted backlog, and over CNY 3.0 billion in letter-of-intent orders as of June 30, 2026.",
+      "All three filings had been suspended around September 30, 2026, when earlier audited financials expired under exchange rules. Despite steady revenue intake, all three companies remain in heavy capital-expenditure phases and pointed to 2029 as their earliest target for consolidated profitability under neutral or optimistic assumptions.",
+      "The simultaneous review resumptions follow a surge in private-market funding across China's commercial launch and satellite sector. According to Taibo Research data cited by Securities Times, Chinese commercial space companies raised roughly CNY 47.7 billion in 2026 through November 15 and were tracking above CNY 50 billion for the full year, with about 97 percent of capital concentrated in the top 3 percent of firms. Readers can compare global launch vehicle capabilities on the AerospaceQuant Launch Vehicles database."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Planned STAR Market IPO Fundraising Targets (CNY Billions)",
+          "categories": [
+            "LandSpace",
+            "Minospace",
+            "CAS Space"
+          ],
+          "series": [
+            {
+              "name": "Target IPO Raise (CNY B)",
+              "data": [
+                7.5,
+                5.0,
+                4.18
+              ]
+            }
+          ],
+          "footnote": "Source: Shanghai Stock Exchange STAR Market prospectus disclosures as reported by Securities Times and China Securities Journal, Jan. 1, 2027. Combined total: CNY 16.68 billion."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Updated H1 2026 financials and STAR Market IPO targets for LandSpace, CAS Space, and Minospace (sources: Securities Times, China Securities Journal, Jan. 1, 2027).",
+          "headers": [
+            "Company",
+            "IPO Target",
+            "H1 2026 Rev",
+            "H1 2026 Net Loss",
+            "Profit Target"
+          ],
+          "rows": [
+            [
+              "LandSpace",
+              "CNY 7.50B",
+              "CNY 81.03M",
+              "CNY 763M",
+              "Earliest 2029"
+            ],
+            [
+              "CAS Space",
+              "CNY 4.18B",
+              "CNY 190.00M",
+              "CNY 487M",
+              "2029 (est.)"
+            ],
+            [
+              "Minospace",
+              "CNY 5.00B",
+              "CNY 88.91M",
+              "CNY 240M",
+              "2029 (est.)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Chinese commercial space STAR Market IPO review timeline",
+          "items": [
+            {
+              "date": "Sep 30, 2026",
+              "title": "Procedural review suspension",
+              "detail": "SSE pauses IPO reviews for LandSpace, CAS Space, and Minospace pending refreshed mid-year financial audits."
+            },
+            {
+              "date": "Nov 15, 2026",
+              "title": "Sector private funding hits CNY 47.7B",
+              "detail": "Taibo Research tracks CNY 47.7B in 2026 Chinese commercial space investments, with 97% going to the top 3% of firms."
+            },
+            {
+              "date": "Dec 31, 2026",
+              "title": "All three reviews resume",
+              "detail": "SSE restores LandSpace, CAS Space, and Minospace to under-inquiry status after H1 2026 financial updates."
+            },
+            {
+              "date": "2027",
+              "title": "20-ton reusable rocket debuts expected",
+              "detail": "Guotai Haitong Securities expects multiple domestic 20-metric-ton-class reusable rockets to debut in 2027."
+            },
+            {
+              "date": "2029",
+              "title": "Projected breakeven horizon",
+              "detail": "All three applicants project 2029 as their earliest consolidated profitability milestone."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Securities Times: Three Commercial Space Companies Resume IPO Reviews (Jan. 1, 2027)",
+        "url": "https://www.stcn.com/article/detail/4404741.html"
+      },
+      {
+        "label": "China Securities Journal: LandSpace, CAS Space, and Minospace STAR Market IPO Status Restored to Under Inquiry (Jan. 1, 2027)",
+        "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/9182c716b9758b4434b8984b3e10f562.html"
+      }
+    ],
+    "image": "/images/landspace-cas-space-and-minospace-resume-star-market-ipo-reviews.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/SSC-20031117-S06947",
+    "imageAlt": "Liquid-propellant rocket engine firing a bright exhaust plume on a test stand during a static hot-fire evaluation"
+  },
+  {
+    "slug": "ada-space-completes-nine-ai-satellites-for-star-compute-group-04",
+    "title": "ADA Space Completes Nine AI Satellites for Star-Compute Group 04 Launch",
+    "category": "Satellites & Orbital Ops",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T14:25:00Z",
+    "updatedAt": "2027-01-01T14:25:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "ADA Space",
+      "Star-Compute",
+      "Orbital Data Centers",
+      "SenseTime",
+      "LEO Satellites",
+      "AI Computing"
+    ],
+    "excerpt": "Hong Kong-listed ADA Space rolled out nine in-house AI computing satellites for Group 04 of its Star-Compute constellation on December 29, including SenseTime's Tianquan-1 and Tianquan-2.",
+    "keyTakeaways": [
+      "ADA Space (06935.HK) announced on December 29, 2026, that nine in-house enhanced LEO computing satellites for Group 04 of its Star-Compute program passed factory tests and rolled out in Taizhou, Zhejiang.",
+      "The Group 04 batch includes SenseTime's Tianquan-1 and Tianquan-2 satellites and joins five Group 03 satellites rolled out in November that are awaiting launch.",
+      "Earlier CAICT third-party tests on Group 02 verified 32 PFLOPS FP8 nominal compute on Libra satellites, a 45-minute 33-second single-orbit Qwen3-32B training run, and roughly 50 POPS total orbital capacity."
+    ],
+    "body": [
+      "Hong Kong-listed Chinese space AI company ADA Space (06935.HK) announced in a December 29, 2026, voluntary disclosure that nine in-house enhanced low-Earth orbit (LEO) computing satellites for Group 04 of its Star-Compute program passed factory testing and rolled out of its manufacturing facility in Taizhou, Zhejiang province, according to reports by Pandaily and Eastmoney. The nine spacecraft, which include SenseTime's Tianquan-1 and Tianquan-2 satellites, are scheduled for launch in the near future, though ADA Space cautioned that actual launch timing remains subject to external factors.",
+      "The factory rollout extends Star-Compute's batch-by-batch delivery pipeline into four distinct production groups. Group 01 has already launched, Group 02 has completed third-party in-orbit testing, five Group 03 satellites rolled off the line on November 13, 2026, and are awaiting launch, and Group 04's nine spacecraft have now cleared factory acceptance.",
+      "According to third-party verification tests conducted by the China Academy of Information and Communications Technology (CAICT) cited by ADA Space, the Libra satellites in Group 02 delivered a nominal 32 PFLOPS at FP8 precision and lifted the Star-Compute network's total in-orbit computing capacity to roughly 50 POPS. During those tests, the spacecraft completed full in-orbit training and inference verification of Alibaba's Qwen3-32B model, including a single continuous training run lasting 45 minutes and 33 seconds within one orbit, while confirming normal operation of a 10-kilowatt-class liquid-cooling loop and large deployable radiative cooling wings.",
+      "On the communications side, ADA Space previously partnered with China Telecom's AI research institute, TeleAI, to demonstrate its AI Flow transmission architecture on Star-Compute spacecraft. In that test, orbital nodes decoded and reconstructed a token stream to send 1080p video back to Earth at roughly a 40-to-1 compression ratio over a downlink operating below 100 kbps.",
+      "Chinese Academy of Sciences academician Wang Jianyu attended the December 29 rollout ceremony alongside customer, ecosystem, and launch-provider representatives, noting that orbital computing is moving from technical verification toward engineering applications. ADA Space's rollout arrives alongside U.S. regulatory momentum for orbital data centers, including the FCC's approval of Starcloud's proposed 88,000-satellite compute constellation. Readers can inspect active orbital stations and telemetry on the AerospaceQuant Satellite Tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ADA Space Star-Compute satellite batch rollout and verification status (sources: ADA Space voluntary announcement via Pandaily and Eastmoney, Dec. 29, 2026).",
+          "headers": [
+            "Batch",
+            "Hardware & Scope",
+            "Verified Milestone",
+            "Current Status"
+          ],
+          "rows": [
+            [
+              "Group 01",
+              "Initial orbital computing satellites",
+              "On-orbit deployment completed",
+              "In orbit"
+            ],
+            [
+              "Group 02",
+              "Libra satellites (32 PFLOPS FP8 nominal)",
+              "CAICT test: Qwen3-32B 45m 33s run; ~50 POPS total",
+              "In-orbit tests complete"
+            ],
+            [
+              "Group 03",
+              "5 computing satellites",
+              "Factory rollout Nov. 13, 2026",
+              "Awaiting launch"
+            ],
+            [
+              "Group 04",
+              "9 enhanced LEO sats (incl. SenseTime Tianquan-1/2)",
+              "Factory rollout Dec. 29, 2026 in Taizhou",
+              "Ready for launch"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Star-Compute program verification and delivery milestones",
+          "items": [
+            {
+              "date": "2025-2026",
+              "title": "Group 01 and Group 02 launches",
+              "detail": "ADA Space deploys initial batches and reaches ~50 POPS combined orbital compute capacity."
+            },
+            {
+              "date": "2026",
+              "title": "CAICT & TeleAI in-orbit verification",
+              "detail": "Group 02 runs Qwen3-32B training for 45m 33s in one orbit with 10-kW liquid cooling; TeleAI streams 1080p video under 100 kbps."
+            },
+            {
+              "date": "Nov 13, 2026",
+              "title": "Group 03 rollout",
+              "detail": "Five Star-Compute Batch 03 satellites roll off the production line awaiting launch."
+            },
+            {
+              "date": "Dec 29, 2026",
+              "title": "Group 04 nine-satellite rollout",
+              "detail": "Nine enhanced LEO computing satellites, including SenseTime Tianquan-1 and Tianquan-2, clear factory tests in Taizhou."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Pandaily: ADA Space Rolls Out Nine Computing Satellites for Group 04 of Its Star-Compute Program (Jan. 1, 2027)",
+        "url": "https://pandaily.com/ada-space-star-compute-group-04-nine-computing-satellites-rollout"
+      },
+      {
+        "label": "Eastmoney: ADA Space (06935.HK) Group 04 Nine AI Computing Satellites Roll Out in Taizhou (Dec. 29, 2026)",
+        "url": "https://finance.eastmoney.com/a/202612293967012816.html"
+      }
+    ],
+    "image": "/images/ada-space-completes-nine-ai-satellites-for-star-compute-group-04.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-2011-7016",
+    "imageAlt": "Engineers in white cleanroom suits inspecting an orbital satellite inside a spacecraft integration facility prior to launch"
+  },
+  {
     "slug": "moog-completes-first-live-fire-test-of-mr-sled-army-air-defense",
     "title": "Moog Fires Three Weapons in First Live Test of 950-Pound MR SLED Turret",
     "category": "Defense Programs & Contracts",
