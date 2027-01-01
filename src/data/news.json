@@ -1,5 +1,126 @@
 [
   {
+    "slug": "pentagon-ban-on-china-mined-rare-earth-magnets-takes-effect-jan-1",
+    "title": "Pentagon Ban on China-Mined Rare-Earth Magnets Takes Effect Jan. 1",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T19:40:00Z",
+    "updatedAt": "2027-01-01T19:40:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Rare Earths",
+      "Magnets",
+      "DFARS",
+      "Supply Chain",
+      "China",
+      "Tungsten",
+      "Tantalum",
+      "Defense Industrial Base"
+    ],
+    "excerpt": "From Jan. 1, 2027, DoD contractors can't deliver magnets, tantalum or tungsten that was mined, refined or separated in China, Russia, North Korea or Iran.",
+    "keyTakeaways": [
+      "An expanded DFARS restriction took effect on Jan. 1, 2027. It bars delivery to DoD of samarium-cobalt and neodymium-iron-boron magnets, tantalum and tungsten that were mined, refined, separated, melted or produced in China, Russia, North Korea or Iran.",
+      "Until Dec. 31 the rule only covered melting and later production steps. A U.S.-made magnet using Chinese samarium and cobalt metal was compliant in 2026, but it is not now.",
+      "DoD can still issue individual or class nonavailability determinations when compliant material can't be found. Industry outlets warn that U.S. and allied supply across mining, separation and magnet making is not yet large enough to meet defense demand."
+    ],
+    "body": [
+      "A Pentagon sourcing rule that reaches all the way back to the mine took effect on Jan. 1, 2027. From today, defense contractors can't deliver samarium-cobalt magnets, neodymium-iron-boron magnets, tantalum, or tungsten powder and heavy alloy that were mined, refined, separated, melted or produced in China, Russia, North Korea or Iran. The ban also covers any end item made in one of those countries that contains such material. The change is set out in a Defense Federal Acquisition Regulation Supplement (DFARS) final rule published on May 30, 2024, which amended DFARS 225.7018-2 and the contract clause at 252.225-7052.",
+      "The old version of the rule, in force through Dec. 31, 2026, only covered the last stages of production. For magnets, that meant melting the alloy and the later steps of powder formation, pressing, sintering and magnetization. Companies could buy Chinese rare-earth metal as long as the melting happened somewhere else. For neodymium-iron-boron magnets the new rule covers 'the entire supply chain from mining of neodymium, iron, and boron through production of finished magnets.' Tantalum and tungsten are now covered from ore or feedstock onward, including recycled material.",
+      "DoD's own worked example shows the difference. A U.S. motor maker buys a magnet from a U.S. magnet company, which in turn buys samarium and cobalt metal from China and melts it in the United States. That magnet met the old rule, but the department said it 'would not be compliant with the requirements that will be effective on January 1, 2027.' The rule has no exemption for components from qualifying countries. A part from a British supplier that contains a Chinese-made samarium-cobalt magnet fails the test, even though it passes the separate specialty-metals clause.",
+      "The date was set by Congress. Section 844 of the FY2021 National Defense Authorization Act pushed the restriction upstream, and section 854 of the FY2024 act gave industry one more year, moving the start from Jan. 1, 2026 to Jan. 1, 2027. Some commenters asked DoD to replace the fixed date with a trigger tied to a certification that enough domestic supply existed. In the final rule, DoD said the statute 'expressly states the effective date' and that it 'cannot implement any other effective dates.'",
+      "Some exceptions remain. Purchases at or below the simplified acquisition threshold are exempt. Commercial off-the-shelf items are also exempt, unless they are 50% or more covered material by weight. So are electronic devices, unless the contract says otherwise, and neodymium-iron-boron magnets made from recycled material if the milling and sintering happen in the United States. Where compliant material can't be found, DoD can issue individual or class nonavailability determinations. For a class determination, the Under Secretary for Acquisition and Sustainment must give at least 30 days' public notice, to the extent national security allows, and publish the decision and its rationale.",
+      "The rule touches a wide slice of the industrial base. Using FY2021-2023 procurement data, DoD counted 26,697 contracts above the simplified acquisition threshold for manufactured end products. Those contracts went to 3,127 companies, 1,783 of them small businesses. DoD said it did not know how many of those awards involved the covered materials.",
+      "Industry trade outlets say supply has not caught up. Environment+Energy Leader reported that projects backed by U.S. investment are aiming for only several hundred tonnes of rare-earth metal a year by the end of 2027. It also reported that a summer executive order now requires any contractor seeking a waiver to file a mitigation plan with a timeline for removing the noncompliant source. Rare Earth Exchanges warned that nonavailability determinations require 'rigorous written analysis and certification.' It added that contractors who falsely certify compliance risk False Claims Act liability and debarment."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What the DFARS 252.225-7052 restriction covers, before and after Jan. 1, 2027",
+          "headers": [
+            "Material",
+            "Through Dec. 31, 2026",
+            "From Jan. 1, 2027"
+          ],
+          "rows": [
+            [
+              "Samarium-cobalt magnets",
+              "Melting samarium with cobalt, and all later production steps",
+              "Entire chain from mining of cobalt and samarium ore or feedstock (incl. recycled) to finished magnet"
+            ],
+            [
+              "Neodymium-iron-boron magnets",
+              "Melting the NdFeB alloy, and all later production steps",
+              "Entire chain from mining of neodymium, iron and boron to finished magnet"
+            ],
+            [
+              "Tantalum metals and alloys",
+              "Reduction or melting into metal, and later steps",
+              "Mining or production of ore or feedstock (incl. recycled) onward"
+            ],
+            [
+              "Tungsten powder and heavy alloy",
+              "Atomization, calcination and reduction, consolidation, and later steps",
+              "Mining or production of ore or feedstock (incl. recycled) onward"
+            ],
+            [
+              "COTS exception",
+              "Applies unless item is 50%+ tungsten by weight",
+              "Applies unless item is 50%+ any covered material by weight"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "DoD's estimate of contracts in scope (FY2021-2023)",
+          "headers": [
+            "Measure",
+            "Count"
+          ],
+          "rows": [
+            [
+              "Contracts above simplified acquisition threshold for manufactured end products",
+              "26,697"
+            ],
+            [
+              "Unique companies awarded",
+              "3,127"
+            ],
+            [
+              "Of which small businesses",
+              "1,783"
+            ],
+            [
+              "Median small businesses per year",
+              "611"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: DFARS: Restriction on Certain Metal Products (DFARS Case 2021-D015), final rule (May 30, 2024)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-05-30/pdf/2024-11513.pdf"
+      },
+      {
+        "label": "Environment+Energy Leader: Rare Earth Magnet Rules Tighten for Defense Contractors",
+        "url": "https://www.environmentenergyleader.com/articles/45295-rare-earth-magnet-rules-tighten-for-defense-contractors"
+      },
+      {
+        "label": "Rare Earth Exchanges: Pentagon Faces January 1 Rare-Earth Deadline as DFARS Collides With Industrial Reality",
+        "url": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/"
+      }
+    ],
+    "imageAlt": "Illustration: stacks of silver rare-earth magnets beside raw ore samples on an industrial inspection table",
+    "imagePrompt": "Photorealistic industrial close-up of neat stacks of shiny silver neodymium rare-earth magnets next to rough grey mineral ore samples on a steel inspection table in a clean factory, cool blue lighting, shallow depth of field, no text, no logos",
+    "image": "/images/pentagon-ban-on-china-mined-rare-earth-magnets-takes-effect-jan-1-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
     "slug": "airbus-preliminary-2026-tally-reaches-833-jets-short-of-870-target",
     "title": "Airbus Preliminary 2026 Tally Hits 833 Jets, Short of 870 Target",
     "category": "Defense Primes & Earnings",
