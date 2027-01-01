@@ -1,5 +1,358 @@
 [
   {
+    "slug": "dod-bars-chinese-and-russian-printed-circuit-boards-under-jan-1-rule",
+    "title": "DoD Bars Chinese and Russian Printed Circuit Boards Under Jan. 1 Rule",
+    "category": "Space Business & Policy",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T23:32:00Z",
+    "updatedAt": "2027-01-01T23:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Pentagon",
+      "DFARS",
+      "Supply Chain",
+      "Printed Circuit Boards",
+      "China",
+      "Defense Policy",
+      "10 U.S.C. 4873"
+    ],
+    "excerpt": "Effective Jan. 1, 2027, DoD Class Deviation 2027-O0003 enforces 10 U.S.C. 4873, barring covered circuit boards from China, Russia, Iran, and North Korea.",
+    "keyTakeaways": [
+      "The Pentagon's statutory prohibition under 10 U.S.C. 4873 took effect January 1, 2027, barring DoD contracting officers from acquiring covered printed circuit boards fabricated or manufactured in China, Russia, Iran, or North Korea.",
+      "Implemented via Class Deviation 2027-O0003 (signed December 22, 2026), new clause DFARS 252.240-7990 applies to solicitations and contracts at or above the micro-purchase threshold, including commercial products and commercial services, with mandatory subcontract flowdown.",
+      "Domestic board assembly or purchasing through a U.S. distributor does not satisfy compliance if an underlying bare board was fabricated in a covered country, forcing multi-tier traceability across avionics, communications, and unmanned systems."
+    ],
+    "body": [
+      "A sweeping Department of Defense prohibition on military electronics sourcing took effect on January 1, 2027, barring contracting officers from acquiring covered printed circuit boards fabricated or manufactured in or by China, Russia, Iran, or North Korea. The mandate enforces 10 U.S.C. 4873, originally enacted by Congress in the FY 2022 National Defense Authorization Act, and arrives on the same date as the Pentagon's separate restriction on China-mined rare-earth magnets in defense weapons systems.",
+      "To put the statute into immediate contractual force ahead of a final rulemaking, the Defense Pricing, Contracting, and Acquisition Policy office issued Class Deviation 2027-O0003 on December 22, 2026. The deviation introduces contract clause DFARS 252.240-7990 (Restrictions on Printed Circuit Boards) for solicitations and contracts at or above the applicable micro-purchase threshold, explicitly including commercial products and commercial services unless an exception or statutory waiver applies.",
+      "Rather than banning every foreign circuit board outright, the statute targets network-connected components that route, connect, transmit, or secure data and meet either of two national security thresholds. A board is covered if it performs a mission-critical function in a noncommercial product or service, or if it is a component of a defense security system or an information transmission or storage system designated in the contract as national security sensitive. Routine administrative systems such as payroll, finance, logistics, and personnel management fall outside the defense security system prong.",
+      "Where the criteria apply, the prohibition spans four manufacturing stages: partially manufactured boards, complete bare boards, partially assembled boards, and fully assembled boards. Paragraph (b) of DFARS 252.240-7990 prohibits contractors from delivering supplies containing, or services using, restricted boards, while paragraph (d) mandates flowing the clause down to all subcontracts exceeding the micro-purchase threshold, including commercial subcontracts. Contracting compliance analyses from GovSuccess and SpartanX note that assembling electronics in the United States or buying through a U.S. distributor does not cure noncompliance if the underlying bare board was fabricated in a covered nation.",
+      "Limited exceptions remain for acquisitions below the micro-purchase threshold and certain third-party telecommunications backhaul, roaming, and interconnection facilities, while narrow statutory waivers require specific national security and supply availability determinations. Because the rule touches avionics, command-and-control hardware, unmanned systems, and defense communications across prime and lower-tier suppliers, contractors face immediate bills-of-materials audits. Readers can review prime defense contractor profiles and financial exposure on AerospaceQuant's Defense Primes directory."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "DFARS 252.240-7990 (Class Deviation 2027-O0003) Scope and Compliance Matrix",
+          "headers": [
+            "Element",
+            "Requirement under 10 U.S.C. 4873 / Deviation 2027-O0003"
+          ],
+          "rows": [
+            [
+              "Effective Date",
+              "January 1, 2027 (Deviation signed December 22, 2026)"
+            ],
+            [
+              "Covered Nations",
+              "China, Russia, Iran, and North Korea"
+            ],
+            [
+              "Covered Board Stages",
+              "Partially manufactured, complete bare, partially assembled, and fully assembled PCBs"
+            ],
+            [
+              "Applicability & Threshold",
+              "Solicitations and contracts at or above micro-purchase threshold, including commercial items"
+            ],
+            [
+              "Subcontract Flowdown",
+              "Mandatory in all subcontracts above micro-purchase threshold under paragraph (d)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Pentagon Covered-Nation PCB Restriction Enforcement Timeline",
+          "items": [
+            {
+              "date": "FY22 NDAA",
+              "title": "Statutory Mandate Enacted (10 U.S.C. 4873)",
+              "detail": "Congress sets January 1, 2027 deadline banning covered-nation printed circuit boards in mission-critical and defense security systems."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "DoD Issues Class Deviation 2027-O0003",
+              "detail": "DPCAP publishes DFARS 252.240-7990 prescribing immediate solicitation, contract, and subcontract flowdown terms."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Prohibition Takes Effect",
+              "detail": "Contracting officers barred from procuring covered PCBs from China, Russia, Iran, or North Korea alongside separate rare-earth magnet ban."
+            },
+            {
+              "date": "TBD 2027",
+              "title": "Final DFARS Implementing Rule",
+              "detail": "Formal rulemaking expected to codify permanent DFARS language replacing interim class deviation."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "10 U.S.C. 4873: Acquisition of Covered Printed Circuit Boards (Cornell Legal Information Institute)",
+        "url": "https://www.law.cornell.edu/uscode/text/10/4873"
+      },
+      {
+        "label": "GovSuccess / We Do Contracts: DFARS Class Deviation 2027-O0003 Restrictions on Printed Circuit Boards (Dec 23, 2026)",
+        "url": "https://wedocontracts.com/dfars-2027-o0003-printed-circuit-board-restrictions/"
+      },
+      {
+        "label": "SpartanX: PCB and Additive Manufacturing Class Deviations Analysis (2026)",
+        "url": "https://www.spartanxcorp.com/signal/pcb-additive-manufacturing-class-deviations-supplier-screen-2026"
+      }
+    ],
+    "image": "/images/dod-bars-chinese-and-russian-printed-circuit-boards-under-jan-1-rule.jpg",
+    "imageCredit": "NASA/JPL-Caltech",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA25435",
+    "imageAlt": "Engineers assembling flight electronics and circuit board hardware in a NASA Jet Propulsion Laboratory clean room"
+  },
+  {
+    "slug": "lockheed-martin-completes-pac-3-edge-seeker-test-for-army-interceptor",
+    "title": "Lockheed Martin Completes PAC-3 Edge Seeker Test Under $1.08B Army Deal",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T23:31:00Z",
+    "updatedAt": "2027-01-01T23:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Lockheed Martin",
+      "PAC-3 Edge",
+      "Future Interceptor",
+      "U.S. Army",
+      "Missile Defense",
+      "Northrop Grumman",
+      "IBCS"
+    ],
+    "excerpt": "Lockheed Martin completed a PAC-3 Edge seeker compatibility test under the U.S. Army's $1.08B Future Interceptor OTA, advancing toward 2027 flight tests.",
+    "keyTakeaways": [
+      "Lockheed Martin completed a missile compatibility test for its PAC-3 Edge seeker under the U.S. Army's Future Interceptor rapid prototyping effort, Janes reported on December 31, 2026.",
+      "The Army's October 2026 Other Transaction Authority (OTA) agreement totals $1.08 billion, including $660.4 million in U.S. government funding and an implied $419.6 million industry cost share.",
+      "PAC-3 Edge pairs a seeker built at Lockheed Martin's $250 million Strigo Product Center with a Northrop Grumman multi-pulse solid rocket motor, targeting 2027 testing and 2031 deployment."
+    ],
+    "body": [
+      "Lockheed Martin has completed a missile compatibility test for the seeker on its Patriot Advanced Capability-3 (PAC-3) Edge interceptor, advancing its entry in the U.S. Army's Future Interceptor competition, Janes reported on December 31, 2026. The test, described by the company in a December 17 statement, generated performance data in new operational environments to guide the prototype design ahead of flight testing scheduled to begin in 2027.",
+      "Program Acquisition Executive Fires confirmed to Janes that the effort runs under an Other Transaction Authority (OTA) rapid prototyping contract designed to inform future Army acquisition and production decisions. When the service announced the agreement in October 2026, it put the total contract value at $1.08 billion while specifying that the government is providing $660.4 million, leaving $419.6 million in industry cost share by AerospaceQuant's calculation. Army officials declined to disclose how many prototypes the OTA funds or when follow-on OTA awards will be issued.",
+      "Unveiled by Lockheed Martin in October 2026, PAC-3 Edge builds on the combat-proven PAC-3 MSE lineage to counter hypersonic and advanced missile threats at higher altitudes and longer ranges. The interceptor incorporates a new Lockheed Martin-designed seeker developed at the company's Strigo Product Center, backed by a $250 million internal investment, alongside flight control upgrades intended to increase maneuverability during hit-to-kill engagements.",
+      "Propulsion for PAC-3 Edge comes from a multi-pulse solid rocket motor designed by Northrop Grumman, providing tailored thrust across the missile's flight profile. Lockheed Martin said the interceptor is engineered to operate within existing and emerging U.S. Army Integrated Air and Missile Defense (IAMD) networks, including the Integrated Battle Command System (IBCS), M903 launchers, containerized launchers, and HIMARS Flex, with rapid deployment targeted by 2031.",
+      "The Future Interceptor competition sits at the center of the Army's push to expand layered missile defense capacity without rebuilding launcher and command-and-control infrastructure from scratch. Readers can compare Lockheed Martin and Northrop Grumman revenue, margins, and defense backlog figures on AerospaceQuant's Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "With significant investment driving this program forward, we are leveraging the seeker's capability to deliver precision that rapidly refines our interceptor's course for hit-to-kill engagement while pushing the boundaries of what's possible.",
+          "attribution": "Carolyn Orzechowski",
+          "role": "VP, Next-Generation Integrated Air and Missile Defense, Lockheed Martin"
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "PAC-3 Edge Future Interceptor Funding and Investment Breakdown ($M)",
+          "categories": [
+            "Total Army OTA Value",
+            "U.S. Army Funding Share",
+            "Implied Industry Share",
+            "Strigo Seeker Investment"
+          ],
+          "series": [
+            {
+              "name": "USD Millions",
+              "data": [
+                1080,
+                660.4,
+                419.6,
+                250
+              ]
+            }
+          ],
+          "y_axis_format": "currency_m",
+          "footnote": "OTA total ($1.08B) and government funding ($660.4M) from U.S. Army Oct. 2026 statement cited by Janes (Dec. 31, 2026). Implied industry share ($419.6M) is AerospaceQuant's calculation. Strigo Product Center investment ($250M) from Lockheed Martin Oct. 9, 2026 release."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Lockheed Martin PAC-3 Edge Future Interceptor Profile",
+          "headers": [
+            "Attribute",
+            "Specification / Status"
+          ],
+          "rows": [
+            [
+              "Contract Vehicle",
+              "$1.08B Army OTA rapid prototyping ($660.4M government share)"
+            ],
+            [
+              "Seeker",
+              "Lockheed Martin Strigo Product Center ($250M investment); compatibility test completed"
+            ],
+            [
+              "Propulsion",
+              "Northrop Grumman multi-pulse solid rocket motor"
+            ],
+            [
+              "Platform Integration",
+              "IBCS, M903 launcher, containerized launchers, HIMARS Flex"
+            ],
+            [
+              "Schedule",
+              "Flight testing starts 2027; rapid deployment targeted by 2031"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Janes: Lockheed Martin Completes Test for Future Interceptor Programme (Dec 31, 2026)",
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/lockheed-martin-completes-test-for-future-interceptor-programme"
+      },
+      {
+        "label": "Lockheed Martin: Debuts PAC-3 Edge for U.S. Army's Future Interceptor Program (Oct 9, 2026)",
+        "url": "https://news.lockheedmartin.com/2026-10-09-Lockheed-Martin-Debuts-PAC-3-Edge-TM-for-the-U-S-Armys-Innovative-Future-Interceptor-Program"
+      }
+    ],
+    "image": "/images/lockheed-martin-completes-pac-3-edge-seeker-test-for-army-interceptor.jpg",
+    "imageAlt": "U.S. Army Patriot air and missile defense interceptor launching from a mobile canister launcher during a live-fire exercise",
+    "imageCredit": "U.S. Army (Public Domain via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:Patriot_Missile_Firing_During_Saber_Guardian,_Romania_(5506178).jpg"
+  },
+  {
+    "slug": "finland-opens-space-operations-centre-for-three-iceye-satellites",
+    "title": "Finland Opens Space Operations Centre for Three ICEYE Radar Satellites",
+    "category": "Satellites & Orbital Ops",
+    "date": "2027-01-01",
+    "publishedAt": "2027-01-01T23:30:00Z",
+    "updatedAt": "2027-01-01T23:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Finland",
+      "ICEYE",
+      "SAR Satellites",
+      "Space Situational Awareness",
+      "NATO",
+      "Finnish Air Force",
+      "LEO"
+    ],
+    "excerpt": "Finland activated its first Space Operations Centre on Jan. 1 in Tikkakoski with about 20 staff ahead of an April 1 handover of three ICEYE radar satellites.",
+    "keyTakeaways": [
+      "The Finnish Defence Forces Space Operations Centre began operations on January 1, 2027, alongside Finnish Air Force Headquarters in Tikkakoski, Jyvaskyla, with an initial team of roughly 20 military and civilian specialists.",
+      "Finland is scheduled to take over operational control of its three low Earth orbit ICEYE synthetic-aperture radar satellites from the manufacturer on April 1, 2027.",
+      "The centre's first-year priority is achieving initial operational capability in 2027 and full operational capability in 2028 for Finland's military Space Situational Awareness project, while relying on NATO allies for coverage in other orbital regimes."
+    ],
+    "body": [
+      "Finland officially activated its first Space Operations Centre on January 1, 2027, creating a single national military command element for space defense alongside Finnish Air Force Headquarters in Tikkakoski, Jyvaskyla. Established under a decision by Minister of Defence Antti Hakkanen, the unit begins operations with a preliminary staff of roughly 20 military and civilian specialists transferred from existing Finnish Defence Forces roles, with headcount expected to expand as national orbital capabilities mature.",
+      "During its opening year, the centre's primary mission is executing the first phase of Finland's Space Situational Awareness (SSA) project to reach initial operational capability in 2027, followed by full operational capability in 2028, Major General Timo Herranen, Commander of the Finnish Air Force, told Janes in a written statement. Herranen confirmed that Finland currently has no other funded space capability development projects beyond the SSA effort, and that a forthcoming Ministry of Defence space strategy expected in early 2027 will set the roadmap for follow-on investments.",
+      "A central milestone arrives on April 1, 2027, when the Finnish Defence Forces assume direct operational responsibility for Finland's national satellite constellation. The system consists of three low Earth orbit synthetic-aperture radar (SAR) satellites built by Finnish manufacturer ICEYE, ordered in September 2025 and launched across 2025 and 2026. ICEYE has operated the spacecraft under contract during the initial transition period, providing all-weather, day-and-night radar imaging whose data can be shared with Finnish civilian authorities and NATO allies.",
+      "Beyond commanding its national SAR fleet, the Tikkakoski centre will compile Finland's military space situational picture in close coordination with the civilian SSA centre at the Finnish Meteorological Institute and international partners. By fusing national, allied, commercial, and open-source data, the unit will generate orbital threat assessments, warnings, and availability analyses for multi-domain land, sea, and air operations. Over the medium to long term, Herranen said Finland plans to expand its national SSA architecture with potential radar-based sensors, optical sensors, or a combination of both.",
+      "Finland's approach mirrors a broader push across European NATO members to pair sovereign low Earth orbit sensing with allied burden-sharing. Alongside Finland, NATO members including the United States, the Netherlands, Poland, Germany, Sweden, and Portugal have acquired or ordered ICEYE SAR spacecraft, creating a shared intelligence base across northern and eastern Europe. Readers can track active orbital regimes and low Earth orbit station geometry on AerospaceQuant's Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Finland currently has no plans to deploy nationally owned space capabilities in other orbital regimes. Access to capabilities in other orbits will, where required, be ensured through bilateral and multilateral cooperation with allies and partner nations.",
+          "attribution": "Maj. Gen. Timo Herranen",
+          "role": "Commander of the Finnish Air Force (statement to Janes)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Finland Space Operations Centre Key Parameters",
+          "headers": [
+            "Parameter",
+            "Detail",
+            "Timeline / Scope"
+          ],
+          "rows": [
+            [
+              "Location",
+              "Air Force Headquarters, Tikkakoski, Jyvaskyla",
+              "Active Jan. 1, 2027"
+            ],
+            [
+              "Initial Staffing",
+              "~20 military and civilian specialists",
+              "Transferred from Defence Forces"
+            ],
+            [
+              "National Satellite Fleet",
+              "3 ICEYE LEO SAR radar satellites",
+              "Operational handover Apr. 1, 2027"
+            ],
+            [
+              "SSA Project Milestones",
+              "Military space situational picture",
+              "IOC in 2027; FOC targeted 2028"
+            ],
+            [
+              "Policy & Allied Partners",
+              "MoD Space Strategy; FMI and NATO allies",
+              "Strategy expected early 2027"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Finland Military Space Command & SAR Constellation Timeline",
+          "items": [
+            {
+              "date": "Sep 2025",
+              "title": "ICEYE SAR Satellite Order",
+              "detail": "Finland orders three low Earth orbit synthetic-aperture radar satellites from ICEYE; launches follow across 2025 and 2026."
+            },
+            {
+              "date": "Jan 1, 2027",
+              "title": "Space Operations Centre Activates",
+              "detail": "National command element begins operations in Tikkakoski with ~20 initial personnel."
+            },
+            {
+              "date": "Early 2027",
+              "title": "Ministry of Defence Space Strategy",
+              "detail": "Expected publication of national space strategy guiding future radar and optical SSA sensor investments."
+            },
+            {
+              "date": "Apr 1, 2027",
+              "title": "Three-Satellite Operational Handover",
+              "detail": "Finnish Defence Forces assume direct operational control of the three ICEYE LEO SAR satellites from the contractor."
+            },
+            {
+              "date": "2027 - 2028",
+              "title": "SSA Capability Milestones",
+              "detail": "Space Situational Awareness project targets Initial Operational Capability in 2027 and Full Operational Capability in 2028."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Janes: Special Report, Finland Opens First Space Operations Centre (Jan 1, 2027)",
+        "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/special-report-finland-opens-first-space-operations-centre"
+      },
+      {
+        "label": "SpacEconomy (citing Finnish Air Force release): Finland's Space Operations Centre Established Alongside Air Force Headquarters",
+        "url": "https://spaceconomy.fi/en/finlands-space-operations-centre-will-be-established-alongside-air-force-headquarters"
+      }
+    ],
+    "image": "/images/finland-opens-space-operations-centre-for-three-iceye-satellites.jpg",
+    "imageCredit": "NASA/JPL-Caltech",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA26285",
+    "imageAlt": "Synthetic-aperture radar satellite deployed in low Earth orbit above cloud-covered Earth in a NASA/JPL-Caltech illustration"
+  },
+  {
     "slug": "softbank-activates-starlink-business-backup-at-two-japanese-hospitals",
     "title": "SoftBank Activates Starlink Business Backup at Two Japanese Hospitals",
     "category": "Satellites & Orbital Ops",
