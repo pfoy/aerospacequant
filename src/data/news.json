@@ -1,5 +1,384 @@
 [
   {
+    "slug": "agnikul-unveils-four-legged-agnibaan-hop-demonstrator-for-2027-tests",
+    "title": "Agnikul Unveils Four-Legged Agnibaan Hop Demonstrator for 2027 Tests",
+    "category": "Launch & Exploration",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T08:27:00Z",
+    "updatedAt": "2027-01-02T08:27:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Agnikul Cosmos",
+      "Agnibaan",
+      "Reusable Rockets",
+      "India Space",
+      "VTVL",
+      "3D Printed Engine"
+    ],
+    "excerpt": "Chennai-based Agnikul Cosmos revealed its four-legged Agnibaan Hop Demonstrator powered by the 3D-printed Agnite booster engine ahead of 2027 vertical landing trials.",
+    "keyTakeaways": [
+      "Agnikul Cosmos unveiled its four-legged Agnibaan Hop Demonstrator on Jan. 1, 2027, marking its first dedicated hardware for vertical takeoff and landing reuse trials.",
+      "The test vehicle is powered by Agnite, a one-meter-tall single-piece 3D-printed semi-cryogenic booster engine driven by electric propellant pumps.",
+      "Agnikul has not set a first hop date, while preparing its first orbital launch, Agnibaan Mission-02, which targets a Bay of Bengal barge recovery."
+    ],
+    "body": [
+      "Indian launch startup Agnikul Cosmos unveiled its four-legged Agnibaan Hop Demonstrator on Jan. 1, 2027, revealing the dedicated test hardware it plans to use for vertical takeoff and landing reuse trials this year. In a New Year's Day post on X showing the demonstrator standing on four landing legs alongside its engineering team, the Chennai company said it is looking forward to a few hops, leaps, and strides in 2027.",
+      "The demonstrator is powered by Agnite, the booster-stage engine developed for Agnikul's orbital Agnibaan small-satellite launch vehicle. Agnikul describes Agnite as a one-meter-tall, single-piece 3D-printed semi-cryogenic engine burning room-temperature fuel with liquid oxygen and fed by electric motor-driven pumps rather than a traditional turbopump.",
+      "Agnikul did not disclose the demonstrator's mass, thrust rating, target hop altitude, test site, or first flight date in its Jan. 1 announcement. As The Space Road noted, low-altitude hop trials are designed to validate closed-loop flight control, hovering stability, and deep engine throttling before attempting to land a booster returning from an orbital ascent.",
+      "The unveiling follows two key propulsion milestones in late 2026. On Oct. 6, 2026, Agnikul demonstrated thrust sweeps on an Agnite engine firing to validate throttling capability and ran the engine longer than the burn time required for ascent stages. On Nov. 18, 2026, the company also showed throttling tests of an electric-pump-driven version of its Agnilet upper-stage engine.",
+      "Agnikul has flown once previously, launching the suborbital Agnibaan SOrTeD (Mission-01) from its private launchpad at Satish Dhawan Space Centre in Sriharikota on May 30, 2024, on a 66-second powered flight. The company has yet to conduct an orbital launch.",
+      "Co-founder and CEO Srinath Ravichandran told The Hindu BusinessLine in August 2026 that Agnikul was aiming for early 2027 for Agnibaan Mission-02, an orbital flight intended to deploy a commercial payload while attempting a vertical lower-stage landing on a Bay of Bengal barge. Readers following global orbital launch manifests and upcoming vehicle debuts can check live schedules on our Launches tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/AgnikulCosmos/status/2138942298729980251",
+          "caption": "Agnikul Cosmos unveils the four-legged Agnibaan Hop Demonstrator on Jan. 1, 2027."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Agnikul Cosmos Agnibaan Reuse & Propulsion Profile",
+          "headers": [
+            "Parameter",
+            "Verified Detail",
+            "Status (as of Jan. 2, 2027)"
+          ],
+          "rows": [
+            [
+              "Test Vehicle",
+              "Agnibaan Hop Demonstrator (four-legged VTVL frame)",
+              "Unveiled Jan. 1, 2027; hop date TBA"
+            ],
+            [
+              "Booster Engine",
+              "Agnite (1-meter tall, single-piece 3D-printed, semi-cryogenic, electric-pump-fed)",
+              "Thrust-sweep throttling test shown Oct. 6, 2026"
+            ],
+            [
+              "Prior Flight Heritage",
+              "Agnibaan SOrTeD (Mission-01) suborbital flight from Sriharikota",
+              "Completed May 30, 2024 (66-second powered flight)"
+            ],
+            [
+              "Next Orbital Target",
+              "Agnibaan Mission-02 (commercial payload + Bay of Bengal barge landing attempt)",
+              "Early 2027 target; launch date not yet announced"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Agnibaan Development and Reuse Milestones",
+          "items": [
+            {
+              "date": "May 30, 2024",
+              "title": "Agnibaan SOrTeD suborbital flight",
+              "detail": "First flight from Agnikul Launchpad-01 at Sriharikota lasts 66 seconds under power."
+            },
+            {
+              "date": "Oct. 6, 2026",
+              "title": "Agnite throttling hot-fire",
+              "detail": "Booster engine completes thrust-sweep test to validate landing throttling profile."
+            },
+            {
+              "date": "Nov. 18, 2026",
+              "title": "Electric-pump Agnilet throttling test",
+              "detail": "Company demonstrates variable thrust on pump-driven version of its first-flight engine."
+            },
+            {
+              "date": "Jan. 1, 2027",
+              "title": "Hop Demonstrator unveiled",
+              "detail": "Four-legged Agnite-powered VTVL demonstrator revealed ahead of 2027 hop tests and Mission-02."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Agnikul Cosmos official X announcement: Agnibaan Hop Demonstrator (Jan. 1, 2027)",
+        "url": "https://x.com/AgnikulCosmos/status/2138942298729980251"
+      },
+      {
+        "label": "The Space Road: What is Agnikul's Agnibaan hop demonstrator? (Jan. 2, 2027)",
+        "url": "https://thespaceroad.com/articles/agnikul-agnibaan-hop-demonstrator/"
+      }
+    ],
+    "imageAlt": "Four-legged vertical takeoff and landing rocket demonstrator vehicle on a test pad (NASA Morpheus file photo)",
+    "image": "/images/agnikul-unveils-four-legged-agnibaan-hop-demonstrator-for-2027-tests.jpg",
+    "imageCredit": "NASA",
+    "imageCreditUrl": "https://images.nasa.gov/details/GRC-2017-C-01444"
+  },
+  {
+    "slug": "uae-air-defenses-intercept-missiles-as-debris-kills-one-in-dubai",
+    "title": "UAE Air Defenses Intercept Missiles as Debris Kills One in Dubai",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T08:26:00Z",
+    "updatedAt": "2027-01-02T08:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "UAE",
+      "Air Defense",
+      "Missile Defense",
+      "THAAD",
+      "Patriot",
+      "Iran",
+      "Dubai",
+      "Abu Dhabi"
+    ],
+    "excerpt": "UAE air defense batteries intercepted incoming missile threats early Jan. 2, 2027, as falling debris killed one person in Dubai and injured 13 across Dubai and Abu Dhabi.",
+    "keyTakeaways": [
+      "UAE air defense systems engaged incoming missile threats early Jan. 2, 2027, following renewed U.S. and Israeli airstrikes on Iran.",
+      "Dubai Media Office confirmed interception debris falling on a building in Nad Al Sheba killed one Indian national and injured 12 others across Indian, Nepalese, and Pakistani nationalities.",
+      "Abu Dhabi Media Office reported minor damage and one minor injury in Sweihan, while the UAE General Civil Aviation Authority activated operational response plans delaying and rerouting flights."
+    ],
+    "body": [
+      "United Arab Emirates air defense batteries engaged and intercepted incoming missile threats early Saturday, Jan. 2, 2027, according to statements from the UAE Ministry of Defence, the National Emergency Crisis and Disaster Management Authority (NCEMA), and the Kuwait News Agency (KUNA). The engagements followed renewed U.S. and Israeli military strikes against Iranian targets, including a U.S. Air Force GBU-43 MOAB strike on an IRGC outpost.",
+      "While UAE authorities stated that air defense units successfully intercepted the aerial threats, falling debris caused casualties in both Dubai and Abu Dhabi. Dubai Media Office announced on X, as carried by ARN News Centre, that debris from an interception struck a building in the Nad Al Sheba district, killing one Indian national and injuring 12 others comprising Indian, Nepalese, and Pakistani nationals.",
+      "In Abu Dhabi, the Abu Dhabi Media Office confirmed that fragments from an intercepted threat fell onto a company-owned administrative building in the Sweihan area. Authorities reported minor material damage and one minor injury to a Nepali national at the Sweihan site.",
+      "Emergency mobile alerts instructed residents across Dubai and Abu Dhabi to shelter in place as loud interception booms echoed over urban areas. The UAE Ministry of Defence affirmed that its armed forces remain on full alert to protect national sovereignty and security, while the Ministry of Interior warned residents against photographing or sharing video of interception operations or debris sites.",
+      "Commercial aviation across the Gulf also felt the immediate operational impact. The UAE General Civil Aviation Authority (GCAA) announced that it activated operational response plans to maintain air traffic safety amid the regional escalation, delaying, postponing, or rerouting selected flights and advising passengers to confirm schedules with airlines before traveling to airports.",
+      "The UAE operates one of the Middle East's densest integrated air and missile defense networks, pairing U.S.-built Terminal High Altitude Area Defense (THAAD) batteries from Lockheed Martin with lower-tier Raytheon Patriot launchers. Readers tracking U.S. missile defense contractors and production backlogs can review prime financial filings on our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Official UAE Jan. 2, 2027 Missile Interception and Debris Summary",
+          "headers": [
+            "Location / Agency",
+            "Official Authority",
+            "Reported Impact / Action"
+          ],
+          "rows": [
+            [
+              "Nad Al Sheba, Dubai",
+              "Dubai Media Office",
+              "Interception debris struck a building; 1 Indian national killed, 12 injured (Indian, Nepalese, Pakistani nationals)"
+            ],
+            [
+              "Sweihan, Abu Dhabi",
+              "Abu Dhabi Media Office",
+              "Interception debris hit a company administrative building; minor material damage, 1 Nepali national with minor injury"
+            ],
+            [
+              "National Airspace",
+              "General Civil Aviation Authority (GCAA)",
+              "Activated operational response plans; selected flights delayed, postponed, or rerouted"
+            ],
+            [
+              "National Defense Alert",
+              "UAE Ministry of Defence & NCEMA",
+              "Confirmed missile threat interceptions; shelter-in-place alerts issued; filming interceptions prohibited"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Abu Dhabi authorities have responded to an incident caused by falling debris on a company-owned administrative building in the Sweihan area, following the successful interception by air defence systems. The incident resulted in minor material damage, and one minor injury to a Nepali national.",
+          "attribution": "Abu Dhabi Media Office",
+          "role": "Official Statement via X (Jan. 2, 2027, reported by ARN News Centre)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Jan. 2, 2027 UAE Air Defense Activation Sequence",
+          "items": [
+            {
+              "date": "Early Jan. 2",
+              "title": "NCEMA and MoD missile threat alerts",
+              "detail": "UAE air defenses detect and engage incoming missile threats; NCEMA issues mobile shelter-in-place alerts."
+            },
+            {
+              "date": "Jan. 2 (10:25 GST)",
+              "title": "Sweihan debris response confirmed",
+              "detail": "Abu Dhabi Media Office confirms minor damage and one minor injury after interception fragments hit a building in Sweihan."
+            },
+            {
+              "date": "Jan. 2 Morning",
+              "title": "Nad Al Sheba casualty update",
+              "detail": "Dubai Media Office confirms one fatality and 12 injuries from falling interception debris in Nad Al Sheba."
+            },
+            {
+              "date": "Jan. 2 (11:14 GST)",
+              "title": "GCAA airspace response plan",
+              "detail": "Civil aviation regulator activates operational plans, delaying and rerouting flights across UAE airspace."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ARN News Centre: One dead, 12 injured in fallen debris incident in Dubai's Nad Al Sheba (Jan. 2, 2027)",
+        "url": "https://www.arnnewscentre.ae/news/uae/one-dead-2-injured-in-fallen-debris-incident-in-dubais-nad-al-sheba/"
+      },
+      {
+        "label": "ARN News Centre: One injured in debris incident at Abu Dhabi's Sweihan (Jan. 2, 2027)",
+        "url": "https://www.arnnewscentre.ae/news/uae/one-injured-in-debris-incident-at-abu-dhabis-sweihan/"
+      },
+      {
+        "label": "ARN News Centre: GCAA activates operational response plan to maintain air traffic safety (Jan. 2, 2027)",
+        "url": "https://www.arnnewscentre.ae/news/uae/gcaa-activates-operational-response-plan-to-maintain-air-traffic-safety/"
+      },
+      {
+        "label": "Emirates 24|7: UAE air defences deal with missile threat, MoD affirms readiness (Jan. 2, 2027)",
+        "url": "https://www.emirates247.com/uae/uae-air-defences-detect-missile-threat-ncema-says-urging-residents-to-remain-in-a-safe-location/9485"
+      },
+      {
+        "label": "Kuwait News Agency (KUNA): UAE air defenses detect missile threat targeting country (Jan. 2, 2027)",
+        "url": "https://www.kuna.net.kw/en/News?newsId=3365332"
+      }
+    ],
+    "image": "/images/uae-air-defenses-intercept-missiles-as-debris-kills-one-in-dubai.jpg",
+    "imageAlt": "U.S. Army Terminal High Altitude Area Defense (THAAD) interceptor launching during a missile defense test",
+    "imageCredit": "U.S. Army / Missile Defense Agency (Public Domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_first_of_two_Terminal_High_Altitude_Area_Defense_(THAAD)_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg"
+  },
+  {
+    "slug": "tu-wien-students-win-100000-spacex-bounty-for-starlink-root-exploit",
+    "title": "TU Wien Students Win $100,000 SpaceX Bounty for Starlink Root Exploit",
+    "category": "Satellites & Orbital Ops",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T08:25:00Z",
+    "updatedAt": "2027-01-02T08:25:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "SpaceX",
+      "Starlink",
+      "Cybersecurity",
+      "Bug Bounty",
+      "CVE-2026-90478",
+      "TU Wien",
+      "Satcom"
+    ],
+    "excerpt": "Two TU Wien students disclosed a software-only root exploit chain against Starlink dishes at 40C3, earning SpaceX's maximum $100,000 hardware bounty after a same-day patch.",
+    "keyTakeaways": [
+      "TU Wien students Georg Felber and Johannes Berndorfer (research group Gerfalk) presented the first remote full-chain root exploit against the Starlink User Terminal at 40C3 in Hamburg on Dec. 27, 2026.",
+      "The chain pairs a stack overflow in SpaceX's internal sxtftpd service (CVE-2026-90478) with Linux kernel flaw CVE-2025-40364 to bypass AppArmor sandboxing over a direct local network link.",
+      "SpaceX patched the flaw on March 1, 2026, the same day it was privately reported, via firmware 2026.02.25 and paid the pair its top $100,000 hardware bug bounty tier."
+    ],
+    "body": [
+      "Two Vienna University of Technology (TU Wien) students earned a $100,000 bug bounty from SpaceX after demonstrating the first software-only full-chain root exploit against the Starlink User Terminal, according to disclosures from TU Wien and the pair's research group, Gerfalk. Georg Felber and Johannes Berndorfer presented their findings on Dec. 27, 2026, at the 40th Chaos Communication Congress (40C3) in Hamburg.",
+      "Unlike earlier Starlink terminal compromises, such as a 2022 voltage-glitching attack that required physically opening the dish and attaching a custom chip, the TU Wien exploit requires no hardware tampering. An attacker needs only direct local network access to the user terminal, either over an Ethernet cable or through a Starlink router configured in bypass mode. The attack cannot be launched directly across the public internet against an unexposed dish.",
+      "In their technical brief, the researchers detailed a two-stage software chain that bypasses SpaceX's Secure Boot, restricted service surface, and AppArmor confinement. First, a stack-based memory corruption flaw tracked as CVE-2026-90478 in SpaceX's proprietary sxtftpd daemon gives an attacker remote code execution inside an AppArmor sandbox. The pair then adapted a known Linux kernel vulnerability, CVE-2025-40364, to escape the sandbox and obtain full root privileges on the terminal.",
+      "The research began as a European Space Agency teaching project in which Felber built satellite hacking exercises for students, later evolving into a bachelor thesis supervised by TU Wien Cybersecurity Center assistant professor Marco Squarcina. Felber and Berndorfer purchased two second-hand Starlink dishes in Austria to analyze the terminal, which relies on mutual TLS with hardware-backed client credentials as the primary security boundary into the Starlink constellation.",
+      "Following responsible disclosure norms, the students privately reported the chain to SpaceX on March 1, 2026. SpaceX shipped a fix the same day in firmware version 2026.02.25, paid $100,000 under its Bugcrowd hardware vulnerability reward program, supplied dedicated researcher hardware, and invited both students to Redmond, Washington, in late August 2026 to brief Starlink software engineers.",
+      "SpaceX's same-day patch turnaround underscores how tightly satellite broadband operators guard user-terminal firmware as commercial constellations carry growing civilian, enterprise, and military traffic. Readers tracking orbital constellations and active station telemetry can explore live orbital data on our Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Starlink User Terminal Full-Chain Root Exploit (Gerfalk / TU Wien)",
+          "headers": [
+            "Stage",
+            "Component / Identifier",
+            "Technical Role",
+            "Mitigation Status"
+          ],
+          "rows": [
+            [
+              "1. Access Vector",
+              "Local Ethernet / Router Bypass Mode",
+              "Direct local network reachability to the Starlink dish; not exploitable from public internet",
+              "Network boundary prerequisite"
+            ],
+            [
+              "2. Initial RCE",
+              "sxtftpd (CVE-2026-90478)",
+              "Stack overflow in SpaceX file-transfer daemon grants sandboxed code execution",
+              "Patched March 1, 2026 (firmware 2026.02.25)"
+            ],
+            [
+              "3. Sandbox Escape",
+              "Linux Kernel (CVE-2025-40364)",
+              "Kernel exploit bypasses AppArmor confinement around sxtftpd",
+              "Mitigated alongside terminal firmware update"
+            ],
+            [
+              "4. Outcome",
+              "Full Root Control",
+              "Administrative access to terminal OS without physical dish disassembly",
+              "$100,000 SpaceX Bugcrowd max hardware payout"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Disclosure, Patch, and Presentation Timeline",
+          "items": [
+            {
+              "date": "March 1, 2026",
+              "title": "Private report and same-day patch",
+              "detail": "Felber and Berndorfer report CVE-2026-90478 to SpaceX; firmware 2026.02.25 ships the same day."
+            },
+            {
+              "date": "Late Aug. 2026",
+              "title": "Redmond engineering briefing",
+              "detail": "SpaceX invites both TU Wien students to Redmond, Washington, to present findings to Starlink engineers."
+            },
+            {
+              "date": "Dec. 27, 2026",
+              "title": "40C3 Hamburg disclosure",
+              "detail": "Researchers deliver 'A SpaceX Odyssey: Hacking the Starlink User Terminal' at 40C3 and publish Gerfalk brief."
+            },
+            {
+              "date": "Jan. 2, 2027",
+              "title": "Wider industry roundup",
+              "detail": "SecurityWeek and European tech outlets highlight the $100,000 payout and same-day patch turnaround."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "They fixed it the very same day. That's not normal. Colleagues of ours have reported flaws to other companies, and those flaws stayed open for months.",
+          "attribution": "Johannes Berndorfer",
+          "role": "Security Researcher, TU Wien and Gerfalk (via TU Wien press release)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TU Wien: Starlink hacked, students take full control of the satellite dish (Dec. 27, 2026)",
+        "url": "https://www.tuwien.at/en/tu-wien/news/news-articles/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne"
+      },
+      {
+        "label": "Gerfalk Technical Brief: Hacking the Starlink User Terminal (Dec. 27, 2026)",
+        "url": "https://gerfalk.com/briefs/hacking-the-starlink-user-terminal/"
+      },
+      {
+        "label": "The Next Web: SpaceX paid 2 students $100,000 for a Starlink flaw it fixed in a day (Dec. 28, 2026)",
+        "url": "https://thenextweb.com/news/starlink-dish-hack-tu-wien-students-spacex-bounty"
+      },
+      {
+        "label": "SecurityWeek: $100K Starlink hack roundup (Jan. 2027)",
+        "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+      }
+    ],
+    "imageAlt": "Satellite communications ground station antenna dish at NASA's Deep Space Network (file photo)",
+    "image": "/images/tu-wien-students-win-100000-spacex-bounty-for-starlink-root-exploit.jpg",
+    "imageCredit": "NASA/JPL-Caltech",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA25136"
+  },
+  {
     "slug": "us-spy-chiefs-detail-cuba-drone-program-to-congress-after-strikes",
     "title": "Four U.S. Spy Chiefs Detail Cuba Drone Program to Congress After Strikes",
     "category": "Defense Programs & Contracts",
