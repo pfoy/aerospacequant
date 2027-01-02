@@ -1,5 +1,264 @@
 [
   {
+    "slug": "surge-marine-schedules-january-tests-for-whiplash-loitering-uuv",
+    "title": "Surge Marine Schedules January Tests for 45-Knot Whiplash Undersea Drone",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T11:31:00Z",
+    "updatedAt": "2027-01-02T11:31:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Surge Marine",
+      "Whiplash UUV",
+      "Unmanned Underwater Vehicle",
+      "Naval Defense",
+      "Loitering Munition",
+      "Netherlands"
+    ],
+    "excerpt": "Dutch startup Surge Marine will begin immersion trials in January 2027 for its 700-kg Whiplash loitering UUV, engineered for four-week endurance and 45-knot terminal attacks.",
+    "keyTakeaways": [
+      "Dutch marine defense startup Surge Marine BV plans first immersion tests in January 2027 for its 4.55-meter, 700-kilogram Whiplash loitering unmanned underwater vehicle, Naval News reported Jan. 2.",
+      "Whiplash is designed to loiter on station for up to four weeks at depths down to 100 meters, then sprint at 45 knots out to 10 kilometers under mandatory man-in-the-loop strike authorization.",
+      "Following March 2027 trials of its surface-tipping satcom buoy maneuver, Surge Marine targets full vehicle sea acceptance testing in July and August 2027."
+    ],
+    "body": [
+      "Dutch defense technology startup Surge Marine BV plans to begin first on-water immersion trials in January 2027 for Whiplash, a modular unmanned underwater vehicle (UUV) designed to combine month-long seabed surveillance with torpedo-speed strike capability, Naval News reported on Jan. 2, 2027. Development of the system started in February 2026, and a full-scale model was shown at the NEDS 2026 naval exhibition in Rotterdam on Nov. 19, 2026.",
+      "Measuring 4.55 meters in length, 480 millimeters in diameter, and 700 kilograms in weight, Whiplash uses a modular composite hull with interchangeable sections and a configurable payload bay. Propulsion is all-electric, pairing a custom high-density lithium-ion battery with twin axial-flux motors driving an in-house waterjet based on the AJ245 unit, while forward and aft trim tanks manage vehicle orientation.",
+      "Surge Marine engineered the baseline V1 variant around four mission profiles: persistent picket duty lasting up to four weeks using active sonar and electric-field sensors; sea denial and strike at speeds up to 45 knots over a 10-kilometer engagement range; covert protection of port approaches and subsea critical infrastructure; and swarm engagements in which multiple drones converge inside a 10-kilometer ring over a fiber-optic and mesh relay. The vehicle typically transits at 35 meters depth and is rated down to 100 meters, with navigation combining an inertial measurement unit, fiber-optic gyro, GNSS receiver, and sonar inputs.",
+      "To receive external intelligence, surveillance, and reconnaissance (ISR) cueing without exposing the entire hull, Whiplash tilts vertically in a tipping maneuver so its nose section can release a tethered surface buoy carrying a satellite communications link. Surge Marine specifies that man-in-the-loop release authority is mandatory before the vehicle transitions from loitering into a strike run.",
+      "Speaking to Naval News, Surge Marine co-founder, managing director, and chief strategy officer Luca Di Giovanni said propulsion and battery testing is already underway ahead of January immersion trials, followed by tipping maneuver tests in March 2027 and full sea acceptance trials in July and August 2027. The company is currently identifying a maritime test range to verify top speed and operational performance.",
+      "Surge Marine has identified unmanned surface vehicles, a standard 20-foot ISO container launch module, and its own 11.85-meter Long-Range Autonomous Semi-Submersible (LRASS) mothership as deployment platforms for Whiplash. Readers tracking naval autonomy programs and prime defense budgets can browse the AerospaceQuant Defense tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Surge Marine Whiplash V1 Modular UUV Specifications",
+          "headers": [
+            "Parameter",
+            "Specification",
+            "Operational Detail"
+          ],
+          "rows": [
+            [
+              "Dimensions & Mass",
+              "4.55 m length, 480 mm diameter, 700 kg",
+              "Modular composite hull with configurable payload bay"
+            ],
+            [
+              "Endurance & Depth",
+              "Up to 4 weeks loiter; 35 m transit, 100 m max",
+              "Active sonar and electric-field sensors for persistent picket"
+            ],
+            [
+              "Strike Performance",
+              "45-knot attack speed out to 10 km range",
+              "Mandatory man-in-the-loop release authority"
+            ],
+            [
+              "Propulsion",
+              "All-electric Li-ion, twin axial-flux motors, AJ245-based waterjet",
+              "Forward and aft trim tanks for vertical tipping maneuver"
+            ],
+            [
+              "Deployment Platforms",
+              "USVs, 11.85 m LRASS semi-submersible, 20-ft ISO container",
+              "Nose-deployed tethered buoy provides above-water satcom link"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We then plan to test the tipping manoeuvre in March, to be followed by vehicle sea acceptance tests to run in July-August. We are currently looking for a suitable range to verify speed and operational performance.",
+          "attribution": "Luca Di Giovanni",
+          "role": "Co-Founder, Managing Director & Chief Strategy Officer, Surge Marine BV (via Naval News)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Whiplash 2026-2027 Development and Test Milestones",
+          "items": [
+            {
+              "date": "Feb. 2026",
+              "title": "Program development begins",
+              "detail": "Surge Marine BV initiates modular composite-hull loitering UUV design."
+            },
+            {
+              "date": "Nov. 19, 2026",
+              "title": "NEDS 2026 full-scale unveil",
+              "detail": "Full-scale Whiplash model exhibited in Rotterdam alongside propulsion and battery test campaign."
+            },
+            {
+              "date": "Jan. 2027",
+              "title": "First immersion testing",
+              "detail": "Initial on-water immersion trials begin for baseline V1 vehicle."
+            },
+            {
+              "date": "March 2027",
+              "title": "Tipping maneuver trials",
+              "detail": "Tests validate vertical trim shift and tethered satcom buoy deployment."
+            },
+            {
+              "date": "July-Aug. 2027",
+              "title": "Sea acceptance tests",
+              "detail": "Full-vehicle range trials verify 45-knot speed and operational performance."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Naval News: Surge Marine Reveals Whiplash Loitering UUV Concept (Jan. 2, 2027)",
+        "url": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/"
+      }
+    ],
+    "imageAlt": "Illustration: dark matte-gray modular autonomous unmanned underwater vehicle gliding beneath choppy North Sea waters with a tethered communications buoy rising toward the surface (editorial illustration)",
+    "image": "/images/surge-marine-schedules-january-tests-for-whiplash-loitering-uuv-ai.jpg",
+    "imageCredit": "Image: AI-generated illustration (Google Gemini) for AerospaceQuant"
+  },
+  {
+    "slug": "isro-opens-xposat-third-observation-cycle-for-global-astronomers",
+    "title": "ISRO Opens XPoSat Third Cycle With 30% Time for Global Astronomers",
+    "category": "Satellites & Orbital Ops",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T11:30:00Z",
+    "updatedAt": "2027-01-02T11:30:00Z",
+    "author": "AerospaceQuant Orbit Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "ISRO",
+      "XPoSat",
+      "XSPECT",
+      "Space Science",
+      "X-Ray Astronomy",
+      "India Space"
+    ],
+    "excerpt": "ISRO opened its third Announcement of Opportunity for XPoSat on Jan. 1, reserving 60% of April-September 2027 XSPECT time for Indian researchers and 30% for global teams.",
+    "keyTakeaways": [
+      "ISRO's Science Programme Office opened the third Announcement of Opportunity (AO-03) for the X-ray Polarimeter Satellite (XPoSat) on Jan. 1, 2027, with proposals due Jan. 31, 2027.",
+      "Observing time for the April to September 2027 cycle is split 60% for Indian Principal Investigators, 30% for international and NRI researchers, and 10% for Target of Opportunity and calibration runs.",
+      "Proposals are accepted solely for the XSPECT 0.8-15 keV spectroscopy and timing payload, while POLIX 8-30 keV polarimetry data will not be exclusively allocated to proposers in this cycle."
+    ],
+    "body": [
+      "On Jan. 1, 2027, the Indian Space Research Organisation (ISRO) released its third Announcement of Opportunity (AO-03) soliciting scientific observation proposals for the X-ray Polarimeter Satellite (XPoSat), marking the third anniversary of the observatory's Jan. 1, 2024 launch aboard PSLV-C58 from Satish Dhawan Space Centre in Sriharikota. Proposals are due by Jan. 31, 2027, for observations scheduled from April through September 2027.",
+      "Under the AO-03 guidelines published by ISRO's Science Programme Office in Bengaluru, 90% of total observing time is set aside for regular guest observer proposals: roughly 60% exclusively for Indian scientists at domestic universities, colleges, and research institutes, and roughly 30% for non-Indian researchers and Non-Resident Indians (NRIs) at foreign space agencies and academic institutions. The remaining 10% is reserved for Target of Opportunity (ToO) observations, open to both Indian and international proposers, and instrument calibration runs restricted to the payload team.",
+      "XPoSat operates in a 650-kilometer near-equatorial orbit at a 6-degree inclination and carries two scientific instruments: POLIX, which measures X-ray polarization between 8 and 30 keV, and XSPECT, which provides X-ray spectroscopy and timing across 0.8 to 15 keV. For the third AO cycle, ISRO is accepting proposals exclusively for XSPECT, noting in the announcement that any POLIX data will not be provided exclusively to proposers during this window.",
+      "Principal Investigators must register and submit proposals online through the XPoSat Proposal Processing System (XPPS) hosted by the Indian Space Science Data Centre (ISSDC), paired with target visibility plots generated using the web-based XPoViewer tool. All submissions will be graded for scientific merit and technical feasibility into Priority A, B, and C tiers by the XPoSat Time Allocation Committee (XTAC), which is constituted by ISRO's Chairman and Department of Space Secretary.",
+      "Completed observations are processed from raw telemetry into standard FITS-format Level-1 and Level-2 products by the XSPECT Payload Operation Centre at the Space Astronomy Group of ISRO's U R Rao Satellite Centre (URSC) in Bengaluru before archival at ISSDC. Principal Investigators hold exclusive data rights for a six-month proprietary period starting from Level-1 data availability, after which datasets enter the global ISSDC public archive; ToO observations are processed immediately and carry no proprietary hold.",
+      "XPoSat operates in a pre-planned scheduling mode, meaning investigators specify target parameters in advance rather than commanding the spacecraft in real time. Readers can track active orbital observatories and low-Earth station parameters in the AerospaceQuant Satellites tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "XPoSat Third AO Cycle Observing Time Allocation (April-Sept. 2027)",
+          "categories": [
+            "Indian Principal Investigators",
+            "International & NRI Proposers",
+            "Target of Opportunity & Calibration"
+          ],
+          "series": [
+            {
+              "name": "Share of Observing Time",
+              "data": [
+                60,
+                30,
+                10
+              ]
+            }
+          ],
+          "y_axis_format": "{v}%",
+          "footnote": "Source: ISRO Science Programme Office, XPoSat Announcement of Opportunity Third Cycle (Jan. 1, 2027). Calibration time within the 10% block is restricted to the payload team."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "ISRO XPoSat Spacecraft and Third AO Cycle Parameters",
+          "headers": [
+            "Parameter",
+            "Specification",
+            "AO-03 Rule / Note"
+          ],
+          "rows": [
+            [
+              "Launch & Orbit",
+              "PSLV-C58 (Jan. 1, 2024); 650 km near-equatorial, 6-deg inclination",
+              "Pre-planned scheduling mode; no real-time PI commanding"
+            ],
+            [
+              "XSPECT Payload",
+              "0.8-15 keV X-ray spectroscopy and timing",
+              "Sole payload open for AO-03 proposals"
+            ],
+            [
+              "POLIX Payload",
+              "8-30 keV medium X-ray polarimetry",
+              "No exclusive POLIX data allocated to AO-03 proposers"
+            ],
+            [
+              "Data Rights",
+              "Standard FITS Level-1 and Level-2 via ISSDC",
+              "6-month proprietary period for AO data; ToO public immediately"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "XPoSat Third AO Cycle Schedule",
+          "items": [
+            {
+              "date": "Jan. 1, 2027",
+              "title": "AO-03 announcement released",
+              "detail": "ISRO Science Programme Office opens XSPECT proposal window on XPoSat's third launch anniversary."
+            },
+            {
+              "date": "Jan. 31, 2027",
+              "title": "XPPS submission deadline",
+              "detail": "Indian and international Principal Investigators submit validated proposals and XPoViewer plots online."
+            },
+            {
+              "date": "April-Sept. 2027",
+              "title": "Third AO observing window",
+              "detail": "XTAC-approved Priority A, B, and C observations execute on XPoSat."
+            },
+            {
+              "date": "+6 Months",
+              "title": "ISSDC public archive release",
+              "detail": "Proprietary period ends six months after Level-1 data delivery to Principal Investigators."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ISRO: XPoSat Mission Third AO Cycle Announcement (Jan. 1, 2027)",
+        "url": "https://www.isro.gov.in/XPoSat_Mission_soliciting_proposals_for_the_third_AO_cycle_observations.html"
+      },
+      {
+        "label": "ISRO Science Programme Office: XPoSat Third AO Cycle Guidelines PDF (Jan. 2027)",
+        "url": "https://www.isro.gov.in/media_isro/pdf/XPOSAT_A03_01012027.pdf"
+      },
+      {
+        "label": "Indian Space Science Data Centre (ISSDC): XPoSat Data & Tools Portal",
+        "url": "https://www.issdc.gov.in/xposat.html"
+      }
+    ],
+    "imageAlt": "NASA multi-wavelength X-ray and optical view of active galactic nucleus IC 3639 (NASA/JPL-Caltech file image)",
+    "image": "/images/isro-opens-xposat-third-observation-cycle-for-global-astronomers.jpg",
+    "imageCredit": "NASA/JPL-Caltech/ESO/STScI",
+    "imageCreditUrl": "https://images.nasa.gov/details/PIA21087"
+  },
+  {
     "slug": "agnikul-unveils-four-legged-agnibaan-hop-demonstrator-for-2027-tests",
     "title": "Agnikul Unveils Four-Legged Agnibaan Hop Demonstrator for 2027 Tests",
     "category": "Launch & Exploration",
