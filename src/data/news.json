@@ -1,5 +1,343 @@
 [
   {
+    "slug": "palantir-wins-926m-us-army-ngc2-command-software-order",
+    "title": "Palantir Wins Up to $926.1M U.S. Army NGC2 Command Software Order",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T14:27:00Z",
+    "updatedAt": "2027-01-02T14:27:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "image": "/images/palantir-wins-926m-us-army-ngc2-command-software-order-ai.jpg",
+    "imageAlt": "Darkened military command operations room with a wide curved terrain display showing topographic contours and network arcs",
+    "imageCredit": "AerospaceQuant illustration",
+    "tags": [
+      "Palantir",
+      "U.S. Army",
+      "NGC2",
+      "Command and Control",
+      "Defense Software",
+      "USAspending"
+    ],
+    "excerpt": "Federal records show the U.S. Army issued Palantir a firm-fixed-price delivery order worth up to $926.1M through 2031 for NGC2 command software.",
+    "keyTakeaways": [
+      "U.S. Army Contracting Command issued Palantir USG Inc. delivery order W9128Z27FA002 with a $926.15M base-and-all-options ceiling through Sept. 30, 2031, USAspending records show.",
+      "The firm-fixed-price order funds software-as-a-service product delivery for Next Generation Command and Control (NGC2), with $45.46M in exercised base options and $9.30M obligated to date.",
+      "At full ceiling value, the single task order equals roughly 20.7% of Palantir's $4.48B FY2025 total revenue, according to AerospaceQuant's calculation from SEC EDGAR 10-K filings."
+    ],
+    "body": [
+      "Newly surfaced federal procurement records show the U.S. Army has awarded Palantir USG Inc. a delivery order worth up to $926.15 million to deliver software for Next Generation Command and Control (NGC2), the service's artificial intelligence-backed architecture for connecting sensors, commanders, and weapons across a shared battlespace picture. The award record, published on USAspending.gov following the Pentagon's 90-day contract reporting lag and highlighted by The Defense Post on Jan. 2, 2027, details a five-year ordering horizon running through Sept. 30, 2031.",
+      "Cataloged under award ID W9128Z27FA002, the firm-fixed-price delivery order was issued on Oct. 2, 2026, by Army Contracting Command at Aberdeen Proving Ground (W6QK ACC-APG CONTR CTR) on behalf of Program Executive Office Command, Control, Communications and Network (W6DR PEO C3N). The order sits beneath Palantir's parent Army enterprise agreement (W519TC25D0039) and was issued without separate competition under that vehicle, with work listed under software-as-a-service product code DA10 and custom computer programming NAICS 541511 in Palo Alto, California.",
+      "Federal spending data break the award into three distinct funding tiers rather than an immediate lump-sum payout. While the base-and-all-options ceiling reaches $926,146,013.96, the base-and-exercised-options value currently stands at $45,464,919.27, and total obligated funds logged to date equal $9,300,000.00. The initial performance period began Oct. 1, 2026, and runs through March 31, 2027, giving the Army an early six-month runway before exercising subsequent annual options.",
+      "The record underscores how large a financial footprint Palantir holds inside NGC2, a flagship Army modernization effort where Anduril Industries also holds a high-profile integration role. By linking tactical sensors, battlefield data layers, and fires networks under one cloud-to-edge software baseline, NGC2 is intended to let brigade and division staffs compress targeting and maneuver timelines.",
+      "Measured against Palantir's corporate scale, the order represents a material multi-year backlog opportunity if the Army exercises its options. Based on SEC EDGAR 10-K filings tracked in AerospaceQuant's Defense Primes dataset as of Jan. 2, 2027, Palantir generated $4.48 billion in FY2025 revenue and $1.63 billion in net income, placing the $926.15 million NGC2 ceiling at roughly 20.7% of a full year of company revenue (AerospaceQuant's calculation). Readers can compare Palantir's margins and revenue scale against 11 other listed contractors on the Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "U.S. Army NGC2 Delivery Order Summary (USAspending.gov)",
+          "headers": [
+            "Field",
+            "Award Detail"
+          ],
+          "rows": [
+            [
+              "Award / Parent ID",
+              "W9128Z27FA002 (under W519TC25D0039)"
+            ],
+            [
+              "Recipient",
+              "Palantir USG Inc. (Palo Alto, CA)"
+            ],
+            [
+              "Ceiling / Exercised / Obligated",
+              "$926.15M / $45.46M / $9.30M"
+            ],
+            [
+              "Pricing & Type",
+              "Firm-fixed-price delivery order (SaaS, PSC DA10)"
+            ],
+            [
+              "Offices",
+              "ACC-APG (awarding); PEO C3N (funding)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Palantir Army NGC2 Order Funding Tiers ($M)",
+          "categories": [
+            "Base + All Options Ceiling",
+            "Base + Exercised Options",
+            "Obligated to Date"
+          ],
+          "series": [
+            {
+              "name": "USD Millions",
+              "data": [
+                926.15,
+                45.46,
+                9.3
+              ]
+            }
+          ],
+          "y_axis_format": "${v}M",
+          "footnote": "Source: USAspending.gov award CONT_AWD_W9128Z27FA002_9700_W519TC25D0039_9700, signed Oct. 2, 2026; queried Jan. 2, 2027."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "NGC2 Delivery Order W9128Z27FA002 Timeline",
+          "items": [
+            {
+              "date": "Oct 1, 2026",
+              "title": "Period of performance start",
+              "detail": "Initial base period opens for NGC2 software product delivery under PEO C3N."
+            },
+            {
+              "date": "Oct 2, 2026",
+              "title": "Delivery order signed",
+              "detail": "ACC-APG executes W9128Z27FA002 with $45.46M exercised base and $9.30M obligated."
+            },
+            {
+              "date": "Jan 2, 2027",
+              "title": "Public federal record disclosure",
+              "detail": "Award ceiling of $926.15M surfaces in USAspending records after the DoD 90-day reporting lag."
+            },
+            {
+              "date": "Mar 31, 2027",
+              "title": "Current base period end",
+              "detail": "End of the initial six-month performance window prior to follow-on option exercises."
+            },
+            {
+              "date": "Sep 30, 2031",
+              "title": "Potential full-option completion",
+              "detail": "Maximum ordering end date if all options up to $926.15M are exercised."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "USAspending.gov Award W9128Z27FA002 (Palantir USG Inc.)",
+        "url": "https://www.usaspending.gov/award/CONT_AWD_W9128Z27FA002_9700_W519TC25D0039_9700"
+      },
+      {
+        "label": "The Defense Post (Jan. 2, 2027)",
+        "url": "https://thedefensepost.com/2027/01/02/palantirs-army-command-software-order-could-reach-926m-records-show/"
+      }
+    ]
+  },
+  {
+    "slug": "anduril-acquires-4753-acres-in-arizona-for-46-5m-at-state-auction",
+    "title": "Anduril Acquires 4,753 Acres in Arizona for $46.5M at State Auction",
+    "category": "Space Business & Policy",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T14:26:00Z",
+    "updatedAt": "2027-01-02T14:26:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "image": "/images/anduril-acquires-4753-acres-in-arizona-for-46-5m-at-state-auction-ai.jpg",
+    "imageAlt": "Aerial view of flat central Arizona desert land bisected by a straight highway toward distant desert mountains at golden hour",
+    "imageCredit": "AerospaceQuant illustration",
+    "tags": [
+      "Anduril Industries",
+      "Arizona",
+      "Pinal County",
+      "Defense Manufacturing",
+      "Land Acquisition",
+      "Project Paperclip"
+    ],
+    "excerpt": "An Arizona State Land Department tax filing identified Anduril Industries as the buyer behind Hadrurus Properties LLC's $46.5M purchase of 4,753 acres in Pinal County.",
+    "keyTakeaways": [
+      "A tax document filed with the Arizona State Land Department identified Anduril Industries as the buyer behind Hadrurus Properties LLC, Phoenix Business Journal reported via KTAR on Jan. 2, 2027.",
+      "Hadrurus Properties LLC was the sole bidder at the Dec. 22, 2026 state auction in Florence, Arizona, acquiring 4,753 industrially rezoned acres for $46.5M, or about $9,783 per acre.",
+      "The Pinal County tract sits east of San Tan Valley along State Route 79 and is linked to a defense-related development known as Project Paperclip."
+    ],
+    "body": [
+      "California-based defense technology company Anduril Industries is the buyer behind a $46.5 million state land auction purchase of 4,753 acres in Pinal County, Arizona, Phoenix Business Journal reported via KTAR News 92.3 FM on Jan. 2, 2027, citing a tax document filed with the Arizona State Land Department (ASLD). The filing lifts the veil on Hadrurus Properties LLC, the entity that acquired the tract on Dec. 22, 2026, after requesting confidentiality at the sale.",
+      "At the Dec. 22 auction held at the Historic Pinal County Courthouse in Florence, Arizona, Hadrurus Properties LLC stood as the sole and winning bidder with its opening offer of $46.5 million, according to The Daily Tract and Phoenix Business Journal reporting. The purchase price works out to roughly $9,783 per acre (AerospaceQuant's calculation) for state-owned land that had recently been rezoned for industrial uses.",
+      "The 4,753-acre site sits just east of San Tan Valley, about two miles south of U.S. Route 60 and bisected by State Route 79. Local reporting tied the parcel to a defense-related development referred to as Project Paperclip. Jordan Rose, founder and president of Scottsdale-based Rose Law Group, represented Hadrurus Properties LLC at the December auction and told reporters at the time that the underlying company had asked to keep its identity confidential.",
+      "Anduril has not publicly detailed what manufacturing, testing, or propulsion facilities it plans to build on the Pinal County land. The acquisition adds a major Southwest industrial footprint alongside the company's rapid capital buildout elsewhere in the United States, following its $5 billion funding round at a $61 billion valuation in May 2026.",
+      "Across its broader hardware roadmap, Anduril is expanding production capacity for autonomous aircraft, maritime systems, and solid rocket motors. The company recently began demolition at its $3.7 billion Arsenal-2 submarine yard in Maryland and has positioned its Arsenal-1 facility in Ohio for scaled YFQ-44A Fury uncrewed fighter production in 2027. Readers can track defense industrial base spending and prime financials on the Defense Primes dashboard."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Anduril Pinal County Land Auction Profile",
+          "headers": [
+            "Parameter",
+            "Verified Detail"
+          ],
+          "rows": [
+            [
+              "Identified Buyer",
+              "Anduril Industries (via Hadrurus Properties LLC)"
+            ],
+            [
+              "Purchase Price",
+              "$46.5 million (sole bid; ~$9,783 per acre)"
+            ],
+            [
+              "Parcel Size & Zoning",
+              "4,753 acres; rezoned for industrial use"
+            ],
+            [
+              "Site Location",
+              "East of San Tan Valley, 2 mi south of U.S. 60, along SR 79"
+            ],
+            [
+              "Auction Date & Seller",
+              "Dec. 22, 2026; Arizona State Land Department (Florence, AZ)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Pinal County Acquisition Timeline",
+          "items": [
+            {
+              "date": "May 2026",
+              "title": "Anduril raises $5B at $61B valuation",
+              "detail": "Defense-tech firm secures capital ahead of multi-state manufacturing expansion."
+            },
+            {
+              "date": "Dec 22, 2026",
+              "title": "ASLD auction in Florence, Arizona",
+              "detail": "Hadrurus Properties LLC wins 4,753 industrial-zoned acres as sole bidder at $46.5M."
+            },
+            {
+              "date": "Dec 28, 2026",
+              "title": "Project Paperclip details emerge",
+              "detail": "The Daily Tract and ABC15 tie the Florence courthouse sale to a defense-related development."
+            },
+            {
+              "date": "Jan 2, 2027",
+              "title": "ASLD tax filing names Anduril",
+              "detail": "Phoenix Business Journal and KTAR report tax records identifying Anduril behind Hadrurus Properties LLC."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "KTAR News / Phoenix Business Journal (Jan. 2, 2027)",
+        "url": "https://ktar.com/arizona-business/anduril-industries-buyer-4753-acres-pinal-county"
+      },
+      {
+        "label": "The Daily Tract (Dec. 28, 2026)",
+        "url": "https://www.dailytract.com/p/pinal-county-arizona-paperclip-4753-acres-46-5-million"
+      }
+    ]
+  },
+  {
+    "slug": "us-navy-strips-submarine-paint-with-shipboard-plasma-in-fleet-first",
+    "title": "U.S. Navy Strips Submarine Paint With Shipboard Plasma in Fleet First",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T14:25:00Z",
+    "updatedAt": "2027-01-02T14:25:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "image": "/images/us-navy-strips-submarine-paint-with-shipboard-plasma-in-fleet-first.jpg",
+    "imageAlt": "Ohio-class ballistic missile submarine USS Tennessee entering a covered U.S. Navy Trident Refit Facility dry dock",
+    "imageCredit": "U.S. Navy / Wikimedia Commons (Public Domain)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:The_Ohio-class_ballistic-missile_submarine_USS_Tennessee_(SSBN_734)_enters_the_Trident_Refit_Facility,_Kings_Bay,_Georgia,_dry_dock_for_an_extended_refit_period_(ERP)._(50908318361).jpg",
+    "tags": [
+      "U.S. Navy",
+      "NAVSEA",
+      "Trident Refit Facility-Bangor",
+      "Submarine Maintenance",
+      "Plasma Blasting",
+      "Ballistic Missile Submarines"
+    ],
+    "excerpt": "Trident Refit Facility-Bangor completed the U.S. Navy's first shipboard plasma blasting inside a submarine, stripping a diesel-engine subbase under NAVSEA approval.",
+    "keyTakeaways": [
+      "Trident Refit Facility-Bangor in Washington state completed the U.S. Navy's first shipboard use of plasma blasting inside a submarine, according to a Dec. 29 NAVSEA report covered Jan. 1 by Interesting Engineering and NextGen Defense.",
+      "Technicians used ionized gas under NAVSEA authorization and respirator controls to strip paint from a diesel-engine subbase so the engine manufacturer could replace mounts without mechanical metal damage.",
+      "The Bangor yard is now evaluating a tool-room checkout system so additional submarine maintenance shops can borrow plasma gear for precision aboard-ship work."
+    ],
+    "body": [
+      "The U.S. Navy has completed its first shipboard use of plasma blasting inside a submarine, clearing paint from a diesel-engine subbase at Trident Refit Facility-Bangor (TRFB) in Washington state, according to a Dec. 29, 2026 Naval Sea Systems Command (NAVSEA) article reported independently on Jan. 1, 2027, by Interesting Engineering and NextGen Defense. TRFB maintains the Navy's Pacific Fleet ballistic missile submarines, and the operation marked the first time NAVSEA authorized the ionized-gas coating removal method inside an enclosed submarine hull.",
+      "The maintenance job targeted the structural foundation beneath a submarine's diesel engine so the original equipment manufacturer could replace engine mounts. Traditional mechanical stripping tools such as handheld pneumatic needle guns generate intense vibration and noise, and the engine manufacturer had raised concerns that mechanical impact could mar the underlying metal or interfere with precision alignment measurements and critical layout markings.",
+      "Plasma blasting breaks down organic coatings using a tightly focused stream of ionized gas rather than abrasive grit or hammering steel needles. Because the beam acts on a micro-scale spot without mechanical force, technicians removed the paint while lowering the risk of substrate gouging. While the Navy did not name the specific submarine, the exact date of the job, or the equipment vendor, Interesting Engineering noted that Atmospheric Plasma Solutions previously received restricted NAVSEA approval in June 2023 for its PlasmaBlast PB7000M unit on surface ships, carriers, and submarines.",
+      "Bringing plasma technology aboard a submarine required years of safety evaluation after earlier fleet use on surface ships and aircraft carriers. Confined submarine interiors impose strict air-quality, particulate, and material-compatibility constraints. Under NAVSEA's authorization for the Bangor job, maintenance crews controlled gases and airborne particles using dedicated ventilation, exposure controls, and respirators.",
+      "TRFB is now assessing a tool-room checkout model so other shipyard work centers can borrow plasma blasting equipment for targeted, small-area jobs directly aboard submarines rather than unbolting and hauling components to shore workshops. Expanding shipboard precision tooling could trim maintenance turnaround times across the Navy's strategic submarine force while reducing crew exposure to needle-gun vibration and noise."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The area that it removes is very small, so imagine kind of like a crayon-tip-shaped profile for what you're actually stripping. You're not looking to do, say, an entire tank with this tool.",
+          "attribution": "Billy Albert",
+          "role": "Engineer, Trident Refit Facility-Bangor (TRFB)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Shipboard Plasma Blasting vs. Mechanical Needle Guns in Submarine Maintenance",
+          "headers": [
+            "Factor",
+            "Shipboard Plasma Blasting",
+            "Pneumatic Needle Guns"
+          ],
+          "rows": [
+            [
+              "Removal Mechanism",
+              "Focused ionized gas breaks down organic paint",
+              "Mechanical steel needles hammer coatings off"
+            ],
+            [
+              "Precision Profile",
+              "Micro-scale crayon-tip spot for delicate surfaces",
+              "Broad impact area with higher surface roughness"
+            ],
+            [
+              "Substrate & Markings",
+              "Lowers metal damage risk; preserves alignment marks",
+              "Risk of gouging base metal and marring measurements"
+            ],
+            [
+              "Enclosed-Hull Controls",
+              "NAVSEA authorization, ventilation, respirators",
+              "High noise, vibration, and particulate dust"
+            ],
+            [
+              "Best Fit",
+              "Targeted aboard-ship jobs (e.g., engine subbases)",
+              "General heavy mechanical chipping"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Interesting Engineering (Jan. 1, 2027)",
+        "url": "https://interestingengineering.com/military/navy-plasma-blasting-submarine-paint"
+      },
+      {
+        "label": "NextGen Defense (Jan. 1, 2027)",
+        "url": "https://nextgendefense.com/us-navy-strips-paint-inside-submarine-with-plasma-for-first-time/"
+      },
+      {
+        "label": "The Defense Post (Jan. 1, 2027)",
+        "url": "https://thedefensepost.com/2027/01/01/us-navy-strips-paint-inside-submarine-with-plasma-for-first-time/"
+      }
+    ]
+  },
+  {
     "slug": "surge-marine-schedules-january-tests-for-whiplash-loitering-uuv",
     "title": "Surge Marine Schedules January Tests for 45-Knot Whiplash Undersea Drone",
     "category": "Defense Programs & Contracts",
