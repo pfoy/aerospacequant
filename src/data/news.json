@@ -1,5 +1,348 @@
 [
   {
+    "slug": "us-air-force-drops-gbu-43-moab-in-joint-us-israel-strikes-on-iran",
+    "title": "U.S. Air Force Drops GBU-43 MOAB as Joint Iran Strikes Resume",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T02:45:00Z",
+    "updatedAt": "2027-01-02T02:45:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "U.S. Air Force",
+      "CENTCOM",
+      "GBU-43 MOAB",
+      "B-1B Lancer",
+      "Iran",
+      "Israel",
+      "Air Defense"
+    ],
+    "excerpt": "A U.S. Air Force MC-130 dropped a GBU-43 MOAB alongside U.S.-based B-1B bombers as American and Israeli forces resumed large-scale airstrikes on Iran.",
+    "keyTakeaways": [
+      "A U.S. Air Force MC-130 dropped a GBU-43 MOAB heavy air-blast bomb during Jan. 1 joint U.S.-Israeli airstrikes on Iran, with U.S.-based B-1B Lancer bombers also flying sorties.",
+      "U.S. Central Command confirmed ongoing major combat operations against Iran's IRGC, while Israel's Operation True Alliance targeted military commanders, missile launchers, air defenses, and nuclear sites.",
+      "Iran fired retaliatory missile salvos toward Israel, triggering dozens of interceptor launches over Tel Aviv and Ashkelon as incoming Democratic congressional leaders pledged binding legislation to halt the campaign."
+    ],
+    "body": [
+      "The United States and Israel resumed large-scale combat air operations against Iran on January 1, 2027, ending a months-long lull that had held since an April 2026 ceasefire. A U.S. Air Force MC-130 dropped a GBU-43 MOAB heavy air-blast bomb during the opening wave, a U.S. official told Air & Space Forces Magazine, while B-1B Lancer bombers flew strike sorties from the continental United States.",
+      "President Donald Trump announced the offensive on Truth Social, describing a missile, aerial, and drone campaign aimed at forcing Tehran to curb its nuclear program and end harassment of commercial shipping in the Strait of Hormuz. U.S. Central Command confirmed on X on January 2 that major combat operations against Iran's IRGC military force were ongoing and warned Iranian civilians to remain indoors and stay away from IRGC sites.",
+      "Israel designated its parallel campaign Operation True Alliance, with the Israel Defense Forces reporting that opening strikes hit military commanders, missile launch sites, and air defense systems across central and western Iran. Iranian state media reported explosions in Tehran, Mashhad, and Isfahan province, where the hardened Pickaxe Mountain nuclear site is located. Multiple news outlets reported that Israeli strikes in Mashhad targeted Iranian Supreme Leader Mojtaba Khamenei, though officials did not confirm the outcome.",
+      "Force posture shifts preceded the strikes across the theater. Multiple U.S. Air Force fighter squadrons rotated into the Middle East in recent weeks, while flight-tracking data cited by Air & Space Forces Magazine showed aerial refueling tankers departing Israel and Al Udeid Air Base in Qatar alongside U.S. warplanes operating from Prince Sultan Air Base in Saudi Arabia. The renewed offensive follows June 2025 B-2 Spirit and cruise missile strikes under Operation Midnight Hammer and the 40-day Operation Epic Fury air campaign that began February 28, 2026.",
+      "Tehran responded immediately with ballistic missile salvos toward Israel, where authorities declared a state of emergency and air defense batteries fired dozens of interceptors over Tel Aviv and Ashkelon. Trump warned that any Iranian retaliation against Gulf energy infrastructure would trigger strikes against Iran's own energy sector and economy.",
+      "The multi-day operation opens a sharp clash with the incoming Congress, where Democrats take control of both chambers on January 3. Incoming House Speaker Rep. Hakeem Jeffries said Democrats will advance binding legislation early next week to end the campaign, while incoming Senate Armed Services Committee Chairman Sen. Jack Reed said the administration declined to consult Congress or present evidence of a threat and pledged to question Defense Secretary Pete Hegseth at a hearing later this month. Readers tracking U.S. prime contractors supplying strike munitions and missile defense interceptors can review annual filings on our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/CENTCOM/status/2139161443886829708",
+          "caption": "U.S. Central Command statement on January 2, 2027 confirming ongoing major combat operations against Iran's IRGC."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The operation aims to degrade Iran's nuclear program, disrupt efforts to rebuild it and further weaken the Iranian terror regime, as it continues to pursue its goal of destroying Israel.",
+          "attribution": "Israel Defense Forces",
+          "role": "Official statement on X, January 1, 2027"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Major U.S.-Iran Air Campaigns (2025-2027)",
+          "headers": [
+            "Campaign",
+            "Date",
+            "Confirmed U.S. Platforms",
+            "Primary Targets"
+          ],
+          "rows": [
+            [
+              "Operation Midnight Hammer",
+              "June 2025",
+              "B-2 Spirit bombers, cruise missiles",
+              "Fordow, Natanz, and Isfahan nuclear sites"
+            ],
+            [
+              "Operation Epic Fury",
+              "Feb. 28 - Apr. 2026 (40 days)",
+              "Carrier air wings, USAF fighters, strike aircraft",
+              "Iranian military, missile, and drone infrastructure"
+            ],
+            [
+              "Jan. 2027 Joint Strikes / Op. True Alliance",
+              "Jan. 1, 2027 (ongoing)",
+              "USAF MC-130 (GBU-43 MOAB), B-1B Lancers, tankers",
+              "IRGC commanders, missile sites, air defenses, Isfahan/nuclear sites"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air & Space Forces Magazine: US, Israel Launch Large-Scale Airstrikes Against Iran; MOAB Dropped",
+        "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+      },
+      {
+        "label": "Breaking Defense: US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
+        "url": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/"
+      },
+      {
+        "label": "Defense News (Reuters): US, Israel launch new airstrikes against Iran after months-long lull",
+        "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+      },
+      {
+        "label": "U.S. Central Command (@CENTCOM) Statement on X (Jan. 2, 2027)",
+        "url": "https://x.com/CENTCOM/status/2139161443886829708"
+      }
+    ],
+    "image": "/images/us-air-force-drops-gbu-43-moab-in-joint-us-israel-strikes-on-iran.jpg",
+    "imageAlt": "A U.S. Air Force GBU-43/B MOAB heavy air-blast bomb mounted on its cradle during testing",
+    "imageCredit": "U.S. Air Force (Public Domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MOAB_bomb.jpg"
+  },
+  {
+    "slug": "taiwan-ncsist-unveils-50-km-kinetic-counter-drone-interceptors",
+    "title": "Taiwan Unveils 50-Kilometer Counter-Drone Interceptors in Taipei",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T02:44:00Z",
+    "updatedAt": "2027-01-02T02:44:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "Taiwan",
+      "NCSIST",
+      "Counter-UAS",
+      "Quantum Systems",
+      "Skyron",
+      "Interceptor Drones",
+      "Indo-Pacific"
+    ],
+    "excerpt": "Taiwan's NCSIST publicly displayed two kinetic interceptor drones on Jan. 1, expanding its base counter-UAS perimeter from 5 km to 20-50 km.",
+    "keyTakeaways": [
+      "Taiwan's National Chung-Shan Institute of Science and Technology (NCSIST) unveiled two kinetic interceptor drones on January 1, 2027 during an open house at the Presidential Office in Taipei.",
+      "The hard-kill interceptors expand Taiwan's counter-drone defense radius from a 5-kilometer jamming zone to an outer perimeter of 20 to 50 kilometers around military camps and air bases.",
+      "One displayed aircraft is the all-black Skyron, pairing airframe technology from Germany's Quantum Systems with U.S. artificial intelligence software for licensed production in Taiwan."
+    ],
+    "body": [
+      "Taiwan publicly displayed two high-speed kinetic interceptor drones for the first time on January 1, 2027, as its state-run weapons developer moved to expand base air defenses beyond short-range electronic jamming. The National Chung-Shan Institute of Science and Technology (NCSIST) exhibited the pair during a New Year's Day open house at the Presidential Office in Taipei, according to Drone Front and The Defense Post.",
+      "NCSIST said the new interceptors extend its counter-drone coverage from an existing 5-kilometer (3-mile) radius out to between 20 and 50 kilometers (12 and 31 miles). Taiwan's legacy base-defense setup already guards military installations and air bases against small commercial-style drones, but relied primarily on radio-frequency jamming to sever control or navigation signals rather than destroying incoming aircraft.",
+      "Adding kinetic interceptors introduces a physical hard-kill layer designed to ram hostile drones before they reach protected perimeters. Both aircraft tie into NCSIST's broader counter-UAS network of early-warning radars, passive sensors, electro-optical cameras, fixed jammers, a central control console, and portable jamming guns for mobile units. The institute said its command software ranks threats automatically and accepts third-party sensors and effectors.",
+      "NCSIST stated that the interceptors incorporate imported technology and will be manufactured under license in Taiwan, without publicly naming its foreign partners. Taiwanese outlet Up Media, cited by Drone Front, identified one of the two platforms as the all-black Skyron, built on technology from Germany's Quantum Systems and paired with U.S. artificial intelligence software.",
+      "According to Quantum Systems specifications, the Skyron 400 interceptor reaches a top speed of 380 kilometers (236 miles) per hour and an operating ceiling of 5,000 meters (16,400 feet), tailored to hunt Shahed-class one-way attack drones. Taiwan's coast guard previously selected a separate Quantum Systems aircraft for maritime patrols. NCSIST did not announce an initial operational capability date or planned production volume for the interceptor fleet."
+    ],
+    "exhibits": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Taiwan NCSIST Counter-Drone Defense Perimeter (km)",
+          "categories": [
+            "Legacy Soft-Kill Jamming",
+            "Hard-Kill Inner Layer",
+            "Hard-Kill Outer Layer"
+          ],
+          "series": [
+            {
+              "name": "Radius (km)",
+              "data": [
+                5,
+                20,
+                50
+              ]
+            }
+          ],
+          "y_axis_format": "0",
+          "footnote": "Source: NCSIST statements at Jan. 1, 2027 Taipei Presidential Office exhibition, reported by Drone Front and The Defense Post."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "NCSIST Counter-UAV Architecture and Skyron 400 Profile",
+          "headers": [
+            "Element",
+            "Specification / Detail",
+            "Operational Role"
+          ],
+          "rows": [
+            [
+              "Defense Perimeter",
+              "20 to 50 km (up from 5 km)",
+              "Extends air base and camp protection beyond RF jamming range"
+            ],
+            [
+              "Engagement Method",
+              "Kinetic hard-kill ramming + RF soft-kill",
+              "Destroys hostile one-way attack drones physically"
+            ],
+            [
+              "Skyron 400 Speed / Ceiling",
+              "380 km/h (236 mph) / 5,000 m (16,400 ft)",
+              "High-speed interception of Shahed-class attack drones"
+            ],
+            [
+              "Technology & Manufacturing",
+              "Quantum Systems (Germany) + U.S. AI software",
+              "Licensed local production in Taiwan via NCSIST"
+            ],
+            [
+              "Integrated Sensors & C2",
+              "Warning radars, passive sensors, EO cameras, jammers",
+              "NCSIST threat-ranking software with open third-party hooks"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Drone Front: Taiwan Shows First Interceptor Drones Meant to Guard Bases Out to 50 Kilometers",
+        "url": "https://dronefront.com/taiwan-shows-first-interceptor-drones-meant-to-guard-bases-out-to-50-kilometers/"
+      },
+      {
+        "label": "The Defense Post: Taiwan Shows First Interceptor Drones Meant to Guard Bases Out to 50 Kilometers",
+        "url": "https://thedefensepost.com/2027/01/01/taiwan-shows-first-interceptor-drones-meant-to-guard-bases-out-to-50-kilometers/"
+      }
+    ],
+    "image": "/images/taiwan-ncsist-unveils-50-km-kinetic-counter-drone-interceptors.jpg",
+    "imageAlt": "Taiwan NCSIST CS/MPQ-90 Bee Eye air-defense radar vehicle displayed in Taiwan",
+    "imageCredit": "Wikimedia Commons (CC BY-SA 4.0)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MPQ-90%E8%9C%82%E7%9C%BC%E9%9B%B7%E9%81%94.jpg"
+  },
+  {
+    "slug": "south-korea-begins-fielding-armed-kus-fs-reaper-class-drone",
+    "title": "South Korea Fields Armed 26-Meter KUS-FS Drone in Rollout to 2028",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T02:43:00Z",
+    "updatedAt": "2027-01-02T02:43:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "South Korea",
+      "ROKAF",
+      "KUS-FS",
+      "MUAV",
+      "Korean Air",
+      "Hanwha Systems",
+      "MALE UAV"
+    ],
+    "excerpt": "South Korea has begun deploying the armed KUS-FS (MUAV) drone with full fielding slated through 2028, while four recon models begin arriving in Jan. 2027.",
+    "keyTakeaways": [
+      "South Korea's Air Force began deploying the armed attack variant of its domestic KUS-FS (MUAV) drone in October 2026, with full fielding of the armed version scheduled through 2028, Asia Business Daily reported.",
+      "Four unarmed reconnaissance units assigned to the 39th Reconnaissance Wing at Chungju Air Base start entering service in January 2027 after minor delivery delays, with all four due by December 2027.",
+      "Built by Korean Air, LIG D&A, and Hanwha Systems, the 13-meter-long, 26-meter-wingspan aircraft outsizes the U.S. MQ-9 Reaper and collects real-time intelligence from 100 kilometers away."
+    ],
+    "body": [
+      "South Korea has started operationally fielding the armed attack version of its first domestically developed strategic medium-altitude long-endurance drone, giving the Republic of Korea Air Force (ROKAF) a local counterpart to the U.S. MQ-9 Reaper. A South Korean government official told Asia Business Daily on December 29, 2026 that the first attack-configured MUAV, also designated KUS-FS, began deploying to an air force base in October 2026, with full deployment of the armed variant planned through 2028. Seoul has not issued a formal public announcement.",
+      "The program splits into two operational configurations. While the armed variant streams video and carries munitions, four unarmed reconnaissance aircraft equipped for continuous still imagery are slated for the 39th Reconnaissance Wing at Chungju Air Base. Those units will operate alongside crewed Baekdu, Geumgang, and RF-16 reconnaissance aircraft monitoring North Korea. Delivery of the first reconnaissance airframe slipped from late 2026 to January 2027, with all four aircraft expected to enter service by December 2027.",
+      "Korean Air leads airframe production alongside LIG D&A and Hanwha Systems, rolling out the first serial-production aircraft at its Busan Tech Center in April 2026, roughly three years after mass production began in December 2023. Measuring 13 meters (43 feet) long with a 26-meter (85-foot) wingspan and a 1,200-horsepower turboprop engine, the KUS-FS is physically larger than General Atomics' MQ-9 Reaper, which measures 11 meters (36 feet) in length with a 20.1-meter (66-foot) wingspan.",
+      "In flight, the KUS-FS operates at altitudes between 6 and 13 kilometers (20,000 to 43,000 feet) and gathers real-time intelligence on targets more than 100 kilometers (62 miles) away, transmitting imagery directly to commanders and operational units. Korean defense officials noted that unmanned persistent surveillance reduces risk to crewed intelligence aircraft on high-threat missions along the Korean Peninsula.",
+      "Once full-rate production stabilizes, South Korean officials see export and civil-government opportunities beyond military reconnaissance. The government official told Asia Business Daily that derivative models could expand into maritime and border surveillance as well as environmental and disaster monitoring. Readers following Indo-Pacific defense aerospace programs can also review our coverage of South Korea's KF-21 missile and P-3C upgrade awards on the Defense Programs desk."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "South Korea KUS-FS (MUAV) vs. U.S. MQ-9 Reaper Specifications",
+          "headers": [
+            "Parameter",
+            "KUS-FS (MUAV)",
+            "MQ-9 Reaper"
+          ],
+          "rows": [
+            [
+              "Prime Contractors",
+              "Korean Air, LIG D&A, Hanwha Systems",
+              "General Atomics Aeronautical Systems"
+            ],
+            [
+              "Length",
+              "13 m (43 ft)",
+              "11 m (36 ft)"
+            ],
+            [
+              "Wingspan",
+              "26 m (85 ft)",
+              "20.1 m (66 ft)"
+            ],
+            [
+              "Propulsion",
+              "1,200-horsepower turboprop",
+              "Turboprop"
+            ],
+            [
+              "Operating Altitude / Stand-Off",
+              "6 to 13 km / 100+ km collection range",
+              "Medium-altitude long-endurance ISR & strike"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "KUS-FS (MUAV) Production and ROKAF Fielding Timeline",
+          "items": [
+            {
+              "date": "Dec 2023",
+              "title": "Mass production launched",
+              "detail": "Korean Air, LIG D&A, and Hanwha Systems initiate serial production."
+            },
+            {
+              "date": "Apr 2026",
+              "title": "First production airframe unveiled",
+              "detail": "Korean Air rolls out serial unit No. 1 at its Busan Tech Center."
+            },
+            {
+              "date": "Oct 2026",
+              "title": "Armed attack variant deployment begins",
+              "detail": "First strike-capable MUAV arrives at an operational ROKAF base."
+            },
+            {
+              "date": "Jan 2027",
+              "title": "Reconnaissance induction starts",
+              "detail": "First of four unarmed ISR aircraft begins fielding at Chungju Air Base."
+            },
+            {
+              "date": "Dec 2027",
+              "title": "Reconnaissance batch complete",
+              "detail": "All four ISR aircraft slated for full induction with the 39th Reconnaissance Wing."
+            },
+            {
+              "date": "2028",
+              "title": "Armed variant fielding complete",
+              "detail": "ROKAF completes deployment of the attack-configured KUS-FS fleet."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Asia Business Daily: Domestic Strategic MUAV Begins Air Force Deployment (Dec. 29, 2026)",
+        "url": "https://view.asiae.co.kr/article/2026122908565508025"
+      },
+      {
+        "label": "Drone Front: South Korea Begins Fielding Armed Version of Its Homegrown Reaper-Class Drone",
+        "url": "https://dronefront.com/south-korea-begins-fielding-armed-version-of-its-homegrown-reaper-class-drone/"
+      },
+      {
+        "label": "The Defense Post: South Korea Begins Fielding Armed Version of Its Homegrown Reaper-Class Drone",
+        "url": "https://thedefensepost.com/2027/01/01/south-korea-begins-fielding-armed-version-of-its-homegrown-reaper-class-drone/"
+      }
+    ],
+    "image": "/images/south-korea-begins-fielding-armed-kus-fs-reaper-class-drone.jpg",
+    "imageAlt": "A U.S. Air Force MQ-9 Reaper medium-altitude long-endurance drone in flight, the class benchmarked against South Korea KUS-FS MUAV",
+    "imageCredit": "U.S. Air Force (Public Domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_in_flight_(2007).jpg"
+  },
+  {
     "slug": "dod-bars-chinese-and-russian-printed-circuit-boards-under-jan-1-rule",
     "title": "DoD Bars Chinese and Russian Printed Circuit Boards Under Jan. 1 Rule",
     "category": "Space Business & Policy",
