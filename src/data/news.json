@@ -1,13 +1,252 @@
 [
   {
+    "slug": "us-spy-chiefs-detail-cuba-drone-program-to-congress-after-strikes",
+    "title": "Four U.S. Spy Chiefs Detail Cuba Drone Program to Congress After Strikes",
+    "category": "Defense Programs & Contracts",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T05:32:00Z",
+    "updatedAt": "2027-01-02T05:32:00Z",
+    "author": "AerospaceQuant Defense Desk",
+    "readTime": "4 min read",
+    "tags": [
+      "Cuba",
+      "Drones",
+      "UUV",
+      "ODNI",
+      "CIA",
+      "NSA",
+      "DIA",
+      "Congress"
+    ],
+    "excerpt": "Four top U.S. intelligence leaders sent a declassified letter to Congress detailing Cuba's drone program since 2019 while noting limited visibility into its status.",
+    "keyTakeaways": [
+      "DNI Jay Clayton, CIA Director John Ratcliffe, NSA Director Gen. Joshua Rudd, and DIA Director Lt. Gen. James Adams III sent a Dec. 31 letter to House and Senate intelligence leaders.",
+      "The letter states Cuba has pursued unmanned systems since at least 2019, produced unmanned underwater vehicles since 2024, and relied on China, Russia, Iran, and Nicaragua for support.",
+      "Incoming House Intelligence Committee Chair Rep. Jim Himes said the letter does not show Cuba posed a military threat justifying the Dec. 28 U.S. strikes on four Havana warehouses."
+    ],
+    "body": [
+      "Four top U.S. intelligence officials told congressional leaders in a declassified letter dated Dec. 31, 2026, that Cuba has been moving forward rapidly to develop unmanned systems and remains an adversary capable of threatening U.S. interests, CBS News reported. The joint message was signed by Director of National Intelligence Jay Clayton, CIA Director John Ratcliffe, National Security Agency Director Gen. Joshua Rudd, and Defense Intelligence Agency Director Lt. Gen. James Adams III.",
+      "Addressed to the top Republicans and Democrats on the House and Senate intelligence committees, the letter follows U.S. military strikes early Monday, Dec. 28, on four warehouses in Havana that contained drones and other weaponry. President Donald Trump described Cuba's drone program as a deadly threat to the United States and told reporters after the strikes that the U.S. had a strong indication something would have happened at some point.",
+      "According to CBS News, the letter states that Cuba has pursued an unmanned systems program since at least 2019, has tested and produced unmanned underwater vehicles since at least 2024, and has tested unmanned platforms that can be modified for one-way attacks. In early 2026, after the U.S. military operation in Venezuela, Cuban officials began requesting drones more urgently from an unnamed foreign country. In December 2026, U.S. intelligence observed an unmanned surface vessel and an unmanned underwater vehicle at a naval shipyard in northwest Cuba.",
+      "The four intelligence leaders warned that Cuba relies on partnerships with China, Russia, Iran, and Nicaragua to advance its capabilities, with Cuba and Nicaragua leaning heavily on China and possibly Russia for drone components, training, and technical support. If Havana perceived its regime stability were threatened, the letter stated, it could resort to options that place U.S. persons, interests, and property at risk. At the same time, the officials cautioned that their ability to assess the status of Cuba's unmanned systems program is limited.",
+      "Earlier CBS News reporting found that the CIA assessed Cuban-made drones were incapable of reaching the U.S. mainland, fueling bipartisan skepticism in Washington over whether Havana posed an imminent threat justifying unilateral strikes. Trump administration officials face immediate congressional scrutiny when Democrats assume control of both chambers on Jan. 3, 2027.",
+      "Democratic Rep. Jim Himes, the incoming chairman of the House Intelligence Committee, rejected the letter as an after-the-fact rationale and said he expects a formal briefing next week. Readers tracking U.S. defense contractors developing counter-drone and maritime unmanned systems can review annual filings on our Defense Primes tracker."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key Findings in the Dec. 31, 2026 U.S. Intelligence Letter on Cuba's Drone Program",
+          "headers": [
+            "Element",
+            "Assessed Detail",
+            "Timeline / Scope"
+          ],
+          "rows": [
+            [
+              "Signatories",
+              "DNI Jay Clayton, CIA Dir. John Ratcliffe, NSA Dir. Gen. Joshua Rudd, DIA Dir. Lt. Gen. James Adams III",
+              "Dec. 31, 2026 letter to House & Senate Intel leaders"
+            ],
+            [
+              "Unmanned Systems Program",
+              "Aerial, surface, and underwater systems; includes platforms modifiable for one-way attacks",
+              "Active since at least 2019"
+            ],
+            [
+              "Underwater & Surface Vessels",
+              "UUV testing and production; USV and UUV observed at northwest Cuba naval shipyard",
+              "UUVs since 2024; shipyard sighting Dec. 2026"
+            ],
+            [
+              "Foreign Support",
+              "Partnerships with China, Russia, Iran, and Nicaragua for components, training, and support",
+              "Urgent requests noted in early 2026 after Venezuela raid"
+            ],
+            [
+              "Assessment Caveats",
+              "Limited visibility into program status; prior CIA assessment found drones could not reach U.S. mainland",
+              "Reported by CBS News"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Cuba Unmanned Systems & U.S. Strike Timeline",
+          "items": [
+            {
+              "date": "2019",
+              "title": "Program initiation",
+              "detail": "U.S. intelligence assesses Cuba began pursuing its unmanned systems program by at least 2019."
+            },
+            {
+              "date": "2024",
+              "title": "Unmanned underwater vehicles",
+              "detail": "Cuba begins testing and producing unmanned underwater vehicles (UUVs)."
+            },
+            {
+              "date": "Early 2026",
+              "title": "Post-Venezuela surge",
+              "detail": "Cuban officials urgently request drones from an unnamed country following the U.S. operation in Venezuela."
+            },
+            {
+              "date": "Dec. 2026",
+              "title": "Shipyard sighting & Dec. 28 strikes",
+              "detail": "U.S. intelligence observes a USV and UUV at a northwest Cuba naval shipyard; U.S. forces strike four Havana warehouses on Dec. 28."
+            },
+            {
+              "date": "Dec. 31, 2026",
+              "title": "Declassified letter to Congress",
+              "detail": "Four U.S. intelligence chiefs transmit previously classified drone assessments ahead of the Jan. 3 incoming Democratic Congress."
+            }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "The rapid advancement of unmanned systems is a legitimate national security issue, but that does not indicate that Cuba poses any military threat to the United States let alone justify the recent strikes. If there was a need for military action, the time to make the case to Congress was before unilateral strikes, not a week after the fact.",
+          "attribution": "Rep. Jim Himes",
+          "role": "Incoming Chairman, House Intelligence Committee (via X, reported by CBS News)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBS News: U.S. intel officials reveal details about Cuba drone program (Jan. 1, 2027)",
+        "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+      }
+    ],
+    "image": "/images/us-spy-chiefs-detail-cuba-drone-program-to-congress-after-strikes.jpg",
+    "imageAlt": "West front of the United States Capitol in Washington, D.C., where congressional intelligence committee leaders received the Dec. 31 Cuba drone letter",
+    "imageCredit": "Architect of the Capitol (Public Domain, via Wikimedia Commons)",
+    "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg"
+  },
+  {
+    "slug": "spacex-sets-jan-12-falcon-9-liftoff-for-nro-17th-proliferated-batch",
+    "title": "SpaceX Sets Jan. 12 Falcon 9 Liftoff for 17th NRO Proliferated Batch",
+    "category": "Launch & Exploration",
+    "date": "2027-01-02",
+    "publishedAt": "2027-01-02T05:31:00Z",
+    "updatedAt": "2027-01-02T05:31:00Z",
+    "author": "AerospaceQuant Launch Desk",
+    "readTime": "3 min read",
+    "tags": [
+      "SpaceX",
+      "Falcon 9",
+      "NRO",
+      "NROL-159",
+      "Vandenberg",
+      "Northrop Grumman",
+      "National Security Space"
+    ],
+    "excerpt": "SpaceX targets no earlier than 18:20 UTC on Jan. 12 for the Falcon 9 launch of NROL-159 from Vandenberg, carrying the 17th NRO proliferated satellite batch.",
+    "keyTakeaways": [
+      "SpaceX targets NET Jan. 12, 2027 at 18:20 UTC (30-minute window to 18:50 UTC) for NROL-159 from Vandenberg Space Force Base SLC-4E.",
+      "NROL-159 carries the 17th batch of low Earth orbit reconnaissance satellites built by SpaceX and Northrop Grumman for the National Reconnaissance Office.",
+      "The flight anchors a dense January national security manifest at Vandenberg SLC-4E alongside USSF-494 (NET Jan. 8), USSF-xxx R-10 (NET Jan. 10), and NROL-195 (NET Jan. 31)."
+    ],
+    "body": [
+      "SpaceX is scheduled to launch the National Reconnaissance Office's NROL-159 mission aboard a Falcon 9 Block 5 rocket from Space Launch Complex 4E at Vandenberg Space Force Base, California, no earlier than 18:20 UTC on Jan. 12, 2027. Launch Library 2 updated the mission to Go for Launch on Jan. 2, confirming a 30-minute liftoff window running through 18:50 UTC alongside SpaceX's dedicated NROL-159 mission page.",
+      "NROL-159 will deploy the 17th batch of satellites for the NRO's proliferated architecture reconnaissance constellation in low Earth orbit. Built jointly by SpaceX and Northrop Grumman, the proliferated network replaces reliance on a handful of large, high-value spy satellites with dozens of smaller spacecraft spread across multiple orbital planes to raise revisit rates and harden intelligence collection against anti-satellite threats.",
+      "The Jan. 12 liftoff sits in the middle of an unusually tight national security launch sequence at Vandenberg's SLC-4E. As of Jan. 2, 2027, Launch Library 2 lists four classified U.S. Space Force and NRO Falcon 9 missions from the California pad in January alone, starting with USSF-494 on NET Jan. 8 at 23:02 UTC and USSF-xxx (R-10) on NET Jan. 10 at 02:45 UTC.",
+      "Following NROL-159, SpaceX is slated to launch another NRO proliferated batch, NROL-195, from the same SLC-4E pad no earlier than Jan. 31, 2027. Turning the West Coast pad around three times in five days for USSF-494, R-10, and NROL-159 underscores the operational tempo SpaceX maintains for high-inclination polar and sun-synchronous defense orbits.",
+      "Readers following upcoming national security missions and live launch windows can check the AerospaceQuant Launch Manifest and compare vehicle performance on our Falcon 9 vehicle profile."
+    ],
+    "exhibits": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "January 2027 National Security Falcon 9 Manifest at Vandenberg SLC-4E (as of Jan. 2, 2027)",
+          "headers": [
+            "Mission",
+            "NET (UTC)",
+            "Status",
+            "Customer / Orbit"
+          ],
+          "rows": [
+            [
+              "USSF-494",
+              "Jan. 8, 2027, 23:02 UTC",
+              "Go for Launch",
+              "U.S. Space Force / LEO"
+            ],
+            [
+              "USSF-xxx (\"R-10\")",
+              "Jan. 10, 2027, 02:45 UTC",
+              "TBC",
+              "U.S. Space Force / Classified"
+            ],
+            [
+              "NROL-159",
+              "Jan. 12, 2027, 18:20 UTC",
+              "Go for Launch",
+              "NRO (17th Proliferated Batch) / LEO"
+            ],
+            [
+              "NROL-195",
+              "Jan. 31, 2027 (TBD)",
+              "TBD",
+              "NRO / Classified"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "NROL-159 Launch Window and West Coast Cadence",
+          "items": [
+            {
+              "date": "Jan. 8, 2027",
+              "title": "USSF-494 liftoff target",
+              "detail": "Four-hour window opens at 23:02 UTC from Vandenberg SLC-4E."
+            },
+            {
+              "date": "Jan. 10, 2027",
+              "title": "USSF-xxx (R-10) target",
+              "detail": "TBC window at 02:45 UTC from Vandenberg SLC-4E."
+            },
+            {
+              "date": "Jan. 12, 2027",
+              "title": "NROL-159 liftoff window",
+              "detail": "30-minute launch window from 18:20 UTC to 18:50 UTC for the 17th NRO proliferated batch."
+            },
+            {
+              "date": "Jan. 31, 2027",
+              "title": "NROL-195 placeholder target",
+              "detail": "Next NRO Falcon 9 mission queued at SLC-4E."
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Launch Library 2: Falcon 9 Block 5 | NROL-159 (updated Jan. 2, 2027)",
+        "url": "https://ll.thespacedevs.com/2.2.0/launch/cde8d0ac-6b26-4da7-8c96-58666b0ab26d/"
+      },
+      {
+        "label": "SpaceX: NROL-159 Mission Page",
+        "url": "https://www.spacex.com/launches/nrol159"
+      }
+    ],
+    "imageAlt": "A SpaceX Falcon 9 rocket lifting off into a clear blue sky above the launch pad",
+    "image": "/images/spacex-sets-jan-12-falcon-9-liftoff-for-nro-17th-proliferated-batch.jpg",
+    "imageCredit": "NASA/Tony Gray and Sandra Joseph",
+    "imageCreditUrl": "https://images.nasa.gov/details/KSC-20170814-PH_AWG03_0014"
+  },
+  {
     "slug": "us-air-force-drops-gbu-43-moab-in-joint-us-israel-strikes-on-iran",
     "title": "U.S. Air Force Drops GBU-43 MOAB as Joint Iran Strikes Resume",
     "category": "Defense Programs & Contracts",
     "date": "2027-01-02",
     "publishedAt": "2027-01-02T02:45:00Z",
-    "updatedAt": "2027-01-02T02:45:00Z",
+    "updatedAt": "2027-01-02T05:33:00Z",
     "author": "AerospaceQuant Defense Desk",
-    "readTime": "4 min read",
+    "readTime": "5 min read",
     "tags": [
       "U.S. Air Force",
       "CENTCOM",
@@ -24,6 +263,7 @@
       "Iran fired retaliatory missile salvos toward Israel, triggering dozens of interceptor launches over Tel Aviv and Ashkelon as incoming Democratic congressional leaders pledged binding legislation to halt the campaign."
     ],
     "body": [
+      "Update (Jan. 2, 2027): U.S. Central Command released video on X showing the GBU-43/B MOAB drop during the opening hour of Operation Epic Fury's resumption against an Iranian island used by the IRGC to threaten regional neighbors and commercial shipping transiting the Strait of Hormuz. The War Zone identified the target as Farsi Island in the northern Persian Gulf, marking only the second combat use of the 18,000-pound H-6 explosive munition since its 2017 debut in Afghanistan. Late Friday, Jan. 1, the White House also declassified a Dec. 1, 2026 National Counterterrorism Center analysis alleging Iran increased the scale and scope of its plotting against U.S. officials and interests over the past two years without citing a specific future plot, alongside a redacted one-page analysis claiming Iran is refining chemical and biological warfare options, CBS News reported; Tehran denied those allegations.",
       "The United States and Israel resumed large-scale combat air operations against Iran on January 1, 2027, ending a months-long lull that had held since an April 2026 ceasefire. A U.S. Air Force MC-130 dropped a GBU-43 MOAB heavy air-blast bomb during the opening wave, a U.S. official told Air & Space Forces Magazine, while B-1B Lancer bombers flew strike sorties from the continental United States.",
       "President Donald Trump announced the offensive on Truth Social, describing a missile, aerial, and drone campaign aimed at forcing Tehran to curb its nuclear program and end harassment of commercial shipping in the Strait of Hormuz. U.S. Central Command confirmed on X on January 2 that major combat operations against Iran's IRGC military force were ongoing and warned Iranian civilians to remain indoors and stay away from IRGC sites.",
       "Israel designated its parallel campaign Operation True Alliance, with the Israel Defense Forces reporting that opening strikes hit military commanders, missile launch sites, and air defense systems across central and western Iran. Iranian state media reported explosions in Tehran, Mashhad, and Isfahan province, where the hardened Pickaxe Mountain nuclear site is located. Multiple news outlets reported that Israeli strikes in Mashhad targeted Iranian Supreme Leader Mojtaba Khamenei, though officials did not confirm the outcome.",
@@ -33,7 +273,15 @@
     ],
     "exhibits": [
       {
-        "after": 1,
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/CENTCOM/status/2139186972681785378",
+          "caption": "U.S. Central Command video posted January 2, 2027 showing the GBU-43/B MOAB strike on an IRGC island outpost in the Persian Gulf."
+        }
+      },
+      {
+        "after": 2,
         "embed": {
           "type": "x",
           "url": "https://x.com/CENTCOM/status/2139161443886829708",
@@ -41,7 +289,7 @@
         }
       },
       {
-        "after": 2,
+        "after": 3,
         "quote": {
           "text": "The operation aims to degrade Iran's nuclear program, disrupt efforts to rebuild it and further weaken the Iranian terror regime, as it continues to pursue its goal of destroying Israel.",
           "attribution": "Israel Defense Forces",
@@ -49,7 +297,7 @@
         }
       },
       {
-        "after": 3,
+        "after": 4,
         "table": {
           "caption": "Major U.S.-Iran Air Campaigns (2025-2027)",
           "headers": [
@@ -97,6 +345,18 @@
       {
         "label": "U.S. Central Command (@CENTCOM) Statement on X (Jan. 2, 2027)",
         "url": "https://x.com/CENTCOM/status/2139161443886829708"
+      },
+      {
+        "label": "U.S. Central Command (@CENTCOM) GBU-43 MOAB Strike Video on X (Jan. 2, 2027)",
+        "url": "https://x.com/CENTCOM/status/2139186972681785378"
+      },
+      {
+        "label": "The War Zone: This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+        "url": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf"
+      },
+      {
+        "label": "CBS News: U.S. declassifies report on Iran's \"efforts to target US officials\" (Jan. 1, 2027)",
+        "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/"
       }
     ],
     "image": "/images/us-air-force-drops-gbu-43-moab-in-joint-us-israel-strikes-on-iran.jpg",
